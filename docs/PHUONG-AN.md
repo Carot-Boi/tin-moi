@@ -1,7 +1,7 @@
 # PHƯƠNG ÁN DỰ ÁN "TIN MỚI" — Tổng hợp & dịch tin tức hằng ngày
 
 > Tài liệu gốc của dự án. Đọc file này trước khi phát triển tiếp.
-> Lập ngày: 2026-12-07 · Trạng thái: **Giai đoạn 1 (MVP) chạy thật OK trên máy với gói Pro; chưa đưa lên GitHub/Cloudflare**
+> Lập ngày: 2026-12-07 · Trạng thái: **Giai đoạn 1 xong + một phần giai đoạn 2 (bản tin, gom sự kiện, theo dõi từ khoá, lưu trữ). Chạy thật OK trên máy với gói Pro; chưa đưa lên GitHub/Cloudflare.** Báo cáo: [`BAO-CAO.md`](BAO-CAO.md) · Hướng dẫn: [`HUONG-DAN.md`](HUONG-DAN.md)
 
 ---
 
@@ -413,12 +413,12 @@ jobs:
 - [x] Chạy thật trên máy với Claude (gói Pro)
 
 ### Giai đoạn 2 — Tổng hợp thông minh & nghe tốt hơn (2–3 tuần)
-- [ ] Bản tin sáng/tối (digest)
+- [x] Bản tin sáng/tối (digest), nghe liên tục trên web
 - [x] Gom sự kiện cơ bản: Claude đánh dấu tin trùng khi chấm điểm → một thẻ + dòng "Cùng đưa tin"; tin mới trùng bài đã đăng được gắn vào bài cũ
 - [ ] Gom sự kiện nâng cao: trang sự kiện, cập nhật tóm tắt khi có thêm nguồn
-- [ ] Tìm kiếm trong web tĩnh (Pagefind)
-- [ ] Xem lại theo ngày (lưu trữ)
-- [ ] Danh sách theo dõi từ khoá (đánh dấu nổi bật trên web)
+- [x] Tìm kiếm trên web (không dấu, trong dữ liệu đã tải; Pagefind khi dữ liệu lớn)
+- [x] Xem lại theo ngày (lưu trữ 90 ngày)
+- [x] Theo dõi từ khoá (lưu trên thiết bị, gắn ⭐, lọc riêng) · tin đã lưu · tin mới từ lần trước
 - [ ] Tuỳ chọn: MP3 bản tin giọng đọc chất lượng cao (Azure / Google / FPT.AI)
 
 ### Giai đoạn 3 — Thông báo & đa góc nhìn
@@ -518,6 +518,10 @@ jobs:
 | 2026-12-07 | Chấm điểm tất cả tin mới trong **một lô** (tối đa 400) + gửi kèm ~80 bài đã đăng 36h gần nhất | Để Claude phát hiện trùng sự kiện trong lô và với bài cũ (mã `D…`) |
 | 2026-12-07 | Mỗi sự kiện chỉ tóm tắt 1 bài đại diện (ưu tiên nguồn lấy được nội dung), các báo khác vào `related` | Hiện "Cùng đưa tin: …" trên thẻ và khi đọc |
 | 2026-12-07 | Font tiêu đề bỏ Georgia (thiếu chữ Việt có dấu kép) → Noto Serif / Cambria / Times New Roman | Văn bản lưu dạng Unicode NFC |
-| 2026-12-07 | Google News RSS có thể trả 429 nếu gọi dồn dập | Nguồn lỗi bị bỏ qua, lần chạy sau thử lại |
+| 2026-12-07 | Google News RSS có thể trả 429 nếu gọi dồn dập | Thử lại 1 lần sau 4 giây; nguồn lỗi bị bỏ qua, lần chạy sau thử lại |
+| 2026-12-07 | Bản tin sáng (5h–11h) / tối (17h–23h): tạo ở lượt chạy đầu tiên trong khung giờ, từ 30 tin "nóng" nhất 14 giờ qua | `data/digests/`, sonnet effort medium |
+| 2026-12-07 | Từ khoá theo dõi, tin đã lưu, tin đã xem lưu bằng localStorage trên từng thiết bị | Đồng bộ đa thiết bị để giai đoạn sau (Cloudflare D1) |
+| 2026-12-07 | Lưu `source_status` (số tin / lỗi từng nguồn) trong latest.json, hiện ở Cài đặt | Theo dõi sức khoẻ hệ thống không cần xem log |
+| 2026-12-07 | Thêm unit test (`tests/`) + workflow `test.yml` | Không chặn workflow cập nhật tin |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

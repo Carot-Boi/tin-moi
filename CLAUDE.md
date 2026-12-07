@@ -1,6 +1,6 @@
 # Tin Mới: tổng hợp & dịch tin tức hằng ngày
 
-**Đọc `docs/PHUONG-AN.md` trước khi làm bất cứ việc gì.** File đó chứa mục tiêu, kiến trúc, các quyết định đã chốt, cấu trúc thư mục, data model và lộ trình.
+**Đọc `docs/PHUONG-AN.md` trước khi làm bất cứ việc gì** (tiến độ mới nhất: `docs/BAO-CAO.md`; hướng dẫn cho người dùng: `docs/HUONG-DAN.md` — cập nhật khi thêm tính năng). File đó chứa mục tiêu, kiến trúc, các quyết định đã chốt, cấu trúc thư mục, data model và lộ trình.
 
 ## Tóm tắt nhanh
 - Web PWA tĩnh trên Cloudflare Pages (khoá bằng Cloudflare Access), dùng cá nhân.
@@ -13,6 +13,8 @@
 - Chạy thật ít tin: `.venv\Scripts\python -X utf8 -m pipeline.main --max-items 5`
 - Build + xem web: `.venv\Scripts\python -m pipeline.build` rồi preview `tin-moi-web` (http://localhost:8000)
 - Trên Windows phải có `-X utf8` (console mặc định không in được tiếng Việt).
+- Kiểm thử: `.venv\Scripts\python -m pytest -q` (chạy sau mỗi thay đổi pipeline).
+- Chạy thật tốn hạn mức gói Pro của người dùng: thử bằng `--provider mock` trước, chạy thật với `--max-items` nhỏ.
 
 ## Quy ước
 - Giao tiếp với người dùng bằng **tiếng Việt**.

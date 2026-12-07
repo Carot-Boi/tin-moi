@@ -2,7 +2,11 @@
 
 Tự động lấy tin từ các báo lớn trong và ngoài nước, dịch và tóm tắt sang tiếng Việt bằng Claude, hiển thị trên web (điện thoại + máy tính), có nút **🔊 nghe đọc**.
 
+- **Hướng dẫn sử dụng & đưa lên cloud (cho người dùng): [`docs/HUONG-DAN.md`](docs/HUONG-DAN.md)**
+- Báo cáo tiến độ: [`docs/BAO-CAO.md`](docs/BAO-CAO.md)
 - Phương án chi tiết, kiến trúc, lộ trình: [`docs/PHUONG-AN.md`](docs/PHUONG-AN.md)
+
+Tính năng: 26 báo trong và ngoài nước · Claude chấm điểm, gộp tin trùng sự kiện, dịch/tóm tắt · bản tin sáng/tối để nghe · lọc chủ đề, theo dõi từ khoá, lưu tin, tìm kiếm, lưu trữ 90 ngày · PWA xem offline · cập nhật tự động mỗi 2 giờ.
 - Nguồn tin: [`config/sources.yaml`](config/sources.yaml) · Cấu hình: [`config/settings.yaml`](config/settings.yaml)
 
 ---
@@ -37,6 +41,9 @@ Tham số hữu ích:
 | `--max-items 5` | Chỉ tóm tắt tối đa 5 tin (tiết kiệm hạn mức khi thử) |
 | `--sources bbc,vnexpress` | Chỉ chạy vài nguồn |
 | `--no-extract` | Không tải nội dung bài, chỉ dùng tiêu đề + mô tả RSS |
+| `--digest sang` / `toi` / `off` | Ép tạo bản tin sáng/tối, hoặc tắt (mặc định: theo khung giờ) |
+
+Kiểm thử: `.venv\Scripts\python -m pytest -q`
 
 ---
 
