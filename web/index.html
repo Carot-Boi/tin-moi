@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tin Mới</title>
+  <meta name="description" content="Tin tức trong và ngoài nước, dịch và tóm tắt sang tiếng Việt">
+  <meta name="theme-color" content="#a8231c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tin Mới">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#list">Bỏ qua đến danh sách tin</a>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div>
+        <h1 class="brand">Tin Mới</h1>
+        <p class="dateline"><span id="today"></span> · <span id="updated">Đang tải…</span></p>
+      </div>
+      <div class="masthead-actions">
+        <button id="btn-new" class="pill" hidden title="Xem các tin mới từ lần trước"></button>
+        <button id="btn-settings" class="icon-btn" aria-label="Cài đặt" title="Cài đặt">⚙</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="toolbar" aria-label="Bộ lọc">
+    <div class="chips" id="chips" role="tablist"></div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Tìm trong tin… (phím /)" aria-label="Tìm kiếm" autocomplete="off">
+      <select id="sort" aria-label="Sắp xếp">
+        <option value="hot">Nổi bật</option>
+        <option value="new">Mới nhất</option>
+      </select>
+      <select id="day" aria-label="Chọn ngày">
+        <option value="">3 ngày gần nhất</option>
+      </select>
+    </div>
+  </nav>
+
+  <main>
+    <div id="notice" class="notice" hidden></div>
+
+    <section id="digest" class="digest" hidden aria-label="Bản tin tổng hợp">
+      <div class="digest-head">
+        <div>
+          <div class="digest-kicker">🎧 Bản tin để nghe</div>
+          <h2 id="digest-title" class="digest-title"></h2>
+          <p id="digest-meta" class="digest-meta"></p>
+        </div>
+        <button id="btn-digest-play" class="primary-btn">▶ Nghe bản tin</button>
+      </div>
+      <p id="digest-intro" class="digest-intro"></p>
+      <details class="digest-details">
+        <summary>Xem nội dung bản tin</summary>
+        <ol id="digest-items" class="digest-items"></ol>
+        <p id="digest-outro" class="digest-outro"></p>
+      </details>
+      <div id="digest-others" class="digest-others"></div>
+    </section>
+
+    <div class="listen-all">
+      <button id="btn-play-all" class="secondary-btn big">▶ Nghe các tin đang hiển thị</button>
+      <span id="count" class="muted"></span>
+    </div>
+
+    <section id="list" class="list" aria-live="polite">
+      <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+    </section>
+    <button id="btn-more" class="secondary-btn more" hidden>Xem thêm tin</button>
+  </main>
+
+  <button id="to-top" class="to-top" aria-label="Lên đầu trang" hidden>↑</button>
+
+  <div id="player" class="player" hidden>
+    <div class="player-info">
+      <div class="player-label">Đang đọc <span id="player-pos"></span></div>
+      <div id="player-title" class="player-title"></div>
+    </div>
+    <div class="player-ctrl">
+      <button id="p-rate" class="rate-btn" aria-label="Tốc độ đọc" title="Đổi tốc độ đọc">1.0×</button>
+      <button id="p-prev" class="icon-btn" aria-label="Tin trước" title="Tin trước (←)">⏮</button>
+      <button id="p-toggle" class="icon-btn big" aria-label="Tạm dừng" title="Tạm dừng / tiếp tục (phím cách)">⏸</button>
+      <button id="p-next" class="icon-btn" aria-label="Tin sau" title="Tin sau (→)">⏭</button>
+      <button id="p-stop" class="icon-btn" aria-label="Dừng" title="Dừng (Esc)">⏹</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <dialog id="settings">
+    <form method="dialog" class="settings-form">
+      <h2>Cài đặt</h2>
+
+      <fieldset>
+        <legend>Giọng đọc</legend>
+        <label>Giọng
+          <select id="set-voice"></select>
+        </label>
+        <p id="voice-hint" class="muted small" hidden></p>
+        <label>Tốc độ đọc <span id="rate-val"></span>
+          <input id="set-rate" type="range" min="0.6" max="2" step="0.1">
+        </label>
+        <label class="check"><input id="set-wake" type="checkbox"> Giữ màn hình sáng khi đang đọc</label>
+        <button type="button" id="btn-test-voice" class="secondary-btn">🔊 Nghe thử</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Theo dõi từ khoá</legend>
+        <p class="muted small">Tin có từ khoá sẽ được gắn ⭐ và có mục lọc riêng.</p>
+        <div class="kw-add">
+          <input id="kw-input" type="text" placeholder="Ví dụ: giá vàng, Fed, AI…" autocomplete="off">
+          <button type="button" id="kw-add" class="secondary-btn">Thêm</button>
+        </div>
+        <div id="kw-list" class="kw-list"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Hiển thị</legend>
+        <label>Cỡ chữ
+          <select id="set-font">
+            <option value="s">Nhỏ</option>
+            <option value="m">Vừa</option>
+            <option value="l">Lớn</option>
+            <option value="xl">Rất lớn</option>
+          </select>
+        </label>
+        <label>Giao diện
+          <select id="set-theme">
+            <option value="auto">Theo máy</option>
+            <option value="light">Sáng</option>
+            <option value="dark">Tối</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <details class="sources-box">
+        <summary>Tình trạng nguồn tin &amp; hệ thống</summary>
+        <p id="run-info" class="muted small"></p>
+        <ul id="source-list" class="source-list"></ul>
+        <p class="muted small">Phím tắt: <kbd>Space</kbd> đọc/dừng · <kbd>←</kbd> <kbd>→</kbd> tin trước/sau · <kbd>/</kbd> tìm kiếm · <kbd>Esc</kbd> dừng đọc</p>
+      </details>
+
+      <menu><button value="close" class="primary-btn">Xong</button></menu>
+    </form>
+  </dialog>
+
+  <template id="tpl-card">
+    <article class="card">
+      <div class="meta">
+        <span class="flag"></span>
+        <span class="source"></span>
+        <span class="label"></span>
+        <span class="dot">·</span>
+        <time class="time"></time>
+        <span class="tags">
+          <span class="tag tag-new" hidden>Mới</span>
+          <span class="tag tag-watch" hidden></span>
+          <span class="tag tag-hot" hidden>Nổi bật</span>
+        </span>
+      </div>
+      <h2 class="title"></h2>
+      <p class="orig"></p>
+      <p class="summary"></p>
+      <p class="related" hidden>Cùng đưa tin: <span class="related-links"></span></p>
+      <div class="foot">
+        <span class="cat"></span>
+        <span class="kw"></span>
+        <span class="spacer"></span>
+        <button class="act btn-listen" type="button" title="Nghe tin này">🔊 Nghe</button>
+        <button class="act btn-save" type="button" title="Lưu tin" aria-pressed="false">🔖</button>
+        <button class="act btn-share" type="button" title="Chia sẻ">↗</button>
+        <a class="btn-orig" target="_blank" rel="noopener noreferrer">Bài gốc</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="tts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

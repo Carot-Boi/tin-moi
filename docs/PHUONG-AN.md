@@ -1,0 +1,523 @@
+# PHƯƠNG ÁN DỰ ÁN "TIN MỚI" — Tổng hợp & dịch tin tức hằng ngày
+
+> Tài liệu gốc của dự án. Đọc file này trước khi phát triển tiếp.
+> Lập ngày: 2026-12-07 · Trạng thái: **Giai đoạn 1 (MVP) chạy thật OK trên máy với gói Pro; chưa đưa lên GitHub/Cloudflare**
+
+---
+
+## Mục lục
+
+1. [Mục tiêu](#1-mục-tiêu)
+2. [Các quyết định đã chốt](#2-các-quyết-định-đã-chốt)
+3. [Kiến trúc tổng thể](#3-kiến-trúc-tổng-thể)
+4. [Cấu trúc thư mục](#4-cấu-trúc-thư-mục)
+5. [Luồng xử lý chi tiết (pipeline)](#5-luồng-xử-lý-chi-tiết-pipeline)
+6. [Nguồn tin](#6-nguồn-tin)
+7. [Lớp AI: gọi Claude](#7-lớp-ai-gọi-claude)
+8. [Dữ liệu (data model)](#8-dữ-liệu-data-model)
+9. [Giao diện web (PWA)](#9-giao-diện-web-pwa)
+10. [Triển khai: GitHub Actions + Cloudflare](#10-triển-khai-github-actions--cloudflare)
+11. [Quản lý hạn mức & chi phí](#11-quản-lý-hạn-mức--chi-phí)
+12. [Bảo mật & pháp lý](#12-bảo-mật--pháp-lý)
+13. [Vận hành & xử lý sự cố](#13-vận-hành--xử-lý-sự-cố)
+14. [Lộ trình phát triển (roadmap)](#14-lộ-trình-phát-triển-roadmap)
+15. [Các hướng nâng cấp chi tiết](#15-các-hướng-nâng-cấp-chi-tiết)
+16. [Câu hỏi còn mở](#16-câu-hỏi-còn-mở)
+17. [Nhật ký quyết định](#17-nhật-ký-quyết-định)
+
+---
+
+## 1. Mục tiêu
+
+| # | Mục tiêu | Tiêu chí đạt |
+|---|---|---|
+| 1 | Tự động lấy tin hằng ngày từ các báo lớn, uy tín trong và ngoài nước, **bất kỳ ngôn ngữ nào** | Tối thiểu 15–20 nguồn, cập nhật ~2 giờ/lần, không cần thao tác tay |
+| 2 | Dịch và tóm tắt sang **tiếng Việt** | Mỗi tin có tiêu đề + tóm tắt 3–5 câu tiếng Việt, kèm link bài gốc |
+| 3 | Tổng hợp để dễ theo dõi | Phân chủ đề, chấm điểm quan trọng, bản tin tổng hợp sáng/tối |
+| 4 | **Nghe đọc** tiếng Việt | Nút 🔊 từng tin + nghe liên tục cả bản tin |
+| 5 | Xem trên **máy tính và điện thoại** | Web PWA, cài được lên màn hình chính điện thoại |
+| 6 | Chi phí thấp nhất | Giai đoạn đầu **0đ** ngoài gói Claude Pro đang có |
+| 7 | **Không cần bật máy tính** | Mọi thứ chạy trên cloud |
+
+**Phạm vi:** dùng **cá nhân**, một người dùng. Không phải dịch vụ công khai.
+
+---
+
+## 2. Các quyết định đã chốt
+
+| Hạng mục | Lựa chọn | Lý do | Phương án thay thế (khi cần) |
+|---|---|---|---|
+| Hình thức app | **Web PWA** | Một code chạy mọi thiết bị, cài lên màn hình chính, không cần App Store | App native (đắt, chậm) |
+| Kiểu web | **Web tĩnh** (HTML/CSS/JS + file JSON) | Không cần máy chủ, host miễn phí, khó hỏng | Next.js / SvelteKit khi giao diện phức tạp |
+| Nơi chạy pipeline | **GitHub Actions** (lịch cron) | Miễn phí, chạy trên cloud, **không cần bật máy** | Máy ở nhà + Task Scheduler (A), VPS (C) |
+| AI dịch/tóm tắt | **Claude qua gói Pro** — lệnh `claude -p` (Claude Code chế độ không giao diện) | Không mua API riêng | Anthropic API (~5 USD/tháng với Haiku) — đổi bằng 1 dòng cấu hình |
+| Lưu trữ | **File JSON trong chính repo GitHub** | Đơn giản, có lịch sử, không cần database | SQLite / Supabase khi dữ liệu lớn |
+| Host web | **Cloudflare Pages** | Miễn phí, nhanh, toàn cầu | GitHub Pages, Vercel |
+| Đăng nhập | **Cloudflare Access** (mã OTP gửi email) | Miễn phí, không phải tự viết đăng nhập | — |
+| Đọc tiếng Việt (TTS) | **Web Speech API** có sẵn của trình duyệt | Miễn phí, không cần máy chủ | Azure / Google / FPT.AI TTS tạo MP3 (giai đoạn 2) |
+| Ngôn ngữ code | **Python 3.12** cho pipeline, **JS thuần** cho web | Thư viện tin tức Python mạnh; JS thuần không cần build | — |
+
+**Nguyên tắc thiết kế quan trọng:**
+1. **Lớp AI tách riêng, đổi được** (`claude_cli` ↔ `anthropic_api`), để khi hạn mức Pro không đủ thì chuyển sang API mà không sửa phần khác.
+2. **Web không phụ thuộc pipeline lúc chạy**: web chỉ đọc file JSON đã tạo sẵn. Pipeline lỗi thì web vẫn hiện tin cũ.
+3. **Mọi cấu hình nằm trong file** (`config/`), không viết cứng trong code: thêm/bớt nguồn tin không cần sửa code.
+4. **Chỉ lưu tóm tắt + link gốc**, không lưu/đăng lại toàn văn.
+
+---
+
+## 3. Kiến trúc tổng thể
+
+```
+┌─────────────────────────── GitHub (repo riêng tư) ───────────────────────────┐
+│                                                                              │
+│  GitHub Actions — chạy theo lịch (mặc định mỗi 2 giờ)                        │
+│                                                                              │
+│   ① Đọc RSS các nguồn (config/sources.yaml)                                  │
+│   ② Chuẩn hoá + loại tin trùng (so với data/seen.json)                       │
+│   ③ Lấy đoạn nội dung chính (khi được phép)                                  │
+│   ④ Claude: lọc & chấm điểm quan trọng  ──┐                                  │
+│   ⑤ Claude: dịch + tóm tắt tiếng Việt    ├── claude -p (gói Pro, qua token)  │
+│   ⑥ Claude: viết bản tin sáng/tối        ──┘                                 │
+│   ⑦ Ghi data/*.json → commit lại vào repo (lưu trạng thái)                   │
+│   ⑧ Build thư mục web/ + data → deploy lên Cloudflare Pages                  │
+│                                                                              │
+└──────────────────────────────────────┬───────────────────────────────────────┘
+                                       ▼
+┌────────────────────────── Cloudflare ────────────────────────────────────────┐
+│  Cloudflare Access (đăng nhập bằng email + mã OTP)                           │
+│        ▼                                                                     │
+│  Cloudflare Pages — web tĩnh PWA: tin theo chủ đề, bản tin, nút 🔊 nghe      │
+└──────────────────────────────────────┬───────────────────────────────────────┘
+                                       ▼
+                    📱 Điện thoại / 💻 Máy tính của bạn
+              (đọc tin + nghe bằng giọng tiếng Việt của trình duyệt)
+```
+
+**Máy tính cá nhân không tham gia vận hành.** Chỉ dùng để phát triển code.
+
+---
+
+## 4. Cấu trúc thư mục
+
+```
+tin moi/
+├── CLAUDE.md                     # Hướng dẫn ngắn cho Claude ở các phiên sau
+├── README.md                     # Hướng dẫn cài đặt & chạy (viết khi code)
+├── docs/
+│   └── PHUONG-AN.md              # ← tài liệu này
+├── config/
+│   ├── sources.yaml              # Danh sách nguồn tin
+│   └── settings.yaml             # Cấu hình: tần suất, số tin tối đa, provider AI, model...
+├── pipeline/                     # Code Python
+│   ├── main.py                   # Điểm chạy chính: chạy lần lượt các bước
+│   ├── fetch.py                  # ① Đọc RSS
+│   ├── normalize.py              # ② Chuẩn hoá, tạo id, loại trùng
+│   ├── extract.py                # ③ Lấy nội dung chính (trafilatura)
+│   ├── rank.py                   # ④ Lọc & chấm điểm
+│   ├── summarize.py              # ⑤ Dịch + tóm tắt
+│   ├── digest.py                 # ⑥ Bản tin tổng hợp
+│   ├── build.py                  # ⑧ Ghi JSON cho web, dọn dữ liệu cũ
+│   ├── ai/
+│   │   ├── base.py               # Giao diện chung: complete_json(prompt, schema)
+│   │   ├── claude_cli.py         # Gọi `claude -p` (gói Pro)
+│   │   └── anthropic_api.py      # Gọi Anthropic API (khi chuyển sang API)
+│   └── prompts/
+│       ├── rank.md
+│       ├── summarize.md
+│       └── digest.md
+├── data/                         # Dữ liệu (được Actions commit lại)
+│   ├── seen.json                 # id các tin đã xử lý (chống trùng)
+│   ├── articles/2026-12-07.json  # Tin đã dịch theo ngày
+│   ├── digests/2026-12-07-sang.json
+│   └── latest.json               # Tin mới nhất cho trang chủ (web đọc file này)
+├── web/                          # Web tĩnh PWA
+│   ├── index.html
+│   ├── app.js
+│   ├── tts.js                    # Đọc tiếng Việt (Web Speech API)
+│   ├── style.css
+│   ├── sw.js                     # Service worker: cache, xem offline
+│   ├── manifest.webmanifest
+│   └── icons/
+├── .github/workflows/
+│   └── update.yml                # Lịch chạy pipeline + deploy
+├── requirements.txt
+└── tests/
+```
+
+---
+
+## 5. Luồng xử lý chi tiết (pipeline)
+
+Mỗi lần chạy (`python -m pipeline.main`):
+
+| Bước | Việc làm | Công cụ | Ghi chú |
+|---|---|---|---|
+| ① Fetch | Đọc RSS từng nguồn, lấy tin trong ~24h | `feedparser`, `httpx` | Timeout 15s/nguồn; một nguồn lỗi **không làm dừng** cả pipeline |
+| ② Normalize | Chuẩn hoá URL (bỏ `utm_*`), tạo `id = sha1(url)`; bỏ tin đã có trong `seen.json`; gộp tin trùng tiêu đề gần giống | `rapidfuzz` | Ngưỡng giống nhau ~90% |
+| ③ Extract | Lấy 1–3 đoạn nội dung chính để AI tóm tắt tốt hơn | `trafilatura` | Chỉ với nguồn không paywall; tôn trọng `robots.txt`; nếu lỗi thì dùng mô tả trong RSS |
+| ④ Rank | Gửi danh sách tiêu đề + mô tả (gộp 40–60 tin/lần) cho Claude chấm điểm 1–10 và phân chủ đề | Claude | Chỉ giữ tin điểm ≥ ngưỡng, tối đa N tin/lần chạy (mặc định 25) — **tiết kiệm hạn mức** |
+| ⑤ Summarize | Gộp 10–20 tin/lần, Claude trả JSON: tiêu đề VI, tóm tắt VI, chủ đề, từ khoá, điểm | Claude | Ép định dạng JSON; kiểm tra JSON hợp lệ, lỗi thì thử lại 1 lần |
+| ⑥ Digest | Lần chạy ~6h và ~18h (giờ VN): viết bản tin tổng hợp 8–12 tin quan trọng nhất, văn phong để **đọc thành tiếng** | Claude | Lưu `data/digests/` |
+| ⑦ Save | Ghi `articles/<ngày>.json`, cập nhật `latest.json`, `seen.json`; dọn tin > 30 ngày khỏi `latest` | Python | Actions commit lại repo |
+| ⑧ Deploy | Copy `web/` + `data/` ra thư mục build, deploy lên Cloudflare Pages | `wrangler` | |
+
+**Chủ đề chuẩn** (cố định để giao diện lọc được): `thoi-su`, `the-gioi`, `kinh-te`, `tai-chinh`, `cong-nghe`, `khoa-hoc`, `suc-khoe`, `the-thao`, `giai-tri`, `khac`.
+
+**Múi giờ:** mọi thời gian lưu dạng ISO 8601 UTC; giao diện hiển thị giờ Việt Nam (UTC+7). Lưu ý cron của GitHub Actions dùng **UTC**.
+
+---
+
+## 6. Nguồn tin
+
+Cấu hình trong `config/sources.yaml`. Mẫu:
+
+```yaml
+- id: bbc-world
+  name: BBC News
+  country: GB
+  lang: en
+  type: rss
+  url: "<URL RSS — kiểm tra khi triển khai>"
+  categories: [the-gioi]
+  fulltext: true        # cho phép lấy nội dung chính
+  weight: 1.0           # độ ưu tiên khi chấm điểm
+  enabled: true
+```
+
+**Danh sách đề xuất ban đầu** (URL RSS cụ thể phải kiểm tra lại khi triển khai vì các báo hay đổi):
+
+| Khu vực | Nguồn | Ngôn ngữ | Ghi chú |
+|---|---|---|---|
+| Việt Nam | VnExpress, Tuổi Trẻ, Thanh Niên, VietnamPlus (TTXVN), VTV, Dân Trí | vi | Không cần dịch, chỉ tóm tắt |
+| Quốc tế (Anh/Mỹ) | Reuters, AP, BBC, The Guardian, CNN | en | Reuters không còn RSS công khai → dùng Google News RSS `site:reuters.com` |
+| Trung Đông | Al Jazeera | en | |
+| Nhật | NHK, Nikkei Asia | ja / en | Nikkei có paywall → chỉ dùng tiêu đề + mô tả |
+| Hàn | Yonhap | ko / en | |
+| Trung Quốc | SCMP, Tân Hoa Xã (Xinhua) | en / zh | Gắn nhãn truyền thông nhà nước cho Xinhua |
+| Đức | DW | de / en | |
+| Pháp | Le Monde, France24 | fr / en | |
+| Tây Ban Nha | El País | es | |
+| Tài chính | Bloomberg, FT, WSJ | en | **Paywall** → chỉ tiêu đề + mô tả RSS, không vượt paywall |
+
+Thêm nguồn = thêm một khối trong `sources.yaml`, không sửa code.
+
+---
+
+## 7. Lớp AI: gọi Claude
+
+### 7.1 Giao diện chung
+
+```python
+# pipeline/ai/base.py
+class AIProvider:
+    def complete_json(self, prompt: str, schema: dict, model: str) -> dict: ...
+```
+
+Chọn provider trong `config/settings.yaml`:
+
+```yaml
+ai:
+  provider: claude_cli        # claude_cli (gói Pro) | anthropic_api
+  model_bulk: haiku           # dùng cho rank + summarize (nhiều, cần rẻ)
+  model_digest: sonnet        # dùng cho bản tin tổng hợp (cần viết hay)
+  max_items_per_run: 25
+  batch_size: 15
+```
+
+### 7.2 Gọi qua gói Pro (`claude_cli`)
+
+- Trên GitHub Actions: cài Claude Code (`npm install -g @anthropic-ai/claude-code`).
+- Xác thực: chạy **một lần** trên máy cá nhân lệnh `claude setup-token` → được token dài hạn gắn với gói Pro → lưu vào **GitHub Secrets** tên `CLAUDE_CODE_OAUTH_TOKEN`.
+- Gọi: `claude -p "<prompt>" --output-format json --model <model>`; prompt đưa qua stdin nếu dài.
+- Token có thời hạn → khi hết hạn chạy lại `claude setup-token` và cập nhật secret.
+- *(Kiểm tra lại cú pháp lệnh/tham số theo phiên bản Claude Code tại thời điểm triển khai.)*
+
+### 7.3 Gọi qua API (`anthropic_api`) — dùng khi cần
+
+- Dùng thư viện chính thức `anthropic` (Python), API key lưu trong secret `ANTHROPIC_API_KEY`.
+- Model gợi ý: `claude-haiku-5-5` cho hàng loạt, `claude-opus-5-5` cho bản tin.
+- Có thể dùng Batch API (giảm 50%) vì không cần kết quả tức thì.
+
+### 7.4 Nguyên tắc viết prompt
+
+- Prompt nằm trong `pipeline/prompts/*.md`, **không viết cứng trong code**.
+- Yêu cầu: dịch **trung thực**, không thêm ý; giữ nguyên tên riêng (kèm phiên âm/nghĩa nếu cần); số liệu, ngày tháng chính xác; văn phong báo chí tiếng Việt tự nhiên.
+- Bản tin (`digest.md`): viết để **đọc thành tiếng**: câu ngắn, không ký hiệu lạ, đọc số theo kiểu tiếng Việt.
+- Luôn trả JSON theo schema, kiểm tra hợp lệ trước khi lưu.
+
+---
+
+## 8. Dữ liệu (data model)
+
+### 8.1 Một tin (`articles/<ngày>.json` là mảng các object này)
+
+```json
+{
+  "id": "a1b2c3...",                 
+  "url": "https://...",
+  "source_id": "bbc-world",
+  "source_name": "BBC News",
+  "lang": "en",
+  "published_at": "2026-12-07T03:15:00Z",
+  "fetched_at": "2026-12-07T04:00:12Z",
+  "title_orig": "Original title",
+  "title_vi": "Tiêu đề tiếng Việt",
+  "summary_vi": "Tóm tắt 3–5 câu...",
+  "category": "the-gioi",
+  "keywords": ["...", "..."],
+  "importance": 8,
+  "cluster_id": null
+}
+```
+
+### 8.2 Bản tin (`digests/<ngày>-<sang|toi>.json`)
+
+```json
+{
+  "id": "2026-12-07-sang",
+  "created_at": "2026-12-06T23:05:00Z",
+  "title": "Bản tin sáng 07/12/2026",
+  "intro": "Câu mở đầu...",
+  "items": [
+    { "article_id": "a1b2c3...", "headline": "...", "text": "Đoạn đọc 2–4 câu..." }
+  ],
+  "outro": "Câu kết..."
+}
+```
+
+### 8.3 `latest.json`
+
+Gộp tin 3 ngày gần nhất + danh sách bản tin gần nhất, để trang chủ chỉ cần tải **một file**.
+
+---
+
+## 9. Giao diện web (PWA)
+
+### Màn hình
+
+| Màn hình | Nội dung |
+|---|---|
+| **Trang chủ** | Bản tin mới nhất (nút ▶ nghe cả bản tin) + tin nổi bật xếp theo điểm quan trọng |
+| **Theo chủ đề** | Thanh tab chủ đề; danh sách thẻ tin |
+| **Thẻ tin** | Tiêu đề VI, nguồn + cờ quốc gia, thời gian ("2 giờ trước"), tóm tắt, nút 🔊, nút "Đọc bài gốc ↗" |
+| **Lưu trữ** | Chọn ngày xem lại tin cũ |
+| **Cài đặt** | Giọng đọc, tốc độ đọc, cỡ chữ, chế độ tối, chủ đề quan tâm |
+
+### Đọc tiếng Việt (`tts.js`)
+
+- Dùng `speechSynthesis` với giọng `vi-VN`. Android có giọng Google tiếng Việt, iPhone có giọng "Linh".
+- Tính năng: đọc 1 tin, **đọc liên tục danh sách** (hàng đợi), tạm dừng/tiếp tục, bỏ qua tin, chỉnh tốc độ 0.75×–2×.
+- Chia văn bản dài thành từng câu để tránh lỗi bị cắt giữa chừng trên một số trình duyệt.
+- Nếu máy không có giọng `vi-VN` → hiện hướng dẫn cài giọng.
+
+### PWA
+
+- `manifest.webmanifest` + icon → "Thêm vào màn hình chính".
+- `sw.js` cache giao diện + `latest.json` gần nhất → **mở được khi mất mạng**.
+- Giao diện ưu tiên điện thoại (mobile-first), chữ to dễ đọc, có chế độ tối.
+
+---
+
+## 10. Triển khai: GitHub Actions + Cloudflare
+
+### 10.1 Việc người dùng tự làm (một lần)
+
+1. Tạo tài khoản **GitHub** → tạo repo **riêng tư** (private).
+2. Tạo tài khoản **Cloudflare** → tạo dự án **Pages**; lấy `CLOUDFLARE_API_TOKEN` và `CLOUDFLARE_ACCOUNT_ID`.
+3. Bật **Cloudflare Access** cho trang, chỉ cho phép email của mình (đăng nhập bằng mã OTP).
+4. Trên máy cá nhân: chạy `claude setup-token`, lấy token.
+5. Vào repo GitHub → Settings → Secrets → thêm: `CLAUDE_CODE_OAUTH_TOKEN`, `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
+
+> Không dán token/mật khẩu vào chat hay vào code. Chỉ lưu trong GitHub Secrets.
+
+### 10.2 Workflow `update.yml` (phác thảo)
+
+```yaml
+on:
+  schedule:
+    - cron: "5 */2 * * *"      # mỗi 2 giờ (giờ UTC)
+  workflow_dispatch: {}        # cho phép bấm chạy tay
+concurrency: update            # không cho 2 lần chạy chồng nhau
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - checkout
+      - cài Python + requirements, cài Claude Code
+      - python -m pipeline.main         # env: CLAUDE_CODE_OAUTH_TOKEN
+      - commit data/ lại repo (nếu có thay đổi)
+      - wrangler pages deploy           # env: CLOUDFLARE_*
+```
+
+### 10.3 Lưu ý giới hạn miễn phí
+
+- GitHub Actions với repo riêng tư có **giới hạn phút chạy miễn phí mỗi tháng**. Mỗi lần chạy cần giữ ngắn (mục tiêu < 3–4 phút). Chạy 2 giờ/lần là mức an toàn; muốn dày hơn phải tính lại hoặc chuyển repo công khai (không khuyến khích vì lộ dữ liệu).
+- Cron của GitHub có thể **trễ vài phút đến vài chục phút** lúc cao điểm. Chấp nhận được với tin tức tổng hợp.
+
+---
+
+## 11. Quản lý hạn mức & chi phí
+
+| Khoản | Chi phí |
+|---|---|
+| Claude (gói Pro đang có) | 0đ thêm, nhưng **dùng chung hạn mức** với việc chat |
+| GitHub, Cloudflare Pages, Cloudflare Access | 0đ (gói miễn phí) |
+| TTS trình duyệt | 0đ |
+| **Tổng giai đoạn 1** | **0đ** |
+
+**Cách tiết kiệm hạn mức Pro:**
+- Lọc trước bằng bước ④ (chỉ gửi tiêu đề, rất ít token), chỉ tóm tắt tin quan trọng.
+- Gộp nhiều tin trong một lần gọi.
+- Dùng model nhẹ cho việc hàng loạt.
+- Giới hạn `max_items_per_run`.
+- Ghi log số tin xử lý mỗi lần để theo dõi.
+
+**Khi nào chuyển sang API:** khi thấy hay bị chạm hạn mức (chat bị giới hạn sớm), muốn cập nhật dày hơn, hoặc cần tính năng AI trả lời trực tiếp trên web (xem mục 15). Ước tính với Haiku 5.5: ~500 tin/ngày ≈ **5 USD/tháng**.
+
+---
+
+## 12. Bảo mật & pháp lý
+
+- Repo **riêng tư**; mọi khoá/token chỉ để trong GitHub Secrets.
+- Trang web khoá bằng Cloudflare Access, chỉ email chủ sở hữu.
+- **Bản quyền:** chỉ lưu tóm tắt do AI viết + link gốc; không lưu/đăng toàn văn; không vượt paywall; tôn trọng `robots.txt`; tần suất truy cập mỗi nguồn thấp.
+- Gói Claude Pro dùng cho **cá nhân**, không chia sẻ trang cho người khác như một dịch vụ.
+
+---
+
+## 13. Vận hành & xử lý sự cố
+
+| Sự cố | Dấu hiệu | Cách xử lý |
+|---|---|---|
+| Token Claude hết hạn | Actions báo lỗi xác thực, web không có tin mới | Chạy lại `claude setup-token`, cập nhật secret |
+| Chạm hạn mức Pro | Lỗi giới hạn khi gọi Claude | Pipeline bỏ qua lần chạy, lần sau làm tiếp; giảm `max_items_per_run` |
+| Một nguồn đổi RSS | Nguồn đó không có tin mới | Log cảnh báo; sửa URL trong `sources.yaml` |
+| JSON từ AI lỗi | Lỗi parse | Thử lại 1 lần; vẫn lỗi thì bỏ lô đó, ghi log |
+| Repo phình to | Dung lượng `data/` tăng | Gộp/nén dữ liệu cũ theo tháng; giữ 90 ngày gần nhất |
+
+- GitHub tự gửi email khi workflow thất bại.
+- Trên web hiển thị "Cập nhật lần cuối: …" để biết ngay khi pipeline ngừng chạy.
+
+---
+
+## 14. Lộ trình phát triển (roadmap)
+
+### Giai đoạn 1 — MVP (mục tiêu 1–2 tuần)
+- [x] Khung dự án, `sources.yaml` với 26 nguồn
+- [x] Pipeline ①→⑦: lấy tin, loại trùng, chấm điểm, dịch + tóm tắt (chạy thật OK: lượt đầu ~4 phút, lượt cập nhật ~1 phút)
+- [x] Lớp AI `claude_cli` (+ `anthropic_api`, `mock`)
+- [x] Web tĩnh: trang chủ, lọc chủ đề, tìm kiếm, xem theo ngày, thẻ tin, nút 🔊 từng tin, nghe liên tục
+- [x] PWA cơ bản (cài lên màn hình chính, chế độ tối, xem offline)
+- [ ] GitHub Actions chạy 2 giờ/lần + deploy Cloudflare Pages + Access (đã viết workflow, chưa tạo tài khoản/đưa lên)
+- [x] Chạy thật trên máy với Claude (gói Pro)
+
+### Giai đoạn 2 — Tổng hợp thông minh & nghe tốt hơn (2–3 tuần)
+- [ ] Bản tin sáng/tối (digest)
+- [x] Gom sự kiện cơ bản: Claude đánh dấu tin trùng khi chấm điểm → một thẻ + dòng "Cùng đưa tin"; tin mới trùng bài đã đăng được gắn vào bài cũ
+- [ ] Gom sự kiện nâng cao: trang sự kiện, cập nhật tóm tắt khi có thêm nguồn
+- [ ] Tìm kiếm trong web tĩnh (Pagefind)
+- [ ] Xem lại theo ngày (lưu trữ)
+- [ ] Danh sách theo dõi từ khoá (đánh dấu nổi bật trên web)
+- [ ] Tuỳ chọn: MP3 bản tin giọng đọc chất lượng cao (Azure / Google / FPT.AI)
+
+### Giai đoạn 3 — Thông báo & đa góc nhìn
+- [ ] Bot Telegram: gửi bản tin + tin nóng theo từ khoá (cách đơn giản nhất để có thông báo trên điện thoại)
+- [ ] So sánh đa góc nhìn cho sự kiện lớn
+- [ ] Nhãn nguồn (nhà nước/tư nhân, quốc gia)
+- [ ] Dòng thời gian sự kiện kéo dài
+
+### Giai đoạn 4 — Cần API hoặc máy chủ (tuỳ nhu cầu)
+- [ ] Hỏi đáp với AI về tin tức ngay trên web
+- [ ] Cá nhân hoá theo thói quen đọc
+- [ ] Web Push notification
+- [ ] Cập nhật dày (15–30 phút/lần)
+
+---
+
+## 15. Các hướng nâng cấp chi tiết
+
+### 15.1 Gom sự kiện & đa góc nhìn ⭐ (giá trị cao nhất)
+- **Cách làm:** ở bước ⑤ yêu cầu Claude gán `cluster_id` bằng cách so với danh sách sự kiện đang mở trong 48h (gửi kèm tiêu đề các sự kiện), hoặc dùng độ giống tiêu đề/từ khoá.
+- **Hiển thị:** một thẻ sự kiện → "5 nguồn đưa tin" → mở ra xem từng nguồn.
+- **Đa góc nhìn:** với sự kiện ≥ 3 nguồn từ các khu vực khác nhau, Claude viết đoạn "Các bên đưa tin khác nhau thế nào": báo Việt Nam / phương Tây / Trung Quốc / Nga…
+- **Cần:** chỉ gói Pro, làm được trên kiến trúc hiện tại.
+
+### 15.2 Bản tin podcast MP3
+- **Cách làm:** sau bước ⑥, gửi văn bản bản tin cho dịch vụ TTS → lưu MP3 lên **Cloudflare R2** (lưu trữ file, có gói miễn phí) → web có trình phát audio (tua, tăng tốc, nghe khi khoá màn hình).
+- **Lựa chọn TTS:** Azure (giọng HoaiMy/NamMinh), Google Cloud TTS, FPT.AI, Viettel AI, Zalo AI. Đa số có gói miễn phí hằng tháng, đủ cho 2 bản tin/ngày.
+- **Lợi ích:** giọng tự nhiên hơn hẳn giọng trình duyệt; nghe được như podcast.
+
+### 15.3 Thông báo tin nóng
+- **Dễ nhất:** bot **Telegram**: pipeline gửi tin nhắn khi có tin điểm ≥ 9 hoặc khớp từ khoá theo dõi. Miễn phí, không cần máy chủ.
+- **Khó hơn:** Web Push của PWA, cần lưu đăng ký push và gửi từ Cloudflare Workers.
+- Có thể thêm: gửi bản tin qua email mỗi sáng.
+
+### 15.4 Theo dõi từ khoá / chủ đề cá nhân
+- File `config/watchlist.yaml`: ví dụ "giá vàng", "lãi suất Fed", "bất động sản", "AI", "Biển Đông".
+- Tin khớp → đánh dấu ⭐, đưa lên đầu, gửi Telegram.
+- Nâng cao: Claude hiểu ngữ nghĩa (tin về "SBV hạ lãi suất" khớp "lãi suất" dù khác chữ).
+
+### 15.5 Tìm kiếm & lưu trữ
+- **Pagefind:** tạo chỉ mục tìm kiếm ngay lúc build, chạy hoàn toàn trên web tĩnh, không cần máy chủ.
+- Lưu trữ theo tháng; tin cũ hơn 90 ngày nén lại.
+- Đánh dấu "lưu đọc sau" (lưu trong trình duyệt bằng localStorage).
+
+### 15.6 Dòng thời gian & báo cáo tuần
+- Sự kiện kéo dài (chiến sự, bầu cử, đàm phán thương mại) → trang dòng thời gian tự cập nhật.
+- **Báo cáo tuần** mỗi Chủ nhật: Claude tổng kết 10 sự kiện lớn nhất tuần, xu hướng, điều cần theo dõi tuần tới.
+
+### 15.7 Mở rộng nguồn
+- Thêm nguồn chuyên ngành: tài chính (CafeF, Vietstock), công nghệ (The Verge, TechCrunch), khoa học (Nature News).
+- Nguồn video: YouTube kênh tin tức (qua RSS kênh) → tóm tắt từ phụ đề.
+- Dữ liệu thị trường: giá vàng, tỷ giá, VN-Index hiển thị góc trang.
+
+### 15.8 Hỏi đáp với AI về tin tức (cần API)
+- Ví dụ: "Tin này ảnh hưởng gì đến chứng khoán Việt Nam?", "Tóm tắt căng thẳng Trung Đông tuần này".
+- **Vì sao cần API:** câu hỏi đến bất cứ lúc nào từ web, cần trả lời ngay. Gói Pro chỉ chạy được trong pipeline theo lịch, không phục vụ web trực tiếp được.
+- **Cách làm:** Cloudflare Worker nhận câu hỏi → tìm tin liên quan trong dữ liệu → gọi Anthropic API → trả lời kèm trích dẫn nguồn.
+
+### 15.9 Cá nhân hoá
+- Ghi nhận tin bạn mở/nghe/lưu → điều chỉnh trọng số chủ đề và nguồn.
+- Giai đoạn đầu lưu trong trình duyệt; về sau đồng bộ qua Cloudflare KV/D1.
+
+### 15.10 Chuyển hạ tầng khi lớn lên
+| Khi nào | Chuyển sang |
+|---|---|
+| Hạn mức Pro không đủ / cần cập nhật dày | Anthropic API (đổi `provider` trong settings) |
+| Hết phút GitHub Actions miễn phí | VPS ~5 USD/tháng chạy cron, hoặc Cloudflare Workers Cron |
+| Dữ liệu lớn, cần truy vấn | Cloudflare D1 (SQLite) hoặc Supabase (PostgreSQL) |
+| Giao diện phức tạp | Next.js / SvelteKit |
+
+---
+
+## 16. Câu hỏi còn mở
+
+- [ ] Chủ đề ưu tiên nhất? (ảnh hưởng nguồn tin và cách chấm điểm)
+- [ ] Tần suất cập nhật mong muốn: 2 giờ/lần có đủ không?
+- [ ] Giờ nhận bản tin sáng/tối cụ thể?
+- [ ] Có muốn thêm/bớt nguồn nào trong danh sách mục 6?
+- [ ] Có cần bot Telegram sớm (giai đoạn 1) không?
+
+---
+
+## 17. Nhật ký quyết định
+
+| Ngày | Quyết định | Ghi chú |
+|---|---|---|
+| 2026-12-07 | Làm dạng **web PWA tĩnh** | Thay vì app native |
+| 2026-12-07 | Dùng **gói Claude Pro** qua `claude -p`, không mua API giai đoạn đầu | Lớp AI tách riêng để chuyển sang API khi cần |
+| 2026-12-07 | Pipeline chạy trên **GitHub Actions** (phương án B), không cần bật máy tính | Phương án A (máy nhà) và C (API trên cloud) là dự phòng |
+| 2026-12-07 | Host **Cloudflare Pages** + đăng nhập **Cloudflare Access** | |
+| 2026-12-07 | TTS giai đoạn 1 bằng **giọng trình duyệt** | MP3 chất lượng cao ở giai đoạn 2 |
+| 2026-12-07 | Chốt 26 nguồn đã kiểm tra hoạt động (xem `config/sources.yaml`) | Loại: Guardian (403), CNN/NHK RSS gốc (ngừng cập nhật), Xinhua, CafeF. Reuters/AP/CNN/Kyodo dùng Google News RSS. Al Jazeera không lấy nội dung bài (robots.txt) |
+| 2026-12-07 | Model gói Pro: `haiku` chấm điểm, `sonnet` dịch/tóm tắt | Đổi trong `config/settings.yaml` |
+| 2026-12-07 | Thứ tự pipeline thực tế: chấm điểm (④) **trước** lấy nội dung (③) | Chỉ tải bài được chọn → nhanh hơn, ít truy cập báo hơn |
+| 2026-12-07 | Có provider `mock` để chạy thử không tốn hạn mức | `python -m pipeline.main --provider mock` |
+| 2026-12-07 | Chấm điểm dùng `sonnet` + `--effort low`, trả lời dạng dòng `số\|điểm\|chủ_đề\|trùng` thay vì JSON | Bí danh `haiku` của CLI là Haiku 4.5: bỏ qua effort, ~100s & 9k token/120 tin. Sonnet low: ~20s & 1–2k token |
+| 2026-12-07 | Chấm điểm tất cả tin mới trong **một lô** (tối đa 400) + gửi kèm ~80 bài đã đăng 36h gần nhất | Để Claude phát hiện trùng sự kiện trong lô và với bài cũ (mã `D…`) |
+| 2026-12-07 | Mỗi sự kiện chỉ tóm tắt 1 bài đại diện (ưu tiên nguồn lấy được nội dung), các báo khác vào `related` | Hiện "Cùng đưa tin: …" trên thẻ và khi đọc |
+| 2026-12-07 | Font tiêu đề bỏ Georgia (thiếu chữ Việt có dấu kép) → Noto Serif / Cambria / Times New Roman | Văn bản lưu dạng Unicode NFC |
+| 2026-12-07 | Google News RSS có thể trả 429 nếu gọi dồn dập | Nguồn lỗi bị bỏ qua, lần chạy sau thử lại |
+
+> Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

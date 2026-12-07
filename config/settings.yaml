@@ -1,0 +1,56 @@
+# Cấu hình chung của pipeline. Sửa ở đây, không cần sửa code.
+
+timezone: Asia/Ho_Chi_Minh
+
+fetch:
+  max_age_hours: 24          # chỉ lấy tin đăng trong vòng N giờ
+  max_per_source: 15         # mỗi lần chạy lấy tối đa N tin mới nhất mỗi nguồn
+  timeout_seconds: 20
+  user_agent: "TinMoiReader/0.1 (personal news reader)"
+
+select:
+  rank_batch_size: 400       # số tiêu đề gửi Claude chấm điểm trong 1 lần gọi (lô lớn → phát hiện trùng sự kiện tốt hơn)
+  min_importance: 5          # chỉ tóm tắt tin có điểm >= ngưỡng (1–10)
+  max_items_per_run: 25      # tối đa số tin dịch/tóm tắt mỗi lần chạy (tiết kiệm hạn mức)
+  max_per_source: 4          # mỗi nguồn tối đa N tin được chọn mỗi lần chạy (đa dạng nguồn)
+  title_similarity: 90       # % giống nhau của tiêu đề để coi là trùng
+
+extract:
+  enabled: true              # lấy đoạn nội dung chính của bài (chỉ nguồn có fulltext: true)
+  max_chars: 2500
+  timeout_seconds: 10
+  respect_robots_txt: true
+
+ai:
+  provider: claude_cli       # claude_cli (gói Pro) | anthropic_api (API key) | mock (chạy thử)
+  summarize_batch_size: 10   # số tin trong 1 lần gọi dịch/tóm tắt
+  timeout_seconds: 420
+  # Dùng cho claude_cli: tên viết tắt model của Claude Code
+  # Lưu ý: bí danh "haiku" của CLI hiện là Haiku 4.5, bỏ qua effort và suy nghĩ rất lâu
+  # (đo 2026-12-07: 120 tin mất ~100s, 9k token). "sonnet" + effort low: ~21s, 1,2k token.
+  cli_model_rank: sonnet
+  cli_model_summarize: sonnet
+  cli_effort_rank: low       # mức suy nghĩ: low | medium | high (thấp = nhanh, ít tốn hạn mức)
+  cli_effort_summarize: medium
+  cli_model_digest: sonnet
+  cli_effort_digest: medium
+  cli_extra_args: ["--no-session-persistence"]
+  # Dùng cho anthropic_api: model ID đầy đủ
+  api_model_rank: claude-haiku-5-5
+  api_model_summarize: claude-haiku-5-5
+  api_model_digest: claude-opus-5-5
+
+digest:                      # bản tin tổng hợp để nghe (sáng/tối, giờ Việt Nam)
+  enabled: true
+  lookback_hours: 14         # lấy tin trong N giờ gần nhất
+  candidates: 30             # số tin ứng viên gửi cho Claude chọn
+  min_items: 6
+  max_items: 10
+  slots:
+    - {id: sang, label: "Bản tin sáng", hour_from: 5, hour_to: 11}
+    - {id: toi, label: "Bản tin tối", hour_from: 17, hour_to: 23}
+
+retention:
+  latest_days: 3             # trang chủ hiển thị tin của N ngày gần nhất
+  seen_days: 7               # nhớ id tin đã xử lý trong N ngày (chống trùng)
+  archive_days: 90           # giữ file lưu trữ theo ngày trong N ngày

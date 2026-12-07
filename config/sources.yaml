@@ -1,0 +1,256 @@
+# Danh sách nguồn tin. Thêm/bớt nguồn = sửa file này.
+#
+# Các trường:
+#   id          mã duy nhất (chữ thường, gạch ngang)
+#   name        tên hiển thị
+#   country     mã quốc gia 2 chữ (hiển thị cờ)
+#   lang        ngôn ngữ gốc (vi, en, fr, de, es, zh, ja, ...)
+#   type        rss | google_news (RSS tìm kiếm của Google News, dùng cho báo không có RSS)
+#   url         địa chỉ RSS
+#   fulltext    true = được phép lấy đoạn nội dung chính của bài (không dùng với báo có paywall)
+#   weight      độ ưu tiên khi chọn tin (1.0 = bình thường)
+#   label       nhãn tuỳ chọn, ví dụ "truyền thông nhà nước"
+#   enabled     false = tạm tắt
+#
+# Đã kiểm tra hoạt động ngày 2026-12-07. Nguồn bị loại: The Guardian (chặn 403),
+# CNN RSS gốc (ngừng cập nhật), NHK RSS (ngừng cập nhật), Xinhua qua Google News (dữ liệu cũ), CafeF (404).
+
+# ───────────── Việt Nam ─────────────
+- id: vnexpress
+  name: VnExpress
+  country: VN
+  lang: vi
+  type: rss
+  url: https://vnexpress.net/rss/tin-moi-nhat.rss
+  fulltext: true
+  weight: 1.0
+
+- id: tuoitre
+  name: Tuổi Trẻ
+  country: VN
+  lang: vi
+  type: rss
+  url: https://tuoitre.vn/rss/tin-moi-nhat.rss
+  fulltext: true
+  weight: 1.0
+
+- id: thanhnien
+  name: Thanh Niên
+  country: VN
+  lang: vi
+  type: rss
+  url: https://thanhnien.vn/rss/home.rss
+  fulltext: true
+  weight: 1.0
+
+- id: vietnamplus
+  name: VietnamPlus (TTXVN)
+  country: VN
+  lang: vi
+  type: rss
+  url: https://www.vietnamplus.vn/rss/home.rss
+  fulltext: true
+  weight: 1.0
+  label: truyền thông nhà nước
+
+- id: dantri
+  name: Dân Trí
+  country: VN
+  lang: vi
+  type: rss
+  url: https://dantri.com.vn/rss/home.rss
+  fulltext: true
+  weight: 0.9
+
+- id: vtv
+  name: VTV
+  country: VN
+  lang: vi
+  type: rss
+  url: https://vtv.vn/rss/home.rss
+  fulltext: true
+  weight: 0.9
+  label: truyền thông nhà nước
+
+# ───────────── Quốc tế: tiếng Anh ─────────────
+- id: reuters
+  name: Reuters
+  country: GB
+  lang: en
+  type: google_news
+  url: https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en
+  fulltext: false
+  weight: 0.9   # chỉ có tiêu đề (Google News) → tóm tắt ngắn
+
+- id: ap
+  name: AP News
+  country: US
+  lang: en
+  type: google_news
+  url: https://news.google.com/rss/search?q=site:apnews.com+when:1d&hl=en-US&gl=US&ceid=US:en
+  fulltext: false
+  weight: 0.9   # chỉ có tiêu đề (Google News) → tóm tắt ngắn
+
+- id: bbc
+  name: BBC News
+  country: GB
+  lang: en
+  type: rss
+  url: https://feeds.bbci.co.uk/news/world/rss.xml
+  fulltext: true
+  weight: 1.2
+
+- id: cnn
+  name: CNN
+  country: US
+  lang: en
+  type: google_news
+  url: https://news.google.com/rss/search?q=site:cnn.com+when:1d&hl=en-US&gl=US&ceid=US:en
+  fulltext: false
+  weight: 0.9   # chỉ có tiêu đề (Google News) → tóm tắt ngắn
+
+- id: npr
+  name: NPR
+  country: US
+  lang: en
+  type: rss
+  url: https://feeds.npr.org/1004/rss.xml
+  fulltext: true
+  weight: 1.0
+
+- id: aljazeera
+  name: Al Jazeera
+  country: QA
+  lang: en
+  type: rss
+  url: https://www.aljazeera.com/xml/rss/all.xml
+  fulltext: false   # robots.txt không cho phép lấy bài
+  weight: 1.1
+
+- id: france24
+  name: France 24
+  country: FR
+  lang: en
+  type: rss
+  url: https://www.france24.com/en/rss
+  fulltext: true
+  weight: 1.0
+
+- id: dw
+  name: DW
+  country: DE
+  lang: en
+  type: rss
+  url: https://rss.dw.com/rdf/rss-en-all
+  fulltext: true
+  weight: 1.0
+
+- id: yonhap
+  name: Yonhap
+  country: KR
+  lang: en
+  type: rss
+  url: https://en.yna.co.kr/RSS/news.xml
+  fulltext: true
+  weight: 1.0
+
+- id: kyodo
+  name: Kyodo News
+  country: JP
+  lang: en
+  type: google_news
+  url: https://news.google.com/rss/search?q=site:english.kyodonews.net+when:1d&hl=en-US&gl=US&ceid=US:en
+  fulltext: false
+  weight: 0.9   # chỉ có tiêu đề (Google News) → tóm tắt ngắn
+
+- id: scmp
+  name: South China Morning Post
+  country: HK
+  lang: en
+  type: rss
+  url: https://www.scmp.com/rss/91/feed
+  fulltext: false
+  weight: 1.0
+
+- id: nikkei
+  name: Nikkei Asia
+  country: JP
+  lang: en
+  type: rss
+  url: https://asia.nikkei.com/rss/feed/nar
+  fulltext: false
+  weight: 1.0
+
+- id: tass
+  name: TASS
+  country: RU
+  lang: en
+  type: rss
+  url: https://tass.com/rss/v2.xml
+  fulltext: true
+  weight: 0.8
+  label: truyền thông nhà nước
+
+- id: techcrunch
+  name: TechCrunch
+  country: US
+  lang: en
+  type: rss
+  url: https://techcrunch.com/feed/
+  fulltext: true
+  weight: 0.8
+
+- id: theverge
+  name: The Verge
+  country: US
+  lang: en
+  type: rss
+  url: https://www.theverge.com/rss/index.xml
+  fulltext: true
+  weight: 0.8
+
+# ───────────── Quốc tế: ngôn ngữ khác ─────────────
+- id: lemonde
+  name: Le Monde
+  country: FR
+  lang: fr
+  type: rss
+  url: https://www.lemonde.fr/international/rss_full.xml
+  fulltext: false
+  weight: 1.0
+
+- id: elpais
+  name: El País
+  country: ES
+  lang: es
+  type: rss
+  url: https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada
+  fulltext: false
+  weight: 0.9
+
+- id: spiegel
+  name: Der Spiegel
+  country: DE
+  lang: de
+  type: rss
+  url: https://www.spiegel.de/schlagzeilen/index.rss
+  fulltext: false
+  weight: 0.9
+
+- id: bbc-zh
+  name: BBC 中文
+  country: GB
+  lang: zh
+  type: rss
+  url: https://feeds.bbci.co.uk/zhongwen/simp/rss.xml
+  fulltext: true
+  weight: 0.9
+
+- id: asahi
+  name: Asahi Shimbun
+  country: JP
+  lang: ja
+  type: rss
+  url: https://www.asahi.com/rss/asahi/newsheadlines.rdf
+  fulltext: false
+  weight: 0.9

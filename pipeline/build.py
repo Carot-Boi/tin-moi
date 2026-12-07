@@ -1,0 +1,33 @@
+"""Bước ⑧: gom web/ + data/ thành thư mục dist/ để deploy lên Cloudflare Pages.
+
+    python -m pipeline.build
+    python -m http.server -d dist 8000   # xem thử tại http://localhost:8000
+"""
+from __future__ import annotations
+
+import shutil
+from datetime import datetime, timezone
+
+from .config import ARTICLES_DIR, DATA_DIR, DIST_DIR, WEB_DIR
+
+
+def build() -> None:
+    if DIST_DIR.exists():
+        shutil.rmtree(DIST_DIR)
+    shutil.copytree(WEB_DIR, DIST_DIR)
+    (DIST_DIR / "data" / "articles").mkdir(parents=True)
+    latest = DATA_DIR / "latest.json"
+    if latest.exists():
+        shutil.copy2(latest, DIST_DIR / "data" / "latest.json")
+    for p in ARTICLES_DIR.glob("*.json"):
+        shutil.copy2(p, DIST_DIR / "data" / "articles" / p.name)
+
+    # đổi tên cache của service worker mỗi lần build để điện thoại nhận bản mới
+    sw = DIST_DIR / "sw.js"
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    sw.write_text(sw.read_text(encoding="utf-8").replace("__BUILD__", stamp), encoding="utf-8")
+    print(f"Đã build vào {DIST_DIR} (phiên bản {stamp})")
+
+
+if __name__ == "__main__":
+    build()

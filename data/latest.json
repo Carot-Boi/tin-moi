@@ -1,0 +1,1200 @@
+{
+ "updated_at": "2026-12-07T15:04:21.109875+00:00",
+ "last_new_at": "2026-12-07T15:04:21.109875+00:00",
+ "timezone": "Asia/Ho_Chi_Minh",
+ "categories": {
+  "thoi-su": "Thời sự",
+  "the-gioi": "Thế giới",
+  "kinh-te": "Kinh tế",
+  "tai-chinh": "Tài chính",
+  "cong-nghe": "Công nghệ",
+  "khoa-hoc": "Khoa học",
+  "suc-khoe": "Sức khoẻ",
+  "the-thao": "Thể thao",
+  "giai-tri": "Giải trí",
+  "khac": "Khác"
+ },
+ "sources": {
+  "vnexpress": {
+   "name": "VnExpress",
+   "country": "VN",
+   "lang": "vi"
+  },
+  "tuoitre": {
+   "name": "Tuổi Trẻ",
+   "country": "VN",
+   "lang": "vi"
+  },
+  "thanhnien": {
+   "name": "Thanh Niên",
+   "country": "VN",
+   "lang": "vi"
+  },
+  "vietnamplus": {
+   "name": "VietnamPlus (TTXVN)",
+   "country": "VN",
+   "lang": "vi",
+   "label": "truyền thông nhà nước"
+  },
+  "dantri": {
+   "name": "Dân Trí",
+   "country": "VN",
+   "lang": "vi"
+  },
+  "vtv": {
+   "name": "VTV",
+   "country": "VN",
+   "lang": "vi",
+   "label": "truyền thông nhà nước"
+  },
+  "reuters": {
+   "name": "Reuters",
+   "country": "GB",
+   "lang": "en"
+  },
+  "ap": {
+   "name": "AP News",
+   "country": "US",
+   "lang": "en"
+  },
+  "bbc": {
+   "name": "BBC News",
+   "country": "GB",
+   "lang": "en"
+  },
+  "cnn": {
+   "name": "CNN",
+   "country": "US",
+   "lang": "en"
+  },
+  "npr": {
+   "name": "NPR",
+   "country": "US",
+   "lang": "en"
+  },
+  "aljazeera": {
+   "name": "Al Jazeera",
+   "country": "QA",
+   "lang": "en"
+  },
+  "france24": {
+   "name": "France 24",
+   "country": "FR",
+   "lang": "en"
+  },
+  "dw": {
+   "name": "DW",
+   "country": "DE",
+   "lang": "en"
+  },
+  "yonhap": {
+   "name": "Yonhap",
+   "country": "KR",
+   "lang": "en"
+  },
+  "kyodo": {
+   "name": "Kyodo News",
+   "country": "JP",
+   "lang": "en"
+  },
+  "scmp": {
+   "name": "South China Morning Post",
+   "country": "HK",
+   "lang": "en"
+  },
+  "nikkei": {
+   "name": "Nikkei Asia",
+   "country": "JP",
+   "lang": "en"
+  },
+  "tass": {
+   "name": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "label": "truyền thông nhà nước"
+  },
+  "techcrunch": {
+   "name": "TechCrunch",
+   "country": "US",
+   "lang": "en"
+  },
+  "theverge": {
+   "name": "The Verge",
+   "country": "US",
+   "lang": "en"
+  },
+  "lemonde": {
+   "name": "Le Monde",
+   "country": "FR",
+   "lang": "fr"
+  },
+  "elpais": {
+   "name": "El País",
+   "country": "ES",
+   "lang": "es"
+  },
+  "spiegel": {
+   "name": "Der Spiegel",
+   "country": "DE",
+   "lang": "de"
+  },
+  "bbc-zh": {
+   "name": "BBC 中文",
+   "country": "GB",
+   "lang": "zh"
+  },
+  "asahi": {
+   "name": "Asahi Shimbun",
+   "country": "JP",
+   "lang": "ja"
+  }
+ },
+ "days": [
+  "2026-12-07"
+ ],
+ "run": {
+  "fetched": 380,
+  "new": 15,
+  "ranked": 15,
+  "selected": 5,
+  "summarized": 5,
+  "provider": "claude_cli",
+  "source_errors": 0,
+  "merged_into_existing": 1,
+  "digest": "2026-12-07-toi",
+  "duration_s": 129.2
+ },
+ "source_status": {
+  "vnexpress": {
+   "count": 15,
+   "error": null
+  },
+  "tuoitre": {
+   "count": 15,
+   "error": null
+  },
+  "thanhnien": {
+   "count": 15,
+   "error": null
+  },
+  "vietnamplus": {
+   "count": 15,
+   "error": null
+  },
+  "dantri": {
+   "count": 15,
+   "error": null
+  },
+  "vtv": {
+   "count": 15,
+   "error": null
+  },
+  "reuters": {
+   "count": 15,
+   "error": null
+  },
+  "ap": {
+   "count": 15,
+   "error": null
+  },
+  "bbc": {
+   "count": 15,
+   "error": null
+  },
+  "cnn": {
+   "count": 15,
+   "error": null
+  },
+  "npr": {
+   "count": 10,
+   "error": null
+  },
+  "aljazeera": {
+   "count": 15,
+   "error": null
+  },
+  "france24": {
+   "count": 15,
+   "error": null
+  },
+  "dw": {
+   "count": 15,
+   "error": null
+  },
+  "yonhap": {
+   "count": 15,
+   "error": null
+  },
+  "kyodo": {
+   "count": 15,
+   "error": null
+  },
+  "scmp": {
+   "count": 15,
+   "error": null
+  },
+  "nikkei": {
+   "count": 15,
+   "error": null
+  },
+  "tass": {
+   "count": 15,
+   "error": null
+  },
+  "techcrunch": {
+   "count": 15,
+   "error": null
+  },
+  "theverge": {
+   "count": 10,
+   "error": null
+  },
+  "lemonde": {
+   "count": 15,
+   "error": null
+  },
+  "elpais": {
+   "count": 15,
+   "error": null
+  },
+  "spiegel": {
+   "count": 15,
+   "error": null
+  },
+  "bbc-zh": {
+   "count": 15,
+   "error": null
+  },
+  "asahi": {
+   "count": 15,
+   "error": null
+  }
+ },
+ "digests": [
+  {
+   "id": "2026-12-07-toi",
+   "slot": "toi",
+   "title": "Bản tin tối 07/12/2026",
+   "created_at": "2026-12-07T15:04:21.109875+00:00",
+   "intro": "Xin chào quý vị, đây là bản tin tối ngày 7 tháng 12. Trong bản tin hôm nay có vụ nổ khí gas nghiêm trọng tại Hà Nội, chủ trương thành lập Khu kinh tế đặc biệt Long Thành, và những diễn biến mới quanh thương vụ sáp nhập nghìn tỷ đô la giữa Tesla và SpaceX bị đổ vỡ.",
+   "items": [
+    {
+     "article_id": "89b592d2572d180b",
+     "headline": "Tesla và SpaceX hủy sáp nhập",
+     "text": "Hai công ty của tỷ phú Elon Musk là Tesla và SpaceX đã ngừng đàm phán sáp nhập sau khi không thống nhất được cách định giá doanh nghiệp. Nếu thành công, đây có thể là một trong những vụ sáp nhập lớn nhất lịch sử, khi mỗi công ty được định giá hơn 1.000 tỷ đô la Mỹ. Sau thông báo này, cổ phiếu SpaceX tăng nhẹ 1,2 phần trăm, trong khi cổ phiếu Tesla giảm mạnh tới 8,7 phần trăm."
+    },
+    {
+     "article_id": "a6b7bafd5f43e1b9",
+     "headline": "Nổ khí gas ở Hà Nội, 7 người chết",
+     "text": "Chuyển qua tin trong nước, chiều 7 tháng 12, Bộ Công an đã họp báo thông tin về vụ nổ khí gas tại nhà tập thể E4 Vĩnh Hồ, phường Đống Đa, Hà Nội, khiến 7 người chết và 9 người bị thương. Đại tá Nguyễn Đức Long, Phó giám đốc Công an thành phố Hà Nội, cho biết cơ quan chức năng đang tiếp tục làm rõ nguồn gốc cung cấp gas gây ra vụ nổ."
+    },
+    {
+     "article_id": "a8054709bf401929",
+     "headline": "Thành lập Khu kinh tế Long Thành",
+     "text": "Thường trực Ban Bí thư Trần Cẩm Tú đã ký kết luận thông qua chủ trương thành lập Khu kinh tế đặc biệt Long Thành tại thành phố Đồng Nai, gắn với Cảng hàng không quốc tế Long Thành làm hạt nhân phát triển. Khu kinh tế này được định hướng trở thành trung tâm khoa học công nghệ, tài chính hàng không và logistics quốc tế. Bộ Chính trị yêu cầu hoàn thiện hồ sơ trình các cơ quan có thẩm quyền trước cuối tháng 12 để sớm đi vào hoạt động đồng bộ với sân bay Long Thành."
+    },
+    {
+     "article_id": "e880883acfe75179",
+     "headline": "Khởi tố nhiều vụ án lớn",
+     "text": "Cũng trong chiều 7 tháng 12, Bộ Công an công bố tiến độ điều tra nhiều vụ án lớn. Vụ mua bán mã số vùng trồng sầu riêng đã khởi tố 49 người, trong đó có Thứ trưởng Bộ Nông nghiệp và Môi trường Hoàng Trung. Vụ lừa đảo mua bán hợp đồng kỳ nghỉ đã khởi tố 32 vụ án với 359 bị can, còn Tổng giám đốc Khoáng sản TKV Trịnh Văn Tuệ cũng bị bắt trong một vụ án khác."
+    },
+    {
+     "article_id": "42755499bc81de6c",
+     "headline": "Sai lệch quan trắc môi trường",
+     "text": "Liên quan đến sai phạm trong hoạt động quan trắc môi trường, công an đã khởi tố 32 vụ án hình sự với 150 bị can tại nhiều bộ, ngành và địa phương, phần lớn về tội giả mạo trong công tác. Cơ quan điều tra đã tạm giữ hơn 6 tỷ đồng và 350 thùng tài liệu liên quan."
+    },
+    {
+     "article_id": "a119e7528d50cd5a",
+     "headline": "LG Energy Solution bị tấn công mạng",
+     "text": "Sang tin công nghệ, hãng sản xuất pin LG Energy Solution của Hàn Quốc cho biết đã khôi phục hoạt động tại 10 trong số 15 nhà máy toàn cầu sau vụ tấn công mạng bị phát hiện từ hôm Chủ nhật. Công ty nghi đây là một cuộc tấn công mã độc tống tiền và đã báo cáo với cơ quan chức năng Hàn Quốc. Sự cố hiếm gặp này làm dấy lên lo ngại về các cuộc tấn công mạng sử dụng trí tuệ nhân tạo nhằm vào ngành sản xuất."
+    },
+    {
+     "article_id": "500a17c47af4d989",
+     "headline": "Khởi động lại tìm kiếm MH370",
+     "text": "Chính phủ Malaysia cho biết cuộc tìm kiếm chuyến bay MH370 mất tích từ năm 2014 đã được khởi động lại từ hôm Chủ nhật tại nam Ấn Độ Dương. Lần tìm kiếm mới do công ty Ocean Infinity thực hiện, kéo dài khoảng 60 ngày, tập trung vào khu vực rộng 15.000 ki lô mét vuông được tin có khả năng cao chứa xác máy bay. Theo thỏa thuận, công ty sẽ nhận 70 triệu đô la Mỹ nếu tìm được xác máy bay."
+    },
+    {
+     "article_id": "6a19a4be3d99fe4f",
+     "headline": "Chính trường Israel biến động",
+     "text": "Tại Israel, lãnh đạo đối lập Gadi Eisenkot thông báo đã lập được một chính phủ thiểu số, có thể chấm dứt nhiều năm cầm quyền của Thủ tướng Benjamin Netanyahu. Ông cần được quốc hội thông qua trong cuộc bỏ phiếu tín nhiệm dự kiến diễn ra trước ngày 14 tháng 12. Đảng Likud của ông Netanyahu đã phản đối mạnh mẽ kế hoạch này."
+    },
+    {
+     "article_id": "778468b8991a17dd",
+     "headline": "Anh hứa viện trợ tên lửa cho Ukraine",
+     "text": "Về chiến sự Ukraine, Tổng thống Volodymyr Zelensky đang ở Anh để gặp Thủ tướng Andy Burnham tại Phố Downing. Ông Burnham tuyên bố Anh sẽ cung cấp cho Ukraine một gói tên lửa tầm xa Storm Shadow đáng kể vào tháng 1 tới nhằm giúp Kiev bảo vệ cơ sở hạ tầng. Ông Zelensky kêu gọi các đồng minh tăng viện trợ phòng không trước mùa đông, trong khi cho rằng quân đội Nga đang suy yếu chưa từng thấy trong nhiều năm qua."
+    },
+    {
+     "article_id": "58d2505b6a549e9d",
+     "headline": "TP HCM di dời đại học, bệnh viện",
+     "text": "Cuối cùng là tin trong nước, Bí thư Thành ủy TP HCM Trần Lưu Quang cho biết thành phố sẽ di dời các trường đại học, bệnh viện lớn và cư dân chung cư cũ ra khu vực ngoại vi, đồng thời hạn chế xây cao ốc ở nơi đông dân để giảm ùn tắc giao thông. Quỹ đất sau di dời có thể dùng làm công viên, bãi đỗ xe hoặc công trình công cộng."
+    }
+   ],
+   "outro": "Bản tin tối đến đây là hết, cảm ơn quý vị đã lắng nghe và hẹn gặp lại trong các bản tin tiếp theo."
+  }
+ ],
+ "articles": [
+  {
+   "id": "da55c01507a2d3dd",
+   "url": "https://tuoitre.vn/1216-hai-cot-liet-si-da-duoc-tim-thay-o-cong-vien-le-thi-rieng-tinh-den-ngay-7-12-100261207192618938.htm",
+   "source_id": "tuoitre",
+   "published_at": "2026-12-07T15:04:21.109875+00:00",
+   "fetched_at": "2026-12-07T15:04:21.109875+00:00",
+   "title_orig": "1.216 hài cốt liệt sĩ đã được tìm thấy ở công viên Lê Thị Riêng, tính đến ngày 7-12",
+   "title_vi": "Đã tìm thấy 1.216 hài cốt liệt sĩ tại công viên Lê Thị Riêng tính đến ngày 7-12",
+   "summary_vi": "Đội Quy tập hài cốt liệt sĩ thuộc Bộ Tư lệnh TP.HCM cho biết trong ngày 7-12 đã phát hiện thêm 5 bộ hài cốt liệt sĩ tại khu B công viên Lê Thị Riêng, nâng tổng số hài cốt tìm thấy từ ngày 23-6 đến nay lên 1.216 bộ, trong đó 388 bộ có di vật kèm theo. Công tác tìm kiếm được chia làm 2 đợt, đợt 1 đã quy tập 731 hài cốt và tổ chức an táng, đợt 2 từ 15-10 đến nay tìm thêm 485 bộ. Đây là hoạt động tri ân các anh hùng liệt sĩ đã hy sinh vì sự nghiệp giải phóng dân tộc.",
+   "category": "thoi-su",
+   "keywords": [
+    "hài cốt liệt sĩ",
+    "công viên Lê Thị Riêng",
+    "TP.HCM",
+    "quy tập"
+   ],
+   "importance": 7,
+   "related": []
+  },
+  {
+   "id": "5bff48844e3139c4",
+   "url": "https://tuoitre.vn/quang-ninh-dat-muc-tieu-thu-ngan-sach-126000-ti-dong-nam-2027-100261207185244122.htm",
+   "source_id": "tuoitre",
+   "published_at": "2026-12-07T15:04:21.109875+00:00",
+   "fetched_at": "2026-12-07T15:04:21.109875+00:00",
+   "title_orig": "Quảng Ninh đặt mục tiêu thu ngân sách 126.000 tỉ đồng năm 2027",
+   "title_vi": "Quảng Ninh đặt mục tiêu thu ngân sách 126.000 tỉ đồng năm 2027",
+   "summary_vi": "Tại kỳ họp HĐND thành phố Quảng Ninh diễn ra từ ngày 7 đến 9-12, UBND thành phố đặt mục tiêu năm 2027 thu ngân sách đạt 126.000 tỉ đồng và tăng trưởng GRDP vượt 14%. Năm 2026, Quảng Ninh ước đạt tăng trưởng GRDP 13,19%, dẫn đầu cả nước, với tổng thu ngân sách đạt 103.300 tỉ đồng, lần đầu vượt mốc 100.000 tỉ đồng. Thành phố cũng đặt mục tiêu đón 24,5 triệu lượt khách du lịch và thu hút 3 tỉ USD vốn đầu tư nước ngoài trong năm 2027.",
+   "category": "kinh-te",
+   "keywords": [
+    "Quảng Ninh",
+    "ngân sách",
+    "GRDP",
+    "đầu tư công"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "16fe1312f4a8bbbf",
+   "url": "https://tass.com/world/2230829",
+   "source_id": "tass",
+   "published_at": "2026-12-07T14:58:18+00:00",
+   "fetched_at": "2026-12-07T15:04:21.109875+00:00",
+   "title_orig": "Vucic says Serbian intel services aware of threats to his life",
+   "title_vi": "Ông Vucic nói cơ quan tình báo Serbia cảnh báo có mối đe dọa tới tính mạng ông",
+   "summary_vi": "Aleksandar Vucic, cựu Tổng thống Serbia và hiện là lãnh đạo nhóm nghị sĩ đảng Tiến bộ Serbia đối lập, cho biết các cơ quan tình báo nước này đã cảnh báo ông về những mối đe dọa đáng tin cậy tới tính mạng. Ông kể lại rằng trong đêm bầu cử, một nhóm người đã tìm cách lật chiếc xe ông đang ngồi, còn mẹ ông, một người ngoài 80 tuổi, bị hành hung khi đi bỏ phiếu về. Serbia tổ chức bầu cử quốc hội sớm ngày 25-10, đảng Student List giành thắng lợi và đủ ghế để lập chính phủ.",
+   "category": "the-gioi",
+   "keywords": [
+    "Aleksandar Vucic",
+    "Serbia",
+    "bầu cử",
+    "đe dọa tính mạng"
+   ],
+   "importance": 5,
+   "related": []
+  },
+  {
+   "id": "50634814d6ad5da4",
+   "url": "https://tass.com/politics/2230839",
+   "source_id": "tass",
+   "published_at": "2026-12-07T14:57:03+00:00",
+   "fetched_at": "2026-12-07T15:04:21.109875+00:00",
+   "title_orig": "Ukraine fires over 35,000 projectiles at civilian facilities in Russia in November",
+   "title_vi": "Nga: Ukraine bắn hơn 35.000 quả đạn vào các cơ sở dân sự Nga trong tháng 11",
+   "summary_vi": "Đại diện đặc biệt của Bộ Ngoại giao Nga, ông Rodion Miroshnik, cho biết trong tháng 11 quân đội Ukraine đã bắn ít nhất 35.286 quả đạn vào các cơ sở hạ tầng dân sự ở Nga, trung bình khoảng 1.169 vụ tấn công mỗi ngày. Theo ông Miroshnik, Ukraine sử dụng vũ khí viện trợ từ các nước châu Âu để phá hủy hạ tầng, gây khó khăn cho đời sống và di tán của người dân.",
+   "category": "the-gioi",
+   "keywords": [
+    "Ukraine",
+    "Nga",
+    "tấn công dân sự",
+    "Miroshnik"
+   ],
+   "importance": 5,
+   "related": []
+  },
+  {
+   "id": "7ab0bfd98b5606b6",
+   "url": "https://thanhnien.vn/anh-video-am-thanh-do-ai-tao-ra-phai-danh-danh-dau-gan-nhan-185261207213222759.htm",
+   "source_id": "thanhnien",
+   "published_at": "2026-12-07T14:55:00+00:00",
+   "fetched_at": "2026-12-07T14:58:10.942007+00:00",
+   "title_orig": "Ảnh, video, âm thanh do AI tạo ra phải đánh đánh dấu, gắn nhãn",
+   "title_vi": "Ảnh, video, âm thanh do AI tạo ra phải được đánh dấu và gắn nhãn",
+   "summary_vi": "Tại họp báo của Bộ Khoa học và Công nghệ chiều 7/12, ông Trần Anh Tú, Phó cục trưởng Cục Công nghệ số và Trí tuệ nhân tạo, cho biết Luật Trí tuệ nhân tạo có hiệu lực từ 1/3/2026 nghiêm cấm dùng AI giả mạo người thật, sự kiện thật để lừa dối, thao túng nhận thức. Luật quy định nội dung âm thanh, hình ảnh, video do AI tạo ra phải được đánh dấu dạng máy đọc được và gắn nhãn để người dùng nhận biết. Nghị định 142 và Thông tư 05 về khung đạo đức AI quốc gia cụ thể hóa các yêu cầu này, cùng với danh mục hàng trăm tiêu chuẩn kỹ thuật cho mô hình ngôn ngữ và camera AI. Mục tiêu là giúp người dân phòng ngừa nguy cơ bị lừa đảo bằng deepfake.",
+   "category": "cong-nghe",
+   "keywords": [
+    "Luật Trí tuệ nhân tạo",
+    "gắn nhãn AI",
+    "deepfake",
+    "Bộ Khoa học và Công nghệ"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "aafbe04d415a3ed3",
+   "url": "https://tass.com/world/2230833",
+   "source_id": "tass",
+   "published_at": "2026-12-07T14:54:35+00:00",
+   "fetched_at": "2026-12-07T14:58:10.942007+00:00",
+   "title_orig": "Iranian foreign minister says unwise to normalize ties with Israel",
+   "title_vi": "Ngoại trưởng Iran: Bình thường hóa quan hệ với Israel là không khôn ngoan",
+   "summary_vi": "Ngoại trưởng Iran Abbas Araghchi nói với nhà báo Mỹ Tucker Carlson rằng việc bình thường hóa quan hệ với Israel là một sai lầm lớn, và những nước đã làm điều này đang bắt đầu xem xét lại. Ông cho rằng sự tồn tại của Israel phụ thuộc vào việc tiếp tục gây chiến và đổ máu, và kêu gọi toàn khu vực phải rất cẩn trọng với vấn đề này. Theo ông, Iran đã có những cuộc thảo luận nghiêm túc với các nước láng giềng về chủ đề này và hy vọng đạt được nhận thức chung.",
+   "category": "the-gioi",
+   "keywords": [
+    "Iran",
+    "Israel",
+    "Abbas Araghchi",
+    "Tucker Carlson",
+    "bình thường hóa quan hệ"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "a6b7bafd5f43e1b9",
+   "url": "https://thanhnien.vn/vu-no-khien-7-nguoi-chet-o-ha-noi-nhung-chi-tiet-dang-chu-y-qua-kham-nghiem-hien-truong-185261207210311382.htm",
+   "source_id": "thanhnien",
+   "published_at": "2026-12-07T14:54:00+00:00",
+   "fetched_at": "2026-12-07T14:58:10.942007+00:00",
+   "title_orig": "Vụ nổ khiến 7 người chết ở Hà Nội: Những chi tiết đáng chú ý qua khám nghiệm hiện trường",
+   "title_vi": "Vụ nổ khí gas ở Hà Nội khiến 7 người chết: Những chi tiết đáng chú ý từ khám nghiệm hiện trường",
+   "summary_vi": "Chiều 7/12, Bộ Công an tổ chức họp báo thông tin về vụ nổ khí gas tại nhà tập thể E4 Vĩnh Hồ, phố Nguyễn Văn Tuyết, phường Đống Đa, Hà Nội, khiến 7 người chết và 9 người bị thương. Đại tá Nguyễn Đức Long, Phó giám đốc Công an thành phố Hà Nội, cho biết cơ quan chức năng đang tiếp tục làm rõ nguồn gốc cung cấp gas gây ra vụ nổ.",
+   "category": "thoi-su",
+   "keywords": [
+    "nổ khí gas Hà Nội",
+    "nhà tập thể E4 Vĩnh Hồ",
+    "Công an Hà Nội",
+    "Đống Đa"
+   ],
+   "importance": 8,
+   "related": []
+  },
+  {
+   "id": "7a10a35194b4879f",
+   "url": "https://www.spiegel.de/panorama/justiz/bruessel-eine-verurteilte-moerderin-tauschte-im-gefaengnis-die-kleidung-mit-ihrer-tochter-und-entkam-a-3c4ae631-90d8-42a9-a00d-a8a52c0c14c2#ref=rss",
+   "source_id": "spiegel",
+   "published_at": "2026-12-07T14:52:00+00:00",
+   "fetched_at": "2026-12-07T14:58:10.942007+00:00",
+   "title_orig": "Brüssel: Eine verurteilte Mörderin tauschte im Gefängnis die Kleidung mit ihrer Tochter. Und entkam",
+   "title_vi": "Brussels: Nữ tử tù trao đổi quần áo với con gái trong tù rồi trốn thoát",
+   "summary_vi": "Một người phụ nữ 44 tuổi bị kết án 30 năm tù vì giết chồng cũ đã trốn thoát khỏi một trại giam ở phía bắc Brussels, Bỉ, bằng cách tráo đổi quần áo với con gái mình. Cảnh sát hiện vẫn đang truy tìm người phụ nữ này.",
+   "category": "the-gioi",
+   "keywords": [
+    "Brussels",
+    "trốn tù",
+    "Bỉ",
+    "án giết người"
+   ],
+   "importance": 5,
+   "related": []
+  },
+  {
+   "id": "1c982d32afd36a13",
+   "url": "https://www.lemonde.fr/international/article/2026/12/07/bloque-dans-le-noir-tu-ne-sais-jamais-ce-qu-il-y-a-en-face-de-toi-en-ukraine-dans-la-region-de-kharkiv-la-bataille-souterraine_6819126_3210.html",
+   "source_id": "lemonde",
+   "published_at": "2026-12-07T14:51:56+00:00",
+   "fetched_at": "2026-12-07T14:58:10.942007+00:00",
+   "title_orig": "« Bloqué dans le noir, tu ne sais jamais ce qu’il y a en face de toi » : en Ukraine, dans la région de Kharkiv, la bataille souterraine",
+   "title_vi": "Ukraine: cuộc chiến dưới lòng đất trong hệ thống đường ống thời Liên Xô ở vùng Kharkiv",
+   "summary_vi": "Gần một năm qua, một phần cuộc chiến giữa Ukraine và Nga diễn ra trong một hệ thống đường ống khổng lồ có từ thời Liên Xô tại vùng Kharkiv. Binh sĩ Ukraine có khi phải ở trong hệ thống này hơn một tháng, trong điều kiện tối tăm, không biết phía trước có gì chờ đợi.",
+   "category": "the-gioi",
+   "keywords": [
+    "Ukraine",
+    "Kharkiv",
+    "chiến tranh Nga-Ukraine",
+    "đường ống ngầm"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "e880883acfe75179",
+   "url": "https://tuoitre.vn/nhung-con-so-gay-choang-trong-vu-an-lua-dao-ky-nghi-mua-ban-ma-so-sau-rieng-bo-cong-an-vua-cong-bo-100261207152111558.htm",
+   "source_id": "tuoitre",
+   "published_at": "2026-12-07T14:51:55.248480+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Những con số gây ‘choáng’ trong vụ án lừa đảo kỳ nghỉ, mua bán mã số sầu riêng Bộ Công an vừa công bố",
+   "title_vi": "Bộ Công an công bố số liệu 'gây choáng' vụ lừa đảo kỳ nghỉ và mua bán mã số sầu riêng",
+   "summary_vi": "Chiều 7/12, Bộ Công an họp báo công bố tiến độ điều tra nhiều vụ án lớn. Vụ mua bán mã số vùng trồng sầu riêng đã khởi tố 49 người về 6 tội danh, trong đó có Thứ trưởng Bộ Nông nghiệp và Môi trường Hoàng Trung. Vụ lừa đảo mua bán hợp đồng kỳ nghỉ đã khởi tố 32 vụ án với 359 bị can. Ngoài ra, Tổng giám đốc Khoáng sản TKV Trịnh Văn Tuệ cũng bị bắt trong một vụ án khác.",
+   "category": "thoi-su",
+   "keywords": [
+    "Bộ Công an",
+    "sầu riêng",
+    "lừa đảo kỳ nghỉ",
+    "Hoàng Trung",
+    "Khoáng sản TKV"
+   ],
+   "importance": 7,
+   "related": [
+    {
+     "source_id": "dantri",
+     "url": "https://dantri.com.vn/phap-luat/cong-an-ha-noi-khoi-to-359-nguoi-trong-vu-an-lua-dao-ky-nghi-20261207185554229.htm",
+     "title_orig": "Công an Hà Nội khởi tố 359 người trong vụ án \"lừa đảo kỳ nghỉ\""
+    }
+   ]
+  },
+  {
+   "id": "3e456db9d6752ea1",
+   "url": "https://asia.nikkei.com/politics/defense/china-to-commission-light-aircraft-carrier-able-to-launch-stealth-drones",
+   "source_id": "nikkei",
+   "published_at": "2026-12-07T14:51:55.248480+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "China to commission 'light aircraft carrier' able to launch stealth drones",
+   "title_vi": "Trung Quốc sắp đưa vào hoạt động 'tàu sân bay hạng nhẹ' có thể phóng drone tàng hình",
+   "summary_vi": "Trung Quốc chuẩn bị đưa vào hoạt động một tàu sân bay hạng nhẹ mới, được thiết kế để có thể phóng máy bay không người lái tàng hình.",
+   "category": "the-gioi",
+   "keywords": [
+    "Trung Quốc",
+    "tàu sân bay",
+    "drone tàng hình",
+    "quân sự"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "fdcb56d12fa73521",
+   "url": "https://tuoitre.vn/tphcm-de-xuat-tiep-tuc-mien-ve-xe-buyt-den-het-nam-2027-100261207195046855.htm",
+   "source_id": "tuoitre",
+   "published_at": "2026-12-07T14:51:55.248480+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "TP.HCM đề xuất tiếp tục miễn vé xe buýt đến hết năm 2027",
+   "title_vi": "TP.HCM đề xuất tiếp tục miễn vé xe buýt đến hết năm 2027",
+   "summary_vi": "UBND TP.HCM trình HĐND TP tại kỳ họp thứ tám (ngày 8-12) dự thảo nghị quyết kéo dài miễn 100% giá vé xe buýt nội tỉnh đến hết 31-12-2027. Sau 4 tháng miễn vé theo Nghị quyết 09/2026, 134 tuyến buýt đã chở hơn 43,3 triệu lượt khách, tăng 46% so với cùng kỳ năm 2025. Từ sau thời điểm này, chính sách sẽ chuyển sang hỗ trợ theo đối tượng (người có công, người khuyết tật, người cao tuổi, trẻ em, học sinh...) và vé liên thông buýt - đường sắt đô thị. Tổng kinh phí khái toán giai đoạn 2027-2030 hơn 16.785 tỷ đồng, riêng năm 2027 hơn 3.877 tỷ đồng.",
+   "category": "thoi-su",
+   "keywords": [
+    "TP.HCM",
+    "xe buýt",
+    "miễn vé",
+    "HĐND",
+    "vận tải công cộng"
+   ],
+   "importance": 5,
+   "related": [
+    {
+     "source_id": "dantri",
+     "url": "https://dantri.com.vn/thoi-su/tphcm-du-kien-tiep-tuc-mien-phi-xe-buyt-cho-nguoi-dan-den-het-nam-2027-20261207201639364.htm",
+     "title_orig": "TPHCM dự kiến tiếp tục miễn phí xe buýt cho người dân đến hết năm 2027"
+    }
+   ]
+  },
+  {
+   "id": "8b8857c454121373",
+   "url": "https://asia.nikkei.com/politics/china-picks-vice-premier-zhang-to-replace-ousted-shanghai-party-chief",
+   "source_id": "nikkei",
+   "published_at": "2026-12-07T14:51:55.248480+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "China picks Vice Premier Zhang to replace ousted Shanghai party chief",
+   "title_vi": "Trung Quốc chọn Phó Thủ tướng Trương làm Bí thư Thượng Hải thay người bị cách chức",
+   "summary_vi": "Trung Quốc đã chọn Phó Thủ tướng Trương lên thay vị trí Bí thư Thành ủy Thượng Hải, sau khi người tiền nhiệm bị cách chức.",
+   "category": "the-gioi",
+   "keywords": [
+    "Trung Quốc",
+    "Thượng Hải",
+    "Zhang",
+    "Phó Thủ tướng",
+    "nhân sự"
+   ],
+   "importance": 5,
+   "related": [
+    {
+     "source_id": "asahi",
+     "url": "http://www.asahi.com/articles/ASVD74CT0VD7UHBI016M.html?ref=rss",
+     "title_orig": "上海市トップに張国清副首相 「重大な規律違反」陳吉寧氏は解任か"
+    },
+    {
+     "source_id": "dantri",
+     "url": "https://dantri.com.vn/the-gioi/trung-quoc-pho-thu-tuong-truong-quoc-thanh-kiem-nhiem-bi-thu-thuong-hai-20261207210434780.htm",
+     "title_orig": "Trung Quốc: Phó Thủ tướng Trương Quốc Thanh kiêm nhiệm Bí Thư Thượng Hải"
+    }
+   ]
+  },
+  {
+   "id": "9399465d671d537d",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "source_id": "bbc",
+   "published_at": "2026-12-07T14:50:45+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "title_vi": "Tesla và SpaceX hủy đàm phán sáp nhập quy mô lớn",
+   "summary_vi": "Hai công ty của Elon Musk là Tesla và SpaceX đã ngừng đàm phán sáp nhập sau khi không thống nhất được các điều khoản, đặc biệt là vấn đề định giá. Nếu thành công, đây sẽ là một trong những vụ sáp nhập lớn nhất lịch sử khi mỗi công ty được định giá hơn 1.000 tỷ USD. Sau thông báo, cổ phiếu SpaceX tăng 1,2% trong khi cổ phiếu Tesla giảm 8,7%. Các chuyên gia nhận định sáng kiến sáp nhập xuất phát từ SpaceX, nhưng ủy ban của Tesla đã quyết định từ chối để tập trung vào hoạt động kinh doanh hiện tại.",
+   "category": "kinh-te",
+   "keywords": [
+    "Elon Musk",
+    "Tesla",
+    "SpaceX",
+    "sáp nhập"
+   ],
+   "importance": 7,
+   "related": [
+    {
+     "source_id": "vietnamplus",
+     "url": "https://www.vietnamplus.vn/spacex-va-tesla-cham-dut-dam-phan-sap-nhap-post1153037.vnp",
+     "title_orig": "SpaceX và Tesla chấm dứt đàm phán sáp nhập"
+    },
+    {
+     "source_id": "cnn",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTmRfY1pLR3J0d2l4QWo0eHRtVjBlN1ZZblVlMkl0SmZ4NGk0OWlfcEtXYjk0ZWR1cTAyZTBZU0ZBb0g3bHFqMHRMQjZCYVhKOV8xemxCekt1eHR6aUkxRFlxb3k0OHo3TFdCM1A2bUk?oc=5",
+     "title_orig": "Tesla and SpaceX call off talks for history’s biggest corporate merger | CNN Business"
+    },
+    {
+     "source_id": "reuters",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+     "title_orig": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock"
+    }
+   ]
+  },
+  {
+   "id": "a0eb2ea09bc1bbae",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+   "source_id": "aljazeera",
+   "published_at": "2026-12-07T14:23:52+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+   "title_vi": "Ngoại trưởng Na Uy: Chính phủ Israel tạo 'môi trường dễ dãi' cho cuộc chiến Gaza",
+   "summary_vi": "Ngoại trưởng Na Uy Espen Barth Eide cho rằng chính phủ Israel đã làm suy yếu sự tôn trọng luật pháp quốc tế, qua đó tạo ra một 'môi trường dễ dãi' dẫn đến cuộc chiến ở Gaza.",
+   "category": "the-gioi",
+   "keywords": [
+    "Na Uy",
+    "Israel",
+    "Gaza",
+    "luật pháp quốc tế",
+    "Espen Barth Eide"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "731ad8fec587b5a7",
+   "url": "https://www.france24.com/en/video/20261207-french-billionaire-vincent-bollor%C3%A9-slapped-as-he-enters-court-for-trial",
+   "source_id": "france24",
+   "published_at": "2026-12-07T14:21:48+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "French billionaire Vincent Bolloré slapped as he enters court for trial",
+   "title_vi": "Tỉ phú truyền thông Pháp Vincent Bolloré bị tát khi đến tòa dự phiên xét xử",
+   "summary_vi": "Tỉ phú truyền thông Pháp Vincent Bolloré bị một người đàn ông tóc trắng không rõ danh tính tát khi ông đến tòa hôm thứ Hai để hầu tòa về các tội danh tham nhũng và lạm dụng tín nhiệm. Người này hô lớn 'Ông là một tên trộm' và cáo buộc Bolloré từng 'cướp của' cựu Thủ tướng Pháp Michel Rocard, người đã qua đời năm 2016.",
+   "category": "the-gioi",
+   "keywords": [
+    "Vincent Bolloré",
+    "Pháp",
+    "tham nhũng",
+    "xét xử"
+   ],
+   "importance": 5,
+   "related": [
+    {
+     "source_id": "reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEFXVV9VWllmYXZDT0t0ZTF1V3RiekxyTkVyNHRhdXg3VFdObGctZkduVTBURFRNQ2VWU3JIaHJVWm96R0JMVnF1V2kxTmgwTmNveEFQeEZwNDJDNGtvbHBGVlRha0tvVVBPRjhuS3V0WkgxaFYyNEEzc2R1SkNualZrelIzOUNxSTF2cG5SNWRqcDhaZUphUU9SLW5MM0xOQ1pNTUV2SW5iYU5tSnNONmZhVQ?oc=5",
+     "title_orig": "French billionaire Bollore slapped as he arrives at corruption trial"
+    },
+    {
+     "source_id": "aljazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+     "title_orig": "French billionaire Bollore slapped as he arrives at court for trial"
+    },
+    {
+     "source_id": "scmp",
+     "url": "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial",
+     "title_orig": "Man slaps French billionaire Vincent Bollore as he enters court for trial"
+    }
+   ]
+  },
+  {
+   "id": "aa5bf77b0103a6bb",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss",
+   "source_id": "aljazeera",
+   "published_at": "2026-12-07T14:21:37+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan",
+   "title_vi": "Hội Trăng lưỡi liềm đỏ Qatar: 'Thời gian không còn nhiều' để cứu trợ Sudan",
+   "summary_vi": "Tại Diễn đàn Doha, Hội Trăng lưỡi liềm đỏ Qatar cho biết đã vượt qua nhiều khó khăn để đưa viện trợ y tế đến người dân Sudan. Tổ chức này cảnh báo thời gian đang cạn dần trong bối cảnh khủng hoảng nhân đạo tại Sudan.",
+   "category": "the-gioi",
+   "keywords": [
+    "Sudan",
+    "Qatar",
+    "Trăng lưỡi liềm đỏ",
+    "viện trợ nhân đạo",
+    "Diễn đàn Doha"
+   ],
+   "importance": 5,
+   "related": []
+  },
+  {
+   "id": "287536c114b4d50e",
+   "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-thu-tuong-cong-hoa-sec-post1153038.vnp",
+   "source_id": "vietnamplus",
+   "published_at": "2026-12-07T14:15:04+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Cộng hòa Séc",
+   "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Thủ tướng Cộng hòa Séc",
+   "summary_vi": "Chiều 7/12 tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm đã tiếp Thủ tướng Cộng hòa Séc Andrej Babis đang thăm chính thức Việt Nam. Hai bên nhấn mạnh cần tạo chuyển biến mạnh mẽ về hợp tác kinh tế, coi đây là trụ cột quan trọng trong quan hệ Đối tác chiến lược Việt Nam - Séc. Cùng ngày, Chủ tịch Quốc hội Trần Thanh Mẫn cũng hội kiến Thủ tướng Séc để thúc đẩy hợp tác thương mại, đầu tư và công nghiệp.",
+   "category": "thoi-su",
+   "keywords": [
+    "Tô Lâm",
+    "Andrej Babis",
+    "Việt Nam - Séc",
+    "đối ngoại"
+   ],
+   "importance": 6,
+   "related": [
+    {
+     "source_id": "thanhnien",
+     "url": "https://thanhnien.vn/thu-tuong-sec-andrej-babis-tham-quan-van-mieu-thuong-thuc-tra-viet-nam-185261207210309376.htm",
+     "title_orig": "Thủ tướng Séc Andrej Babis tham quan Văn Miếu, thưởng thức trà Việt Nam"
+    },
+    {
+     "source_id": "dantri",
+     "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-viet-nam-sec-can-tao-chuyen-bien-manh-me-ve-hop-tac-kinh-te-20261207211105343.htm",
+     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Việt Nam - Séc cần tạo chuyển biến mạnh mẽ về hợp tác kinh tế"
+    },
+    {
+     "source_id": "vtv",
+     "url": "https://vtv.vn/tuyen-bo-chung-viet-nam-cong-hoa-sec-100261207200103998.htm",
+     "title_orig": "Tuyên bố chung Việt Nam - Cộng hòa Séc"
+    }
+   ]
+  },
+  {
+   "id": "a8054709bf401929",
+   "url": "https://thanhnien.vn/bo-chinh-tri-dong-y-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-185261207205233117.htm",
+   "source_id": "thanhnien",
+   "published_at": "2026-12-07T14:10:00+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
+   "title_vi": "Bộ Chính trị đồng ý chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
+   "summary_vi": "Thường trực Ban Bí thư Trần Cẩm Tú vừa ký Kết luận số 138-KL/TW, thông qua chủ trương thành lập Khu kinh tế đặc biệt Long Thành tại thành phố Đồng Nai, gắn với Cảng hàng không quốc tế Long Thành làm hạt nhân phát triển. Khu kinh tế này được định hướng trở thành trung tâm khoa học công nghệ, công nghiệp công nghệ cao, tài chính hàng không và logistics quốc tế, với các cơ chế, chính sách ưu đãi cao nhất theo quy định pháp luật. Bộ Chính trị giao Đảng ủy Quốc hội hoàn thiện hồ sơ trình Ủy ban Thường vụ Quốc hội trước ngày 25/12, và Đảng ủy Chính phủ trình Chính phủ công nhận trước ngày 31/12, để khu kinh tế sớm đi vào hoạt động đồng bộ với sân bay Long Thành.",
+   "category": "thoi-su",
+   "keywords": [
+    "Khu kinh tế Long Thành",
+    "Đồng Nai",
+    "Bộ Chính trị",
+    "sân bay Long Thành"
+   ],
+   "importance": 8,
+   "related": []
+  },
+  {
+   "id": "561bd8ce35aef829",
+   "url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+   "source_id": "aljazeera",
+   "published_at": "2026-12-07T14:09:42+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+   "title_vi": "Tổng thư ký Liên Hợp Quốc cảnh báo luật nhân đạo quốc tế đang bị 'tấn công toàn diện'",
+   "summary_vi": "Tổng thư ký Liên Hợp Quốc Antonio Guterres cảnh báo thế giới đang đối mặt với một 'cuộc tấn công toàn diện' nhằm vào luật nhân đạo quốc tế. Ông nêu các ví dụ từ Gaza đến Ukraine, chỉ trích việc coi thường các luật lệ bảo vệ dân thường trong xung đột trên toàn cầu.",
+   "category": "the-gioi",
+   "keywords": [
+    "Liên Hợp Quốc",
+    "Guterres",
+    "luật nhân đạo quốc tế",
+    "Gaza",
+    "Ukraine"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "89b592d2572d180b",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source_id": "techcrunch",
+   "published_at": "2026-12-07T14:09:15+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "title_vi": "Tesla và SpaceX hủy kế hoạch sáp nhập vì bất đồng về giá trị doanh nghiệp",
+   "summary_vi": "Tesla thông báo các cuộc đàm phán sáp nhập với SpaceX, hai công ty của Elon Musk, đã đổ vỡ do bất đồng về cách định giá. Tesla cũng giải thể ủy ban đặc biệt được thành lập từ tháng 10 để xử lý thương vụ này. Nếu thành công, vụ sáp nhập có thể trị giá hàng nghìn tỷ USD, kết hợp mảng tên lửa, AI, bán dẫn của SpaceX với mảng ô tô, robot, năng lượng của Tesla. Tuy nhiên thương vụ có thể buộc Tesla phải bán hoạt động tại Trung Quốc do các hợp đồng quốc phòng của SpaceX với chính phủ Mỹ.",
+   "category": "kinh-te",
+   "keywords": [
+    "Tesla",
+    "SpaceX",
+    "Elon Musk",
+    "sáp nhập",
+    "định giá"
+   ],
+   "importance": 7,
+   "related": [
+    {
+     "source_id": "theverge",
+     "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
+     "title_orig": "Tesla and SpaceX give up on their mega merger"
+    },
+    {
+     "source_id": "elpais",
+     "url": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
+     "title_orig": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación"
+    },
+    {
+     "source_id": "spiegel",
+     "url": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss",
+     "title_orig": "Elon Musk: Tesla und SpaceX beenden Fusionsgespräche"
+    },
+    {
+     "source_id": "asahi",
+     "url": "http://www.asahi.com/articles/ASVD7454KVD7SFVU37PM.html?ref=rss",
+     "title_orig": "テスラ、スペースXとの統合協議打ち切りを発表 条件折り合わず"
+    }
+   ]
+  },
+  {
+   "id": "a119e7528d50cd5a",
+   "url": "https://en.yna.co.kr/view/AEN20261207004055320",
+   "source_id": "yonhap",
+   "published_at": "2026-12-07T13:59:10+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "(5th LD) LG Energy Solution resumes production at 10 global plants after cyberattack",
+   "title_vi": "LG Energy Solution khôi phục sản xuất tại 10 nhà máy sau vụ tấn công mạng",
+   "summary_vi": "Hãng sản xuất pin LG Energy Solution của Hàn Quốc cho biết đã khôi phục hoạt động tại 10 trong số 15 nhà máy toàn cầu sau vụ tấn công mạng phát hiện hôm Chủ nhật. Các nhà máy tại Mỹ, Trung Quốc và Ba Lan đã hoạt động trở lại, các cơ sở còn lại sẽ dần khôi phục sau kiểm tra an toàn. Công ty nghi đây là một cuộc tấn công mã độc tống tiền và đã báo cáo với cơ quan chức năng Hàn Quốc. Đây là sự cố hiếm gặp khi một nhà sản xuất lớn phải ngừng sản xuất toàn cầu, làm dấy lên lo ngại về tấn công mạng sử dụng trí tuệ nhân tạo nhằm vào ngành sản xuất.",
+   "category": "cong-nghe",
+   "keywords": [
+    "LG Energy Solution",
+    "tấn công mạng",
+    "Hàn Quốc",
+    "mã độc tống tiền",
+    "pin"
+   ],
+   "importance": 7,
+   "related": [
+    {
+     "source_id": "techcrunch",
+     "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+     "title_orig": "LG’s battery business resumes partial production after cyberattack"
+    }
+   ]
+  },
+  {
+   "id": "371e03ceb6601e40",
+   "url": "https://www.scmp.com/news/china/military/article/3377170/agile-and-stealthy-china-displays-confidence-and-strength-zhuhai-air-show",
+   "source_id": "scmp",
+   "published_at": "2026-12-07T13:30:05+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Agile and stealthy: China displays confidence and strength at Zhuhai air show",
+   "title_vi": "Trung Quốc thể hiện sự tự tin và sức mạnh quân sự tại triển lãm hàng không Chu Hải",
+   "summary_vi": "Trung Quốc trưng bày loạt vũ khí tự phát triển với tính linh hoạt, cơ động và công nghệ tiên tiến tại triển lãm hàng không Chu Hải khai mạc hôm thứ Hai, đánh dấu kỷ niệm 30 năm sự kiện này. Nhiều loại tên lửa mới cùng các hệ thống robot và thiết bị không người lái lần đầu được công bố. Ban tổ chức cho biết sau 30 năm, triển lãm Chu Hải đã vươn lên nằm trong top 5 triển lãm hàng không lớn nhất thế giới, trưng bày hệ thống trang thiết bị quân sự trên mọi lĩnh vực đất, biển, không và không gian.",
+   "category": "the-gioi",
+   "keywords": [
+    "Trung Quốc",
+    "triển lãm hàng không Chu Hải",
+    "vũ khí",
+    "quân sự"
+   ],
+   "importance": 6,
+   "related": [
+    {
+     "source_id": "kyodo",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JSVNxa08xdlpuYzBlNi1EQmY1cHppLTRqZHdCVTg2WXQ2cFhGUWhrRW5Jd2pFTlFHTzVrMExfMV91cVVPenhyc1lDVkZoMVhZX1NhdWpGTkM2Zw?oc=5",
+     "title_orig": "China showcases new stealth fighters at major air show"
+    }
+   ]
+  },
+  {
+   "id": "42755499bc81de6c",
+   "url": "https://thanhnien.vn/vu-sai-lech-ket-qua-quan-trac-tam-giu-hon-6-ti-dong-va-350-thung-tai-lieu-185261207202017748.htm",
+   "source_id": "thanhnien",
+   "published_at": "2026-12-07T13:25:00+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Vụ sai lệch kết quả quan trắc: Tạm giữ hơn 6 tỉ đồng và 350 thùng tài liệu",
+   "title_vi": "Vụ sai lệch kết quả quan trắc môi trường: Tạm giữ hơn 6 tỉ đồng và 350 thùng tài liệu",
+   "summary_vi": "Chiều 7/12, tại họp báo của Bộ Công an, đại tá Bùi Duy Hưng cho biết liên quan sai phạm trong hoạt động quan trắc môi trường, công an các đơn vị đã khởi tố 32 vụ án hình sự với 150 bị can tại nhiều bộ, ngành và địa phương. Phần lớn bị can bị khởi tố về tội giả mạo trong công tác, số còn lại liên quan mua bán trái phép hóa đơn, tham ô tài sản và lạm dụng chức vụ quyền hạn. Cơ quan điều tra đã tạm giữ hơn 6 tỉ đồng và 350 thùng tài liệu liên quan.",
+   "category": "thoi-su",
+   "keywords": [
+    "quan trắc môi trường",
+    "Bộ Công an",
+    "giả mạo trong công tác",
+    "khởi tố"
+   ],
+   "importance": 7,
+   "related": []
+  },
+  {
+   "id": "6a19a4be3d99fe4f",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "source_id": "bbc",
+   "published_at": "2026-12-07T12:48:42+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+   "title_vi": "Ông Eisenkot tìm cách mở rộng liên minh trước cuộc bỏ phiếu có thể hạ bệ Netanyahu",
+   "summary_vi": "Lãnh đạo đối lập Israel Gadi Eisenkot thông báo đã lập được một chính phủ thiểu số, chấm dứt nhiều năm cầm quyền của Thủ tướng Benjamin Netanyahu. Để trở thành thủ tướng, ông cần được các đảng Arab hoặc một số đảng cực hữu, chính thống giáo cực đoan từng ủng hộ Netanyahu thông qua trong cuộc bỏ phiếu tín nhiệm tại quốc hội, dự kiến diễn ra trước ngày 14/12. Đảng Likud của Netanyahu phản đối mạnh mẽ, cho rằng Eisenkot đang dựa vào các đảng Arab mà họ gọi là 'kẻ thù của nhà nước'. Eisenkot cũng thừa nhận chưa đạt được thỏa thuận cải cách miễn trừ nghĩa vụ quân sự cho nam giới chính thống giáo cực đoan.",
+   "category": "the-gioi",
+   "keywords": [
+    "Israel",
+    "Gadi Eisenkot",
+    "Benjamin Netanyahu",
+    "Likud",
+    "chính phủ thiểu số"
+   ],
+   "importance": 7,
+   "related": [
+    {
+     "source_id": "npr",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+     "title_orig": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection"
+    },
+    {
+     "source_id": "france24",
+     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
+     "title_orig": "Israel's Eisenkot a 'beleaguered, embattled leader going in'"
+    },
+    {
+     "source_id": "aljazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
+     "title_orig": "Iranians fear renewed attacks despite Israel’s leadership change"
+    }
+   ]
+  },
+  {
+   "id": "b600f03c6dc500fd",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+   "source_id": "aljazeera",
+   "published_at": "2026-12-07T12:33:25+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+   "title_vi": "Vụ đánh bom mỏ phơi bày thế khó của Pakistan tại Balochistan",
+   "summary_vi": "Pakistan cáo buộc Ấn Độ can thiệp sau một vụ đánh bom tại mỏ ở tỉnh Balochistan, nhưng theo các nhà phân tích, vụ việc thực chất phản ánh một cuộc khủng hoảng sâu sắc hơn bắt nguồn từ chính nội tại khu vực này.",
+   "category": "the-gioi",
+   "keywords": [
+    "Pakistan",
+    "Balochistan",
+    "đánh bom",
+    "Ấn Độ"
+   ],
+   "importance": 5,
+   "related": [
+    {
+     "source_id": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+     "title_orig": "Pakistan accuses India's spy agency of masterminding copper mine attack"
+    },
+    {
+     "source_id": "reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
+     "title_orig": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi"
+    }
+   ]
+  },
+  {
+   "id": "cce998770dbada48",
+   "url": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-a-londres-volodymyr-zelensky-appelle-la-communaute-internationale-a-accentuer-la-pression-sur-moscou_6818765_3210.html",
+   "source_id": "lemonde",
+   "published_at": "2026-12-07T11:58:06+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "EN DIRECT, guerre en Ukraine : le Royaume-Uni annonce une nouvelle livraison de missiles Storm Shadow à l’Ukraine",
+   "title_vi": "Chiến sự Ukraine: Anh thông báo chuyển thêm tên lửa Storm Shadow cho Ukraine",
+   "summary_vi": "Tại London, Anh tuyên bố sẽ chuyển thêm một lô tên lửa Storm Shadow cho Ukraine. Cùng ngày, Tổng thống Ukraine Volodymyr Zelensky kêu gọi cộng đồng quốc tế tăng áp lực lên Moscow, cho rằng quân đội Nga đang suy yếu chưa từng thấy trong nhiều năm qua.",
+   "category": "the-gioi",
+   "keywords": [
+    "Ukraine",
+    "Storm Shadow",
+    "Anh",
+    "Zelensky",
+    "Nga"
+   ],
+   "importance": 7,
+   "related": []
+  },
+  {
+   "id": "778468b8991a17dd",
+   "url": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+   "source_id": "dw",
+   "published_at": "2026-12-07T11:34:00+00:00",
+   "fetched_at": "2026-12-07T15:04:21.109875+00:00",
+   "title_orig": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
+   "title_vi": "Zelensky gặp Thủ tướng Anh Andy Burnham tại London, Anh hứa viện trợ tên lửa tầm xa",
+   "summary_vi": "Tổng thống Ukraine Volodymyr Zelensky đang ở Anh để tham dự hội nghị nghị viện về Crimea và gặp Thủ tướng Anh Andy Burnham tại Phố Downing. Ông Burnham tuyên bố Anh sẽ cung cấp cho Ukraine một gói tên lửa tầm xa Storm Shadow \"đáng kể\" vào tháng 1 nhằm giúp Kiev bảo vệ cơ sở hạ tầng và chủ quyền. Zelensky kêu gọi đồng minh tăng viện trợ phòng không trước mùa đông, trong khi Pháp cảnh báo Nga sẽ tiếp tục leo thang tấn công dân thường.",
+   "category": "the-gioi",
+   "keywords": [
+    "Zelensky",
+    "Andy Burnham",
+    "Ukraine",
+    "Storm Shadow",
+    "Nga"
+   ],
+   "importance": 6,
+   "related": []
+  },
+  {
+   "id": "500a17c47af4d989",
+   "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+   "source_id": "bbc",
+   "published_at": "2026-12-07T11:28:46+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+   "title_vi": "Cuộc tìm kiếm máy bay MH370 mất tích 12 năm trước được khởi động lại",
+   "summary_vi": "Chính phủ Malaysia cho biết cuộc tìm kiếm chuyến bay MH370 của Malaysia Airlines, mất tích từ năm 2014, đã được khởi động lại từ hôm Chủ nhật tại nam Ấn Độ Dương, do công ty thăm dò Ocean Infinity thực hiện. Chuyến bay chở 239 người từ Kuala Lumpur đến Bắc Kinh đã gây ra cuộc tìm kiếm lớn nhất trong lịch sử hàng không nhưng chưa tìm được xác máy bay. Lần tìm kiếm mới sẽ kéo dài khoảng 60 ngày, tập trung vào khu vực rộng 15.000 km2 mà Ocean Infinity tin có khả năng cao chứa xác máy bay. Theo thỏa thuận 'không tìm thấy, không trả tiền' năm 2025, công ty sẽ nhận 70 triệu USD nếu tìm được xác máy bay.",
+   "category": "the-gioi",
+   "keywords": [
+    "MH370",
+    "Malaysia Airlines",
+    "Ocean Infinity",
+    "tìm kiếm máy bay"
+   ],
+   "importance": 6,
+   "related": [
+    {
+     "source_id": "dw",
+     "url": "https://www.dw.com/en/malaysia-confirms-mh370-search-has-resumed/a-80155166?maca=en-rss-en-all-1573-rdf",
+     "title_orig": "Malaysia confirms MH370 search has resumed"
+    },
+    {
+     "source_id": "ap",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2Rma1FOZHJSVm5iejFoaGZPc2Y0Y3FrXzFPWmtMak1tdkF6ek1TZDdxNm5leHZ6VDk1c1RVa0tNS2QxV2tZSms2Tmk5SXlKXzlic0phcjFENXR1V29YWHRNTG9nQVNBYkJEU1kzSFpXd3BVNl9QbU5vU3VKa3BWMzIzaTVvNDRwN0MzNlUtV2RtRG1xWFlqcXc2QQ?oc=5",
+     "title_orig": "Malaysia resumes search for MH370 airliner missing for 12 years"
+    },
+    {
+     "source_id": "cnn",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcm1NQWxHaUhxcC1iRjlJdzd0TTlxN3N2cVAwVkJVaDZDMXdrZWdjQUJiQjlJYlRiSGVRS2lpb0N2RzhWaDZUZDFIT0t2TzNjaGdBNjB4QmRoZVVPazZGTHZqbVkwUkNkalo4UWpDSFdRSlpHU21mc0JJUzFqcElsZEVGTTN6dkNqSU5TRzU0VVdaMTBjdDIwMm5jVEhfZ3RUVk1YaQ?oc=5",
+     "title_orig": "Flight MH370 vanished 12 years ago. The search has just resumed"
+    },
+    {
+     "source_id": "france24",
+     "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
+     "title_orig": "Malaysia resumes search for MH370 airliner missing for 12 years"
+    }
+   ]
+  },
+  {
+   "id": "42555c950c377104",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "source_id": "bbc",
+   "published_at": "2026-12-07T10:47:52+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "title_vi": "CEO OpenAI: Chính phủ Mỹ muốn hợp tác chặt chẽ hơn với các công ty AI về an ninh mạng",
+   "summary_vi": "Sam Altman, giám đốc điều hành OpenAI, cho biết chính phủ Mỹ muốn giám sát chặt hơn công việc của các công ty AI trong lĩnh vực mật mã học nhằm bảo đảm an ninh quốc gia. Tuyên bố này được đưa ra sau khi OpenAI và Anthropic công bố các mô hình AI chưa phát hành của họ đã phát hiện ra lỗ hổng trong các hệ thống bảo mật dữ liệu nhạy cảm. Cơ quan An ninh Quốc gia Mỹ (NSA) đã cảnh báo các tổ chức cần cập nhật hệ thống an ninh sớm nhất có thể, dù khẳng định chưa có mối đe dọa tức thời và lan rộng. Reuters cũng đưa tin NSA đang xem xét các hạn chế lớn đối với nghiên cứu mật mã học bằng AI, có thể bao gồm yêu cầu giấy phép an ninh đối với người làm việc trong lĩnh vực này.",
+   "category": "cong-nghe",
+   "keywords": [
+    "OpenAI",
+    "Sam Altman",
+    "Anthropic",
+    "NSA",
+    "mật mã học"
+   ],
+   "importance": 7,
+   "related": [
+    {
+     "source_id": "vtv",
+     "url": "https://vtv.vn/openai-va-anthropic-phat-hien-lo-hong-ma-hoa-internet-khi-thu-nghiem-ai-100261207201718852.htm",
+     "title_orig": "OpenAI và Anthropic phát hiện lỗ hổng mã hóa internet khi thử nghiệm AI"
+    }
+   ]
+  },
+  {
+   "id": "b7e6830ab16cd6e0",
+   "url": "https://vnexpress.net/canh-sat-truy-tim-ke-dam-chet-nguoi-da-mau-o-tau-dien-ngam-new-york-5153261.html",
+   "source_id": "vnexpress",
+   "published_at": "2026-12-07T08:51:55+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Cảnh sát truy tìm kẻ đâm chết người da màu ở tàu điện ngầm New York",
+   "title_vi": "Cảnh sát truy tìm kẻ đâm chết người da màu ở tàu điện ngầm New York",
+   "summary_vi": "Cảnh sát New York đang truy tìm nghi phạm đâm chết Michael Brown, 37 tuổi, trước mặt vợ trên tàu điện ngầm tại Manhattan hôm 4/12, sau khi hai bên tranh cãi vì chỗ ngồi. Nghi phạm là một nam giới da màu khoảng 19 tuổi, cùng một phụ nữ khoảng 20 tuổi đã bỏ trốn sau vụ việc. Đây là vụ sát hại thứ 10 trong hệ thống giao thông công cộng New York năm nay, trong bối cảnh nhiều quan chức thành phố kêu gọi sửa đổi luật cải cách bảo lãnh tại ngoại vì cho rằng luật hiện hành đang dung túng tội phạm tái phạm.",
+   "category": "the-gioi",
+   "keywords": [
+    "New York",
+    "tàu điện ngầm",
+    "tội phạm",
+    "cảnh sát",
+    "NYPD"
+   ],
+   "importance": 6,
+   "related": [
+    {
+     "source_id": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+     "title_orig": "New Yorkers march to honour immigrant chef killed in subway attack"
+    },
+    {
+     "source_id": "ap",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
+     "title_orig": "A fatal New York subway beating sparks a protest from China"
+    },
+    {
+     "source_id": "cnn",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObzVYWTlhcGZ2VVZKOTd0V1VadUdfZjEtVXUtTnM3TU53TF9QNXMtS3Q1Y1lJUDI0RXV0Y0dveEtvdmFGWkxIRW9KcERhb0FlVk52blVwdzl4ai1OYW91YW1nUFZYMHlZaDRaYzdySHl4eTgy?oc=5",
+     "title_orig": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know"
+    }
+   ]
+  },
+  {
+   "id": "58d2505b6a549e9d",
+   "url": "https://vnexpress.net/bi-thu-tran-luu-quang-tp-hcm-phai-chuyen-dai-hoc-benh-vien-khoi-trung-tam-5153315.html",
+   "source_id": "vnexpress",
+   "published_at": "2026-12-07T08:21:14+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Bí thư Trần Lưu Quang: TP HCM phải chuyển đại học, bệnh viện khỏi trung tâm",
+   "title_vi": "Bí thư Trần Lưu Quang: TP HCM phải chuyển đại học, bệnh viện khỏi trung tâm",
+   "summary_vi": "Bí thư Thành ủy TP HCM Trần Lưu Quang cho biết thành phố sẽ di dời các trường đại học, bệnh viện lớn và cư dân chung cư cũ ra khu vực ngoại vi, đồng thời hạn chế xây cao ốc ở nơi đông dân để giảm ùn tắc giao thông. Ông lấy ví dụ bản thân mất hơn một giờ di chuyển khoảng 8km do kẹt xe. Quỹ đất sau di dời có thể dùng làm công viên, bãi đỗ xe hoặc công trình công cộng. Đây là định hướng được nêu tại Hội nghị Ban Chấp hành Đảng bộ TP HCM lần thứ 11, sáng 7/12.",
+   "category": "thoi-su",
+   "keywords": [
+    "Trần Lưu Quang",
+    "TP HCM",
+    "di dời đại học",
+    "ùn tắc giao thông",
+    "chung cư cũ"
+   ],
+   "importance": 7,
+   "related": []
+  },
+  {
+   "id": "137787c34ea9f4aa",
+   "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf",
+   "source_id": "dw",
+   "published_at": "2026-12-06T23:26:00+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "US F-16 downed near Iran mistakenly targeted by own side, US says",
+   "title_vi": "Mỹ xác nhận máy bay F-16 bị bắn rơi gần Iran do quân đội nước này tự bắn nhầm",
+   "summary_vi": "Quân đội Mỹ cho biết đánh giá ban đầu cho thấy việc 'nhắm mục tiêu không chính xác' từ một máy bay khác của Mỹ đã khiến chiếc F-16 bị bắn rơi gần eo biển Hormuz hôm thứ Sáu, buộc phi công phải bật ghế phóng khẩn cấp. Bộ Chỉ huy Trung tâm Mỹ (CENTCOM) nói sự việc xảy ra trong môi trường tác chiến phức tạp, sau nhiều vụ máy bay không người lái và tên lửa của Lực lượng Vệ binh Cách mạng Iran (IRGC) nhằm vào tàu thương mại và lực lượng Mỹ. Phi công vẫn trong tình trạng ổn định, cuộc điều tra đầy đủ đang được tiến hành. Phát ngôn viên Lầu Năm Góc cũng thông báo sẽ không còn dùng thuật ngữ 'bắn nhầm quân mình' mà thay bằng 'nhắm mục tiêu không chính xác'.",
+   "category": "the-gioi",
+   "keywords": [
+    "F-16",
+    "Mỹ",
+    "Iran",
+    "eo biển Hormuz",
+    "CENTCOM"
+   ],
+   "importance": 6,
+   "related": [
+    {
+     "source_id": "bbc",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "title_orig": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
+    }
+   ]
+  },
+  {
+   "id": "8fddb83a77c591a4",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+   "source_id": "npr",
+   "published_at": "2026-12-06T17:13:38+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "title_vi": "Tòa tháp ở thủ đô Saudi Arabia bị tập kích, Houthi do Iran hậu thuẫn nhận trách nhiệm",
+   "summary_vi": "Tòa tháp Faisaliah tại Riyadh, tòa nhà cao tầng đầu tiên của Saudi Arabia, bị tấn công hôm Chủ nhật, nhiều khả năng bằng drone. Đây là lần đầu tòa tháp này bị trúng đòn tấn công trực tiếp, sau khi phiến quân Houthi ở Yemen dọa nhắm vào tòa tháp và trụ sở tập đoàn dầu khí Aramco. Houthi tuyên bố đây là hành động trả đũa vụ Saudi Arabia tấn công thủ đô Sanaa của Yemen do phiến quân này kiểm soát. Không có thương vong được ghi nhận.",
+   "category": "the-gioi",
+   "keywords": [
+    "Houthi",
+    "Saudi Arabia",
+    "Riyadh",
+    "Iran",
+    "Yemen"
+   ],
+   "importance": 7,
+   "related": []
+  },
+  {
+   "id": "bb6928ba60b8b96e",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "source_id": "npr",
+   "published_at": "2026-12-06T14:55:35+00:00",
+   "fetched_at": "2026-12-07T14:51:55.248480+00:00",
+   "title_orig": "Israeli strike kills Hamas military chief in Gaza",
+   "title_vi": "Israel không kích giết chỉ huy quân sự của Hamas tại Gaza",
+   "summary_vi": "Một cuộc không kích của Israel trước rạng sáng Chủ nhật đã trúng một căn hộ tại thành phố Gaza, giết chết Nafiz Subaih, 52 tuổi, người đứng đầu lực lượng quân sự của Hamas tại Gaza, cùng một số chỉ huy khác. Tổng cộng 6 người Palestine thiệt mạng, trong đó có 2 trẻ em, và 12 người bị thương theo Bộ Y tế Gaza. Thủ tướng Israel Benjamin Netanyahu và Bộ trưởng Quốc phòng Israel Katz xác nhận đã ra lệnh thực hiện cuộc tấn công. Vụ việc diễn ra trong lúc chính quyền Trump đang thúc đẩy kế hoạch buộc Hamas giải giáp và quân đội Israel rút khỏi Gaza.",
+   "category": "the-gioi",
+   "keywords": [
+    "Hamas",
+    "Israel",
+    "Gaza",
+    "Netanyahu",
+    "không kích"
+   ],
+   "importance": 7,
+   "related": []
+  }
+ ]
+}

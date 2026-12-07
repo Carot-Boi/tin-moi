@@ -1,0 +1,22 @@
+# Tin Mới: tổng hợp & dịch tin tức hằng ngày
+
+**Đọc `docs/PHUONG-AN.md` trước khi làm bất cứ việc gì.** File đó chứa mục tiêu, kiến trúc, các quyết định đã chốt, cấu trúc thư mục, data model và lộ trình.
+
+## Tóm tắt nhanh
+- Web PWA tĩnh trên Cloudflare Pages (khoá bằng Cloudflare Access), dùng cá nhân.
+- Pipeline Python chạy theo lịch trên GitHub Actions: RSS → loại trùng → Claude chấm điểm, dịch, tóm tắt tiếng Việt → JSON trong `data/` → deploy.
+- AI gọi qua gói Claude Pro (`claude -p`, token `CLAUDE_CODE_OAUTH_TOKEN`); lớp `pipeline/ai/` phải giữ khả năng đổi sang Anthropic API bằng cấu hình.
+- Đọc tiếng Việt bằng Web Speech API của trình duyệt.
+
+## Lệnh thường dùng (Windows)
+- Chạy thử không gọi AI: `.venv\Scripts\python -X utf8 -m pipeline.main --provider mock --max-items 15`
+- Chạy thật ít tin: `.venv\Scripts\python -X utf8 -m pipeline.main --max-items 5`
+- Build + xem web: `.venv\Scripts\python -m pipeline.build` rồi preview `tin-moi-web` (http://localhost:8000)
+- Trên Windows phải có `-X utf8` (console mặc định không in được tiếng Việt).
+
+## Quy ước
+- Giao tiếp với người dùng bằng **tiếng Việt**.
+- Cấu hình (nguồn tin, model, tần suất) nằm trong `config/`, prompt nằm trong `pipeline/prompts/`. Không viết cứng trong code.
+- Chỉ lưu tóm tắt + link gốc, không lưu toàn văn, không vượt paywall.
+- Không đưa token/khoá vào code hay commit; chỉ dùng GitHub Secrets.
+- Có quyết định mới → cập nhật mục "Nhật ký quyết định" và roadmap trong `docs/PHUONG-AN.md`.

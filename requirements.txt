@@ -1,0 +1,8 @@
+feedparser>=6.0
+httpx>=0.27
+pyyaml>=6.0
+rapidfuzz>=3.0
+trafilatura>=2.0
+tzdata  # múi giờ cho Windows
+# Chỉ cần khi chuyển sang ai.provider: anthropic_api
+# anthropic>=1.0
