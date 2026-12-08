@@ -531,7 +531,10 @@
       hint.textContent = "Chưa tìm thấy giọng tiếng Việt. Android: Cài đặt → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → cài dữ liệu tiếng Việt. iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt. Windows: Cài đặt → Thời gian & ngôn ngữ → Giọng nói → thêm Tiếng Việt (hoặc dùng trình duyệt Edge).";
       return;
     }
-    hint.hidden = true;
+    const natural = TTS.voices.some((v) => /natural|online|neural|google/i.test(v.name));
+    const desktop = !/android|iphone|ipad|mobile/i.test(navigator.userAgent);
+    hint.hidden = natural || !desktop;
+    hint.textContent = "Mẹo: mở trang bằng trình duyệt Microsoft Edge để có giọng Hoài My tự nhiên (giống podcast) cho mọi tin.";
     TTS.voices.forEach((v) => {
       const o = document.createElement("option");
       o.value = v.voiceURI;

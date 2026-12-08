@@ -44,7 +44,14 @@
     loadVoices() {
       if (!synth) return;
       const all = synth.getVoices();
-      this.voices = all.filter((v) => v.lang && v.lang.toLowerCase().replace("_", "-").startsWith("vi"));
+      // Ưu tiên giọng tự nhiên: HoaiMy (giống podcast, có trong trình duyệt Edge) → giọng "Natural"/"Online" → Google → còn lại
+      const score = (v) => {
+        const n = v.name.toLowerCase();
+        return (/hoaimy|hoài my/.test(n) ? 4 : 0) + (/natural|online|neural/.test(n) ? 2 : 0) + (/google/.test(n) ? 1 : 0);
+      };
+      this.voices = all
+        .filter((v) => v.lang && v.lang.toLowerCase().replace("_", "-").startsWith("vi"))
+        .sort((a, b) => score(b) - score(a));
       const saved = localStorage.getItem(LS.voice);
       this.voice = this.voices.find((v) => v.voiceURI === saved) || this.voices[0] || null;
       this.emit();

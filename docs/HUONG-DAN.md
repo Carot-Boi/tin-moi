@@ -44,6 +44,8 @@
 - Tin đã nghe hoặc đã mở bài gốc sẽ có tiêu đề nhạt màu hơn.
 
 ### Nghe đọc
+- Từng tin và "Nghe các tin đang hiển thị" dùng giọng có sẵn của trình duyệt. App tự chọn giọng tự nhiên nhất có trên máy.
+- **Trên máy tính, mở trang bằng trình duyệt Microsoft Edge** sẽ có giọng **Hoài My tự nhiên, giống hệt podcast**, cho mọi tin. Android dùng giọng Google, iPhone dùng giọng Linh.
 - **▶ Nghe các tin đang hiển thị**: đọc lần lượt các tin theo bộ lọc hiện tại (ví dụ chỉ "Kinh tế").
 - Thanh điều khiển dưới cùng: **1.0×** (bấm để đổi tốc độ), ⏮ ⏯ ⏭ ⏹.
 - Mặc định app **giữ màn hình sáng** khi đang đọc, vì phần lớn điện thoại sẽ dừng đọc khi tắt màn hình. Có thể tắt trong Cài đặt.

@@ -532,5 +532,6 @@ jobs:
 | 2026-12-08 | `data/latest.json` **không lưu trong git**, tạo lại mỗi lần build từ `data/articles/` + `data/digests/` + `data/status.json` (nhỏ) | Tránh repo phình to (~2–3 MB/ngày → ~0,5–1 MB/ngày) |
 | 2026-12-08 | **Podcast MP3** bằng edge-tts (giọng HoaiMy), đổi được sang Azure Speech bằng cấu hình | Giọng tự nhiên, miễn phí, không cần tài khoản; edge không chính thức nên có đường lui Azure và web tự về giọng máy khi lỗi |
 | 2026-12-08 | MP3 **không lưu git, không dùng R2**: deploy cùng web, tải lại từ `site_url` mỗi lần chạy | Repo không phình, không cần thêm dịch vụ |
+| 2026-12-08 | **Không** tạo MP3 cho từng tin; web ưu tiên giọng tự nhiên của trình duyệt (HoaiMy Online trên Edge) | Đo thử: edge-tts ~25–50 giây/tin, gần nửa số lần bị từ chối; ~300 tin/ngày sẽ vượt 2.000 phút Actions miễn phí và dễ bị chặn |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.
