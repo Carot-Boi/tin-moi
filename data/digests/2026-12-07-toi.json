@@ -56,5 +56,13 @@
    "text": "Cuối cùng là tin trong nước, Bí thư Thành ủy TP HCM Trần Lưu Quang cho biết thành phố sẽ di dời các trường đại học, bệnh viện lớn và cư dân chung cư cũ ra khu vực ngoại vi, đồng thời hạn chế xây cao ốc ở nơi đông dân để giảm ùn tắc giao thông. Quỹ đất sau di dời có thể dùng làm công viên, bãi đỗ xe hoặc công trình công cộng."
   }
  ],
- "outro": "Bản tin tối đến đây là hết, cảm ơn quý vị đã lắng nghe và hẹn gặp lại trong các bản tin tiếp theo."
+ "outro": "Bản tin tối đến đây là hết, cảm ơn quý vị đã lắng nghe và hẹn gặp lại trong các bản tin tiếp theo.",
+ "audio": {
+  "file": "audio/2026-12-07-toi.mp3",
+  "bytes": 1568160,
+  "duration_s": 261,
+  "voice": "vi-VN-HoaiMyNeural",
+  "provider": "edge",
+  "created_at": "2026-12-08T13:36:05.271003+00:00"
+ }
 }

@@ -56,5 +56,13 @@
    "text": "Về công nghệ trong nước, ngày 8 tháng 12, Viettel khai trương Trung tâm dữ liệu An Khánh ở Hà Nội và Trung tâm dữ liệu Hoàng Hoa Thám ở Thành phố Hồ Chí Minh. Hai trung tâm được thiết kế chuyên biệt cho trí tuệ nhân tạo, có tổng công suất 60 mê-ga-oát. Mạng lưới của Viettel nay gồm 17 trung tâm dữ liệu, chiếm gần 40% công suất trung tâm dữ liệu tại Việt Nam."
   }
  ],
- "outro": "Xin cảm ơn quý vị đã theo dõi, hẹn gặp lại trong bản tin tiếp theo."
+ "outro": "Xin cảm ơn quý vị đã theo dõi, hẹn gặp lại trong bản tin tiếp theo.",
+ "audio": {
+  "file": "audio/2026-12-08-toi.mp3",
+  "bytes": 1467216,
+  "duration_s": 245,
+  "voice": "vi-VN-HoaiMyNeural",
+  "provider": "edge",
+  "created_at": "2026-12-08T13:36:05.271003+00:00"
+ }
 }

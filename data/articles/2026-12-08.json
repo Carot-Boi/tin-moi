@@ -1,5 +1,367 @@
 [
  {
+  "id": "ae3d1c9631e106ab",
+  "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-08T13:33:28+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+  "title_vi": "Bà Alexandria Ocasio-Cortez tuyên bố tranh cử Thượng viện Mỹ năm 2028",
+  "summary_vi": "Dân biểu đảng Dân chủ Alexandria Ocasio-Cortez thông báo sẽ tranh cử một ghế Thượng viện của bang New York vào năm 2028. Thông báo được đưa ra sau khi Lãnh đạo phe thiểu số Thượng viện Chuck Schumer cho biết sẽ nghỉ hưu năm 2028, sau hơn 40 năm ở Quốc hội. Bà Ocasio-Cortez 37 tuổi, là thành viên Đảng Xã hội Dân chủ Mỹ và là gương mặt nổi bật của phe cấp tiến trong đảng Dân chủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ocasio-Cortez",
+   "Thượng viện Mỹ",
+   "Chuck Schumer",
+   "New York"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+    "title_orig": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la Casa Blanca"
+   }
+  ]
+ },
+ {
+  "id": "a1f912fab94b1d11",
+  "url": "https://thanhnien.vn/trung-quoc-gioi-thieu-truc-thang-chong-ngam-moi-z-20f-185261208152118027.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-08T13:33:00+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Trung Quốc giới thiệu trực thăng chống ngầm mới Z-20F",
+  "title_vi": "Trung Quốc giới thiệu trực thăng chống ngầm mới Z-20F",
+  "summary_vi": "Tại triển lãm hàng không lớn nhất của Trung Quốc ở Chu Hải, nước này giới thiệu trực thăng chống ngầm Z-20F hoạt động trên tàu chiến. Theo China Daily dẫn Hải quân Trung Quốc, máy bay có thể lắp trên tàu chiến cỡ vừa và lớn, mang ngư lôi, tên lửa chống hạm hạng nhẹ và nhiều thiết bị dò tìm tàu ngầm. Lâu nay năng lực chống ngầm trên không của hải quân nước này chủ yếu dựa vào trực thăng Z-9 và Ka-28 mua của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Z-20F",
+   "trực thăng chống ngầm",
+   "Hải quân",
+   "Chu Hải"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Dd3pIU1F1UkRmTm53RUlrMkl6TzE4VE1yY1g5anVDS1dyTE5qLTJVSUl3ZDFlRm9wcnJyak9kaGNRZEFoUEl4WXM4aGMtSkhzeEt0NTVkNW92Zw?oc=5",
+    "title_orig": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers"
+   }
+  ]
+ },
+ {
+  "id": "df3757efa496127d",
+  "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-une-coalition-europeenne-debloque-100-millions-d-euros-pour-proteger-la-population-civile-les-etats-unis-menacent-de-mettre-fin-a-leur-aide_6818765_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-08T13:29:53+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : une coalition européenne débloque 100 millions d’euros pour protéger la population civile ; les Etats-Unis menacent de mettre fin à leur aide",
+  "title_vi": "Liên minh châu Âu cấp 100 triệu euro bảo vệ dân thường Ukraine; Mỹ dọa chấm dứt viện trợ",
+  "summary_vi": "Một liên minh các nước châu Âu giải ngân 100 triệu euro để bảo vệ dân thường Ukraine. Một phần số tiền dùng để khẩn cấp xây các nơi trú ẩn di động, giúp người dân tránh các đợt không kích và sưởi ấm khi mất điện. Theo Wall Street Journal, Lầu Năm Góc đang soạn chỉ thị đình chỉ toàn bộ viện trợ quân sự cho Ukraine nếu ngân sách Mỹ rơi vào tình trạng đóng cửa chính phủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "châu Âu",
+   "viện trợ",
+   "Lầu Năm Góc"
+  ],
+  "importance": 8,
+  "related": []
+ },
+ {
+  "id": "d548c44896bffbd1",
+  "url": "https://www.vietnamplus.vn/mat-bang-du-an-nha-may-dien-hat-nhan-ninh-thuan-2-du-kien-ban-giao-vao-quy-1-nam-2027-post1153282.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-08T13:18:56+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Mặt bằng Dự án Nhà máy điện hạt nhân Ninh Thuận 2 dự kiến bàn giao vào quý 1 năm 2027",
+  "title_vi": "Mặt bằng Nhà máy điện hạt nhân Ninh Thuận 2 dự kiến bàn giao vào quý 1 năm 2027",
+  "summary_vi": "Chiều 8/12, Ủy ban Nhân dân tỉnh Khánh Hòa làm việc với Tập đoàn Công nghiệp-Năng lượng quốc gia Việt Nam về dự án này tại xã Vĩnh Hải. Dự kiến mặt bằng được bàn giao cho tập đoàn trong quý 1 năm 2027. Toàn dự án có khoảng 841 trường hợp bị ảnh hưởng, hơn 413 ha đất bị thu hồi, tổng kinh phí được phê duyệt khoảng 2.222 tỷ đồng. Ở khu nhà máy còn 35 trường hợp chưa nhận tiền và 528 ngôi mộ chưa di dời. Xã cho biết sẽ tiếp tục đối thoại, và cưỡng chế nếu cần theo quy định.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ninh Thuận 2",
+   "điện hạt nhân",
+   "Khánh Hòa",
+   "PVN"
+  ],
+  "importance": 7,
+  "related": []
+ },
+ {
+  "id": "73c98ad2128e19b8",
+  "url": "https://www.vietnamplus.vn/nganh-tai-chinh-han-quoc-tiep-tuc-chan-dong-vi-cac-vu-ro-ri-du-lieu-post1153285.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-08T13:13:14+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Ngành tài chính Hàn Quốc tiếp tục chấn động vì các vụ rò rỉ dữ liệu",
+  "title_vi": "Ngành tài chính Hàn Quốc tiếp tục chấn động vì các vụ rò rỉ dữ liệu",
+  "summary_vi": "Ngày 8/12, Hyundai Card cho biết thông tin cá nhân của khoảng 800.000 chủ cửa hàng bị xâm phạm trong một vụ nghi tấn công mạng. Công ty phát hiện sự cố ngày 6/12 và đã báo cáo cơ quan chức năng. Dữ liệu bị lộ gồm tên, địa chỉ, số điện thoại và email, còn số đăng ký cư trú và thông tin thẻ thì không. Công ty dự định bồi thường nếu có thiệt hại tài chính. Đây là sự cố mới nhất trong loạt vụ rò rỉ dữ liệu ở Hàn Quốc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hyundai Card",
+   "Hàn Quốc",
+   "rò rỉ dữ liệu",
+   "tấn công mạng"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "81885da759b14ff4",
+  "url": "https://dantri.com.vn/kinh-doanh/nhieu-ngan-hang-bat-ngo-giam-ca-ngan-ty-dong-chi-tieu-loi-nhuan-nam-20261208145213923.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-08T13:11:06+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Nhiều ngân hàng bất ngờ giảm cả ngàn tỷ đồng chỉ tiêu lợi nhuận năm",
+  "title_vi": "Nhiều ngân hàng bất ngờ giảm cả nghìn tỷ đồng chỉ tiêu lợi nhuận năm",
+  "summary_vi": "Do áp lực giảm lãi suất cho vay theo định hướng điều hành, một số ngân hàng đã hạ mục tiêu lợi nhuận trước thuế năm 2026 khoảng 10 đến 20%, tương ứng vài trăm đến hàng nghìn tỷ đồng. VietABank giảm mục tiêu từ 1.945 tỷ đồng xuống 1.745 tỷ đồng, tức giảm 10,3%. Vietbank giảm từ 2.100 tỷ đồng xuống 1.700 tỷ đồng, tức giảm 19%. Các ngân hàng nêu lý do là dành nguồn lực cho tín dụng ưu đãi và kiểm soát chất lượng tăng trưởng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân hàng",
+   "lợi nhuận",
+   "VietABank",
+   "Vietbank",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "4b8c3b568aa3158c",
+  "url": "https://thanhnien.vn/trung-quoc-phan-ung-gay-gat-cao-buoc-vu-khi-hoa-khong-gian-185261208163701497.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-08T13:11:00+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Trung Quốc phản ứng gay gắt cáo buộc vũ khí hóa không gian",
+  "title_vi": "Trung Quốc phản ứng gay gắt trước cáo buộc vũ khí hóa không gian",
+  "summary_vi": "Phát ngôn viên Bộ Quốc phòng Trung Quốc Tưởng Bân phản đối việc thổi phồng cái gọi là mối đe dọa từ Trung Quốc trong không gian. Ông kêu gọi các nước từ bỏ tư duy Chiến tranh Lạnh. Phát biểu này đưa ra sau thông tin Reuters ngày 2/12 rằng Trung Quốc thử nghiệm vũ khí không gian trên quỹ đạo thấp hồi tháng 10. Đô đốc Samuel Paparo của Mỹ đã đề cập vụ việc ngày 5/12. Bộ trưởng Không quân Mỹ Troy Meink xác nhận Mỹ cũng bắt đầu thử nghiệm vũ khí không gian.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Mỹ",
+   "vũ khí không gian",
+   "Tưởng Bân"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "14b62fd20ae22c42",
+  "url": "https://thanhnien.vn/thu-tuong-nhat-cong-bo-ke-hoach-phat-tien-cho-nguoi-lao-dong-185261207201528643.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-08T13:11:00+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Thủ tướng Nhật công bố kế hoạch phát tiền cho người lao động",
+  "title_vi": "Thủ tướng Nhật công bố kế hoạch trợ cấp tiền mặt cho người lao động",
+  "summary_vi": "Ngày 7/12, Thủ tướng Nhật Bản Takaichi Sanae cho biết chính phủ có kế hoạch trợ cấp tiền mặt cho người lao động thu nhập thấp và trung bình. Chương trình dự kiến triển khai đầy đủ vào năm tài chính 2029, với mức hỗ trợ tới 280.000 yen mỗi năm cho hộ hai thu nhập và hai con. Chương trình được triển khai một phần trong các năm tài chính 2027 và 2028. Nó nối tiếp kế hoạch giảm thuế tiêu thụ thực phẩm và đồ uống từ 8% xuống 1% trong hai năm, bắt đầu từ tháng 4/2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "Takaichi Sanae",
+   "trợ cấp",
+   "thuế tiêu thụ"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "43a7ec47ae990faf",
+  "url": "https://thanhnien.vn/thuc-day-hop-tac-quoc-phong-viet-nam-algeria-185261208190329167.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-08T13:06:00+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Thúc đẩy hợp tác quốc phòng Việt Nam - Algeria",
+  "title_vi": "Thúc đẩy hợp tác quốc phòng Việt Nam - Algeria",
+  "summary_vi": "Chiều 8/12, Đại tướng Phan Văn Giang, Bộ trưởng Bộ Quốc phòng, hội đàm với Đại tướng Said Chanegriha, Tổng tham mưu trưởng Quân đội Algeria, đang thăm chính thức Việt Nam và dự Triển lãm Quốc phòng quốc tế Việt Nam 2026. Hai bên nhất trí đẩy mạnh trao đổi đoàn, đào tạo, công nghiệp quốc phòng và nhiều lĩnh vực khác. Hai nước đã nâng cấp quan hệ lên Đối tác chiến lược vào tháng 11/2025. Kết thúc hội đàm, hai bộ trưởng ký bản ghi nhớ về hợp tác quốc phòng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "Algeria",
+   "hợp tác quốc phòng",
+   "Phan Văn Giang"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "da455a9de4ea1b4b",
+  "url": "https://tass.com/world/2231317",
+  "source_id": "tass",
+  "published_at": "2026-12-08T13:01:32+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Zelensky complains US not giving Ukraine missiles for air defenses since September",
+  "title_vi": "Ông Zelensky nói Mỹ không cấp tên lửa đánh chặn cho Ukraine từ tháng 9",
+  "summary_vi": "Tổng thống Ukraine Volodymyr Zelensky nói với tờ The Daily Telegraph rằng Ukraine chưa nhận được tên lửa đánh chặn cho phòng không từ Mỹ kể từ tháng 9. Ông cho biết phía Ukraine hy vọng sẽ nhận được nhưng đến nay chưa có. Trước đó, ngày 15 tháng 10, CNN đưa tin Ukraine đã cạn kiệt loại tên lửa này. Ông Zelensky cũng từng phàn nàn về việc chậm giao các tên lửa do EU mua qua chương trình PURL.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Ukraine",
+   "Mỹ",
+   "tên lửa đánh chặn",
+   "phòng không"
+  ],
+  "importance": 7,
+  "related": []
+ },
+ {
+  "id": "29cf56a766f296ce",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377321/china-urges-poland-help-bridge-divide-eu-era-global-uncertainty",
+  "source_id": "scmp",
+  "published_at": "2026-12-08T13:00:14+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "China urges Poland to help bridge divide with EU in era of global uncertainty",
+  "title_vi": "Ông Tập Cận Bình đề nghị Ba Lan giúp thu hẹp khác biệt giữa Trung Quốc và EU",
+  "summary_vi": "Trong cuộc hội đàm tại Bắc Kinh hôm thứ Ba với Thủ tướng Ba Lan Donald Tusk, Chủ tịch Trung Quốc Tập Cận Bình cho rằng tăng cường hợp tác giữa Bắc Kinh và Brussels là đặc biệt quan trọng khi bất định toàn cầu gia tăng. Theo thông cáo của Bộ Ngoại giao Trung Quốc, ông nói nhiều khác biệt giữa Trung Quốc và châu Âu chỉ là tạm thời và có thể giải quyết trong quá trình phát triển. Ông cũng kêu gọi tăng cường liên lạc giữa Bắc Kinh và Warsaw.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "Donald Tusk",
+   "Ba Lan",
+   "Trung Quốc",
+   "EU"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "bc0eb540a53a1848",
+  "url": "https://www.vietnamplus.vn/eu-siet-quy-dinh-canh-tranh-ve-dien-toan-dam-may-voi-amazon-va-microsoft-post1153283.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-08T12:58:02+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "EU siết quy định cạnh tranh về điện toán đám mây với Amazon và Microsoft",
+  "title_vi": "EU siết quy định cạnh tranh với dịch vụ điện toán đám mây của Amazon và Microsoft",
+  "summary_vi": "Ngày 8/12, Liên minh châu Âu quyết định áp dụng quy định cạnh tranh chặt chẽ hơn với Amazon Web Services và Microsoft Azure, dựa trên vị thế chi phối thị trường. Hai dịch vụ này phải tuân thủ các nghĩa vụ nghiêm ngặt hơn theo Đạo luật Thị trường Kỹ thuật số, trong vòng 6 tháng. Amazon cho biết sẽ kháng nghị. Microsoft chỉ trích Ủy ban châu Âu chưa đánh giá đúng vị thế của Google.",
+  "category": "cong-nghe",
+  "keywords": [
+   "EU",
+   "Amazon",
+   "Microsoft",
+   "điện toán đám mây",
+   "Đạo luật Thị trường Kỹ thuật số"
+  ],
+  "importance": 7,
+  "related": []
+ },
+ {
+  "id": "80026e211e298c69",
+  "url": "https://www.vietnamplus.vn/openai-va-anthropic-tranh-luan-ve-nguong-kiem-soat-toc-do-phat-trien-ai-post1153279.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-08T12:57:34+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "OpenAI và Anthropic tranh luận về ngưỡng kiểm soát tốc độ phát triển AI",
+  "title_vi": "OpenAI và Anthropic tranh luận về ngưỡng kiểm soát tốc độ phát triển AI",
+  "summary_vi": "OpenAI và Anthropic lần đầu công bố các số liệu về tốc độ phát triển mô hình trí tuệ nhân tạo, nhưng chưa thống nhất về đơn vị đo lẫn ngưỡng để giảm tốc. OpenAI đã tạm đình chỉ một phần các đợt huấn luyện vào tháng 8 và tháng 9, còn Anthropic lùi giai đoạn tăng tốc tiếp theo sang tháng 1 năm 2027. Google chưa tiết lộ chỉ số nào. Ngày 7 tháng 12, các nhà lập pháp bang California đề xuất dự luật trao quyền cho chuyên gia đánh giá độc lập đình chỉ việc huấn luyện hoặc phát hành một số mô hình AI.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "Anthropic",
+   "trí tuệ nhân tạo",
+   "California",
+   "an toàn AI"
+  ],
+  "importance": 7,
+  "related": []
+ },
+ {
+  "id": "b586cf3ef00898cb",
+  "url": "https://www.france24.com/en/middle-east/20261208-crimson-thread-israeli-barrier-west-bank-disrupting-palestinian-life",
+  "source_id": "france24",
+  "published_at": "2026-12-08T12:55:10+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "‘Crimson Thread’: How an Israeli barrier in the West Bank is disrupting Palestinian life",
+  "title_vi": "Israel xây hàng rào mới ở Thung lũng Jordan, người Palestine lo mất đất",
+  "summary_vi": "Israel đang xây một hàng rào mới ở phía bắc Thung lũng Jordan, thuộc Bờ Tây bị chiếm đóng. Dự án thường được gọi là \"Sợi chỉ đỏ thắm\", với mục đích được nêu là ngăn buôn lậu vũ khí từ Jordan. Theo tổ chức Kerem Navot, Israel đã chiếm hơn 1.000 dunam đất, tương đương 100 héc-ta, vào tháng 11 năm 2025, phần lớn là đất tư nhân. Người dân và các tổ chức phi chính phủ cho rằng hàng rào cắt lối vào hàng nghìn héc-ta đất và nhằm đẩy thêm người Palestine khỏi đất của họ. Cư dân và hội đồng địa phương đã kiện lên Tòa án Tối cao Israel hồi tháng 1 năm 2026, nhưng tòa chưa có phán quyết cuối cùng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Bờ Tây",
+   "Thung lũng Jordan",
+   "Palestine",
+   "hàng rào"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "1d73d9fe30ba5bd3",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/08/l-intelligence-artificielle-est-une-pression-supplementaire-sur-les-ressources-en-eau-dans-le-monde-alerte-le-secretaire-general-de-l-onu_6819476_3244.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-08T12:55:09+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "L’IA est « une pression supplémentaire » sur les ressources en eau dans le monde, alerte l’ONU",
+  "title_vi": "Liên Hợp Quốc cảnh báo AI tạo thêm áp lực lên tài nguyên nước toàn cầu",
+  "summary_vi": "Phát biểu tại hội nghị của Liên Hợp Quốc về nước, Tổng thư ký Antonio Guterres cảnh báo các áp lực lên nguồn nước đang tăng lên. Ông nêu AI cùng biến đổi khí hậu, ô nhiễm, tiêu thụ quá mức và xung đột.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Antonio Guterres",
+   "AI",
+   "tài nguyên nước"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "f63ad45413e83197",
+  "url": "https://dantri.com.vn/kinh-doanh/cuc-thue-du-kien-bo-sung-so-ho-chieu-de-tra-cuu-hoan-xuat-canh-20261208193432136.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-08T12:53:48+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Cục Thuế dự kiến bổ sung số hộ chiếu để tra cứu hoãn xuất cảnh",
+  "title_vi": "Cục Thuế dự kiến bổ sung số hộ chiếu để tra cứu thông tin tạm hoãn xuất cảnh",
+  "summary_vi": "Ngày 8 tháng 12, Cục Thuế thuộc Bộ Tài chính họp báo về việc tạm hoãn xuất cảnh với người chưa hoàn thành nghĩa vụ thuế. Phó Cục trưởng Mai Sơn cho biết ngành thuế dự kiến bổ sung trường số hộ chiếu trên VNeID hoặc website của ngành để người dân tra cứu. Thông tin cảnh báo tạm hoãn xuất cảnh sẽ được tích hợp trên ứng dụng VNeID ngay trong tháng 12. Ngành thuế đang ưu tiên hỗ trợ kiều bào dịp Tết Nguyên đán 2027, bố trí cán bộ tại một số cửa khẩu và sân bay, duy trì đường dây nóng 24/7. Kiều bào có thể ủy quyền cho người khác xử lý vướng mắc về thuế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục Thuế",
+   "tạm hoãn xuất cảnh",
+   "VNeID",
+   "kiều bào",
+   "hộ chiếu"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "9363a5e1ff856af2",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUk1ndDVfM1hIa09YX3hxWm5EOXdzc1hkWW44dmFPNDl2MmJucXlNY0M3VHF0Qy0zNmVIZ1RvNXhrLUNjbUVnaTllV0xLNjl6TllWVnpPb19CcWppeW9reTJhTmRydFpsRDNBUzRoenBibG52Zzl3UkI3WFJpXzl0eFgxX2VxOV9JVHJDUEN1MTJhblZ5WVBVM2c5TFREcVNCMktxaU1rWjhESHg4ZkVKbERkUXp5eE96bXJhb2J5Z3V0Rk0?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-08T12:43:07+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Airline profits set for extended slide on record jet fuel costs, IATA says",
+  "title_vi": "IATA: Lợi nhuận hàng không tiếp tục giảm do chi phí nhiên liệu máy bay cao kỷ lục",
+  "summary_vi": "Theo Hiệp hội Vận tải Hàng không Quốc tế, lợi nhuận của các hãng hàng không sẽ tiếp tục giảm do chi phí nhiên liệu máy bay ở mức cao kỷ lục.",
+  "category": "kinh-te",
+  "keywords": [
+   "IATA",
+   "hàng không",
+   "nhiên liệu máy bay"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "1754e941d8b89fdb",
+  "url": "https://en.yna.co.kr/view/AEN20261208004652315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-08T12:42:44+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "(2nd LD) Ruling party to introduce chief justice's impeachment motion Wednesday",
+  "title_vi": "Đảng cầm quyền Hàn Quốc đệ trình đề nghị luận tội Chánh án Tòa án Tối cao",
+  "summary_vi": "Đảng Dân chủ cầm quyền ở Hàn Quốc cho biết sẽ đệ trình đề nghị luận tội Chánh án Tòa án Tối cao Cho Hee-dae vào sáng thứ Tư, bất chấp sự phản đối của nhiều thẩm phán. Đảng này nêu sáu căn cứ, trong đó có việc ông Cho bị cho là không bảo vệ độc lập tư pháp trong vụ ban bố thiết quân luật năm 2024 của cựu Tổng thống Yoon Suk Yeol. Đảng Dân chủ muốn bỏ phiếu trong khoảng từ thứ Năm đến thứ Bảy. Đảng đối lập Quyền lực Nhân dân cáo buộc động cơ chính trị và cân nhắc tẩy chay mọi hoạt động của Quốc hội. Đảng Dân chủ hiện có 161 ghế trong Quốc hội 300 ghế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Cho Hee-dae",
+   "luận tội",
+   "Đảng Dân chủ",
+   "Tòa án Tối cao"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
   "id": "b463df56bc86df36",
   "url": "https://asia.nikkei.com/politics/international-relations/vietnam-s-capital-to-build-86-floor-trump-tower-next-year",
   "source_id": "nikkei",
@@ -115,6 +477,69 @@
    "Hà Nội"
   ],
   "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-post1153291.vnp",
+    "title_orig": "Hội nghị Người Việt Nam ở nước ngoài toàn thế giới lần thứ 5"
+   }
+  ]
+ },
+ {
+  "id": "b8ef2fe146a855b6",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-08T12:39:54+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "US government plane travels to Russia for second time in three days",
+  "title_vi": "Máy bay chính phủ Mỹ bay tới Nga lần thứ hai trong ba ngày",
+  "summary_vi": "Theo Reuters, một máy bay của chính phủ Mỹ đã bay tới Nga lần thứ hai trong vòng ba ngày. Dữ liệu cung cấp không nêu thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Nga",
+   "máy bay chính phủ"
+  ],
+  "importance": 5,
+  "related": []
+ },
+ {
+  "id": "ae94b402550a64df",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-08T12:37:52+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
+  "title_vi": "EU cân nhắc cấm sàn tiền số KuCoin tại Nga trong gói trừng phạt mới",
+  "summary_vi": "Theo một tài liệu mà Reuters nắm được, Liên minh châu Âu đang xem xét đưa lệnh cấm sàn giao dịch tiền số KuCoin hoạt động tại Nga vào gói trừng phạt nhắm vào Nga.",
+  "category": "tai-chinh",
+  "keywords": [
+   "EU",
+   "KuCoin",
+   "trừng phạt",
+   "Nga",
+   "tiền số"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "c373f81d16de0a1d",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-08T12:36:36+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Gold steady ahead of Fed rate call, US inflation data",
+  "title_vi": "Giá vàng đi ngang trước quyết định lãi suất của Fed và số liệu lạm phát Mỹ",
+  "summary_vi": "Theo Reuters, giá vàng ít biến động trong lúc thị trường chờ quyết định lãi suất của Cục Dự trữ Liên bang Mỹ và số liệu lạm phát của nước này.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "lãi suất",
+   "lạm phát Mỹ"
+  ],
+  "importance": 6,
   "related": []
  },
  {
@@ -395,6 +820,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
     "title_orig": "Two years after Assad, optimism gives way to realism in Syria"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-desillusions-de-la-revolution-economique-nous-n-avions-pas-imagine-que-notre-situation-deviendrait-aussi-compliquee_6819483_3210.html",
+    "title_orig": "En Syrie, les désillusions de la révolution économique : « Nous n’avions pas imaginé que notre situation deviendrait aussi compliquée »"
    }
   ]
  },
@@ -608,6 +1038,90 @@
   ]
  },
  {
+  "id": "c11f2c1bdd7f0766",
+  "url": "https://vnexpress.net/viet-nam-dang-chuyen-dich-san-xuat-dien-tu-gia-tri-cao-5153596.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-08T04:00:00+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "'Việt Nam đang chuyển dịch sản xuất điện tử giá trị cao'",
+  "title_vi": "Việt Nam đang chuyển dịch sang sản xuất điện tử giá trị cao",
+  "summary_vi": "Ông Tony Ng, Phó chủ tịch phát triển kinh doanh khu vực châu Á - Thái Bình Dương của DigiKey, nhận định Việt Nam có nhiều dư địa mở rộng sang nghiên cứu, phát triển và sản xuất điện tử giá trị cao, thay vì chỉ dựa vào chi phí thấp. Theo Cục Thống kê, 9 tháng đầu năm xuất khẩu máy vi tính, sản phẩm điện tử và linh kiện đạt 123,66 tỷ USD, tăng 59,6%. Nhập khẩu nhóm hàng này đạt 188,94 tỷ USD, tăng 71,7%, tương ứng nhập siêu 65,28 tỷ USD. Nâng cao tỷ lệ nội địa hóa vẫn là thách thức.",
+  "category": "kinh-te",
+  "keywords": [
+   "DigiKey",
+   "Việt Nam",
+   "điện tử",
+   "xuất khẩu",
+   "Tony Ng"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "8ac394e727253a26",
+  "url": "https://vnexpress.net/bi-can-tu-nguyen-nhan-toi-se-duoc-biet-muc-hinh-phat-vks-du-kien-de-nghi-5153242.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-08T03:53:36+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Bị can tự nguyện nhận tội sẽ được biết mức hình phạt VKS dự kiến đề nghị",
+  "title_vi": "Bị can tự nguyện nhận tội sẽ được biết mức hình phạt Viện kiểm sát dự kiến đề nghị",
+  "summary_vi": "Bộ luật Tố tụng hình sự 2026, có hiệu lực từ ngày 1 tháng 3 năm 2027, lần đầu dành riêng một chương cho vụ án có bị can, bị cáo tự nguyện nhận tội và chấp nhận hình phạt được đề nghị. Ở giai đoạn truy tố, nếu bị can tiếp tục nhận tội, kiểm sát viên sẽ thông báo mức hình phạt dự kiến đề nghị tòa áp dụng, có thể dưới khung hình phạt. Việc ghi nhận lời nhận tội phải có kiểm sát viên và người bào chữa hoặc người chứng kiến, đồng thời được ghi âm hoặc ghi hình. Khi xét xử, tòa phải xem xét tính tự nguyện và tính hợp pháp của biên bản, cùng kết quả khắc phục hậu quả.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ luật Tố tụng hình sự 2026",
+   "nhận tội",
+   "Viện kiểm sát",
+   "hình phạt"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "8be9a70aee005a7d",
+  "url": "https://vnexpress.net/ha-noi-se-lam-pho-di-bo-tren-cao-khi-tau-dung-chay-qua-pho-co-5153579.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-08T03:52:19+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Hà Nội sẽ làm phố đi bộ trên cao khi tàu dừng chạy qua phố cổ",
+  "title_vi": "Hà Nội sẽ làm phố đi bộ trên cao khi tàu ngừng chạy qua phố cổ",
+  "summary_vi": "Ngày 7 tháng 12, UBND phường Hoàn Kiếm công bố quyết định phê duyệt thiết kế đô thị riêng khu vực vòm cầu Phùng Hưng và Gầm Cầu, tỷ lệ 1/500. Đồ án định hướng khai thác 131 vòm cầu đường sắt thành không gian văn hóa, nghệ thuật, thương mại, dịch vụ và du lịch. Khu vực nghiên cứu rộng khoảng 10 héc-ta, gồm 127 vòm cầu đá và 4 cầu chui, chia thành 5 đoạn với chức năng riêng. Các vòm cầu có thể được đục thông nhưng tuyệt đối không làm hư hại kết cấu gốc. Khi tàu dừng hẳn, thành phố sẽ nghiên cứu chuyển mặt cầu dẫn thành tuyến đi bộ và không gian công cộng trên cao.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "vòm cầu Phùng Hưng",
+   "Gầm Cầu",
+   "phố đi bộ",
+   "ga Long Biên"
+  ],
+  "importance": 5,
+  "related": []
+ },
+ {
+  "id": "9640760be2fb4f43",
+  "url": "https://vnexpress.net/ong-trump-muon-thieu-nien-13-tuoi-danh-chet-dau-bep-goc-hoa-tra-gia-dat-hon-5153588.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-08T03:46:07+00:00",
+  "fetched_at": "2026-12-08T13:36:05.271003+00:00",
+  "title_orig": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa 'trả giá đắt hơn'",
+  "title_vi": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải trả giá đắt hơn",
+  "summary_vi": "Ngày 7/12, Tổng thống Mỹ Donald Trump nói nghi phạm Christopher Rodriguez sẽ chỉ phải ngồi tù rất ngắn và cho rằng cần trừng trị nặng hơn. Rodriguez bị cáo buộc tung đòn chí mạng vào đầu bếp Jacky Liang ngày 25/11 ở Brooklyn, khi 12 tuổi, và vừa tròn 13 tuổi hôm 4/12. Theo luật bang, vụ án được xử tại Tòa Gia đình, mức án tối đa ban đầu là 18 tháng, có thể gia hạn đến khi nghi phạm 21 tuổi. Ông Trump cho biết đã trao đổi với Thị trưởng New York Zohran Mamdani về visa cho 12 người thân của ông Liang đến dự tang lễ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Jacky Liang",
+   "New York",
+   "Brooklyn"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime",
+    "title_orig": "Was it because he was Chinese? New York subway murder heightens concerns about hate crime"
+   }
+  ]
+ },
+ {
   "id": "7a9d1b859a924e6c",
   "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc",
@@ -634,6 +1148,11 @@
     "source_id": "theverge",
     "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
     "title_orig": "Here are the first photos from NASA’s new Roman Space Telescope"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
+    "title_orig": "NASA’s new telescope captures 300 million stars in an image"
    }
   ]
  }
