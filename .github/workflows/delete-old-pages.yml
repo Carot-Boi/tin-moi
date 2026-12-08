@@ -1,0 +1,13 @@
+name: Xoá dự án Pages cũ (chạy một lần)
+on:
+  workflow_dispatch: {}
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project delete tin-moi --yes
