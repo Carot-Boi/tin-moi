@@ -93,8 +93,8 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo Carot-Boi/tin-moi
 
 ### Bước 3: Cloudflare (dùng tài khoản bạn đã có)
 
-> ✅ Đã xong (08/12/2026). Địa chỉ trang: **https://tin-moi-2a3.pages.dev** (tên `tin-moi.pages.dev` đã có người khác dùng nên Cloudflare tự thêm đuôi `-2a3`).
-Dự án Pages `tin-moi` đã được tạo (08/12/2026). Nếu cần tạo lại trên tài khoản khác: `npx wrangler pages project create tin-moi --production-branch=main`. Cần 2 thông tin:
+> ✅ Đã xong (08/12/2026). Địa chỉ trang: **https://bantinmoi.pages.dev** (dự án Cloudflare Pages tên `bantinmoi`; các tên `tin-moi`, `tinmoi` đã có người khác dùng).
+Dự án Pages `bantinmoi` đã được tạo (08/12/2026). Muốn tạo dự án với tên khác hoặc deploy lại web mà không tốn hạn mức Claude: GitHub → Actions → **Tạo / deploy lại trang (không gọi AI)** → Run workflow (nhớ đổi `--project-name` trong `update.yml` cho khớp). Cần 2 thông tin:
 
 1. **Account ID**: vào https://dash.cloudflare.com → menu trái **Workers & Pages** → cột bên phải có **Account ID** → copy, rồi chạy lệnh dưới và dán khi được hỏi:
 
@@ -117,10 +117,12 @@ Kiểm tra đủ 3 secret:
 gh secret list --repo Carot-Boi/tin-moi
 ```
 
-### Bước 4: Khoá trang chỉ mình bạn xem (Cloudflare Access)
+### Bước 4 (tuỳ chọn, hiện KHÔNG dùng): Khoá trang chỉ mình bạn xem (Cloudflare Access)
+
+> Theo lựa chọn ngày 08/12/2026, trang để **công khai** (chỉ có tin tóm tắt, không có dữ liệu cá nhân). Làm bước này nếu sau này muốn khoá lại.
 1. Cloudflare → menu trái **Zero Trust** → chọn gói **Free** (có thể phải nhập thẻ để xác minh; gói Free không mất phí).
 2. **Access** → **Applications** → **Add an application** → **Self-hosted**.
-3. **Application name:** `Tin Mới` · **Domain:** `tin-moi-2a3.pages.dev` (thêm một dòng nữa `*.tin-moi-2a3.pages.dev` để khoá cả các bản xem trước).
+3. **Application name:** `Tin Mới` · **Domain:** `bantinmoi.pages.dev` (thêm một dòng nữa `*.bantinmoi.pages.dev` để khoá cả các bản xem trước).
 4. **Policy:** tên `Chỉ tôi` · Action **Allow** · Include → **Emails** → nhập email của bạn.
 5. **Login methods:** để **One-time PIN** (mã gửi về email) → lưu.
 
@@ -131,7 +133,7 @@ Báo Claude "đã thêm secret" để Claude bật lại workflow và theo dõi 
 1. Repo GitHub → tab **Actions** → **Cập nhật tin** → **Enable workflow** (nếu đang tắt).
 2. **Run workflow** → **Run workflow**.
 3. Chờ 3–5 phút đến khi có dấu ✅ xanh.
-4. Mở **https://tin-moi-2a3.pages.dev** trên điện thoại → đăng nhập email → xem tin → cài lên màn hình chính (Phần A).
+4. Mở **https://bantinmoi.pages.dev** trên điện thoại → xem tin → cài lên màn hình chính (Phần A).
 
 Xong. Từ giờ hệ thống **tự chạy mỗi 2 giờ**. Nếu một lần chạy lỗi, GitHub sẽ gửi email báo cho bạn.
 
@@ -183,7 +185,7 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 | Log: lỗi giới hạn / rate limit | Chạm hạn mức gói Pro (dùng chung với việc chat) | Tự hồi sau vài giờ. Giảm `max_items_per_run`, giãn `cron` (3–4 giờ/lần), hoặc chuyển sang API |
 | Một báo không có tin | Báo đổi RSS hoặc chặn truy cập | ⚙ → Tình trạng nguồn tin để xem báo nào lỗi; sửa URL trong `sources.yaml` hoặc tắt nguồn đó |
 | Reuters/AP/CNN/Kyodo thỉnh thoảng lỗi `HTTP 429` | Google News tạm giới hạn | Không cần làm gì, lần sau tự lấy lại |
-| Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `tin-moi` | Kiểm tra lại Bước 3 |
+| Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `bantinmoi` | Kiểm tra lại Bước 3 |
 | Không nghe được / giọng nước ngoài | Máy chưa có giọng tiếng Việt | Phần A → Nghe đọc |
 | Điện thoại dừng đọc khi tắt màn hình | Giới hạn của trình duyệt điện thoại | Bật "Giữ màn hình sáng" (mặc định đã bật) |
 | Giao diện chưa đổi sau khi cập nhật | Trình duyệt giữ bản cũ | Đóng app mở lại (app tự tải bản mới); hoặc kéo để tải lại |

@@ -1,6 +1,6 @@
 # BÁO CÁO TIẾN ĐỘ: DỰ ÁN "TIN MỚI"
 
-> Cập nhật 08/12/2026 · Người thực hiện: Claude · Trạng thái: **Đã chạy trên cloud**: GitHub Actions cập nhật mỗi 2 giờ, web tại **https://tin-moi-2a3.pages.dev**. Còn lại: khoá trang bằng Cloudflare Access ([HUONG-DAN.md, Bước 4](HUONG-DAN.md#bước-4-khoá-trang-chỉ-mình-bạn-xem-cloudflare-access)).
+> Cập nhật 08/12/2026 · Người thực hiện: Claude · Trạng thái: **Đang chạy trên cloud**: GitHub Actions cập nhật mỗi 2 giờ, web công khai tại **https://bantinmoi.pages.dev**.
 
 ---
 
@@ -96,7 +96,7 @@ Ví dụ chất lượng:
 | Hạn chế | Mức độ | Ghi chú |
 |---|---|---|
 | ~~Chưa chạy trên cloud~~ | Xong 08/12 | Lần chạy cloud đầu tiên: 357 tin, tóm tắt 25, bản tin tối, 101 giây |
-| **Trang chưa khoá đăng nhập** | Nên làm | Cloudflare Access (HUONG-DAN, Bước 4) |
+| Trang để công khai | Theo lựa chọn | Chỉ có tin tóm tắt; muốn khoá thì xem HUONG-DAN, Bước 4 |
 | Mức tiêu hao hạn mức gói Pro chưa đo được | Trung bình | Khoảng 25–40 lần gọi Claude mỗi ngày. Theo dõi vài ngày đầu; nếu ảnh hưởng việc chat thì giãn lịch hoặc giảm số tin |
 | Google News đôi khi trả 429 | Thấp | Đã có thử lại; nguồn lỗi được bỏ qua, lượt sau tự lấy lại |
 | Giọng đọc phụ thuộc thiết bị | Thấp | Chất lượng giọng tuỳ máy; giọng tự nhiên hơn cần dịch vụ TTS (giai đoạn sau) |

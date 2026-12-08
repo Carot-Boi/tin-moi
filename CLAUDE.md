@@ -3,7 +3,7 @@
 **Đọc `docs/PHUONG-AN.md` trước khi làm bất cứ việc gì** (tiến độ mới nhất: `docs/BAO-CAO.md`; hướng dẫn cho người dùng: `docs/HUONG-DAN.md` — cập nhật khi thêm tính năng). File đó chứa mục tiêu, kiến trúc, các quyết định đã chốt, cấu trúc thư mục, data model và lộ trình.
 
 ## Tóm tắt nhanh
-- Web PWA tĩnh trên Cloudflare Pages (khoá bằng Cloudflare Access), dùng cá nhân.
+- Web PWA tĩnh trên Cloudflare Pages, dự án `bantinmoi` → https://bantinmoi.pages.dev (công khai, không khoá). Repo: github.com/Carot-Boi/tin-moi (private).
 - Pipeline Python chạy theo lịch trên GitHub Actions: RSS → loại trùng → Claude chấm điểm, dịch, tóm tắt tiếng Việt → JSON trong `data/` → deploy.
 - AI gọi qua gói Claude Pro (`claude -p`, token `CLAUDE_CODE_OAUTH_TOKEN`); lớp `pipeline/ai/` phải giữ khả năng đổi sang Anthropic API bằng cấu hình.
 - Đọc tiếng Việt bằng Web Speech API của trình duyệt.

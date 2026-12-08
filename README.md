@@ -73,13 +73,13 @@ Làm **một lần**. Tất cả đều miễn phí.
 ### Bước 4: Khoá trang bằng đăng nhập (Cloudflare Access)
 1. Cloudflare → **Zero Trust** (chọn gói Free).
 2. **Access → Applications → Add an application → Self-hosted**.
-3. Domain: `tin-moi-2a3.pages.dev` (và thêm `*.tin-moi-2a3.pages.dev` để khoá cả các bản xem trước).
+3. Domain: `bantinmoi.pages.dev` (và thêm `*.bantinmoi.pages.dev` để khoá cả các bản xem trước).
 4. Policy: **Allow** · Include → **Emails** → nhập email của bạn.
 5. Đăng nhập bằng **One-time PIN** (mã gửi về email).
 
 ### Bước 5: Chạy lần đầu
 - Repo GitHub → tab **Actions** → **Cập nhật tin** → **Run workflow**.
-- Sau vài phút, mở `https://tin-moi-2a3.pages.dev` → nhập email → nhập mã → xem tin.
+- Sau vài phút, mở `https://bantinmoi.pages.dev` → nhập email → nhập mã → xem tin.
 - Từ đó, hệ thống tự chạy **mỗi 2 giờ**.
 
 ### Cài lên điện thoại

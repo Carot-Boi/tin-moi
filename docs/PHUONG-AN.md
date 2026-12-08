@@ -523,5 +523,9 @@ jobs:
 | 2026-12-07 | Từ khoá theo dõi, tin đã lưu, tin đã xem lưu bằng localStorage trên từng thiết bị | Đồng bộ đa thiết bị để giai đoạn sau (Cloudflare D1) |
 | 2026-12-07 | Lưu `source_status` (số tin / lỗi từng nguồn) trong latest.json, hiện ở Cài đặt | Theo dõi sức khoẻ hệ thống không cần xem log |
 | 2026-12-07 | Thêm unit test (`tests/`) + workflow `test.yml` | Không chặn workflow cập nhật tin |
+| 2026-12-08 | **Lên cloud**: repo private `Carot-Boi/tin-moi`, Actions mỗi 2 giờ | Lần chạy cloud đầu: 357 tin, tóm tắt 25, bản tin tối, 101 giây |
+| 2026-12-08 | Trang tại **bantinmoi.pages.dev** (dự án Pages `bantinmoi`) | `tin-moi.pages.dev`, `tinmoi.pages.dev` đã có người khác dùng |
+| 2026-12-08 | **Không khoá** bằng Cloudflare Access, để công khai | Lựa chọn của chủ dự án; nội dung chỉ là tin tóm tắt |
+| 2026-12-08 | Workflow `setup-pages.yml`: tạo dự án / deploy lại web không gọi AI | Dùng khi đổi tên trang hoặc deploy lại |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.
