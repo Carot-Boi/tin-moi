@@ -72,52 +72,48 @@ Sau khi làm xong, hệ thống **tự chạy mỗi 2 giờ trên máy chủ c�
 GitHub Actions (mỗi 2 giờ) → lấy tin → Claude (gói Pro) dịch/tóm tắt → Cloudflare Pages → điện thoại của bạn
 ```
 
-### Bước 1: Tạo kho code trên GitHub
-1. Vào https://github.com → đăng ký hoặc đăng nhập.
-2. Bấm **+** (góc trên phải) → **New repository**.
-3. **Repository name:** `tin-moi` · chọn **Private** · **không** tích "Add a README" → **Create repository**.
-4. Đẩy code lên. Mở PowerShell trong thư mục dự án và chạy lần lượt (thay `TEN-BAN` bằng tên tài khoản GitHub):
+### Bước 1: Kho code trên GitHub ✅ (đã xong)
+Claude đã tạo repo **riêng tư** https://github.com/Carot-Boi/tin-moi và đẩy code lên (08/12/2026).
+Workflow **Cập nhật tin** đang **tạm tắt** cho tới khi có đủ secret (tránh email báo lỗi mỗi 2 giờ).
 
-```powershell
-cd "G:\tin moi"
-```
-
-```powershell
-git remote add origin https://github.com/TEN-BAN/tin-moi.git
-```
-
-```powershell
-git push -u origin main
-```
-
-Lần đầu Windows sẽ mở cửa sổ đăng nhập GitHub; đăng nhập là xong. *(Hoặc nhờ Claude làm bước này khi bạn đã tạo repo.)*
-
-### Bước 2: Lấy token Claude cho máy chủ (gói Pro)
-1. Mở PowerShell, chạy:
+### Bước 2: Token Claude cho máy chủ (gói Pro)
+Mở PowerShell, chạy lệnh dưới. Trình duyệt mở ra, bạn đăng nhập tài khoản Claude rồi cho phép. Terminal sẽ in ra một **token dài**, copy lại.
 
 ```powershell
 claude setup-token
 ```
 
-2. Trình duyệt mở ra → đăng nhập tài khoản Claude (gói Pro) → cho phép.
-3. Terminal hiện một **token dài**. Copy lại.
-4. Vào repo GitHub → **Settings** → **Secrets and variables** → **Actions** → **New repository secret**:
-   - **Name:** `CLAUDE_CODE_OAUTH_TOKEN`
-   - **Secret:** dán token → **Add secret**.
+Lưu token vào GitHub bằng lệnh dưới. Khi lệnh hỏi `Paste your secret`, dán token rồi Enter (token không hiện ra màn hình, đó là bình thường):
 
-> ⚠️ Token này như mật khẩu: **không** dán vào chat, không gửi cho ai, không đưa vào code. Chỉ dán vào GitHub Secrets.
+```powershell
+gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo Carot-Boi/tin-moi
+```
 
-### Bước 3: Tạo trang trên Cloudflare Pages
-1. Vào https://dash.cloudflare.com → đăng ký (miễn phí).
-2. Menu trái **Workers & Pages** → **Create** → tab **Pages** → **Upload assets** (Direct Upload).
-3. **Project name:** gõ đúng `tin-moi` → **Create project** → kéo thả một file bất kỳ (ví dụ một ảnh) → **Deploy**. Bước này chỉ để tạo dự án; về sau GitHub tự cập nhật nội dung.
-4. Lấy **Account ID**: ở trang **Workers & Pages** (hoặc trang tổng quan tài khoản), cột bên phải có **Account ID** → copy → thêm GitHub secret tên `CLOUDFLARE_ACCOUNT_ID`.
-5. Tạo **API Token**: ảnh đại diện (góc trên phải) → **My Profile** → **API Tokens** → **Create Token** → **Create Custom Token**:
+> ⚠️ Token này như mật khẩu: **không** dán vào chat, không gửi cho ai, không đưa vào code.
+
+### Bước 3: Cloudflare (dùng tài khoản bạn đã có)
+Dự án Pages `tin-moi` sẽ **được tạo tự động** ở lần chạy đầu, bạn không cần tạo tay. Chỉ cần 2 thông tin:
+
+1. **Account ID**: vào https://dash.cloudflare.com → menu trái **Workers & Pages** → cột bên phải có **Account ID** → copy, rồi chạy lệnh dưới và dán khi được hỏi:
+
+```powershell
+gh secret set CLOUDFLARE_ACCOUNT_ID --repo Carot-Boi/tin-moi
+```
+
+2. **API Token**: ảnh đại diện (góc trên phải) → **My Profile** → **API Tokens** → **Create Token** → **Create Custom Token**:
    - Token name: `tin-moi-deploy`
    - Permissions: **Account** · **Cloudflare Pages** · **Edit**
-   - **Continue to summary** → **Create Token** → copy → thêm GitHub secret tên `CLOUDFLARE_API_TOKEN`.
+   - **Continue to summary** → **Create Token** → copy, rồi chạy lệnh dưới và dán:
 
-Sau bước này repo có **3 secret**: `CLAUDE_CODE_OAUTH_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_API_TOKEN`.
+```powershell
+gh secret set CLOUDFLARE_API_TOKEN --repo Carot-Boi/tin-moi
+```
+
+Kiểm tra đủ 3 secret:
+
+```powershell
+gh secret list --repo Carot-Boi/tin-moi
+```
 
 ### Bước 4: Khoá trang chỉ mình bạn xem (Cloudflare Access)
 1. Cloudflare → menu trái **Zero Trust** → chọn gói **Free** (có thể phải nhập thẻ để xác minh; gói Free không mất phí).
@@ -129,8 +125,9 @@ Sau bước này repo có **3 secret**: `CLAUDE_CODE_OAUTH_TOKEN`, `CLOUDFLARE_A
 Từ giờ mở trang sẽ được hỏi email, nhập email rồi nhập mã 6 số gửi về hộp thư. Mỗi lần đăng nhập giữ được khoảng 24 giờ (chỉnh được trong cài đặt Access).
 
 ### Bước 5: Chạy lần đầu
-1. Repo GitHub → tab **Actions** → nếu được hỏi thì bấm **I understand… enable workflows**.
-2. Chọn **Cập nhật tin** → **Run workflow** → **Run workflow**.
+Báo Claude "đã thêm secret" để Claude bật lại workflow và theo dõi lần chạy đầu. Hoặc tự làm:
+1. Repo GitHub → tab **Actions** → **Cập nhật tin** → **Enable workflow** (nếu đang tắt).
+2. **Run workflow** → **Run workflow**.
 3. Chờ 3–5 phút đến khi có dấu ✅ xanh.
 4. Mở **https://tin-moi.pages.dev** trên điện thoại → đăng nhập email → xem tin → cài lên màn hình chính (Phần A).
 
