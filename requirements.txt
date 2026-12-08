@@ -4,5 +4,6 @@ pyyaml>=6.0
 rapidfuzz>=3.0
 trafilatura>=2.0
 tzdata  # múi giờ cho Windows
+edge-tts>=7.0  # podcast MP3 (podcast.provider: edge)
 # Chỉ cần khi chuyển sang ai.provider: anthropic_api
 # anthropic>=1.0

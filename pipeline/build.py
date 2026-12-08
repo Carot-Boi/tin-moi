@@ -8,7 +8,7 @@ from __future__ import annotations
 import shutil
 from datetime import datetime, timezone
 
-from . import store
+from . import podcast, store
 from .config import ARTICLES_DIR, DATA_DIR, DIST_DIR, WEB_DIR, load_settings, load_sources
 
 
@@ -23,11 +23,21 @@ def build() -> None:
     for p in ARTICLES_DIR.glob("*.json"):
         shutil.copy2(p, DIST_DIR / "data" / "articles" / p.name)
 
+    # podcast MP3 (không có trong git → tải lại từ web nếu máy chưa có)
+    settings = load_settings()
+    keep = settings.get("podcast", {}).get("keep_digests", 6)
+    podcast.fetch_existing(settings.get("site_url", ""), keep)
+    audio = podcast.audio_files_for_site(keep)
+    if audio:
+        (DIST_DIR / "audio").mkdir()
+        for p in audio:
+            shutil.copy2(p, DIST_DIR / "audio" / p.name)
+
     # đổi tên cache của service worker mỗi lần build để điện thoại nhận bản mới
     sw = DIST_DIR / "sw.js"
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
     sw.write_text(sw.read_text(encoding="utf-8").replace("__BUILD__", stamp), encoding="utf-8")
-    print(f"Đã build vào {DIST_DIR} (phiên bản {stamp})")
+    print(f"Đã build vào {DIST_DIR} (phiên bản {stamp}, {len(audio)} podcast)")
 
 
 if __name__ == "__main__":

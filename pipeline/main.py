@@ -14,6 +14,7 @@ import time
 from datetime import datetime, timezone
 
 from . import digest as digest_mod
+from . import podcast
 from . import store
 from .ai import AIError, get_provider
 from .config import load_settings, load_sources
@@ -123,6 +124,14 @@ def run(argv=None) -> int:
             log.info("⑥ Viết %s...", slot["label"])
             made = digest_mod.make_digest(slot, ai, sources_by_id, settings, now)
             stats["digest"] = made["id"] if made else None
+
+    # ⑥b podcast MP3 cho bản tin (giọng neural)
+    if settings.get("podcast", {}).get("provider", "off") != "off":
+        log.info("⑥b Podcast MP3...")
+        try:
+            stats["podcasts"] = podcast.make_podcasts(settings, now)
+        except Exception as e:  # podcast lỗi không được làm hỏng cả lần chạy
+            log.error("Podcast lỗi: %s", e)
 
     store.prune_archive(settings, now)
     digest_mod.prune_digests(settings["retention"]["archive_days"], now)

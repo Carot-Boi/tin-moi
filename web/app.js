@@ -183,7 +183,8 @@
     box.hidden = false;
     $("#digest-title").textContent = g.title;
     const words = [g.intro, ...g.items.map((i) => i.text), g.outro].join(" ").split(/\s+/).length;
-    $("#digest-meta").textContent = `${g.items.length} tin · khoảng ${Math.max(1, Math.round(words / 150))} phút nghe · viết lúc ${fmtTime(g.created_at)}`;
+    const mins = g.audio ? Math.max(1, Math.round(g.audio.duration_s / 60)) : Math.max(1, Math.round(words / 150));
+    $("#digest-meta").textContent = `${g.items.length} tin · ${g.audio ? "podcast" : "khoảng"} ${mins} phút · viết lúc ${fmtTime(g.created_at)}`;
     $("#digest-intro").textContent = g.intro;
     const ol = $("#digest-items");
     ol.innerHTML = "";
@@ -197,7 +198,7 @@
       ol.appendChild(li);
     });
     $("#digest-outro").textContent = g.outro || "";
-    $("#btn-digest-play").onclick = () => startPlayback(digestQueue(g), 0);
+    renderPodcast(g);
     const others = $("#digest-others");
     others.innerHTML = "";
     list.forEach((x, k) => {
@@ -208,6 +209,71 @@
       b.textContent = x.title;
       b.onclick = () => renderDigest(k);
       others.appendChild(b);
+    });
+  }
+
+  /* Podcast MP3 (giọng neural) — có thì ưu tiên, không có thì đọc bằng giọng máy */
+  const podAudio = () => $("#podcast-audio");
+  function fmtDur(s) { return `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`; }
+
+  function renderPodcast(g) {
+    const audio = podAudio();
+    const box = $("#podcast");
+    const btn = $("#btn-digest-play");
+    const useTTS = () => { audio.pause(); startPlayback(digestQueue(g), 0); };
+    if (!g.audio) {
+      box.hidden = true;
+      if (!audio.paused) audio.pause();
+      btn.textContent = "▶ Nghe bản tin";
+      btn.onclick = useTTS;
+      return;
+    }
+    box.hidden = false;
+    if (audio.dataset.src !== g.audio.file) {
+      audio.pause();
+      audio.src = g.audio.file;
+      audio.dataset.src = g.audio.file;
+      audio.dataset.title = g.title;
+    }
+    const voice = (g.audio.voice || "").includes("NamMinh") ? "giọng nam" : "giọng nữ";
+    $("#podcast-info").textContent = `🎙 Podcast ${fmtDur(g.audio.duration_s)} · ${voice} tự nhiên`;
+    const dl = $("#podcast-dl");
+    dl.href = g.audio.file;
+    dl.setAttribute("download", `${g.id}.mp3`);
+    $("#btn-digest-tts").onclick = useTTS;
+    btn.onclick = () => { if (audio.paused) audio.play().catch(() => useTTS()); else audio.pause(); };
+    syncPodcastButton();
+  }
+
+  function syncPodcastButton() {
+    const audio = podAudio();
+    if ($("#podcast").hidden) return;
+    $("#btn-digest-play").textContent = audio.paused ? "▶ Nghe podcast" : "⏸ Tạm dừng";
+  }
+
+  function initPodcast() {
+    const audio = podAudio();
+    audio.addEventListener("play", () => {
+      TTS.stop(); // không đọc chồng hai giọng
+      if ("mediaSession" in navigator) {
+        try {
+          navigator.mediaSession.metadata = new MediaMetadata({ title: audio.dataset.title || "Bản tin", artist: "Tin Mới", artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
+          navigator.mediaSession.setActionHandler("play", () => audio.play());
+          navigator.mediaSession.setActionHandler("pause", () => audio.pause());
+          navigator.mediaSession.setActionHandler("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
+          navigator.mediaSession.setActionHandler("seekforward", () => { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); });
+        } catch { /* không hỗ trợ */ }
+      }
+      syncPodcastButton();
+    });
+    audio.addEventListener("pause", syncPodcastButton);
+    audio.addEventListener("ended", syncPodcastButton);
+    audio.addEventListener("error", () => {
+      // file MP3 chưa có / lỗi → ẩn trình phát, dùng giọng máy
+      if (!audio.getAttribute("src")) return;
+      $("#podcast").hidden = true;
+      $("#btn-digest-play").textContent = "▶ Nghe bản tin";
+      toast("Chưa tải được podcast, dùng giọng máy");
     });
   }
 
@@ -384,6 +450,7 @@
   }
 
   function startPlayback(queue, start) {
+    if (!podAudio().paused) podAudio().pause();
     if (!TTS.supported) return toast("Trình duyệt này không hỗ trợ đọc văn bản");
     if (!TTS.voice) toast("Máy chưa có giọng tiếng Việt — xem hướng dẫn trong Cài đặt ⚙");
     TTS.playList(queue, start);
@@ -568,6 +635,7 @@
   function init() {
     applyPrefs();
     initSettings();
+    initPodcast();
     initKeys();
     $("#sort").onchange = (e) => { state.sort = e.target.value; state.shown = PAGE; render(); };
     $("#day").onchange = (e) => loadDay(e.target.value);

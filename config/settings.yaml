@@ -1,6 +1,7 @@
 # Cấu hình chung của pipeline. Sửa ở đây, không cần sửa code.
 
 timezone: Asia/Ho_Chi_Minh
+site_url: https://bantinmoi.pages.dev   # địa chỉ web (dùng để tải lại podcast MP3 đã có)
 
 fetch:
   max_age_hours: 24          # chỉ lấy tin đăng trong vòng N giờ
@@ -49,6 +50,15 @@ digest:                      # bản tin tổng hợp để nghe (sáng/tối, g
   slots:
     - {id: sang, label: "Bản tin sáng", hour_from: 5, hour_to: 11}
     - {id: toi, label: "Bản tin tối", hour_from: 17, hour_to: 23}
+
+podcast:                     # MP3 giọng neural tiếng Việt cho bản tin sáng/tối
+  provider: edge             # edge (miễn phí, không cần tài khoản, không chính thức) | azure (chính thức, cần key) | off
+  voice: vi-VN-HoaiMyNeural  # vi-VN-HoaiMyNeural (nữ) | vi-VN-NamMinhNeural (nam)
+  rate: "+5%"                # tốc độ đọc, ví dụ "-10%", "+0%", "+15%"
+  concurrency: 2             # edge chặn nếu mở quá 2 kết nối cùng lúc
+  pause_ms: 700              # khoảng nghỉ giữa các tin (azure)
+  backfill: 2                # tạo podcast cho tối đa N bản tin gần nhất chưa có
+  keep_digests: 6            # giữ MP3 của N bản tin gần nhất trên web
 
 retention:
   latest_days: 3             # trang chủ hiển thị tin của N ngày gần nhất
