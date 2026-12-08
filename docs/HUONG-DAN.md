@@ -94,7 +94,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo Carot-Boi/tin-moi
 ### Bước 3: Cloudflare (dùng tài khoản bạn đã có)
 
 > ✅ Đã xong (08/12/2026). Địa chỉ trang: **https://tin-moi-2a3.pages.dev** (tên `tin-moi.pages.dev` đã có người khác dùng nên Cloudflare tự thêm đuôi `-2a3`).
-Dự án Pages `tin-moi` sẽ **được tạo tự động** ở lần chạy đầu, bạn không cần tạo tay. Chỉ cần 2 thông tin:
+Dự án Pages `tin-moi` đã được tạo (08/12/2026). Nếu cần tạo lại trên tài khoản khác: `npx wrangler pages project create tin-moi --production-branch=main`. Cần 2 thông tin:
 
 1. **Account ID**: vào https://dash.cloudflare.com → menu trái **Workers & Pages** → cột bên phải có **Account ID** → copy, rồi chạy lệnh dưới và dán khi được hỏi:
 

@@ -60,15 +60,6 @@ jobs:
         if: always()
         run: python -m pipeline.build
 
-      - name: Tạo dự án Cloudflare Pages (nếu chưa có)
-        if: always()
-        uses: cloudflare/wrangler-action@v3
-        continue-on-error: true
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages project create tin-moi --production-branch=main
-
       - name: Deploy lên Cloudflare Pages
         if: always()
         uses: cloudflare/wrangler-action@v3
