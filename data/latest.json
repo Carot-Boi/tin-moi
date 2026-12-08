@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T15:04:21.109875+00:00",
+ "updated_at": "2026-12-08T12:35:56.799595+00:00",
  "last_new_at": "2026-12-07T15:04:21.109875+00:00",
  "timezone": "Asia/Ho_Chi_Minh",
  "categories": {
@@ -154,15 +154,15 @@
  ],
  "run": {
   "fetched": 380,
-  "new": 15,
-  "ranked": 15,
-  "selected": 5,
-  "summarized": 5,
+  "new": 363,
+  "ranked": 0,
+  "selected": 0,
+  "summarized": 0,
   "provider": "claude_cli",
   "source_errors": 0,
-  "merged_into_existing": 1,
-  "digest": "2026-12-07-toi",
-  "duration_s": 129.2
+  "merged_into_existing": 0,
+  "digest": null,
+  "duration_s": 5.3
  },
  "source_status": {
   "vnexpress": {
