@@ -527,5 +527,6 @@ jobs:
 | 2026-12-08 | Trang tại **bantinmoi.pages.dev** (dự án Pages `bantinmoi`) | `tin-moi.pages.dev`, `tinmoi.pages.dev` đã có người khác dùng |
 | 2026-12-08 | **Không khoá** bằng Cloudflare Access, để công khai | Lựa chọn của chủ dự án; nội dung chỉ là tin tóm tắt |
 | 2026-12-08 | Workflow `setup-pages.yml`: tạo dự án / deploy lại web không gọi AI | Dùng khi đổi tên trang hoặc deploy lại |
+| 2026-12-08 | Đã xoá dự án Pages cũ `tin-moi` (tin-moi-2a3.pages.dev) | Chỉ còn `bantinmoi` |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.
