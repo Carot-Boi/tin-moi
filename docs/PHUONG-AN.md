@@ -528,5 +528,6 @@ jobs:
 | 2026-12-08 | **Không khoá** bằng Cloudflare Access, để công khai | Lựa chọn của chủ dự án; nội dung chỉ là tin tóm tắt |
 | 2026-12-08 | Workflow `setup-pages.yml`: tạo dự án / deploy lại web không gọi AI | Dùng khi đổi tên trang hoặc deploy lại |
 | 2026-12-08 | Đã xoá dự án Pages cũ `tin-moi` (tin-moi-2a3.pages.dev) | Chỉ còn `bantinmoi` |
+| 2026-12-08 | `data/latest.json` **không lưu trong git**, tạo lại mỗi lần build từ `data/articles/` + `data/digests/` + `data/status.json` (nhỏ) | Tránh repo phình to (~2–3 MB/ngày → ~0,5–1 MB/ngày) |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

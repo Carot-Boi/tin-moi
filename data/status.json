@@ -1,0 +1,121 @@
+{
+ "updated_at": "2026-12-08T12:40:40.703848+00:00",
+ "run": {
+  "fetched": 380,
+  "new": 357,
+  "ranked": 357,
+  "selected": 25,
+  "summarized": 25,
+  "provider": "claude_cli",
+  "source_errors": 0,
+  "merged_into_existing": 10,
+  "digest": "2026-12-08-toi",
+  "duration_s": 100.9
+ },
+ "source_status": {
+  "vnexpress": {
+   "count": 15,
+   "error": null
+  },
+  "tuoitre": {
+   "count": 15,
+   "error": null
+  },
+  "thanhnien": {
+   "count": 15,
+   "error": null
+  },
+  "vietnamplus": {
+   "count": 15,
+   "error": null
+  },
+  "dantri": {
+   "count": 15,
+   "error": null
+  },
+  "vtv": {
+   "count": 15,
+   "error": null
+  },
+  "reuters": {
+   "count": 15,
+   "error": null
+  },
+  "ap": {
+   "count": 15,
+   "error": null
+  },
+  "bbc": {
+   "count": 15,
+   "error": null
+  },
+  "cnn": {
+   "count": 15,
+   "error": null
+  },
+  "npr": {
+   "count": 10,
+   "error": null
+  },
+  "aljazeera": {
+   "count": 15,
+   "error": null
+  },
+  "france24": {
+   "count": 15,
+   "error": null
+  },
+  "dw": {
+   "count": 15,
+   "error": null
+  },
+  "yonhap": {
+   "count": 15,
+   "error": null
+  },
+  "kyodo": {
+   "count": 15,
+   "error": null
+  },
+  "scmp": {
+   "count": 15,
+   "error": null
+  },
+  "nikkei": {
+   "count": 15,
+   "error": null
+  },
+  "tass": {
+   "count": 15,
+   "error": null
+  },
+  "techcrunch": {
+   "count": 15,
+   "error": null
+  },
+  "theverge": {
+   "count": 10,
+   "error": null
+  },
+  "lemonde": {
+   "count": 15,
+   "error": null
+  },
+  "elpais": {
+   "count": 15,
+   "error": null
+  },
+  "spiegel": {
+   "count": 15,
+   "error": null
+  },
+  "bbc-zh": {
+   "count": 15,
+   "error": null
+  },
+  "asahi": {
+   "count": 15,
+   "error": null
+  }
+ }
+}

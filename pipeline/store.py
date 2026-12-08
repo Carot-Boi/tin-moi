@@ -68,11 +68,17 @@ def save_articles(articles: list[dict], settings: dict) -> None:
         _write(path, merged)
 
 
+def _recent_day_articles(n_days: int) -> list[dict]:
+    out: list[dict] = []
+    for path in sorted(ARTICLES_DIR.glob("*.json"), reverse=True)[:n_days]:
+        out.extend(_read(path, []))
+    return out
+
+
 def recent_articles(hours: int = 36, limit: int = 80) -> list[dict]:
-    """Bài đã đăng gần đây (từ latest.json) để so trùng sự kiện với tin mới."""
-    latest = _read(DATA_DIR / "latest.json", {})
+    """Bài đã đăng gần đây (đọc từ file theo ngày) để so trùng sự kiện với tin mới."""
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
-    items = [a for a in latest.get("articles", []) if a.get("fetched_at", "") >= cutoff]
+    items = [a for a in _recent_day_articles(3) if a.get("fetched_at", "") >= cutoff]
     items.sort(key=lambda a: (a.get("importance", 0), a.get("published_at", "")), reverse=True)
     return items[:limit]
 
@@ -113,33 +119,49 @@ def prune_archive(settings: dict, now: datetime) -> None:
             p.unlink()
 
 
+STATUS_FILE = DATA_DIR / "status.json"   # nhỏ, lưu trong git
+LATEST_FILE = DATA_DIR / "latest.json"   # lớn, tạo lại mỗi lần build, KHÔNG lưu trong git
+
+
 def build_latest(sources: list[dict], settings: dict, now: datetime, run_stats: dict,
                  source_status: dict | None = None) -> dict:
+    """Ghi status.json (thông tin lần chạy) rồi tạo lại latest.json."""
+    previous = _read(STATUS_FILE, {})
+    _write(STATUS_FILE, {
+        "updated_at": now.isoformat(),
+        "run": run_stats,
+        "source_status": source_status if source_status is not None else previous.get("source_status", {}),
+    })
+    return rebuild_latest(sources, settings)
+
+
+def rebuild_latest(sources: list[dict], settings: dict) -> dict:
+    """Tạo data/latest.json từ các file tin theo ngày + bản tin + status.json.
+
+    Không gọi mạng, không gọi AI → chạy được ở bất kỳ đâu (build, deploy lại).
+    """
     from .digest import latest_digests  # tránh import vòng
 
     tz = ZoneInfo(settings["timezone"])
+    status = _read(STATUS_FILE, {})
     days = sorted((p.stem for p in ARTICLES_DIR.glob("*.json")), reverse=True)
-    recent: list[dict] = []
-    for day in days[: settings["retention"]["latest_days"]]:
-        recent.extend(_read(ARTICLES_DIR / f"{day}.json", []))
+    recent = _recent_day_articles(settings["retention"]["latest_days"])
     recent.sort(key=lambda a: a["published_at"], reverse=True)
-
-    previous = _read(DATA_DIR / "latest.json", {})
-    last_new_at = now.isoformat() if run_stats.get("summarized") else previous.get("last_new_at")
+    fetched = [a.get("fetched_at") for a in recent if a.get("fetched_at")]
 
     latest = {
-        "updated_at": now.isoformat(),
-        "last_new_at": last_new_at,
+        "updated_at": status.get("updated_at") or (max(fetched) if fetched else None),
+        "last_new_at": max(fetched) if fetched else None,
         "timezone": str(tz),
         "categories": CATEGORIES,
         "sources": {
             s["id"]: {k: s.get(k) for k in ("name", "country", "lang", "label") if s.get(k)} for s in sources
         },
         "days": days,
-        "run": run_stats,
-        "source_status": source_status if source_status is not None else previous.get("source_status", {}),
+        "run": status.get("run", {}),
+        "source_status": status.get("source_status", {}),
         "digests": latest_digests(),
         "articles": recent,
     }
-    _write(DATA_DIR / "latest.json", latest)
+    _write(LATEST_FILE, latest)
     return latest

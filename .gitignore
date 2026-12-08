@@ -4,3 +4,6 @@ __pycache__/
 dist/
 .env
 *.log
+
+# Tạo lại mỗi lần build từ data/articles + data/status.json (không lưu để repo không phình to)
+data/latest.json

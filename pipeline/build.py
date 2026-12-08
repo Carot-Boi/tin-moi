@@ -8,7 +8,8 @@ from __future__ import annotations
 import shutil
 from datetime import datetime, timezone
 
-from .config import ARTICLES_DIR, DATA_DIR, DIST_DIR, WEB_DIR
+from . import store
+from .config import ARTICLES_DIR, DATA_DIR, DIST_DIR, WEB_DIR, load_settings, load_sources
 
 
 def build() -> None:
@@ -16,9 +17,9 @@ def build() -> None:
         shutil.rmtree(DIST_DIR)
     shutil.copytree(WEB_DIR, DIST_DIR)
     (DIST_DIR / "data" / "articles").mkdir(parents=True)
-    latest = DATA_DIR / "latest.json"
-    if latest.exists():
-        shutil.copy2(latest, DIST_DIR / "data" / "latest.json")
+    # latest.json không lưu trong git → luôn tạo lại từ dữ liệu theo ngày
+    store.rebuild_latest(load_sources(), load_settings())
+    shutil.copy2(DATA_DIR / "latest.json", DIST_DIR / "data" / "latest.json")
     for p in ARTICLES_DIR.glob("*.json"):
         shutil.copy2(p, DIST_DIR / "data" / "articles" / p.name)
 

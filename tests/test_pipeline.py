@@ -120,5 +120,32 @@ def test_add_related_skips_same_source_and_duplicates(tmp_path, monkeypatch):
     assert [r["url"] for r in saved[0]["related"]] == ["https://npr.org/1"]
 
 
+
+def test_rebuild_latest_works_without_previous_latest(tmp_path, monkeypatch):
+    """latest.json không lưu trong git: phải tạo lại được chỉ từ file theo ngày + status.json."""
+    from pipeline import digest
+    arts = tmp_path / "articles"
+    monkeypatch.setattr(store, "ARTICLES_DIR", arts)
+    monkeypatch.setattr(store, "STATUS_FILE", tmp_path / "status.json")
+    monkeypatch.setattr(store, "LATEST_FILE", tmp_path / "latest.json")
+    monkeypatch.setattr(digest, "DIGESTS_DIR", tmp_path / "digests")
+    a1 = {"id": "a" * 16, "published_at": "2026-12-07T10:00:00+00:00", "fetched_at": "2026-12-07T11:00:00+00:00"}
+    a2 = {"id": "b" * 16, "published_at": "2026-12-08T09:00:00+00:00", "fetched_at": "2026-12-08T09:30:00+00:00"}
+    store._write(arts / "2026-12-07.json", [a1])
+    store._write(arts / "2026-12-08.json", [a2])
+    settings = {"timezone": "Asia/Ho_Chi_Minh", "retention": {"latest_days": 3}}
+    sources = [{"id": "bbc", "name": "BBC", "country": "GB", "lang": "en"}]
+
+    latest = store.rebuild_latest(sources, settings)            # chưa có status.json
+    assert [a["id"] for a in latest["articles"]] == [a2["id"], a1["id"]]
+    assert latest["updated_at"] == a2["fetched_at"] and latest["last_new_at"] == a2["fetched_at"]
+    assert latest["days"] == ["2026-12-08", "2026-12-07"]
+
+    store.build_latest(sources, settings, NOW, {"summarized": 3}, {"bbc": {"count": 5, "error": None}})
+    latest = store._read(tmp_path / "latest.json", {})
+    assert latest["updated_at"] == NOW.isoformat()
+    assert latest["run"] == {"summarized": 3} and latest["source_status"]["bbc"]["count"] == 5
+
+
 if __name__ == "__main__":
     raise SystemExit(pytest.main([__file__, "-q"]))
