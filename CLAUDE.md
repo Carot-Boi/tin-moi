@@ -6,12 +6,13 @@
 - Web PWA tĩnh trên Cloudflare Pages, dự án `bantinmoi` → https://bantinmoi.pages.dev (công khai, không khoá). Repo: github.com/Carot-Boi/tin-moi (private).
 - Pipeline Python chạy theo lịch trên GitHub Actions: RSS → loại trùng → Claude chấm điểm, dịch, tóm tắt tiếng Việt → JSON trong `data/` → deploy.
 - AI gọi qua gói Claude Pro (`claude -p`, token `CLAUDE_CODE_OAUTH_TOKEN`); lớp `pipeline/ai/` phải giữ khả năng đổi sang Anthropic API bằng cấu hình.
-- Đọc tiếng Việt bằng Web Speech API của trình duyệt.
+- Đọc tiếng Việt bằng Web Speech API của trình duyệt; bản tin sáng/tối có podcast MP3 (`pipeline/podcast.py`, edge-tts, đổi được sang Azure bằng `podcast.provider`). MP3 không lưu git: tải lại từ site_url mỗi lần chạy.
+- Build trên Windows cũng cần `-X utf8`. Chạy `--provider mock` không tạo podcast (thêm `--podcast on` để thử). Tạo podcast thử trên máy sẽ ghi trường `audio` vào `data/digests/*.json`: phải `git checkout -- data/digests` trước khi commit.
 
 ## Lệnh thường dùng (Windows)
 - Chạy thử không gọi AI: `.venv\Scripts\python -X utf8 -m pipeline.main --provider mock --max-items 15`
 - Chạy thật ít tin: `.venv\Scripts\python -X utf8 -m pipeline.main --max-items 5`
-- Build + xem web: `.venv\Scripts\python -m pipeline.build` rồi preview `tin-moi-web` (http://localhost:8000)
+- Build + xem web: `.venv\Scripts\python -X utf8 -m pipeline.build` rồi preview `tin-moi-web` (http://localhost:8000)
 - Trên Windows phải có `-X utf8` (console mặc định không in được tiếng Việt).
 - Kiểm thử: `.venv\Scripts\python -m pytest -q` (chạy sau mỗi thay đổi pipeline).
 - Chạy thật tốn hạn mức gói Pro của người dùng: thử bằng `--provider mock` trước, chạy thật với `--max-items` nhỏ.

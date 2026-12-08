@@ -32,6 +32,7 @@
 ③ Lấy đoạn nội dung chính của bài (chỉ báo cho phép, tôn trọng robots.txt)
 ⑤ Claude dịch + tóm tắt tiếng Việt (văn phong đọc được thành tiếng)
 ⑥ Claude viết bản tin sáng/tối (theo khung giờ)
+⑥b Đọc bản tin thành podcast MP3 giọng neural tiếng Việt (edge-tts / Azure)
 ⑦ Lưu JSON: tin theo ngày (90 ngày), latest.json cho web, tình trạng từng nguồn
 ⑧ Build web tĩnh → deploy Cloudflare Pages
 ```
@@ -39,7 +40,7 @@
 - **Chịu lỗi:** một báo lỗi không ảnh hưởng báo khác; một lô AI lỗi được thử lại; tin được chọn mà dịch lỗi sẽ được làm lại ở lượt sau; web vẫn hiện tin cũ nếu pipeline lỗi.
 
 ### 2.2 Web app (`web/`, HTML/CSS/JS thuần, không cần build)
-- **Bản tin để nghe** ở đầu trang (▶ nghe, xem nội dung, chọn bản tin trước).
+- **Bản tin để nghe** ở đầu trang: **podcast MP3 giọng tự nhiên** (tua, tải MP3, nghe khi tắt màn hình), dự phòng giọng máy, xem nội dung, chọn bản tin trước.
 - **Lọc:** chủ đề · ⭐ Theo dõi từ khoá · 🆕 Mới từ lần trước · 🔖 Đã lưu · tìm kiếm không dấu · chọn ngày (lưu trữ).
 - **Sắp xếp "Nổi bật"** = điểm quan trọng + độ mới + số báo cùng đưa; hoặc "Mới nhất".
 - **Thẻ tin:** tiêu đề Việt + tiêu đề gốc, nhãn Mới/⭐/Nổi bật, "Cùng đưa tin" có cờ và link từng báo, nút Nghe / Lưu / Chia sẻ / Bài gốc, tin đã xem nhạt màu.
@@ -99,8 +100,9 @@ Ví dụ chất lượng:
 | Trang để công khai | Theo lựa chọn | Chỉ có tin tóm tắt; muốn khoá thì xem HUONG-DAN, Bước 4 |
 | Mức tiêu hao hạn mức gói Pro chưa đo được | Trung bình | Khoảng 25–40 lần gọi Claude mỗi ngày. Theo dõi vài ngày đầu; nếu ảnh hưởng việc chat thì giãn lịch hoặc giảm số tin |
 | Google News đôi khi trả 429 | Thấp | Đã có thử lại; nguồn lỗi được bỏ qua, lượt sau tự lấy lại |
-| Giọng đọc phụ thuộc thiết bị | Thấp | Chất lượng giọng tuỳ máy; giọng tự nhiên hơn cần dịch vụ TTS (giai đoạn sau) |
-| Điện thoại có thể dừng đọc khi tắt màn hình | Thấp | Đã bật giữ màn hình sáng; podcast MP3 sẽ giải quyết triệt để |
+| Giọng đọc từng tin phụ thuộc thiết bị | Thấp | Bản tin sáng/tối đã có podcast giọng tự nhiên (08/12); nút 🔊 từng tin vẫn dùng giọng máy |
+| Podcast dùng edge-tts không chính thức | Trung bình | Có thể bị Microsoft chặn; khi đó web tự dùng giọng máy. Đường lui: Azure Speech gói miễn phí (HUONG-DAN, Phần D) |
+| Điện thoại có thể dừng đọc khi tắt màn hình (giọng máy) | Thấp | Podcast MP3 nghe được khi tắt màn hình; giọng máy vẫn cần giữ màn hình sáng |
 | Token `claude setup-token` có thời hạn | Thấp | Hết hạn thì tạo lại (HUONG-DAN, Phần E) |
 | Từ khoá theo dõi, tin đã lưu lưu riêng trên từng thiết bị | Thấp | Muốn đồng bộ cần Cloudflare KV/D1 (giai đoạn sau) |
 | Tin thiên về thế giới (17/25 ở lượt đầu) | Tuỳ sở thích | Chỉnh tiêu chí trong `pipeline/prompts/rank.md` hoặc trọng số nguồn |
@@ -116,7 +118,7 @@ Ví dụ chất lượng:
 3. Cài app lên điện thoại, thêm vài từ khoá theo dõi, nghe thử bản tin sáng.
 
 **Đề xuất nâng cấp (theo thứ tự giá trị):**
-1. **Podcast MP3 giọng tự nhiên** cho bản tin sáng/tối (Azure / Google / FPT.AI TTS + Cloudflare R2). Nghe được khi khoá màn hình, giọng hay hơn hẳn.
+1. ~~Podcast MP3 giọng tự nhiên~~ ✅ xong 08/12/2026.
 2. **Bot Telegram**: gửi bản tin sáng và tin nóng theo từ khoá vào điện thoại.
 3. **Trang sự kiện / đa góc nhìn**: với sự kiện nhiều báo đưa, so sánh báo Việt Nam, phương Tây, Trung Quốc… đưa tin khác nhau thế nào.
 4. **Đồng bộ từ khoá & tin đã lưu** giữa điện thoại và máy tính (Cloudflare D1).

@@ -35,6 +35,8 @@ def parse_args(argv=None):
     p.add_argument("--no-extract", action="store_true", help="không lấy nội dung bài")
     p.add_argument("--digest", choices=["auto", "sang", "toi", "off"], default="auto",
                    help="bản tin tổng hợp: auto = theo khung giờ (mặc định), sang/toi = ép tạo, off = không tạo")
+    p.add_argument("--podcast", choices=["auto", "on", "off"], default="auto",
+                   help="podcast MP3: auto = theo cấu hình, nhưng tắt khi --provider mock (mặc định); on = luôn tạo; off = không tạo")
     return p.parse_args(argv)
 
 
@@ -126,7 +128,8 @@ def run(argv=None) -> int:
             stats["digest"] = made["id"] if made else None
 
     # ⑥b podcast MP3 cho bản tin (giọng neural)
-    if settings.get("podcast", {}).get("provider", "off") != "off":
+    want_podcast = args.podcast == "on" or (args.podcast == "auto" and args.provider != "mock")
+    if want_podcast and settings.get("podcast", {}).get("provider", "off") != "off":
         log.info("⑥b Podcast MP3...")
         try:
             stats["podcasts"] = podcast.make_podcasts(settings, now)

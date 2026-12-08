@@ -30,7 +30,11 @@
 ### 🎧 Bản tin sáng / tối
 - Khung **"Bản tin để nghe"** ở đầu trang: Claude chọn 6–10 tin quan trọng nhất và viết lại thành bản tin kiểu phát thanh, dài khoảng 4–6 phút.
 - **Bản tin sáng** được tạo ở lần cập nhật đầu tiên trong khoảng 5h–11h, **bản tin tối** trong khoảng 17h–23h (giờ Việt Nam).
-- Bấm **▶ Nghe bản tin** để nghe. "Xem nội dung bản tin" để đọc chữ. Các nút bên dưới để nghe lại bản tin trước.
+- Bấm **▶ Nghe podcast** để nghe bản tin bằng **giọng người đọc tự nhiên** (file MP3, giọng nữ Hoài My). Có thanh tua, và nghe được khi tắt màn hình điện thoại.
+- **⬇ Tải MP3** để lưu về máy, nghe offline hoặc gửi cho người khác.
+- **Nghe bằng giọng máy**: đọc bằng giọng có sẵn của điện thoại/máy tính (dùng khi podcast chưa có hoặc lỗi; app tự chuyển sang giọng máy nếu không tải được MP3).
+- Podcast được tạo vài phút sau khi bản tin được viết. Nếu bản tin chưa có podcast, nút sẽ là **▶ Nghe bản tin** (giọng máy).
+- "Xem nội dung bản tin" để đọc chữ. Các nút bên dưới để nghe lại bản tin trước (podcast giữ cho 6 bản tin gần nhất).
 
 ### Thẻ tin
 - **Tiêu đề tiếng Việt**, kèm tiêu đề gốc in nghiêng nếu bài viết bằng tiếng nước ngoài.
@@ -168,11 +172,28 @@ Chạy thật trên máy cần đăng nhập Claude Code (gõ `claude` → `/log
 | Tóm tắt nhiều/ít tin mỗi lần | `config/settings.yaml` → `select.max_items_per_run` |
 | Ngưỡng điểm để được tóm tắt | `select.min_importance` (1–10) |
 | Giờ bản tin sáng/tối, số tin | `config/settings.yaml` → `digest` |
+| Giọng podcast | `config/settings.yaml` → `podcast.voice`: `vi-VN-HoaiMyNeural` (nữ) hoặc `vi-VN-NamMinhNeural` (nam); `podcast.rate` là tốc độ (ví dụ `"+10%"`) |
+| Tắt podcast | `podcast.provider: off` (web quay về giọng máy) |
+| Đổi sang Azure Speech (chính thức) | Xem mục "Podcast: edge hay Azure" bên dưới |
 | Văn phong dịch / tóm tắt / bản tin | `pipeline/prompts/summarize.md`, `digest.md`; tiêu chí chấm điểm: `rank.md` |
 | Model / mức suy nghĩ | `ai.cli_model_*` (sonnet/opus), `ai.cli_effort_*` (low/medium/high) |
 | Chuyển sang API (khi hết hạn mức Pro) | `ai.provider: anthropic_api`, thêm `anthropic` vào `requirements.txt`, thêm secret `ANTHROPIC_API_KEY` và truyền vào bước "Chạy pipeline" trong `update.yml` |
 
 Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng cấu hình mới. Bạn cũng có thể nhờ Claude sửa.
+
+### Podcast: edge hay Azure
+- **edge** (đang dùng): dịch vụ "Đọc to" của trình duyệt Microsoft Edge. Miễn phí, không cần tài khoản. Nhược điểm: **không chính thức**, Microsoft có thể chặn bất cứ lúc nào. Khi bị chặn, web tự dùng giọng máy, tin tức vẫn chạy bình thường.
+- **azure**: Azure AI Speech, dịch vụ chính thức, **cùng giọng đọc**. Gói miễn phí F0 cho 500.000 ký tự/tháng (app dùng khoảng 250.000). Cần tài khoản Azure (phải xác minh bằng thẻ, không bị trừ tiền nếu chọn gói F0). Cách chuyển:
+  1. portal.azure.com → tạo tài nguyên **Speech** → Pricing tier **Free F0**, Region ví dụ `southeastasia`.
+  2. Mở tài nguyên → **Keys and Endpoint** → sao chép KEY 1.
+  3. Chạy trong PowerShell (dán khoá khi được hỏi):
+     ```powershell
+     gh secret set AZURE_SPEECH_KEY --repo Carot-Boi/tin-moi
+     ```
+     ```powershell
+     gh secret set AZURE_SPEECH_REGION --repo Carot-Boi/tin-moi --body southeastasia
+     ```
+  4. Nhờ Claude đổi `podcast.provider: azure` và thêm hai secret này vào bước "Chạy pipeline" trong `update.yml`.
 
 ---
 
@@ -187,6 +208,7 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 | Reuters/AP/CNN/Kyodo thỉnh thoảng lỗi `HTTP 429` | Google News tạm giới hạn | Không cần làm gì, lần sau tự lấy lại |
 | Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `bantinmoi` | Kiểm tra lại Bước 3 |
 | Không nghe được / giọng nước ngoài | Máy chưa có giọng tiếng Việt | Phần A → Nghe đọc |
+| Bản tin không có podcast (chỉ có giọng máy) | Dịch vụ giọng edge tạm chặn hoặc lỗi | Lần chạy sau (2 giờ) tự tạo lại. Nếu nhiều ngày liền không có, xem log dòng `Podcast ... lỗi` và cân nhắc chuyển sang Azure (Phần D) |
 | Điện thoại dừng đọc khi tắt màn hình | Giới hạn của trình duyệt điện thoại | Bật "Giữ màn hình sáng" (mặc định đã bật) |
 | Giao diện chưa đổi sau khi cập nhật | Trình duyệt giữ bản cũ | Đóng app mở lại (app tự tải bản mới); hoặc kéo để tải lại |
 
@@ -197,9 +219,9 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 | Khoản | Chi phí |
 |---|---|
 | Claude | Dùng gói **Pro** đang có (không trả thêm), nhưng **dùng chung hạn mức** với việc chat |
-| GitHub (repo riêng tư, Actions) | Miễn phí 2.000 phút/tháng; app ước tính dùng 900–1.300 phút/tháng (khoảng 3 phút mỗi lần × 12 lần/ngày). Nếu sát giới hạn, giãn lịch chạy thành 3 giờ/lần |
+| GitHub (repo riêng tư, Actions) | Miễn phí 2.000 phút/tháng; app ước tính dùng 1.100–1.600 phút/tháng (khoảng 3 phút mỗi lần × 12 lần/ngày, cộng podcast). Nếu sát giới hạn, giãn lịch chạy thành 3 giờ/lần |
 | Cloudflare Pages + Access | Miễn phí |
-| Giọng đọc | Miễn phí (giọng có sẵn của máy) |
+| Giọng đọc | Miễn phí: giọng có sẵn của máy + podcast giọng edge. Mỗi podcast mất khoảng 3–4 phút chạy trên GitHub (thêm ~250 phút/tháng) |
 
 **Mức dùng AI đo được (07/12/2026):**
 - Lần chạy cập nhật (2 giờ/lần): 1 lần chấm điểm (~10 giây) và 1–3 lần dịch/tóm tắt (~30–60 giây mỗi lần).

@@ -419,7 +419,7 @@ jobs:
 - [x] Tìm kiếm trên web (không dấu, trong dữ liệu đã tải; Pagefind khi dữ liệu lớn)
 - [x] Xem lại theo ngày (lưu trữ 90 ngày)
 - [x] Theo dõi từ khoá (lưu trên thiết bị, gắn ⭐, lọc riêng) · tin đã lưu · tin mới từ lần trước
-- [ ] Tuỳ chọn: MP3 bản tin giọng đọc chất lượng cao (Azure / Google / FPT.AI)
+- [x] Podcast MP3 bản tin giọng neural tự nhiên (edge-tts, chuyển được sang Azure Speech), trình phát trên web, tải MP3
 
 ### Giai đoạn 3 — Thông báo & đa góc nhìn
 - [ ] Bot Telegram: gửi bản tin + tin nóng theo từ khoá (cách đơn giản nhất để có thông báo trên điện thoại)
@@ -447,6 +447,7 @@ jobs:
 - **Cách làm:** sau bước ⑥, gửi văn bản bản tin cho dịch vụ TTS → lưu MP3 lên **Cloudflare R2** (lưu trữ file, có gói miễn phí) → web có trình phát audio (tua, tăng tốc, nghe khi khoá màn hình).
 - **Lựa chọn TTS:** Azure (giọng HoaiMy/NamMinh), Google Cloud TTS, FPT.AI, Viettel AI, Zalo AI. Đa số có gói miễn phí hằng tháng, đủ cho 2 bản tin/ngày.
 - **Lợi ích:** giọng tự nhiên hơn hẳn giọng trình duyệt; nghe được như podcast.
+- **Đã làm (08/12/2026):** `pipeline/podcast.py`. Giọng `vi-VN-HoaiMyNeural` qua edge-tts (miễn phí, không tài khoản, không chính thức) hoặc Azure Speech (`podcast.provider: azure`, secret `AZURE_SPEECH_KEY`/`AZURE_SPEECH_REGION`). Không dùng R2: MP3 deploy cùng web ở `/audio/`, không lưu trong git; mỗi lần chạy tải lại MP3 của 6 bản tin gần nhất từ `site_url`, tạo lại nếu mất. Bản tin JSON có trường `audio` {file, bytes, duration_s, voice, provider}. edge chặn khi mở >2 kết nối cùng lúc → `concurrency: 2`, thử lại 5/15/30 giây. Mỗi bản tin ~4 phút nghe, ~1,4 MB, tạo mất ~3 phút.
 
 ### 15.3 Thông báo tin nóng
 - **Dễ nhất:** bot **Telegram**: pipeline gửi tin nhắn khi có tin điểm ≥ 9 hoặc khớp từ khoá theo dõi. Miễn phí, không cần máy chủ.
@@ -529,5 +530,7 @@ jobs:
 | 2026-12-08 | Workflow `setup-pages.yml`: tạo dự án / deploy lại web không gọi AI | Dùng khi đổi tên trang hoặc deploy lại |
 | 2026-12-08 | Đã xoá dự án Pages cũ `tin-moi` (tin-moi-2a3.pages.dev) | Chỉ còn `bantinmoi` |
 | 2026-12-08 | `data/latest.json` **không lưu trong git**, tạo lại mỗi lần build từ `data/articles/` + `data/digests/` + `data/status.json` (nhỏ) | Tránh repo phình to (~2–3 MB/ngày → ~0,5–1 MB/ngày) |
+| 2026-12-08 | **Podcast MP3** bằng edge-tts (giọng HoaiMy), đổi được sang Azure Speech bằng cấu hình | Giọng tự nhiên, miễn phí, không cần tài khoản; edge không chính thức nên có đường lui Azure và web tự về giọng máy khi lỗi |
+| 2026-12-08 | MP3 **không lưu git, không dùng R2**: deploy cùng web, tải lại từ `site_url` mỗi lần chạy | Repo không phình, không cần thêm dịch vụ |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.
