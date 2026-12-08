@@ -150,7 +150,18 @@
    "án giết người"
   ],
   "importance": 5,
-  "related": []
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Belgian murderer escapes prison by swapping clothes with teen daughter"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-08/una-psiquiatra-belga-en-prision-por-el-asesinato-de-su-esposo-huye-tras-cambiarse-de-ropa-con-su-hija-menor.html",
+    "title_orig": "Una psiquiatra belga en prisión por el asesinato de su esposo huye tras cambiarse de ropa con su hija menor"
+   }
+  ]
  },
  {
   "id": "1c982d32afd36a13",
@@ -360,6 +371,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial",
     "title_orig": "Man slaps French billionaire Vincent Bollore as he enters court for trial"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "French billionaire Vincent Bollore slapped at opening of graft trial"
    }
   ]
  },
@@ -546,6 +562,16 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JSVNxa08xdlpuYzBlNi1EQmY1cHppLTRqZHdCVTg2WXQ2cFhGUWhrRW5Jd2pFTlFHTzVrMExfMV91cVVPenhyc1lDVkZoMVhZX1NhdWpGTkM2Zw?oc=5",
     "title_orig": "China showcases new stealth fighters at major air show"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nga-pho-dien-suc-manh-quoc-phong-tai-trien-lam-hang-khong-trung-quoc-100261208184524133.htm",
+    "title_orig": "Nga phô diễn sức mạnh quốc phòng tại triển lãm hàng không Trung Quốc"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc24tRFJPaDVwY2dBLW5iWXR6bGFEdk9YOUxBUVRVNW9Ud3A5Z1ZMTFNXWnpSWTkwR0RwY1hJQlREd1c0UHRQMjF2dWJCdExUa25QbHJHTjNmQWdIYkpTU2hUdEF4ZXhWSWhvdmhRaWF5Nk53bDJoODl3MnZ5N2IzVlVOTjdlbVlmdlFJdXFTZGhHaHFfd0JQLUFUeDNXNk9XZURydHBJbENsTXRUb1BwTEhzeG5iemxKVUdRRW43SHQ3ZmRReUgxekJ4U3h1WGtOaXlDZDNB?oc=5",
+    "title_orig": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth"
    }
   ]
  },
@@ -672,7 +698,13 @@
    "Nga"
   ],
   "importance": 6,
-  "related": []
+  "related": [
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/c35y18nqly8zo/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "英國將向烏克蘭提供更多「風暴暗影」導彈"
+   }
+  ]
  },
  {
   "id": "500a17c47af4d989",
@@ -773,6 +805,26 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObzVYWTlhcGZ2VVZKOTd0V1VadUdfZjEtVXUtTnM3TU53TF9QNXMtS3Q1Y1lJUDI0RXV0Y0dveEtvdmFGWkxIRW9KcERhb0FlVk52blVwdzl4ai1OYW91YW1nUFZYMHlZaDRaYzdySHl4eTgy?oc=5",
     "title_orig": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "China condemns killing of immigrant chef Liang Jie Cai in New York"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/article/3377277/murdered-new-york-chefs-mother-has-not-been-told-about-his-death",
+    "title_orig": "Murdered New York chef’s mother has not been told about his death"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/panorama/justiz/new-york-zwei-jugendliche-nach-u-bahn-attacke-wegen-toetungsdelikten-angeklagt-a-b75b7ba1-6524-4adb-9720-744c92252baf#ref=rss",
+    "title_orig": "New York: Zwei Jugendliche nach U-Bahn-Attacke wegen Tötungsdelikten angeklagt"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "紐約中國移民廚師梁傑財遇害案，目前已知的細節"
    }
   ]
  },
