@@ -1,0 +1,45 @@
+name: Tạo / deploy lại trang (không gọi AI)
+
+# Chạy tay khi cần tạo dự án Cloudflare Pages mới hoặc deploy lại web từ dữ liệu hiện có.
+# Không chạy pipeline, không tốn hạn mức Claude.
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Tên dự án Cloudflare Pages (= tên miền <tên>.pages.dev)"
+        required: true
+        default: "bantinmoi"
+      create:
+        description: "Tạo dự án nếu chưa có"
+        type: boolean
+        default: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build web
+        run: python -m pipeline.build
+
+      - name: Tạo dự án Cloudflare Pages
+        if: inputs.create
+        uses: cloudflare/wrangler-action@v3
+        continue-on-error: true
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages project create ${{ inputs.project }} --production-branch=main
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=${{ inputs.project }} --branch=main --commit-dirty=true
