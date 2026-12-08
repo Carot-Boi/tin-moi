@@ -92,6 +92,8 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN --repo Carot-Boi/tin-moi
 > ⚠️ Token này như mật khẩu: **không** dán vào chat, không gửi cho ai, không đưa vào code.
 
 ### Bước 3: Cloudflare (dùng tài khoản bạn đã có)
+
+> ✅ Đã xong (08/12/2026). Địa chỉ trang: **https://tin-moi-2a3.pages.dev** (tên `tin-moi.pages.dev` đã có người khác dùng nên Cloudflare tự thêm đuôi `-2a3`).
 Dự án Pages `tin-moi` sẽ **được tạo tự động** ở lần chạy đầu, bạn không cần tạo tay. Chỉ cần 2 thông tin:
 
 1. **Account ID**: vào https://dash.cloudflare.com → menu trái **Workers & Pages** → cột bên phải có **Account ID** → copy, rồi chạy lệnh dưới và dán khi được hỏi:
@@ -118,7 +120,7 @@ gh secret list --repo Carot-Boi/tin-moi
 ### Bước 4: Khoá trang chỉ mình bạn xem (Cloudflare Access)
 1. Cloudflare → menu trái **Zero Trust** → chọn gói **Free** (có thể phải nhập thẻ để xác minh; gói Free không mất phí).
 2. **Access** → **Applications** → **Add an application** → **Self-hosted**.
-3. **Application name:** `Tin Mới` · **Domain:** `tin-moi.pages.dev` (thêm một dòng nữa `*.tin-moi.pages.dev` để khoá cả các bản xem trước).
+3. **Application name:** `Tin Mới` · **Domain:** `tin-moi-2a3.pages.dev` (thêm một dòng nữa `*.tin-moi-2a3.pages.dev` để khoá cả các bản xem trước).
 4. **Policy:** tên `Chỉ tôi` · Action **Allow** · Include → **Emails** → nhập email của bạn.
 5. **Login methods:** để **One-time PIN** (mã gửi về email) → lưu.
 
@@ -129,7 +131,7 @@ Báo Claude "đã thêm secret" để Claude bật lại workflow và theo dõi 
 1. Repo GitHub → tab **Actions** → **Cập nhật tin** → **Enable workflow** (nếu đang tắt).
 2. **Run workflow** → **Run workflow**.
 3. Chờ 3–5 phút đến khi có dấu ✅ xanh.
-4. Mở **https://tin-moi.pages.dev** trên điện thoại → đăng nhập email → xem tin → cài lên màn hình chính (Phần A).
+4. Mở **https://tin-moi-2a3.pages.dev** trên điện thoại → đăng nhập email → xem tin → cài lên màn hình chính (Phần A).
 
 Xong. Từ giờ hệ thống **tự chạy mỗi 2 giờ**. Nếu một lần chạy lỗi, GitHub sẽ gửi email báo cho bạn.
 
