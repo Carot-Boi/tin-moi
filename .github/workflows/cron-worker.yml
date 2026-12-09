@@ -34,6 +34,22 @@ jobs:
           command: secret list
           secrets: |
             GH_TOKEN
+      - name: Kiểm tra khoá GitHub và lịch Cloudflare
+        if: env.DISPATCH_TOKEN != ''
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          for r in tin-moi/actions/workflows/update.yml tin-moi-giong/actions/workflows/voices.yml; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $DISPATCH_TOKEN"               -H "Accept: application/vnd.github+json" "https://api.github.com/repos/Carot-Boi/$r/runs?per_page=1")
+            echo "Đọc lần chạy $r: HTTP $code (200 là khoá dùng được)"
+          done
+          echo "Lịch đã đăng ký trên Cloudflare:"
+          curl -s -H "Authorization: Bearer $CF_TOKEN"             "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/workers/scripts/tin-moi-hen-gio/schedules"             | jq -c '{success, schedules: .result.schedules, errors}'
+          echo "Số lần Worker chạy 3 giờ qua (theo trạng thái):"
+          since=$(date -u -d '3 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          q='{"query":"query($a:String!,$s:Time!){viewer{accounts(filter:{accountTag:$a}){workersInvocationsAdaptive(limit:50,filter:{scriptName:\"tin-moi-hen-gio\",datetime_geq:$s}){sum{requests errors subrequests} dimensions{status scriptVersion}}}}}","variables":{"a":"'"$CF_ACCOUNT"'","s":"'"$since"'"}}'
+          curl -s -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json"             https://api.cloudflare.com/client/v4/graphql -d "$q" | jq -c '.data.viewer.accounts[0].workersInvocationsAdaptive // .errors'
       - name: Chưa có DISPATCH_TOKEN
         if: env.DISPATCH_TOKEN == ''
         run: echo "Chưa có secret DISPATCH_TOKEN nên Worker chưa gọi được GitHub (xem docs/HUONG-DAN.md)."
