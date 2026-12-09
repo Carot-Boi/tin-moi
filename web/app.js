@@ -188,8 +188,11 @@
     const audio = podAudio();
     if (ch && !$("#podcast").hidden) {
       TTS.stop();
-      const go = () => { audio.currentTime = ch.start; audio.play().catch(() => {}); };
-      if (audio.readyState >= 1) go(); else { audio.preload = "metadata"; audio.addEventListener("loadedmetadata", go, { once: true }); audio.load(); }
+      toast("Đang mở podcast…");
+      seekablePodcast().then(() => {
+        const go = () => { audio.currentTime = ch.start; audio.play().catch(() => {}); };
+        if (audio.readyState >= 1) go(); else { audio.addEventListener("loadedmetadata", go, { once: true }); audio.load(); }
+      });
       return;
     }
     const q = digestQueue(g);
@@ -308,6 +311,27 @@
     syncPodcastButton();
   }
 
+  // Cloudflare Pages không trả từng đoạn file (Range) nên trình duyệt không tua được file MP3 trên trang.
+  // Tải trọn file podcast một lần (vài MB) rồi phát từ bộ nhớ: tua và nhảy theo mục lục đều được.
+  const podBlobs = {};
+  function seekablePodcast() {
+    const audio = podAudio();
+    const file = audio.dataset.src;
+    if (!file) return Promise.resolve();
+    if (!podBlobs[file]) {
+      podBlobs[file] = fetch(file).then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+        .then((b) => URL.createObjectURL(b));
+      podBlobs[file].catch(() => { delete podBlobs[file]; });
+    }
+    return podBlobs[file].then((url) => {
+      if (audio.dataset.src !== file || audio.src === url) return;
+      const t = audio.currentTime;
+      const playing = !audio.paused;
+      audio.src = url;
+      audio.addEventListener("loadedmetadata", () => { audio.currentTime = t; if (playing) audio.play().catch(() => {}); }, { once: true });
+    }).catch(() => {});
+  }
+
   function syncPodcastButton() {
     const audio = podAudio();
     if ($("#podcast").hidden) return;
@@ -318,6 +342,7 @@
     const audio = podAudio();
     audio.addEventListener("play", () => {
       TTS.stop(); // không đọc chồng hai giọng
+      seekablePodcast(); // tải trọn file ở nền để tua được
       if ("mediaSession" in navigator) {
         try {
           navigator.mediaSession.metadata = new MediaMetadata({ title: audio.dataset.title || "Bản tin", artist: "Tin Mới", artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });

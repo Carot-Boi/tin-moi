@@ -32,7 +32,8 @@
 ③ Lấy đoạn nội dung chính của bài (chỉ báo cho phép, tôn trọng robots.txt)
 ⑤ Claude dịch + tóm tắt tiếng Việt (văn phong đọc được thành tiếng)
 ⑥ Claude viết bản tin sáng/tối (theo khung giờ)
-⑥b Đọc bản tin thành podcast MP3 giọng Hải Đăng (VieNeu-TTS mã nguồn mở)
+⑥ (bổ sung) Bản tin 2 bước: chọn 5–10 tin nóng + góc xăng dầu → đọc lại bài gốc → viết kỹ từng tin
+⑥b Đọc bản tin thành podcast MP3 giọng Hải Đăng (VieNeu-TTS mã nguồn mở), có mục lục
 ⑦ Lưu JSON: tin theo ngày (90 ngày), latest.json cho web, tình trạng từng nguồn
 ⑧ Build web tĩnh → deploy Cloudflare Pages
 ```
@@ -40,6 +41,7 @@
 - **Chịu lỗi:** một báo lỗi không ảnh hưởng báo khác; một lô AI lỗi được thử lại; tin được chọn mà dịch lỗi sẽ được làm lại ở lượt sau; web vẫn hiện tin cũ nếu pipeline lỗi.
 
 ### 2.2 Web app (`web/`, HTML/CSS/JS thuần, không cần build)
+- **Tab ⛽ Xăng dầu**: gom tin thị trường xăng dầu và tin liên quan (Claude đánh dấu), có 3 nguồn chuyên đề.
 - **Bản tin để nghe** ở đầu trang: **podcast MP3 giọng tự nhiên** (tua, tải MP3, nghe khi tắt màn hình), dự phòng giọng máy, xem nội dung, chọn bản tin trước.
 - **Lọc:** chủ đề · ⭐ Theo dõi từ khoá · 🆕 Mới từ lần trước · 🔖 Đã lưu · tìm kiếm không dấu · chọn ngày (lưu trữ).
 - **Sắp xếp "Nổi bật"** = điểm quan trọng + độ mới + số báo cùng đưa; hoặc "Mới nhất".

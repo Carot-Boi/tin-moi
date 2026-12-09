@@ -540,5 +540,10 @@ jobs:
 | 2026-12-09 | Nút loa từng tin: **máy chủ đọc trên Hugging Face Space** (CPU miễn phí), đọc theo mã tin, vừa tạo vừa phát, lưu sẵn, lúc rảnh đọc trước | Tạo sẵn ~300 tin/ngày trên GitHub sẽ vượt 2.000 phút miễn phí; chuyển repo công khai sẽ lộ email trong lịch sử commit |
 | 2026-12-09 | **Không dùng Hugging Face Space**: tạo Space Docker trả lỗi 402, CPU miễn phí nay cần gói PRO | Đã viết xong máy chủ đọc theo yêu cầu (FastAPI) nhưng gỡ khỏi repo |
 | 2026-12-09 | Nút loa: **kho công khai `Carot-Boi/tin-moi-giong`** (chủ dự án đồng ý) đọc sẵn mọi tin trên trang chủ mỗi 30 phút, MP3 + `index.json` lên GitHub Pages; web phát file có sẵn | Kho công khai được chạy Actions miễn phí không giới hạn; không cần khoá; commit bằng tài khoản bot để không lộ email; file tĩnh tua được, chạy được trên iPhone |
+| 2026-12-09 | **Mục theo dõi riêng `focus` = Xăng dầu** (chủ dự án làm ngành xăng dầu): Claude gắn cờ `tc` khi chấm điểm, ngưỡng 3, +2 điểm xếp hạng, thêm tối đa 8 tin/lượt ngoài giới hạn chung; tab ⛽ trên web | Một tin vẫn giữ chủ đề chính, cờ riêng giúp gom cả tin địa chính trị ảnh hưởng dầu |
+| 2026-12-09 | Nguồn chuyên đề: Google News (giá xăng dầu VN), Reuters năng lượng (Google News), OilPrice.com | PetroTimes, Năng lượng Việt Nam không có RSS dùng được; Rigzone chặn 403 |
+| 2026-12-09 | **Bản tin 2 bước**: Claude chọn 5–10 tin nóng (+ ≤3 tin xăng dầu) → lấy lại bài gốc (tạm, không lưu, tôn trọng robots.txt; nguồn không cho lấy thì thử báo cùng đưa tin) → viết mỗi tin 100–180 chữ | Chủ dự án muốn bản tin chỉn chu, đủ chi tiết, không đọc lướt |
+| 2026-12-09 | Podcast có **mục lục** (`audio.chapters`: mốc giây từng tin); web bấm để nhảy | Trực quan hơn |
+| 2026-12-09 | Tóm tắt **bắt buộc nêu ngày tháng sự việc**, cấm từ thời gian tương đối; đọc từng tin kèm giờ đăng | Nghe lại vào ngày khác vẫn hiểu tin xảy ra khi nào |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

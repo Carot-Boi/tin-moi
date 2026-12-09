@@ -22,19 +22,29 @@
 | **Tin Mới** + ngày giờ | "Cập nhật hh:mm" = lần cuối hệ thống lấy tin |
 | Nút đỏ **"N tin mới"** (góc trên) | Số tin xuất hiện từ lần bạn mở app trước. Bấm để xem riêng các tin đó |
 | ⚙ | Cài đặt: giọng đọc, tốc độ, từ khoá theo dõi, cỡ chữ, giao diện, tình trạng hệ thống |
-| Hàng chip | **Tất cả**, **⭐ Theo dõi** (tin khớp từ khoá), **🆕 Mới**, **🔖 Đã lưu**, và các chủ đề (Thời sự, Thế giới, Kinh tế...) |
+| Hàng chip | **Tất cả**, **⛽ Xăng dầu** (mục riêng, xem dưới), **⭐ Theo dõi** (tin khớp từ khoá), **🆕 Mới**, **🔖 Đã lưu**, và các chủ đề (Thời sự, Thế giới, Kinh tế...) |
 | Ô tìm kiếm | Tìm không cần gõ dấu ("gia vang" vẫn ra "giá vàng") |
 | **Nổi bật / Mới nhất** | Nổi bật = điểm quan trọng + độ mới + số báo cùng đưa; Mới nhất = theo giờ đăng |
 | **3 ngày gần nhất / chọn ngày** | Xem lại tin của một ngày cụ thể (lưu 90 ngày) |
 
-### 🎧 Bản tin sáng / tối
-- Khung **"Bản tin để nghe"** ở đầu trang: Claude chọn 6–10 tin quan trọng nhất và viết lại thành bản tin kiểu phát thanh, dài khoảng 4–6 phút.
+### ⛽ Mục Xăng dầu
+- Tab **⛽ Xăng dầu** gom mọi tin liên quan thị trường xăng dầu: giá xăng dầu trong nước và kỳ điều hành, giá dầu thế giới, OPEC+, nguồn cung, nhà máy lọc dầu, doanh nghiệp xăng dầu, khí đốt, và các sự kiện địa chính trị, trừng phạt ảnh hưởng tới dầu.
+- Claude đánh dấu tin xăng dầu khi chấm điểm. Một tin vẫn ở chủ đề chính (ví dụ tin OPEC+ ở Kinh tế) và có thêm nhãn **⛽ Xăng dầu** trên thẻ tin.
+- Tin xăng dầu được ưu tiên: tin nhỏ (điểm từ 3) vẫn được dịch, và có thêm tối đa 8 chỗ mỗi lần cập nhật, không chiếm chỗ tin chung.
+- Có thêm 3 nguồn chuyên về xăng dầu: tin giá xăng dầu của báo Việt Nam (qua Google News), Reuters mảng năng lượng, OilPrice.com.
+
+### 🎧 Bản tin sáng / tối (podcast)
+- Khung **"Bản tin để nghe"** ở đầu trang. Claude chọn **5–10 tin nóng nhất** trong khoảng 14 giờ qua, tuỳ hôm nhiều hay ít sự kiện, cộng mục **⛽ Góc xăng dầu** tối đa 3 tin nếu có tin đáng kể.
+- **Mỗi tin được viết kỹ**: Claude đọc lại bài gốc rồi viết khoảng 100–180 chữ (40–70 giây nghe). Tin nêu rõ ngày giờ, diễn biến, con số, nguyên nhân, tác động và điều cần theo dõi. Tin nào tư liệu ít thì viết ngắn hơn, không bịa thêm.
+- Bản tin dài khoảng 6–12 phút.
+- **Mục lục** ngay dưới lời chào: mỗi dòng là một tin, có mốc thời gian trong podcast. **Bấm một tin để nghe từ tin đó.**
 - **Bản tin sáng** được tạo ở lần cập nhật đầu tiên trong khoảng 5h–11h, **bản tin tối** trong khoảng 17h–23h (giờ Việt Nam).
 - Bấm **▶ Nghe podcast** để nghe bản tin bằng **giọng người đọc tự nhiên** (file MP3, giọng nam **Hải Đăng**). Có thanh tua, và nghe được khi tắt màn hình điện thoại.
 - **⬇ Tải MP3** để lưu về máy, nghe offline hoặc gửi cho người khác.
 - **Nghe bằng giọng máy**: đọc bằng giọng có sẵn của điện thoại/máy tính (dùng khi podcast chưa có hoặc lỗi; app tự chuyển sang giọng máy nếu không tải được MP3).
 - Podcast được tạo vài phút sau khi bản tin được viết. Nếu bản tin chưa có podcast, nút sẽ là **▶ Nghe bản tin** (giọng máy).
-- "Xem nội dung bản tin" để đọc chữ. Các nút bên dưới để nghe lại bản tin trước (podcast giữ cho 6 bản tin gần nhất).
+- "Đọc toàn văn bản tin" để đọc chữ. Các nút bên dưới để nghe lại bản tin trước (podcast giữ cho 6 bản tin gần nhất).
+- Chạy tay để tạo lại bản tin ngay: GitHub → tab **Actions** → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `sang` hoặc `toi`.
 
 ### Thẻ tin
 - **Tiêu đề tiếng Việt**, kèm tiêu đề gốc in nghiêng nếu bài viết bằng tiếng nước ngoài.
@@ -45,6 +55,7 @@
 
 ### Nghe đọc
 - Nút 🔊 từng tin và "Nghe các tin đang hiển thị" đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast). Thanh đọc hiện **"🎙 Hải Đăng"**.
+  - Mỗi tin mở đầu bằng nguồn và giờ đăng, ví dụ "Tin từ VnExpress, đăng lúc 7 giờ 37 ngày 9 tháng 12". Nội dung tóm tắt luôn ghi ngày tháng cụ thể của sự việc, không dùng "hôm nay", "hôm qua".
   - Giọng được đọc sẵn khoảng 30–60 phút sau khi tin lên trang. Tin vừa đăng chưa kịp đọc, hoặc tin cũ hơn 3 ngày, thì app đọc bằng giọng có sẵn của máy (thanh đọc hiện "Đang đọc").
   - Tắt trong ⚙ → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy.
 - Giọng máy: app tự chọn giọng tự nhiên nhất có trên máy. Trên máy tính, trình duyệt Microsoft Edge có giọng Hoài My tự nhiên.
@@ -176,6 +187,8 @@ Chạy thật trên máy cần đăng nhập Claude Code (gõ `claude` → `/log
 | Tóm tắt nhiều/ít tin mỗi lần | `config/settings.yaml` → `select.max_items_per_run` |
 | Ngưỡng điểm để được tóm tắt | `select.min_importance` (1–10) |
 | Giờ bản tin sáng/tối, số tin | `config/settings.yaml` → `digest` |
+| Mục theo dõi riêng (đang là Xăng dầu) | `config/settings.yaml` → `focus`: tên, biểu tượng, mô tả chủ đề cho Claude, ngưỡng điểm, số tin mỗi lần, số tin trong podcast (`digest_items`). Nguồn chuyên đề ở cuối `config/sources.yaml` |
+| Số tin trong podcast | `digest.min_items` / `digest.max_items` (đang 5–10); độ dài mỗi tin trong `pipeline/prompts/digest.md` |
 | Giọng podcast | `config/settings.yaml` → `podcast.voice` (mặc định `"Hải Đăng"`). Các giọng khác: Ngọc Huyền, Mai Anh, Thùy Dung (nữ), Thiện Minh, Quang Sơn (nam)… Đổi giọng thì 2 bản tin gần nhất được tạo lại |
 | Giọng nút loa từng tin | Biến `VOICE` trong kho `Carot-Boi/tin-moi-giong` (nhờ Claude đổi); đổi giọng thì mọi tin được đọc lại |
 | Tắt podcast | `podcast.provider: off` (web quay về giọng máy) |
