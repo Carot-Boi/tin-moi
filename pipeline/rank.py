@@ -15,7 +15,9 @@ from .config import CATEGORIES, load_prompt
 
 log = logging.getLogger(__name__)
 
-_LINE_RE = re.compile(r"^\s*\[?(\d+)\]?\s*\|\s*(\d+)\s*\|\s*([a-z-]+)\s*(?:\|\s*(D?\d+)\s*)?$", re.MULTILINE | re.IGNORECASE)
+_LINE_RE = re.compile(
+    r"^\s*\[?(\d+)\]?\s*\|\s*(\d+)\s*\|\s*([a-z-]+)\s*(?:\|\s*(D?\d+)\s*)?(?:\|\s*([01])\s*)?$", re.MULTILINE | re.IGNORECASE
+)
 
 
 def _format_items(items: list[dict], sources_by_id: dict) -> str:
@@ -29,9 +31,9 @@ def _format_items(items: list[dict], sources_by_id: dict) -> str:
     return "\n".join(lines)
 
 
-def parse_rank_lines(text: str) -> dict[int, tuple[int, str, int, int]]:
-    """Trả về {số: (điểm, chủ_đề, trùng_tin_mới, trùng_tin_đã_đăng)}; 0 = không trùng."""
-    out: dict[int, tuple[int, str, int, int]] = {}
+def parse_rank_lines(text: str) -> dict[int, tuple[int, str, int, int, bool]]:
+    """Trả về {số: (điểm, chủ_đề, trùng_tin_mới, trùng_tin_đã_đăng, thuộc_chủ_đề_riêng)}; 0 = không trùng."""
+    out: dict[int, tuple[int, str, int, int, bool]] = {}
     for m in _LINE_RE.finditer(text):
         n, score, cat = int(m.group(1)), int(m.group(2)), m.group(3).lower()
         raw = (m.group(4) or "0").upper()
@@ -42,7 +44,8 @@ def parse_rank_lines(text: str) -> dict[int, tuple[int, str, int, int]]:
             dup_new = int(raw)
             if dup_new >= n:  # chỉ được trỏ về tin đứng trước
                 dup_new = 0
-        out[n] = (max(1, min(10, score)), cat if cat in CATEGORIES else "khac", dup_new, dup_old)
+        focus = m.group(5) == "1"
+        out[n] = (max(1, min(10, score)), cat if cat in CATEGORIES else "khac", dup_new, dup_old, focus)
     return out
 
 
@@ -60,7 +63,12 @@ def rank_items(items: list[dict], sources_by_id: dict, ai: AIProvider, settings:
     """
     recent = recent or []
     system = load_prompt("system")
-    template = load_prompt("rank")
+    focus = settings.get("focus") or {}
+    template = (
+        load_prompt("rank")
+        .replace("{{FOCUS_NAME}}", focus.get("name", "(không có)"))
+        .replace("{{FOCUS_DESC}}", " ".join(focus.get("description", "(không có chủ đề riêng, luôn ghi 0)").split()))
+    )
     size = settings["select"]["rank_batch_size"]
     ranked: list[dict] = []
     for start in range(0, len(items), size):
@@ -78,7 +86,7 @@ def rank_items(items: list[dict], sources_by_id: dict, ai: AIProvider, settings:
             continue
         for n, it in enumerate(batch, 1):
             if n in scores:
-                it["importance"], it["category"], dup_new, dup_old = scores[n]
+                it["importance"], it["category"], dup_new, dup_old, it["focus"] = scores[n]
                 it["dup_of"] = batch[dup_new - 1]["id"] if dup_new and dup_new in scores else None
                 it["dup_existing"] = recent[dup_old - 1]["id"] if 0 < dup_old <= len(recent) else None
                 ranked.append(it)
@@ -109,6 +117,9 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
     Trả về (các tin được chọn, {id bài đã đăng: [tin mới cùng sự kiện]}).
     """
     cfg = settings["select"]
+    fcfg = settings.get("focus") or {}
+    f_min = fcfg.get("min_importance", cfg["min_importance"])
+    f_bonus = fcfg.get("bonus", 0)
 
     def weight(it):
         return sources_by_id[it["source_id"]].get("weight", 1.0)
@@ -126,24 +137,35 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
             existing.setdefault(old_id, []).extend(group)
             continue
         importance = max(it["importance"] for it in group)
-        if importance < cfg["min_importance"]:
+        focus = any(it.get("focus") for it in group)
+        if importance < (min(f_min, cfg["min_importance"]) if focus else cfg["min_importance"]):
             continue
         members = sorted(group, key=rep_score, reverse=True)
-        events.append((importance, members))
+        events.append((importance, focus, members))
 
-    # sự kiện nhiều báo cùng đưa được cộng điểm nhẹ khi xếp hạng
+    # sự kiện nhiều báo cùng đưa được cộng điểm nhẹ; tin chủ đề riêng (xăng dầu) được cộng thêm
     events.sort(
-        key=lambda e: (e[0] * weight(e[1][0]) + 0.3 * min(len(e[1]) - 1, 3), e[1][0]["published_at"]),
+        key=lambda e: (e[0] * weight(e[2][0]) + 0.3 * min(len(e[2]) - 1, 3) + (f_bonus if e[1] else 0),
+                       e[2][0]["published_at"]),
         reverse=True,
     )
 
     chosen: list[dict] = []
     per_source: dict[str, int] = {}
-    for importance, members in events:
-        rep = next((m for m in members if per_source.get(m["source_id"], 0) < cfg["max_per_source"]), None)
+    n_general, n_focus = 0, 0
+    for importance, focus, members in events:
+        # tin thường: tối đa max_items_per_run; tin chủ đề riêng: thêm tối đa focus.max_per_run (không chiếm chỗ tin thường)
+        if focus and n_focus < fcfg.get("max_per_run", 0):
+            cap = cfg["max_per_source"] * 2
+        elif not focus and n_general < cfg["max_items_per_run"] and importance >= cfg["min_importance"]:
+            cap = cfg["max_per_source"]
+        else:
+            continue
+        rep = next((m for m in members if per_source.get(m["source_id"], 0) < cap), None)
         if rep is None:
             continue
         rep["importance"] = importance
+        rep["focus"] = focus
         related, used_sources = [], {rep["source_id"]}
         for m in members:  # mỗi báo chỉ ghi một lần
             if m["source_id"] in used_sources:
@@ -153,12 +175,14 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
         rep["related"] = related[:6]
         chosen.append(rep)
         per_source[rep["source_id"]] = per_source.get(rep["source_id"], 0) + 1
-        if len(chosen) >= cfg["max_items_per_run"]:
-            break
-    dup_count = sum(len(m) - 1 for _, m in events)
+        if focus:
+            n_focus += 1
+        else:
+            n_general += 1
+    dup_count = sum(len(m) - 1 for _, _, m in events)
     old_count = sum(len(v) for v in existing.values())
     log.info(
-        "Chọn %d tin để dịch/tóm tắt (%d sự kiện mới đạt ngưỡng, gộp %d tin trùng, %d tin trùng bài đã đăng)",
-        len(chosen), len(events), dup_count, old_count,
+        "Chọn %d tin để dịch/tóm tắt (%d tin %s; %d sự kiện mới đạt ngưỡng, gộp %d tin trùng, %d tin trùng bài đã đăng)",
+        len(chosen), n_focus, fcfg.get("name", "chủ đề riêng"), len(events), dup_count, old_count,
     )
     return chosen, existing

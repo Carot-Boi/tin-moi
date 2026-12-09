@@ -9,7 +9,10 @@ DIGEST = {
     "id": "2026-12-08-toi",
     "title": "Bản tin tối",
     "intro": "Chào bạn.",
-    "items": [{"headline": "Tin A", "text": "Nội dung A."}, {"headline": "Tin B", "text": "Nội dung B."}],
+    "items": [{"article_id": "a" * 16, "headline": "Tin A", "text": "Nội dung A."},
+              {"article_id": "b" * 16, "headline": "Tin B", "text": "Nội dung B."}],
+    "focus_title": "Góc xăng dầu",
+    "focus_items": [{"article_id": "c" * 16, "headline": "Giá dầu", "text": "Brent tăng."}],
     "outro": "Hẹn gặp lại.",
 }
 
@@ -18,7 +21,11 @@ def test_build_segments_order():
     segs = podcast.build_segments(DIGEST)
     assert segs[0].startswith("Bản tin tối.") and "Chào bạn." in segs[0]
     assert segs[1] == "Tin A.\nNội dung A." and segs[-1] == "Hẹn gặp lại."
-    assert len(segs) == 4
+    assert segs[3].startswith("Tiếp theo là Góc xăng dầu.") and "Brent tăng." in segs[3]
+    assert len(segs) == 5
+    script = podcast.build_script(DIGEST)
+    assert [s["article_id"] for s in script] == [None, "a" * 16, "b" * 16, "c" * 16, None]
+    assert script[3].get("focus") is True
 
 
 def test_duration_from_bitrate():
@@ -36,7 +43,7 @@ def test_make_podcasts_writes_audio_and_skips_done(tmp_path, monkeypatch):
     monkeypatch.setattr(podcast, "DATA_DIR", tmp_path)
     monkeypatch.setattr(podcast, "DIGESTS_DIR", digests)
     monkeypatch.setattr(podcast, "AUDIO_DIR", audio)
-    monkeypatch.setattr(podcast, "synthesize", lambda segs, cfg: b"\xff" * 6000)
+    monkeypatch.setattr(podcast, "synthesize", lambda segs, cfg: (b"\xff" * 6000, [i * 10.0 for i in range(len(segs))]))
     (digests / "2026-12-08-toi.json").write_text(json.dumps(DIGEST), encoding="utf-8")
     done = dict(DIGEST, id="2026-12-08-sang", audio={"file": "audio/2026-12-08-sang.mp3", "voice": "v"})
     (digests / "2026-12-08-sang.json").write_text(json.dumps(done), encoding="utf-8")
@@ -51,6 +58,8 @@ def test_make_podcasts_writes_audio_and_skips_done(tmp_path, monkeypatch):
     assert made == ["2026-12-08-toi", "2026-12-07-toi"]   # sáng đã có file → bỏ qua; mất file → tạo lại
     d = json.loads((digests / "2026-12-08-toi.json").read_text(encoding="utf-8"))
     assert d["audio"]["file"] == "audio/2026-12-08-toi.mp3" and d["audio"]["duration_s"] == 1
+    ch = d["audio"]["chapters"]
+    assert [c["start"] for c in ch] == [0, 10, 20, 30, 40] and ch[1]["article_id"] == "a" * 16 and ch[3]["focus"]
     assert (audio / "2026-12-08-toi.mp3").read_bytes() == b"\xff" * 6000
     # đổi giọng → bản tin đã có podcast giọng cũ cũng được tạo lại
     settings["podcast"]["voice"] = "giọng mới"

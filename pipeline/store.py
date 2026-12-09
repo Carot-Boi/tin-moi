@@ -11,7 +11,7 @@ from .config import ARTICLES_DIR, CATEGORIES, DATA_DIR
 
 ARTICLE_FIELDS = (
     "id", "url", "source_id", "published_at", "fetched_at",
-    "title_orig", "title_vi", "summary_vi", "category", "keywords", "importance", "related",
+    "title_orig", "title_vi", "summary_vi", "category", "keywords", "importance", "related", "focus",
 )
 
 
@@ -161,6 +161,7 @@ def rebuild_latest(sources: list[dict], settings: dict) -> dict:
         "run": status.get("run", {}),
         "source_status": status.get("source_status", {}),
         "digests": latest_digests(),
+        "focus": {k: v for k, v in (settings.get("focus") or {}).items() if k in ("id", "name", "icon")},
         "tts": {k: v for k, v in settings.get("tts", {}).items() if k in ("server", "voice")},
         "articles": recent,
     }

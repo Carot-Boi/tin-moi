@@ -21,6 +21,7 @@ class MockProvider(AIProvider):
                 "intro": "Chào bạn, đây là bản tin thử nghiệm của Tin Mới.",
                 "items": [{"article_id": i, "headline": f"Tin thử số {k}", "text": "Nội dung bản tin thử nghiệm."}
                           for k, i in enumerate(ids, 1)],
+                "focus_items": [],
                 "outro": "Cảm ơn bạn đã lắng nghe.",
             }
         ids = _ID_RE.findall(prompt)
@@ -43,8 +44,13 @@ class MockProvider(AIProvider):
         return {"items": items}
 
     def complete_text(self, task: str, system: str, prompt: str) -> str:
+        if task == "digest":  # bước chọn tin của bản tin: lấy 6 tin đầu danh sách A, 2 tin đầu danh sách B
+            a, _, b = prompt.partition("B. TIN ")
+            pick = lambda txt, n: re.findall(r"^\[([0-9a-f]{16})\]", txt, re.MULTILINE)[:n]
+            return "\n".join([f"H|{i}" for i in pick(a, 6)] + [f"X|{i}" for i in pick(b, 2)])
         rnd = random.Random(prompt[:200])
         nums = re.findall(r"^\[(\d+)\]", prompt, re.MULTILINE)
         return "\n".join(
-            f"{n}|{rnd.randint(3, 10)}|{rnd.choice(_CATS)}|{rnd.choice([0, 0, 0, max(0, int(n) - 1)])}" for n in nums
+            f"{n}|{rnd.randint(3, 10)}|{rnd.choice(_CATS)}|{rnd.choice([0, 0, 0, max(0, int(n) - 1)])}|{rnd.choice([0, 0, 0, 1])}"
+            for n in nums
         )

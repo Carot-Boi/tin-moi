@@ -41,12 +41,29 @@ ai:
   api_model_summarize: claude-haiku-5-5
   api_model_digest: claude-opus-5-5
 
+focus:                       # chủ đề theo dõi riêng: có mục riêng trên web, được ưu tiên khi chọn tin
+  id: xang-dau
+  name: "Xăng dầu"
+  icon: "⛽"
+  description: >-
+    thị trường xăng dầu và năng lượng dầu khí: giá xăng dầu trong nước (kỳ điều hành giá, quỹ bình ổn,
+    thuế phí, nhập khẩu, nguồn cung, doanh nghiệp đầu mối như Petrolimex, PVOIL, Bình Sơn, Nghi Sơn),
+    giá dầu thô thế giới (Brent, WTI), OPEC+, sản lượng, tồn kho, nhà máy lọc dầu, khí đốt và LNG,
+    vận tải dầu và tàu chở dầu, địa chính trị và lệnh trừng phạt ảnh hưởng nguồn cung dầu
+    (Trung Đông, Nga, Iran, Venezuela, eo biển Hormuz, Biển Đỏ), chính sách năng lượng và xe điện
+    tác động tới nhu cầu xăng dầu
+  min_importance: 3          # tin xăng dầu chỉ cần điểm từ 3 là được chọn
+  bonus: 2                   # cộng điểm khi xếp hạng chọn tin
+  max_per_run: 8             # tối đa N tin xăng dầu mỗi lần chạy (thêm ngoài giới hạn chung)
+  digest_items: 3            # podcast có mục riêng tối đa N tin xăng dầu (0 = không có mục riêng)
+
 digest:                      # bản tin tổng hợp để nghe (sáng/tối, giờ Việt Nam)
   enabled: true
   lookback_hours: 14         # lấy tin trong N giờ gần nhất
-  candidates: 30             # số tin ứng viên gửi cho Claude chọn
-  min_items: 6
+  candidates: 40             # số tin ứng viên (nóng nhất) gửi cho Claude chọn
+  min_items: 5               # podcast có 5–10 tin nóng tuỳ tình hình trong ngày (+ góc xăng dầu, xem focus.digest_items)
   max_items: 10
+  material_chars: 3500       # lấy lại tối đa N ký tự bài gốc mỗi tin để viết đủ chi tiết (chỉ dùng tạm, không lưu)
   slots:
     - {id: sang, label: "Bản tin sáng", hour_from: 5, hour_to: 11}
     - {id: toi, label: "Bản tin tối", hour_from: 17, hour_to: 23}

@@ -254,3 +254,32 @@
   url: https://www.asahi.com/rss/asahi/newsheadlines.rdf
   fulltext: false
   weight: 0.9
+
+# ───────────── Chuyên mục ⛽ Xăng dầu (chủ đề theo dõi riêng, xem `focus` trong settings.yaml) ─────────────
+# Thêm ngày 2026-12-09. Tin từ các nguồn này vẫn được Claude chấm điểm và đánh dấu như mọi nguồn khác.
+- id: xangdau-vn
+  name: Google News (xăng dầu)
+  country: VN
+  lang: vi
+  type: google_news
+  url: https://news.google.com/rss/search?q=%22gi%C3%A1+x%C4%83ng%22+OR+%22x%C4%83ng+d%E1%BA%A7u%22+when:1d&hl=vi&gl=VN&ceid=VN:vi
+  fulltext: false
+  weight: 0.9   # tổng hợp từ nhiều báo Việt Nam: giá xăng dầu, kỳ điều hành, quản lý thị trường
+
+- id: reuters-energy
+  name: Reuters
+  country: GB
+  lang: en
+  type: google_news
+  url: https://news.google.com/rss/search?q=(oil+OR+crude+OR+OPEC+OR+refinery+OR+gasoline+OR+diesel+OR+LNG)+site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en
+  fulltext: false
+  weight: 0.9   # tin dầu khí, năng lượng của Reuters
+
+- id: oilprice
+  name: OilPrice.com
+  country: US
+  lang: en
+  type: rss
+  url: https://oilprice.com/rss/main
+  fulltext: true
+  weight: 0.9   # chuyên trang thị trường dầu khí

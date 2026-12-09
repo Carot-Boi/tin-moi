@@ -37,14 +37,23 @@ class PodcastError(RuntimeError):
 
 
 # ── Kịch bản đọc ──
-def build_segments(digest: dict) -> list[str]:
-    """Chia bản tin thành các đoạn đọc (mở đầu, từng tin, kết) để tạo song song."""
-    segs = [f"{digest['title']}.\n\n{digest['intro']}".strip()]
+def build_script(digest: dict) -> list[dict]:
+    """Kịch bản đọc: [{title, article_id, text}] gồm mở đầu, từng tin nóng, góc chủ đề riêng, kết."""
+    script = [{"title": "Mở đầu", "article_id": None, "text": f"{digest['title']}.\n\n{digest['intro']}".strip()}]
     for it in digest.get("items", []):
-        segs.append(f"{it['headline']}.\n{it['text']}".strip())
+        script.append({"title": it["headline"], "article_id": it["article_id"],
+                       "text": f"{it['headline']}.\n{it['text']}".strip()})
+    for k, it in enumerate(digest.get("focus_items") or []):
+        lead = f"Tiếp theo là {digest.get('focus_title') or 'mục tin riêng'}.\n\n" if k == 0 else ""
+        script.append({"title": it["headline"], "article_id": it["article_id"], "focus": True,
+                       "text": f"{lead}{it['headline']}.\n{it['text']}".strip()})
     if digest.get("outro"):
-        segs.append(digest["outro"].strip())
-    return [s for s in segs if s]
+        script.append({"title": "Kết", "article_id": None, "text": digest["outro"].strip()})
+    return [s for s in script if s["text"]]
+
+
+def build_segments(digest: dict) -> list[str]:
+    return [s["text"] for s in build_script(digest)]
 
 
 def mp3_duration_s(size_bytes: int) -> int:
@@ -81,18 +90,19 @@ def _azure_all(segments: list[str], voice: str, rate: str, pause_ms: int) -> byt
     return r.content
 
 
-def synthesize(segments: list[str], cfg: dict) -> bytes:
+def synthesize(segments: list[str], cfg: dict) -> tuple[bytes, list[float] | None]:
+    """Trả về (MP3, giây bắt đầu của từng đoạn hoặc None nếu nhà cung cấp không cho biết)."""
     provider = cfg.get("provider", "vieneu")
     voice, rate = cfg.get("voice", "Hải Đăng"), cfg.get("rate", "+0%")
     if provider == "vieneu":
         from . import voice as vn
 
         try:
-            return vn.synth_mp3(segments, voice, cfg.get("pause_ms", 700) / 1000)
+            return vn.synth_mp3_timed(segments, voice, cfg.get("pause_ms", 700) / 1000)
         except Exception as e:  # thư viện / mô hình lỗi → báo lỗi podcast, không làm hỏng lần chạy
             raise PodcastError(f"VieNeu lỗi: {e}") from e
     if provider == "azure":
-        return _azure_all(segments, voice, rate, cfg.get("pause_ms", 700))
+        return _azure_all(segments, voice, rate, cfg.get("pause_ms", 700)), None
     raise PodcastError(f"podcast.provider không hợp lệ: {provider}")
 
 
@@ -146,9 +156,9 @@ def make_podcasts(settings: dict, now: datetime) -> list[str]:
         a = d.get("audio")
         if a and (DATA_DIR / a["file"]).exists() and a.get("voice") == cfg.get("voice"):
             continue  # đã có, đúng giọng đang chọn; mất file hoặc đổi giọng thì tạo lại
-        segments = build_segments(d)
+        script = build_script(d)
         try:
-            data = synthesize(segments, cfg)
+            data, starts = synthesize([s["text"] for s in script], cfg)
         except PodcastError as e:
             log.error("Podcast %s lỗi: %s", d["id"], e)
             continue
@@ -163,6 +173,12 @@ def make_podcasts(settings: dict, now: datetime) -> list[str]:
             "provider": cfg.get("provider"),
             "created_at": now.isoformat(),
         }
+        if starts:  # mục lục: bấm tên tin trên web để nhảy tới đoạn đó
+            d["audio"]["chapters"] = [
+                {"title": s["title"], "article_id": s["article_id"], "start": round(t, 1),
+                 **({"focus": True} if s.get("focus") else {})}
+                for s, t in zip(script, starts)
+            ]
         _write(p, d)
         made.append(d["id"])
         log.info("  🎧 podcast %s: %ds, %d KB", d["id"], d["audio"]["duration_s"], len(data) // 1024)

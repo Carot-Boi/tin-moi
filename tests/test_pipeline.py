@@ -74,13 +74,13 @@ def test_normalize_filters_seen_old_and_similar_titles():
 
 # ── rank ──
 def test_parse_rank_lines_formats():
-    text = "1|7|the-gioi|0\n[2] | 3 | giai-tri\n3|11|lung-tung|1\n4|6|kinh-te|D2\n5|5|khac|9\nrác"
+    text = "1|7|the-gioi|0|0\n[2] | 3 | giai-tri\n3|11|lung-tung|1\n4|6|kinh-te|D2|1\n5|5|khac|9|0\nrác"
     r = parse_rank_lines(text)
-    assert r[1] == (7, "the-gioi", 0, 0)
-    assert r[2] == (3, "giai-tri", 0, 0)
-    assert r[3] == (10, "khac", 1, 0)        # điểm bị chặn 10, chủ đề lạ → khac
-    assert r[4] == (6, "kinh-te", 0, 2)      # trùng bài đã đăng D2
-    assert r[5] == (5, "khac", 0, 0)         # trỏ về tin phía sau → bỏ
+    assert r[1] == (7, "the-gioi", 0, 0, False)
+    assert r[2] == (3, "giai-tri", 0, 0, False)
+    assert r[3] == (10, "khac", 1, 0, False)        # điểm bị chặn 10, chủ đề lạ → khac
+    assert r[4] == (6, "kinh-te", 0, 2, True)      # trùng bài đã đăng D2
+    assert r[5] == (5, "khac", 0, 0, False)         # trỏ về tin phía sau → bỏ
     assert 6 not in r
 
 
@@ -103,6 +103,19 @@ def test_select_respects_per_source_cap_and_existing_events():
     chosen, existing = select_items(items + [dup_old], SOURCES, SETTINGS)
     assert sum(1 for c in chosen if c["source_id"] == "bbc") == 2
     assert list(existing) == ["aaaaaaaaaaaaaaaa"]
+
+
+def test_select_focus_items_get_extra_slots_and_lower_threshold():
+    settings = dict(SETTINGS, select=dict(SETTINGS["select"], max_items_per_run=2),
+                    focus={"min_importance": 3, "bonus": 2, "max_per_run": 2})
+    general = [item(i, source=s, importance=8) for i, s in [(1, "bbc"), (2, "npr"), (3, "gn")]]
+    oil_low = item(10, source="gn", importance=3, focus=True)       # dưới ngưỡng chung nhưng là tin xăng dầu
+    oil_noise = item(11, source="npr", importance=2, focus=True)    # quá thấp
+    chosen, _ = select_items(general + [oil_low, oil_noise], SOURCES, settings)
+    ids = [c["id"] for c in chosen]
+    assert oil_low["id"] in ids and oil_noise["id"] not in ids
+    assert sum(1 for c in chosen if not c.get("focus")) == 2       # tin thường vẫn đủ 2 chỗ
+    assert next(c for c in chosen if c["id"] == oil_low["id"])["focus"] is True
 
 
 # ── store ──
@@ -145,6 +158,16 @@ def test_rebuild_latest_works_without_previous_latest(tmp_path, monkeypatch):
     latest = store._read(tmp_path / "latest.json", {})
     assert latest["updated_at"] == NOW.isoformat()
     assert latest["run"] == {"summarized": 3} and latest["source_status"]["bbc"]["count"] == 5
+
+
+def test_digest_parse_picks_filters_and_limits():
+    from pipeline.digest import parse_picks
+    a, b, c, x, y = ("a" * 16, "b" * 16, "c" * 16, "d" * 16, "e" * 16)
+    lines = [f"H|{a}", f"H | {b}", f"H|{a}", f"H|{'f' * 16}", f"X|{x}", f"X|{y}", f"X|{b}", f"H|{c}", "linh tinh"]
+    text = "\n".join(lines)
+    hot, focus = parse_picks(text, {a, b, c}, {x, y, b}, max_hot=2, max_focus=1)
+    assert hot == [a, b]          # bỏ trùng, bỏ mã lạ, tối đa 2
+    assert focus == [x]           # tối đa 1; b đã chọn ở tin nóng thì không lặp
 
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@
   const state = {
     data: null,
     articles: [],
-    category: "all",       // all | <chủ đề> | _watch | _saved | _new
+    category: "all",       // all | <chủ đề> | _focus (xăng dầu) | _watch | _saved | _new
     sort: "hot",
     query: "",
     day: "",
@@ -170,11 +170,30 @@
   }
 
   /* ── Bản tin ── */
+  // id dạng "dg:…" để không nhầm với file giọng đọc của từng tin
   function digestQueue(g) {
-    const q = [{ id: `${g.id}-intro`, title: g.title, text: `${g.title}. ${g.intro}` }];
-    g.items.forEach((it, k) => q.push({ id: it.article_id, title: `${k + 1}. ${it.headline}`, text: `${it.headline}. ${it.text}` }));
-    if (g.outro) q.push({ id: `${g.id}-outro`, title: "Kết thúc bản tin", text: g.outro });
+    const q = [{ id: `dg:${g.id}-intro`, title: g.title, text: `${g.title}. ${g.intro}` }];
+    g.items.forEach((it, k) => q.push({ id: `dg:${it.article_id}`, title: `${k + 1}. ${it.headline}`, text: `${it.headline}. ${it.text}` }));
+    (g.focus_items || []).forEach((it, k) => q.push({
+      id: `dg:${it.article_id}`, title: `${g.focus_title}: ${it.headline}`,
+      text: `${k === 0 ? `Tiếp theo là ${g.focus_title}. ` : ""}${it.headline}. ${it.text}`,
+    }));
+    if (g.outro) q.push({ id: `dg:${g.id}-outro`, title: "Kết thúc bản tin", text: g.outro });
     return q;
+  }
+
+  // Mục lục bản tin: bấm một tin → podcast nhảy tới đoạn đó (không có podcast thì đọc bằng giọng máy từ tin đó)
+  function playDigestAt(g, articleId) {
+    const ch = ((g.audio || {}).chapters || []).find((c) => c.article_id === articleId);
+    const audio = podAudio();
+    if (ch && !$("#podcast").hidden) {
+      TTS.stop();
+      const go = () => { audio.currentTime = ch.start; audio.play().catch(() => {}); };
+      if (audio.readyState >= 1) go(); else { audio.preload = "metadata"; audio.addEventListener("loadedmetadata", go, { once: true }); audio.load(); }
+      return;
+    }
+    const q = digestQueue(g);
+    startPlayback(q, Math.max(0, q.findIndex((x) => x.id === `dg:${articleId}`)));
   }
 
   function renderDigest(idx = 0) {
@@ -184,13 +203,46 @@
     const g = list[idx];
     box.hidden = false;
     $("#digest-title").textContent = g.title;
-    const words = [g.intro, ...g.items.map((i) => i.text), g.outro].join(" ").split(/\s+/).length;
+    const focusItems = g.focus_items || [];
+    const words = [g.intro, ...g.items.map((i) => i.text), ...focusItems.map((i) => i.text), g.outro].join(" ").split(/\s+/).length;
     const mins = g.audio ? Math.max(1, Math.round(g.audio.duration_s / 60)) : Math.max(1, Math.round(words / 150));
-    $("#digest-meta").textContent = `${g.items.length} tin · ${g.audio ? "podcast" : "khoảng"} ${mins} phút · viết lúc ${fmtTime(g.created_at)}`;
+    const extra = focusItems.length ? ` + ${focusItems.length} tin ${(state.data.focus || {}).name || ""}`.trimEnd() : "";
+    $("#digest-meta").textContent = `${g.items.length} tin nóng${extra} · ${g.audio ? "podcast" : "khoảng"} ${mins} phút · viết lúc ${fmtTime(g.created_at)}`;
     $("#digest-intro").textContent = g.intro;
+
+    const chapters = Object.fromEntries(((g.audio || {}).chapters || []).map((c) => [c.article_id, c.start]));
+    const toc = $("#digest-toc");
+    toc.innerHTML = "";
+    const tocItem = (it, label, cls) => {
+      const li = document.createElement("li");
+      if (cls) li.className = cls;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "toc-btn";
+      b.title = "Nghe từ tin này";
+      const t = document.createElement("span");
+      t.className = "toc-time";
+      t.textContent = it.article_id in chapters ? fmtDur(chapters[it.article_id]) : "▶";
+      const h = document.createElement("span");
+      h.className = "toc-title";
+      h.textContent = label;
+      b.append(t, h);
+      b.onclick = () => playDigestAt(g, it.article_id);
+      li.appendChild(b);
+      toc.appendChild(li);
+    };
+    g.items.forEach((it, k) => tocItem(it, `${k + 1}. ${it.headline}`));
+    if (focusItems.length) {
+      const head = document.createElement("li");
+      head.className = "toc-section";
+      head.textContent = `${(state.data.focus || {}).icon || ""} ${g.focus_title}`.trim();
+      toc.appendChild(head);
+      focusItems.forEach((it) => tocItem(it, it.headline, "toc-focus"));
+    }
+
     const ol = $("#digest-items");
     ol.innerHTML = "";
-    g.items.forEach((it) => {
+    const fullItem = (it) => {
       const li = document.createElement("li");
       const h = document.createElement("strong");
       h.textContent = it.headline;
@@ -198,7 +250,15 @@
       p.textContent = it.text;
       li.append(h, p);
       ol.appendChild(li);
-    });
+    };
+    g.items.forEach(fullItem);
+    if (focusItems.length) {
+      const sec = document.createElement("li");
+      sec.className = "digest-section";
+      sec.textContent = `${(state.data.focus || {}).icon || ""} ${g.focus_title}`.trim();
+      ol.appendChild(sec);
+      focusItems.forEach(fullItem);
+    }
     $("#digest-outro").textContent = g.outro || "";
     renderPodcast(g);
     const others = $("#digest-others");
@@ -291,7 +351,8 @@
     let list = baseList();
     if (q) list = list.filter((a) => norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcOf(a.source_id).name}`).includes(q));
     const base = list;
-    if (state.category === "_watch") list = list.filter(watchHit);
+    if (state.category === "_focus") list = list.filter((a) => a.focus);
+    else if (state.category === "_watch") list = list.filter(watchHit);
     else if (state.category === "_new") list = list.filter(isNew);
     else if (!state.category.startsWith("_") && state.category !== "all") list = list.filter((a) => a.category === state.category);
     list = [...list];
@@ -322,6 +383,8 @@
       chips.appendChild(b);
     };
     mk("all", "Tất cả", state.category === "_saved" ? undefined : state.articles.length);
+    const focus = state.data.focus || {};
+    if (focus.name) mk("_focus", `${focus.icon || "📌"} ${focus.name}`, state.articles.filter((a) => a.focus).length, "chip-focus");
     if (state.watch.length) mk("_watch", "⭐ Theo dõi", state.articles.filter(watchHit).length, "chip-special");
     const nNew = state.articles.filter(isNew).length;
     if (nNew) mk("_new", "🆕 Mới", nNew, "chip-special");
@@ -351,6 +414,7 @@
         _saved: "Chưa lưu tin nào. Bấm 🔖 trên thẻ tin để lưu.",
         _watch: "Chưa có tin nào khớp từ khoá theo dõi.",
         _new: "Không có tin mới từ lần trước.",
+        _focus: "Chưa có tin thuộc mục này trong 3 ngày gần nhất.",
       }[state.category] || "Không có tin phù hợp.";
       container.innerHTML = `<p class="empty">${msg}</p>`;
       $("#btn-more").hidden = true;
@@ -390,6 +454,11 @@
     const hit = watchHit(a);
     if (hit) { const w = $(".tag-watch", node); w.hidden = false; w.textContent = `⭐ ${hit}`; node.classList.add("watched"); }
     if (a.importance >= 8) $(".tag-hot", node).hidden = false;
+    if (a.focus && state.data.focus) {
+      const t = $(".tag-focus", node);
+      t.hidden = false;
+      t.textContent = `${state.data.focus.icon || ""} ${state.data.focus.name}`.trim();
+    }
     $(".title", node).textContent = a.title_vi;
     if (src.lang && src.lang !== "vi" && a.title_orig) $(".orig", node).textContent = a.title_orig;
     $(".summary", node).textContent = a.summary_vi;
@@ -445,11 +514,21 @@
   }
 
   /* ── Đọc tin ── */
+  // "lúc 7 giờ 5 ngày 9 tháng 12" theo giờ Việt Nam (đọc lên cho rõ tin đăng khi nào)
+  function spokenTime(iso) {
+    if (!iso) return "";
+    const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Ho_Chi_Minh", hour: "numeric", minute: "numeric", day: "numeric", month: "numeric", hourCycle: "h23",
+    }).formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
+    return `lúc ${+p.hour} giờ ${+p.minute ? +p.minute + " " : ""}ngày ${+p.day} tháng ${+p.month}`;
+  }
+
   function speechItem(a) {
     const src = srcOf(a.source_id);
     const others = (a.related || []).map((r) => srcOf(r.source_id).name).filter(Boolean);
     const also = others.length ? ` Cùng đưa tin: ${others.join(", ")}.` : "";
-    return { id: a.id, title: a.title_vi, text: `Tin từ ${src.name}. ${a.title_vi}. ${a.summary_vi}${also}` };
+    const when = spokenTime(a.published_at);
+    return { id: a.id, title: a.title_vi, text: `Tin từ ${src.name}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi}${also}` };
   }
 
   function startPlayback(queue, start) {

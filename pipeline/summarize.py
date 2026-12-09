@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import logging
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from .ai import AIError, AIProvider
 from .config import CATEGORIES, load_prompt
@@ -33,12 +35,21 @@ SUMMARY_SCHEMA = {
 }
 
 
-def _format_items(items: list[dict], sources_by_id: dict) -> str:
+def _posted(iso: str | None, tz: ZoneInfo) -> str:
+    if not iso:
+        return "không rõ"
+    t = datetime.fromisoformat(iso).astimezone(tz)
+    return f"{t.hour} giờ {t.minute:02d} ngày {t.day} tháng {t.month} năm {t.year} (giờ Việt Nam)"
+
+
+def _format_items(items: list[dict], sources_by_id: dict, tz: ZoneInfo | None = None) -> str:
+    tz = tz or ZoneInfo("Asia/Ho_Chi_Minh")
     blocks = []
     for it in items:
         src = sources_by_id[it["source_id"]]
         parts = [
             f"[id:{it['id']}] Nguồn: {src['name']} · Ngôn ngữ: {src['lang']} · Điểm gợi ý: {it.get('importance', 5)}",
+            f"Đăng lúc: {_posted(it.get('published_at'), tz)}",
             f"Tiêu đề: {it['title_orig']}",
         ]
         if it.get("description"):
@@ -49,8 +60,8 @@ def _format_items(items: list[dict], sources_by_id: dict) -> str:
     return "\n\n---\n\n".join(blocks)
 
 
-def _summarize_batch(batch, sources_by_id, ai, system, template) -> dict[str, dict]:
-    prompt = template.replace("{{ITEMS}}", _format_items(batch, sources_by_id))
+def _summarize_batch(batch, sources_by_id, ai, system, template, tz=None) -> dict[str, dict]:
+    prompt = template.replace("{{ITEMS}}", _format_items(batch, sources_by_id, tz))
     result = ai.complete_json("summarize", system, prompt, SUMMARY_SCHEMA)
     return {r["id"]: r for r in result.get("items", []) if r.get("title_vi") and r.get("summary_vi")}
 
@@ -59,15 +70,16 @@ def summarize_items(items: list[dict], sources_by_id: dict, ai: AIProvider, sett
     system = load_prompt("system")
     template = load_prompt("summarize")
     size = settings["ai"]["summarize_batch_size"]
+    tz = ZoneInfo(settings.get("timezone", "Asia/Ho_Chi_Minh"))
     done: list[dict] = []
     for start in range(0, len(items), size):
         batch = items[start : start + size]
         try:
-            results = _summarize_batch(batch, sources_by_id, ai, system, template)
+            results = _summarize_batch(batch, sources_by_id, ai, system, template, tz)
         except AIError as e:
             log.warning("Tóm tắt lô %d lỗi (%s), thử lại 1 lần...", start // size + 1, e)
             try:
-                results = _summarize_batch(batch, sources_by_id, ai, system, template)
+                results = _summarize_batch(batch, sources_by_id, ai, system, template, tz)
             except AIError as e2:
                 log.error("Tóm tắt lô %d lỗi lần 2, bỏ qua: %s", start // size + 1, e2)
                 continue

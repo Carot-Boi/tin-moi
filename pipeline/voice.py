@@ -73,14 +73,23 @@ def silence(seconds: float):
     return np.zeros(int(MODEL_SR * seconds), dtype=np.float32)
 
 
-def synth_mp3(segments: list[str], voice: str, pause_s: float = 0.6) -> bytes:
-    """Đọc các đoạn văn liên tiếp (nghỉ pause_s giữa các đoạn) → một file MP3."""
+def synth_mp3_timed(segments: list[str], voice: str, pause_s: float = 0.6) -> tuple[bytes, list[float]]:
+    """Đọc các đoạn văn liên tiếp (nghỉ pause_s giữa các đoạn) → (MP3, giây bắt đầu của từng đoạn)."""
     tts = engine()
     mp3 = Mp3Stream()
     out = bytearray()
+    starts, t = [], 0.0
     for i, text in enumerate(segments):
         if i:
             out += mp3.feed(silence(pause_s))
-        out += mp3.feed(tts.infer(text, voice=voice))
+            t += pause_s
+        starts.append(t)
+        wav = tts.infer(text, voice=voice)
+        t += len(wav) / MODEL_SR
+        out += mp3.feed(wav)
     out += mp3.close()
-    return bytes(out)
+    return bytes(out), starts
+
+
+def synth_mp3(segments: list[str], voice: str, pause_s: float = 0.6) -> bytes:
+    return synth_mp3_timed(segments, voice, pause_s)[0]
