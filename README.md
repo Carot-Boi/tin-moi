@@ -6,7 +6,7 @@ Tự động lấy tin từ các báo lớn trong và ngoài nước, dịch và
 - Báo cáo tiến độ: [`docs/BAO-CAO.md`](docs/BAO-CAO.md)
 - Phương án chi tiết, kiến trúc, lộ trình: [`docs/PHUONG-AN.md`](docs/PHUONG-AN.md)
 
-Tính năng: 26 báo trong và ngoài nước · Claude chấm điểm, gộp tin trùng sự kiện, dịch/tóm tắt · bản tin sáng/tối kèm **podcast MP3 giọng tự nhiên** (VieNeu-TTS) · nút loa từng tin giọng tự nhiên qua máy chủ đọc (`space/`, Hugging Face) · lọc chủ đề, theo dõi từ khoá, lưu tin, tìm kiếm, lưu trữ 90 ngày · PWA xem offline · cập nhật tự động mỗi 2 giờ.
+Tính năng: 26 báo trong và ngoài nước · Claude chấm điểm, gộp tin trùng sự kiện, dịch/tóm tắt · bản tin sáng/tối kèm **podcast MP3 giọng tự nhiên** (VieNeu-TTS) · nút loa từng tin giọng tự nhiên (đọc sẵn bởi kho công khai [tin-moi-giong](https://github.com/Carot-Boi/tin-moi-giong)) · lọc chủ đề, theo dõi từ khoá, lưu tin, tìm kiếm, lưu trữ 90 ngày · PWA xem offline · cập nhật tự động mỗi 2 giờ.
 - Nguồn tin: [`config/sources.yaml`](config/sources.yaml) · Cấu hình: [`config/settings.yaml`](config/settings.yaml)
 
 ---

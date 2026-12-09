@@ -118,8 +118,8 @@
       return;
     }
     state.articles = state.data.articles || [];
-    TTS.server = ((state.data.tts || {}).server || "").replace(/\/+$/, "");
     TTS.serverVoice = (state.data.tts || {}).voice || "";
+    TTS.loadAudioIndex((state.data.tts || {}).server); // danh sách tin đã có giọng đọc sẵn
     renderHeader();
     renderDays();
     renderDigest();
@@ -449,7 +449,7 @@
     const src = srcOf(a.source_id);
     const others = (a.related || []).map((r) => srcOf(r.source_id).name).filter(Boolean);
     const also = others.length ? ` Cùng đưa tin: ${others.join(", ")}.` : "";
-    return { id: a.id, day: state.day || "", title: a.title_vi, text: `Tin từ ${src.name}. ${a.title_vi}. ${a.summary_vi}${also}` };
+    return { id: a.id, title: a.title_vi, text: `Tin từ ${src.name}. ${a.title_vi}. ${a.summary_vi}${also}` };
   }
 
   function startPlayback(queue, start) {
@@ -499,7 +499,7 @@
     if (cur) {
       $("#player-title").textContent = cur.title;
       $("#player-pos").textContent = `${t.idx + 1}/${t.queue.length}`;
-      $("#player-state").textContent = t.loading ? "Đang tạo giọng…" : t.mode === "audio" ? `🎙 ${t.serverVoice || "Giọng tự nhiên"}` : "Đang đọc";
+      $("#player-state").textContent = t.loading ? "Đang tải giọng…" : t.mode === "audio" ? `🎙 ${t.serverVoice || "Giọng tự nhiên"}` : "Đang đọc";
       if (lastScrolled !== cur.id) {
         lastScrolled = cur.id;
         const el = document.querySelector(`.card[data-id="${cur.id}"]`);

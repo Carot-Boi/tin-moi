@@ -101,7 +101,7 @@ Ví dụ chất lượng:
 | Mức tiêu hao hạn mức gói Pro chưa đo được | Trung bình | Khoảng 25–40 lần gọi Claude mỗi ngày. Theo dõi vài ngày đầu; nếu ảnh hưởng việc chat thì giãn lịch hoặc giảm số tin |
 | Google News đôi khi trả 429 | Thấp | Đã có thử lại; nguồn lỗi được bỏ qua, lượt sau tự lấy lại |
 | Giọng đọc từng tin phụ thuộc thiết bị | Thấp | Bản tin sáng/tối đã có podcast giọng tự nhiên (08/12); nút 🔊 từng tin vẫn dùng giọng máy |
-| Nút loa giọng tự nhiên cần máy chủ đọc trên Hugging Face | Thấp | Cần chủ dự án tạo tài khoản Hugging Face một lần (HUONG-DAN, Phần D). Máy chủ lỗi thì web tự dùng giọng máy |
+| Nút loa giọng tự nhiên có độ trễ | Thấp | Tin mới có giọng Hải Đăng sau ~30–60 phút (kho tin-moi-giong đọc sẵn); trước đó dùng giọng máy |
 | Điện thoại có thể dừng đọc khi tắt màn hình (giọng máy) | Thấp | Podcast MP3 nghe được khi tắt màn hình; giọng máy vẫn cần giữ màn hình sáng |
 | Token `claude setup-token` có thời hạn | Thấp | Hết hạn thì tạo lại (HUONG-DAN, Phần E) |
 | Từ khoá theo dõi, tin đã lưu lưu riêng trên từng thiết bị | Thấp | Muốn đồng bộ cần Cloudflare KV/D1 (giai đoạn sau) |

@@ -6,7 +6,7 @@
 - Web PWA tĩnh trên Cloudflare Pages, dự án `bantinmoi` → https://bantinmoi.pages.dev (công khai, không khoá). Repo: github.com/Carot-Boi/tin-moi (private).
 - Pipeline Python chạy theo lịch trên GitHub Actions: RSS → loại trùng → Claude chấm điểm, dịch, tóm tắt tiếng Việt → JSON trong `data/` → deploy.
 - AI gọi qua gói Claude Pro (`claude -p`, token `CLAUDE_CODE_OAUTH_TOKEN`); lớp `pipeline/ai/` phải giữ khả năng đổi sang Anthropic API bằng cấu hình.
-- Đọc tiếng Việt bằng Web Speech API của trình duyệt; giọng tự nhiên là VieNeu-TTS (`pipeline/voice.py`, giọng "Hải Đăng", thư viện trong `requirements-tts.txt` chỉ cài khi cần): podcast bản tin sáng/tối (`pipeline/podcast.py`) và máy chủ đọc từng tin trên Hugging Face Space (`space/`, workflow `space.yml`, địa chỉ ở `tts.server`). Không dùng edge-tts (giả làm trình duyệt Edge). MP3 podcast không lưu git: tải lại từ site_url mỗi lần chạy.
+- Đọc tiếng Việt bằng Web Speech API của trình duyệt; giọng tự nhiên là VieNeu-TTS (`pipeline/voice.py`, giọng "Hải Đăng", thư viện trong `requirements-tts.txt` chỉ cài khi cần): podcast bản tin sáng/tối (`pipeline/podcast.py`) và giọng từng tin do kho công khai `Carot-Boi/tin-moi-giong` đọc sẵn mỗi 30 phút (bản sao voice.py + make_voices.py → GitHub Pages, địa chỉ ở `tts.server`; commit ở đó bằng tin-moi-bot, không dùng email người dùng). Hugging Face Space cần gói PRO nên không dùng. Không dùng edge-tts (giả làm trình duyệt Edge). MP3 podcast không lưu git: tải lại từ site_url mỗi lần chạy.
 - Build trên Windows cũng cần `-X utf8`. Chạy `--provider mock` không tạo podcast (thêm `--podcast on` để thử). Tạo podcast thử trên máy sẽ ghi trường `audio` vào `data/digests/*.json`: phải `git checkout -- data/digests` trước khi commit.
 
 ## Lệnh thường dùng (Windows)

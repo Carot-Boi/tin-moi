@@ -1,6 +1,6 @@
 """Giọng đọc VieNeu-TTS (mã nguồn mở, Apache 2.0, chạy trên CPU) và mã hoá MP3.
 
-Dùng chung cho podcast (pipeline/podcast.py) và máy chủ đọc theo yêu cầu (space/app.py).
+Dùng cho podcast (pipeline/podcast.py). Kho công khai Carot-Boi/tin-moi-giong có một bản sao để đọc sẵn từng tin.
 Thư viện nặng (onnxruntime...) nên KHÔNG nằm trong requirements.txt: chỉ cài
 (requirements-tts.txt) khi thật sự cần tạo giọng, để các lần chạy khác không chậm.
 """

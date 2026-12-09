@@ -1,4 +1,4 @@
-/* Đọc tiếng Việt: ưu tiên giọng tự nhiên từ máy chủ đọc (VieNeu, file MP3 theo mã tin),
+/* Đọc tiếng Việt: ưu tiên giọng tự nhiên đọc sẵn (VieNeu, MP3 theo mã tin trên kho tin-moi-giong),
  * không có / lỗi thì dùng Web Speech API của trình duyệt.
  * - Chia văn bản thành câu ngắn (tránh lỗi trình duyệt tự dừng khi đọc câu dài).
  * - Hàng đợi nhiều tin: đọc liên tục, tin trước/sau, tạm dừng/tiếp tục.
@@ -7,7 +7,7 @@
 (function () {
   const synth = window.speechSynthesis;
   const LS = { voice: "tm.voice", rate: "tm.rate", natural: "tm.natural" };
-  const LOAD_TIMEOUT = 25000; // máy chủ đọc không trả tiếng sau 25 giây → dùng giọng máy
+  const LOAD_TIMEOUT = 15000; // không tải được file giọng sau 15 giây → dùng giọng máy
 
   function splitText(text, max = 180) {
     const sentences = text.replace(/\s+/g, " ").match(/[^.!?。！？;:]+[.!?。！？;:]*\s*/g) || [text];
@@ -29,8 +29,9 @@
 
   const TTS = {
     supported: !!synth,
-    server: "",       // máy chủ đọc (latest.json → tts.server); trống = chỉ dùng giọng máy
+    server: "",       // nơi để file giọng đọc sẵn (latest.json → tts.server); trống = chỉ dùng giọng máy
     serverVoice: "",
+    audioIds: new Set(), // các tin đã có file giọng (server/index.json)
     natural: localStorage.getItem(LS.natural) !== "0",
     mode: "speech",   // speech | audio (tin đang đọc dùng cách nào)
     loading: false,   // đang chờ máy chủ tạo giọng
@@ -81,7 +82,18 @@
       localStorage.setItem(LS.natural, on ? "1" : "0");
     },
 
-    canAudio(it) { return !!(this.server && this.natural && it && /^[0-9a-f]{16}$/.test(it.id || "")); },
+    canAudio(it) { return !!(this.server && this.natural && it && this.audioIds.has(it.id)); },
+
+    async loadAudioIndex(server) {
+      this.server = (server || "").replace(/\/+$/, "");
+      if (!this.server) return;
+      try {
+        const r = await fetch(`${this.server}/index.json`, { cache: "no-cache" });
+        const idx = await r.json();
+        this.audioIds = new Set(Object.keys(idx.items || {}));
+        this.serverVoice = idx.voice || this.serverVoice;
+      } catch { this.audioIds = new Set(); }
+    },
     get available() { return !!synth || !!this.server; },
 
     getAudio() {
@@ -108,17 +120,17 @@
       this.mode = "audio";
       this.loading = true;
       this.state = "playing";
-      a.src = `${this.server}/tts/${it.id}.mp3${it.day ? `?d=${it.day}` : ""}`;
+      a.src = `${this.server}/a/${it.id}.mp3`;
       a.playbackRate = this.rate;
       a.play().catch((e) => { if (e && e.name !== "AbortError") this.audioFailed(gen); });
       setTimeout(() => { if (gen === this.gen && this.loading && this.state === "playing") this.audioFailed(gen); }, LOAD_TIMEOUT);
       this.emit();
     },
 
-    // máy chủ đọc lỗi / quá chậm → đọc tin này bằng giọng máy
+    // không tải được file giọng → đọc tin này bằng giọng máy
     audioFailed(gen) {
       if (gen !== this.gen) return;
-      console.warn("Máy chủ đọc lỗi, dùng giọng máy");
+      console.warn("Không tải được file giọng, dùng giọng máy");
       this.stopAudio();
       this.loading = false;
       this.mode = "speech";

@@ -44,11 +44,10 @@
 - Tin đã nghe hoặc đã mở bài gốc sẽ có tiêu đề nhạt màu hơn.
 
 ### Nghe đọc
-- Nút 🔊 từng tin và "Nghe các tin đang hiển thị" đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast), lấy từ máy chủ đọc riêng của app.
-  - Thanh đọc hiện **"Đang tạo giọng…"** trong 1–2 giây đầu nếu tin chưa được đọc trước; phần lớn tin mới đã được đọc sẵn nên phát ngay.
-  - Máy chủ đọc lỗi hoặc quá chậm (quá 25 giây) → app tự đọc tin đó bằng giọng có sẵn của máy.
-  - Tắt trong ⚙ → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy (ví dụ khi mạng yếu).
-- Khi chưa có máy chủ đọc (xem Phần D, "Máy chủ đọc"), app dùng giọng có sẵn của máy và tự chọn giọng tự nhiên nhất. Trên máy tính, trình duyệt Microsoft Edge có giọng Hoài My tự nhiên.
+- Nút 🔊 từng tin và "Nghe các tin đang hiển thị" đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast). Thanh đọc hiện **"🎙 Hải Đăng"**.
+  - Giọng được đọc sẵn khoảng 30–60 phút sau khi tin lên trang. Tin vừa đăng chưa kịp đọc, hoặc tin cũ hơn 3 ngày, thì app đọc bằng giọng có sẵn của máy (thanh đọc hiện "Đang đọc").
+  - Tắt trong ⚙ → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy.
+- Giọng máy: app tự chọn giọng tự nhiên nhất có trên máy. Trên máy tính, trình duyệt Microsoft Edge có giọng Hoài My tự nhiên.
 - **▶ Nghe các tin đang hiển thị**: đọc lần lượt các tin theo bộ lọc hiện tại (ví dụ chỉ "Kinh tế").
 - Thanh điều khiển dưới cùng: **1.0×** (bấm để đổi tốc độ), ⏮ ⏯ ⏭ ⏹.
 - Mặc định app **giữ màn hình sáng** khi đang đọc, vì phần lớn điện thoại sẽ dừng đọc khi tắt màn hình. Có thể tắt trong Cài đặt.
@@ -178,7 +177,7 @@ Chạy thật trên máy cần đăng nhập Claude Code (gõ `claude` → `/log
 | Ngưỡng điểm để được tóm tắt | `select.min_importance` (1–10) |
 | Giờ bản tin sáng/tối, số tin | `config/settings.yaml` → `digest` |
 | Giọng podcast | `config/settings.yaml` → `podcast.voice` (mặc định `"Hải Đăng"`). Các giọng khác: Ngọc Huyền, Mai Anh, Thùy Dung (nữ), Thiện Minh, Quang Sơn (nam)… Đổi giọng thì 2 bản tin gần nhất được tạo lại |
-| Giọng nút loa từng tin | `tts.voice` trong `config/settings.yaml` và biến `VOICE` của máy chủ đọc (nhờ Claude đổi) |
+| Giọng nút loa từng tin | Biến `VOICE` trong kho `Carot-Boi/tin-moi-giong` (nhờ Claude đổi); đổi giọng thì mọi tin được đọc lại |
 | Tắt podcast | `podcast.provider: off` (web quay về giọng máy) |
 | Văn phong dịch / tóm tắt / bản tin | `pipeline/prompts/summarize.md`, `digest.md`; tiêu chí chấm điểm: `rank.md` |
 | Model / mức suy nghĩ | `ai.cli_model_*` (sonnet/opus), `ai.cli_effort_*` (low/medium/high) |
@@ -189,20 +188,9 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 ### Giọng đọc tự nhiên: hoạt động thế nào
 - Giọng **Hải Đăng** do **VieNeu-TTS** tạo ra. Đây là mô hình AI đọc tiếng Việt mã nguồn mở (giấy phép Apache 2.0), học từ hơn 10.000 giờ giọng đọc. Chạy trên máy tính thường, không cần tài khoản hay khoá của công ty nào.
 - **Podcast** được tạo ngay trên máy chủ GitHub trong lần cập nhật có bản tin mới (bản tin 4 phút mất khoảng 3 phút).
-- **Nút loa từng tin** cần một máy chạy suốt: **máy chủ đọc** trên Hugging Face Space (miễn phí). Bấm loa → máy chủ đọc tin đó và gửi tiếng về dần (nghe sau khoảng 1 giây), rồi lưu lại. Lúc rảnh máy chủ tự đọc trước các tin mới nhất.
-- Máy chủ chỉ đọc tin có trên trang (theo mã tin), người ngoài không dùng nó để đọc văn bản khác được.
-
-### Máy chủ đọc: cài một lần (khoảng 10 phút)
-1. Vào **https://huggingface.co/join** → đăng ký bằng email (miễn phí, **không cần thẻ**) → mở email xác nhận.
-2. Bấm ảnh đại diện (góc phải) → **Settings** → **Access Tokens** → **Create new token**.
-3. Chọn **Token type: Write**, đặt tên `tin-moi` → **Create token** → bấm nút **Copy**.
-4. Mở PowerShell, chạy lệnh dưới (lệnh tự lấy khoá vừa copy, bỏ khoảng trắng thừa):
-   ```powershell
-   (Get-Clipboard -Raw) -replace '\s','' | gh secret set HF_TOKEN --repo Carot-Boi/tin-moi
-   ```
-5. Báo Claude. Claude chạy workflow **"Máy chủ đọc (Hugging Face Space)"**: nó tạo Space `tin-moi-tts` trong tài khoản của bạn, rồi điền địa chỉ máy chủ vào `tts.server` trong `config/settings.yaml`.
-
-Không bao giờ dán khoá vào chat hay vào code. Khoá chỉ nằm trong GitHub Secrets.
+- **Nút loa từng tin**: kho GitHub công khai **Carot-Boi/tin-moi-giong** cứ 30 phút đọc các tin mới trên trang thành file MP3 và đưa lên GitHub Pages (https://carot-boi.github.io/tin-moi-giong). GitHub cho kho công khai chạy miễn phí không giới hạn. Web phát thẳng file có sẵn nên bấm là nghe, tua được.
+- Kho công khai chỉ chứa code đọc tin, không có khoá bí mật hay email. Kho chính `tin-moi` vẫn riêng tư.
+- Không cần làm gì thêm. (Hugging Face Space đã thử nhưng loại máy chủ này nay cần gói PRO 9 USD/tháng nên không dùng; tài khoản và secret `HF_TOKEN` có thể xoá.)
 
 ### Dự phòng: Azure Speech (chính thức, giọng Hoài My)
 Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **Free F0** trên portal.azure.com (cần thẻ để xác minh, gói F0 không bao giờ tính tiền), lưu khoá bằng `gh secret set AZURE_SPEECH_KEY --repo Carot-Boi/tin-moi` và `gh secret set AZURE_SPEECH_REGION --repo Carot-Boi/tin-moi --body southeastasia`, rồi nhờ Claude đổi `podcast.provider: azure`.
@@ -221,7 +209,7 @@ Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **
 | Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `bantinmoi` | Kiểm tra lại Bước 3 |
 | Không nghe được / giọng nước ngoài | Máy chưa có giọng tiếng Việt | Phần A → Nghe đọc |
 | Bản tin không có podcast (chỉ có giọng máy) | Tạo giọng lỗi trong lần chạy đó | Lần chạy sau (2 giờ) tự tạo lại. Nhiều ngày liền không có: xem log dòng `Podcast ... lỗi` |
-| Nút loa luôn đọc giọng máy, thanh đọc không hiện "🎙 Hải Đăng" | Chưa cài máy chủ đọc, máy chủ đang khởi động lại (1–3 phút), hoặc đã tắt trong ⚙ | Đợi vài phút rồi thử lại; kiểm tra ⚙ → "Đọc tin bằng giọng tự nhiên"; xem Space trên huggingface.co |
+| Nút loa luôn đọc giọng máy, thanh đọc không hiện "🎙 Hải Đăng" | Tin chưa được đọc sẵn, kho tin-moi-giong lỗi, hoặc đã tắt trong ⚙ | Kiểm tra ⚙ → "Đọc tin bằng giọng tự nhiên"; xem tab Actions của github.com/Carot-Boi/tin-moi-giong |
 | Điện thoại dừng đọc khi tắt màn hình | Giới hạn của trình duyệt điện thoại | Bật "Giữ màn hình sáng" (mặc định đã bật) |
 | Giao diện chưa đổi sau khi cập nhật | Trình duyệt giữ bản cũ | Đóng app mở lại (app tự tải bản mới); hoặc kéo để tải lại |
 
@@ -234,7 +222,7 @@ Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **
 | Claude | Dùng gói **Pro** đang có (không trả thêm), nhưng **dùng chung hạn mức** với việc chat |
 | GitHub (repo riêng tư, Actions) | Miễn phí 2.000 phút/tháng; app ước tính dùng 1.100–1.600 phút/tháng (khoảng 3 phút mỗi lần × 12 lần/ngày, cộng ~5 phút cho mỗi podcast). Nếu sát giới hạn, giãn lịch chạy thành 3 giờ/lần |
 | Cloudflare Pages + Access | Miễn phí |
-| Giọng đọc | Miễn phí: VieNeu-TTS mã nguồn mở. Podcast chạy trên GitHub (thêm ~300 phút/tháng); nút loa chạy trên Hugging Face Space CPU miễn phí |
+| Giọng đọc | Miễn phí: VieNeu-TTS mã nguồn mở. Podcast chạy trên GitHub (thêm ~300 phút/tháng); nút loa đọc sẵn trên kho công khai tin-moi-giong (GitHub miễn phí không giới hạn cho kho công khai) |
 
 **Mức dùng AI đo được (07/12/2026):**
 - Lần chạy cập nhật (2 giờ/lần): 1 lần chấm điểm (~10 giây) và 1–3 lần dịch/tóm tắt (~30–60 giây mỗi lần).

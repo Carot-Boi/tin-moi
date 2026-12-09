@@ -59,8 +59,8 @@ podcast:                     # MP3 bản tin sáng/tối
   backfill: 2                # tạo podcast cho tối đa N bản tin gần nhất chưa có (hoặc khác giọng)
   keep_digests: 6            # giữ MP3 của N bản tin gần nhất trên web
 
-tts:                         # nút 🔊 từng tin: máy chủ đọc VieNeu trên Hugging Face Space (space/)
-  server: ""                 # ví dụ https://<tên-tài-khoản>-tin-moi-tts.hf.space ; để trống = dùng giọng của máy
+tts:                         # nút 🔊 từng tin: giọng đọc sẵn bởi kho công khai github.com/Carot-Boi/tin-moi-giong
+  server: "https://carot-boi.github.io/tin-moi-giong"   # để trống = chỉ dùng giọng của máy
   voice: "Hải Đăng"
 
 retention:

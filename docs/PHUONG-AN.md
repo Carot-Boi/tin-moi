@@ -420,7 +420,7 @@ jobs:
 - [x] Xem lại theo ngày (lưu trữ 90 ngày)
 - [x] Theo dõi từ khoá (lưu trên thiết bị, gắn ⭐, lọc riêng) · tin đã lưu · tin mới từ lần trước
 - [x] Podcast MP3 bản tin giọng tự nhiên (VieNeu-TTS mã nguồn mở, giọng Hải Đăng; dự phòng Azure), trình phát trên web, tải MP3
-- [x] Nút loa từng tin đọc giọng Hải Đăng qua máy chủ đọc trên Hugging Face Space (space/), lỗi thì giọng máy
+- [x] Nút loa từng tin đọc giọng Hải Đăng: kho công khai Carot-Boi/tin-moi-giong đọc sẵn mỗi 30 phút → GitHub Pages; chưa có thì giọng máy
 
 ### Giai đoạn 3 — Thông báo & đa góc nhìn
 - [ ] Bot Telegram: gửi bản tin + tin nóng theo từ khoá (cách đơn giản nhất để có thông báo trên điện thoại)
@@ -538,5 +538,7 @@ jobs:
 | 2026-12-09 | Giọng đọc: **VieNeu-TTS v3 Turbo** (Apache 2.0, chạy CPU), giọng **Hải Đăng** (chủ dự án chọn sau khi nghe 4 giọng) | Miễn phí, không tài khoản; trên runner GitHub 2 vCPU đọc ~0,7× thời gian thật |
 | 2026-12-09 | Podcast tạo trên GitHub Actions; thư viện giọng (requirements-tts.txt) chỉ cài khi có bản tin cần tạo | Không làm chậm các lần chạy khác |
 | 2026-12-09 | Nút loa từng tin: **máy chủ đọc trên Hugging Face Space** (CPU miễn phí), đọc theo mã tin, vừa tạo vừa phát, lưu sẵn, lúc rảnh đọc trước | Tạo sẵn ~300 tin/ngày trên GitHub sẽ vượt 2.000 phút miễn phí; chuyển repo công khai sẽ lộ email trong lịch sử commit |
+| 2026-12-09 | **Không dùng Hugging Face Space**: tạo Space Docker trả lỗi 402, CPU miễn phí nay cần gói PRO | Đã viết xong máy chủ đọc theo yêu cầu (FastAPI) nhưng gỡ khỏi repo |
+| 2026-12-09 | Nút loa: **kho công khai `Carot-Boi/tin-moi-giong`** (chủ dự án đồng ý) đọc sẵn mọi tin trên trang chủ mỗi 30 phút, MP3 + `index.json` lên GitHub Pages; web phát file có sẵn | Kho công khai được chạy Actions miễn phí không giới hạn; không cần khoá; commit bằng tài khoản bot để không lộ email; file tĩnh tua được, chạy được trên iPhone |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.
