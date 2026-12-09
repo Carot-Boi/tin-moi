@@ -26,6 +26,16 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVD90C4BVD9BQBQ1G4M.html?ref=rss",
     "title_orig": "オカシオコルテス氏上院選へ 大統領選は見送り、米民主党左派に波紋"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMl9zb1luOE1oTEljQmQ0RWRmZGxVLVJESjdfdFFEWU1tbUYzMEpyVDRKMzJJRmVnc2s5bzR3QXpUMWFnSlJ4MGFDZUlzdE82cjctSk1rdUxnVVczZm5LZHhncGNOUmtNemxKNWVwTlE3ZEd0bkRianZKNjFzcWdIVFZrbHVtOTE3SUZObzBVdWJUMGpDeEZNQnFUUlhBVC1mSUJXcDhpOTdQX2VtQ24yRXpRLUdEeWs?oc=5",
+    "title_orig": "AOC explains her decision not to run for president in 2028"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html",
+    "title_orig": "Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat"
    }
   ]
  },
@@ -342,6 +352,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/vneid-se-tich-hop-canh-bao-tam-hoan-xuat-canh-trong-thang-12-100261208230937146.htm",
     "title_orig": "VNeID sẽ tích hợp cảnh báo tạm hoãn xuất cảnh trong tháng 12"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/kieu-bao-tra-cuu-bang-ho-chieu-ket-qua-se-hien-ca-thong-tin-can-bo-thue-xu-ly-18526120911405259.htm",
+    "title_orig": "Kiều bào tra cứu bằng hộ chiếu, kết quả sẽ hiện cả thông tin cán bộ thuế xử lý"
    }
   ]
  },
@@ -430,6 +445,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list?traffic_source=rss",
     "title_orig": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/09/guerre-en-ukraine-volodymyr-zelensky-s-emeut-de-ne-pas-etre-invite-au-g20-de-miami-et-demande-qui-est-le-patron-trump-ou-poutine_6819733_3210.html",
+    "title_orig": "Guerre en Ukraine : Volodymyr Zelensky s’émeut de ne pas être invité au G20 de Miami et demande « qui est le patron ? Trump ou Poutine ? »"
    }
   ]
  },
@@ -504,6 +524,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/hoi-nghi-nguoi-viet-nam-o-nuoc-ngoai-toan-the-gioi-lan-thu-5-post1153291.vnp",
     "title_orig": "Hội nghị Người Việt Nam ở nước ngoài toàn thế giới lần thứ 5"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/ba-bui-thi-minh-hoai-dat-nuoc-dang-rat-can-tri-thuc-kinh-nghiem-cua-kieu-bao-185261209115058057.htm",
+    "title_orig": "Bà Bùi Thị Minh Hoài: Đất nước đang rất cần tri thức, kinh nghiệm của kiều bào"
    }
   ]
  },
@@ -734,6 +759,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2ZjlFTUJqUlNTYlJnZm5sT2FKZ3c?oc=5",
     "title_orig": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/vi-sao-tong-thong-my-doa-rut-quan-khoi-chau-au-va-ngung-vien-tro-ukraine-20261209115503919.htm",
+    "title_orig": "Vì sao Tổng thống Mỹ dọa rút quân khỏi châu Âu và ngừng viện trợ Ukraine?"
    }
   ]
  },
@@ -860,7 +890,13 @@
    "dư cung"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
+    "title_orig": "Brent Climbs Back Above $90 as Middle East Tensions Rise"
+   }
+  ]
  },
  {
   "id": "e604512ce36a751e",
@@ -1039,6 +1075,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
     "title_orig": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWGdVZTJwSm5kRWxGdmNQWTQ1UnBvRWI4WlhURnR2ODBuV0F1SU9vakRLa3pkTGNfelcyaTdkSndqN1JqVFJQTnFaUHV0eUFZYkhabWZuS1hidGFFQXYyX0VMcjBDV3VKeDZvXzlRNWdzb0JWQVhlTlh5Qk9OXzE1Ykl5ZXlpSlhyQVBmOG51Z2VQSFZhWF9pTnltTmoxSUIyQnNsRTI5blFMcUtCSWdicmpNNHlSWEMyUE9Icw?oc=5",
+    "title_orig": "Ukraine's capital is battered by strikes, and blackouts, as Moscow tries to make it uninhabitable"
    }
   ]
  },

@@ -1,5 +1,728 @@
 [
  {
+  "id": "8f0e376089db69a1",
+  "url": "https://vtv.vn/gia-dau-the-gioi-tang-tro-lai-sau-phien-giam-sau-100261209093545548.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-09T06:07:23.457070+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Giá dầu thế giới tăng trở lại sau phiên giảm sâu",
+  "title_vi": "Giá dầu thế giới tăng trở lại sau phiên giảm sâu",
+  "summary_vi": "Trong phiên 8 tháng 12, giá dầu Brent tăng 86 xu, tương đương 1,0%, chốt ở mức 90,75 USD một thùng. Dầu WTI của Mỹ tăng 70 xu, tương đương 0,9%, lên 82,29 USD một thùng. Phiên 7 tháng 12, cả hai loại dầu từng xuống mức thấp nhất kể từ ngày 23 tháng 11. Lo ngại gián đoạn nguồn cung ở Trung Đông, trong đó có vụ Houthi tấn công cơ sở khí đốt của Saudi Arabia, đã giảm bớt tác động của các chỉ báo kinh tế toàn cầu kém khả quan. Nhập khẩu dầu thô của Trung Quốc trong tháng 11 đạt mức cao nhất kể từ tháng 2.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "WTI",
+   "Trung Đông",
+   "Fed"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "45e503f22233d3f5",
+  "url": "https://vtv.vn/ai-tra-hoa-don-tien-dien-cho-ai-100261209102207105.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-09T06:07:23.457070+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Ai trả hóa đơn tiền điện cho AI?",
+  "title_vi": "Ai trả hóa đơn tiền điện cho AI?",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Tổng thống Mỹ Donald Trump vừa ký luật buộc các trung tâm dữ liệu tự trả chi phí điện, kể cả nhà máy điện và đường dây truyền tải xây để phục vụ họ. Nghiên cứu của Đại học Cornell cho thấy năm 2025, việc mở rộng lưới điện cho trung tâm dữ liệu ở bốn hệ thống lớn của Mỹ tốn 8,25 tỷ USD, trong đó các trung tâm này chỉ trả khoảng 38%. Hơn 5 tỷ USD còn lại do các khách hàng khác gánh, gồm cả hộ gia đình. Luật mới chưa bảo đảm hóa đơn điện của người dân giảm, vì nhu cầu điện tăng vẫn có thể đẩy giá lên.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "trung tâm dữ liệu",
+   "điện",
+   "Mỹ",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "899824152520f01c",
+  "url": "https://vtv.vn/thu-tuong-cong-hoa-sec-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-viet-nam-100261209093305125.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-09T06:07:23.457070+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Thủ tướng Cộng hòa Séc kết thúc tốt đẹp chuyến thăm chính thức Việt Nam",
+  "title_vi": "Thủ tướng Séc Andrej Babis kết thúc chuyến thăm chính thức Việt Nam",
+  "summary_vi": "Tối 8 tháng 12, Thủ tướng Séc Andrej Babis rời Thành phố Hồ Chí Minh, kết thúc chuyến thăm chính thức Việt Nam theo lời mời của Thủ tướng Lê Minh Hưng. Trong chuyến thăm, ông hội đàm với Thủ tướng Lê Minh Hưng, hội kiến Tổng Bí thư, Chủ tịch nước Tô Lâm và Chủ tịch Quốc hội Trần Thanh Mẫn. Hai nước ký Kế hoạch hành động giai đoạn 2027-2029 triển khai quan hệ Đối tác chiến lược, và đặt mục tiêu kim ngạch thương mại 5 tỷ USD vào năm 2030.",
+  "category": "thoi-su",
+  "keywords": [
+   "Séc",
+   "Andrej Babis",
+   "Lê Minh Hưng",
+   "Đối tác chiến lược"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "43e1d0fa3ab835d0",
+  "url": "https://vtv.vn/gia-vang-giam-500000-dong-luong-100261209093038639.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-09T06:07:23.457070+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Giá vàng giảm 500.000 đồng/lượng",
+  "title_vi": "Giá vàng SJC giảm 500.000 đồng mỗi lượng",
+  "summary_vi": "Sáng 9 tháng 12, lúc 8 giờ 35, Công ty Vàng bạc Đá quý Sài Gòn niêm yết vàng SJC ở mức 132 đến 136 triệu đồng mỗi lượng, giảm 500.000 đồng so với cuối ngày 8 tháng 12. Giá bạc miếng của Phú Quý giảm 2,46%. Trên thế giới, lúc 2 giờ 03 sáng 9 tháng 12 giờ Việt Nam, vàng giao ngay giảm 0,3% xuống 3.765,81 USD một ounce. Giới đầu tư chờ cuộc họp chính sách của Fed và báo cáo CPI của Mỹ dự kiến công bố ngày 10 tháng 12 giờ địa phương.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "Fed",
+   "giá bạc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "ef630e9fc463fe96",
+  "url": "https://tuoitre.vn/them-mot-bieu-tuong-choc-troi-cua-saudi-arabia-trung-don-houthi-100261209103633895.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T06:07:22.247919+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Thêm một biểu tượng chọc trời của Saudi Arabia trúng đòn Houthi",
+  "title_vi": "Tháp Kingdom ở Riyadh trúng tên lửa Houthi, tòa nhà thứ ba bị đánh trong chưa đầy một tuần",
+  "summary_vi": "Theo Reuters, rạng sáng 9 tháng 12 (giờ địa phương), tháp Kingdom ở thủ đô Riyadh của Saudi Arabia bị hư hại sau đợt tấn công bằng tên lửa của lực lượng Houthi. Liên quân do Saudi Arabia dẫn đầu cho biết đã đánh chặn hai tên lửa đạn đạo nhưng một tòa tháp ở Riyadh chịu thiệt hại vật chất. Trước đó, ngày 3 tháng 12 tháp Taawanyah bị mảnh vỡ tên lửa làm bốn người bị thương, và ngày 6 tháng 12 tháp Faisaliah bị drone đánh trúng. Ngày 8 tháng 12, Houthi đã cảnh báo sơ tán tháp Kingdom và gọi đây là mục tiêu hợp pháp. Tỉ phú Alwaleed bin Talal, chủ tòa tháp, cho biết đã chỉ đạo sửa chữa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Saudi Arabia",
+   "Riyadh",
+   "tháp Kingdom"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2231585",
+    "title_orig": "Strike on Riyadh’s Kingdom Centre skyscraper injures 13 — Saudi authorities"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/huthi-greifen-wolkenkratzer-in-riad-an-13-verletzte-a-be623e7e-8fb0-4650-b2d3-5c45e2e09f08#ref=rss",
+    "title_orig": "Huthi greifen Wolkenkratzer in Riad an – 13 Verletzte"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOU9vMUJGa0U5NjlkeklIcjV6U2hHaDBDeVgxZHN6eHFvWmJVbmtpeno0LWVJUkQwQ2xCdmR6VndjbGZHQWIzdnh2cjZkN094MHhreGhxNWZtY3oycnVndmtuS1ZaNkNseFU4X1c3cHhabUtrNmhqa3lCYXRZUTJyc29PenZ3SkhEZVFsX29heEx2d0tqc1M0UlNZSQ?oc=5",
+    "title_orig": "Saudi Arabia’s iconic Kingdom Tower damaged in suspected Houthi attack"
+   }
+  ],
+  "focus": true
+ },
+ {
+  "id": "e699109da747fabd",
+  "url": "https://asia.nikkei.com/business/companies/japanese-trading-house-mitsui-appoints-new-ceo-with-energy-background",
+  "source_id": "nikkei",
+  "published_at": "2026-12-09T06:07:22.247919+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Japanese trading house Mitsui appoints new CEO with energy background",
+  "title_vi": "Tập đoàn thương mại Mitsui của Nhật bổ nhiệm tân tổng giám đốc xuất thân từ mảng năng lượng",
+  "summary_vi": "Theo tin của Nikkei Asia đăng ngày 9 tháng 12, tập đoàn thương mại Mitsui của Nhật Bản bổ nhiệm một tân tổng giám đốc có xuất thân từ lĩnh vực năng lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mitsui",
+   "Nhật Bản",
+   "tổng giám đốc",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "99711e3e052d7221",
+  "url": "https://asia.nikkei.com/economy/china-battles-economic-pessimism-as-deflationary-pressure-persists",
+  "source_id": "nikkei",
+  "published_at": "2026-12-09T06:07:22.247919+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "China battles economic pessimism as deflationary pressure persists",
+  "title_vi": "Trung Quốc đối mặt tâm lý bi quan kinh tế khi áp lực giảm phát kéo dài",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Nikkei Asia đăng bài cho biết Trung Quốc đang phải đối phó với tâm lý bi quan về kinh tế trong lúc áp lực giảm phát vẫn dai dẳng. Dữ liệu cung cấp chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "giảm phát",
+   "kinh tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "1f92a7ddfda815c7",
+  "url": "https://tuoitre.vn/bamboo-airways-bi-kien-doi-hon-2936-ti-dong-100261208145729293.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T06:07:22.247919+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Bamboo Airways bị kiện đòi hơn 2.936 tỉ đồng",
+  "title_vi": "ACV khởi kiện Bamboo Airways đòi hơn 2.936 tỉ đồng",
+  "summary_vi": "Ngày 9 tháng 12, Chánh án Tòa án nhân dân Khu vực 1 - Gia Lai Nguyễn Văn Thanh xác nhận đã nhận đơn khởi kiện của Tổng công ty Cảng hàng không Việt Nam (ACV) đối với Bamboo Airways. ACV đề nghị tòa buộc hãng thanh toán khoản nợ hơn 2.936 tỉ đồng tính đến ngày 13 tháng 11, cùng tiền lãi chậm trả từ ngày 14 tháng 11. Ngày 1 tháng 12, tòa yêu cầu ACV sửa đổi, bổ sung đơn trong 30 ngày. Theo báo cáo quý 3 năm 2026, đến ngày 30 tháng 9, ACV ghi nhận khoản phải thu từ hãng hơn 2.721 tỉ đồng và đã trích lập dự phòng gần như toàn bộ. Tính đến ngày 8 tháng 12, Bamboo Airways chưa ghi nhận chuyến bay mới và website của hãng không truy cập được.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bamboo Airways",
+   "ACV",
+   "khởi kiện",
+   "công nợ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "6f7002dc1c1d4db4",
+  "url": "http://www.asahi.com/articles/ASVD91R9YVD9UTIL01FM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-09T05:52:51+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "JALやANAなど5社でシステム不具合 羽田空港などで欠航便も",
+  "title_vi": "Hệ thống của JAL, ANA và 3 hãng khác gặp sự cố, một số chuyến bay ở Haneda bị hủy",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, hệ thống của năm công ty hàng không gồm Japan Airlines (JAL) và All Nippon Airways (ANA) gặp sự cố. Một số chuyến bay bị hủy tại sân bay Haneda ở Tokyo và một số sân bay khác.",
+  "category": "the-gioi",
+  "keywords": [
+   "JAL",
+   "ANA",
+   "Haneda",
+   "sự cố hệ thống",
+   "hàng không Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5bed9bdb60a8fa78",
+  "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-09T05:52:00+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "India news: Cyclone Kaani likely to intensify",
+  "title_vi": "Ấn Độ: Bão Kaani có thể mạnh lên thành bão lớn",
+  "summary_vi": "Ngày 9 tháng 12, Cục Khí tượng Ấn Độ cho biết bão Kaani đang phát triển trên Ấn Độ Dương và có thể mạnh lên thành bão lớn vào chiều tối 11 tháng 12. Bão ở cách Hambantota của Sri Lanka khoảng 360 km và cách Male của Maldives khoảng 690 km về phía đông, với sức gió duy trì 110 đến 120 km một giờ. Cao ủy quán Ấn Độ tại Maldives khuyến cáo công dân Ấn Độ thực hiện các biện pháp phòng ngừa. Cùng ngày, liên minh đối lập INDIA bloc có thể cắt quan hệ với đảng Rashtriya Janata Dal vì đảng này ủng hộ dự luật phân định lại ranh giới bầu cử.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "bão Kaani",
+   "Maldives",
+   "Sri Lanka"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "bbf1072c4258bab1",
+  "url": "https://www.vietnamplus.vn/day-manh-truyen-thong-chinh-sach-bao-ve-nen-tang-tu-tuong-cua-dang-tu-som-tu-xa-post1153455.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T05:49:41+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Đẩy mạnh truyền thông chính sách, bảo vệ nền tảng tư tưởng của Đảng từ sớm, từ xa",
+  "title_vi": "Phó Thủ tướng Phạm Gia Túc yêu cầu đẩy mạnh truyền thông chính sách, bảo vệ nền tảng tư tưởng của Đảng",
+  "summary_vi": "Sáng 9 tháng 12, tại Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của Ban Chỉ đạo 35 Đảng ủy Chính phủ, Phó Thủ tướng Thường trực Phạm Gia Túc, Trưởng Ban Chỉ đạo, phát biểu chỉ đạo. Ông yêu cầu truyền thông chính sách phải đi trước một bước, bảo vệ nền tảng tư tưởng của Đảng từ sớm, từ xa. Hội nghị đánh giá kết quả năm 2026, chỉ ra hạn chế và thống nhất nhiệm vụ trọng tâm năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Gia Túc",
+   "Ban Chỉ đạo 35",
+   "Đảng ủy Chính phủ",
+   "truyền thông chính sách"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5e88d27717ba7b36",
+  "url": "https://thanhnien.vn/chu-tich-ubnd-tphcm-le-quoc-phong-nam-2027-se-but-pha-toan-dien-185261209114732001.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T05:36:00+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Chủ tịch UBND TP.HCM Lê Quốc Phong: 'Năm 2027 sẽ bứt phá toàn diện'",
+  "title_vi": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Năm 2027 sẽ bứt phá toàn diện",
+  "summary_vi": "Sáng 9 tháng 12, tại kỳ họp thứ 8 HĐND TP.HCM, Chủ tịch UBND thành phố Lê Quốc Phong đánh giá năm 2026 thành phố hoàn thành 3 mục tiêu lớn và 2 tăng tốc chỉ đạo. Tăng trưởng dự kiến đạt 10,12%, thu ngân sách có khả năng cao vượt 1 triệu tỉ đồng, giải ngân đầu tư công đạt 100% vốn được giao. Thành phố đã tháo gỡ 923 dự án tồn đọng, khơi thông hơn 484.700 tỉ đồng vốn. Năm 2027, thành phố đặt mục tiêu tăng trưởng 10,4% với 5 nhóm nhiệm vụ trọng tâm.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Lê Quốc Phong",
+   "HĐND",
+   "tăng trưởng 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "7da613af8608ec34",
+  "url": "https://www.spiegel.de/mobilitaet/auto/e-auto-kaufen-an-diesem-modell-zeigt-sich-das-ganze-drama-der-deutschen-autoindustrie-a-fc5c6b37-9541-44e7-9606-fff766c2bb0d#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-09T05:34:00+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "E-Auto kaufen: An diesem Modell zeigt sich das ganze Drama der deutschen Autoindustrie",
+  "title_vi": "Xe điện và bài toán khó của ngành ô tô Đức",
+  "summary_vi": "Theo bài đăng của Der Spiegel ngày 9 tháng 12, các hãng ô tô Đức vẫn bám vào động cơ đốt trong và sản xuất quá ít xe điện. Khách hàng đặt mẫu VW ID. Polo có trường hợp phải chờ đến năm 2028. Nhiều người mua vì thế chuyển sang các hãng đối thủ.",
+  "category": "kinh-te",
+  "keywords": [
+   "xe điện",
+   "Volkswagen",
+   "ngành ô tô Đức"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "f27bb44e2773c252",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-va-tong-thong-tajikistan-emomali-rahmon-hoi-dam-post1153451.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T05:29:11+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Tajikistan Emomali Rahmon hội đàm",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm hội đàm với Tổng thống Tajikistan Emomali Rahmon",
+  "summary_vi": "Sáng 9 tháng 12 năm 2026, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Tajikistan Emomali Rahmon đã tiến hành hội đàm. Cuộc hội đàm diễn ra sau lễ đón chính thức Tổng thống Tajikistan thăm chính thức Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Emomali Rahmon",
+   "Tajikistan",
+   "Hà Nội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "8a09830fd9bec8c3",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-chuyen-tu-dau-tu-vao-viet-nam-sang-dau-tu-cung-viet-nam-post1153449.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T05:24:53+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Chuyển từ đầu tư vào Việt Nam sang đầu tư cùng Việt Nam",
+  "title_vi": "Thủ tướng Lê Minh Hưng: Chuyển từ đầu tư vào Việt Nam sang đầu tư cùng Việt Nam",
+  "summary_vi": "Sáng 9 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự Diễn đàn Doanh nghiệp Việt Nam thường niên năm 2026, với chủ đề \"Chính phủ kiến tạo, Doanh nghiệp bứt phá, Liên kết hiệu quả, Tăng trưởng bền vững\". Diễn đàn do Bộ Tài chính, Ngân hàng Thế giới, Tổ chức Tài chính Quốc tế và Liên minh Diễn đàn Doanh nghiệp Việt Nam phối hợp tổ chức. Bộ trưởng Tài chính Ngô Văn Tuấn cho biết Bộ Chính trị đã ban hành Nghị quyết số 10, định hướng chuyển từ thu hút đầu tư theo số lượng sang chú trọng chất lượng, hiệu quả và tính lan tỏa. Các đại biểu đánh giá cao tiến bộ của Việt Nam trong cải cách thể chế và cải thiện môi trường đầu tư.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Diễn đàn Doanh nghiệp Việt Nam",
+   "FDI",
+   "Ngô Văn Tuấn"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ha-noi-nghien-cuu-thanh-lap-khu-thuong-mai-tu-do-100261209093929739.htm",
+    "title_orig": "Hà Nội nghiên cứu thành lập khu thương mại tự do"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "037939f226919376",
+  "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T05:12:35+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+  "title_vi": "Quốc hội Mỹ xem xét dự luật quốc phòng 2027 nhằm siết lỗ hổng xuất khẩu chip AI sang Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, văn bản đã thương lượng của Đạo luật Ủy quyền Quốc phòng quốc gia năm tài khóa 2027 của Mỹ được công bố vào cuối ngày 8 tháng 12 theo giờ Mỹ. Dự luật nhằm chặn các chip trí tuệ nhân tạo cao cấp của Nvidia vào Trung Quốc và thúc giục các đồng minh ngừng bảo trì thiết bị sản xuất chip cho các nhà máy của Trung Quốc. Văn bản sẽ được chuyển đến Ủy ban Quy tắc Hạ viện vào ngày 9 tháng 12, sau đó đến hai viện Quốc hội để biểu quyết thông qua lần cuối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "Nvidia",
+   "chip AI",
+   "NDAA"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+    "title_orig": "US House set to consider defense bill with new China chip restrictions"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "0cbfcbb7527a3676",
+  "url": "https://thanhnien.vn/chien-dich-500-ngay-dem-tim-kiem-quy-tap-duoc-hon-5100-hai-cot-liet-si-185261209114551631.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T05:12:00+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Chiến dịch 500 ngày đêm: Tìm kiếm, quy tập được hơn 5.100 hài cốt liệt sĩ",
+  "title_vi": "Chiến dịch 500 ngày đêm: Tìm kiếm, quy tập được hơn 5.100 hài cốt liệt sĩ",
+  "summary_vi": "Sáng 9 tháng 12, tại trụ sở Chính phủ, Phó thủ tướng Phạm Thị Thanh Trà chủ trì hội nghị sơ kết Chiến dịch 500 ngày đêm tìm kiếm, quy tập và xác định danh tính hài cốt liệt sĩ. Đến ngày 30 tháng 11, cả nước đã quy tập 5.135 hài cốt, đạt 73,36% chỉ tiêu, và xác định danh tính 184 liệt sĩ. Phó thủ tướng yêu cầu năm 2027 tạo đột phá trong giám định ADN để sớm trả lại tên cho liệt sĩ. Việc lấy mẫu tại 230.000 mộ liệt sĩ đã hoàn thành sớm 9 tháng so với kế hoạch.",
+  "category": "thoi-su",
+  "keywords": [
+   "liệt sĩ",
+   "Phạm Thị Thanh Trà",
+   "giám định ADN",
+   "Chiến dịch 500 ngày đêm"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gan-5200-hai-cot-liet-si-da-duoc-tim-kiem-quy-tap-100261209102406334.htm",
+    "title_orig": "Gần 5.200 hài cốt liệt sĩ đã được tìm kiếm, quy tập"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/noi-vu/phat-hien-nhieu-di-vat-tai-noi-nghi-co-5-liet-si-du-kich-bi-bom-vui-lap-20261209103208070.htm",
+    "title_orig": "Phát hiện nhiều di vật tại nơi nghi có 5 liệt sĩ du kích bị bom vùi lấp"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "7fb371a88c9c1b32",
+  "url": "https://dantri.com.vn/kinh-doanh/dien-bien-dang-chu-y-tai-co-phieu-ngan-hang-big4-truoc-them-huy-dong-von-20261209112928453.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T05:07:00+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Diễn biến đáng chú ý tại cổ phiếu ngân hàng Big4 trước thềm huy động vốn",
+  "title_vi": "Cổ phiếu VCB xuống thấp nhất hơn 3 năm trước thềm Vietcombank chào bán riêng lẻ",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, cổ phiếu VCB của Vietcombank lùi về vùng 47.350 đồng, thấp nhất kể từ giữa tháng 3 năm 2023. So với đỉnh lịch sử hồi giữa tháng 1, giá đã giảm khoảng 37%, vốn hóa mất gần 230.000 tỷ đồng và xuống dưới 400.000 tỷ đồng. Cùng lúc, Vietcombank chốt phương án chào bán riêng lẻ hơn 357,6 triệu cổ phiếu, tương đương 4,28% số cổ phiếu đang lưu hành, với giá 49.815 đồng một cổ phiếu. Nếu thành công, ngân hàng thu về hơn 17.817 tỷ đồng và nâng vốn điều lệ từ khoảng 83.557 tỷ lên hơn 87.134 tỷ đồng. Mizuho Bank đăng ký mua hơn 184,7 triệu cổ phiếu, SCIC hơn 100,37 triệu cổ phiếu, FWD Việt Nam gần 63,76 triệu cổ phiếu, cùng ba quỹ đầu tư. Ngân hàng dự kiến triển khai đợt chào bán trong tháng 12 sau khi được Ủy ban Chứng khoán Nhà nước chấp thuận.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Vietcombank",
+   "VCB",
+   "Mizuho",
+   "SCIC",
+   "chào bán riêng lẻ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "a0a818101ebb7e0c",
+  "url": "https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T05:00:23+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "US AI cracks: why foreign investors are warming to China’s tech sector again",
+  "title_vi": "Nhà đầu tư nước ngoài quay lại với cổ phiếu công nghệ Trung Quốc khi làn sóng AI Mỹ hạ nhiệt",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, South China Morning Post cho biết sự hào hứng với việc xây dựng hạ tầng trí tuệ nhân tạo tại Mỹ đang nguội dần, có thể hỗ trợ cổ phiếu công nghệ Trung Quốc. Nhà đầu tư kỳ vọng Bắc Kinh tăng chi cho AI để đẩy mạnh nội địa hóa và thu hẹp khoảng cách với Mỹ. Hãng Bernstein dự báo đầu tư hạ tầng AI ở Trung Quốc sẽ tăng tốc và khuyến nghị tăng tỷ trọng các công ty như SMIC và Cambricon.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trung Quốc",
+   "trí tuệ nhân tạo",
+   "Bernstein",
+   "SMIC",
+   "Cambricon"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "65492c1d3ecc4a30",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/09/je-ne-realisais-pas-que-j-etais-en-train-de-tuer-des-gens-dans-l-est-congolais-milices-djihadistes-et-rebelles-enrolent-de-force-des-enfants_6819729_3212.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-09T05:00:09+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "« Je ne réalisais pas que j’étais en train de tuer des gens » : dans l’Est congolais, milices, djihadistes et rebelles enrôlent de force des enfants",
+  "title_vi": "Miền Đông Congo: trẻ em bị cưỡng ép nhập ngũ vào dân quân, phiến quân",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Le Monde đưa tin về việc các lực lượng dân quân, nhóm thánh chiến và phiến quân ở miền Đông Congo cưỡng ép tuyển mộ trẻ em. Liên Hợp Quốc ghi nhận 1.397 trường hợp trẻ em bị dùng làm lính ở khu vực này trong năm 2025, theo báo cáo công bố hồi tháng 6, nhưng con số này chưa phản ánh hết quy mô thực tế. Một số em đã kể lại hành trình của mình với phóng viên báo này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Congo",
+   "trẻ em lính",
+   "Liên Hợp Quốc",
+   "phiến quân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "c2982016e587ae9d",
+  "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-suede-a-deploye-pour-la-premiere-fois-son-systeme-de-defense-aerienne-patriot-en-pologne_6818765_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-09T04:57:14+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : la Suède a déployé pour la première fois son système de défense aérienne Patriot en Pologne",
+  "title_vi": "Thụy Điển lần đầu triển khai hệ thống phòng không Patriot tại Ba Lan",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Thụy Điển lần đầu triển khai hệ thống phòng không Patriot tại Ba Lan trong khuôn khổ NATO. Các đơn vị này thay phiên các đội của Hà Lan, bảo vệ căn cứ Rzeszow và sườn phía đông. Đặc phái viên Mỹ Jared Kushner cho biết đại diện quân sự của Mỹ, Ukraine và các nước châu Âu sẽ sớm họp tại Brussels, nhưng chưa nêu ngày cụ thể.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thụy Điển",
+   "Patriot",
+   "Ba Lan",
+   "NATO",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "1b52f41b4751ba80",
+  "url": "https://vnexpress.net/mai-xem-dien-thoai-khi-bat-ho-tro-lai-tai-xe-tong-chet-nguoi-dang-cuu-nan-5154139.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-09T04:57:01+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Mải xem điện thoại khi bật hỗ trợ lái, tài xế tông chết người đang cứu nạn",
+  "title_vi": "Trung Quốc: tài xế mải xem điện thoại khi bật hỗ trợ lái, tông chết người đang cứu nạn",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, tòa án Trung Quốc tuyên phạt tài xế họ Vương một năm 9 tháng tù về tội gây tai nạn giao thông nghiêm trọng. Vụ việc xảy ra hồi tháng 5 trên cao tốc Liên Hàng, tỉnh Chiết Giang: Vương bật hệ thống kiểm soát hành trình thích ứng, nhìn điện thoại để chuyển bài hát rồi lao với tốc độ 106 km/h vào Lý Kiến Vĩ, 39 tuổi, người đang cứu một tài xế mắc kẹt trong xe van bị lật. Lý tử vong tại chỗ. Vương phải bồi thường gia đình nạn nhân hơn 2 triệu nhân dân tệ, khoảng 7,79 tỷ đồng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Chiết Giang",
+   "hỗ trợ lái",
+   "tai nạn giao thông"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "63e4f69c72c1a564",
+  "url": "https://vnexpress.net/nhieu-ngan-hang-van-tra-lai-trai-phieu-hon-9-6-mot-nam-5154132.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-09T04:56:31+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm",
+  "title_vi": "Nhiều ngân hàng vẫn trả lãi trái phiếu hơn 9,6% một năm",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, dữ liệu của Sở Giao dịch chứng khoán Hà Nội cho thấy trong tháng 11 các ngân hàng phát hành 18 lô trái phiếu với lãi suất 8,2 đến 9,7% một năm, huy động gần 25.000 tỷ đồng, tương đương khoảng một tỷ USD. TPBank trả cao nhất với 9,7%, còn BIDV và Techcombank trả cố định lần lượt 8,2% và 8,9%. Lãi suất cao nhất đã giảm so với mức 10,5% cuối tháng 9. Nhóm phân tích Công ty Chứng khoán MB dự báo chi phí vốn của ngành ngân hàng sẽ tiếp tục tăng trong quý cuối năm và nửa đầu năm sau.",
+  "category": "tai-chinh",
+  "keywords": [
+   "trái phiếu ngân hàng",
+   "lãi suất",
+   "TPBank",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "7806f30d0624f72c",
+  "url": "https://vnexpress.net/tin-don-sinh-vien-bi-thieu-chet-cham-ngoi-bao-loan-o-indonesia-5153971.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-09T04:55:20+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Tin đồn 'sinh viên bị thiêu chết' châm ngòi bạo loạn ở Indonesia",
+  "title_vi": "Tin đồn 'sinh viên bị thiêu chết' châm ngòi bạo loạn ở Indonesia",
+  "summary_vi": "Ngày 1 tháng 12, sinh viên Papua tuần hành kỷ niệm 65 năm ngày các lãnh đạo Papua tuyên bố độc lập. Tối cùng ngày, một nhóm chưa rõ danh tính ném bom xăng vào ký túc xá sinh viên Papua ở thành phố Kendari, làm hai người chết và 28 người bị thương. Sau đó tin nhắn thoại giả về việc 18 sinh viên bị thiêu chết lan trên mạng xã hội, và cảnh sát xác nhận là giả vào ngày 2 tháng 12. Bạo loạn lan tới ít nhất 7 thành phố và huyện, khiến ít nhất 64 người chết, hơn 11.000 người sơ tán, đây là đợt bạo lực nghiêm trọng nhất khu vực trong hơn một thập kỷ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Indonesia",
+   "Papua",
+   "tin giả",
+   "bạo loạn",
+   "Kendari"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "0c42fae9e5e3cc8c",
+  "url": "https://dantri.com.vn/phap-luat/hai-cuu-lanh-dao-tinh-lao-cai-sap-hau-toa-trong-vu-that-thoat-679-ty-dong-20261209114339117.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T04:52:33+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Hai cựu lãnh đạo tỉnh Lào Cai sắp hầu tòa trong vụ thất thoát 679 tỷ đồng",
+  "title_vi": "Hai cựu lãnh đạo tỉnh Lào Cai sắp hầu tòa trong vụ thất thoát 679 tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Tòa án nhân dân Thành phố Hà Nội quyết định mở phiên sơ thẩm ngày 23 tháng 12 xét xử 31 bị cáo trong vụ án gây thất thoát 679 tỷ đồng tại Công ty VTM, Tổng công ty Thép Việt Nam và các đơn vị liên quan. Phiên tòa dự kiến kéo dài 10 ngày. Trong số bị cáo có hai cựu lãnh đạo tỉnh Lào Cai là ông Lê Ngọc Hưng, cựu Phó Chủ tịch UBND tỉnh, và ông Đỗ Trường Giang, cựu Giám đốc Sở Công Thương, bị truy tố tội lợi dụng chức vụ, quyền hạn khi thi hành công vụ. Cựu Tổng giám đốc VTM Bùi Thanh Bình bị truy tố ba tội, trong đó có nhận hối lộ. Theo cáo trạng, ông Bình bị cáo buộc chỉ đạo bán quặng giá thấp hơn thị trường để nhận tiền ngoài hợp đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lào Cai",
+   "VTM",
+   "Tổng công ty Thép Việt Nam",
+   "Bùi Thanh Bình",
+   "xét xử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "053d89a23924add6",
+  "url": "https://www.vietnamplus.vn/nghi-quyet-57-nqtw-viet-nam-van-hanh-he-thong-bao-cao-khi-nha-kinh-truc-tuyen-post1153437.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T04:48:51+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Nghị quyết 57-NQ/TW: Việt Nam vận hành hệ thống báo cáo khí nhà kính trực tuyến",
+  "title_vi": "Việt Nam hoàn thiện hệ thống báo cáo khí nhà kính trực tuyến",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Việt Nam đang hoàn thiện hệ thống báo cáo khí nhà kính trực tuyến với sự hợp tác kỹ thuật của Cơ quan Hợp tác quốc tế Nhật Bản (JICA) và Trung tâm Hợp tác môi trường hải ngoại Nhật Bản. Hệ thống liên thông dữ liệu giữa các bộ, ngành và tích hợp công cụ tính phát thải tự động. Trong giai đoạn 2026-2030, hệ thống sẽ mở rộng lên cấp lĩnh vực, cấp quốc gia và kết nối với hệ thống đăng ký hạn ngạch, tín chỉ carbon quốc gia.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "khí nhà kính",
+   "Cục Biến đổi khí hậu",
+   "JICA",
+   "thị trường carbon"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "fecc5810ac967227",
+  "url": "https://vnexpress.net/nguoi-dan-hai-phong-quang-ninh-duoc-ho-tro-khi-lap-dien-mat-troi-5154085.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-09T04:32:24+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Người dân Hải Phòng, Quảng Ninh được hỗ trợ khi lắp điện mặt trời",
+  "title_vi": "Người dân Hải Phòng, Quảng Ninh được hỗ trợ khi lắp điện mặt trời",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, từ ngày 1 tháng 1 năm 2027, người dân Hải Phòng và Quảng Ninh được hỗ trợ từ 2 đến 6 triệu đồng mỗi hộ khi lắp điện mặt trời tự dùng. Mỗi ngôi nhà riêng lẻ chỉ được nhận hỗ trợ một lần và phải duy trì vận hành hệ thống tối thiểu 3 năm, nếu không sẽ bị thu hồi tiền. Hồ sơ được tiếp nhận và phê duyệt tại UBND cấp xã, trong tối đa 10 ngày làm việc kể từ khi đủ hồ sơ hợp lệ. Hải Phòng có khoảng 1,1 triệu hộ dùng điện nhưng mới có 2.050 hộ lắp điện mặt trời mái nhà.",
+  "category": "thoi-su",
+  "keywords": [
+   "điện mặt trời",
+   "Hải Phòng",
+   "Quảng Ninh",
+   "hỗ trợ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nguoi-dan-lap-dien-mat-troi-duoc-hai-phong-quang-ninh-ho-tro-bao-nhieu-tien-100261209101929216.htm",
+    "title_orig": "Người dân lắp điện mặt trời được Hải Phòng, Quảng Ninh hỗ trợ bao nhiêu tiền?"
+   }
+  ],
+  "focus": true
+ },
+ {
+  "id": "75cce3e4393176a5",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T04:30:24+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+  "title_vi": "Lạm phát giá sản xuất của Trung Quốc hạ nhiệt trong tháng 11",
+  "summary_vi": "Theo tin của Reuters đăng ngày 9 tháng 12, lạm phát giá sản xuất của Trung Quốc trong tháng 11 hạ nhiệt trong bối cảnh giá dầu giảm và nhu cầu yếu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "lạm phát giá sản xuất",
+   "giá dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "8a3a065efc8f5319",
+  "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T04:25:18+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Protests hit Canada over bill to speed major projects",
+  "title_vi": "Biểu tình tại Canada phản đối dự luật đẩy nhanh các dự án lớn",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, các cuộc biểu tình nổ ra tại Canada phản đối dự luật nhằm đẩy nhanh các dự án lớn. Thủ tướng Mark Carney cho rằng đạo luật này cần thiết để nâng cao chủ quyền kinh tế của Canada trước thuế quan của Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "Carney",
+   "biểu tình",
+   "thuế quan Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "a7dbbd730e2a1d76",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-09T04:13:54+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+  "title_vi": "Ấn Độ cho phép các nhà máy lọc dầu dùng tàu Trung Quốc nhập dầu, khí từ vùng Vịnh",
+  "summary_vi": "Theo tin của Reuters đăng ngày 9 tháng 12, Ấn Độ cho phép các nhà máy lọc dầu sử dụng tàu của Trung Quốc để nhập khẩu dầu và khí đốt từ vùng Vịnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "Trung Quốc",
+   "vùng Vịnh",
+   "lọc dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "1b0764366a7a4d1e",
+  "url": "https://tass.com/politics/2231595",
+  "source_id": "tass",
+  "published_at": "2026-12-09T04:12:59+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Ultimatums to Russia rule out deal on Ukraine — MFA",
+  "title_vi": "Nga: Tối hậu thư với Nga loại trừ thỏa thuận về Ukraine",
+  "summary_vi": "Ngày 9 tháng 12, Thứ trưởng Ngoại giao Nga Sergey Ryabkov nói với hãng TASS rằng việc đưa ra tối hậu thư với Nga không phù hợp với nỗ lực đạt thỏa thuận về Ukraine. Ông cho rằng mỗi khi đàm phán có dấu hiệu tiến triển, người châu Âu lại can thiệp một cách thô bạo và cố áp đặt cách tiếp cận riêng. Ông nói điều đó thực chất là tối hậu thư với Nga và đáng lo ngại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Ryabkov",
+   "châu Âu",
+   "đàm phán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "e8428d4fbb0b73f1",
+  "url": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-09T03:46:00+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Nigeria allows states to form own police forces amid rising attacks",
+  "title_vi": "Nigeria cho phép các bang lập lực lượng cảnh sát riêng",
+  "summary_vi": "Ngày 9 tháng 12 (giờ Việt Nam), DW đưa tin Tổng thống Nigeria Bola Tinubu đã ký luật cho phép 36 bang lập lực lượng cảnh sát riêng. Cảnh sát liên bang vẫn hoạt động, phụ trách tuần tra biên giới, chống khủng bố, tội phạm có tổ chức và an ninh quốc gia. Chính phủ cho rằng cách này giúp xử lý linh hoạt hơn ở vùng nông thôn, trong khi giới chỉ trích lo thống đốc các bang có thể lạm dụng lực lượng này. Thay đổi hiến pháp đã được các hội đồng bang nhất trí ủng hộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "Bola Tinubu",
+   "cảnh sát bang",
+   "an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "6bcd52740d1e73cb",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtLbmtVNTViU3VmT0NjSzdCMG52X3h1OUE1NndXNC1iMkNwbXdjTy1FU052NlY1eGhtOHI2a1EtMmJyTTRPUktaeTBQTWdSNFNEN05XQmpWb1l3RWVqRVI5akUzcVdyVWRrZW9faGxpbUlfV05sdjhTTjVaU1FCMGRoLWZRVnFsdVI2dGswV05peUJwWmM5YTFxcUFsTV94eWNxakJ1ekI1Qmt3OXJUeg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T03:13:01+00:00",
+  "fetched_at": "2026-12-09T06:07:22.247919+00:00",
+  "title_orig": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+  "title_vi": "Trợ lý ông Trump gửi email cho các thành viên hội đồng Fed đề nghị giảm lãi suất",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Reuters dẫn lại CNBC cho biết một trợ lý của Tổng thống Mỹ Donald Trump đã gửi email cho các thành viên hội đồng Cục Dự trữ Liên bang Mỹ để đề nghị giảm lãi suất. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "Donald Trump",
+   "lãi suất",
+   "CNBC"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
+    "title_orig": "Trump aide emailed Fed’s board urging lower rates"
+   }
+  ],
+  "focus": false
+ },
+ {
   "id": "bae337fd64801797",
   "url": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
   "source_id": "vtv",
@@ -396,7 +1119,13 @@
    "Canada"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chatgpt-bi-kien-lien-quan-vu-tan-cong-truong-hoc-tai-canada-post1153438.vnp",
+    "title_orig": "ChatGPT bị kiện liên quan vụ tấn công trường học tại Canada"
+   }
+  ],
   "focus": false
  },
  {
@@ -481,6 +1210,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
     "title_orig": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/barcelona-gianh-chien-thang-nhoc-nhan-truoc-manchester-city-100261209095050728.htm",
+    "title_orig": "Barcelona giành chiến thắng nhọc nhằn trước Manchester City"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIUTNvWWJRNmVaU3ZxMnI2Z0gxVWhxOTluUzN6N0ZxZS1zWWJqWlVQaDN6M3RoWmwtRDFwcUdPSFJCMzdIQ2VIMF9iSEhuTTRvQVZsY0xVUkUwZw?oc=5",
+    "title_orig": "Football: Ito scores 1st Champions League goal as Bayern lose at home"
    }
   ],
   "focus": false
@@ -619,7 +1358,13 @@
    "tăng trưởng"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/world-bank-adb-dong-loat-nang-du-bao-tang-truong-viet-nam-5154091.html",
+    "title_orig": "World Bank, ADB đồng loạt nâng dự báo tăng trưởng Việt Nam"
+   }
+  ]
  },
  {
   "id": "03b0b075d1ddaebf",
@@ -737,6 +1482,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5",
     "title_orig": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thuong-vien-my-bac-kien-nghi-ngan-thoa-thuan-hat-nhan-voi-saudi-arabia-tong-thong-trump-chien-thang-100261209085037115.htm",
+    "title_orig": "Thượng viện Mỹ bác kiến nghị ngăn thỏa thuận hạt nhân với Saudi Arabia, Tổng thống Trump chiến thắng"
    }
   ],
   "focus": false
@@ -1009,7 +1759,23 @@
    "thâu tóm"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/samsung-lap-ky-luc-ma-voi-thuong-vu-thau-tom-doanh-nghiep-cong-nghe-my-post1153439.vnp",
+    "title_orig": "Samsung lập kỷ lục M&A với thương vụ thâu tóm doanh nghiệp công nghệ Mỹ"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
+    "title_orig": "Samsung to buy Modexus for $14.5 billion, its biggest bet yet on data centre cooling"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal",
+    "title_orig": "Samsung makes its biggest AI bet with data center cooling deal"
+   }
+  ]
  },
  {
   "id": "2130320515ffb173",
@@ -1214,6 +1980,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVD705M9VD7UHBI001M.html?ref=rss",
     "title_orig": "NYで中国系移民が暴行され死亡、アジア系に動揺と怒り 市民がデモ"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？"
    }
   ]
  },
@@ -1352,6 +2123,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/china/diplomacy/article/3377346/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-indictment-alleges",
     "title_orig": "US indicts Megaspeed-linked executive in US$2.5 billion Nvidia chip-smuggling case"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片"
    }
   ]
  },
@@ -1372,7 +2148,13 @@
    "chiến tranh"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/week-asia/politics/article/3377381/eisenkots-israel-break-netanyahu-or-more-same",
+    "title_orig": "Eisenkot’s Israel: a break with Netanyahu, or more of the same?"
+   }
+  ],
   "focus": false
  },
  {
@@ -1392,7 +2174,13 @@
    "Ủy ban châu Âu"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+    "title_orig": "EU set to unveil ‘kill switch’ in case of trade war with China"
+   }
+  ]
  },
  {
   "id": "f9a45523c27ce54c",
@@ -1445,6 +2233,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWNncW1XMlBmZUZIQjFST3JVNHI0eDU1Wkl5YS0tSk5OTzA1MWFXUHAxMWhYRGpZUVJnTkJtYlluM1RHcURMN3NHbUEzcFVVY1RmUXVVR1BoZ3RjcDRuUXJkYWg0VVpMRGF4SGVJSlllT0VzWHBZUFNhSzlBQmFGWkZaMElOUzZCOG5JaVEyQWFNbWp6VV96ZF9sNjdhX2xTQkI4RmREOVdYTm5JQld3VEtIQnAwbVhrTnBiUm93?oc=5",
     "title_orig": "Microsoft president urges mandatory safety testing for advanced AI"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+    "title_orig": "AI is ‘slipping beyond our control’, top Microsoft executive warns"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVD9130YVD9UHBI004M.html?ref=rss",
+    "title_orig": "マイクロソフト、半年以内のAI規制要望 「人の制御逃れつつある」"
    }
   ]
  },
