@@ -87,7 +87,7 @@
 
   <div id="player" class="player" hidden>
     <div class="player-info">
-      <div class="player-label">Đang đọc <span id="player-pos"></span></div>
+      <div class="player-label"><span id="player-state">Đang đọc</span> <span id="player-pos"></span></div>
       <div id="player-title" class="player-title"></div>
     </div>
     <div class="player-ctrl">
@@ -107,6 +107,7 @@
 
       <fieldset>
         <legend>Giọng đọc</legend>
+        <label class="check" id="natural-row" hidden><input id="set-natural" type="checkbox"> Đọc tin bằng giọng tự nhiên <b id="natural-name"></b> (cần mạng; lỗi thì tự dùng giọng máy)</label>
         <label>Giọng
           <select id="set-voice"></select>
         </label>

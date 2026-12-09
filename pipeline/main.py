@@ -13,6 +13,8 @@ import sys
 import time
 from datetime import datetime, timezone
 
+import httpx
+
 from . import digest as digest_mod
 from . import podcast
 from . import store
@@ -141,6 +143,13 @@ def run(argv=None) -> int:
     store.save_seen(seen, settings, now)
     stats["duration_s"] = round(time.time() - t0, 1)
     latest = store.build_latest(load_sources(), settings, now, stats, source_status)
+    # gọi máy chủ đọc (Hugging Face Space) để nó không ngủ (Space miễn phí ngủ sau 48 giờ không ai gọi)
+    tts_server = settings.get("tts", {}).get("server")
+    if tts_server and args.provider != "mock":
+        try:
+            httpx.get(tts_server, timeout=20)
+        except httpx.HTTPError as e:
+            log.warning("Máy chủ đọc không trả lời: %s", e)
     log.info("⑦ Xong: %s · trang chủ có %d tin", stats, len(latest["articles"]))
 
     if not ok:

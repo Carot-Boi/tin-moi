@@ -161,6 +161,7 @@ def rebuild_latest(sources: list[dict], settings: dict) -> dict:
         "run": status.get("run", {}),
         "source_status": status.get("source_status", {}),
         "digests": latest_digests(),
+        "tts": {k: v for k, v in settings.get("tts", {}).items() if k in ("server", "voice")},
         "articles": recent,
     }
     _write(LATEST_FILE, latest)

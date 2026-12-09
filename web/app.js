@@ -118,6 +118,8 @@
       return;
     }
     state.articles = state.data.articles || [];
+    TTS.server = ((state.data.tts || {}).server || "").replace(/\/+$/, "");
+    TTS.serverVoice = (state.data.tts || {}).voice || "";
     renderHeader();
     renderDays();
     renderDigest();
@@ -235,8 +237,9 @@
       audio.dataset.src = g.audio.file;
       audio.dataset.title = g.title;
     }
-    const voice = (g.audio.voice || "").includes("NamMinh") ? "giọng nam" : "giọng nữ";
-    $("#podcast-info").textContent = `🎙 Podcast ${fmtDur(g.audio.duration_s)} · ${voice} tự nhiên`;
+    const v = g.audio.voice || "";
+    const voice = v.includes("NamMinh") ? "giọng nam Nam Minh" : v.includes("HoaiMy") ? "giọng nữ Hoài My" : v ? `giọng ${v}` : "giọng tự nhiên";
+    $("#podcast-info").textContent = `🎙 Podcast ${fmtDur(g.audio.duration_s)} · ${voice}`;
     const dl = $("#podcast-dl");
     dl.href = g.audio.file;
     dl.setAttribute("download", `${g.id}.mp3`);
@@ -446,13 +449,14 @@
     const src = srcOf(a.source_id);
     const others = (a.related || []).map((r) => srcOf(r.source_id).name).filter(Boolean);
     const also = others.length ? ` Cùng đưa tin: ${others.join(", ")}.` : "";
-    return { id: a.id, title: a.title_vi, text: `Tin từ ${src.name}. ${a.title_vi}. ${a.summary_vi}${also}` };
+    return { id: a.id, day: state.day || "", title: a.title_vi, text: `Tin từ ${src.name}. ${a.title_vi}. ${a.summary_vi}${also}` };
   }
 
   function startPlayback(queue, start) {
     if (!podAudio().paused) podAudio().pause();
-    if (!TTS.supported) return toast("Trình duyệt này không hỗ trợ đọc văn bản");
-    if (!TTS.voice) toast("Máy chưa có giọng tiếng Việt — xem hướng dẫn trong Cài đặt ⚙");
+    if (!TTS.available) return toast("Trình duyệt này không hỗ trợ đọc văn bản");
+    const natural = TTS.server && TTS.natural;
+    if (!TTS.voice && !natural) toast("Máy chưa có giọng tiếng Việt — xem hướng dẫn trong Cài đặt ⚙");
     TTS.playList(queue, start);
   }
 
@@ -495,6 +499,7 @@
     if (cur) {
       $("#player-title").textContent = cur.title;
       $("#player-pos").textContent = `${t.idx + 1}/${t.queue.length}`;
+      $("#player-state").textContent = t.loading ? "Đang tạo giọng…" : t.mode === "audio" ? `🎙 ${t.serverVoice || "Giọng tự nhiên"}` : "Đang đọc";
       if (lastScrolled !== cur.id) {
         lastScrolled = cur.id;
         const el = document.querySelector(`.card[data-id="${cur.id}"]`);
@@ -600,6 +605,9 @@
       $("#set-font").value = store.get(LS.font, "m");
       $("#set-theme").value = store.get(LS.theme, "auto");
       $("#set-wake").checked = store.get(LS.wake, true);
+      $("#natural-row").hidden = !TTS.server;
+      $("#set-natural").checked = TTS.natural;
+      $("#natural-name").textContent = TTS.serverVoice || "giọng tự nhiên";
       renderWatchList();
       dlg.showModal();
     };
@@ -613,6 +621,7 @@
     $("#set-font").onchange = (e) => { store.set(LS.font, e.target.value); applyPrefs(); };
     $("#set-theme").onchange = (e) => { store.set(LS.theme, e.target.value); applyPrefs(); };
     $("#set-wake").onchange = (e) => { store.set(LS.wake, e.target.checked); syncWakeLock(); };
+    $("#set-natural").onchange = (e) => TTS.setNatural(e.target.checked);
     $("#kw-add").onclick = addWatch;
     $("#kw-input").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); addWatch(); } });
     $("#btn-test-voice").onclick = () => TTS.playList([{ id: "_test", title: "Nghe thử", text: "Xin chào. Đây là giọng đọc tin tức tiếng Việt của Tin Mới." }]);

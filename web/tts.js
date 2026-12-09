@@ -1,11 +1,13 @@
-/* Đọc tiếng Việt bằng Web Speech API của trình duyệt.
+/* Đọc tiếng Việt: ưu tiên giọng tự nhiên từ máy chủ đọc (VieNeu, file MP3 theo mã tin),
+ * không có / lỗi thì dùng Web Speech API của trình duyệt.
  * - Chia văn bản thành câu ngắn (tránh lỗi trình duyệt tự dừng khi đọc câu dài).
  * - Hàng đợi nhiều tin: đọc liên tục, tin trước/sau, tạm dừng/tiếp tục.
  * - Tạm dừng = huỷ câu đang đọc và nhớ vị trí (pause() gốc chạy không ổn định trên Android).
  */
 (function () {
   const synth = window.speechSynthesis;
-  const LS = { voice: "tm.voice", rate: "tm.rate" };
+  const LS = { voice: "tm.voice", rate: "tm.rate", natural: "tm.natural" };
+  const LOAD_TIMEOUT = 25000; // máy chủ đọc không trả tiếng sau 25 giây → dùng giọng máy
 
   function splitText(text, max = 180) {
     const sentences = text.replace(/\s+/g, " ").match(/[^.!?。！？;:]+[.!?。！？;:]*\s*/g) || [text];
@@ -27,6 +29,12 @@
 
   const TTS = {
     supported: !!synth,
+    server: "",       // máy chủ đọc (latest.json → tts.server); trống = chỉ dùng giọng máy
+    serverVoice: "",
+    natural: localStorage.getItem(LS.natural) !== "0",
+    mode: "speech",   // speech | audio (tin đang đọc dùng cách nào)
+    loading: false,   // đang chờ máy chủ tạo giọng
+    audio: null,
     voices: [],
     voice: null,
     rate: parseFloat(localStorage.getItem(LS.rate)) || 1.0,
@@ -65,12 +73,72 @@
     setRate(r) {
       this.rate = r;
       localStorage.setItem(LS.rate, String(r));
+      if (this.audio) this.audio.playbackRate = r;
+    },
+
+    setNatural(on) {
+      this.natural = on;
+      localStorage.setItem(LS.natural, on ? "1" : "0");
+    },
+
+    canAudio(it) { return !!(this.server && this.natural && it && /^[0-9a-f]{16}$/.test(it.id || "")); },
+    get available() { return !!synth || !!this.server; },
+
+    getAudio() {
+      if (this.audio) return this.audio;
+      const a = new Audio();
+      a.preload = "auto";
+      a.addEventListener("playing", () => { if (this.mode === "audio") { this.loading = false; this.emit(); } });
+      a.addEventListener("ended", () => {
+        if (this.mode !== "audio" || this.state !== "playing") return;
+        const gen = this.gen;
+        setTimeout(() => { if (gen === this.gen) this.startItem(this.idx + 1); }, 500);
+      });
+      a.addEventListener("error", () => {
+        if (this.mode === "audio" && this.state !== "idle" && a.getAttribute("src")) this.audioFailed(this.gen);
+      });
+      this.audio = a;
+      return a;
+    },
+
+    playAudio(it) {
+      if (synth) synth.cancel();
+      const gen = ++this.gen;
+      const a = this.getAudio();
+      this.mode = "audio";
+      this.loading = true;
+      this.state = "playing";
+      a.src = `${this.server}/tts/${it.id}.mp3${it.day ? `?d=${it.day}` : ""}`;
+      a.playbackRate = this.rate;
+      a.play().catch((e) => { if (e && e.name !== "AbortError") this.audioFailed(gen); });
+      setTimeout(() => { if (gen === this.gen && this.loading && this.state === "playing") this.audioFailed(gen); }, LOAD_TIMEOUT);
+      this.emit();
+    },
+
+    // máy chủ đọc lỗi / quá chậm → đọc tin này bằng giọng máy
+    audioFailed(gen) {
+      if (gen !== this.gen) return;
+      console.warn("Máy chủ đọc lỗi, dùng giọng máy");
+      this.stopAudio();
+      this.loading = false;
+      this.mode = "speech";
+      if (!synth) return this.next();
+      this.chunks = splitText(this.current().text);
+      this.chunkIdx = 0;
+      this.speakChunk();
+    },
+
+    stopAudio() {
+      if (!this.audio) return;
+      this.audio.pause();
+      this.audio.removeAttribute("src");
+      this.audio.load();
     },
 
     current() { return this.queue[this.idx] || null; },
 
     playList(items, start = 0) {
-      if (!synth) return;
+      if (!this.available) return;
       this.queue = items;
       this.startItem(start);
     },
@@ -79,6 +147,11 @@
       if (i < 0 || i >= this.queue.length) return this.stop();
       this.idx = i;
       const it = this.queue[i];
+      if (this.canAudio(it)) return this.playAudio(it);
+      this.stopAudio();
+      this.mode = "speech";
+      this.loading = false;
+      if (!synth) return this.startItem(i + 1);
       this.chunks = splitText(it.text);
       this.chunkIdx = 0;
       this.speakChunk();
@@ -118,6 +191,11 @@
 
     pause() {
       if (this.state !== "playing") return;
+      if (this.mode === "audio") {
+        this.getAudio().pause();
+        this.state = "paused";
+        return this.emit();
+      }
       this.gen++;
       synth.cancel();
       this.state = "paused";
@@ -126,6 +204,11 @@
 
     resume() {
       if (this.state !== "paused") return;
+      if (this.mode === "audio") {
+        this.state = "playing";
+        this.getAudio().play().catch(() => this.audioFailed(this.gen));
+        return this.emit();
+      }
       this.speakChunk();
     },
 
@@ -136,6 +219,8 @@
     stop() {
       this.gen++;
       if (synth) synth.cancel();
+      this.stopAudio();
+      this.loading = false;
       this.state = "idle";
       this.queue = [];
       this.idx = -1;
