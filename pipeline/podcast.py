@@ -1,12 +1,12 @@
 """Podcast MP3 cho bản tin sáng/tối, đọc bằng giọng neural tiếng Việt.
 
 Nhà cung cấp giọng (config `podcast.provider`):
-- `edge`: dịch vụ đọc của trình duyệt Microsoft Edge (thư viện edge-tts). Không cần tài khoản,
-  miễn phí, nhưng KHÔNG chính thức: Microsoft có thể đổi/chặn bất cứ lúc nào.
+- `vieneu`: VieNeu-TTS, mã nguồn mở (Apache 2.0), chạy ngay trên máy chủ GitHub, không cần
+  tài khoản (pipeline/voice.py). Giọng đặt tên tiếng Việt, ví dụ "Hải Đăng" (nam, Bắc).
 - `azure`: Azure AI Speech (chính thức). Cần tài khoản Azure + secret AZURE_SPEECH_KEY,
-  AZURE_SPEECH_REGION. Gói miễn phí F0: 500.000 ký tự/tháng (đủ cho ~2 bản tin/ngày).
+  AZURE_SPEECH_REGION. Gói miễn phí F0: 500.000 ký tự/tháng. Giọng vi-VN-HoaiMyNeural / NamMinhNeural.
 - `off`: không tạo podcast (web dùng giọng có sẵn của máy).
-Hai nhà cung cấp dùng cùng bộ giọng: vi-VN-HoaiMyNeural (nữ), vi-VN-NamMinhNeural (nam).
+(Đã bỏ edge-tts: nó dùng dịch vụ đọc riêng của trình duyệt Edge bằng cách giả làm Edge.)
 
 Lưu trữ: file MP3 nằm ở data/audio/ và KHÔNG lưu trong git (để repo không phình to).
 Mỗi lần chạy, file của các bản tin gần đây được tải lại từ trang web đang chạy (site_url);
@@ -14,7 +14,6 @@ chỉ bản tin chưa có podcast mới được tạo mới.
 """
 from __future__ import annotations
 
-import asyncio
 import json
 import logging
 import os
@@ -30,7 +29,7 @@ log = logging.getLogger(__name__)
 
 AUDIO_DIR = DATA_DIR / "audio"
 DIGESTS_DIR = DATA_DIR / "digests"
-BITRATE = 48_000  # audio-24khz-48kbitrate-mono-mp3 (cả edge và azure)
+BITRATE = 48_000  # MP3 24 kHz mono 48 kbps (vieneu qua voice.py, azure audio-24khz-48kbitrate-mono-mp3)
 
 
 class PodcastError(RuntimeError):
@@ -53,38 +52,6 @@ def mp3_duration_s(size_bytes: int) -> int:
 
 
 # ── Nhà cung cấp giọng ──
-async def _edge_segment(text: str, voice: str, rate: str) -> bytes:
-    import edge_tts  # chỉ cần khi dùng provider edge
-
-    buf = bytearray()
-    async for chunk in edge_tts.Communicate(text, voice, rate=rate).stream():
-        if chunk["type"] == "audio":
-            buf.extend(chunk["data"])
-    if not buf:
-        raise PodcastError("edge-tts không trả âm thanh")
-    return bytes(buf)
-
-
-async def _edge_all(segments: list[str], voice: str, rate: str, concurrency: int) -> bytes:
-    sem = asyncio.Semaphore(concurrency)
-
-    async def one(text: str) -> bytes:
-        async with sem:
-            for attempt, wait in enumerate((5, 15, 30, None)):
-                try:
-                    return await _edge_segment(text, voice, rate)
-                except Exception as e:  # mạng chập chờn / bị giới hạn tạm thời → chờ lâu dần rồi thử lại
-                    if wait is None:
-                        raise PodcastError(f"edge-tts lỗi: {e}") from e
-                    log.warning("  edge-tts lỗi (lần %d), thử lại sau %ds", attempt + 1, wait)
-                    await asyncio.sleep(wait)
-        raise PodcastError("không tới được")
-
-    parts = await asyncio.gather(*(one(s) for s in segments))
-    # các đoạn cùng định dạng MP3 (24kHz, 48kbps, mono) → nối thẳng các frame là phát liền mạch
-    return b"".join(parts)
-
-
 def _ssml(segments: list[str], voice: str, rate: str, pause_ms: int) -> str:
     pct = rate if rate.endswith("%") else f"{rate}%"
     body = f'<break time="{pause_ms}ms"/>'.join(escape(s).replace("\n", " ") for s in segments)
@@ -115,10 +82,15 @@ def _azure_all(segments: list[str], voice: str, rate: str, pause_ms: int) -> byt
 
 
 def synthesize(segments: list[str], cfg: dict) -> bytes:
-    provider = cfg.get("provider", "edge")
-    voice, rate = cfg.get("voice", "vi-VN-HoaiMyNeural"), cfg.get("rate", "+0%")
-    if provider == "edge":
-        return asyncio.run(_edge_all(segments, voice, rate, cfg.get("concurrency", 2)))
+    provider = cfg.get("provider", "vieneu")
+    voice, rate = cfg.get("voice", "Hải Đăng"), cfg.get("rate", "+0%")
+    if provider == "vieneu":
+        from . import voice as vn
+
+        try:
+            return vn.synth_mp3(segments, voice, cfg.get("pause_ms", 700) / 1000)
+        except Exception as e:  # thư viện / mô hình lỗi → báo lỗi podcast, không làm hỏng lần chạy
+            raise PodcastError(f"VieNeu lỗi: {e}") from e
     if provider == "azure":
         return _azure_all(segments, voice, rate, cfg.get("pause_ms", 700))
     raise PodcastError(f"podcast.provider không hợp lệ: {provider}")
@@ -157,7 +129,7 @@ def fetch_existing(site_url: str, keep: int) -> int:
 
 
 def make_podcasts(settings: dict, now: datetime) -> list[str]:
-    """Tạo MP3 cho các bản tin gần đây chưa có podcast (hoặc mất file). Trả về danh sách id đã tạo."""
+    """Tạo MP3 cho các bản tin gần đây chưa có podcast (hoặc mất file, hoặc đổi giọng). Trả về id đã tạo."""
     cfg = settings.get("podcast", {})
     if cfg.get("provider", "off") == "off":
         return []
@@ -171,8 +143,9 @@ def make_podcasts(settings: dict, now: datetime) -> list[str]:
     made = []
     for p in _digest_files(cfg.get("backfill", 2)):
         d = json.loads(p.read_text(encoding="utf-8"))
-        if d.get("audio") and (DATA_DIR / d["audio"]["file"]).exists():
-            continue  # đã có (hoặc vừa tải lại từ web); nếu mất file thì tạo lại
+        a = d.get("audio")
+        if a and (DATA_DIR / a["file"]).exists() and a.get("voice") == cfg.get("voice"):
+            continue  # đã có, đúng giọng đang chọn; mất file hoặc đổi giọng thì tạo lại
         segments = build_segments(d)
         try:
             data = synthesize(segments, cfg)

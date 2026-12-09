@@ -51,13 +51,12 @@ digest:                      # bản tin tổng hợp để nghe (sáng/tối, g
     - {id: sang, label: "Bản tin sáng", hour_from: 5, hour_to: 11}
     - {id: toi, label: "Bản tin tối", hour_from: 17, hour_to: 23}
 
-podcast:                     # MP3 giọng neural tiếng Việt cho bản tin sáng/tối
-  provider: edge             # edge (miễn phí, không cần tài khoản, không chính thức) | azure (chính thức, cần key) | off
-  voice: vi-VN-HoaiMyNeural  # vi-VN-HoaiMyNeural (nữ) | vi-VN-NamMinhNeural (nam)
-  rate: "+5%"                # tốc độ đọc, ví dụ "-10%", "+0%", "+15%"
-  concurrency: 2             # edge chặn nếu mở quá 2 kết nối cùng lúc
-  pause_ms: 700              # khoảng nghỉ giữa các tin (azure)
-  backfill: 2                # tạo podcast cho tối đa N bản tin gần nhất chưa có
+podcast:                     # MP3 bản tin sáng/tối
+  provider: vieneu           # vieneu (mã nguồn mở, miễn phí, chạy trên GitHub) | azure (chính thức, cần key) | off
+  voice: "Hải Đăng"          # vieneu: Hải Đăng, Ngọc Huyền, Mai Anh, Thùy Dung... (azure: vi-VN-HoaiMyNeural)
+  rate: "+0%"                # tốc độ đọc (chỉ azure)
+  pause_ms: 700              # khoảng nghỉ giữa các tin
+  backfill: 2                # tạo podcast cho tối đa N bản tin gần nhất chưa có (hoặc khác giọng)
   keep_digests: 6            # giữ MP3 của N bản tin gần nhất trên web
 
 retention:
