@@ -1,0 +1,39 @@
+name: Bộ hẹn giờ dự phòng (Cloudflare)
+
+# Deploy Worker trong worker/: đến giờ thì gọi GitHub chạy "Cập nhật tin" (2 giờ/lần) và kho tin-moi-giong
+# (30 phút/lần) nếu lịch của GitHub bị trễ. Cần secret DISPATCH_TOKEN (khoá GitHub chỉ có quyền Actions).
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/cron-worker.yml"]
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Deploy Worker
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          command: deploy
+      - name: Gắn khoá GitHub cho Worker
+        if: env.DISPATCH_TOKEN != ''
+        uses: cloudflare/wrangler-action@v3
+        env:
+          GH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          command: secret list
+          secrets: |
+            GH_TOKEN
+      - name: Chưa có DISPATCH_TOKEN
+        if: env.DISPATCH_TOKEN == ''
+        run: echo "Chưa có secret DISPATCH_TOKEN nên Worker chưa gọi được GitHub (xem docs/HUONG-DAN.md)."

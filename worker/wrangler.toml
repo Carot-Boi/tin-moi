@@ -1,0 +1,11 @@
+# Bộ hẹn giờ dự phòng cho GitHub Actions (xem index.js). Deploy bằng workflow "Bộ hẹn giờ dự phòng".
+name = "tin-moi-hen-gio"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false   # không cần địa chỉ web, chỉ chạy theo giờ
+
+[triggers]
+crons = ["7 */2 * * *", "20,50 * * * *"]
+
+[vars]
+OWNER = "Carot-Boi"
