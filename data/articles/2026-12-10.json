@@ -1,5 +1,322 @@
 [
  {
+  "id": "74bf04de700cc726",
+  "url": "https://asia.nikkei.com/business/automobiles/us-moves-to-block-chinese-automakers-from-market-through-2042",
+  "source_id": "nikkei",
+  "published_at": "2026-12-09T22:07:29.060927+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "US moves to block Chinese automakers from market through 2042",
+  "title_vi": "Mỹ tìm cách chặn xe hơi Trung Quốc vào thị trường đến năm 2042",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Mỹ có động thái nhằm ngăn các hãng xe Trung Quốc vào thị trường nước này đến năm 2042.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "xe hơi",
+   "thị trường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "32c01bcf81c1cd91",
+  "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
+  "source_id": "nikkei",
+  "published_at": "2026-12-09T22:07:29.060927+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Yen hits 4-month low against dollar after Fed rate hike",
+  "title_vi": "Yên Nhật xuống thấp nhất 4 tháng so với USD sau khi Fed tăng lãi suất",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, đồng yên Nhật xuống mức thấp nhất trong 4 tháng so với đồng USD sau khi Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "yên Nhật",
+   "USD",
+   "Fed",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "99d856c3301260fe",
+  "url": "https://www.scmp.com/news/china/science/article/3377388/china-unveils-01nm-x-ray-machine-advanced-chip-production-reverse-engineering",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T22:00:14+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "China unveils 0.1nm X-ray machine for advanced chip production, reverse engineering",
+  "title_vi": "Trung Quốc ra mắt máy chụp X-quang độ chính xác 0,1 nanomet cho sản xuất chip",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, các nhà khoa học Trung Quốc đã phát triển hệ thống kiểm tra bằng tia X có thể dò các cấu trúc nano ẩn mà không làm hỏng chúng, với độ chính xác đo được báo cáo là 0,1 nanomet. Công nghệ này có thể giúp cải thiện sản xuất chip tiên tiến và có thể được dùng trong kỹ thuật đảo ngược chip bán dẫn. Một phần mười nanomet tương đương một angstrom, đơn vị thường dùng để mô tả khoảng cách ở cấp độ nguyên tử.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "chip",
+   "tia X",
+   "bán dẫn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "da3ecbd3b025a38c",
+  "url": "https://tass.com/world/2232179",
+  "source_id": "tass",
+  "published_at": "2026-12-09T22:00:05+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "US does not expect Ukrainian conflict to end soon but is working toward it — Rubio",
+  "title_vi": "Ngoại trưởng Rubio: Mỹ không kỳ vọng xung đột Ukraine sớm kết thúc nhưng vẫn nỗ lực",
+  "summary_vi": "Ngày 9 tháng 12, Ngoại trưởng Mỹ Marco Rubio nói với báo giới tại Bộ Ngoại giao rằng Washington không dự đoán xung đột ở Ukraine sớm có lời giải. Ông cho biết đã nói với các đồng minh NATO rằng nên hành động với giả định cuộc chiến không sớm kết thúc. Ông Rubio nói nếu Nga và Ukraine bất ngờ đạt thỏa thuận trong hai đến ba tuần tới thì mọi người sẽ rất vui. Ông nhấn mạnh Mỹ sẽ tiếp tục nỗ lực và không muốn bỏ lỡ cơ hội nào.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marco Rubio",
+   "Ukraine",
+   "Nga",
+   "NATO",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b9427dba94ae5ec3",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSm92YUdHVTQyeTFJSDh3WHJQSUpFOGozX1FfWno3WUViUE1qRGc0ODZwN3BsSzhSaWk4d1ZWa2pOV3M5NEtmRVliaVdFMkpmQzJGdlBna2VKdDAzOTJ0YV8zSjRMQkVyMVNaaXF3S2lqLUtSZkhrQ3RjN2JEUXR3U0g5aWNEUFZyWUFYYXc1WksxX0k1QzlVZXFDVTdOSkxGRG9J?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-09T22:00:00+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 10/12: Giá dầu Brent ở mức 90,72 USD/thùng",
+  "title_vi": "Giá xăng dầu ngày 10/12: Dầu Brent ở mức 90,72 USD/thùng",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, giá dầu Brent ở mức 90,72 USD một thùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu Brent",
+   "giá dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "1190b87bea9d2b52",
+  "url": "https://oilprice.com/Energy/Energy-General/China-Fires-Up-Molten-Salt-Storage-at-a-Hebei-Coal-Plant.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-09T22:00:00+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "China Fires Up Molten Salt Storage at a Hebei Coal Plant",
+  "title_vi": "Trung Quốc đưa hệ thống lưu trữ muối nóng chảy vào hoạt động tại nhà máy nhiệt điện than ở Hà Bắc",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, cơ sở tại Đường Sơn, tỉnh Hà Bắc, Trung Quốc, đã đi vào vận hành đầy đủ từ ngày 5 tháng 12. Đây là hệ thống lưu trữ năng lượng bằng muối nóng chảy đầu tiên đặt tại một nhà máy nhiệt điện than. Khi điện gió và điện mặt trời dư thừa, nhà máy ngừng bán điện, dùng điện đó đun nóng muối và lưu trữ 480 megawatt giờ nhiệt năng. Nhiệt này tạo hơi nước cho sưởi ấm đô thị, kho chứa ngũ cốc và nuôi trồng thủy sản. Theo Global Times, hệ thống tạo thêm 263 triệu kilowatt giờ công suất điện sạch mỗi năm, đủ cho khoảng 87.600 hộ gia đình.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "Hà Bắc",
+   "muối nóng chảy",
+   "nhiệt điện than",
+   "năng lượng tái tạo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "e9adf24f5f390b89",
+  "url": "https://tass.com/world/2232177",
+  "source_id": "tass",
+  "published_at": "2026-12-09T21:36:07+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "US needs interceptor missiles for itself — Rubio",
+  "title_vi": "Ngoại trưởng Rubio: Mỹ cũng cần tên lửa đánh chặn cho chính mình",
+  "summary_vi": "Ngày 9 tháng 12, theo giờ Mỹ, Ngoại trưởng Mỹ Marco Rubio nói không chỉ Ukraine mà cả Mỹ và các đồng minh đều thiếu tên lửa phòng không đánh chặn. Ông cho biết mọi nước ở Trung Đông cũng đang đề nghị thêm loại vũ khí này. Theo ông, vấn đề không phải thiếu thiện chí mà là thiếu nguồn cung, trong khi Ukraine cần bảo vệ lưới điện trước mùa đông. Ông nói Washington đang hỗ trợ việc chuyển giao, kể cả kho dự trữ của các nước châu Âu cần Mỹ đồng ý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marco Rubio",
+   "Ukraine",
+   "tên lửa đánh chặn",
+   "Mỹ",
+   "Trung Đông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b429ac3d8bab11f5",
+  "url": "https://tass.com/politics/2232173",
+  "source_id": "tass",
+  "published_at": "2026-12-09T21:08:56+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "IN BRIEF: European wish to escalate: Russian Foreign Ministry comment",
+  "title_vi": "Bà Zakharova: Đòn tấn công vào công nghiệp quân sự Ukraine hiệu quả, châu Âu leo thang căng thẳng",
+  "summary_vi": "Ngày 9 tháng 12, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova cho rằng các đòn tấn công vào doanh nghiệp quân sự của Ukraine và cơ sở năng lượng phục vụ chúng là hiệu quả. Theo bà, điều này được chứng minh qua phát biểu của ông Vladimir Zelensky rằng các chuyến thăm Kiev của lãnh đạo phương Tây được dùng như một phần của hệ thống phòng không. Bà cho biết Nga đang chuẩn bị cho hội nghị thượng đỉnh G20 tại Miami và hy vọng \"tinh thần Thâm Quyến\" có thể thành \"xung lực Miami\". Bà cũng nhắc Moscow bảo lưu quyền đáp trả bằng biện pháp hạt nhân trong các trường hợp ngoại lệ, đồng thời cảnh báo châu Âu về nguy cơ của các hành động leo thang.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Zakharova",
+   "Ukraine",
+   "G20",
+   "châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "bb8b0e31b60f04b5",
+  "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-cour-supreme-se-penche-sur-la-legalite-des-expulsions-de-migrants-vers-des-pays-tiers_6819848_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-09T21:01:46+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Aux Etats-Unis, la Cour suprême se penche sur la légalité des expulsions de migrants vers des pays tiers",
+  "title_vi": "Tòa án Tối cao Mỹ xem xét tính hợp pháp của việc trục xuất người di cư sang nước thứ ba",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Tòa án Tối cao Mỹ đã xem xét việc chính quyền Tổng thống Trump trục xuất hàng loạt người nhập cư bất hợp pháp sang các nước mà họ không có liên hệ. Nhiều nước trong số đó là các quốc gia độc đoán, nơi nhân quyền bị xâm phạm. Tòa chưa đưa ra phán quyết về nội dung vụ việc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tòa án Tối cao Mỹ",
+   "Trump",
+   "trục xuất",
+   "người di cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "873c891c2ac15346",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-09T21:00:00+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
+  "title_vi": "Iraq xích lại gần Ai Cập có thể làm thay đổi dòng chảy năng lượng Trung Đông",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Iraq và Ai Cập, đồng minh phương Tây, tuần trước đã thỏa thuận xem xét một biên bản ghi nhớ về các dự án dầu khí, gồm kỹ thuật, xây dựng, dịch vụ kỹ thuật và hợp tác trong lĩnh vực điện. Bài viết cho rằng Washington muốn kéo Iraq, đồng minh khu vực then chốt của Iran, vào vòng ảnh hưởng của Mỹ. Theo tác giả, Mỹ coi các bước này là cách làm sâu thêm khoảng cách giữa Baghdad và Tehran, vốn gắn với việc Iraq phụ thuộc vào khí đốt và điện nhập từ Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Ai Cập",
+   "Iran",
+   "Mỹ",
+   "năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "1eb0fd16f6a873dd",
+  "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-09T20:53:13+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+  "title_vi": "Thượng nghị sĩ Hawley đề xuất dự luật tạm dừng xây trung tâm dữ liệu AI",
+  "summary_vi": "Ngày 9 tháng 12 (giờ Mỹ), Thượng nghị sĩ Josh Hawley của đảng Cộng hòa, bang Missouri, giới thiệu dự luật tạm dừng xây dựng trung tâm dữ liệu AI trong một năm. Theo văn phòng ông, đây là thượng nghị sĩ Cộng hòa đầu tiên kêu gọi lệnh tạm dừng như vậy. Dự luật cho phép xây dựng nếu đáp ứng năm yêu cầu, gồm cam kết tự chi trả toàn bộ chi phí điện nước, công khai ưu đãi tài chính và tạo cơ hội để cộng đồng góp ý. Bài báo dẫn khảo sát của Đại học Massachusetts Amherst cho thấy chỉ một trong chín người Mỹ ủng hộ xây trung tâm dữ liệu tại địa phương. Giám đốc điều hành Anthropic Dario Amodei cho biết ông mong đợi Quốc hội đẩy mạnh các nỗ lực làm chậm tốc độ phát triển AI từ tháng sau.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Josh Hawley",
+   "trung tâm dữ liệu",
+   "AI",
+   "Thượng viện Mỹ",
+   "Anthropic"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "7844d1922393f523",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRVV1WjRHaWRFQVM0bENSNHBjMGRqWmtLMmN1cThBRUdnNGxOUEZlM1hDbWZ5SUpVR3UyQkR6aFIyQWpMbXowb3V1Q1lla2FVYkl3d1BKYmdJdTlYYVdaTzA3Sm5LMGdfeVhtLW41Q2w3WGM4T0tjaTBzR2UxRGtCT09wbWtuQQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-09T20:52:10+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "GOP frustration mounts as leaders try to strike last-minute funding deal",
+  "title_vi": "Đảng Cộng hòa bức xúc khi lãnh đạo tìm thỏa thuận ngân sách vào phút chót",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, CNN cho biết sự bực dọc trong đảng Cộng hòa ở Mỹ đang gia tăng. Các lãnh đạo đảng đang cố đạt một thỏa thuận về ngân sách vào phút chót. Nguồn dữ liệu chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "đảng Cộng hòa",
+   "Mỹ",
+   "ngân sách",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "c394e75be8a359b7",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/09/nigeria-25-eleves-enleves-et-un-enseignant-tue-lors-d-une-attaque-armee-dans-une-ecole-de-l-etat-de-kogi_6819846_3212.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-09T20:50:09+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Nigeria : 25 élèves enlevés et un enseignant tué lors d’une attaque armée dans une école de l’Etat de Kogi",
+  "title_vi": "Nigeria: 25 học sinh bị bắt cóc, một giáo viên thiệt mạng trong vụ tấn công trường học ở bang Kogi",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, một nhóm vũ trang tấn công trường học ở bang Kogi, Nigeria, bắt cóc 25 học sinh và giết một giáo viên. Các vụ tấn công trường học đang gia tăng. Nigeria đặt cược vào việc thành lập cảnh sát cấp bang để tăng cường an ninh ở vùng nông thôn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "Kogi",
+   "bắt cóc",
+   "học sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "e97c3a69e4b8bcd4",
+  "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+  "source_id": "france24",
+  "published_at": "2026-12-09T20:24:03+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+  "title_vi": "Houthi tấn công Saudi Arabia: Video giả về các vụ tấn công thật lan truyền mạnh",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, khi các cuộc tấn công của Houthi vào Saudi Arabia gia tăng, nhiều video gây hiểu lầm lan rộng trên mạng xã hội. Hai tòa nhà biểu tượng ở Riyadh bị nhắm tới: tháp Al Faisaliah ngày 6 tháng 12 và Kingdom Tower ngày 9 tháng 12. Một video cho thấy tháp Al Faisaliah cháy được tạo bằng trí tuệ nhân tạo, có dấu thủy vân SynthID của công cụ Google, nhưng vẫn xuất hiện trên trang tin Infobae của Argentina. France 24 cho biết hình ảnh sai lệch bị dùng để cả phóng đại lẫn giảm nhẹ thiệt hại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Saudi Arabia",
+   "Riyadh",
+   "tin giả",
+   "France 24"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "7529b07b4007982b",
+  "url": "https://tass.com/world/2232167",
+  "source_id": "tass",
+  "published_at": "2026-12-09T20:18:33+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "FBI chief returns to US after series of meetings — spokesperson",
+  "title_vi": "Giám đốc FBI Kash Patel trở về Mỹ sau loạt cuộc gặp với các đối tác",
+  "summary_vi": "Ngày 9 tháng 12, người phát ngôn Cục Điều tra Liên bang Mỹ (FBI) nói với hãng TASS rằng Giám đốc Kash Patel vừa trở về Mỹ sau một loạt cuộc làm việc với các đối tác. Người phát ngôn không nêu ông đã đến đâu và không bình luận thêm. Trước đó, trang tin Axios đưa tin ông Patel đã đến Moscow ngày 6 tháng 12 và gặp các quan chức Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kash Patel",
+   "FBI",
+   "Nga",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377494/fbi-director-kash-patel-made-unannounced-visit-russia-insiders-say",
+    "title_orig": "FBI Director Kash Patel made unannounced visit to Russia, insiders say"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OaGdRMEh3Mnc5bmlFNDE4VFlzcHRRTktyMXVlT2JHRkhVczFNSTgyQzlab01YUnFMU2xSc0NzTTg3VmR4Snp3aVVvc21DQUJTMW9yVWtCY3FvYkJIZHN5eGl1bEtiQ1E0bkJxQWM0ZTQ?oc=5",
+    "title_orig": "Kash Patel made an unannounced visit to Russia, sources say"
+   }
+  ],
+  "focus": false
+ },
+ {
   "id": "b9bcf40080edfd47",
   "url": "https://tuoitre.vn/cuc-thue-thong-tin-ve-viec-52-cong-dan-singapore-bi-tam-hoan-xuat-canh-10026121000060821.htm",
   "source_id": "tuoitre",
@@ -59,6 +376,37 @@
   "focus": false
  },
  {
+  "id": "dfa32f502039d442",
+  "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T20:02:41+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "US House passes stopgap funding bill as government shutdown looms",
+  "title_vi": "Hạ viện Mỹ thông qua dự luật tài trợ tạm thời khi nguy cơ chính phủ đóng cửa đến gần",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12 (giờ Việt Nam), Hạ viện Mỹ đã thông qua dự luật tài trợ tạm thời khi nguy cơ chính phủ đóng cửa đến gần. Dự luật không có các giới hạn đối với kinh phí cho cuộc chiến với Iran. Hiện chưa rõ Thượng viện có xem xét dự luật trước hạn chót vào thứ Sáu hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "ngân sách",
+   "chính phủ đóng cửa",
+   "Iran"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy",
+    "title_orig": "US House votes to avert shutdown, as Senate struggles to align on a strategy"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-le-spectre-d-une-paralysie-budgetaire-avant-noel-s-eloigne_6819849_3210.html",
+    "title_orig": "Aux Etats-Unis, le spectre d’une paralysie budgétaire avant Noël s’éloigne"
+   }
+  ],
+  "focus": false
+ },
+ {
   "id": "2ae67937db65b611",
   "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Battery-Storage-Is-Repurposing-a-Third-of-UK-Coal-Power-Plants.html",
   "source_id": "oilprice",
@@ -99,6 +447,26 @@
   "focus": false
  },
  {
+  "id": "6e82251482e9ff3c",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377491/us-plans-space-weapon-test-2027-air-force-chief-says",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T19:48:11+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "US plans space weapon test in 2027, Air Force chief says",
+  "title_vi": "Mỹ lên kế hoạch thử vũ khí không gian năm 2027",
+  "summary_vi": "Ngày 9 tháng 12, Bộ trưởng Không quân Mỹ Troy Meink cho biết Mỹ dự kiến thử tên lửa đánh chặn đặt trên không gian vào năm tới. Đây là một phần của chương trình Golden Dome của Tổng thống Donald Trump, được đẩy nhanh sau khi Trung Quốc bắn một vật thể từ quỹ đạo lần đầu tiên trên thế giới cách đây vài tuần. Ông Meink nói Lầu Năm Góc đang đạt tiến bộ lớn với chương trình này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Golden Dome",
+   "Không quân Mỹ",
+   "vũ khí không gian"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "c9f4b6ec7759b4ed",
   "url": "https://www.lemonde.fr/economie/article/2026/12/09/la-france-commande-a-arianegroup-le-developpement-d-un-missile-conventionnel-de-frappe-dans-la-profondeur_6819842_3234.html",
   "source_id": "lemonde",
@@ -133,6 +501,44 @@
    "Christine Lagarde",
    "euro kỹ thuật số",
    "Ngân hàng Trung ương châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "34ead2fa92874d8e",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY0lCMXp2V3JpMk90dEFRZVVybUpPRE5EZmttWEdIWUZydG92YTd4QXp3UW5HYUNMc1AxdF80SzZHQUZGenRDLThOUFRTWFRxUXdYVG9kaHZWUGpCTEFKNVpRVDF3WmZkTEJ3YUgzMjFxTXU2VkcxSEZCQkNJd2lhd1lSTWVhaEx3ZlJsWnNSWEpNTkJ5NFpYNHV1UFhzUXY5YUFuanQ0Ql9FTGIwLTVnMVlQMXJab3NZRkE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T19:37:31+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "More than 80 crypto firms jointly commit to developing post-quantum security measures",
+  "title_vi": "Hơn 80 doanh nghiệp tiền mã hóa cùng cam kết phát triển biện pháp bảo mật hậu lượng tử",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Reuters cho biết hơn 80 doanh nghiệp tiền mã hóa cùng cam kết phát triển các biện pháp bảo mật hậu lượng tử. Nguồn dữ liệu chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tiền mã hóa",
+   "bảo mật hậu lượng tử",
+   "Reuters"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5c56342db4e73507",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFh0YWtkNHFNaFlycXk4QUloSURvbmw5QTQ5REFzb2R1TzIzLXRoY19TUldKX05fOFBnZkV3MzNPdERLWnFXaWh1U3czcVNGOGg5QXhNeHdXVDZUQVdOa2d5T1dJVmxHb0ZGNlZVcU5Uc2xzY013Yk1qUlZmWkxCUE12TEZ2RGZ1SnNnSXRlVzJwOTczV3draDJsNG8zWlU5Z2MyUnV1SE51WmFI?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-09T19:36:00+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+  "title_vi": "Hàng trăm người rời bỏ ngã tư trọng yếu ở Haiti khi lực lượng tăng cường tấn công các băng đảng",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, hàng trăm người đã chạy khỏi một ngã tư quan trọng ở Haiti. Nguyên nhân là các lực lượng an ninh đẩy mạnh tấn công các băng đảng. Nguồn dữ liệu chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Haiti",
+   "băng đảng",
+   "sơ tán"
   ],
   "importance": 5,
   "related": [],
@@ -237,8 +643,57 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVD953B1VD9UHBI006M.html?ref=rss",
     "title_orig": "FRB、政策金利を0.25%幅引き上げ 9月会合に続き今年2回目"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/chu-tich-fed-chung-toi-khong-hanh-dong-don-doc-cac-ngan-hang-trung-uong-lon-cung-siet-tien-te-20261210031019544.htm",
+    "title_orig": "Chủ tịch Fed: Chúng tôi không hành động đơn độc, các ngân hàng trung ương lớn cùng siết tiền tệ"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Federal Reserve hikes US interest rate and signals further rises likely in 2027"
    }
   ],
+  "focus": false
+ },
+ {
+  "id": "8291126ab39ff7c3",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5YXVwc2YzX3QwS195NzJVeng5VzhoVHZOOWIxRnF5NVJlRVVwVlFFbkpTRGVUb1NUb1hLbm90YktmU3otVDZlc1VkcnVGU1U1bEpGQnBxQzB1ZHRrbDU1MVFucnNqYnozTFZlQ25RWEg?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-09T19:23:16+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Wearing a disguise, special forces commander reveals details of Maduro mission and testifies soldier ‘betrayed’ him",
+  "title_vi": "Chỉ huy lực lượng đặc nhiệm đeo mặt nạ hóa trang, tiết lộ chi tiết chiến dịch Maduro và nói bị một binh sĩ phản bội",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, CNN cho biết một chỉ huy lực lượng đặc nhiệm xuất hiện trong lúc hóa trang để tiết lộ chi tiết về chiến dịch liên quan đến ông Maduro. Ông cũng khai rằng một binh sĩ đã phản bội mình. Nguồn dữ liệu chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Maduro",
+   "đặc nhiệm",
+   "lời khai",
+   "CNN"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "a5c7a06c31e0e6ae",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T19:22:49+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "US Congress drops plan for closer Israel military ties",
+  "title_vi": "Quốc hội Mỹ bỏ kế hoạch thắt chặt hơn quan hệ quân sự với Israel",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Reuters cho biết Quốc hội Mỹ đã bỏ kế hoạch tăng cường quan hệ quân sự chặt chẽ hơn với Israel. Nguồn dữ liệu chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "Israel",
+   "quân sự"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false
  },
  {
@@ -300,7 +755,13 @@
    "Mỹ"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ00xYmdONnl3U21TZzd0YXN0R3dfRXdFQ251RjFxVGhGMUFIZGFuOFN2SXJMcEY3cVFOdXY3S0MxMTZPNnNuWUwxZVd1bzhyNmhSdk9ma1dYVm00cTIzOU5YUEVPejRKYjRuTGdtVUdrTDd3bEtJLWQyODUwMl9OQ2xja0VEZzNVSm1WdHRtbnNNYzJ0b3Z2c0FRazhJay1kcmc5Y3c1WDdxVnl4VE1Fb3kxWkNkcDdGdGtvNkMtTHZ4NElxVzZr?oc=5",
+    "title_orig": "Ukraine, US and European negotiators discuss further peace talks, security guarantees"
+   }
+  ],
   "focus": false
  },
  {
@@ -921,6 +1382,26 @@
   "importance": 6,
   "related": [],
   "focus": true
+ },
+ {
+  "id": "84b3ab6c34aa8bb1",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnNNUVhYZnpsQ2lGaVNXcVNxb1doaWhVM1J6N2t3NjFLeFczNDItNXdqTUR1QTlpbXh1cWpKNHJyZWkzWXFJcXVMUnZXMGJoMlZ3RHpNUjREZ010TkV3amRLMEJaVFNKQ2dIbnZSSmFqakI4ZEVlYkg2TzVQbmtvR1ZoU09kUlBpMmxrT1pvS3pHTkxKTnc?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-09T16:19:00+00:00",
+  "fetched_at": "2026-12-09T22:07:29.060927+00:00",
+  "title_orig": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project",
+  "title_vi": "Việt Nam kết thúc đàm phán thương mại với Mỹ, Hà Nội đẩy nhanh dự án Trump Tower",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Việt Nam đã kết thúc các cuộc đàm phán thương mại với Mỹ. Cùng lúc, Hà Nội đẩy nhanh một dự án Trump Tower.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Mỹ",
+   "đàm phán thương mại",
+   "Trump Tower"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
  },
  {
   "id": "be94427b15864fe7",
