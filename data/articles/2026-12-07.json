@@ -16,7 +16,13 @@
    "quy tập"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/thuong-ta-bat-khoc-khi-tim-thay-hai-cot-liet-si-cung-lo-penicillin-khac-ten-cha-185261208225149836.htm",
+    "title_orig": "Thượng tá bật khóc khi tìm thấy hài cốt liệt sĩ cùng lọ penicillin khắc tên cha"
+   }
+  ]
  },
  {
   "id": "5bff48844e3139c4",
@@ -316,6 +322,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
     "title_orig": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock"
+   },
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "title_orig": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
    }
   ]
  },
@@ -892,7 +903,33 @@
    "Yemen"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/toa-nha-choc-troi-bieu-tuong-kingdom-centre-tai-saudi-arabia-bi-tan-cong-post1153335.vnp",
+    "title_orig": "Tòa nhà chọc trời biểu tượng Kingdom Centre tại Saudi Arabia bị tấn công"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/toa-nha-choc-troi-bieu-tuong-tai-thu-do-a-rap-xe-ut-bi-danh-trung-20261209064610609.htm",
+    "title_orig": "Tòa nhà chọc trời biểu tượng tại thủ đô Ả rập Xê út bị đánh trúng"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+    "title_orig": "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+    "title_orig": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2231569",
+    "title_orig": "Projectile damages Riyadh’s Kingdom Centre skyscraper — media"
+   }
+  ]
  },
  {
   "id": "bb6928ba60b8b96e",

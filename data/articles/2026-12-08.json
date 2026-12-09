@@ -67,7 +67,18 @@
    "Lầu Năm Góc"
   ],
   "importance": 8,
-  "related": []
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
+    "title_orig": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+    "title_orig": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts"
+   }
+  ]
  },
  {
   "id": "d548c44896bffbd1",
@@ -321,7 +332,13 @@
    "hộ chiếu"
   ],
   "importance": 6,
-  "related": []
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vneid-se-tich-hop-canh-bao-tam-hoan-xuat-canh-trong-thang-12-100261208230937146.htm",
+    "title_orig": "VNeID sẽ tích hợp cảnh báo tạm hoãn xuất cảnh trong tháng 12"
+   }
+  ]
  },
  {
   "id": "9363a5e1ff856af2",
@@ -501,7 +518,13 @@
    "máy bay chính phủ"
   ],
   "importance": 5,
-  "related": []
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2231563",
+    "title_orig": "US intel chief says unaware of Justice Department flight to Russia"
+   }
+  ]
  },
  {
   "id": "ae94b402550a64df",
@@ -540,7 +563,13 @@
    "lạm phát Mỹ"
   ],
   "importance": 6,
-  "related": []
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-giam-nhe-truoc-them-cuoc-hop-chinh-sach-cua-fed-post1153341.vnp",
+    "title_orig": "Giá vàng thế giới giảm nhẹ trước thềm cuộc họp chính sách của Fed"
+   }
+  ]
  },
  {
   "id": "2ce2b8b35e1a1090",
@@ -615,6 +644,16 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
     "title_orig": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQczJySl8wdzdvbFBkbkt0YlJPZHF1MnVnOG9EeV9WeU5XbjItcGF3T0FHMDlvZWRlQ1oyd1Nxa081cjNMMU95V1A1TFpsaGVRWENJb0xMaGp1NlVmZ3ZGdEhHSlJQMU9sZ05pY2FDcjYtSkl5MUFDQlpEVXJuZC1DNnVn?oc=5",
+    "title_orig": "Another far-right taboo in Europe has just been broken. It won’t be the last"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2231551",
+    "title_orig": "AfD member’s election as Saxony-Anhalt premier causes panic in Berlin — Russian MP"
    }
   ]
  },
@@ -670,6 +709,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid?traffic_source=rss",
     "title_orig": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0FiYmpMMEZoU3hRa2lycDdiM3pvdXdhdkhLQVFXdFZKeDlqUE1PaXlUSUlzOUtMYzV1MTFsTUdZelVXd3pVLWozMmRGQmFMQm1TdkpTNi1hRUY5NGxkV1NGeEpZQWczYnd1c21yZGZoVHJJeTcyb2VMTDlQellVZUEtUQ?oc=5",
+    "title_orig": "Analysis: Trump’s Ukraine threat to Congress has practical flaws. But it’s the messaging that will do the most damage"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2231549",
+    "title_orig": "US to stop aid to Kiev, withdraw troops from NATO states in event of shutdown — NewsNation"
    }
   ]
  },
@@ -970,7 +1019,13 @@
    "hạ tầng"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+    "title_orig": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv"
+   }
+  ]
  },
  {
   "id": "5e5d08dad396f165",
@@ -1153,6 +1208,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/nasas-new-telescope-captures-300-million-stars-in-an-image?traffic_source=rss",
     "title_orig": "NASA’s new telescope captures 300 million stars in an image"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "美國 NASA 新太空望遠鏡首批圖像曝光"
    }
   ]
  }
