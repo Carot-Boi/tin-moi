@@ -2,67 +2,165 @@
  "id": "2026-12-09-sang",
  "slot": "sang",
  "title": "Bản tin sáng 09/12/2026",
- "created_at": "2026-12-09T00:37:09.571635+00:00",
- "intro": "Chào quý vị, đây là Bản tin sáng ngày 9 tháng 12. Hôm nay có tin đảng AfD lần đầu nắm quyền một bang của Đức, căng thẳng Afghanistan và Pakistan, và chuyến thăm Nga của Chủ tịch Quốc hội Trần Thanh Mẫn.",
+ "created_at": "2026-12-09T02:33:52.249536+00:00",
+ "intro": "Xin chào quý vị, đây là Bản tin sáng ngày 9 tháng 12 năm 2026. Hôm nay chúng ta điểm qua việc đảng AfD lần đầu nắm quyền một bang ở Đức, nguy cơ chính phủ Mỹ đóng cửa kéo theo kế hoạch rút quân khỏi châu Âu, căng thẳng Afghanistan và Pakistan, thương vụ lớn của Samsung, cùng diễn biến giá xăng dầu.",
  "items": [
   {
    "article_id": "aebc36787344f83a",
    "headline": "Đảng AfD lần đầu nắm quyền một bang ở Đức",
-   "text": "Quốc hội bang Saxony-Anhalt, miền đông nước Đức, đã bầu lãnh đạo đảng AfD là Ulrich Siegmund làm thủ hiến. Ông nhận 44 phiếu, trong đó có sự ủng hộ của năm nghị sĩ ngoài đảng. Đây là lần đầu tiên phe cực hữu giành quyền kiểm soát một chính quyền bang kể từ sau Thế chiến thứ hai. Hơn 1.000 người đã biểu tình phản đối ở thủ phủ Magdeburg, còn bà Alice Weidel gọi đây là ngày lịch sử."
-  },
-  {
-   "article_id": "745f46ef41c8c402",
-   "headline": "Afghanistan không kích Pakistan để trả đũa",
-   "text": "Theo hãng tin AFP, Afghanistan đã không kích khu vực tây nam Pakistan vào cuối ngày 8 tháng 12. Bộ Quốc phòng Afghanistan nói đây là đòn trả đũa và tuyên bố 24 sĩ quan tình báo và quân đội Pakistan thiệt mạng hoặc bị thương. Trước đó, Pakistan đã không kích tỉnh Nimroz của Afghanistan sau vụ tấn công mỏ Reko Diq làm tám dân thường thiệt mạng. Phía Afghanistan cho biết ba binh sĩ của họ thiệt mạng và bốn người bị thương, còn Taliban bác cáo buộc chứa chấp các tay súng."
+   "text": "Ngày 8 tháng 12, quốc hội bang Saxony-Anhalt, miền đông nước Đức, đã bầu lãnh đạo đảng cực hữu AfD là ông Ulrich Siegmund làm thủ hiến. Đây là lần đầu tiên phe cực hữu giành quyền kiểm soát một chính quyền bang kể từ sau Thế chiến thứ hai. Ông Siegmund nhận 44 phiếu, trong đó có sự ủng hộ của năm nghị sĩ ngoài đảng. Hơn 1.000 người biểu tình phản đối AfD tại thủ phủ Magdeburg. Lãnh đạo AfD Alice Weidel gọi đây là ngày lịch sử. Thủ tướng Friedrich Merz cảnh báo về một bước ngoặt sâu sắc. Cơ quan tình báo nội địa của bang xếp AfD vào nhóm cực đoan cánh hữu, dù đảng này bác bỏ nhãn cực hữu."
   },
   {
    "article_id": "aaf7eebdd83a2a80",
-   "headline": "Lầu Năm Góc soạn kế hoạch rút quân nếu chính phủ Mỹ đóng cửa",
-   "text": "Bộ trưởng Quốc phòng Mỹ Pete Hegseth đã soạn một chỉ thị ngừng hỗ trợ Ukraine và rút quân khỏi các nước châu Âu nếu chính phủ liên bang đóng cửa. Nguồn tài trợ hiện hành hết hạn vào nửa đêm thứ Sáu. Chỉ thị không nêu số lượng binh sĩ hay quốc gia cụ thể. Tổng thống Ukraine Volodymyr Zelensky hy vọng chuyện này sẽ không xảy ra."
+   "headline": "Lầu Năm Góc chuẩn bị rút quân khỏi châu Âu",
+   "text": "Ngày 8 tháng 12, có thông tin Bộ trưởng Quốc phòng Mỹ Pete Hegseth đã soạn một chỉ thị nhằm ngừng hỗ trợ Ukraine và rút quân khỏi các nước châu Âu nếu chính phủ liên bang đóng cửa. Nguồn tài trợ hiện hành hết hạn vào nửa đêm thứ Sáu. Chỉ thị yêu cầu Bộ Tư lệnh châu Âu của Mỹ ngừng mọi hoạt động hỗ trợ Ukraine và bắt đầu điều động lại một số binh sĩ, nhưng không nêu số lượng hay quốc gia cụ thể. Trước đó Tổng thống Donald Trump đã đe dọa rút quân và cắt viện trợ nước ngoài nếu không đạt thỏa thuận. Tổng thống Ukraine Volodymyr Zelensky bày tỏ hy vọng chuyện này sẽ không xảy ra."
   },
   {
    "article_id": "2929cd9386179c42",
    "headline": "Hạ viện Mỹ bỏ phiếu ngăn chính phủ đóng cửa",
-   "text": "Chủ tịch Hạ viện Mike Johnson cho biết Hạ viện sẽ bỏ phiếu ngày 9 tháng 12 về dự luật ngân sách tạm thời. Nếu được thông qua, chính phủ liên bang có tiền hoạt động đến ngày 19 tháng 3 năm 2027. Hiện chưa rõ các nghị sĩ có giải quyết được bất đồng hay không."
+   "text": "Ngày 9 tháng 12, Chủ tịch Hạ viện Mỹ Mike Johnson cho biết Hạ viện sẽ bỏ phiếu về dự luật ngân sách tạm thời. Ngân sách hiện hành hết hiệu lực vào nửa đêm ngày 11 tháng 12. Nếu được thông qua, chính phủ liên bang sẽ có tiền hoạt động đến ngày 19 tháng 3 năm 2027. Dự luật gồm hai khoản phân bổ cho cả năm tài khóa 2027 và gia hạn một số chương trình y tế công cộng. Hiện chưa rõ các nghị sĩ có giải quyết được bất đồng hay không."
   },
   {
-   "article_id": "c0dc4e08d8447119",
-   "headline": "Mỹ và châu Âu sắp họp quân sự về Ukraine",
-   "text": "Đặc phái viên Mỹ Jared Kushner cho biết đại diện quân sự của Mỹ, Ukraine, các nước châu Âu chủ chốt và NATO sẽ họp tại Brussels trong những ngày tới. Mục tiêu là lên kế hoạch cho các thỏa thuận an ninh sau chiến tranh và hỗ trợ Ukraine."
+   "article_id": "a2e79e5331ac42ef",
+   "headline": "Chính phủ Pháp đối mặt bỏ phiếu bất tín nhiệm",
+   "text": "Ngày 8 tháng 12, chính phủ Pháp dùng quyền hiến định để thông qua một phần dự luật tài chính an sinh xã hội năm 2027 mà không cần nghị viện bỏ phiếu. Đảng Xã hội và đảng Nước Pháp bất khuất tuyên bố sẽ nộp kiến nghị bất tín nhiệm Thủ tướng Sebastien Lecornu. Bà Marine Le Pen của đảng Tập hợp Quốc gia gợi ý có thể không bỏ phiếu lật đổ nội các. Cùng ngày, ông Zelensky kêu gọi Mỹ không rút quân khỏi châu Âu trong chuyến thăm Phần Lan. Ngoài ra, Brazil đã bắt một người dọa cho nổ xe trước trụ sở Bộ Ngoại giao ở Brasilia."
   },
   {
-   "article_id": "480c3052e517544e",
-   "headline": "Nga nhắm vào hạ tầng nước sạch của Kyiv",
-   "text": "Ngoài mạng lưới điện và sưởi, Moscow hiện nhắm vào các điểm trọng yếu của hệ thống nước sạch và xử lý nước thải ở thủ đô Ukraine. Điều này làm dấy lên lo ngại về khủng hoảng vệ sinh giữa mùa đông."
+   "article_id": "745f46ef41c8c402",
+   "headline": "Afghanistan không kích Pakistan",
+   "text": "Theo hãng tin AFP, Afghanistan đã không kích khu vực tây nam Pakistan vào cuối ngày 8 tháng 12 theo giờ địa phương. Bộ Quốc phòng Afghanistan nói đây là đòn trả đũa cuộc tấn công của Pakistan đêm trước đó. Bộ này tuyên bố 24 sĩ quan tình báo và quân đội Pakistan thiệt mạng hoặc bị thương. Mục tiêu gồm một địa điểm liên quan Cơ quan Tình báo liên quân Pakistan và các cơ sở quân sự ở huyện Nushki, tỉnh Balochistan. Trước đó, Pakistan tấn công một địa điểm tại Afghanistan khiến ít nhất 3 người chết, sau vụ tấn công mỏ đồng và vàng của Barrick Mining làm 8 dân thường thiệt mạng."
+  },
+  {
+   "article_id": "c44f72c4f0231dbf",
+   "headline": "EU chuẩn bị công cụ kinh tế mạnh tay với Trung Quốc",
+   "text": "Ủy ban châu Âu sẽ công bố vào thứ Tư một kế hoạch cải tổ toàn diện các biện pháp phòng vệ kinh tế của Liên minh châu Âu. Theo tài liệu 52 trang mà báo South China Morning Post xem được, kế hoạch giúp dễ áp thuế hàng Trung Quốc hơn và dễ đáp trả các biện pháp trả đũa kinh tế của Bắc Kinh. Tài liệu cũng đề xuất cho Brussels quyền hạn chế công nghệ có thể gây nguy hại, như cấm một số linh kiện ô tô, cảm biến và phần mềm vì lý do an ninh."
+  },
+  {
+   "article_id": "92b8f719cb0cdee1",
+   "headline": "Samsung mua Modexus Solutions giá 14,46 tỷ đô la",
+   "text": "Ngày 9 tháng 12, Samsung Electronics cho biết đã đồng ý mua 100% cổ phần Modexus Solutions, công ty Mỹ về sưởi, thông gió và điều hòa không khí, với giá 14,46 tỷ đô la Mỹ. Đây là thương vụ mua lại lớn nhất của Samsung, vượt mức 8 tỷ đô la khi mua Harman International. Modexus có 29 cơ sở sản xuất ở 10 nước và cung cấp thiết bị làm mát cho các trung tâm dữ liệu lớn ở Bắc Mỹ. Samsung dự kiến hoàn tất thương vụ trong quý ba năm sau, sau khi được cổ đông Modexus và cơ quan quản lý các nước chấp thuận."
+  },
+  {
+   "article_id": "3675b19e77b2364f",
+   "headline": "ADB nâng dự báo tăng trưởng của Việt Nam",
+   "text": "Theo Nikkei Asia, ngày 9 tháng 12, Ngân hàng Phát triển châu Á đã nâng dự báo tăng trưởng kinh tế cho Việt Nam, Thái Lan và Indonesia."
+  },
+  {
+   "article_id": "c2e0bbf62c83ba06",
+   "headline": "Tổng Bí thư Tô Lâm nói về công tác với kiều bào",
+   "text": "Chiều ngày 8 tháng 12, tại Hà Nội, Hội nghị người Việt Nam ở nước ngoài toàn thế giới lần thứ 5 đã khai mạc. Phát biểu chỉ đạo, Tổng Bí thư, Chủ tịch nước Tô Lâm nhấn mạnh kiều bào là một phần máu thịt không thể tách rời của cộng đồng các dân tộc Việt Nam. Ông yêu cầu các cơ quan trong nước chủ động đến với bà con, lắng nghe nguyện vọng. Ông cũng yêu cầu hỗ trợ thuận lợi hơn về thủ tục quốc tịch, xuất nhập cảnh, cư trú và nhà ở. Hiện có hơn 6,5 triệu người Việt sinh sống tại hơn 130 quốc gia và vùng lãnh thổ."
   },
   {
    "article_id": "f6f88cd11610afd2",
    "headline": "Chủ tịch Quốc hội Trần Thanh Mẫn thăm chính thức Nga",
-   "text": "Sau chuyến thăm Kazakhstan, Chủ tịch Quốc hội Trần Thanh Mẫn sẽ thăm chính thức Liên bang Nga từ ngày 10 đến 13 tháng 12. Chuyến thăm theo lời mời của Chủ tịch Duma Quốc gia Nga Vyacheslav Volodin. Hai bên sẽ đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên nghị viện. Chuyến thăm nhằm làm sâu sắc hơn quan hệ Đối tác chiến lược toàn diện giữa hai nước."
-  },
-  {
-   "article_id": "c2e0bbf62c83ba06",
-   "headline": "Tổng Bí thư Tô Lâm: chủ động đến với kiều bào",
-   "text": "Chiều 8 tháng 12 tại Hà Nội, Hội nghị người Việt Nam ở nước ngoài toàn thế giới lần thứ 5 đã khai mạc. Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu các cơ quan trong nước chủ động đến với bà con và lắng nghe nguyện vọng. Ông cũng yêu cầu hỗ trợ thuận lợi hơn về thủ tục quốc tịch, xuất nhập cảnh, cư trú và nhà ở. Hiện có hơn 6,5 triệu người Việt sinh sống tại hơn 130 quốc gia và vùng lãnh thổ."
-  },
-  {
-   "article_id": "92b8f719cb0cdee1",
-   "headline": "Samsung mua công ty điều hòa Mỹ giá 14,46 tỷ đô la",
-   "text": "Samsung Electronics cho biết đã đồng ý mua toàn bộ cổ phần Modexus Solutions, công ty Mỹ về sưởi, thông gió và điều hòa không khí, với giá 14,46 tỷ đô la Mỹ. Đây là thương vụ mua lại lớn nhất của Samsung, vượt mức 8 tỷ đô la khi mua Harman International. Samsung dự kiến hoàn tất thương vụ trong quý ba năm sau."
-  },
-  {
-   "article_id": "b9689841d3aa7b7a",
-   "headline": "Nợ toàn cầu lập kỷ lục 372.000 tỷ đô la",
-   "text": "Theo Viện Tài chính Quốc tế, riêng quý ba năm 2026 nợ toàn cầu tăng hơn 6.000 tỷ đô la Mỹ, lên mức kỷ lục 372.000 tỷ đô la. Tổng nợ tương đương gần 311 phần trăm GDP thế giới. Viện cảnh báo biến động giá trái phiếu có thể lan sang thị trường tín dụng doanh nghiệp."
+   "text": "Sau chuyến thăm chính thức Kazakhstan, Chủ tịch Quốc hội Trần Thanh Mẫn cùng Phu nhân và đoàn đại biểu cấp cao sẽ thăm chính thức Liên bang Nga từ ngày 10 đến ngày 13 tháng 12 năm 2026, theo lời mời của Chủ tịch Duma Quốc gia Nga Vyacheslav Volodin. Hai bên sẽ đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên nghị viện giữa Quốc hội Việt Nam và Quốc hội Nga. Chuyến thăm nhằm khẳng định quan hệ hữu nghị, lòng tin chiến lược và làm sâu sắc hơn quan hệ Đối tác chiến lược toàn diện giữa hai nước."
   }
  ],
- "outro": "Cảm ơn quý vị đã lắng nghe, hẹn gặp lại trong bản tin tiếp theo.",
+ "focus_title": "Góc xăng dầu",
+ "focus_items": [
+  {
+   "article_id": "68b08da4433c7cff",
+   "headline": "Giá dầu tăng nhẹ, xăng sinh học có thể tăng",
+   "text": "Sáng ngày 9 tháng 12, giá dầu thế giới tăng nhẹ: dầu Brent tăng 1%, lên 90,75 đô la một thùng, dầu WTI tăng 0,9%, lên 82,29 đô la một thùng. Đà tăng đến từ lo ngại gián đoạn nguồn cung ở Trung Đông, trong đó có vụ máy bay không người lái tấn công cơ sở khí đốt ở Ả Rập Xê Út, và lệnh trừng phạt mới của Mỹ với mạng lưới vận chuyển dầu Iran. Tuy vậy, lo ngại về kinh tế và nhu cầu năng lượng toàn cầu hạn chế đà tăng. Trong nước, một số thương nhân dự báo kỳ điều hành chiều ngày 10 tháng 12, giá xăng sinh học tăng, dầu diesel giảm, mức thay đổi dưới 1.000 đồng một lít, chưa tính Quỹ bình ổn giá."
+  },
+  {
+   "article_id": "50a75797932b2691",
+   "headline": "Mỹ trừng phạt mạng lưới buôn lậu dầu Iran",
+   "text": "Ngày 8 tháng 12 theo giờ Mỹ, Mỹ trừng phạt một mạng lưới vận tải biển quốc tế mà Washington cho là đã chuyển dầu Iran trị giá hàng trăm triệu đô la. Người bị cho là điều hành là ông Viktor Baranskyi, cựu chính trị gia Ukraine đã nhập quốc tịch Nga. Theo Bộ Tài chính Mỹ, nhóm này đổi tên và cờ tàu, che giấu chủ sở hữu và nguồn gốc dầu để né lệnh phong tỏa eo biển Hormuz của hải quân Mỹ. Lệnh trừng phạt cũng nhắm tới em họ, dì của ông này, công ty Zolos Shipping ở Moldova, nhân viên hãng Allied Chartering của Hy Lạp và hai tàu chở dầu. Tài sản của các đối tượng thuộc thẩm quyền Mỹ bị phong tỏa."
+  },
+  {
+   "article_id": "894d55712dca9333",
+   "headline": "Brent xuống dưới 90 đô la vì nhu cầu yếu",
+   "text": "Theo bản tin ngày 8 tháng 12, giá dầu Brent giảm xuống dưới 90 đô la một thùng do nhu cầu toàn cầu suy yếu và lo ngại Cục Dự trữ liên bang Mỹ tăng lãi suất, lấn át rủi ro nguồn cung Trung Đông. Nhập khẩu dầu thô của Trung Quốc tháng 11 đạt bình quân 12,24 triệu thùng một ngày, tăng 24% so với tháng 10, chủ yếu đi vào kho dự trữ. Nhập khẩu dầu Iran của Trung Quốc chỉ còn 225.000 thùng một ngày. Bản tin cũng nêu một số thương vụ, như Ovintiv mua CSV Midstream Solutions với giá 1,2 tỷ đô la."
+  }
+ ],
+ "outro": "Đó là toàn bộ Bản tin sáng ngày 9 tháng 12 năm 2026. Xin cảm ơn quý vị đã lắng nghe và hẹn gặp lại trong bản tin tiếp theo.",
  "audio": {
   "file": "audio/2026-12-09-sang.mp3",
-  "bytes": 1403856,
-  "duration_s": 234,
+  "bytes": 2616768,
+  "duration_s": 436,
   "voice": "Hải Đăng",
   "provider": "vieneu",
-  "created_at": "2026-12-09T00:55:50.887441+00:00"
+  "created_at": "2026-12-09T02:33:52.249536+00:00",
+  "chapters": [
+   {
+    "title": "Mở đầu",
+    "article_id": null,
+    "start": 0.0
+   },
+   {
+    "title": "Đảng AfD lần đầu nắm quyền một bang ở Đức",
+    "article_id": "aebc36787344f83a",
+    "start": 21.1
+   },
+   {
+    "title": "Lầu Năm Góc chuẩn bị rút quân khỏi châu Âu",
+    "article_id": "aaf7eebdd83a2a80",
+    "start": 56.0
+   },
+   {
+    "title": "Hạ viện Mỹ bỏ phiếu ngăn chính phủ đóng cửa",
+    "article_id": "2929cd9386179c42",
+    "start": 90.5
+   },
+   {
+    "title": "Chính phủ Pháp đối mặt bỏ phiếu bất tín nhiệm",
+    "article_id": "a2e79e5331ac42ef",
+    "start": 119.0
+   },
+   {
+    "title": "Afghanistan không kích Pakistan",
+    "article_id": "745f46ef41c8c402",
+    "start": 150.7
+   },
+   {
+    "title": "EU chuẩn bị công cụ kinh tế mạnh tay với Trung Quốc",
+    "article_id": "c44f72c4f0231dbf",
+    "start": 187.6
+   },
+   {
+    "title": "Samsung mua Modexus Solutions giá 14,46 tỷ đô la",
+    "article_id": "92b8f719cb0cdee1",
+    "start": 213.4
+   },
+   {
+    "title": "ADB nâng dự báo tăng trưởng của Việt Nam",
+    "article_id": "3675b19e77b2364f",
+    "start": 248.1
+   },
+   {
+    "title": "Tổng Bí thư Tô Lâm nói về công tác với kiều bào",
+    "article_id": "c2e0bbf62c83ba06",
+    "start": 259.3
+   },
+   {
+    "title": "Chủ tịch Quốc hội Trần Thanh Mẫn thăm chính thức Nga",
+    "article_id": "f6f88cd11610afd2",
+    "start": 290.7
+   },
+   {
+    "title": "Giá dầu tăng nhẹ, xăng sinh học có thể tăng",
+    "article_id": "68b08da4433c7cff",
+    "start": 320.5,
+    "focus": true
+   },
+   {
+    "title": "Mỹ trừng phạt mạng lưới buôn lậu dầu Iran",
+    "article_id": "50a75797932b2691",
+    "start": 360.1,
+    "focus": true
+   },
+   {
+    "title": "Brent xuống dưới 90 đô la vì nhu cầu yếu",
+    "article_id": "894d55712dca9333",
+    "start": 395.7,
+    "focus": true
+   },
+   {
+    "title": "Kết",
+    "article_id": null,
+    "start": 428.6
+   }
+  ]
  }
 }

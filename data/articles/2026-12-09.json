@@ -1,5 +1,511 @@
 [
  {
+  "id": "bae337fd64801797",
+  "url": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-09T02:33:53.637918+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá trị cho bất động sản đô thị",
+  "title_vi": "Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú",
+  "summary_vi": "Ngày 21 tháng 11 năm 2026, Quốc hội thông qua Luật Nhà ở số 56/2026/QH16, có hiệu lực từ ngày 1 tháng 7 năm 2027. Luật cho phép cho thuê căn hộ chung cư để lưu trú, bên cạnh cho thuê để ở. Điều 3 bổ sung ngoại lệ về việc dùng căn hộ vào mục đích không phải để ở, còn Điều 12 ghi nhận quyền cho thuê lưu trú của chủ sở hữu. Chủ sở hữu vẫn phải tuân thủ quy định về an ninh trật tự và quản lý vận hành chung cư. Không phải căn hộ nào cũng mặc nhiên đủ điều kiện kinh doanh lưu trú. Bài cũng giới thiệu dự án Vlasta Premier – Phú Thuận của Văn Phú ở Nam TP.HCM.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Nhà ở",
+   "căn hộ chung cư",
+   "cho thuê lưu trú",
+   "Quốc hội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "9196e7075429f7e0",
+  "url": "https://tuoitre.vn/xay-dung-ba-kich-ban-cung-ung-dien-2027-100261208103245848.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T02:33:52.249536+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Xây dựng ba kịch bản cung ứng điện 2027",
+  "title_vi": "Xây dựng ba kịch bản cung ứng điện năm 2027",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Công ty Vận hành hệ thống điện và Thị trường điện Quốc gia công bố ba kịch bản vận hành hệ thống điện năm 2027. Tổng sản lượng điện dự kiến gần 395,3 tỷ kWh (tăng 11,3%) ở phương án cơ sở, gần 399,2 tỷ kWh (tăng 12,4%) ở phương án điều hành và gần 407,7 tỷ kWh (tăng gần 14,8%) ở phương án dự phòng. Công suất đỉnh toàn quốc dự kiến tăng 6.500 đến 8.500 MW. Để bù thủy điện giảm, hệ thống sẽ huy động thêm điện từ LNG và điện chạy dầu DO.",
+  "category": "thoi-su",
+  "keywords": [
+   "NSMO",
+   "cung ứng điện 2027",
+   "thủy điện",
+   "LNG"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "5ba441c44993cb58",
+  "url": "https://tuoitre.vn/du-lich-gia-lai-but-pha-nho-cach-lam-moi-me-100261209082255771.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T02:33:52.249536+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Du lịch Gia Lai bứt phá nhờ cách làm mới mẻ",
+  "title_vi": "Du lịch Gia Lai bứt phá nhờ cách làm mới",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, khép lại Năm Du lịch quốc gia 2026, Gia Lai lần đầu đạt 16 triệu lượt khách, doanh thu du lịch trên 36.000 tỷ đồng. Tỉnh tổ chức 140 hoạt động văn hóa, thể thao và du lịch, hợp tác với DatVietVAC làm các concert lớn và chương trình truyền hình thực tế. Chương trình \"Say Hi rực rỡ\" thu hút hơn 650 triệu lượt xem với 9 tập, còn mega concert khai mạc thu hút hơn 70.000 người.",
+  "category": "thoi-su",
+  "keywords": [
+   "Gia Lai",
+   "du lịch",
+   "Năm Du lịch quốc gia 2026",
+   "DatVietVAC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5dd76449dc66f8aa",
+  "url": "https://tuoitre.vn/chung-khoan-9-12-vn-index-doi-mat-vung-1600-diem-co-nen-bat-day-100261209081113013.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T02:33:52.249536+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Chứng khoán 9-12: VN-Index đối mặt vùng 1.600 điểm, có nên bắt đáy?",
+  "title_vi": "Chứng khoán 9/12: VN-Index đối mặt vùng 1.600 điểm, nhà đầu tư hạn chế bắt đáy",
+  "summary_vi": "Kết phiên 8 tháng 12, VN-Index giảm 14,84 điểm, tương đương 0,90%, xuống 1.642,96 điểm. Khối ngoại bán ròng hơn 1.800 tỷ đồng, chủ yếu là mã MCH với khoảng 1.732 tỷ đồng. Có 254 mã giảm so với 84 mã tăng. Nhiều công ty chứng khoán cho rằng chỉ số có thể lùi về vùng 1.600 đến 1.630 điểm và khuyến nghị nhà đầu tư ưu tiên phòng thủ, không bắt đáy sớm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "khối ngoại",
+   "bắt đáy"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "94b7e17f1cd5db68",
+  "url": "https://tuoitre.vn/my-du-bao-san-luong-ca-phe-viet-nam-lap-ky-luc-tiem-can-2-trieu-tan-100261208172853704.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T02:33:52.249536+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Mỹ dự báo sản lượng cà phê Việt Nam lập kỷ lục, tiệm cận 2 triệu tấn",
+  "title_vi": "Mỹ dự báo sản lượng cà phê Việt Nam lập kỷ lục, tiệm cận 2 triệu tấn",
+  "summary_vi": "Trong báo cáo công bố ngày 3 tháng 12, Văn phòng Bộ Nông nghiệp Mỹ (USDA) tại TP.HCM dự báo sản lượng cà phê Việt Nam niên vụ 2026-2027 đạt 33,2 triệu bao, gần 2 triệu tấn, tăng 5% so với niên vụ trước. Xuất khẩu dự kiến đạt 30,5 triệu bao, vượt mức kỷ lục 30,1 triệu bao của niên vụ trước. Niên vụ 2025-2026, khối lượng xuất khẩu tăng 19% nhưng kim ngạch chỉ tăng 1%, đạt 8,5 tỷ USD do giá bình quân giảm 15%. USDA lưu ý các thách thức gồm giá giảm, quy định mới của EU và nguy cơ El Niño. Trong 10 tháng đầu năm 2026, Việt Nam xuất sang Mỹ gần 109.800 tấn cà phê, thu 471,1 triệu USD, tăng 47% về lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "cà phê",
+   "USDA",
+   "xuất khẩu",
+   "Việt Nam",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "ef6361e2bd86c0d3",
+  "url": "https://thanhnien.vn/lo-bai-truoc-gio-chot-185261208210825815.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T02:27:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Lộ bài trước giờ chốt",
+  "title_vi": "Lộ bài trước giờ chốt: cuộc đua chọn người kế nhiệm Tổng thư ký Liên Hợp Quốc",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, sau 10 vòng thăm dò, Hội đồng Bảo an Liên Hợp Quốc vẫn chưa tìm được người kế nhiệm Tổng thư ký António Guterres. Vòng thứ 11 dự kiến diễn ra ngày 11 tháng 12. Bà Rebeca Grynspan (Costa Rica) dẫn đầu với 11 phiếu thuận nhưng có 2 phiếu phản đối từ nhóm 5 nước thường trực. Bà Carolyn Rodrigues-Birkett (Guyana) có 8 phiếu thuận và 2 phiếu phản đối từ nhóm này. Bà Lana Nusseibeh (UAE) có 8 phiếu thuận và 1 phiếu phản đối từ nhóm này. Nhiệm kỳ của ông Guterres kết thúc ngày 31 tháng 12, nên bế tắc kéo dài có thể buộc Liên Hợp Quốc tính đến giải pháp tạm thời như để một Phó tổng thư ký điều hành.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Hội đồng Bảo an",
+   "António Guterres",
+   "Tổng thư ký"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "68b08da4433c7cff",
+  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-8122206-xang-trong-nuoc-chieu-mai-tang-hay-giam-185261209085451123.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T02:17:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 8.12.2206: Xăng trong nước chiều mai tăng hay giảm?",
+  "title_vi": "Giá xăng dầu ngày 9/12: dự báo kỳ điều hành chiều 10/12 biến động trái chiều",
+  "summary_vi": "Sáng 9 tháng 12, giá dầu thế giới tăng nhẹ: dầu Brent tăng 1% lên 90,75 USD một thùng, dầu WTI tăng 0,9% lên 82,29 USD. Đà tăng đến từ lo ngại gián đoạn nguồn cung ở Trung Đông, trong đó có vụ máy bay không người lái tấn công cơ sở khí đốt ở Ả Rập Xê Út, và lệnh trừng phạt mới của Mỹ với mạng lưới vận chuyển dầu Iran. Tuy vậy, lo ngại về kinh tế và nhu cầu năng lượng toàn cầu hạn chế đà tăng. Trong nước, một số thương nhân dự báo kỳ điều hành chiều 10 tháng 12 giá xăng sinh học tăng, dầu diesel giảm, mức thay đổi dưới 1.000 đồng một lít, chưa tính Quỹ bình ổn giá.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu Brent",
+   "Trung Đông",
+   "Quỹ bình ổn giá"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdUUxWlhYMjc0NVFXTG43X3ZaNzJpMEk4dU5rWXJVVFJfM2wwYUhVendSalk1ZFg1dVU0Z2toRGM4QXN4RWRXVDVZU29QTWR5S2RiUDlld0NRNW40Z0xBQzYtOEdzdjFuWUF4WlVEbi1CVFlRZl9pcUNITDM1MWJoTFFWbUdrNFViTld0SEM2TDR0YWxGR1lrdEEyZ2hJQVZSZFdpREYwZjBIMWJNUjZ1aWZydS1zZG9HOXMwQjNCZVVkZlgyM3BzSFhrNW4?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 9/12: Thế giới tăng, trong nước chiều mai điều chỉnh"
+   }
+  ],
+  "focus": true
+ },
+ {
+  "id": "b8861b7f164f6ad3",
+  "url": "https://www.vietnamplus.vn/dau-an-hop-tac-khcn-viet-nga-tu-chieu-sau-quan-he-den-chieu-sau-ket-qua-post1153277.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T02:13:23+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Dấu ấn hợp tác KHCN Việt-Nga: Từ chiều sâu quan hệ đến chiều sâu kết quả",
+  "title_vi": "Hợp tác khoa học công nghệ Việt Nam - Nga hướng tới chiều sâu kết quả",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, hợp tác khoa học và công nghệ Việt Nam - Nga đứng trước cơ hội bước sang giai đoạn mới, tập trung vào nghiên cứu chung, công nghệ chiến lược và đào tạo nhân lực. Ngày 2 tháng 12, tại Saint Petersburg, phiên họp lần thứ bảy Ủy ban Hợp tác về Giáo dục, Khoa học và Công nghệ hai nước đã diễn ra. Phía Việt Nam đề nghị ưu tiên nghiên cứu chung về trí tuệ nhân tạo, công nghệ lượng tử, công nghệ hạt nhân vì mục đích hòa bình, vật liệu tiên tiến và công nghệ chế tạo. Việt Nam đề xuất triển khai các nhiệm vụ nghiên cứu chung từ năm 2027. Hai nước có hơn 600 thỏa thuận giữa các cơ sở giáo dục đại học và khoảng 1.000 suất học bổng ngân sách mỗi năm từ Nga.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Việt Nam",
+   "Nga",
+   "khoa học công nghệ",
+   "Vũ Hải Quân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "9abd3a4aef3d1312",
+  "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T02:08:01+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+  "title_vi": "Tòa án Tối cao Mỹ xem xét quy định chứng minh quốc tịch khi đăng ký bầu cử ở Arizona",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Tòa án Tối cao Mỹ đang xem xét các quy định yêu cầu chứng minh quốc tịch của cử tri ở bang Arizona. Đảng Cộng hòa phần lớn ủng hộ các quy định này, còn các nhóm vận động cảnh báo chúng có thể khiến cử tri đủ điều kiện bị mất quyền bầu cử.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tòa án Tối cao Mỹ",
+   "Arizona",
+   "cử tri",
+   "đảng Cộng hòa"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjIzU2FDcnloZVgyY1NGdHk1LW9sMkRjbnYyRll6ck5zLUxiNGZNRG5Xck5sSndVMFNLZGhRMDYySWw5NHNkUnh5aUZjUzM3NWZTSERjVWdvcV9hVGIyZHJNMFVPcEh3X2IwelZ0RjJrNm5vanJHSjZPMmdEbjY1VkhqVS04ZGJZRzVlMUo2N09YX1A2X1JucUpPaDVUREdWRTFjdg?oc=5",
+    "title_orig": "Supreme Court wrestles with Arizona law requiring citizenship proof and voter-roll purges"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "f1e0b48a7b542e9d",
+  "url": "https://www.vietnamplus.vn/chuyen-gia-g20-mo-them-co-hoi-thuc-day-hop-tac-giua-viet-nam-va-hoa-ky-post1153357.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T02:01:24+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Chuyên gia: G20 mở thêm cơ hội thúc đẩy hợp tác giữa Việt Nam và Hoa Kỳ",
+  "title_vi": "Chuyên gia: G20 mở thêm cơ hội thúc đẩy hợp tác Việt Nam - Hoa Kỳ",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, nhân dịp Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự Hội nghị thượng đỉnh G20 năm 2026 tại Miami theo lời mời của Tổng thống Donald Trump, ông Sam Van, Giám đốc điều hành công ty SRO Partners, đã trả lời phỏng vấn TTXVN. Ông cho rằng việc Việt Nam được mời cho thấy vai trò quan trọng trong chuỗi cung ứng toàn cầu. Theo ông, giá trị của hội nghị nằm ở các cuộc tiếp xúc bên lề và định hướng cho năm tiếp theo, đồng thời có thể góp phần định hình quan hệ hai nước trong dài hạn. Ông nhấn mạnh Hoa Kỳ là thị trường xuất khẩu lớn nhất của Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "G20",
+   "Tô Lâm",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "Miami"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "d59d5055420dfe8a",
+  "url": "https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T02:00:36+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products",
+  "title_vi": "Hygon của Trung Quốc sắp ra mắt GPU mới cạnh tranh sản phẩm quốc tế",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, hãng chip Trung Quốc Hygon Information Technology sắp ra mắt bộ xử lý đồ họa thế hệ mới DCU-4G. Theo một báo cáo của truyền thông tài chính Trung Quốc, sản phẩm dự kiến được giới thiệu vào cuối tháng 12 cùng dòng cụm siêu nút dựa trên con chip này. Hygon cho biết hiệu năng cụm tính toán của sản phẩm cạnh tranh với các sản phẩm chủ đạo quốc tế, khi các hãng GPU hàng đầu Trung Quốc đẩy nhanh ra mắt sản phẩm trong lúc Mỹ siết hạn chế xuất khẩu chip.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hygon",
+   "GPU",
+   "Trung Quốc",
+   "chip"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "3ac6599ccc854f1c",
+  "url": "https://www.scmp.com/week-asia/economics/article/3377338/indonesia-philippines-seek-cptpp-shield-us-tariffs-steep-cost",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T02:00:10+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Indonesia, Philippines seek CPTPP shield from US tariffs – but at steep cost",
+  "title_vi": "Indonesia, Philippines tìm đến CPTPP để giảm tác động thuế quan Mỹ nhưng phải trả giá đắt",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Indonesia và Philippines muốn gia nhập Hiệp định Đối tác toàn diện và tiến bộ xuyên Thái Bình Dương (CPTPP) để giảm phụ thuộc vào chính sách thuế quan của Tổng thống Mỹ Donald Trump. Ngày 27 tháng 11, các thành viên CPTPP đã đồng ý đàm phán với hai nước. Các nhà phân tích cảnh báo cái giá gia nhập có thể gây khó khăn về chính trị trong nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "CPTPP",
+   "Indonesia",
+   "Philippines",
+   "thuế quan",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "c08315663ca20b28",
+  "url": "https://www.vietnamplus.vn/no-sung-ben-ngoai-truong-hoc-tai-my-2-nguoi-thiet-mang-post1153361.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T01:59:29+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Nổ súng bên ngoài trường học tại Mỹ, 2 người thiệt mạng",
+  "title_vi": "Nổ súng bên ngoài trường học ở Ohio, Mỹ, hai người thiệt mạng",
+  "summary_vi": "Chiều 8 tháng 12 (giờ địa phương), một vụ nổ súng xảy ra bên ngoài một trường tiểu học ở phía bắc thành phố Columbus, bang Ohio, Mỹ, làm hai người chết. Theo cảnh sát, vụ việc xảy ra sau khi hai thiếu nữ xô xát bên ngoài trường, rồi có thêm một người tham gia. Trong lúc xô xát, một phụ nữ đã nổ súng. Một người liên quan đã bị tạm giữ. Cảnh sát nhấn mạnh đây không phải vụ nhắm vào trường học và học sinh bên trong không bị đe dọa.",
+  "category": "the-gioi",
+  "keywords": [
+   "nổ súng",
+   "Ohio",
+   "Columbus",
+   "trường học",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b22a36c287ccb944",
+  "url": "https://dantri.com.vn/the-thao/may-man-hoa-leipzig-man-utd-lap-ky-luc-te-hai-sau-hon-60-nam-20261209083901734.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T01:57:46+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "May mắn hòa Leipzig, Man Utd lập kỷ lục tệ hại sau hơn 60 năm",
+  "title_vi": "Man Utd hòa Leipzig 1-1 tại Champions League, lập chuỗi 17 trận liên tiếp thủng lưới",
+  "summary_vi": "Rạng sáng 9 tháng 12 (giờ Việt Nam), ở lượt trận thứ 6 vòng phân hạng Champions League trên sân Old Trafford, Man Utd hòa Leipzig 1-1. Mason Mount mở tỷ số ở phút 33, Ridle Baku gỡ hòa cho Leipzig ở phút 63. Bàn thua khiến Man Utd để thủng lưới trong cả 17 trận gần nhất trên mọi đấu trường, chuỗi dài nhất kể từ giai đoạn tháng 10 năm 1963 đến tháng 2 năm 1964. Leipzig có 28 cú sút, nhiều nhất mà Man Utd từng phải đối mặt trong một trận Champions League. Huấn luyện viên Mauricio Pochettino vẫn đánh giá đây là màn trình diễn tốt, và Man Utd đứng thứ 17 với 8 điểm.",
+  "category": "the-thao",
+  "keywords": [
+   "Man Utd",
+   "Leipzig",
+   "Champions League",
+   "Pochettino"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss",
+    "title_orig": "Manchester United survive Leipzig onslaught to earn Champions League point"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "0654e4468f2327a4",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeFZhRDJaeUFKYXIwUlh6eTFudmtjalI0NC03TEFTVkYyb3dzRWNtZWVzc1U5ZUk2UC1XUUN2T3ZYeDJYdUVqYXN3bFZ0UDZUOS1nNHNrOUZOSlFGNFp4d0RzMXZ4RnMxYlh4OVBvOHF4Q2V3X09WeW5UZlRnV0V5c3JrVEQxV0d2RmVjLVVuN1FjZE5teVdlR3J1YXljVl9ocDhsMVA2Q0ZZb2c?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-09T01:55:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 9/12: Giá dầu Brent tiếp tục giảm 22 cent/thùng",
+  "title_vi": "Giá xăng dầu ngày 9/12: dầu Brent tiếp tục giảm 22 cent một thùng",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, bài báo cập nhật giá xăng dầu hôm đó với nội dung giá dầu Brent tiếp tục giảm 22 cent một thùng. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu Brent"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "5b1855ea2bba6d38",
+  "url": "https://dantri.com.vn/the-gioi/openai-tuyen-bo-giai-duoc-bai-toan-thach-thuc-the-gioi-100-nam-20261209084312132.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T01:54:47+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "OpenAI tuyên bố giải được bài toán thách thức thế giới 100 năm",
+  "title_vi": "OpenAI tuyên bố giải được bài toán thách thức giới toán học hơn 100 năm",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, OpenAI tuyên bố đã giải quyết giả thuyết Poincaré trơn 4 chiều, một bài toán tôpô học mà giới toán học theo đuổi hơn 100 năm. Trong công trình dài 177 trang công bố cuối tuần trước đó, OpenAI cho rằng đã bác bỏ giả thuyết này bằng cách chứng minh có vô số cách để một mặt cầu 4 chiều tồn tại. Hiện chưa có nhà toán học độc lập nào xác minh kết quả. Ông Paul Wedrich của Đại học Hamburg cho biết với tạp chí Nature rằng giới nghiên cứu mới bắt đầu xem xét chi tiết. Các thành tựu toán học của OpenAI và Anthropic cũng làm dấy lên lo ngại về việc thử các bài toán phức tạp nhất trên mô hình độc quyền.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "giả thuyết Poincaré",
+   "toán học",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "d00777d1e7b95cfb",
+  "url": "https://thanhnien.vn/gia-usd-hom-nay-9122026-do-la-tu-do-ban-ra-gan-sat-ngan-hang-185261209074244204.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T01:48:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Giá USD hôm nay 9.12.2026: Đô la tự do bán ra gần sát ngân hàng",
+  "title_vi": "Giá USD ngày 9/12/2026: USD tự do bán ra gần sát ngân hàng",
+  "summary_vi": "Sáng 9 tháng 12, Ngân hàng Nhà nước công bố tỷ giá trung tâm ở mức 25.694 đồng đổi một USD, giảm 1 đồng. Vietcombank mua chuyển khoản 25.820 đồng, bán ra 26.200 đồng. Trên thị trường tự do, USD mua vào 26.150 đồng và bán ra 26.250 đồng. Trên thế giới, chỉ số USD-Index đạt 104,75 điểm, quanh mức cao nhất hơn 20 tháng. Thị trường chờ quyết định lãi suất của Fed vào cuối ngày 9 tháng 12 theo giờ Mỹ, với khả năng tăng 0,25 điểm phần trăm là 95%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ giá",
+   "USD",
+   "Fed",
+   "Vietcombank"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b1299698d210aec4",
+  "url": "https://www.vietnamplus.vn/bo-cong-thuong-trien-khai-sau-nhom-giai-phap-thuc-day-xuat-khau-truc-tuyen-post1153352.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T01:38:46+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Bộ Công Thương triển khai sáu nhóm giải pháp thúc đẩy xuất khẩu trực tuyến",
+  "title_vi": "Bộ Công Thương đặt mục tiêu thúc đẩy xuất khẩu qua thương mại điện tử xuyên biên giới đến năm 2030",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Bộ Công Thương vừa ban hành Đề án thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030. Đề án đặt mục tiêu đào tạo, tư vấn tối thiểu 5.000 lượt doanh nghiệp và hỗ trợ chuyên sâu cho ít nhất 100 doanh nghiệp, trong đó có ít nhất 10 doanh nghiệp đạt doanh thu xuất khẩu trực tuyến trên 10 triệu USD. Bộ cũng dự kiến triển khai tối thiểu 10 chương trình xúc tiến và ký tối thiểu 5 bản ghi nhớ hợp tác với các thị trường tiềm năng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Công Thương",
+   "thương mại điện tử",
+   "xuất khẩu",
+   "đề án"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "f5e26222f972c7ac",
+  "url": "https://www.lemonde.fr/international/article/2026/12/09/openai-accusee-d-avoir-laisse-chatgpt-aider-la-suspecte-de-la-tuerie-de-tumbler-ridge-au-canada-malgre-des-alertes_6819654_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-09T01:38:23+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "OpenAI accusée d’avoir laissé ChatGPT aider la suspecte de la tuerie de Tumbler Ridge, au Canada, malgré des alertes",
+  "title_vi": "OpenAI bị cáo buộc để ChatGPT hỗ trợ nghi phạm vụ xả súng Tumbler Ridge ở Canada dù có cảnh báo",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, một đơn kiện nhằm vào OpenAI, công ty ở California, cáo buộc ChatGPT tiếp tục tương tác với Jesse Van Rootselaar, nghi phạm vụ xả súng ở Tumbler Ridge, Canada. Theo các tin nhắn được trích dẫn trong đơn kiện, chatbot trí tuệ nhân tạo này đã làm vậy dù ban đầu có từ chối và dù có các cảnh báo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "ChatGPT",
+   "Tumbler Ridge",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "23b923f543db70b4",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T01:27:39+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Syria lights night sky with joy two years after Assad overthrow",
+  "title_vi": "Syria rực sáng đêm kỷ niệm hai năm ngày lật đổ ông Assad",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, hàng nghìn người đã tập trung ở thủ đô Damascus của Syria để đánh dấu hai năm ngày ông Bashar al-Assad bị lật đổ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Syria",
+   "Damascus",
+   "Bashar al-Assad"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "479b6c01fcea1241",
+  "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T01:23:42+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+  "title_vi": "Các tổ chức nhân quyền chỉ trích vụ Mỹ tấn công tàu bị cho là chở ma túy là 'giết người hàng loạt'",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, các tổ chức nhân quyền lên án các vụ tấn công của Mỹ nhằm vào những tàu bị cho là chở ma túy là 'giết người hàng loạt'. Số người chết trong các vụ tấn công ngoài khơi Mỹ Latinh đã vượt 250. Các nhóm này kêu gọi truy cứu trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "tàu ma túy",
+   "Mỹ Latinh",
+   "nhân quyền"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "cbaac6be9ba5fa63",
+  "url": "http://www.asahi.com/articles/ASV6Q7JFLV6QULFA01QM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-09T01:20:18+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "【まとめてわかる】中部電力の浜岡原発データ不正問題とは",
+  "title_vi": "Tổng hợp về vụ gian lận dữ liệu tại nhà máy điện hạt nhân Hamaoka của Chubu Electric Power",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, báo Asahi Shimbun đăng bài tổng hợp về vụ gian lận dữ liệu tại nhà máy điện hạt nhân Hamaoka của công ty Chubu Electric Power, Nhật Bản. Dữ liệu được cung cấp chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chubu Electric Power",
+   "Hamaoka",
+   "điện hạt nhân",
+   "Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "bd70badd560b5140",
+  "url": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
+  "source_id": "france24",
+  "published_at": "2026-12-09T01:11:26+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+  "title_vi": "Bayern thua sốc Slavia Prague, Barca hạ Man City, PSG bị Aston Villa cầm hòa ở Champions League",
+  "summary_vi": "Tối 8 tháng 12 (giờ châu Âu), tại lượt thứ sáu vòng league Champions League, Bayern Munich thua sốc 5-3 trên sân nhà trước Slavia Prague. Trận thua chấm dứt chuỗi 40 trận bất bại trên sân nhà của Bayern ở vòng bảng hoặc vòng league, kéo dài từ tháng 12 năm 2013. Bayern đứng thứ 16 sau sáu trận, mới thắng hai. Cùng ngày, Manchester City thua Barcelona, còn Paris Saint-Germain, đương kim vô địch hai lần liên tiếp, hòa Aston Villa nhờ bàn gỡ muộn và kéo dài chuỗi 16 trận bất bại. Top 8 vào thẳng vòng 16 đội, các đội xếp từ 9 đến 24 phải đá play-off.",
+  "category": "the-thao",
+  "keywords": [
+   "Champions League",
+   "Bayern Munich",
+   "Slavia Prague",
+   "Barcelona",
+   "PSG"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
+    "title_orig": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "d93ca6058fb0019d",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONkVaTkRhWXJweE9pRVpyVi14M1hqYWRCT2x4R2V0b2RrQ1J3ZTdYT2tQRXpWR3VidFNfbndmclNsWm93VjlaOFJOZDEtUHpRSFdIUjQwUVlKWGlWWW9DSWZfY1FfYzk3T1FQcXBqWnhtenBzOGNtcnhLNzg5WmVxRlpOZUtYNEpORDRnNGpRZk03Q0MzeER3RnJ1YjhTM3hnZi1pNl9IWUt2c0FKVGd3MFcyX3FLbWZuUmxvY2hDSQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T01:06:21+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "EXCLUSIVE: China secretly tries US seismologist ahead of Trump, Xi meeting, US officials and wife say",
+  "title_vi": "Độc quyền: Trung Quốc bí mật xét xử nhà địa chấn học người Mỹ trước cuộc gặp Trump–Tập",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Reuters dẫn các quan chức Mỹ và vợ của đương sự cho biết Trung Quốc đã bí mật xét xử một nhà địa chấn học người Mỹ. Vụ việc diễn ra trước cuộc gặp giữa Tổng thống Donald Trump và Chủ tịch Tập Cận Bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Mỹ",
+   "Donald Trump",
+   "Tập Cận Bình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "48d86f56bf512e17",
   "url": "https://tuoitre.vn/cuba-phan-ung-voi-my-sau-khi-may-bay-tha-truyen-don-xuong-havana-10026120904555798.htm",
   "source_id": "tuoitre",
@@ -37,7 +543,18 @@
    "HIMARS"
   ],
   "importance": 6,
-  "related": []
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/can-canh-to-hop-ten-lua-chien-thuat-co-loa-ten-lua-song-ma-do-viet-nam-san-xuat-10026120823373138.htm",
+    "title_orig": "Cận cảnh tổ hợp tên lửa chiến thuật Cổ Loa, tên lửa Sông Mã do Việt Nam sản xuất"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/dt360/can-canh-xe-thiet-giap-cho-quan-xtc-03-do-viet-nam-che-tao-20261209015335574.htm",
+    "title_orig": "Cận cảnh xe thiết giáp chở quân XTC-03 do Việt Nam chế tạo"
+   }
+  ]
  },
  {
   "id": "745f46ef41c8c402",
@@ -199,6 +716,32 @@
   "related": []
  },
  {
+  "id": "2433910fbee9674f",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUkZHY0VBTjIzZVlvNG83WUItWnd3VGNScFpNbWhRZmVaTDY0T1ZjamRfVVgzeXprLVhxNV9RR1dtaU9JLTVBdXVDc0hoMUx3aGl1TENuMnkzeXlUVldLUTRnemRaMHBrY2lsZzJZc2VPOHNRUUlHdmVRa3pkME5FV1ptNl8zODZxTVNNbXE5T1B1WkVIcmxuZkk4bGg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T00:35:53+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
+  "title_vi": "Thượng viện Mỹ suýt thông qua nghị quyết chặn thỏa thuận hạt nhân Saudi Arabia của ông Trump",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Thượng viện Mỹ đã bác bỏ với cách biệt sít sao một nỗ lực nhằm ngăn thỏa thuận hạt nhân của Tổng thống Donald Trump với Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "Saudi Arabia",
+   "Donald Trump",
+   "hạt nhân"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5",
+    "title_orig": "Senate turns away effort to reject Trump’s nuclear deal with Saudi Arabia"
+   }
+  ],
+  "focus": false
+ },
+ {
   "id": "e91022f423b8b92a",
   "url": "https://www.vietnamplus.vn/gia-dau-tho-phuc-hoi-nho-so-lieu-nhap-khau-vang-den-cua-trung-quoc-post1153342.vnp",
   "source_id": "vietnamplus",
@@ -289,6 +832,26 @@
   "related": []
  },
  {
+  "id": "0d1e52237d828c54",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0habms0SHhxY1gyUkg0czdpcV93QnZKLU9IYlFDUkp1dlp3dklBV0t2d1IyQVFPcWotNml3alNkY2czYWlpTkVXS05acmQtWm9NN2lvNkg5b0VJMmgwQThpeWlUT3JXdkxRLUhLczllWkVpV1RsZFp6NHFoWXJHbFBZRnhVS1VjXzBHTjVsMDRFa1lKWmVNU0Qta2NIODZLTFE0cmRVNWhQVXB4X0JrT2o1azUxeENIS3c?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T00:23:05+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "New York boosts National Guard, police presence on subway after teens charged in killing",
+  "title_vi": "New York tăng cường Vệ binh Quốc gia và cảnh sát trên tàu điện ngầm sau vụ thiếu niên bị buộc tội giết người",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, New York tăng cường lực lượng Vệ binh Quốc gia và cảnh sát trên hệ thống tàu điện ngầm. Động thái này diễn ra sau khi một số thiếu niên bị buộc tội trong một vụ giết người.",
+  "category": "the-gioi",
+  "keywords": [
+   "New York",
+   "tàu điện ngầm",
+   "Vệ binh Quốc gia",
+   "cảnh sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "2929cd9386179c42",
   "url": "https://thanhnien.vn/ha-vien-my-chuan-bi-bo-phieu-ngan-chinh-phu-dong-cua-185261209070639259.htm",
   "source_id": "thanhnien",
@@ -320,8 +883,39 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZT081MW1naFc3YXdScXVrbjB1RmlIZEcwSkdmOXAtWWk3Vnk3VmVoT19JRU9ONmVZVHEtSTExTW5kWUN4U0ZjVW9qVFBWdlRWSllVZnEtSW9uaV9FNWQ4VTBZZ2dZbXlGZm8tQ0ZtN1FxWVpZdTNVRmQxT2h4bXc?oc=5",
     "title_orig": "GOP leaders on collision course with government shutdown looming"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/quoc-hoi-my-tiep-tuc-thuong-luong-ve-ngan-sach-truoc-thoi-han-chot-post1153360.vnp",
+    "title_orig": "Quốc hội Mỹ tiếp tục thương lượng về ngân sách trước thời hạn chót"
    }
   ]
+ },
+ {
+  "id": "218b40cad2173eae",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-09T00:12:26+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "US Gasoline, Distillate Inventories See Huge Gains",
+  "title_vi": "Tồn kho xăng và dầu chưng cất của Mỹ tăng mạnh",
+  "summary_vi": "Theo ước tính của Viện Dầu khí Mỹ công bố ngày 8 tháng 12 (giờ Mỹ), tồn kho dầu thô Mỹ tuần kết thúc ngày 4 tháng 12 tăng 2,231 triệu thùng. Tồn kho xăng tăng 5,146 triệu thùng, dầu chưng cất tăng 5,064 triệu thùng. Kho dự trữ chiến lược giảm thêm 3,4 triệu thùng xuống 267,1 triệu thùng. Sản lượng dầu thô Mỹ tuần kết thúc ngày 27 tháng 11 đạt mức cao mới 14,088 triệu thùng một ngày. Lúc 14 giờ 53 phút giờ miền Đông, dầu Brent giao dịch quanh 90,76 USD và WTI quanh 82,23 USD một thùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "tồn kho dầu Mỹ",
+   "API",
+   "xăng",
+   "dầu thô"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+    "title_orig": "Oil edges lower as US crude and fuel inventories rise"
+   }
+  ],
+  "focus": true
  },
  {
   "id": "1b06b7c34e5dfe43",
@@ -438,6 +1032,27 @@
   "related": []
  },
  {
+  "id": "e8a9f810acfc2f41",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-09T00:00:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
+  "title_vi": "Cước vận tải tăng vọt xóa sạch lợi nhuận của các nhà máy lọc dầu châu Á",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, một số nhà máy lọc dầu châu Á đang sản xuất nhiên liệu với giá thua lỗ vì chi phí vận chuyển dầu từ Trung Đông quá cao. Theo số liệu Argus, dầu Arab Light của Ả Rập Xê Út nay tốn hơn 29 USD một thùng để chở tới Singapore, so với 3 đến 5 USD trước chiến tranh. Biên lợi nhuận lọc dầu ở Singapore cuối tuần trước bình quân 2,54 USD một thùng, sau mức âm 4,38 USD cuối tháng 11. Nhập khẩu dầu thô đường biển của châu Á tháng trước đạt kỷ lục 28,4 triệu thùng một ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "lọc dầu",
+   "châu Á",
+   "cước vận tải",
+   "Trung Đông",
+   "Singapore"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
   "id": "f6f88cd11610afd2",
   "url": "https://www.vietnamplus.vn/thuc-day-hop-tac-nghi-vien-lam-sau-sac-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-nga-post1153334.vnp",
   "source_id": "vietnamplus",
@@ -529,7 +1144,13 @@
    "Trung Quốc"
   ],
   "importance": 7,
-  "related": []
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
+    "title_orig": "Global debt hits record $372 trillion as AI, sovereigns compete for cash"
+   }
+  ]
  },
  {
   "id": "c11da03e533f62d7",
@@ -588,6 +1209,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5",
     "title_orig": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVD705M9VD7UHBI001M.html?ref=rss",
+    "title_orig": "NYで中国系移民が暴行され死亡、アジア系に動揺と怒り 市民がデモ"
    }
   ]
  },
@@ -608,6 +1234,26 @@
   ],
   "importance": 5,
   "related": []
+ },
+ {
+  "id": "ad0b1c89a7477e13",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-08T22:20:09+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+  "title_vi": "Chuyên gia Trung Quốc lắp máy móc tại nhà máy ở Iran của hãng hàng không vũ trụ bị Mỹ trừng phạt",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Reuters dẫn các nguồn tin cho biết các chuyên gia Trung Quốc đã lắp đặt máy móc tại một nhà máy ở Iran do một công ty hàng không vũ trụ bị Mỹ trừng phạt điều hành.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Iran",
+   "trừng phạt",
+   "hàng không vũ trụ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
  },
  {
   "id": "c0dc4e08d8447119",
@@ -710,6 +1356,26 @@
   ]
  },
  {
+  "id": "e891cb2708c4418d",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-08T18:41:11+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "COMMENTARY: New Israeli leadership may temper Iran war, not its path",
+  "title_vi": "Bình luận: Ban lãnh đạo mới của Israel có thể làm dịu cuộc chiến với Iran nhưng không đổi hướng đi",
+  "summary_vi": "Theo bài bình luận của Reuters đăng ngày 9 tháng 12, ban lãnh đạo mới của Israel có thể làm dịu cuộc chiến với Iran, nhưng không nhất thiết thay đổi con đường mà nước này theo đuổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Iran",
+   "lãnh đạo mới",
+   "chiến tranh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "c44f72c4f0231dbf",
   "url": "https://www.scmp.com/news/china/article/3377349/eu-reaches-economic-heavy-artillery-china-trade-fears-mount",
   "source_id": "scmp",
@@ -727,6 +1393,25 @@
   ],
   "importance": 7,
   "related": []
+ },
+ {
+  "id": "f9a45523c27ce54c",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUC1sWjV1UnNFcDNFeFFtSm5ZSnRZXzhQeXVZY2ZJbHhJd2cxQXFUNEN6YkdMeDBsdjljRExyYnhZTllUQ1BMWS1FMVgyVmI5ZzFxYlROVkVTNEZzcGNnSmpLcGZ0SHpUMEpFM3pCZjNMdjE0RFlMakRNVnRiWGFVZFZPTThoX3Z0eWV6V3k2eVhGREQ3NjJNQmkxaHFwWV9idEJkcV9nb3hzUjBaWFJQNGc4b3BoT2FMaWFZemswUkIwTUk?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-08T17:51:08+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Key measures in European Commission's proposed 22nd Russia sanctions package",
+  "title_vi": "Các biện pháp chính trong gói trừng phạt Nga thứ 22 do Ủy ban châu Âu đề xuất",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Reuters đăng bài tổng hợp các biện pháp chính trong gói trừng phạt thứ 22 nhằm vào Nga mà Ủy ban châu Âu đề xuất. Dữ liệu cung cấp chỉ có tiêu đề, chưa có chi tiết các biện pháp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ủy ban châu Âu",
+   "trừng phạt Nga",
+   "gói trừng phạt thứ 22"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
  },
  {
   "id": "f914bf3918cd1e0e",
@@ -762,6 +1447,38 @@
     "title_orig": "Microsoft president urges mandatory safety testing for advanced AI"
    }
   ]
+ },
+ {
+  "id": "50a75797932b2691",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-08T17:30:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
+  "title_vi": "Mỹ trừng phạt mạng lưới buôn lậu dầu Iran có liên hệ với Nga",
+  "summary_vi": "Ngày 8 tháng 12 (giờ Mỹ), Mỹ trừng phạt một mạng lưới vận tải biển quốc tế mà Washington cho là đã chuyển dầu Iran trị giá hàng trăm triệu USD. Người bị cho là điều hành là Viktor Baranskyi, cựu chính trị gia Ukraine đã nhập quốc tịch Nga. Theo Bộ Tài chính Mỹ, nhóm này đổi tên và cờ tàu, che giấu chủ sở hữu và nguồn gốc dầu để né lệnh phong tỏa eo biển Hormuz của hải quân Mỹ. Lệnh trừng phạt cũng nhắm tới em họ, dì của ông này, công ty Zolos Shipping ở Moldova, nhân viên hãng Allied Chartering của Hy Lạp và hai tàu chở dầu. Tài sản của các đối tượng thuộc thẩm quyền Mỹ bị phong tỏa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "trừng phạt",
+   "Viktor Baranskyi",
+   "eo biển Hormuz"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+    "title_orig": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+    "title_orig": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport"
+   }
+  ],
+  "focus": true
  },
  {
   "id": "9f5757784bf0744d",
@@ -802,6 +1519,26 @@
   ],
   "importance": 6,
   "related": []
+ },
+ {
+  "id": "894d55712dca9333",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-08T16:30:00+00:00",
+  "fetched_at": "2026-12-09T02:33:52.249536+00:00",
+  "title_orig": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
+  "title_vi": "Giá dầu Brent xuống dưới 90 USD khi triển vọng nhu cầu năm 2027 xấu đi",
+  "summary_vi": "Theo bản tin ngày 8 tháng 12, giá dầu Brent giảm xuống dưới 90 USD một thùng do nhu cầu toàn cầu suy yếu và lo ngại Cục Dự trữ liên bang Mỹ tăng lãi suất, lấn át rủi ro nguồn cung Trung Đông. Nhập khẩu dầu thô của Trung Quốc tháng 11 đạt bình quân 12,24 triệu thùng một ngày, tăng 24% so với tháng 10, chủ yếu đi vào kho dự trữ. Nhập khẩu dầu Iran của Trung Quốc chỉ còn 225.000 thùng một ngày. Bản tin cũng nêu một số thương vụ như Ovintiv mua CSV Midstream Solutions với giá 1,2 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "dầu Brent",
+   "Trung Quốc",
+   "nhu cầu dầu",
+   "Fed"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
  },
  {
   "id": "e7c7534d1c0b9e4f",
