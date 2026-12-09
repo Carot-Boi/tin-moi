@@ -1,5 +1,664 @@
 [
  {
+  "id": "d1adb9efa2e20c18",
+  "url": "https://vtv.vn/trung-quoc-va-nga-tham-van-an-ninh-chien-luoc-10026120913022492.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-09T10:07:31.727217+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Trung Quốc và Nga tham vấn an ninh chiến lược",
+  "title_vi": "Trung Quốc và Nga tham vấn an ninh chiến lược",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Trung Quốc và Nga đã tiến hành vòng tham vấn an ninh chiến lược lần thứ 21 tại Bắc Kinh. Ngoại trưởng Trung Quốc Vương Nghị và Thư ký Hội đồng An ninh Liên bang Nga Sergei Shoigu đồng chủ trì. Hai bên tái khẳng định cam kết tăng cường phối hợp an ninh, trao đổi về tình hình châu Á - Thái Bình Dương và nhấn mạnh bảo vệ trật tự quốc tế sau Chiến tranh thế giới thứ hai, phản đối sự trỗi dậy của chủ nghĩa quân phiệt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nga",
+   "Vương Nghị",
+   "Shoigu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "52d912193edbaa60",
+  "url": "https://tuoitre.vn/thong-nhat-chu-de-va-3-uu-tien-nam-apec-2027-tai-viet-nam-100261209151856773.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T10:07:30.626165+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Thống nhất chủ đề và 3 ưu tiên Năm APEC 2027 tại Việt Nam",
+  "title_vi": "Thống nhất chủ đề và 3 ưu tiên Năm APEC 2027 tại Việt Nam",
+  "summary_vi": "Ngày 9 tháng 12, Hội nghị không chính thức quan chức cao cấp APEC kết thúc tại Quy Nhơn, Gia Lai, sau ba ngày làm việc từ ngày 7. Khoảng 400 đại biểu từ 21 nền kinh tế đã đồng thuận với chủ đề Năm APEC 2027 do Việt Nam đề xuất: \"Cùng kiến tạo một kỷ nguyên mới tự cường, đổi mới sáng tạo và thịnh vượng chung\". Ba ưu tiên gồm tăng cường năng suất nền kinh tế, thúc đẩy thương mại và đầu tư, và tăng cường tính năng động, tự cường, chất lượng cuộc sống người dân. Năm 2027 dự kiến có 5 hội nghị quan chức cao cấp và 11 hội nghị cấp bộ trưởng.",
+  "category": "thoi-su",
+  "keywords": [
+   "APEC 2027",
+   "Gia Lai",
+   "Quy Nhơn",
+   "Nguyễn Minh Vũ"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/vi-sao-cac-thanh-vien-apec-dong-thuan-voi-nhieu-sang-kien-cua-viet-nam-1852612091614363.htm",
+    "title_orig": "Vì sao các thành viên APEC đồng thuận với nhiều sáng kiến của Việt Nam?"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "31a890273717ecad",
+  "url": "https://tuoitre.vn/vn-index-but-pha-gan-30-diem-loat-co-phieu-dua-tang-gia-100261209153259527.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T10:07:30.626165+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "VN-Index bứt phá gần 30 điểm, loạt cổ phiếu đua tăng giá",
+  "title_vi": "VN-Index tăng gần 30 điểm, cổ phiếu họ Vingroup dẫn dắt",
+  "summary_vi": "Ngày 9 tháng 12, VN-Index tăng 29,02 điểm, tương đương 1,77%, lên 1.671,98 điểm sau khi có lúc lùi về sát vùng 1.630 điểm trong phiên sáng. VN30-Index tăng 1,33%, HNX-Index tăng 1,75%, còn UPCoM-Index giảm 0,1%. Ba cổ phiếu họ Vingroup đóng góp 17,74 điểm, chiếm hơn 61% mức tăng của VN-Index. Khối ngoại mua ròng gần 436 tỉ đồng, trong khi thanh khoản sàn HoSE đạt gần 14.372 tỉ đồng, giảm gần 31% so với phiên trước. Thị trường đón thông tin Thủ tướng Lê Minh Hưng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "Vingroup",
+   "khối ngoại",
+   "KLB"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/vn-index-bat-tang-gan-30-diem-nhom-bat-dong-san-dan-dat-thi-truong-post1153533.vnp",
+    "title_orig": "VN-Index bật tăng gần 30 điểm, nhóm bất động sản dẫn dắt thị trường"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "a94cd2240337e82c",
+  "url": "https://tuoitre.vn/quy-dinh-moi-ve-lap-dien-mat-troi-tren-mai-nha-xuong-evn-noi-se-gan-trach-nhiem-neu-gay-phien-ha-cham-tre-100261209151714052.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T10:07:30.626165+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Quy định mới về lắp điện mặt trời trên mái nhà xưởng: EVN nói sẽ gắn trách nhiệm nếu gây phiền hà, chậm trễ",
+  "title_vi": "EVN ban hành quy định mới về kết nối điện mặt trời mái nhà quy mô lớn",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Tập đoàn Điện lực Việt Nam ban hành Quyết định số 1382 về yêu cầu kỹ thuật và quy trình nghiệm thu kết nối điện mặt trời mái nhà đấu nối từ trung áp trở lên và có bán điện lên lưới. So với Quyết định 378, quy định mới thu hẹp phạm vi yêu cầu kết nối giám sát, điều khiển và công khai quy trình nghiệm thu 8 bước. Công ty điện lực là đầu mối hướng dẫn và phối hợp nghiệm thu trong 5 ngày làm việc kể từ khi nhận đề nghị. Đại diện EVN cho biết sẽ công khai thông tin để thực hiện hiệu quả quy định.",
+  "category": "kinh-te",
+  "keywords": [
+   "EVN",
+   "điện mặt trời mái nhà",
+   "Quyết định 1382",
+   "nghiệm thu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "db6f9923ac9e8da9",
+  "url": "https://tuoitre.vn/dong-nai-thong-qua-chu-truong-thanh-lap-khu-kinh-te-dac-biet-long-thanh-100261209154311249.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T10:07:30.626165+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Đồng Nai thông qua chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
+  "title_vi": "Đồng Nai thông qua chủ trương thành lập Khu kinh tế đặc biệt Long Thành",
+  "summary_vi": "Ngày 9 tháng 12, HĐND thành phố Đồng Nai khóa I, kỳ họp thứ 8, biểu quyết thông qua các nghị quyết về thành lập đơn vị hành chính gắn với Khu kinh tế đặc biệt Long Thành và đề án đề nghị công nhận phường Long Thành là khu kinh tế đặc biệt. Phường Long Thành hình thành từ 15 đơn vị hành chính, rộng 918,201 km² và hơn 367.000 dân. Tổng số đơn vị cấp xã của thành phố giảm từ 95 xuống 81. Khu kinh tế được định hướng theo 3 trụ cột: trung tâm tài chính quốc tế hàng không, khu kinh tế hàng không, khu thương mại tự do và trung tâm mua sắm miễn thuế quốc tế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "Long Thành",
+   "khu kinh tế đặc biệt",
+   "HĐND"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "13b3c591eaff6480",
+  "url": "https://thanhnien.vn/lai-tau-chien-xe-tang-tiem-kich-tai-trien-lam-quoc-phong-2026-185261209160529907.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T10:06:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "‘Lái’ tàu chiến, xe tăng, tiêm kích tại Triển lãm Quốc phòng 2026",
+  "title_vi": "Trải nghiệm lái mô phỏng tàu chiến, xe tăng, tiêm kích tại Triển lãm Quốc phòng 2026",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 ở sân bay Gia Lâm, Hà Nội, khách tham quan có thể trải nghiệm buồng lái mô phỏng tàu chiến, xe tăng T-54 và tiêm kích MiG-21 do Viettel High Tech phát triển. Triển lãm mở cửa miễn phí cho người dân vào ngày 12 và 13 tháng 12. Lần đầu tiên Viettel cho công chúng trải trực tiếp hệ thống mô phỏng xe tăng T-54B/T-55 với cơ cấu chuyển động 6 bậc tự do.",
+  "category": "thoi-su",
+  "keywords": [
+   "Triển lãm Quốc phòng",
+   "Viettel",
+   "Gia Lâm",
+   "mô phỏng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "c8afc41b8b92e23a",
+  "url": "https://www.spiegel.de/ausland/israel-knesset-kippt-kernstueck-von-benjamin-netanyahus-justizreform-a-b8e3ca81-29d1-4132-b9ab-3f06b85673e7#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-09T10:03:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Israel: Knesset kippt Kernstück von Benjamin Netanyahus Justizreform",
+  "title_vi": "Quốc hội Israel bác bỏ phần cốt lõi trong cải cách tư pháp của ông Netanyahu",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, trong quyết định lập pháp đầu tiên sau cuộc bầu cử quốc hội, Knesset của Israel đã hủy bỏ các phần quan trọng của gói cải cách tư pháp do Thủ tướng Benjamin Netanyahu đề xuất. Cải cách này từng gây chia rẽ sâu sắc trong xã hội Israel. Báo Der Spiegel gọi ông Netanyahu là thủ tướng sắp mãn nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Knesset",
+   "Netanyahu",
+   "cải cách tư pháp"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "3199a76df92c9dcf",
+  "url": "https://www.vietnamplus.vn/vbf-2026-thu-hep-khoang-cach-tu-nghi-quyet-cai-cach-den-thuc-thi-tai-co-so-post1153532.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T10:00:46+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "VBF 2026: Thu hẹp khoảng cách từ nghị quyết cải cách đến thực thi tại cơ sở",
+  "title_vi": "VBF 2026: Doanh nghiệp kiến nghị thực thi chính sách nhất quán, nhất là thuế và hải quan",
+  "summary_vi": "Ngày 9 tháng 12, tại Diễn đàn Doanh nghiệp Việt Nam thường niên 2026, cộng đồng doanh nghiệp kiến nghị tăng tính nhất quán, minh bạch và khả năng dự báo trong thực thi chính sách, nhất là thuế và hải quan. Theo VCCI, đợt tổng rà soát kéo dài 7 tháng đã xem xét gần 44.000 văn bản và xử lý ngay hơn 6.200 văn bản. Chủ tịch VCCI Phạm Quang Dũng cho rằng doanh nghiệp cảm nhận qua số lần đi lại, số ngày chờ và số giấy tờ phải nộp. Đại diện Ngân hàng Thế giới cũng nhấn mạnh sự thực thi nhất quán giữa các bộ, ngành và địa phương.",
+  "category": "kinh-te",
+  "keywords": [
+   "VBF 2026",
+   "VCCI",
+   "Ngân hàng Thế giới",
+   "thuế",
+   "hải quan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b85ba030e594396f",
+  "url": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T10:00:11+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Tesla posts a sales rebound in China, easing downturn concern in world’s largest EV market",
+  "title_vi": "Doanh số Tesla tại Trung Quốc phục hồi mạnh, giảm lo ngại về đà suy giảm",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, Tesla ghi nhận doanh số tại Trung Quốc tăng mạnh trong tháng trước. Nhà máy Thượng Hải bán 54.591 xe cho khách hàng nội địa, gấp hơn sáu lần mức 8.817 xe của tháng Mười, theo Hiệp hội Xe du lịch Trung Quốc. Tuy vậy, con số này vẫn giảm 25,4% so với cùng kỳ năm trước.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tesla",
+   "Trung Quốc",
+   "xe điện",
+   "Thượng Hải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "987b939eb7e40c41",
+  "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+  "source_id": "npr",
+  "published_at": "2026-12-09T10:00:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Syrians celebrate the anniversary of the fall of a dictator",
+  "title_vi": "Người Syria kỷ niệm hai năm ngày chế độ Assad sụp đổ",
+  "summary_vi": "Ngày 8 tháng 12 (giờ địa phương, thứ Ba), người dân Syria tổ chức diễu hành, bắn pháo hoa và vẫy cờ nhân kỷ niệm hai năm chế độ độc tài Bashar al-Assad sụp đổ. Tại thành phố Homs, Tổng thống Ahmed al-Sharaa đến từ Damascus dự buổi cầu nguyện lúc rạng sáng. Nhiều người vẫn khó khăn về tài chính và lo ngại chia rẽ giáo phái sau 14 năm chết chóc và đàn áp. Các nhóm nhân quyền cho biết chế độ Assad đã giết ít nhất 300.000 người Syria, còn Liên Hợp Quốc cho biết 90% dân số sống trong nghèo đói.",
+  "category": "the-gioi",
+  "keywords": [
+   "Syria",
+   "Bashar al-Assad",
+   "Homs",
+   "Ahmed al-Sharaa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "0b2b53d57fe7aa48",
+  "url": "https://www.france24.com/en/video/20261209-finland-announces-ukraine-aid-deal-amid-russian-military-build-up-on-border",
+  "source_id": "france24",
+  "published_at": "2026-12-09T09:57:49+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Finland announces Ukraine aid deal amid Russian military build-up on border",
+  "title_vi": "Phần Lan công bố gói viện trợ Ukraine khi Nga tăng cường quân sự gần biên giới",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Phần Lan công bố gói viện trợ quân sự mới cho Ukraine trị giá hàng trăm triệu euro. Cùng lúc, Nga đang tăng cường hiện diện quân sự gần biên giới đông bắc của NATO. Ảnh vệ tinh do Reuters thu thập cho thấy việc xây dựng đang diễn ra tại 5 địa điểm gần biên giới Phần Lan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Phần Lan",
+   "Ukraine",
+   "Nga",
+   "NATO",
+   "viện trợ quân sự"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "bf766bc76077ef6b",
+  "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests",
+  "source_id": "france24",
+  "published_at": "2026-12-09T09:56:27+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Israel's Eisenkot seeks deal with ultra-Orthodox party as Netanyahu calls for protests",
+  "title_vi": "Ông Eisenkot tìm thỏa thuận với đảng cực đoan chính thống khi ông Netanyahu kêu gọi biểu tình",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, ông Gadi Eisenkot, cựu tổng tham mưu trưởng quân đội Israel, chuẩn bị đối mặt cuộc bỏ phiếu tín nhiệm chính phủ mới tại Quốc hội vào thứ Năm. Ông sắp hoàn tất thỏa thuận liên minh với một đảng cực đoan chính thống, nhưng việc này khiến một nghị sĩ bỏ đi và làm vị thế của ông yếu hơn. Ông Benjamin Netanyahu đang tìm cách cản trở nỗ lực lập chính phủ của đối thủ và kêu gọi biểu tình vào thứ Tư.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "Knesset"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/09/israel-la-knesset-se-reunira-jeudi-pour-un-vote-de-confiance-sur-la-formation-d-un-gouvernement-par-gadi-eisenkot_6819753_3210.html",
+    "title_orig": "Israël : la Knesset se réunira jeudi pour un vote de confiance sur la formation d’un gouvernement par Gadi Eisenkot"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+    "title_orig": "El Parlamento de Israel votará este jueves el Gobierno de Eisenkot que desbancaría a Netanyahu"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5",
+    "title_orig": "Israel's Knesset set to hold confidence vote on new Eisenkot government on Thursday"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVD92RCLVD9UHBI013M.html?ref=rss",
+    "title_orig": "イスラエル新政権、10日信任投票へ ネタニヤフ氏「あきらめない」"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "55b3f34019f969d3",
+  "url": "https://www.vietnamplus.vn/nang-chat-dong-von-fdi-gia-tang-gia-tri-viet-trong-chuoi-cung-ung-toan-cau-post1153528.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T09:48:35+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Nâng chất dòng vốn FDI, gia tăng giá trị Việt trong chuỗi cung ứng toàn cầu",
+  "title_vi": "Nâng chất dòng vốn FDI, gia tăng giá trị Việt trong chuỗi cung ứng toàn cầu",
+  "summary_vi": "Ngày 9 tháng 12, tại Diễn đàn Doanh nghiệp Việt Nam thường niên 2026 ở Hà Nội, vấn đề thu hút đầu tư nước ngoài theo hướng chất lượng được đặt ở vị trí trung tâm. Bộ trưởng Bộ Tài chính Ngô Văn Tuấn nói định hướng là thu hút có chọn lọc, gắn ưu đãi với chuyển giao công nghệ và liên kết với doanh nghiệp Việt. Theo Ngân hàng Thế giới, năng suất lao động ở doanh nghiệp FDI cao hơn khoảng 70% so với doanh nghiệp trong nước cùng quy mô. Chỉ khoảng 1 trên 6 doanh nghiệp Việt Nam có kết nối với thị trường toàn cầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "FDI",
+   "VBF 2026",
+   "Ngô Văn Tuấn",
+   "Ngân hàng Thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "7e3d318060f2d39e",
+  "url": "https://www.vietnamplus.vn/ca-nuoc-da-co-gan-90-trieu-nguoi-dan-duoc-kham-suc-khoe-dinh-ky-mien-phi-post1153518.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-09T09:48:13+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Cả nước đã có gần 90 triệu người dân được khám sức khỏe định kỳ miễn phí",
+  "title_vi": "Cả nước có gần 90 triệu người được khám sức khỏe định kỳ miễn phí",
+  "summary_vi": "Chiều 9 tháng 12, tại họp báo của Bộ Y tế ở Hà Nội, Thứ trưởng thường trực Vũ Mạnh Hà cho biết tính đến ngày 23 tháng 11 năm 2026, cả nước có khoảng 89,3 triệu người được khám sức khỏe định kỳ hoặc khám sàng lọc, đạt tỷ lệ 87%. Một số địa phương như Đồng Tháp, Vĩnh Long, Quảng Ninh, Thái Nguyên, Cà Mau đã hoàn thành sớm mục tiêu. Cổng dữ liệu sức khỏe đã tiếp nhận hơn 22,24 triệu hồ sơ khám sức khỏe định kỳ.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "khám sức khỏe định kỳ",
+   "Vũ Mạnh Hà",
+   "Sổ sức khỏe điện tử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "188910e673bd2365",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-09T09:45:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+  "title_vi": "Morgan Stanley hạ dự báo giá dầu do lo ngại dư cung năm 2027",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, Morgan Stanley hạ dự báo giá dầu Brent quý một năm 2027 xuống 95 USD một thùng, từ mức 100 USD trước đó. Ngân hàng này dự báo thị trường toàn cầu có thể dư cung khoảng 2,8 triệu thùng mỗi ngày trong năm 2027. Tuy vậy, mức dự báo vẫn cao hơn khoảng 10 USD so với giá dầu kỳ hạn quý một, khoảng 86 USD, vì rủi ro vận tải dầu ở eo biển Hormuz vẫn cao do các vụ tấn công tàu chở dầu. Công ty tư vấn Rystad Energy cho rằng mức dư cung có thể lên tới 5 triệu thùng mỗi ngày, còn Goldman Sachs dự báo khoảng 2 triệu thùng mỗi ngày.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Morgan Stanley",
+   "giá dầu Brent",
+   "eo biển Hormuz",
+   "dư cung"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "48a8b8081a43e8ab",
+  "url": "https://thanhnien.vn/dung-quat-huong-toi-trung-tam-cong-nghiep-nang-luong-quoc-gia-185261209165134944.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T09:42:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Dung Quất hướng tới trung tâm công nghiệp - năng lượng quốc gia",
+  "title_vi": "Dung Quất hướng tới trung tâm công nghiệp - năng lượng quốc gia",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, Quảng Ngãi có lợi thế phát triển trung tâm công nghiệp - năng lượng quốc gia dựa trên Nhà máy lọc dầu Dung Quất. Theo Tổng công ty Lọc hóa dầu Việt Nam (BSR), 10 tháng năm 2026 nhà máy sản xuất 6,81 triệu tấn sản phẩm, doanh thu hợp nhất 188.896 tỷ đồng, lợi nhuận sau thuế 27.029 tỷ đồng. BSR tính cần huy động khoảng 16,1 đến 20,5 tỷ USD, trong đó 14 đến 17,5 tỷ USD đến năm 2030, và kiến nghị 10 nhóm cơ chế đặc thù. Trọng tâm là dự án nâng cấp, mở rộng nhà máy với tổng mức đầu tư 36.397 tỷ đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Dung Quất",
+   "BSR",
+   "Quảng Ngãi",
+   "lọc dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "46e9aa61b5d7703b",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRUdqNkNwMTdHRUpRMUIwSEgzR20xYnFMb2FRQ1ZWa3l1aUtvb2hHcVVGaFRCTENQdHplUVRlMDVqaVloQ3VxRGRWMFVNLV9XRFlDQkxudTEzUUs3VVVVem9pZi1sczA2QjNoZElBeE4wLUtUOUJQU3BaQ3F4NVNYMHNZbGRaOWNqWHRQbGdUSlhFZmVoLUo3Q09RS1laYUUwSUE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-09T09:37:16+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Cập nhật giá xăng dầu trong nước, thế giới hôm nay 9.12.2026",
+  "title_vi": "Cập nhật giá xăng dầu trong nước và thế giới ngày 9.12.2026",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, một bài báo cập nhật giá xăng dầu trong nước và trên thế giới trong ngày. Dữ liệu cung cấp chỉ có tiêu đề, không có số liệu cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "thị trường trong nước",
+   "thị trường thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "8b772c1d4fe79621",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T09:35:04+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Philippine court orders senator’s arrest before Duterte impeachment verdict",
+  "title_vi": "Tòa án Philippines ra lệnh bắt Thượng nghị sĩ Legarda trước phiên biểu quyết luận tội bà Duterte",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, một tòa án Philippines đã ra lệnh bắt Thượng nghị sĩ Loren Legarda với cáo buộc tham nhũng và biển thủ. Điều này làm phức tạp thêm khả năng bà tham gia cuộc bỏ phiếu sắp tới về việc kết tội Phó Tổng thống Sara Duterte-Carpio trong phiên xét xử luận tội. Bà Legarda vắng mặt tại phiên xét xử từ tháng 8, khi nghỉ chữa bệnh và rời khỏi đất nước ngay sau khi Thanh tra chính phủ thông báo điều tra bà.",
+  "category": "the-gioi",
+  "keywords": [
+   "Philippines",
+   "Loren Legarda",
+   "Sara Duterte",
+   "luận tội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "9edf8e80261e7465",
+  "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T09:33:43+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+  "title_vi": "Neuralese, \"ngôn ngữ\" của AI mà Microsoft cảnh báo, là gì?",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Al Jazeera giải thích về neuralese, một ngôn ngữ toán học chỉ máy móc hiểu được. Theo bài báo, ngôn ngữ này nằm ngoài khả năng hiểu của con người nên việc giám sát AI trở nên rất khó khăn. Microsoft đang đưa ra cảnh báo về vấn đề này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "neuralese",
+   "AI",
+   "Microsoft",
+   "giám sát"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss",
+    "title_orig": "Microsoft und Anthropic: Jetzt drängen die Techbosse selbst auf strengere KI-Regeln"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3BkWlJwaUR4eFhXM3A0SkRTWGU2VVB3TUh4RnQwV2xSY3o1ZnVoN1ZZV1RDR2dTZjJjYUNTNWNNY0RjdUlJSWZDblZ3djF1MHd6cXZOTThLdHNITVEzVURyR0JBcWZTTlRPUnVsQ3RiTVUtN3FnNUN0NUN1MUFER3ZLdHMwc0xDQ1JnQV9zeU96TWJ3M2RQT25YRVBUdlhhbDBBYnMwcDVBWm0w?oc=5",
+    "title_orig": "Microsoft’s Smith warns of AI agents’ secret language"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "76d9cf162fb1ced3",
+  "url": "https://dantri.com.vn/lao-dong-viec-lam/tphcm-de-xuat-dong-bhxh-bat-buoc-doi-voi-xe-om-cong-nghe-20261209130643380.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T09:32:01+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "TPHCM đề xuất đóng BHXH bắt buộc đối với xe ôm công nghệ",
+  "title_vi": "TPHCM đề xuất đóng BHXH bắt buộc đối với xe ôm công nghệ",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, UBND TPHCM giao Sở Nội vụ xin ý kiến Bộ Nội vụ về lộ trình nghiên cứu mở rộng đối tượng đóng bảo hiểm xã hội bắt buộc cho tài xế xe công nghệ hai bánh có việc làm, thu nhập ổn định. Thành phố cũng giao các sở rà soát mức đóng, cách thu nộp và quan hệ giữa tài xế với doanh nghiệp nền tảng. Khảo sát của Liên đoàn Lao động TPHCM với 141 tài xế cho thấy 93,6% coi lái xe công nghệ là công việc chính, và 73,8% từng gặp va chạm hoặc tai nạn giao thông.",
+  "category": "thoi-su",
+  "keywords": [
+   "TPHCM",
+   "bảo hiểm xã hội",
+   "xe ôm công nghệ",
+   "tài xế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "8d839b9b8214808c",
+  "url": "https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T09:30:08+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Has China’s 25-month gold-buying streak made it the world’s No 3 holder?",
+  "title_vi": "Trung Quốc mua vàng 25 tháng liên tiếp, có thể thành nước nắm giữ vàng lớn thứ ba thế giới",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, số liệu của Hội đồng Vàng Thế giới cho thấy Trung Quốc có thể đã vượt Ý và Pháp, trở thành nước dự trữ vàng chính thức lớn thứ ba thế giới trong tháng 11. Ngân hàng Trung ương Trung Quốc cho biết ngày 8 tháng 12 rằng đã mua 640.000 ounce vàng trong tháng 11, tương đương gần 20 tấn. Đây là tháng thứ 25 liên tiếp mua vàng. Giới phân tích cho rằng đó là do nỗ lực đa dạng hóa dự trữ và thặng dư thương mại kỷ lục.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trung Quốc",
+   "vàng",
+   "dự trữ",
+   "Ngân hàng Trung ương Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "eaaaf5936a65fb4e",
+  "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T09:06:06+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+  "title_vi": "Nỗ lực giành lại chủ quyền của Iraq gây chia rẽ Thổ Nhĩ Kỳ và Iran",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, Al Jazeera cho biết nỗ lực giành lại chủ quyền của Iraq đang khiến Thổ Nhĩ Kỳ và Iran có quan điểm khác nhau. Ankara thấy cơ hội từ một Baghdad mạnh hơn, trong khi Tehran lo mất ảnh hưởng vào tay Washington.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Thổ Nhĩ Kỳ",
+   "Iran"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "9d2ec11335f06de4",
+  "url": "https://dantri.com.vn/phap-luat/vu-muon-lam-nhanh-thu-tuc-dat-dai-phai-qua-co-khoi-to-31-bi-can-20261209152227177.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T09:05:11+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Vụ muốn làm nhanh thủ tục đất đai phải qua \"cò\": Khởi tố 31 bị can",
+  "title_vi": "Đắk Lắk khởi tố 31 bị can trong vụ \"cò\" đất đai và cán bộ nhũng nhiễu",
+  "summary_vi": "Ngày 9 tháng 12, tại Kỳ họp thứ 3 HĐND tỉnh Đắk Lắk khóa XI, Viện trưởng Viện kiểm sát tỉnh Phạm Trung Thuận báo cáo về vụ án liên quan cán bộ quản lý đất đai và môi giới hồ sơ đất. Theo báo cáo, một số cán bộ gây khó khăn, kéo dài xử lý hồ sơ, khiến người dân phải đưa tiền cho \"cò\" để được giải quyết nhanh. Công an tỉnh đã khởi tố 31 bị can về các tội như nhận hối lộ, đưa hối lộ, môi giới hối lộ và lừa đảo chiếm đoạt tài sản. Năm 2026, tỉnh khởi tố hơn 2.000 vụ với 4.210 bị can.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "đất đai",
+   "hối lộ",
+   "khởi tố"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "a536c7410d380112",
+  "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+  "source_id": "theverge",
+  "published_at": "2026-12-09T09:03:19+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Spotify is cutting 5 percent of its global workforce",
+  "title_vi": "Spotify cắt giảm 5% nhân sự toàn cầu",
+  "summary_vi": "Ngày 9 tháng 12, Spotify thông báo sa thải khoảng 400 nhân viên, tương đương khoảng 5% lực lượng lao động toàn cầu. Thêm 250 người có thể mất việc vào năm sau, tùy thuộc vào việc tham vấn hội đồng lao động. Hai giám đốc điều hành chung Alex Norström và Gustav Söderström cho biết công ty vẫn kinh doanh tốt nhưng ngành đang trải qua thay đổi lớn nhất kể từ thời vi phạm bản quyền và chuyển sang di động. Spotify cũng đóng văn phòng ở Hà Lan và giảm quy mô kỹ sư ở Đức. Đây là đợt sa thải đáng kể đầu tiên kể từ năm 2023, khi công ty cắt hơn 2.000 người qua ba đợt.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Spotify",
+   "sa thải",
+   "Alex Norström",
+   "Gustav Söderström",
+   "Hà Lan"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5",
+    "title_orig": "Music streaming giant Spotify cuts 5% of jobs as industry shifts"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "249889996523a0d9",
+  "url": "https://www.france24.com/en/europe/20261209-iranian-british-man-charged-with-carrying-out-surveillance-for-tehran",
+  "source_id": "france24",
+  "published_at": "2026-12-09T08:55:07+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Iranian-British man charged with carrying out surveillance for Tehran",
+  "title_vi": "Người đàn ông mang hai quốc tịch Anh - Iran bị buộc tội theo dõi nhân viên ngoại giao cho Tehran",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, ông Siavash Rastinifard, 45 tuổi, mang hai quốc tịch Anh và Iran, sẽ ra tòa ở London vào ngày 10 tháng 12 với cáo buộc hỗ trợ cơ quan tình báo nước ngoài. Công tố Anh cho biết ông bị cáo buộc theo dõi nhân viên Bộ Ngoại giao, Khối Thịnh vượng chung và Phát triển, và cảnh sát cho biết vụ việc liên quan đến Iran. Ông bị bắt ngày 2 tháng 12, cùng ngày với một phụ nữ 28 tuổi đã được tại ngoại với điều kiện nghiêm ngặt. Cảnh sát cho biết không có dấu hiệu về mối đe dọa trực tiếp hoặc sắp xảy ra với công chúng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Iran",
+   "gián điệp",
+   "Rastinifard",
+   "London"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5",
+    "title_orig": "UK summons Iranian ambassador after man charged with spying on foreign office staff"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "d01505d5d76eed47",
+  "url": "https://www.spiegel.de/wirtschaft/unternehmen/ulrich-siegmund-die-furcht-der-wirtschaft-vor-der-afd-regierung-a-45c8f753-467c-4046-8a6e-3d30358b13c9#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-09T08:51:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Ulrich Siegmund: Die Furcht der Wirtschaft vor der AfD-Regierung",
+  "title_vi": "Giới doanh nghiệp lo ngại khi ông Ulrich Siegmund của đảng AfD muốn làm thủ hiến bang Sachsen-Anhalt",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, tạp chí Der Spiegel của Đức cho biết ông Ulrich Siegmund muốn làm thủ hiến bang Sachsen-Anhalt và thay đổi mạnh nền kinh tế của bang. Các doanh nhân và hiệp hội ngành nghề lo ngại điều xấu có thể xảy ra. Theo bài báo, một số người không còn dám nói công khai về mối lo này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ulrich Siegmund",
+   "AfD",
+   "Sachsen-Anhalt",
+   "Đức",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "cffa3a34cff2645c",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDE0UzE4UTZueWxqbVB2akRLQjhDYnFFNnlMSm1ObFZuSHpsLUthRGJ0UE04aHZxM3ZCNlBSMGJXZTU3Q3VjVTZvNVd2Q29FODVzUC1vd3d3TTI0ZjdTQ2I0NXQySFlNU0otcjZuVzFkUXBGbVFOQldFR3NSY2RpQVdzZ200NVZ5RGc?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-09T08:48:53+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Trump doesn’t want Ukraine to win the war, Zelensky says",
+  "title_vi": "Ông Zelensky nói ông Trump không muốn Ukraine thắng trong cuộc chiến",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, CNN dẫn lời Tổng thống Ukraine Volodymyr Zelensky cho rằng ông Donald Trump không muốn Ukraine giành chiến thắng trong cuộc chiến với Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Trump",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "2bbf948a20fbe1bb",
+  "url": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
+  "source_id": "scmp",
+  "published_at": "2026-12-09T08:30:10+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
+  "title_vi": "Alibaba tái cơ cấu theo hướng AI, hợp nhất các nhóm phần mềm doanh nghiệp",
+  "summary_vi": "Ngày 9 tháng 12, CEO Alibaba Eddie Wu Yongming thông báo gộp mảng phần mềm làm việc và phần mềm cho nhà phát triển thành một đơn vị AI doanh nghiệp mới. Đơn vị này nằm dưới Alibaba Token Hub, nhóm cấp cao lập hồi tháng 3 cho các đơn vị AI. Đơn vị mới gồm bốn nhóm: DingTalk, QwenWork, Qoder và Lingyang.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Alibaba",
+   "trí tuệ nhân tạo",
+   "Eddie Wu",
+   "DingTalk"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "8d23eb3ea0ea958b",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Diesel-Premiums-Triple-as-Buyers-Scramble-to-Secure-2027-Supplies.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-09T08:30:00+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
+  "title_vi": "Phí bảo hiểm dầu diesel châu Á tăng gấp ba khi người mua giành nguồn cung năm 2027",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, dẫn Reuters, các nhà máy lọc dầu Bắc Á đang bán diesel và nhiên liệu máy bay giao năm 2027 với mức phí cao hơn đáng kể so với năm nay. Phí diesel từ Nhật Bản, Đài Loan và Hàn Quốc cao gấp tới ba lần, còn nhiên liệu máy bay gần gấp đôi. Formosa Petrochemical của Đài Loan chốt giá diesel cao hơn chuẩn Singapore khoảng 1,5 USD một thùng, so với 0,8 đến 0,9 USD năm nay. Tháng trước, lượng dầu thô nhập khẩu đường biển vào châu Á đạt mức cao nhất trong số liệu của Kpler từ năm 2013.",
+  "category": "kinh-te",
+  "keywords": [
+   "diesel",
+   "châu Á",
+   "Formosa Petrochemical",
+   "nhiên liệu máy bay"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "e9923d07ac458c62",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-09T08:12:47+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Boeing prepares to issue layoff notices amid 737 production problems",
+  "title_vi": "Boeing chuẩn bị gửi thông báo sa thải giữa lúc sản xuất dòng 737 gặp trục trặc",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, hãng tin Reuters đưa tin hãng máy bay Boeing đang chuẩn bị gửi thông báo sa thải nhân viên. Việc này diễn ra trong bối cảnh sản xuất dòng máy bay 737 gặp vấn đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "Boeing",
+   "737",
+   "sa thải",
+   "Reuters"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "c376e18c93f38dfc",
   "url": "https://tuoitre.vn/kinh-te-tang-truong-nguoi-dan-van-de-dat-chi-tieu-100261209124411501.htm",
   "source_id": "tuoitre",
@@ -79,7 +738,13 @@
    "Gilberto Teodoro"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/week-asia/politics/article/3377424/what-new-philippine-vietnam-military-pact-means-south-china-sea-disputes",
+    "title_orig": "What new Philippine-Vietnam military pact means for South China Sea disputes"
+   }
+  ],
   "focus": false
  },
  {
@@ -132,6 +797,26 @@
   "importance": 5,
   "related": [],
   "focus": true
+ },
+ {
+  "id": "505fd00ef660886a",
+  "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-09T07:58:31+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+  "title_vi": "Tin tặc tấn công chuỗi siêu thị lớn nhất Australia, Woolworths đóng mua sắm trực tuyến",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12, Woolworths, chuỗi bán lẻ thực phẩm hàng đầu Australia, đã đóng kênh mua sắm trực tuyến sau khi tin tặc xâm nhập cơ sở dữ liệu có 14 triệu hồ sơ khách hàng. Al Jazeera cho biết các vụ tấn công mạng có sử dụng AI đang gia tăng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Woolworths",
+   "Australia",
+   "tấn công mạng",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
  },
  {
   "id": "cad42bf1f30a9d4c",
@@ -234,7 +919,13 @@
    "Araghchi"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+    "title_orig": "Iran’s Araghchi visits Iraq amid US war: Why it matters"
+   }
+  ],
   "focus": true
  },
  {
@@ -284,6 +975,31 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVD92H7WVD9UTIL024M.html?ref=rss",
     "title_orig": "北朝鮮から弾道ミサイルの可能性のあるものが発射 すでに落下か"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/asia-pacific/20261209-north-korea-launches-suspected-missile-towards-sea-seoul-military-says",
+    "title_orig": "North Korea launches ballistic missiles towards sea, Seoul's military says"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUWJFWTMtaWJkQ0V2UlExWGpsbFNXOS1uUGhZa21Fb2o5RV9PVURBY3lQNXRsOU94UUNsY09KS3QydlJ3MmVfTzJBVmxGTHRQU1dDOFFFZW5YQQ?oc=5",
+    "title_orig": "BREAKING NEWS: No damage reported from suspected N. Korean ballistic missile launches"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says",
+    "title_orig": "North Korea fires multiple ballistic missiles towards East Sea, Seoul says"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/09/la-coree-du-nord-a-tire-plusieurs-missiles-balistiques-en-direction-de-la-mer-du-japon-selon-l-armee-sud-coreenne_6819763_3210.html",
+    "title_orig": "La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/nordkorea-feuert-mehrere-kurzstreckenraketen-ab-a-43f9da44-12d9-46e2-8cbd-bdc7fb276432#ref=rss",
+    "title_orig": "Nordkorea feuert mehrere Kurzstreckenraketen ab"
    }
   ],
   "focus": false
@@ -379,7 +1095,18 @@
    "đình công"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261209-lebanese-army-reopens-roads-blocked-by-hezbollah-supporters",
+    "title_orig": "Lebanese army reopens roads blocked by Hezbollah supporters"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/09/liban-des-partisans-du-hezbollah-bloquent-de-grands-axes-pour-protester-contre-les-autorites_6819764_3210.html",
+    "title_orig": "Liban : des partisans du Hezbollah bloquent brièvement des routes à Beyrouth pour protester contre les autorités"
+   }
+  ],
   "focus": false
  },
  {
@@ -566,6 +1293,51 @@
    "giá dầu Brent"
   ],
   "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYkJnQ28tSU5UNU9jLTkwbkt3T3hyTEc2R2tEVlo1MWpnc0FIZEJTSmFkRDk3RzAxWXFWTk5YbUQyYUg4VDc5SmE5S09icHI3TndsRF9Zd0xkdllackUzNHMycDRlQS1hQ3o5cnQ0bDNZRFFhTjZsZ2R1X1gyRFBXV0pVQ2xuLUkxT1Q3cFlPLUtBU1dLVU1qOUROMnlXdk9paEdLTmNrUXhyTGtGaUFoUjdYOA?oc=5",
+    "title_orig": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs"
+   }
+  ],
+  "focus": true
+ },
+ {
+  "id": "3bf550f7cd074c9e",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHVmcXZyY2pNRUF4bDdLbGkyRnE2SHhkM2ktSndzZ0haamZsUEZoQ0diVTFxTkp1YnUtdk1jWWc1M3JvVG9zcHBnR0ZXTllLYVFLanhKYVFhcTZGYUtfYWdxdW44TURmbDJKRVdfeXdCYi1DSDNPNWIzQVJZeHdUZ2pVYWp3ZkZISVN3ZlJPTmlEOFhBcmIyejBsTzc4UWFTRmx4Nk5tb0x6eVR1SzJsb21vbUh4Zw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-09T06:38:04+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Nigeria's Dangote group plans $68 billion expansion across Africa",
+  "title_vi": "Tập đoàn Dangote của Nigeria lên kế hoạch mở rộng 68 tỷ USD tại châu Phi",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, Reuters đưa tin tập đoàn Dangote của Nigeria có kế hoạch mở rộng đầu tư trị giá 68 tỷ USD trên khắp châu Phi. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "Dangote",
+   "Nigeria",
+   "châu Phi",
+   "đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "e181d7f33b218435",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFpiMjdodnl3eVVaQzNfdUw4NlBjdVRRRy1MTFJ0bDNXbHl1aEphLVBzUGRXd2tRNklsV3lReWZGQ0VxczRMQVZ4NC1kUll6SFh3WVBiakJ2Z3kyR1oyY2VPZ3pQeEUxZ0x2Vko4eTdpX21QenZRWEFfS2JNUWF2MlFyOUFMTEt5MEJoNzJtSkZ4Z01qTmZKYlJ5X1Njdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-09T06:34:20+00:00",
+  "fetched_at": "2026-12-09T10:07:30.626165+00:00",
+  "title_orig": "Giá xăng, dầu trong nước giảm bao nhiêu từ đầu tháng 11 đến nay?",
+  "title_vi": "Giá xăng, dầu trong nước giảm bao nhiêu từ đầu tháng 11 đến nay?",
+  "summary_vi": "Theo tin đăng ngày 9 tháng 12 năm 2026, một bài báo tổng hợp mức giảm của giá xăng dầu trong nước từ đầu tháng 11 đến thời điểm đăng. Dữ liệu cung cấp chỉ có tiêu đề, không có số liệu cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "trong nước",
+   "giảm giá"
+  ],
+  "importance": 5,
   "related": [],
   "focus": true
  },
@@ -647,7 +1419,13 @@
    "Đối tác chiến lược"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tao-dong-luc-moi-cho-quan-he-doi-tac-chien-luoc-viet-nam-sec-post1153524.vnp",
+    "title_orig": "Tạo động lực mới cho quan hệ Đối tác Chiến lược Việt Nam-Séc"
+   }
+  ],
   "focus": false
  },
  {
@@ -717,6 +1495,16 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
     "title_orig": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+    "title_orig": "Iran-backed Houthi rebels strike skyscraper in Saudi capital"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-09/al-menos-13-heridos-en-un-ataque-de-los-huties-contra-la-torre-del-kingdom-center-de-riad-la-capital-de-arabia-saudi.html",
+    "title_orig": "Al menos 13 heridos en un ataque de los hutíes contra la torre del Kingdom Center de Riad, la capital de Arabia Saudí"
    }
   ],
   "focus": true
@@ -796,7 +1584,13 @@
    "dịch bệnh"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
+    "title_orig": "India quarantines over 400 people after Nipah outbreak deaths"
+   }
+  ],
   "focus": false
  },
  {
@@ -1410,7 +2204,13 @@
    "Glassnode"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/economy/2231721",
+    "title_orig": "Trump’s media company shares fall to record low amid Bitcoin price collapse — FT"
+   }
+  ],
   "focus": false
  },
  {
@@ -1455,6 +2255,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5",
     "title_orig": "Trump aide emailed Fed’s board urging lower rates"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/economia/2026-12-09/trump-escribio-a-los-miembros-de-la-reserva-federal-para-exigir-que-bajen-tipos-en-la-reunion-de-hoy.html",
+    "title_orig": "Trump escribió a los miembros de la Reserva Federal para exigir que bajen tipos en la reunión de hoy"
    }
   ],
   "focus": false
@@ -1861,6 +2666,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/chatgpt-bi-kien-lien-quan-vu-tan-cong-truong-hoc-tai-canada-post1153438.vnp",
     "title_orig": "ChatGPT bị kiện liên quan vụ tấn công trường học tại Canada"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/canada-chatbot-ai-bi-nghi-tiep-tay-cho-nghi-pham-xa-sung-truong-hoc-20261209154806367.htm",
+    "title_orig": "Canada: Chatbot AI bị nghi \"tiếp tay\" cho nghi phạm xả súng trường học"
    }
   ],
   "focus": false
@@ -2526,6 +3336,11 @@
     "source_id": "nikkei",
     "url": "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal",
     "title_orig": "Samsung makes its biggest AI bet with data center cooling deal"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://cincodias.elpais.com/companias/2026-12-09/samsung-compra-modexus-por-14500-millones-en-la-mayor-adquisicion-de-su-historia.html",
+    "title_orig": "Samsung compra Modexus por 14.500 millones en la mayor adquisición de su historia"
    }
   ]
  },
