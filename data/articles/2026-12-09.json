@@ -161,7 +161,13 @@
    "đàm phán quân sự"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0cxV2loSEl0QnBDcE1kRm9sZVFycWZYUldDcXdtZGMyRWdhcENRUHdqV09zWUUxaV9BS2doZHgzU1UtS1hMUzBMY0dhNlpyVjNNbmdjamlIRktIckNiSV9tTXBvcHFMcHBtWHBHTjhsY01GS1ZXMzVVb1RmY0x1elltYjZwQUVvS0lWTXRmRDJWSEJXQTNTV20temJEeEdnbUoxZHNOcUR6SHNPSUUxMF9xejZBSXJUSFE?oc=5",
+    "title_orig": "Beirut road closures widen as Hezbollah supporters keep up pressure"
+   }
+  ],
   "focus": false
  },
  {
@@ -4894,6 +4900,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/idees/article/2026/12/09/l-onu-est-en-panne-parce-que-tout-est-mis-en-uvre-par-les-deregulateurs-du-droit-international-pour-qu-elle-ne-fonctionne-pas_6819793_3232.html",
     "title_orig": "« L’ONU est en panne parce que tout est mis en œuvre par les dérégulateurs du droit international pour qu’elle ne fonctionne pas »"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+    "title_orig": "UN at stalemate in race to replace Guterres"
    }
   ],
   "focus": false
@@ -6310,6 +6321,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
     "title_orig": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "EU announces economic protection measures"
    }
   ]
  },
