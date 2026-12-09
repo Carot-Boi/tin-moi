@@ -30,7 +30,7 @@
 ### 🎧 Bản tin sáng / tối
 - Khung **"Bản tin để nghe"** ở đầu trang: Claude chọn 6–10 tin quan trọng nhất và viết lại thành bản tin kiểu phát thanh, dài khoảng 4–6 phút.
 - **Bản tin sáng** được tạo ở lần cập nhật đầu tiên trong khoảng 5h–11h, **bản tin tối** trong khoảng 17h–23h (giờ Việt Nam).
-- Bấm **▶ Nghe podcast** để nghe bản tin bằng **giọng người đọc tự nhiên** (file MP3, giọng nữ Hoài My). Có thanh tua, và nghe được khi tắt màn hình điện thoại.
+- Bấm **▶ Nghe podcast** để nghe bản tin bằng **giọng người đọc tự nhiên** (file MP3, giọng nam **Hải Đăng**). Có thanh tua, và nghe được khi tắt màn hình điện thoại.
 - **⬇ Tải MP3** để lưu về máy, nghe offline hoặc gửi cho người khác.
 - **Nghe bằng giọng máy**: đọc bằng giọng có sẵn của điện thoại/máy tính (dùng khi podcast chưa có hoặc lỗi; app tự chuyển sang giọng máy nếu không tải được MP3).
 - Podcast được tạo vài phút sau khi bản tin được viết. Nếu bản tin chưa có podcast, nút sẽ là **▶ Nghe bản tin** (giọng máy).
@@ -44,8 +44,11 @@
 - Tin đã nghe hoặc đã mở bài gốc sẽ có tiêu đề nhạt màu hơn.
 
 ### Nghe đọc
-- Từng tin và "Nghe các tin đang hiển thị" dùng giọng có sẵn của trình duyệt. App tự chọn giọng tự nhiên nhất có trên máy.
-- **Trên máy tính, mở trang bằng trình duyệt Microsoft Edge** sẽ có giọng **Hoài My tự nhiên, giống hệt podcast**, cho mọi tin. Android dùng giọng Google, iPhone dùng giọng Linh.
+- Nút 🔊 từng tin và "Nghe các tin đang hiển thị" đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast), lấy từ máy chủ đọc riêng của app.
+  - Thanh đọc hiện **"Đang tạo giọng…"** trong 1–2 giây đầu nếu tin chưa được đọc trước; phần lớn tin mới đã được đọc sẵn nên phát ngay.
+  - Máy chủ đọc lỗi hoặc quá chậm (quá 25 giây) → app tự đọc tin đó bằng giọng có sẵn của máy.
+  - Tắt trong ⚙ → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy (ví dụ khi mạng yếu).
+- Khi chưa có máy chủ đọc (xem Phần D, "Máy chủ đọc"), app dùng giọng có sẵn của máy và tự chọn giọng tự nhiên nhất. Trên máy tính, trình duyệt Microsoft Edge có giọng Hoài My tự nhiên.
 - **▶ Nghe các tin đang hiển thị**: đọc lần lượt các tin theo bộ lọc hiện tại (ví dụ chỉ "Kinh tế").
 - Thanh điều khiển dưới cùng: **1.0×** (bấm để đổi tốc độ), ⏮ ⏯ ⏭ ⏹.
 - Mặc định app **giữ màn hình sáng** khi đang đọc, vì phần lớn điện thoại sẽ dừng đọc khi tắt màn hình. Có thể tắt trong Cài đặt.
@@ -174,28 +177,35 @@ Chạy thật trên máy cần đăng nhập Claude Code (gõ `claude` → `/log
 | Tóm tắt nhiều/ít tin mỗi lần | `config/settings.yaml` → `select.max_items_per_run` |
 | Ngưỡng điểm để được tóm tắt | `select.min_importance` (1–10) |
 | Giờ bản tin sáng/tối, số tin | `config/settings.yaml` → `digest` |
-| Giọng podcast | `config/settings.yaml` → `podcast.voice`: `vi-VN-HoaiMyNeural` (nữ) hoặc `vi-VN-NamMinhNeural` (nam); `podcast.rate` là tốc độ (ví dụ `"+10%"`) |
+| Giọng podcast | `config/settings.yaml` → `podcast.voice` (mặc định `"Hải Đăng"`). Các giọng khác: Ngọc Huyền, Mai Anh, Thùy Dung (nữ), Thiện Minh, Quang Sơn (nam)… Đổi giọng thì 2 bản tin gần nhất được tạo lại |
+| Giọng nút loa từng tin | `tts.voice` trong `config/settings.yaml` và biến `VOICE` của máy chủ đọc (nhờ Claude đổi) |
 | Tắt podcast | `podcast.provider: off` (web quay về giọng máy) |
-| Đổi sang Azure Speech (chính thức) | Xem mục "Podcast: edge hay Azure" bên dưới |
 | Văn phong dịch / tóm tắt / bản tin | `pipeline/prompts/summarize.md`, `digest.md`; tiêu chí chấm điểm: `rank.md` |
 | Model / mức suy nghĩ | `ai.cli_model_*` (sonnet/opus), `ai.cli_effort_*` (low/medium/high) |
 | Chuyển sang API (khi hết hạn mức Pro) | `ai.provider: anthropic_api`, thêm `anthropic` vào `requirements.txt`, thêm secret `ANTHROPIC_API_KEY` và truyền vào bước "Chạy pipeline" trong `update.yml` |
 
 Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng cấu hình mới. Bạn cũng có thể nhờ Claude sửa.
 
-### Podcast: edge hay Azure
-- **edge** (đang dùng): dịch vụ "Đọc to" của trình duyệt Microsoft Edge. Miễn phí, không cần tài khoản. Nhược điểm: **không chính thức**, Microsoft có thể chặn bất cứ lúc nào. Khi bị chặn, web tự dùng giọng máy, tin tức vẫn chạy bình thường.
-- **azure**: Azure AI Speech, dịch vụ chính thức, **cùng giọng đọc**. Gói miễn phí F0 cho 500.000 ký tự/tháng (app dùng khoảng 250.000). Cần tài khoản Azure (phải xác minh bằng thẻ, không bị trừ tiền nếu chọn gói F0). Cách chuyển:
-  1. portal.azure.com → tạo tài nguyên **Speech** → Pricing tier **Free F0**, Region ví dụ `southeastasia`.
-  2. Mở tài nguyên → **Keys and Endpoint** → sao chép KEY 1.
-  3. Chạy trong PowerShell (dán khoá khi được hỏi):
-     ```powershell
-     gh secret set AZURE_SPEECH_KEY --repo Carot-Boi/tin-moi
-     ```
-     ```powershell
-     gh secret set AZURE_SPEECH_REGION --repo Carot-Boi/tin-moi --body southeastasia
-     ```
-  4. Nhờ Claude đổi `podcast.provider: azure` và thêm hai secret này vào bước "Chạy pipeline" trong `update.yml`.
+### Giọng đọc tự nhiên: hoạt động thế nào
+- Giọng **Hải Đăng** do **VieNeu-TTS** tạo ra. Đây là mô hình AI đọc tiếng Việt mã nguồn mở (giấy phép Apache 2.0), học từ hơn 10.000 giờ giọng đọc. Chạy trên máy tính thường, không cần tài khoản hay khoá của công ty nào.
+- **Podcast** được tạo ngay trên máy chủ GitHub trong lần cập nhật có bản tin mới (bản tin 4 phút mất khoảng 3 phút).
+- **Nút loa từng tin** cần một máy chạy suốt: **máy chủ đọc** trên Hugging Face Space (miễn phí). Bấm loa → máy chủ đọc tin đó và gửi tiếng về dần (nghe sau khoảng 1 giây), rồi lưu lại. Lúc rảnh máy chủ tự đọc trước các tin mới nhất.
+- Máy chủ chỉ đọc tin có trên trang (theo mã tin), người ngoài không dùng nó để đọc văn bản khác được.
+
+### Máy chủ đọc: cài một lần (khoảng 10 phút)
+1. Vào **https://huggingface.co/join** → đăng ký bằng email (miễn phí, **không cần thẻ**) → mở email xác nhận.
+2. Bấm ảnh đại diện (góc phải) → **Settings** → **Access Tokens** → **Create new token**.
+3. Chọn **Token type: Write**, đặt tên `tin-moi` → **Create token** → bấm nút **Copy**.
+4. Mở PowerShell, chạy lệnh dưới (lệnh tự lấy khoá vừa copy, bỏ khoảng trắng thừa):
+   ```powershell
+   (Get-Clipboard -Raw) -replace '\s','' | gh secret set HF_TOKEN --repo Carot-Boi/tin-moi
+   ```
+5. Báo Claude. Claude chạy workflow **"Máy chủ đọc (Hugging Face Space)"**: nó tạo Space `tin-moi-tts` trong tài khoản của bạn, rồi điền địa chỉ máy chủ vào `tts.server` trong `config/settings.yaml`.
+
+Không bao giờ dán khoá vào chat hay vào code. Khoá chỉ nằm trong GitHub Secrets.
+
+### Dự phòng: Azure Speech (chính thức, giọng Hoài My)
+Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **Free F0** trên portal.azure.com (cần thẻ để xác minh, gói F0 không bao giờ tính tiền), lưu khoá bằng `gh secret set AZURE_SPEECH_KEY --repo Carot-Boi/tin-moi` và `gh secret set AZURE_SPEECH_REGION --repo Carot-Boi/tin-moi --body southeastasia`, rồi nhờ Claude đổi `podcast.provider: azure`.
 
 ---
 
@@ -210,7 +220,8 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 | Reuters/AP/CNN/Kyodo thỉnh thoảng lỗi `HTTP 429` | Google News tạm giới hạn | Không cần làm gì, lần sau tự lấy lại |
 | Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `bantinmoi` | Kiểm tra lại Bước 3 |
 | Không nghe được / giọng nước ngoài | Máy chưa có giọng tiếng Việt | Phần A → Nghe đọc |
-| Bản tin không có podcast (chỉ có giọng máy) | Dịch vụ giọng edge tạm chặn hoặc lỗi | Lần chạy sau (2 giờ) tự tạo lại. Nếu nhiều ngày liền không có, xem log dòng `Podcast ... lỗi` và cân nhắc chuyển sang Azure (Phần D) |
+| Bản tin không có podcast (chỉ có giọng máy) | Tạo giọng lỗi trong lần chạy đó | Lần chạy sau (2 giờ) tự tạo lại. Nhiều ngày liền không có: xem log dòng `Podcast ... lỗi` |
+| Nút loa luôn đọc giọng máy, thanh đọc không hiện "🎙 Hải Đăng" | Chưa cài máy chủ đọc, máy chủ đang khởi động lại (1–3 phút), hoặc đã tắt trong ⚙ | Đợi vài phút rồi thử lại; kiểm tra ⚙ → "Đọc tin bằng giọng tự nhiên"; xem Space trên huggingface.co |
 | Điện thoại dừng đọc khi tắt màn hình | Giới hạn của trình duyệt điện thoại | Bật "Giữ màn hình sáng" (mặc định đã bật) |
 | Giao diện chưa đổi sau khi cập nhật | Trình duyệt giữ bản cũ | Đóng app mở lại (app tự tải bản mới); hoặc kéo để tải lại |
 
@@ -221,9 +232,9 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 | Khoản | Chi phí |
 |---|---|
 | Claude | Dùng gói **Pro** đang có (không trả thêm), nhưng **dùng chung hạn mức** với việc chat |
-| GitHub (repo riêng tư, Actions) | Miễn phí 2.000 phút/tháng; app ước tính dùng 1.100–1.600 phút/tháng (khoảng 3 phút mỗi lần × 12 lần/ngày, cộng podcast). Nếu sát giới hạn, giãn lịch chạy thành 3 giờ/lần |
+| GitHub (repo riêng tư, Actions) | Miễn phí 2.000 phút/tháng; app ước tính dùng 1.100–1.600 phút/tháng (khoảng 3 phút mỗi lần × 12 lần/ngày, cộng ~5 phút cho mỗi podcast). Nếu sát giới hạn, giãn lịch chạy thành 3 giờ/lần |
 | Cloudflare Pages + Access | Miễn phí |
-| Giọng đọc | Miễn phí: giọng có sẵn của máy + podcast giọng edge. Mỗi podcast mất khoảng 3–4 phút chạy trên GitHub (thêm ~250 phút/tháng) |
+| Giọng đọc | Miễn phí: VieNeu-TTS mã nguồn mở. Podcast chạy trên GitHub (thêm ~300 phút/tháng); nút loa chạy trên Hugging Face Space CPU miễn phí |
 
 **Mức dùng AI đo được (07/12/2026):**
 - Lần chạy cập nhật (2 giờ/lần): 1 lần chấm điểm (~10 giây) và 1–3 lần dịch/tóm tắt (~30–60 giây mỗi lần).

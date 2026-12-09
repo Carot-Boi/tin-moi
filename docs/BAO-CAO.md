@@ -32,7 +32,7 @@
 ③ Lấy đoạn nội dung chính của bài (chỉ báo cho phép, tôn trọng robots.txt)
 ⑤ Claude dịch + tóm tắt tiếng Việt (văn phong đọc được thành tiếng)
 ⑥ Claude viết bản tin sáng/tối (theo khung giờ)
-⑥b Đọc bản tin thành podcast MP3 giọng neural tiếng Việt (edge-tts / Azure)
+⑥b Đọc bản tin thành podcast MP3 giọng Hải Đăng (VieNeu-TTS mã nguồn mở)
 ⑦ Lưu JSON: tin theo ngày (90 ngày), latest.json cho web, tình trạng từng nguồn
 ⑧ Build web tĩnh → deploy Cloudflare Pages
 ```
@@ -101,7 +101,7 @@ Ví dụ chất lượng:
 | Mức tiêu hao hạn mức gói Pro chưa đo được | Trung bình | Khoảng 25–40 lần gọi Claude mỗi ngày. Theo dõi vài ngày đầu; nếu ảnh hưởng việc chat thì giãn lịch hoặc giảm số tin |
 | Google News đôi khi trả 429 | Thấp | Đã có thử lại; nguồn lỗi được bỏ qua, lượt sau tự lấy lại |
 | Giọng đọc từng tin phụ thuộc thiết bị | Thấp | Bản tin sáng/tối đã có podcast giọng tự nhiên (08/12); nút 🔊 từng tin vẫn dùng giọng máy |
-| Podcast dùng edge-tts không chính thức | Trung bình | Có thể bị Microsoft chặn; khi đó web tự dùng giọng máy. Đường lui: Azure Speech gói miễn phí (HUONG-DAN, Phần D) |
+| Nút loa giọng tự nhiên cần máy chủ đọc trên Hugging Face | Thấp | Cần chủ dự án tạo tài khoản Hugging Face một lần (HUONG-DAN, Phần D). Máy chủ lỗi thì web tự dùng giọng máy |
 | Điện thoại có thể dừng đọc khi tắt màn hình (giọng máy) | Thấp | Podcast MP3 nghe được khi tắt màn hình; giọng máy vẫn cần giữ màn hình sáng |
 | Token `claude setup-token` có thời hạn | Thấp | Hết hạn thì tạo lại (HUONG-DAN, Phần E) |
 | Từ khoá theo dõi, tin đã lưu lưu riêng trên từng thiết bị | Thấp | Muốn đồng bộ cần Cloudflare KV/D1 (giai đoạn sau) |

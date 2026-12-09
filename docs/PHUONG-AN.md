@@ -419,7 +419,8 @@ jobs:
 - [x] Tìm kiếm trên web (không dấu, trong dữ liệu đã tải; Pagefind khi dữ liệu lớn)
 - [x] Xem lại theo ngày (lưu trữ 90 ngày)
 - [x] Theo dõi từ khoá (lưu trên thiết bị, gắn ⭐, lọc riêng) · tin đã lưu · tin mới từ lần trước
-- [x] Podcast MP3 bản tin giọng neural tự nhiên (edge-tts, chuyển được sang Azure Speech), trình phát trên web, tải MP3
+- [x] Podcast MP3 bản tin giọng tự nhiên (VieNeu-TTS mã nguồn mở, giọng Hải Đăng; dự phòng Azure), trình phát trên web, tải MP3
+- [x] Nút loa từng tin đọc giọng Hải Đăng qua máy chủ đọc trên Hugging Face Space (space/), lỗi thì giọng máy
 
 ### Giai đoạn 3 — Thông báo & đa góc nhìn
 - [ ] Bot Telegram: gửi bản tin + tin nóng theo từ khoá (cách đơn giản nhất để có thông báo trên điện thoại)
@@ -533,5 +534,9 @@ jobs:
 | 2026-12-08 | **Podcast MP3** bằng edge-tts (giọng HoaiMy), đổi được sang Azure Speech bằng cấu hình | Giọng tự nhiên, miễn phí, không cần tài khoản; edge không chính thức nên có đường lui Azure và web tự về giọng máy khi lỗi |
 | 2026-12-08 | MP3 **không lưu git, không dùng R2**: deploy cùng web, tải lại từ `site_url` mỗi lần chạy | Repo không phình, không cần thêm dịch vụ |
 | 2026-12-08 | **Không** tạo MP3 cho từng tin; web ưu tiên giọng tự nhiên của trình duyệt (HoaiMy Online trên Edge) | Đo thử: edge-tts ~25–50 giây/tin, gần nửa số lần bị từ chối; ~300 tin/ngày sẽ vượt 2.000 phút Actions miễn phí và dễ bị chặn |
+| 2026-12-09 | **Bỏ edge-tts** | Nó lấy giọng từ dịch vụ đọc riêng của trình duyệt Edge bằng cách giả làm Edge (có mã khoá chống dùng ngoài) |
+| 2026-12-09 | Giọng đọc: **VieNeu-TTS v3 Turbo** (Apache 2.0, chạy CPU), giọng **Hải Đăng** (chủ dự án chọn sau khi nghe 4 giọng) | Miễn phí, không tài khoản; trên runner GitHub 2 vCPU đọc ~0,7× thời gian thật |
+| 2026-12-09 | Podcast tạo trên GitHub Actions; thư viện giọng (requirements-tts.txt) chỉ cài khi có bản tin cần tạo | Không làm chậm các lần chạy khác |
+| 2026-12-09 | Nút loa từng tin: **máy chủ đọc trên Hugging Face Space** (CPU miễn phí), đọc theo mã tin, vừa tạo vừa phát, lưu sẵn, lúc rảnh đọc trước | Tạo sẵn ~300 tin/ngày trên GitHub sẽ vượt 2.000 phút miễn phí; chuyển repo công khai sẽ lộ email trong lịch sử commit |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.
