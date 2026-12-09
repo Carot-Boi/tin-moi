@@ -68,7 +68,7 @@
 ## 3. Kiến trúc tổng thể
 
 ```
-┌─────────────────────────── GitHub (repo riêng tư) ───────────────────────────┐
+┌─────────────────────────── GitHub (repo công khai) ───────────────────────────┐
 │                                                                              │
 │  GitHub Actions — chạy theo lịch (mặc định mỗi 2 giờ)                        │
 │                                                                              │
@@ -379,7 +379,7 @@ jobs:
 
 ## 12. Bảo mật & pháp lý
 
-- Repo **riêng tư**; mọi khoá/token chỉ để trong GitHub Secrets.
+- Repo **công khai** (từ 09/12/2026); mọi khoá/token chỉ để trong GitHub Secrets; không đưa email hay thông tin cá nhân, dự án khác vào kho.
 - Trang web khoá bằng Cloudflare Access, chỉ email chủ sở hữu.
 - **Bản quyền:** chỉ lưu tóm tắt do AI viết + link gốc; không lưu/đăng toàn văn; không vượt paywall; tôn trọng `robots.txt`; tần suất truy cập mỗi nguồn thấp.
 - Gói Claude Pro dùng cho **cá nhân**, không chia sẻ trang cho người khác như một dịch vụ.
@@ -545,5 +545,8 @@ jobs:
 | 2026-12-09 | **Bản tin 2 bước**: Claude chọn 5–10 tin nóng (+ ≤3 tin xăng dầu) → lấy lại bài gốc (tạm, không lưu, tôn trọng robots.txt; nguồn không cho lấy thì thử báo cùng đưa tin) → viết mỗi tin 100–180 chữ | Chủ dự án muốn bản tin chỉn chu, đủ chi tiết, không đọc lướt |
 | 2026-12-09 | Podcast có **mục lục** (`audio.chapters`: mốc giây từng tin); web bấm để nhảy | Trực quan hơn |
 | 2026-12-09 | Tóm tắt **bắt buộc nêu ngày tháng sự việc**, cấm từ thời gian tương đối; đọc từng tin kèm giờ đăng | Nghe lại vào ngày khác vẫn hiểu tin xảy ra khi nào |
+
+| 2026-12-09 | **Bộ hẹn giờ dự phòng**: Cloudflare Worker `tin-moi-hen-gio` (cron 7 */2 và 20,50 mỗi giờ) gọi GitHub API bấm chạy workflow nếu lần chạy gần nhất đã quá 90/20 phút; khoá `DISPATCH_TOKEN` (fine-grained, chỉ Actions của 2 kho) | Lịch GitHub với kho mới chạy trễ, bỏ lượt |
+| 2026-12-09 | **Kho `tin-moi` chuyển công khai**; trước đó viết lại lịch sử để thay email cá nhân bằng email noreply của GitHub, xoá lịch sử chạy Actions cũ (bản sao lưu: `G:/tin-moi-sao-luu-2026-12-09.bundle`) | Kho riêng tư dùng chung 2.000 phút Actions/tháng với các dự án cây xăng (ước tính tổng vượt hạn mức). Tin tức không cần riêng tư; dự án cây xăng thì tuyệt đối riêng tư |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

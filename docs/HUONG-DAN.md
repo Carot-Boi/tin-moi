@@ -92,7 +92,7 @@ GitHub Actions (mỗi 2 giờ) → lấy tin → Claude (gói Pro) dịch/tóm t
 ```
 
 ### Bước 1: Kho code trên GitHub ✅ (đã xong)
-Claude đã tạo repo **riêng tư** https://github.com/Carot-Boi/tin-moi và đẩy code lên (08/12/2026).
+Claude đã tạo repo https://github.com/Carot-Boi/tin-moi và đẩy code lên (08/12/2026). Từ 09/12/2026 kho này **công khai** (xem Phần F).
 Workflow **Cập nhật tin** đang **tạm tắt** cho tới khi có đủ secret (tránh email báo lỗi mỗi 2 giờ).
 
 ### Bước 2: Token Claude cho máy chủ (gói Pro)
@@ -202,8 +202,14 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 - Giọng **Hải Đăng** do **VieNeu-TTS** tạo ra. Đây là mô hình AI đọc tiếng Việt mã nguồn mở (giấy phép Apache 2.0), học từ hơn 10.000 giờ giọng đọc. Chạy trên máy tính thường, không cần tài khoản hay khoá của công ty nào.
 - **Podcast** được tạo ngay trên máy chủ GitHub trong lần cập nhật có bản tin mới (bản tin 4 phút mất khoảng 3 phút).
 - **Nút loa từng tin**: kho GitHub công khai **Carot-Boi/tin-moi-giong** cứ 30 phút đọc các tin mới trên trang thành file MP3 và đưa lên GitHub Pages (https://carot-boi.github.io/tin-moi-giong). GitHub cho kho công khai chạy miễn phí không giới hạn. Web phát thẳng file có sẵn nên bấm là nghe, tua được.
-- Kho công khai chỉ chứa code đọc tin, không có khoá bí mật hay email. Kho chính `tin-moi` vẫn riêng tư.
+- Hai kho `tin-moi` và `tin-moi-giong` đều công khai: chỉ có code và tin tóm tắt, không có khoá bí mật hay email. Các kho dự án cây xăng vẫn riêng tư.
 - Không cần làm gì thêm. (Hugging Face Space đã thử nhưng loại máy chủ này nay cần gói PRO 9 USD/tháng nên không dùng; tài khoản và secret `HF_TOKEN` có thể xoá.)
+
+### Bộ hẹn giờ dự phòng (Cloudflare)
+Lịch chạy của GitHub hay bị trễ hoặc bỏ lượt với kho mới. Vì vậy có thêm một "đồng hồ" trên Cloudflare (Worker `tin-moi-hen-gio`, miễn phí):
+- Phút 07 của mỗi 2 giờ: nếu "Cập nhật tin" chưa chạy trong 90 phút qua thì bấm chạy giúp.
+- Phút 20 và 50 mỗi giờ: nếu kho giọng chưa chạy trong 20 phút qua thì bấm chạy giúp.
+- Worker cần khoá GitHub `DISPATCH_TOKEN` (fine-grained, chỉ 2 kho tin-moi và tin-moi-giong, chỉ quyền Actions). Lưu khoá: copy khoá rồi chạy `(Get-Clipboard -Raw) -replace '\s','' | gh secret set DISPATCH_TOKEN --repo Carot-Boi/tin-moi`, sau đó vào Actions chạy lại workflow **Bộ hẹn giờ dự phòng (Cloudflare)**.
 
 ### Dự phòng: Azure Speech (chính thức, giọng Hoài My)
 Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **Free F0** trên portal.azure.com (cần thẻ để xác minh, gói F0 không bao giờ tính tiền), lưu khoá bằng `gh secret set AZURE_SPEECH_KEY --repo Carot-Boi/tin-moi` và `gh secret set AZURE_SPEECH_REGION --repo Carot-Boi/tin-moi --body southeastasia`, rồi nhờ Claude đổi `podcast.provider: azure`.
@@ -233,9 +239,9 @@ Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **
 | Khoản | Chi phí |
 |---|---|
 | Claude | Dùng gói **Pro** đang có (không trả thêm), nhưng **dùng chung hạn mức** với việc chat |
-| GitHub (repo riêng tư, Actions) | Miễn phí 2.000 phút/tháng; app ước tính dùng 1.100–1.600 phút/tháng (khoảng 3 phút mỗi lần × 12 lần/ngày, cộng ~5 phút cho mỗi podcast). Nếu sát giới hạn, giãn lịch chạy thành 3 giờ/lần |
+| GitHub (Actions) | Miễn phí **không giới hạn** vì kho `tin-moi` và `tin-moi-giong` đều công khai (từ 09/12/2026). Nhờ vậy app không ăn vào 2.000 phút miễn phí/tháng dành cho các kho riêng tư (dự án cây xăng) |
 | Cloudflare Pages + Access | Miễn phí |
-| Giọng đọc | Miễn phí: VieNeu-TTS mã nguồn mở. Podcast chạy trên GitHub (thêm ~300 phút/tháng); nút loa đọc sẵn trên kho công khai tin-moi-giong (GitHub miễn phí không giới hạn cho kho công khai) |
+| Giọng đọc | Miễn phí: VieNeu-TTS mã nguồn mở. Podcast chạy trên GitHub; nút loa đọc sẵn trên kho công khai tin-moi-giong (GitHub miễn phí không giới hạn cho kho công khai) |
 
 **Mức dùng AI đo được (07/12/2026):**
 - Lần chạy cập nhật (2 giờ/lần): 1 lần chấm điểm (~10 giây) và 1–3 lần dịch/tóm tắt (~30–60 giây mỗi lần).
