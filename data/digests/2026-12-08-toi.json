@@ -59,10 +59,10 @@
  "outro": "Xin cảm ơn quý vị đã theo dõi, hẹn gặp lại trong bản tin tiếp theo.",
  "audio": {
   "file": "audio/2026-12-08-toi.mp3",
-  "bytes": 1467216,
-  "duration_s": 245,
-  "voice": "vi-VN-HoaiMyNeural",
-  "provider": "edge",
-  "created_at": "2026-12-08T13:36:05.271003+00:00"
+  "bytes": 1333008,
+  "duration_s": 222,
+  "voice": "Hải Đăng",
+  "provider": "vieneu",
+  "created_at": "2026-12-09T00:55:50.887441+00:00"
  }
 }

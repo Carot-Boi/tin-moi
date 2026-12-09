@@ -1,5 +1,45 @@
 [
  {
+  "id": "48d86f56bf512e17",
+  "url": "https://tuoitre.vn/cuba-phan-ung-voi-my-sau-khi-may-bay-tha-truyen-don-xuong-havana-10026120904555798.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-09T00:55:50.887441+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Cuba phản ứng với Mỹ sau khi máy bay thả truyền đơn xuống Havana",
+  "title_vi": "Cuba cảnh báo không dung thứ xâm phạm không phận sau vụ máy bay thả truyền đơn xuống Havana",
+  "summary_vi": "Theo Hãng tin AFP, ngày 8-12, Cuba cảnh báo sẽ không dung thứ thêm hành vi xâm phạm không phận. Trước đó, ngày 4-12, ông Steven Edwin Mylrea, 37 tuổi, quốc tịch Canada, lái máy bay nhỏ từ Florida Keys của Mỹ bay qua trung tâm Havana. Ông thả thực phẩm và truyền đơn kêu gọi \"bầu cử minh bạch\". Bộ Ngoại giao Cuba cho biết đã liên hệ với Mỹ và Canada, còn nguồn tin Bộ Ngoại giao Mỹ nói chính phủ Mỹ không liên quan. Ngày 6-12, ông Mylrea lại cất cánh nhưng phải hạ cánh khẩn cấp xuống vùng đầm lầy Everglades ở bang Florida. Nhà chức trách đang tìm kiếm ông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Havana",
+   "không phận",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "6cdf5b15f2aaf088",
+  "url": "https://thanhnien.vn/nhieu-vu-khi-toi-tan-cua-nga-my-duoc-trung-bay-o-ha-noi-185261209003435526.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-09T00:43:00+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Nhiều vũ khí tối tân của Nga, Mỹ được trưng bày ở Hà Nội",
+  "title_vi": "Nga, Mỹ trưng bày nhiều vũ khí hiện đại tại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "summary_vi": "Trước lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026 tại sân bay Gia Lâm, Hà Nội, nhiều nước đang hoàn tất khu trưng bày. Lần đầu tiên, Nga và Mỹ cùng mang nhiều tổ hợp vũ khí hiện đại sang giới thiệu. Phía Nga có các tổ hợp phòng không Pantsir-SMD-E, Pantsir-ME, pháo phòng không chống UAV ZAK-30 Citadel và một mẫu ngư lôi đa năng. Phía Mỹ lần đầu đưa hệ thống pháo phản lực cơ động cao M142 HIMARS đến triển lãm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triển lãm Quốc phòng",
+   "Hà Nội",
+   "Nga",
+   "Mỹ",
+   "HIMARS"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
   "id": "745f46ef41c8c402",
   "url": "https://tuoitre.vn/nong-afghanistan-khong-kich-pakistan-100261209053342683.htm",
   "source_id": "tuoitre",
@@ -86,6 +126,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/phat-huy-vai-tro-nghi-vien-trong-quan-he-doi-tac-chien-luoc-viet-nam-kazakhstan-185261209024250383.htm",
     "title_orig": "Phát huy vai trò nghị viện trong quan hệ Đối tác chiến lược Việt Nam - Kazakhstan"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-hoi-dam-voi-chu-tich-quoc-hoi-kazakhstan-20261209062245231.htm",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn hội đàm với Chủ tịch Quốc hội Kazakhstan"
    }
   ]
  },
@@ -174,6 +219,26 @@
   "related": []
  },
  {
+  "id": "78cf4b6c8deb4ba1",
+  "url": "https://dantri.com.vn/khoa-hoc/lo-thung-tang-ozone-phinh-to-gan-gap-doi-nam-cuc-trong-nam-2026-20261209011347251.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T00:31:05+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Lỗ thủng tầng ozone phình to gần gấp đôi Nam Cực trong năm 2026",
+  "title_vi": "Lỗ thủng tầng ozone năm 2026 lớn gần gấp đôi Nam Cực nhưng vẫn trên đà phục hồi",
+  "summary_vi": "Theo Cơ quan Vũ trụ châu Âu, đến ngày 20-9, lỗ thủng tầng ozone phía trên Nam Cực đạt khoảng 27,3 triệu km2, cao hơn 31% so với trung bình 20 năm trước. Dữ liệu của Copernicus ghi nhận cực đại 27,44 triệu km2, lớn thứ 3 kể từ năm 1979. Nguyên nhân là xoáy cực mạnh và kéo dài bất thường. Tuy vậy, mức suy giảm ozone tương đối nông và các nhà khoa học cho biết tầng ozone vẫn đang phục hồi dài hạn.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "tầng ozone",
+   "Nam Cực",
+   "ESA",
+   "NASA",
+   "Copernicus"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
   "id": "3676c16858633f8c",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYnFjV3NYQW1scFBKR0RTRlI1SDBzRWJZVk5jTi1KTHY1c3V6S2JXOEsta2RaREUxUXdVaUk4VEg5OUgwSUdLZmFyeEE0eWVGWG9LbnZPTW5ZUHEtMFZwU0JUQm13dUdqbml4clU1ZURXenJ4MWdXTUF1QlNIMGkyY3hqVFhtRnE3cU5TLV8xUHRWSThRdTY4OThnbGpBdTJQdjFzbkJVVXRyTHR0bW9jX3hKZnhKUWxQcEE4YU9rb01TUQ?oc=5",
   "source_id": "reuters",
@@ -202,6 +267,26 @@
     "title_orig": "Why AOC chose the Senate instead of a 2028 presidential campaign"
    }
   ]
+ },
+ {
+  "id": "1ed9085f6fc6df1b",
+  "url": "https://dantri.com.vn/the-gioi/bi-an-may-bay-my-ha-canh-chop-nhoang-o-nga-va-anh-20261209065727756.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-09T00:25:23+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Bí ẩn máy bay Mỹ hạ cánh chớp nhoáng ở Nga và Anh",
+  "title_vi": "Máy bay chính phủ Mỹ hạ cánh chớp nhoáng ở Nga rồi quay lại Anh",
+  "summary_vi": "Một chiếc Boeing 757-200 do Bộ Tư pháp Mỹ vận hành hạ cánh ở Moscow khoảng một giờ và dừng ở St. Petersburg khoảng 3 giờ trong ngày 8-12. Sau đó máy bay quay lại London. Chiếc máy bay này cũng đã đến Moscow hôm 6-12 và dừng ở London hôm 7-12, khi Tổng thống Ukraine Zelensky có mặt tại đó. Một quan chức Ukraine nói ông Zelensky không gặp ai trên máy bay. Điện Kremlin từ chối bình luận. Chưa rõ các chuyến bay có liên quan đến nỗ lực đàm phán chấm dứt xung đột Nga - Ukraine hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Nga",
+   "Boeing 757",
+   "Witkoff",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": []
  },
  {
   "id": "2929cd9386179c42",
@@ -255,6 +340,26 @@
    "xuất khẩu"
   ],
   "importance": 6,
+  "related": []
+ },
+ {
+  "id": "aa363ac7353a5240",
+  "url": "https://en.yna.co.kr/view/AEN20261209001900320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-09T00:03:31+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Seoul shares open lower ahead of Nvidia's earnings, Fed rate decision",
+  "title_vi": "Chứng khoán Seoul mở cửa giảm trước báo cáo của Nvidia và quyết định lãi suất của Fed",
+  "summary_vi": "Ngày 9-12, chỉ số KOSPI của Hàn Quốc giảm 87,1 điểm, tương đương 1,63%, xuống 5.241,31 điểm khi mở cửa. Nhà đầu tư thận trọng trước báo cáo thu nhập quý bị hoãn của Nvidia và quyết định lãi suất của Cục Dự trữ Liên bang Mỹ. Đêm trước đó, chứng khoán Mỹ tăng, trong đó Dow Jones tăng 0,63% và Nasdaq tăng 0,84%. Giới đầu tư vẫn lo liệu khoản đầu tư lớn vào trí tuệ nhân tạo có mang lại đủ lợi nhuận hay không.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Seoul",
+   "Nvidia",
+   "Fed",
+   "chứng khoán"
+  ],
+  "importance": 5,
   "related": []
  },
  {
@@ -487,6 +592,24 @@
   ]
  },
  {
+  "id": "7b5d74c74f3fabc8",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwWFZ1SGVDcTNQVFd4SU5lUXpFcThoTDNFZTBQUXdXM3lGM2FIdFJmREptU0pDTXNkMFk2MkRUWkQxbkRpb2lCYU5BUDFDSDRRRVJ0Zm9xM09IZURkNmxvVHNVR3VfWXZEbU5jOVo3bFZ5dGhGNWV5LQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-08T22:55:32+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Trump’s Justice Department has a new argument that could be used to fight lawsuits against his pet projects",
+  "title_vi": "Bộ Tư pháp thời ông Trump có lập luận mới có thể dùng để chống các vụ kiện nhằm vào dự án ưa thích của ông",
+  "summary_vi": "Theo CNN, Bộ Tư pháp Mỹ dưới thời Tổng thống Donald Trump có một lập luận pháp lý mới. Lập luận này có thể được dùng để chống lại các vụ kiện nhằm vào những dự án ưa thích của ông Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bộ Tư pháp Mỹ",
+   "Donald Trump",
+   "kiện tụng"
+  ],
+  "importance": 5,
+  "related": []
+ },
+ {
   "id": "c0dc4e08d8447119",
   "url": "https://www.scmp.com/news/world/europe/article/3377354/kushner-says-us-and-europe-hold-military-talks-ukraine-coming-days",
   "source_id": "scmp",
@@ -508,8 +631,32 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-des-discussions-militaires-entre-les-etats-unis-et-les-europeens-dans-les-prochains-jours-selon-l-emissaire-americain_6818765_3210.html",
     "title_orig": "EN DIRECT, guerre en Ukraine : des discussions militaires entre les Etats-Unis et les Européens dans les « prochains jours », selon l’émissaire américain"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/dac-phai-vien-my-thong-bao-dai-dien-quan-doi-my-ukraine-chau-au-va-nato-sap-gap-nhau-100261209062202355.htm",
+    "title_orig": "Đặc phái viên Mỹ thông báo đại diện quân đội Mỹ, Ukraine, châu Âu và NATO sắp gặp nhau"
    }
   ]
+ },
+ {
+  "id": "92037c32b930c00a",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZG03THVxak9obHhjTmE5WXlhakhZS1NrQ2dwMEJpS1FoNmZyMURqeEk1Y01ObDlZa2hxVmtFQTNGa2JtNnUzMTRRNWlnVVBPU2dsQVpwUlFpR1NjUThYekxlY1JCQ2VNeUEzRnR2YUcxSHgxN05hYU5uaUZ3bG1yUg?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-08T20:32:29+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "China’s Tianwen-2 scoops up sample from Earth’s ‘quasi-moon’",
+  "title_vi": "Tàu Thiên Vấn-2 của Trung Quốc lấy mẫu từ \"chuẩn mặt trăng\" của Trái Đất",
+  "summary_vi": "Theo CNN, tàu thăm dò Thiên Vấn-2 của Trung Quốc đã thu được mẫu vật từ \"chuẩn mặt trăng\" của Trái Đất.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Thiên Vấn-2",
+   "Trung Quốc",
+   "chuẩn mặt trăng",
+   "lấy mẫu"
+  ],
+  "importance": 6,
+  "related": []
  },
  {
   "id": "4b096162c5b8d557",
@@ -652,6 +799,45 @@
    "trẻ em",
    "TikTok",
    "lệnh cấm"
+  ],
+  "importance": 6,
+  "related": []
+ },
+ {
+  "id": "e7c7534d1c0b9e4f",
+  "url": "https://vnexpress.net/ha-noi-bo-han-che-ban-lai-can-ho-trong-3-nam-dau-tai-khu-do-thi-da-muc-tieu-5153564.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-08T04:16:12+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Hà Nội bỏ hạn chế bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu",
+  "title_vi": "Hà Nội bỏ hạn chế bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu",
+  "summary_vi": "Căn hộ tại khu đô thị đa mục tiêu ở Hà Nội sẽ được chuyển nhượng tự do. Trước đây, quy định cấm bán lại trong 3 năm đầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "căn hộ",
+   "khu đô thị đa mục tiêu",
+   "chuyển nhượng"
+  ],
+  "importance": 5,
+  "related": []
+ },
+ {
+  "id": "b7df395f89dc2635",
+  "url": "https://vnexpress.net/de-xuat-tang-von-keo-dai-tien-do-duong-vuot-bien-can-gio-vung-tau-5153651.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-08T04:10:02+00:00",
+  "fetched_at": "2026-12-09T00:55:50.887441+00:00",
+  "title_orig": "Đề xuất tăng vốn, kéo dài tiến độ đường vượt biển Cần Giờ - Vũng Tàu",
+  "title_vi": "Đề xuất tăng vốn, kéo dài tiến độ đường vượt biển Cần Giờ - Vũng Tàu",
+  "summary_vi": "UBND TP HCM đề xuất nâng vốn dự án đường vượt biển Cần Giờ - Vũng Tàu lên 110.217 tỷ đồng, tăng hơn 17.058 tỷ đồng, tương đương 18,3%. Thời gian thi công dự kiến tăng từ 3 năm lên 3,5 năm, hoàn thành trước ngày 30-6-2030. Vốn tăng do cập nhật khảo sát địa hình, địa chất, thủy hải văn và điều chỉnh thiết kế. Phần ngân sách thành phố dự kiến thanh toán tăng lên 70.483 tỷ đồng, còn giá trị quỹ đất giảm xuống 34.333 tỷ đồng. Tuyến đường dài gần 15 km, 6 làn xe, gồm cầu vượt biển và hầm dìm.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP HCM",
+   "Cần Giờ",
+   "Vũng Tàu",
+   "đường vượt biển",
+   "HĐND"
   ],
   "importance": 6,
   "related": []
