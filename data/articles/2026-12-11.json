@@ -1,5 +1,383 @@
 [
  {
+  "id": "1b3f00f1544ba0ff",
+  "url": "https://vtv.vn/khoang-27-trieu-cau-hoi-duoc-gui-toi-tong-thong-nga-100261210195737963.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-10T23:27:27.665657+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Khoảng 2,7 triệu câu hỏi được gửi tới Tổng thống Nga",
+  "title_vi": "Khoảng 2,7 triệu câu hỏi được gửi tới Tổng thống Nga",
+  "summary_vi": "Ngày 10 tháng 12, Tổng thống Nga Vladimir Putin có cuộc đối thoại trực tiếp với người dân và họp báo thường niên tại Moscow, bắt đầu từ 16 giờ theo giờ Việt Nam. Ông khẳng định chiến dịch quân sự tại Ukraine là vấn đề then chốt và lực lượng Nga đang nắm thế chủ động. Ông nói Moscow sẵn sàng ký các văn kiện bảo đảm an ninh trong một thỏa thuận giải quyết xung đột, nhưng cảnh báo các bên không được vi phạm cam kết hay khiêu khích Nga. Ông nêu ba yếu tố bảo đảm an ninh là kinh tế ổn định, sức mạnh quân sự gia tăng và xã hội đoàn kết. Khoảng 2,7 triệu câu hỏi đã được gửi tới sự kiện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "Ukraine",
+   "họp báo thường niên"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "588ccb1509f7fa8b",
+  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-starting-at-around-25-a-year",
+  "source_id": "nikkei",
+  "published_at": "2026-12-10T23:27:26.383200+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Japan eyes new EV tax starting at around $25 a year",
+  "title_vi": "Nhật Bản cân nhắc thuế mới với xe điện, khoảng 25 USD mỗi năm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Nhật Bản đang cân nhắc áp một loại thuế mới đối với xe điện, mức khoảng 25 USD mỗi năm. Nguồn chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "xe điện",
+   "thuế"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f9b332d2da38983a",
+  "url": "https://thanhnien.vn/dau-an-chuyen-doi-so-cua-dai-hoi-the-thao-toan-quoc-2026-185261210204429597.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T23:26:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Dấu ấn chuyển đổi số của Đại hội Thể thao toàn quốc 2026",
+  "title_vi": "Dấu ấn chuyển đổi số của Đại hội Thể thao toàn quốc 2026",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Đại hội Thể thao toàn quốc 2026 tại TPHCM cho thấy bước chuyển đáng chú ý trong ứng dụng công nghệ và chuyển đổi số vào thể thao. Theo ông Lý Đại Nghĩa, Giám đốc Trung tâm huấn luyện và thi đấu thể thao TPHCM, công nghệ được dùng từ tra cứu lịch thi đấu, vé điện tử, kiểm soát ra vào đến truyền thông và phân tích dữ liệu. Ông nhấn mạnh thành công của chuyển đổi số nằm ở giá trị thực tiễn, không phải số lượng phần mềm.",
+  "category": "the-thao",
+  "keywords": [
+   "Đại hội Thể thao toàn quốc",
+   "TPHCM",
+   "chuyển đổi số",
+   "Lý Đại Nghĩa"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "013adc4cc4dbb0fe",
+  "url": "https://www.vietnamplus.vn/doanh-nghiep-trung-quoc-tim-cach-thue-nang-luc-dien-toan-nvidia-tai-my-post1153897.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T23:19:20+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Doanh nghiệp Trung Quốc tìm cách thuê năng lực điện toán Nvidia tại Mỹ",
+  "title_vi": "Doanh nghiệp Trung Quốc tìm cách thuê năng lực điện toán Nvidia tại Mỹ",
+  "summary_vi": "Theo The Wall Street Journal ngày 10 tháng 12, một số công ty AI Trung Quốc tìm cách thuê năng lực điện toán dùng chip Nvidia tiên tiến tại các trung tâm dữ liệu ở Mỹ, thay vì nhập khẩu chip. Bộ Thương mại Mỹ công bố quy định mới ngày 16 tháng 11, có hiệu lực từ ngày 19 tháng 11, nhằm kiểm soát việc dùng điện toán qua nước thứ ba. Theo một nghiên cứu, các tổ chức Trung Quốc thuê ở nước ngoài lượng điện toán tương đương khoảng 670.000 chip Nvidia B300, và khoảng 13% đến từ trung tâm dữ liệu tại Mỹ. Nghiên cứu cho rằng quy định hiện hành chưa bao quát hết trường hợp thuê tại Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Trung Quốc",
+   "điện toán AI",
+   "kiểm soát xuất khẩu",
+   "Bộ Thương mại Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8fe58bb867a40347",
+  "url": "https://www.vietnamplus.vn/phu-quoc-khan-truong-mo-rong-san-bay-san-sang-don-apec-2027-post1153898.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T23:17:17+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Phú Quốc khẩn trương mở rộng sân bay, sẵn sàng đón APEC 2027",
+  "title_vi": "Phú Quốc khẩn trương mở rộng sân bay, sẵn sàng đón APEC 2027",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, dự án mở rộng Cảng hàng không quốc tế Phú Quốc khởi động từ giữa tháng 9 năm 2025, tổng mức đầu tư khoảng 22.000 tỷ đồng, diện tích 1.050 ha. Mục tiêu nâng công suất lên 20 triệu hành khách mỗi năm, gấp 4,5 lần hiện nay. Dự án dự kiến hoàn thành và vận hành từ tháng 4 năm 2027 để phục vụ Tuần lễ Cấp cao APEC 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phú Quốc",
+   "sân bay",
+   "APEC 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e3d4da90e513b64f",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUMtckltbXdsYkhYVndpRXNETV9Nb2FzS01GN1ZxVEd5Y1lNOUo0eklMUWFFNkNhZzdjSGlUcVJWT0J6cWNHdmlxX2llUG5MTmtwUW1CSDZFanRQcG11Mm0xa2FxWklRanNselo2V1JSU1U4dElsWUE1UWh6WnBGOW9KU2lLRFY4Q2lsVjNMbWVReUpyLVNZblNycjNNYXZWd1p3X0pIS3kzaXVqX3RFQkh2V0Y0Zw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T23:11:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 11/12: Dầu Brent tăng, WTI tiếp tục giảm",
+  "title_vi": "Giá dầu 11/12: Brent tăng, WTI tiếp tục giảm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giá dầu thế giới có diễn biến trái chiều: dầu Brent tăng, còn dầu WTI tiếp tục giảm. Nguồn chỉ cung cấp tiêu đề, không có số liệu cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "WTI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4e0caba8db757d98",
+  "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T23:07:06+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
+  "title_vi": "Trái phiếu \"gấu trúc\" của Brazil tại Trung Quốc có thể làm suy yếu đồng USD?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Brazil trở thành quốc gia Mỹ Latinh đầu tiên phát hành trái phiếu \"gấu trúc\" tại Trung Quốc. Động thái này được nêu là thúc đẩy hợp tác kinh tế với Trung Quốc. Al Jazeera đặt câu hỏi liệu việc này có thể làm suy yếu đồng USD hay không.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Brazil",
+   "trái phiếu gấu trúc",
+   "Trung Quốc",
+   "USD"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1d0b1119e664eee8",
+  "url": "https://www.vietnamplus.vn/my-de-xuat-siet-kiem-soat-xuat-khau-cong-nghe-ban-dan-trong-du-luat-quoc-phong-2027-post1153894.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T23:05:59+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Mỹ đề xuất siết kiểm soát xuất khẩu công nghệ bán dẫn trong dự luật quốc phòng 2027",
+  "title_vi": "Mỹ đề xuất siết kiểm soát xuất khẩu công nghệ bán dẫn trong dự luật quốc phòng 2027",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Ủy ban Quân vụ Hạ viện và Thượng viện Mỹ công bố hai bản dự luật Ủy quyền Quốc phòng tài khóa 2027. Cả hai đề xuất gia hạn Ngân hàng Xuất nhập khẩu Mỹ đến năm 2031 và yêu cầu nhà sản xuất chip có cơ chế xác minh để ngăn chip bị chuyển hướng trái phép. Mức phạt hành chính tối đa với vi phạm kiểm soát xuất khẩu tăng từ 300.000 USD lên 1,2 triệu USD. Triển vọng thông qua vẫn chưa rõ do bất đồng giữa hai viện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "dự luật quốc phòng",
+   "chip",
+   "kiểm soát xuất khẩu",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7bf263fa6f800f51",
+  "url": "https://www.scmp.com/news/us/article/3377658/ai-accelerates-encryption-deadlines-us-lawmakers-warn-chinese-cyber-threats",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T23:02:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "AI accelerates encryption deadlines as US lawmakers warn of Chinese cyber threats",
+  "title_vi": "AI rút ngắn thời hạn mã hóa, nghị sĩ Mỹ cảnh báo mối đe dọa mạng từ Trung Quốc",
+  "summary_vi": "Ngày 10 tháng 12 (giờ Mỹ), các nghị sĩ và chuyên gia cảnh báo tại phiên điều trần của tiểu ban An ninh mạng và Bảo vệ hạ tầng thuộc Ủy ban An ninh Nội địa Hạ viện Mỹ. Họ nói trí tuệ nhân tạo đang nhanh chóng làm suy giảm thời hạn an toàn của mã hóa hiện đại và tăng sức mạnh cho hoạt động gián điệp mạng của Trung Quốc. Phiên họp có tên \"Not If, But When\", xem xét các phát hiện mật mã gần đây.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "mã hóa",
+   "Hạ viện Mỹ",
+   "an ninh mạng",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "62b471943be44ac9",
+  "url": "https://thanhnien.vn/chung-cu-truoc-gio-g-siet-chuan-sac-xe-dien-185261210214542124.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Chung cư trước 'giờ G' siết chuẩn sạc xe điện",
+  "title_vi": "Chung cư trước thời điểm siết chuẩn sạc xe điện",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, từ ngày 15 tháng 12, Thông tư 31/2026 của Bộ Xây dựng có hiệu lực, đặt quy chuẩn bắt buộc về khu vực đỗ và sạc xe điện tại chung cư. Quy định yêu cầu khoảng cách an toàn tối thiểu 2 mét giữa các khu đỗ, hoặc vách ngăn không cháy cao từ 2 mét. Mỗi phân vùng hầm có tối đa 25 chỗ sạc ô tô điện và 50 chỗ sạc xe máy điện, công suất sạc không quá 22 kilowatt. Người dùng xe điện mừng vì không còn bị từ chối gửi xe, còn nhiều ban quản lý lo về vốn và hạ tầng.",
+  "category": "thoi-su",
+  "keywords": [
+   "xe điện",
+   "chung cư",
+   "Bộ Xây dựng",
+   "Thông tư 31/2026"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9bcea0b4a954858e",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
+  "title_vi": "Năm cổ phiếu dầu khí đáng chú ý khi dự báo dư cung 2027 tăng",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giá dầu Brent đã giảm từ 136 USD một thùng ngày 8 tháng 10 xuống khoảng 93 USD khi Cơ quan Năng lượng Quốc tế công bố báo cáo tháng 11. Cơ quan này dự báo nguồn cung toàn cầu năm tới tăng 6,6 triệu thùng mỗi ngày, vượt xa nhu cầu. Cơ quan Thông tin Năng lượng Mỹ dự báo Brent trung bình 85 USD năm 2027, so với 96 USD năm 2026. Cuối ngày 9 tháng 12, Brent gần 90 USD, WTI khoảng 82 USD. Bài giới thiệu năm công ty, trong đó có Exxon Mobil.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "dư cung",
+   "Exxon Mobil",
+   "IEA"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c28fec68b3de40ed",
+  "url": "https://thanhnien.vn/nhanh-chong-ap-dung-khong-hoan-xuat-canh-voi-kieu-bao-bi-mao-danh-185261210201932872.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Nhanh chóng áp dụng không hoãn xuất cảnh với kiều bào bị mạo danh",
+  "title_vi": "Nhanh chóng áp dụng không hoãn xuất cảnh với kiều bào bị mạo danh",
+  "summary_vi": "Tại chương trình giải đáp về thuế ngày 9 tháng 12, nhiều câu hỏi liên quan việc bị mạo danh thông tin để lập doanh nghiệp, dẫn đến nợ thuế và bị tạm hoãn xuất cảnh. Cục Thuế đề xuất người dân chỉ cần trình báo công an, cơ quan thuế sẽ tách nghĩa vụ liên quan đến biện pháp tạm hoãn xuất cảnh mà không chờ kết luận của công an. Luật sư đề nghị Chính phủ sớm ban hành nghị quyết, nhất là khi kiều bào về nước dịp Tết Nguyên đán 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "kiều bào",
+   "tạm hoãn xuất cảnh",
+   "Cục Thuế",
+   "mạo danh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "07e9677193b89302",
+  "url": "https://dantri.com.vn/kinh-doanh/cuoc-van-tai-tang-manh-doanh-nghiep-xuat-khau-lo-bi-bao-mon-loi-nhuan-20261210161414137.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Cước vận tải tăng mạnh, doanh nghiệp xuất khẩu lo bị bào mòn lợi nhuận",
+  "title_vi": "Cước vận tải tăng mạnh, doanh nghiệp xuất khẩu lo bị bào mòn lợi nhuận",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, cước vận tải biển nhiều tuyến tăng trên 20% và cước hàng không đi Mỹ lần đầu vượt 8 USD một ki-lô-gam. Trong tuần đầu tháng 12, cước container từ TPHCM đi Bắc Âu tăng 21,57%, lên 4.292 USD một FEU, còn tuyến đi bờ Tây nước Mỹ giảm gần 10,6%. Theo WorldACD, giá cước hàng không bình quân tháng 11 là 3,49 USD một ki-lô-gam, cao hơn 31% so với cùng kỳ năm 2025, và được dự báo ở mức cao đến Tết Nguyên đán. Doanh nghiệp xuất khẩu lo lợi nhuận bị bào mòn.",
+  "category": "kinh-te",
+  "keywords": [
+   "cước vận tải",
+   "xuất khẩu",
+   "container",
+   "hàng không"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c8ded9d314a897eb",
+  "url": "https://dantri.com.vn/kinh-doanh/nhua-binh-minh-sabeco-vinamilk-da-chia-17-ty-usd-co-tuc-cho-dai-gia-thai-20261210223525586.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T23:00:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Nhựa Bình Minh, Sabeco, Vinamilk đã chia 1,7 tỷ USD cổ tức cho đại gia Thái",
+  "title_vi": "Nhựa Bình Minh, Sabeco, Vinamilk đã chia 1,7 tỷ USD cổ tức cho các đại gia Thái",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Sabeco, Vinamilk và Nhựa Bình Minh đã mang về hơn 43.800 tỷ đồng, khoảng 1,7 tỷ USD, tiền cổ tức cho các tập đoàn Thái Lan. Sabeco công bố tạm ứng cổ tức 2026 tỷ lệ 30% bằng tiền, ngày đăng ký cuối cùng là 29 tháng 12, dự kiến thanh toán ngày 2 tháng 2 năm 2027. Thaibev đã thu về hơn 19.600 tỷ đồng cổ tức sau hơn 9 năm thâu tóm Sabeco. Nawaplastic của SCG nhận gần 3.500 tỷ đồng cổ tức từ Nhựa Bình Minh kể từ năm 2012.",
+  "category": "kinh-te",
+  "keywords": [
+   "Sabeco",
+   "Thaibev",
+   "Nhựa Bình Minh",
+   "SCG",
+   "cổ tức"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "16e8ba2c8b3bb819",
+  "url": "https://www.vietnamplus.vn/uber-gioi-thieu-tinh-nang-moi-khuyen-khich-tai-xe-chuyen-sang-su-dung-xe-dien-post1153892.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T22:55:40+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Uber giới thiệu tính năng mới khuyến khích tài xế chuyển sang sử dụng xe điện",
+  "title_vi": "Uber ra tính năng mới khuyến khích tài xế chuyển sang xe điện",
+  "summary_vi": "Ngày 10 tháng 12, Uber thông báo tính năng \"Charge with Uber\" trên ứng dụng dành cho tài xế, cho phép tìm trạm sạc, so sánh giá, bắt đầu sạc và thanh toán ngay trong ứng dụng. Tính năng triển khai trước tại San Francisco, Los Angeles và San Diego cùng Electrify America, và đang triển khai tại Pháp. Tài xế có thể tiết kiệm hơn 40% chi phí tại một số trạm. Uber đã dành 800 triệu USD hỗ trợ tài xế tiếp cận xe điện.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Uber",
+   "xe điện",
+   "trạm sạc",
+   "Electrify America"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "af1e743ae9bdc8a2",
+  "url": "https://dantri.com.vn/kinh-doanh/ha-noi-bac-ninh-ha-tinh-dan-dau-ty-le-giai-ngan-von-dau-tu-cong-20261210203545640.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T22:46:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Hà Nội, Bắc Ninh, Hà Tĩnh dẫn đầu tỷ lệ giải ngân vốn đầu tư công",
+  "title_vi": "Hà Nội, Bắc Ninh, Hà Tĩnh dẫn đầu tỷ lệ giải ngân vốn đầu tư công",
+  "summary_vi": "Theo báo cáo nhanh của Bộ Tài chính, lũy kế đến hết ngày 3 tháng 12, cả nước giải ngân 823.016,8 tỷ đồng vốn đầu tư công năm 2026, đạt 85% kế hoạch Thủ tướng giao. Có 6 bộ, cơ quan Trung ương và 15 địa phương đạt tỷ lệ từ mức bình quân chung trở lên. Hà Nội dẫn đầu về giá trị giải ngân với 142.600 tỷ đồng, tiếp theo là TPHCM với 129.300 tỷ đồng. Bộ Khoa học và Công nghệ đạt 12,7% và Liên minh Hợp tác xã Việt Nam chưa giải ngân.",
+  "category": "thoi-su",
+  "keywords": [
+   "giải ngân vốn đầu tư công",
+   "Bộ Tài chính",
+   "Hà Nội",
+   "Bắc Ninh",
+   "Hà Tĩnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5c0d982faaa486dc",
+  "url": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
+  "source_id": "france24",
+  "published_at": "2026-12-10T22:34:44+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
+  "title_vi": "Nghị sĩ Mỹ gọi vụ Nvidia là \"thảm họa phản gián\"",
+  "summary_vi": "Ngày 10 tháng 12 (giờ Mỹ), ông Jim Himes, nghị sĩ Dân chủ cấp cao nhất trong Ủy ban Tình báo Hạ viện Mỹ, gọi mối quan hệ giữa Giám đốc Nvidia Jensen Huang và một phụ nữ bị nghi có liên hệ với tình báo Trung Quốc là \"thảm họa phản gián\". Ông phát biểu sau khi ông Huang điều trần kín trước ủy ban. Ông Himes nói vẫn chưa biết chính xác Alice Huang là ai, bà bị gọi là gián điệp và dường như có liên lạc với Bộ An ninh Quốc gia Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "Jim Himes",
+   "Hạ viện Mỹ",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "a418f41e69f6ba39",
   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-of-about-25-a-year",
   "source_id": "nikkei",
@@ -18,6 +396,29 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e05a7931bcf86470",
+  "url": "https://tass.com/politics/2233333",
+  "source_id": "tass",
+  "published_at": "2026-12-10T22:27:01+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Number of people injured in Ukraine's attack on residential building in Bryansk up to five",
+  "title_vi": "Bryansk: số người bị thương trong vụ tấn công tòa nhà dân cư tăng lên 5",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, thống đốc vùng Bryansk của Nga là ông Yegor Kovalchuk cho biết số người bị thương trong vụ quân đội Ukraine tấn công một tòa nhà dân cư 16 tầng ở trung tâm thành phố Bryansk đã tăng lên 5 người, gồm 3 trẻ em và 2 người lớn. Hai thiếu niên 14 tuổi phải nhập viện, một phụ nữ 34 tuổi và một nam giới 35 tuổi điều trị ngoại trú, còn một bé gái 10 tuổi tiếp tục điều trị tại nhà. Theo số liệu sơ bộ, khoảng 70 căn hộ bị hư hại do cuộc tấn công bằng máy bay không người lái. Trước đó ông cho biết một căn hộ bị cháy và lực lượng cứu hộ đang làm việc tại hiện trường.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bryansk",
+   "Ukraine",
+   "Nga",
+   "máy bay không người lái",
+   "Yegor Kovalchuk"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -61,6 +462,35 @@
   ],
   "importance": 6,
   "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "88708d16a8b8fff8",
+  "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+  "source_id": "france24",
+  "published_at": "2026-12-10T22:15:25+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+  "title_vi": "Nvidia đổi cách cung ứng chip AI để ngăn chuyển hướng sang Trung Quốc",
+  "summary_vi": "Ngày 10 tháng 12 (giờ Mỹ), Giám đốc điều hành Nvidia Jensen Huang cam kết thay đổi cách cung cấp hệ thống AI tiên tiến cho các nhà cung cấp điện toán đám mây. Nvidia sẽ giữ quyền sở hữu thiết bị để tránh công nghệ nhạy cảm bị chuyển sang Trung Quốc. Công ty sẽ kiểm tra thực địa, theo dõi vị trí thiết bị, yêu cầu xác định người dùng cuối và xin giấy phép xuất khẩu của Mỹ. Ông Huang nêu điều này trong tuyên bố chuẩn bị cho phiên điều trần kín của Quốc hội Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "chip AI",
+   "Trung Quốc",
+   "xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
+    "title_orig": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -230,6 +660,16 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNemo5LXI0VGFWSURLLVNxa0FEdnhqaFRtOTkwRVZGbndrSjFWNFNkLUN4b1E4SHgzak00QWllZG5Rd2lZVmYzT3k1dURreVJuYTNZSjRSdEVodEFxdDdEZ0dlTDlfOGNUNkh3SW81Z1doRmpyUVhiemtiWjRCNEpGRE12WXRhN25fTjVZSm5tVkVtNkJhTFJ6ell4WHpTN3dBbUltaA?oc=5",
     "title_orig": "Gadi Eisenkot is Israel’s new leader. Here’s what it means for the region and the world"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/quoc-hoi-israel-phe-chuan-chinh-phu-moi-cham-dut-nhiem-ky-cam-quyen-cua-ong-netanyahu-post1153889.vnp",
+    "title_orig": "Quốc hội Israel phê chuẩn chính phủ mới, chấm dứt nhiệm kỳ cầm quyền của ông Netanyahu"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/ong-netanyahu-mat-chuc-thu-tuong-israel-20261211054639827.htm",
+    "title_orig": "Ông Netanyahu mất chức Thủ tướng Israel"
    }
   ],
   "focus": false,
@@ -505,6 +945,27 @@
   "perspectives": null
  },
  {
+  "id": "ebeb6a64ed27cf8a",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T20:51:39+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "US racks up $587 billion deficit for first two months of fiscal 2027",
+  "title_vi": "Mỹ thâm hụt ngân sách 587 tỷ USD trong hai tháng đầu năm tài khóa 2027",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Reuters cho biết Mỹ ghi nhận thâm hụt ngân sách 587 tỷ USD trong hai tháng đầu năm tài khóa 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Mỹ",
+   "thâm hụt ngân sách",
+   "năm tài khóa 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2dd81763eb4db2f0",
   "url": "https://tass.com/world/2233317",
   "source_id": "tass",
@@ -747,6 +1208,27 @@
   "perspectives": null
  },
  {
+  "id": "58561dac04af05d2",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWU9LVE9IbENwQ3E1b21vLTNXOHZTcDFBejN3LUVoenU2YkNFNmxTZmdTdkg4TUJETDRETUNyWU41OFpjdGI1UGxVQ01iVmdpRkxDN25hcGhYUGhPRWtBb0FnSXlpeldpTWU2ZGw1VnE2SWhOVjJrUXV0UDF0MXppRW5NMXlqQUFzejBDazNhZHZvbXhQaEtVSWhOQTJIQQ?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-10T19:43:00+00:00",
+  "fetched_at": "2026-12-10T23:27:26.383200+00:00",
+  "title_orig": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+  "title_vi": "Lãi suất thế chấp 30 năm tại Mỹ tăng lên 7,23%, lần tăng đầu tiên sau ba tuần",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, AP cho biết lãi suất thế chấp cố định 30 năm trung bình tại Mỹ tăng lên 7,23%. Đây là lần tăng đầu tiên sau ba tuần.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Mỹ",
+   "lãi suất thế chấp",
+   "nhà ở"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "13bf0bde782239e0",
   "url": "https://oilprice.com/Latest-Energy-News/World-News/JPMorgan-Sees-Bigger-AI-Opportunity-in-Power-Than-Data-Centers.html",
   "source_id": "oilprice",
@@ -873,7 +1355,13 @@
    "EU"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2233331",
+    "title_orig": "Von der Leyen rules out third term as European Commission chief"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2136,6 +2624,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11a2tPTlZLa2JBZEpfaUNiR2dTNjRwblE4Q1plV0F3UXVKZHNlNDJtU3lsVEQzcXJPbjAwN1FhcUJmaWRWR0RidnhnT01ydTgzWjA4ZkZLeHpmUQ?oc=5",
     "title_orig": "BREAKING NEWS: N. Korean missile flew over 900 km: S. Korea's military"
+   },
+   {
+    "source_id": "yonhap",
+    "url": "https://en.yna.co.kr/view/AEN20261211001100315",
+    "title_orig": "N. Korea silent on missile launches for 2nd day"
    }
   ],
   "focus": false,
