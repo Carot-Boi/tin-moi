@@ -1,5 +1,613 @@
 [
  {
+  "id": "97f73652343dc3bd",
+  "url": "https://vtv.vn/vn-index-thoat-sac-do-khoi-ngoai-tiep-tuc-ban-rong-100261210170412254.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-10T14:07:41.777390+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "VN-Index thoát sắc đỏ, khối ngoại tiếp tục bán ròng",
+  "title_vi": "VN-Index tăng nhẹ cuối phiên, khối ngoại bán ròng gần 100 tỷ đồng",
+  "summary_vi": "Trong phiên giao dịch ngày 10 tháng 12, VN-Index tăng 0,05 điểm, lên 1.672,03 điểm nhờ lực cầu cuối phiên, dù bên bán chiếm ưu thế phần lớn thời gian. Nhóm công nghệ, dầu khí và thép tăng giá, trong khi cổ phiếu ngân hàng và chứng khoán chịu áp lực điều chỉnh. Khối ngoại bán ròng gần 100 tỷ đồng. Theo bài báo, ngày 9 tháng 12 Cục Dự trữ Liên bang Mỹ tăng lãi suất thêm 0,25 điểm phần trăm, lên vùng 4 đến 4,25%, và phát tín hiệu có thể tăng ít nhất hai lần trong năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "khối ngoại",
+   "Fed"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b0103449d55e106d",
+  "url": "https://tuoitre.vn/pho-thu-tuong-pham-gia-tuc-yeu-cau-huy-dong-toi-da-nguon-luc-day-nhanh-3-du-an-trong-diem-phuc-vu-apec-2027-100261210190121262.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T14:07:40.611935+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Phó Thủ tướng Phạm Gia Túc yêu cầu huy động tối đa nguồn lực, đẩy nhanh 3 dự án trọng điểm phục vụ APEC 2027",
+  "title_vi": "Phó Thủ tướng Phạm Gia Túc yêu cầu đẩy nhanh 3 dự án trọng điểm phục vụ APEC 2027",
+  "summary_vi": "Ngày 10 tháng 12, Văn phòng Chính phủ ban hành thông báo kết luận của Phó Thủ tướng Thường trực Phạm Gia Túc về tiến độ sân bay quốc tế Gia Bình, tuyến đường kết nối sân bay với Hà Nội và đường vành đai 4 Vùng Thủ đô. Các dự án này phục vụ Hội nghị cấp cao APEC 2027 nhưng đang chậm tiến độ, trong đó có đoạn chưa được phê duyệt đầu tư và chưa khởi công ở Bắc Ninh. Phó Thủ tướng yêu cầu Hà Nội và Bắc Ninh chịu trách nhiệm toàn diện, tháo gỡ vướng mắc về giải phóng mặt bằng và vật liệu xây dựng. Bắc Ninh cần phê duyệt đầu tư đoạn tuyến này trong tháng 12 và khởi công trước Tết âm lịch 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Gia Túc",
+   "APEC 2027",
+   "sân bay Gia Bình",
+   "vành đai 4"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "c21ad3bb9e1cd709",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang",
+  "source_id": "nikkei",
+  "published_at": "2026-12-10T14:07:40.611935+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang",
+  "title_vi": "Quốc hội Mỹ soạn các dự luật về chip, tiếp tục gây sức ép với ông Huang của Nvidia",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Nikkei Asia cho biết Quốc hội Mỹ đang soạn các dự luật liên quan đến chip, đồng thời tiếp tục gây sức ép với Giám đốc điều hành Nvidia Jensen Huang. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "chip",
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+    "title_orig": "US lawmakers to grill Nvidia CEO in classified intelligence briefing"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
+    "title_orig": "Nvidia CEO Jensen Huang is returning to Capitol Hill as probes into AI chip sales deepen"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "4cef740fd926ee2d",
+  "url": "https://tuoitre.vn/doi-moi-sang-tao-khoa-hoc-cong-nghe-dong-luc-moi-cho-ha-noi-10026121013400424.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T14:07:40.611935+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Đổi mới sáng tạo, khoa học công nghệ: Động lực mới cho Hà Nội",
+  "title_vi": "Đổi mới sáng tạo, khoa học công nghệ: Động lực mới cho Hà Nội",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Hà Nội đang dùng khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số để tạo động lực tăng trưởng mới. Tại phường Tùng Thiện, sau đợt cao điểm 100 ngày chuyển đổi số, 12 nhà văn hóa số đi vào hoạt động, tổ chức 146 buổi hướng dẫn, hỗ trợ 3.419 lượt người. Phường cũng tổ chức 16 buổi livestream giới thiệu 50 sản phẩm, dịch vụ địa phương. Tại xã Đông Anh, mô hình nhà văn hóa số được nhân rộng đến 36 nhà văn hóa thôn và 32 điểm sinh hoạt cộng đồng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hà Nội",
+   "chuyển đổi số",
+   "nhà văn hóa số",
+   "Tùng Thiện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "edc94d231d9e0160",
+  "url": "https://tuoitre.vn/dua-viet-da-xuat-khau-ti-usd-lam-sao-de-thu-ve-nhieu-hon-100261210121556146.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T14:07:40.611935+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Dừa Việt đã xuất khẩu tỉ USD, làm sao để thu về nhiều hơn?",
+  "title_vi": "Dừa Việt xuất khẩu tỉ USD, làm sao thu về nhiều hơn?",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ngành dừa Việt Nam năm 2025 xuất khẩu khoảng 1,1 tỷ USD, theo Hiệp hội Dừa Việt Nam. Thị trường sản phẩm từ dừa toàn cầu được Mordor Intelligence dự báo đạt 12,9 tỷ USD vào năm 2031. Doanh nghiệp đang hướng tới chế biến sâu, công nghệ bảo quản và sản phẩm mới như nước dừa kết hợp cà phê. Betrimex dự kiến đầu tư khoảng 1.700 tỷ đồng xây nhà máy tại Càng Long.",
+  "category": "kinh-te",
+  "keywords": [
+   "dừa",
+   "xuất khẩu",
+   "Betrimex",
+   "Tetra Pak"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "501bcaa8597675b9",
+  "url": "https://www.scmp.com/news/china/military/article/3377610/us-army-reassigns-typhon-missile-battalion-pacific-command-china-takes-priority",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T14:00:11+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "US Army reassigns Typhon missile battalion to Pacific command as China takes priority",
+  "title_vi": "Lục quân Mỹ chuyển tiểu đoàn tên lửa Typhon sang chỉ huy khu vực Thái Bình Dương",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Lục quân Mỹ đã âm thầm thông báo đưa Tiểu đoàn 3, Trung đoàn Pháo binh dã chiến số 12 trực thuộc Sư đoàn Bộ binh số 7 (Bộ Tư lệnh Đa miền Thái Bình Dương). Đây là đơn vị tên lửa tầm xa từng được dự kiến triển khai tới Đức. Theo SCMP, Washington đang ưu tiên răn đe Trung Quốc hơn là củng cố phòng thủ châu Âu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lục quân Mỹ",
+   "Typhon",
+   "Thái Bình Dương",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "1091a7f5b8ca6eef",
+  "url": "https://www.lemonde.fr/international/article/2026/12/10/apres-dix-ans-d-atermoiements-l-union-europeenne-se-dote-d-un-espace-schengen-militaire_6820327_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-10T13:58:59+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Après dix ans d’atermoiements, l’Union européenne se dote d’un « espace Schengen militaire »",
+  "title_vi": "Liên minh châu Âu đạt thỏa thuận về \"khu vực Schengen quân sự\"",
+  "summary_vi": "Ngày 10 tháng 12, các nước thành viên và Nghị viện châu Âu đã nhất trí về một quy định nhằm tạo thuận lợi cho việc di chuyển binh lính và thiết bị quân sự qua lãnh thổ châu Âu. Theo Le Monde, các bên bị thúc đẩy hành động bởi chiến tranh ở Ukraine. Đây là đề nghị lâu nay của bộ tham mưu NATO nhằm bảo vệ châu lục tốt hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên minh châu Âu",
+   "Schengen quân sự",
+   "NATO",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "8fc4d04d88bb905a",
+  "url": "https://www.vietnamplus.vn/dai-tuong-phan-van-giang-tiep-cac-bo-truong-tham-du-trien-lam-quoc-phong-quoc-te-viet-nam-2026-post1153860.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T13:44:37+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Đại tướng Phan Văn Giang tiếp các Bộ trưởng tham dự Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "title_vi": "Đại tướng Phan Văn Giang tiếp các Bộ trưởng dự Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "summary_vi": "Chiều 10 tháng 12, tại trụ sở Bộ Quốc phòng ở Hà Nội, Đại tướng Phan Văn Giang, Phó Thủ tướng, Bộ trưởng Bộ Quốc phòng, đã tiếp xã giao các Bộ trưởng Quốc phòng tham dự Triển lãm Quốc phòng quốc tế Việt Nam 2026. Dự buổi tiếp có đại diện các nước như Lào, Campuchia, Slovakia, Algeria, Armenia, Brunei, Burundi và Ai Cập. Ông Giang cảm ơn các Bộ trưởng, tập đoàn và doanh nghiệp quốc phòng đã góp phần vào thành công của triển lãm với chủ đề \"Hòa bình, hữu nghị, hợp tác cùng phát triển\". Ông khẳng định Việt Nam nhất quán đường lối đối ngoại hòa bình, hữu nghị, hợp tác và phát triển, đồng thời chủ trương xây dựng công nghiệp quốc phòng tự chủ, lưỡng dụng, hiện đại.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phan Văn Giang",
+   "Triển lãm Quốc phòng",
+   "Bộ Quốc phòng",
+   "Hà Nội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "83fcad35c3e7dfe9",
+  "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T13:43:41+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
+  "title_vi": "Qatar đặt mục tiêu thâm hụt ngân sách lớn hơn năm 2027 do chiến tranh Iran ảnh hưởng nguồn thu",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Qatar đặt mục tiêu thâm hụt ngân sách mở rộng trong năm 2027 vì chiến tranh Iran làm giảm nguồn thu. Bộ trưởng Tài chính Qatar cho biết năm qua là giai đoạn khó khăn nhất đối với tài chính công trong nhiều thập kỷ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Qatar",
+   "thâm hụt ngân sách",
+   "Iran",
+   "2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "3203bf658890b45e",
+  "url": "https://tass.com/economy/2233049",
+  "source_id": "tass",
+  "published_at": "2026-12-10T13:42:54+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Gazprom, Srbijagas agree to extend gas supply contract through January 2027",
+  "title_vi": "Gazprom và Srbijagas thống nhất gia hạn hợp đồng cung cấp khí đốt đến hết tháng 1 năm 2027",
+  "summary_vi": "Ngày 10 tháng 12, tập đoàn Gazprom của Nga cho biết đã thống nhất với công ty nhà nước Srbijagas của Serbia gia hạn hợp đồng cung cấp khí đốt đến hết tháng 1 năm 2027. Thỏa thuận đạt được sau cuộc gặp giữa đại diện Gazprom và Tổng giám đốc Srbijagas Dusan Bajatovic. Hợp đồng hiện hành sẽ hết hạn vào ngày 31 tháng 12. Trước đó, hợp đồng đã nhiều lần được gia hạn ngắn hạn: ngày 4 tháng 6 gia hạn ba tháng, và ngày 30 tháng 9 gia hạn đến hết năm 2026 với các điều khoản ưu đãi hiện có.",
+  "category": "kinh-te",
+  "keywords": [
+   "Gazprom",
+   "Srbijagas",
+   "Serbia",
+   "khí đốt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "e69e743710524f48",
+  "url": "https://thanhnien.vn/chu-tich-quoc-hoi-tran-thanh-man-bat-dau-tham-chinh-thuc-nga-185261210201730382.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T13:39:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn bắt đầu thăm chính thức Nga",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn bắt đầu thăm chính thức Nga",
+  "summary_vi": "Chiều 10 tháng 12, Chủ tịch Quốc hội Trần Thanh Mẫn và phu nhân cùng đoàn cấp cao Việt Nam đến sân bay Vnukovo ở Moscow, bắt đầu chuyến thăm chính thức Nga theo lời mời của Chủ tịch Duma Quốc gia Nga Vyacheslav Volodin. Ông sẽ đồng chủ trì Phiên họp lần thứ 5 Ủy ban Hợp tác liên nghị viện giữa Quốc hội Việt Nam và Duma Quốc gia Nga. Đây là chuyến thăm Nga đầu tiên của ông sau Đại hội XIV của Đảng và cuộc bầu cử đại biểu Quốc hội khóa XVI.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Nga",
+   "Duma Quốc gia",
+   "Quốc hội"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-bat-dau-tham-chinh-thuc-lien-bang-nga-post1153845.vnp",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân bắt đầu thăm chính thức Liên bang Nga"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "50f47d1a31434b64",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-post1153859.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T13:37:40+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng tiếp Phó Thủ tướng Chính phủ Liên bang Nga",
+  "title_vi": "Thủ tướng Lê Minh Hưng tiếp Phó Thủ tướng Nga Dmitry Chernyshenko",
+  "summary_vi": "Chiều 10 tháng 12, tại trụ sở Chính phủ ở Hà Nội, Thủ tướng Lê Minh Hưng tiếp Phó Thủ tướng Nga Dmitry Chernyshenko, người đang thăm chính thức Việt Nam và đồng chủ trì Khóa họp lần thứ 26 Ủy ban liên Chính phủ Việt Nam-Nga trong hai ngày 9 và 10 tháng 12. Thủ tướng đề nghị hai nước củng cố hợp tác trong các lĩnh vực truyền thống, nhất là năng lượng, dầu khí, và đẩy nhanh các dự án trọng điểm. Trong 10 tháng năm 2026, kim ngạch thương mại song phương gần 4,5 tỷ USD. Khách du lịch Nga đến Việt Nam gần 1,3 triệu lượt, tăng 150% so với cùng kỳ năm 2025.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Chernyshenko",
+   "Việt Nam-Nga",
+   "hợp tác năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "5da2a9c99fbbb3ac",
+  "url": "https://tass.com/economy/2233039",
+  "source_id": "tass",
+  "published_at": "2026-12-10T13:37:04+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Gas reserves in Baltic UGS facility fall below 50%",
+  "title_vi": "Lượng khí đốt dự trữ tại kho ngầm vùng Baltic xuống dưới 50%",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, dựa trên tính toán của TASS từ số liệu của Gas Infrastructure Europe, lượng khí dự trữ tại kho chứa ngầm duy nhất của vùng Baltic, Incukalns ở Latvia, đã giảm xuống 49,2%. Đây là mức thấp thứ hai vào thời điểm này kể từ năm 2011, chỉ cao hơn năm 2016. Dự trữ khí của Đức và Pháp ở mức thấp kỷ lục cho đầu tháng 12, lần lượt là 45,98% và 57,13%. Ý, Hà Lan và Áo ở mức thấp thứ hai, với 77,99%, 50,71% và 54,9%.",
+  "category": "kinh-te",
+  "keywords": [
+   "khí đốt",
+   "dự trữ",
+   "Châu Âu",
+   "Đức",
+   "Latvia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "34c3e258db2ad6fa",
+  "url": "https://thanhnien.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-kazakhstan-185261210200850688.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T13:33:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Kazakhstan",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Kazakhstan",
+  "summary_vi": "Ngày 10 tháng 12, Chủ tịch Quốc hội Trần Thanh Mẫn đã hội kiến Tổng thống Kazakhstan Kassym-Jomart Tokayev. Hai bên khẳng định coi trọng quan hệ hữu nghị truyền thống và Đối tác chiến lược. Tổng thống Tokayev mong muốn đẩy mạnh hợp tác về giao thông vận tải, nông nghiệp, công nghệ số, chuyển đổi số và trí tuệ nhân tạo, đồng thời nhấn mạnh tiềm năng kết nối vận tải qua Trung Á tới châu Âu. Chủ tịch Quốc hội chuyển lời mời thăm Việt Nam của Tổng Bí thư, Chủ tịch nước Tô Lâm tới Tổng thống Tokayev.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Kazakhstan",
+   "Tokayev",
+   "hội kiến"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-ket-thuc-tot-dep-chuyen-tham-chinh-thuc-cong-hoa-kazakhstan-100261210194353513.htm",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân kết thúc tốt đẹp chuyến thăm chính thức Cộng hòa Kazakhstan"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "0b392c41ae88ce7d",
+  "url": "https://dantri.com.vn/kinh-doanh/nvidia-dua-ceo-jensen-huang-vao-danh-muc-rui-ro-lon-nhat-20261210201826730.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T13:31:33+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Nvidia đưa CEO Jensen Huang vào danh mục rủi ro lớn nhất",
+  "title_vi": "Nvidia đưa CEO Jensen Huang vào danh mục rủi ro lớn nhất",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, báo cáo tài chính mẫu 10-Q nộp muộn lên Ủy ban Chứng khoán và Giao dịch Mỹ lần đầu thừa nhận Nvidia phụ thuộc nặng nề vào CEO Jensen Huang, và đưa nguy cơ mất nhân sự chủ chốt vào rủi ro trọng yếu. Hãng nêu việc ông Huang rời ghế CEO rồi nhanh chóng quay lại đã cho thấy rủi ro này. Nvidia cũng thừa nhận hệ thống kiểm soát nội bộ về lập báo cáo tài chính có điểm yếu trọng yếu. Theo bài báo, ông Huang chấp nhận mức lương 1 USD để vượt qua cuộc khủng hoảng quản trị.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "SEC",
+   "rủi ro"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "31b5189098267501",
+  "url": "https://www.vietnamplus.vn/trung-quoc-de-ra-6-trong-tam-dieu-hanh-kinh-te-nam-2027-post1153854.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T13:23:10+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Trung Quốc đề ra 6 trọng tâm điều hành kinh tế năm 2027",
+  "title_vi": "Trung Quốc đề ra 6 trọng tâm điều hành kinh tế năm 2027",
+  "summary_vi": "Từ ngày 9 đến 10 tháng 12, Hội nghị Công tác kinh tế Trung ương Trung Quốc diễn ra tại Bắc Kinh, xác định các định hướng và nhiệm vụ kinh tế năm 2027. Hội nghị nhấn mạnh mở rộng nhu cầu trong nước, nâng cấp cơ cấu kinh tế, phát triển lực lượng sản xuất chất lượng mới, phòng ngừa rủi ro và mở rộng đối ngoại. Trung Quốc sẽ đặt chiến lược mở rộng nhu cầu trong nước và ưu tiên việc làm ở vị trí nổi bật, đồng thời tiếp tục chính sách tài khóa tích cực và hiệu quả hơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "Hội nghị Công tác kinh tế",
+   "kinh tế 2027",
+   "nhu cầu trong nước"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/economy/china-says-domestic-demand-employment-are-top-2027-priorities",
+    "title_orig": "China says domestic demand, employment are top 2027 priorities"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "cacc0ab0d4ec190e",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-10T13:20:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "US markets subdued after Fed signals more aggressive stance on rates",
+  "title_vi": "Thị trường Mỹ trầm lắng sau tín hiệu Fed theo hướng cứng rắn hơn về lãi suất",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, thị trường chứng khoán Mỹ diễn biến trầm lắng sau khi Cục Dự trữ Liên bang Mỹ (Fed) phát tín hiệu theo đuổi lập trường cứng rắn hơn về lãi suất. Nguồn tin chỉ cung cấp tiêu đề, không có thêm chi tiết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "lãi suất",
+   "thị trường Mỹ",
+   "chứng khoán"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "9e95a83d1abbcf7e",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T13:17:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "At least four killed in building collapses after rain in Gaza",
+  "title_vi": "Ít nhất 4 người chết do sập nhà sau mưa ở Gaza",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ít nhất 4 người thiệt mạng trong các vụ sập nhà sau mưa ở Gaza. Nguồn tin chỉ cung cấp tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "sập nhà",
+   "mưa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "94a5f1151cfce963",
+  "url": "https://thanhnien.vn/gan-2-thang-tim-thay-them-hon-500-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-185261210192803146.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T13:17:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Gần 2 tháng, tìm thấy thêm hơn 500 hài cốt liệt sĩ tại công viên Lê Thị Riêng",
+  "title_vi": "Tìm thấy thêm hơn 500 hài cốt liệt sĩ tại công viên Lê Thị Riêng trong đợt 2",
+  "summary_vi": "Ngày 10 tháng 12, Đội Quy tập hài cốt liệt sĩ thuộc Bộ Tư lệnh TP.HCM quy tập thêm 5 hài cốt tại khu B, công viên Lê Thị Riêng, phường Hòa Hưng. Đợt tìm kiếm thứ hai, từ ngày 15 tháng 10 đến 10 tháng 12, đã quy tập 501 hài cốt, trong đó 82 hài cốt có di vật. Cộng với 731 hài cốt của đợt một, tổng số từ ngày 23 tháng 6 đến hết ngày 10 tháng 12 là 1.232 hài cốt, trong đó 389 hài cốt có di vật. Công tác tìm kiếm vẫn đang tiếp tục.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Thị Riêng",
+   "hài cốt liệt sĩ",
+   "TP.HCM",
+   "Bộ Tư lệnh TP.HCM"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/quy-tap-hon-500-hai-cot-liet-sy-tai-cong-vien-le-thi-rieng-trong-dot-2-post1153855.vnp",
+    "title_orig": "Quy tập hơn 500 hài cốt liệt sỹ tại Công viên Lê Thị Riêng trong đợt 2"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "9f7e78f9f6c5ac3b",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-dmitry-chernyshenko-post1153853.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T13:11:38+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó Thủ tướng Chính phủ Liên bang Nga Dmitry Chernyshenko",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó Thủ tướng Nga Dmitry Chernyshenko",
+  "summary_vi": "Ngày 10 tháng 12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó Thủ tướng Liên bang Nga Dmitry Chernyshenko, người đang thăm chính thức Việt Nam. Ông Chernyshenko đồng chủ trì Khóa họp lần thứ 26 Ủy ban liên Chính phủ Việt Nam-Nga về hợp tác kinh tế-thương mại và khoa học-kỹ thuật trong hai ngày 9 và 10 tháng 12. Tổng Bí thư nhấn mạnh quan hệ hai nước còn nhiều tiềm năng, đề nghị thúc đẩy hợp tác khẩn trương, quyết liệt hơn và đẩy nhanh các dự án đã thống nhất. Ông cũng đánh giá Nga là đối tác trụ cột của Việt Nam trên nhiều lĩnh vực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Dmitry Chernyshenko",
+   "Việt Nam-Nga",
+   "Ủy ban liên Chính phủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "e38196e79934c4c0",
+  "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T13:01:21+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+  "title_vi": "Nhiều khu vực ở Nam Sudan đối mặt nguy cơ nạn đói năm 2027",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, cơ quan giám sát nạn đói cảnh báo nhiều khu vực ở Nam Sudan có nguy cơ xảy ra nạn đói trong năm 2027. Năm ngoái có bốn hạt đối mặt nguy cơ này, nhưng xung đột đã khiến con số tăng lên tám.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "nạn đói",
+   "xung đột"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "612d9c543437ad52",
+  "url": "https://dantri.com.vn/bat-dong-san/ha-noi-dong-y-dieu-chinh-sieu-du-an-hon-12-trieu-ty-dong-cua-vingroup-20261210193955161.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T12:53:37+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Hà Nội đồng ý điều chỉnh siêu dự án hơn 1,2 triệu tỷ đồng của Vingroup",
+  "title_vi": "Hà Nội chấp thuận điều chỉnh siêu dự án Vinhomes Global Centre hơn 1,22 triệu tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, UBND TP Hà Nội đã ban hành Quyết định số 6481 ngày 29 tháng 11, chấp thuận điều chỉnh chủ trương đầu tư dự án Khu đô thị thể thao Quốc tế Hà Nội. Dự án đổi tên thành Khu đô thị Trung tâm thể thao Quốc tế - Vinhomes Global Centre, diện tích khoảng 9.139ha, tổng vốn đầu tư dự kiến hơn 1,22 triệu tỷ đồng. Quy mô tăng thêm khoảng 173,5ha so với phương án chấp thuận hồi tháng 6, bổ sung tổ hợp công viên bách thảo - bách thú khoảng 419,5ha. Liên danh thực hiện gồm bốn doanh nghiệp, trong đó Vinhomes nắm 35%, VinFast Việt Nam 20%, Tương Lai 30% và Ngọc Quý 15%. Ngày 10 tháng 12, UBND xã Ứng Thiên thông báo niêm yết, lấy ý kiến về đồ án quy hoạch chi tiết tỷ lệ 1/500 của tổ hợp công viên này.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vinhomes Global Centre",
+   "Vingroup",
+   "Hà Nội",
+   "Ứng Thiên"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "f3ba31b7e7ea86dc",
+  "url": "https://thanhnien.vn/hai-phong-khanh-thanh-nha-ga-hang-hoa-tai-san-bay-cat-bi-185261210191850057.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T12:48:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Hải Phòng: Khánh thành nhà ga hàng hóa tại sân bay Cát Bi",
+  "title_vi": "Khánh thành nhà ga hàng hóa sân bay Cát Bi, Hải Phòng",
+  "summary_vi": "Ngày 10 tháng 12, Tổng công ty Cảng hàng không Việt Nam phối hợp với UBND thành phố Hải Phòng khánh thành nhà ga hàng hóa Cảng hàng không quốc tế Cát Bi, với tổng vốn đầu tư 725 tỷ đồng. Công trình xây trên diện tích 8,7 héc-ta, giai đoạn đầu công suất 100.000 tấn mỗi năm và có thể tăng lên 250.000 tấn nhờ công nghệ hiện đại, tự động hóa. Nhà ga có máy soi chiếu tia X, kho lạnh, giá kệ nhiều tầng và phần mềm quản lý thông minh. Hải Phòng đề nghị đẩy nhanh xây nhà ga hành khách T2 và mở rộng sân đỗ máy bay giai đoạn 2.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cát Bi",
+   "Hải Phòng",
+   "nhà ga hàng hóa",
+   "ACV"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "aa8ba61f18c68790",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3377437/who-winning-eu-russia-energy-divorce-china",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T12:30:07+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Who is winning in the EU-Russia ‘energy divorce’? China",
+  "title_vi": "Ai được lợi trong cuộc \"ly hôn năng lượng\" EU-Nga? Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, South China Morning Post nhận định châu Âu đang đối mặt bất định về nguồn khí đốt trước một mùa đông nữa, trong khi Trung Quốc ở vị thế thuận lợi hơn. Trung Quốc có kho khí dự trữ đầy, sản lượng khí trong nước tăng và nhập khẩu qua đường ống tăng, kể cả từ Nga. Liên minh châu Âu dự kiến chấm dứt nhập khẩu khí hóa lỏng của Nga từ ngày 1 tháng 1.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "Nga",
+   "Trung Quốc",
+   "khí đốt",
+   "LNG"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "cae10dffcb85e4f4",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Cheaper-Fuel-Likely-Pulled-US-Inflation-Down-01-in-November.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-10T12:30:00+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
+  "title_vi": "Giá nhiên liệu giảm có thể kéo lạm phát Mỹ tháng 11 giảm 0,1%",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, khảo sát của Reuters cho thấy chỉ số giá tiêu dùng của Mỹ có thể giảm 0,1% trong tháng 11 so với tháng 10, nhờ giá xăng và dầu diesel thấp hơn. Dự báo trong khảo sát dao động từ giảm 0,3% đến tăng 0,1%. Lạm phát theo năm được dự kiến ở mức 3,7%, cao hơn nhiều mục tiêu 2% của Fed. Ngày 10 tháng 12, Fed đã tăng lãi suất cơ bản 0,5 điểm phần trăm và báo hiệu sẽ còn tăng thêm trong năm 2027. Giá diesel bán lẻ tại Mỹ ở mức 5,41 USD một gallon, giảm hơn 1 USD so với đỉnh cuối tháng 9.",
+  "category": "kinh-te",
+  "keywords": [
+   "lạm phát Mỹ",
+   "CPI",
+   "Fed",
+   "giá diesel",
+   "giá xăng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjhmWERzQkI3VXp0NFJCNlZxUHI0bEpEenZqYXFZTFBROUdRTW1TRmUxRnRYajVCTHJYdVVQYnhDUklEZEZnY0VKVmJEOWtnY1kzZ2RCamE3UmtEQVN6U2dqUkh4V0tXcnpRYnNfNU42LTc4bUVuUExrNGhYYjNGTnM5U29lUm1PVVNWM2ZEdWhXbnA0R0d1dXZyMlZnSS1YNWc?oc=5",
+    "title_orig": "Inflation stayed high last month even as gas prices fell, presenting a challenge for Fed"
+   },
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjZhZktmeWVCUXpjVm54aGRiUEtfaXBrRlRNNTBHYmo3eW1UQ0tSZ3ZhRHlFTE1lcmU2aDExZjV3ZlFveFlHQVF4MmRsMi1CM0ZxRzZJdUx1ZGY5Q2pkbGdiNjdiZEM3c0RUSGVJZmE2RTNERUYzOUpXRGlqUFVCR3Zac1RoS2JKTEZ4THJNenBDMXBrbW9ta0N4UFpBM3dNQ1ExRjhUOFp2Smt3ckQ5eFdUbnluTEp5?oc=5",
+    "title_orig": "Giá tiêu dùng Mỹ giảm lần đầu sau 5 tháng nhờ giá xăng lao dốc"
+   }
+  ],
+  "focus": true
+ },
+ {
+  "id": "2158e74a3a1b3709",
+  "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+  "source_id": "npr",
+  "published_at": "2026-12-10T12:19:15+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+  "title_vi": "Đảng Cộng hòa bất đồng về cách tài trợ chính phủ; Israel sắp tuyên thệ chính phủ mới",
+  "summary_vi": "Theo bản tin NPR đăng ngày 10 tháng 12 (giờ Mỹ), Thượng viện và Hạ viện Mỹ do đảng Cộng hòa chi phối chưa thống nhất cách duy trì hoạt động chính phủ, khi kinh phí sẽ hết hạn vào ngày 11 tháng 12. Hạ viện đã thông qua biện pháp tạm thời tài trợ đến ngày 19 tháng 3, còn nỗ lực của Thượng viện về gói luật lớn đã thất bại ở một cuộc bỏ phiếu. Cùng ngày, Bộ Lao động Mỹ dự kiến công bố báo cáo giá tiêu dùng; các nhà kinh tế dự báo giá cả tháng 11 tăng 3,7% so với một năm trước, sau khi Fed tăng lãi suất lần thứ hai trong năm. Tại Israel, quốc hội dự kiến bỏ phiếu thông qua chính phủ mới do ông Gadi Eisenkot đứng đầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Thượng viện",
+   "Fed",
+   "Israel",
+   "Gadi Eisenkot"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "70048d19454d4eb0",
+  "url": "https://en.yna.co.kr/view/AEN20261210012100315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T12:13:28+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "N. Korea says nuclear status 'will remain unchanged forever'",
+  "title_vi": "Triều Tiên tuyên bố vị thế hạt nhân sẽ không bao giờ thay đổi",
+  "summary_vi": "Ngày 10 tháng 12, bà Kim Yo-jong, em gái nhà lãnh đạo Triều Tiên Kim Jong-un, tuyên bố nước này sẽ không từ bỏ vũ khí hạt nhân trong bất kỳ hoàn cảnh nào. Bà chỉ trích cuộc đàm phán phi hạt nhân hóa gần đây giữa Hàn Quốc và Mỹ trong khuôn khổ Nhóm Tham vấn Hạt nhân là thù địch. Phát biểu được đưa ra vài giờ sau khi quân đội Hàn Quốc phát hiện Triều Tiên bắn loạt tên lửa đạn đạo tầm ngắn từ khu vực Bình Nhưỡng về phía biển Đông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Kim Yo-jong",
+   "hạt nhân",
+   "Hàn Quốc",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "aed53af583265048",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1hhVW9RNkhiRko4RjZ4bDRWV0pnVkR4ZVY5REVtUXJDV2MzVExoQXY4SzlTVUg4WGNUYWVxSThVQ2wyY1c0UnBxakxsYVBkemZ3NXJpSzMyR2VST0hHUmo0X0VSay1EVEd1SzFSNVRLX3dlT2JCOU1BOU5fazNfY0x2a25sU2Ztb1VDV0Jhd3o4c2dmWGcxTm40Y3JhX0FpbUVQaGNJUlhsQWt3LUN2c0xCV3NGdmQ1QlpldUV0NVBNQ2ROTFY4?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T12:09:41+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Supreme Court again may greenlight a Trump immigration policy, with conditions attached",
+  "title_vi": "Tòa án Tối cao Mỹ có thể lại cho phép một chính sách nhập cư của ông Trump, kèm điều kiện",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Reuters cho biết Tòa án Tối cao Mỹ có thể một lần nữa bật đèn xanh cho một chính sách nhập cư của ông Trump, nhưng kèm theo các điều kiện. Dữ liệu cung cấp chỉ có tiêu đề, chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tòa án Tối cao Mỹ",
+   "Trump",
+   "nhập cư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "dfdebf1f1c76b89d",
   "url": "https://vtv.vn/mua-bao-lien-tiep-gay-thiet-hai-nghiem-trong-tai-nam-my-100261210172029872.htm",
   "source_id": "vtv",
@@ -103,6 +711,26 @@
   "focus": false
  },
  {
+  "id": "96c7e111ed8337d7",
+  "url": "https://www.aljazeera.com/news/2026/12/10/eisenkots-government-takes-its-first-swing-at-netanyahus-judicial-legacy?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T12:02:41+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Eisenkot’s government takes its first swing at Netanyahu’s judicial legacy",
+  "title_vi": "Chính phủ của ông Eisenkot bước đầu xem xét di sản tư pháp thời ông Netanyahu",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, chính phủ mới của ông Gadi Eisenkot ở Israel bắt đầu động đến di sản tư pháp của ông Netanyahu. Việc hủy bỏ một số đạo luật thời ông Netanyahu có thể tương đối dễ với Quốc hội mới, trừ những luật liên quan đến người Palestine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "tư pháp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "ef4b7edeee597e4c",
   "url": "https://www.lemonde.fr/idees/article/2026/12/10/avec-la-montee-du-rn-et-de-l-afd-c-est-au-c-ur-de-l-europe-que-se-joue-le-defi-pose-a-l-ue_6820318_3232.html",
   "source_id": "lemonde",
@@ -164,6 +792,25 @@
    "Cộng hòa Séc",
    "Andrej Babis",
    "Đối tác chiến lược"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "f259d24056cd9ca1",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUpVNW1jNjkyUkpCb2xSUHd0MENycUZtOG9CTUxlNzFHanotRFJrU0lOMWQyTmJRc28yUjUxUFBqTW50VUJ0b3V5d2F2RVFaNjYtaUp6SkhNZGVsc3JiX0hERVpsVE96UUt3YUs5bS1BV0RTMnJ0Tm5odXRGY2VxYUU0QU9NTlRsYkVzc1g0aUxBYmVibzJR?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T11:45:29+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "COMMENTARY: Morning Bid: Fed delivers lump of coal",
+  "title_vi": "Bình luận: Fed gây thất vọng cho thị trường",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Reuters có bài bình luận đầu phiên với tiêu đề cho rằng Cục Dự trữ Liên bang Mỹ (Fed) mang đến \"cục than\" cho thị trường. Dữ liệu cung cấp chỉ có tiêu đề, chưa có thêm chi tiết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "Phố Wall",
+   "thị trường"
   ],
   "importance": 6,
   "related": [],
@@ -253,6 +900,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDB34DKVDBUHBI013M.html?ref=rss",
     "title_orig": "韓国国会が最高裁長官を弾劾 憲政史上初、与党主導で職務停止に"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+    "title_orig": "South Korea parliament votes to impeach Supreme Court chief justice"
    }
   ],
   "focus": false
@@ -322,6 +974,26 @@
     "title_orig": "Chủ tịch Quốc hội và Phu nhân kết thúc chuyến thăm chính thức Kazakhstan"
    }
   ],
+  "focus": false
+ },
+ {
+  "id": "dd94f555313135df",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-10T11:01:29+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment",
+  "title_vi": "Chứng khoán Mỹ kỳ hạn giảm do cảnh báo của Nvidia và lập trường cứng rắn của Fed",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Reuters cho biết hợp đồng tương lai chứng khoán Phố Wall giảm. Nguyên nhân là cảnh báo từ Nvidia và lập trường cứng rắn của Cục Dự trữ Liên bang Mỹ làm suy yếu tâm lý nhà đầu tư. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Phố Wall",
+   "Nvidia",
+   "Fed",
+   "chứng khoán"
+  ],
+  "importance": 6,
+  "related": [],
   "focus": false
  },
  {
@@ -872,6 +1544,25 @@
   "focus": false
  },
  {
+  "id": "953c3873f5eec124",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObE93UncyVTZJWlJyMWlfMkwwU0JxMXkyLTRIYlVqY1ZjTXFWR0ZBanhGeHV5bDk0eHdDMlNYLWdCYUJaNlhOOEtvZFB5TFllWllfSG1xMHN4SzR4QnhvYm9idDhFVnA0Q3cyQ3p3RnF1Z2pCaVdwNG9mM05IQlh4Q0VZZ05IbkFUakMtVVB5UmdpVGszV1FLcWEwTUxaOUZsQ2x0Qy0wOS1vTmc2VjVkMHpzcDNJWlh1MTMzSUJR?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-10T09:33:27+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "Maersk says fuel costs likely to remain elevated into first quarter of 2027",
+  "title_vi": "Maersk: chi phí nhiên liệu nhiều khả năng còn cao đến quý I năm 2027",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Reuters cho biết hãng vận tải biển Maersk nhận định chi phí nhiên liệu nhiều khả năng vẫn ở mức cao đến hết quý I năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Maersk",
+   "chi phí nhiên liệu",
+   "vận tải biển"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
   "id": "f7833d176694dc2b",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVNYSHVndTBVU2ZfdE03bDM0Tmo1NlZhSjZVSVFtaklXN1lzQk03TlMwbmdnQ3Uxb085UmdfOEJ3MHcxSldYdzg5MVR2emhFdUtMa3FwS0hwR2FIZFBpU1RTQUNqcEx0bUJJN2lBWWMtRkIxZjM4eVhfTG9JZmlxSFR0dnRFNkV6SXFpMkJQdUVwQVdqU0lVWXZVRDR6eHVmX3F1ODBhUUhySHhn?oc=5",
   "source_id": "xangdau-vn",
@@ -1101,6 +1792,26 @@
   "importance": 7,
   "related": [],
   "focus": false
+ },
+ {
+  "id": "0dd9be7aed8d3462",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHA5bms3WTRPTkIwTlVncmRwN1h5UlFVc0gxbTZUSkp2QmVGV3FSNHNING0wS3ZkdnYwa2tfdHloY1pCU2pZeWhkVy1rclZRQ0d1Ump4STV5ZGZNZUo0Vm1PUWE1ZTYyU2tqOE5WaGlVajdqWmRwaFIydXN4YmVQa2xDdkxwNy0wMm1sVkN2dVdOdkl2?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-10T09:00:22+00:00",
+  "fetched_at": "2026-12-10T14:07:40.611935+00:00",
+  "title_orig": "F-16 loss highlights mounting risks in crowded skies over Strait of Hormuz, US officials say",
+  "title_vi": "Vụ mất tiêm kích F-16 cho thấy rủi ro gia tăng trên bầu trời đông đúc ở eo biển Hormuz",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, CNN dẫn lời các quan chức Mỹ cho biết việc mất một chiếc F-16 làm nổi bật những rủi ro ngày càng tăng trên bầu trời đông đúc phía trên eo biển Hormuz. Dữ liệu cung cấp chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "F-16",
+   "eo biển Hormuz",
+   "Mỹ",
+   "quân sự"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
  },
  {
   "id": "7082b1180dac0d26",
@@ -3601,6 +4312,11 @@
     "source_id": "tass",
     "url": "https://tass.com/defense/2232823",
     "title_orig": "Russia’s tactical nuclear charges far more powerful than bombs dropped on Japan — Putin"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-thong-putin-gui-thong-diep-cho-my-ukraine-185261210204732108.htm",
+    "title_orig": "Tổng thống Putin gửi thông điệp cho Mỹ, Ukraine"
    }
   ],
   "focus": false
@@ -4862,6 +5578,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/vuot-ai-ha-vien-my-du-luat-ngan-sach-con-tac-o-thuong-vien-185261210123003573.htm",
     "title_orig": "Vượt ải Hạ viện Mỹ, dự luật ngân sách còn tắc ở Thượng viện"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261210-us-house-passes-short-term-government-funding-bill-to-avoid-looming-shutdown",
+    "title_orig": "US House passes short-term government funding bill to avoid looming shutdown"
    }
   ],
   "focus": false
