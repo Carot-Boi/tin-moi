@@ -1,5 +1,562 @@
 [
  {
+  "id": "3ee3d67588223aef",
+  "url": "https://vtv.vn/gia-vang-the-gioi-tang-len-muc-cao-nhat-trong-3-tuan-100261210083930367.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-10T06:07:28.954044+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Giá vàng thế giới tăng lên mức cao nhất trong 3 tuần",
+  "title_vi": "Giá vàng thế giới lên mức cao nhất trong 3 tuần",
+  "summary_vi": "Ngày 9 tháng 12 (giờ Mỹ), giá vàng thế giới tăng hơn 2%, lên mức cao nhất trong 3 tuần. Lúc 21 giờ 13 phút giờ GMT, vàng giao ngay tăng 2,1%, lên 3.834,65 USD một ounce, cao nhất kể từ ngày 18 tháng 11. Đà tăng đến sau khi Chủ tịch Cục Dự trữ Liên bang Mỹ Kevin Warsh có phát biểu ôn hòa hơn dự kiến, dù Fed vừa tăng lãi suất thêm 0,25 điểm phần trăm lên mức 4,00 đến 4,25%. Lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm giảm xuống thấp nhất hơn một tuần. Nhà đầu tư đang chờ báo cáo chỉ số giá tiêu dùng của Mỹ dự kiến công bố ngày 10 tháng 12.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "Kevin Warsh",
+   "lãi suất",
+   "trái phiếu Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "dc7ede31a6382621",
+  "url": "https://tuoitre.vn/doanh-nghiep-my-tham-gia-phat-trien-ha-tang-tri-tue-nhan-tao-ai-o-da-nang-10026121009475017.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T06:07:27.334737+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Doanh nghiệp Mỹ tham gia phát triển hạ tầng trí tuệ nhân tạo AI ở Đà Nẵng",
+  "title_vi": "Đà Nẵng làm việc với doanh nghiệp Mỹ về dự án trung tâm dữ liệu trí tuệ nhân tạo",
+  "summary_vi": "Theo UBND thành phố Đà Nẵng, tối 9 tháng 12, Chủ tịch UBND thành phố Nguyễn Mạnh Hùng tiếp đoàn Công ty cổ phần Metacorp AIDC và Công ty Stellenium Corporation của Mỹ. Hai bên trao đổi về định hướng đầu tư và kế hoạch mở rộng dự án trung tâm dữ liệu phục vụ trí tuệ nhân tạo tại Đà Nẵng. Ông Hùng đề nghị nhà đầu tư và các đơn vị liên quan phối hợp tháo gỡ vướng mắc để đẩy nhanh tiến độ giai đoạn 1, đồng thời chuẩn bị cho giai đoạn 2. Ông cũng giới thiệu các lĩnh vực thành phố đang thu hút đầu tư như trung tâm tài chính quốc tế và du lịch chất lượng cao.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đà Nẵng",
+   "Trí tuệ nhân tạo",
+   "Trung tâm dữ liệu",
+   "Metacorp AIDC",
+   "Stellenium"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "06bc971fd169e927",
+  "url": "https://tuoitre.vn/hlv-arteta-chi-ra-ly-do-khien-arsenal-guc-nga-truoc-real-madrid-100261210094801551.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T06:07:27.334737+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "HLV Arteta chỉ ra lý do khiến Arsenal gục ngã trước Real Madrid",
+  "title_vi": "HLV Arteta nói về lý do Arsenal thua Real Madrid",
+  "summary_vi": "Rạng sáng 10 tháng 12 (giờ Việt Nam), Arsenal thua Real Madrid 2-4 trên sân nhà Emirates ở lượt trận thứ 6 vòng bảng Champions League, để lọt lưới 4 bàn ngay trong hiệp một. Đây là trận thứ 6 liên tiếp Arsenal không thắng trên mọi đấu trường. Huấn luyện viên Mikel Arteta cho biết đội thiếu kỷ luật và thủng lưới bàn thua từ tình huống cố định khi vừa rút ngắn tỷ số xuống 2-3. Ông cũng nhắc đến cơ hội bỏ lỡ của Jurrien Timber đầu hiệp hai.",
+  "category": "the-thao",
+  "keywords": [
+   "Arsenal",
+   "Real Madrid",
+   "Arteta",
+   "Champions League"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlJUREt1ZEN2TGhTd3FtWE1MRjEwOWYzMnlEWHN5R2N0eEZsT1lGel82QjZuT1BKRE9kY2RFX2w5S3RWM2Z3VDVPQnpJdFVfWWh2U21BbVZzaHlDLWdwWGxNaXk3M0FKb3JnYXoyZ1FIR2xQS2p0WWZzX2h5UlB5YnlZTmJGSnYydTlaRG9CQnd4RXR1QjdqcTdMUms?oc=5",
+    "title_orig": "Champions League: Real Madrid beats Arsenal in six-goal thriller, Liverpool shocked by Porto"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "817cf9ef690db64d",
+  "url": "https://tuoitre.vn/campuchia-nho-nga-tim-cong-dan-bi-lua-tham-gia-hoat-dong-quan-su-o-nuoc-ngoai-100261210095016386.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T06:07:27.334737+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Campuchia nhờ Nga tìm công dân bị lừa tham gia hoạt động quân sự ở nước ngoài",
+  "title_vi": "Campuchia nhờ Nga tìm công dân bị lừa tham gia hoạt động quân sự ở nước ngoài",
+  "summary_vi": "Ngày 9 tháng 12, Phó Thủ tướng kiêm Bộ trưởng Ngoại giao Campuchia Prak Sokhonn gặp Đại sứ Nga Anatoly Borovik tại Phnom Penh. Ông đề nghị Nga hỗ trợ xác minh, tìm kiếm và đưa về nước an toàn các công dân Campuchia được cho là bị lừa tuyển mộ tham gia hoạt động quân sự bằng lời hứa việc làm lương cao. Đại sứ Borovik cam kết Matxcơva sẽ hợp tác đầy đủ. Ông khẳng định không có cơ quan nào của Chính phủ Nga tìm cách tuyển công dân Campuchia tham gia hoạt động quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Campuchia",
+   "Nga",
+   "Prak Sokhonn",
+   "Anatoly Borovik",
+   "Hun Manet"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "ceec352859292c0b",
+  "url": "https://tuoitre.vn/afc-thay-doi-the-thuc-duong-tro-lai-world-cup-nu-cua-viet-nam-rong-mo-100261210100026867.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T06:07:27.334737+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "AFC thay đổi thể thức, đường trở lại World Cup nữ của Việt Nam rộng mở",
+  "title_vi": "AFC đổi thể thức vòng loại, cơ hội trở lại World Cup nữ của Việt Nam rộng mở",
+  "summary_vi": "Ngày 9 tháng 12, Liên đoàn Bóng đá châu Á (AFC) thông báo Asian Cup nữ 2026 là kỳ giải cuối cùng làm vòng loại World Cup. Từ World Cup nữ 2031, châu Á sẽ có hệ thống vòng loại độc lập gồm 3 giai đoạn. Cùng lúc, World Cup nữ sẽ tăng từ 32 lên 48 đội, nên châu Á có thể được thêm suất dự. Theo bảng xếp hạng FIFA ngày 7 tháng 12, tuyển nữ Việt Nam đứng thứ 37 thế giới, thứ 6 châu Á và số 1 Đông Nam Á.",
+  "category": "the-thao",
+  "keywords": [
+   "AFC",
+   "World Cup nữ",
+   "tuyển nữ Việt Nam",
+   "vòng loại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b8b35c069cdd0abd",
+  "url": "https://en.yna.co.kr/view/AEN20261210001252320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T06:02:09+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "(2nd LD) S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+  "title_vi": "Hàn Quốc và Cộng hòa Czech cam kết giữ tiến độ dự án điện hạt nhân Dukovany",
+  "summary_vi": "Ngày 10 tháng 12, Hàn Quốc và Cộng hòa Czech cam kết tiếp tục dự án điện hạt nhân Dukovany trị giá 25 nghìn tỷ won, khoảng 17,5 tỷ USD, dù đàm phán hợp đồng giữa công ty vận hành của Hàn Quốc là KHNP và liên danh xây dựng do Daewoo E&C dẫn đầu đã đổ vỡ hồi tháng 10. Bộ trưởng Công nghiệp Hàn Quốc Kim Jung-kwan và người đồng cấp Czech Karel Havlicek khẳng định cam kết tại cuộc họp ủy ban chỉ đạo ở Seoul. KHNP dự kiến mở thầu mới vào tháng 4 năm 2027, chọn nhà thầu vào tháng 7 và khởi công bốn tháng sau đó. Hai bên cũng ký 13 hợp đồng, thỏa thuận và biên bản ghi nhớ giữa các doanh nghiệp, hiệp hội ngành hạt nhân.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Czech",
+   "Dukovany",
+   "điện hạt nhân",
+   "KHNP"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "223139dc9c96eebe",
+  "url": "https://www.vietnamplus.vn/viet-nam-lien-bang-nga-thong-nhat-thuc-day-hop-tac-tren-21-linh-vuc-trong-tam-post1153716.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T05:59:47+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Việt Nam-Liên bang Nga thống nhất thúc đẩy hợp tác trên 21 lĩnh vực trọng tâm",
+  "title_vi": "Việt Nam và Nga thống nhất thúc đẩy hợp tác trên 21 lĩnh vực trọng tâm",
+  "summary_vi": "Sáng 10 tháng 12, tại Trụ sở Chính phủ ở Hà Nội, diễn ra phiên họp toàn thể Khóa họp lần thứ 26 Ủy ban Liên Chính phủ Việt Nam và Liên bang Nga về hợp tác kinh tế, thương mại và khoa học, kỹ thuật. Phiên họp do Phó Thủ tướng Thường trực Phạm Gia Túc và Phó Thủ tướng Nga Dmitry Chernyshenko đồng chủ trì. Hai bên đánh giá kết quả hợp tác từ Khóa họp lần thứ 25 và thống nhất nội dung hợp tác trên 21 lĩnh vực trọng tâm, cùng phương án tháo gỡ khó khăn, vướng mắc. Hai bên cũng thống nhất tiếp tục phát huy vai trò trụ cột của hợp tác chính trị, đối ngoại, thương mại, đầu tư và năng lượng, dầu khí.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "Liên bang Nga",
+   "Phạm Gia Túc",
+   "Chernyshenko",
+   "Ủy ban Liên Chính phủ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "4c86e06bbc03d396",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T05:57:38+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Israeli who lost parents on October 7 holds government accountable",
+  "title_vi": "Người Israel mất cha mẹ trong vụ 7 tháng 10 đòi chính phủ chịu trách nhiệm",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Al Jazeera cho biết cam kết điều tra vụ tấn công ngày 7 tháng 10 của ông Gadi Eisenkot sẽ là sự nhẹ nhõm đối với gia đình các nạn nhân. Tiêu đề nhắc đến một người Israel mất cha mẹ trong vụ tấn công và đòi chính phủ chịu trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Vụ tấn công 7 tháng 10"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "ca82deec98dd1fb6",
+  "url": "https://thanhnien.vn/ro-tin-cia-tiet-lo-bi-mat-ai-cho-doanh-nghiep-my-trung-quoc-phan-ung-185261210122504978.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T05:50:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Rộ tin CIA tiết lộ bí mật AI cho doanh nghiệp Mỹ, Trung Quốc phản ứng",
+  "title_vi": "Trung Quốc quan ngại trước thông tin CIA chia sẻ tình báo về AI cho doanh nghiệp Mỹ",
+  "summary_vi": "Ngày 9 tháng 12, báo The Washington Post đưa tin Cơ quan Tình báo Trung ương Mỹ (CIA) bắt đầu chia sẻ thông tin tình báo mật về tiến bộ trí tuệ nhân tạo của Trung Quốc với các tập đoàn như OpenAI, Anthropic, Google, Meta và xAI. Theo các quan chức Mỹ giấu tên, động thái xuất phát từ lo ngại Trung Quốc dùng năng lực tình báo để thu thập bí mật công nghệ của Mỹ. CIA cũng lập một đơn vị nội bộ mới phụ trách việc này và đã thông báo cho Quốc hội Mỹ. Cùng ngày, người phát ngôn Bộ Ngoại giao Trung Quốc Mao Ninh bày tỏ quan ngại sâu sắc và cho rằng việc này phá hoại cạnh tranh công bằng. Phía Mỹ chưa bình luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "CIA",
+   "Trung Quốc",
+   "Trí tuệ nhân tạo",
+   "Washington Post",
+   "Mao Ninh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "80d57a507d55c8c8",
+  "url": "https://thanhnien.vn/vu-7-cau-thu-malaysia-nhap-tich-lau-cas-an-dinh-thoi-diem-cong-bo-phan-quyet-day-du-185261210121851288.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T05:48:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Vụ 7 cầu thủ Malaysia nhập tịch lậu: CAS ấn định thời điểm công bố phán quyết đầy đủ",
+  "title_vi": "Vụ 7 cầu thủ Malaysia nhập tịch sai quy định: CAS sẽ công bố phán quyết đầy đủ trước cuối năm 2026",
+  "summary_vi": "Ngày 9 tháng 12, đại diện Tòa án Trọng tài Thể thao (CAS) xác nhận qua email với New Straits Times rằng phán quyết đầy đủ về đơn kháng cáo của Liên đoàn Bóng đá Malaysia sẽ được công bố trước cuối năm 2026. Liên đoàn Bóng đá Malaysia vẫn chưa nhận được văn bản đầy đủ. Vụ việc liên quan đến việc làm giả hồ sơ của 7 cầu thủ, khiến liên đoàn bị phạt 350.000 franc Thụy Sĩ và Malaysia bị xử thua 0-3 trong nhiều trận, trong đó có trận gặp Việt Nam ở vòng loại Asian Cup 2027. FIFA vẫn đang điều tra riêng về trách nhiệm của các cá nhân liên quan.",
+  "category": "the-thao",
+  "keywords": [
+   "Malaysia",
+   "CAS",
+   "FAM",
+   "nhập tịch",
+   "FIFA"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "db1523f9e6446f14",
+  "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-10T05:46:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "How Russia's war in Ukraine is changing life in Kaliningrad",
+  "title_vi": "Chiến sự Ukraine thay đổi cuộc sống ở Kaliningrad như thế nào",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Kaliningrad, vùng đất phi địa của Nga gần Ba Lan và Litva, từng được xem là cửa sổ của Nga hướng ra châu Âu nhưng nay ngày càng bị cô lập kể từ khi Nga tấn công toàn diện Ukraine. Ba Lan và Litva đã hạn chế người Nga nhập cảnh. Ngày 1 tháng 12, Estonia đóng toàn bộ cửa khẩu đường bộ với Nga, khiến Kaliningrad trở thành đầu mối hậu cần cho người đi lại giữa châu Âu và Nga. Người dân trên mạng xã hội nói về nỗi lo sợ và khó khăn tài chính.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kaliningrad",
+   "Nga",
+   "Ukraine",
+   "Ba Lan",
+   "Litva"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5cb68ba7ec52eb5c",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-10T05:40:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
+  "title_vi": "Giá dầu giảm khi lo ngại dư cung lấn át căng thẳng Trung Đông",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, giá dầu giảm trở lại sau đợt tăng trước đó do giới đầu tư lo ngại nguồn cung dư thừa. Các nhà giao dịch bỏ qua những vụ tấn công mới của lực lượng Houthi nhằm vào Ả Rập Xê Út và việc đàm phán Mỹ - Iran chưa có tiến triển. Tại thời điểm viết bài, dầu Brent giao dịch ở mức 89,88 USD một thùng, còn dầu WTI của Mỹ ở mức 82 USD một thùng. Giám đốc nghiên cứu của Gunvor, công ty vừa đổi tên thành Centalion, dự báo tình trạng cung vượt cầu sẽ xuất hiện trước đầu năm mới.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "Houthi",
+   "Iran",
+   "dư cung"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "c02e201fbd2aadd3",
+  "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-lanh-dao-mot-so-doi-tac-kazakhstan-post1153712.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T05:33:52+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp lãnh đạo một số đối tác Kazakhstan",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp lãnh đạo một số đối tác Kazakhstan",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, trong chuyến thăm chính thức Kazakhstan, tại thủ đô Astana, Chủ tịch Quốc hội Trần Thanh Mẫn tiếp lãnh đạo và đối tác của Tập đoàn Coteccons và Tập đoàn Sovico.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Kazakhstan",
+   "Astana",
+   "Coteccons",
+   "Sovico"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "bd338ec5063c94f4",
+  "url": "https://en.yna.co.kr/view/AEN20261210006000320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T05:30:16+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "AMRO raises S. Korea's 2026 growth forecast to 3.9 pct amid AI boom",
+  "title_vi": "AMRO nâng dự báo tăng trưởng 2026 của Hàn Quốc lên 3,9% nhờ làn sóng AI",
+  "summary_vi": "Ngày 10 tháng 12, Văn phòng Nghiên cứu Kinh tế Vĩ mô ASEAN+3 (AMRO) nâng dự báo tăng trưởng năm 2026 của Hàn Quốc từ 3,3% lên 3,9%. Tổ chức này cho biết Hàn Quốc đang hưởng lợi mạnh từ làn sóng đầu tư toàn cầu vào trí tuệ nhân tạo. AMRO dự báo tăng trưởng năm 2027 là 4%, cao hơn mức 2,7% đưa ra hồi tháng 10, còn lạm phát là 2,7% năm 2026 và 2,3% năm 2027. Tổ chức này cảnh báo nếu đầu tư AI toàn cầu đảo chiều hoặc giá chip điều chỉnh, xuất khẩu và lợi nhuận doanh nghiệp có thể chịu tác động lớn. Họ cũng khuyến nghị Hàn Quốc hỗ trợ đổi mới trong lĩnh vực chip nhớ thế hệ mới và hệ sinh thái chip phi nhớ.",
+  "category": "kinh-te",
+  "keywords": [
+   "AMRO",
+   "Hàn Quốc",
+   "tăng trưởng",
+   "trí tuệ nhân tạo",
+   "bán dẫn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "01d8bfa5c2d05cb3",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-belgique-la-mise-en-sommeil-du-geant-europeen-du-pvc_6820247_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-10T05:30:10+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "En Belgique, la mise en sommeil du géant européen du PVC",
+  "title_vi": "Nhà máy PVC lớn nhất châu Âu ở Bỉ tạm ngừng bộ phận điện phân",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, nhà máy PVC lớn nhất châu Âu của Inovyn ở vùng Wallonie, Bỉ, thông báo tạm ngừng đơn vị điện phân do giá năng lượng cao và hàng nhập khẩu tràn vào, trong đó có hàng từ Trung Quốc. Hiện nhà máy chỉ hoạt động ở khoảng một phần ba công suất và đang chờ kết quả cuộc điều tra chống bán phá giá của Ủy ban châu Âu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Inovyn",
+   "PVC",
+   "Bỉ",
+   "chống bán phá giá",
+   "giá năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "fd360049d7088d99",
+  "url": "https://thanhnien.vn/ham-doi-thai-binh-duong-cua-hai-quan-lien-bang-nga-dua-tau-chien-tham-da-nang-185261210114050671.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T05:28:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Hạm đội Thái Bình Dương của Hải quân Liên bang Nga đưa tàu chiến thăm Đà Nẵng",
+  "title_vi": "Biên đội tàu Hạm đội Thái Bình Dương của Hải quân Nga thăm xã giao Đà Nẵng",
+  "summary_vi": "Sáng 10 tháng 12, biên đội tàu thuộc Hạm đội Thái Bình Dương của Hải quân Liên bang Nga cập cảng Tiên Sa, thành phố Đà Nẵng, bắt đầu chuyến thăm xã giao kéo dài từ ngày 10 đến 13 tháng 12. Biên đội gồm chiến hạm Nguyên soái Shaposhnikov, tàu chở dầu Pechenga và các tàu khác, với 779 sĩ quan, thủy thủ, do thiếu tướng Hải quân Myasoedov Evgenni Nicolaevich làm trưởng đoàn. Trong chuyến thăm, đoàn sẽ đặt vòng hoa tại Đài tưởng niệm các anh hùng liệt sĩ thành phố, chào xã giao lãnh đạo thành phố, Bộ Tư lệnh Quân khu 5 và Bộ Tư lệnh Vùng 3 Hải quân. Ngày 12 tháng 12, thủy thủ dự kiến giao lưu thể thao với cán bộ, chiến sĩ Vùng 3 Hải quân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hải quân Nga",
+   "Đà Nẵng",
+   "Cảng Tiên Sa",
+   "Hạm đội Thái Bình Dương"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/bien-doi-tau-hai-quan-lien-bang-nga-tham-xa-giao-da-nang-post1153613.vnp",
+    "title_orig": "Biên đội tàu Hải quân Liên bang Nga thăm xã giao Đà Nẵng"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "dbaf363dc6f729b1",
+  "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T05:24:44+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Is Lebanon’s political system reaching breaking point?",
+  "title_vi": "Hệ thống chính trị Lebanon có đang đến điểm đổ vỡ?",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Al Jazeera cho biết cuộc đối đầu về vũ khí của Hezbollah đang thử thách công thức giải quyết khủng hoảng đã tồn tại hàng thập kỷ của Lebanon.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "Hezbollah",
+   "Chính trị"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "cf9c5a3b5116908d",
+  "url": "https://www.vietnamplus.vn/trung-quoc-khai-tru-dang-cach-chuc-nhieu-quan-chuc-cap-cao-post1153709.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T05:16:57+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Trung Quốc khai trừ Đảng, cách chức nhiều quan chức cấp cao",
+  "title_vi": "Trung Quốc khai trừ Đảng, cách chức 3 cựu quan chức cấp cao",
+  "summary_vi": "Ngày 9 tháng 12, Ủy ban Kiểm tra Kỷ luật Trung ương và Ủy ban Giám sát Quốc gia Trung Quốc thông báo khai trừ Đảng và cách chức đối với 3 cựu quan chức cấp cao. Đó là Biện Chí Cương, nguyên Phó Cục trưởng Cục Công nghiệp Khoa học và Công nghệ Quốc phòng Quốc gia; La Lận, nguyên Ủy viên Ban Thường vụ Thành ủy Trùng Khánh; và Diêu Ngọc Châu, nguyên Phó Chủ tịch Chính Hiệp tỉnh An Huy. Ông Biện Chí Cương bị xác định nhận quà trái quy định, lợi dụng chức vụ trục lợi và nhận trái phép tài sản có giá trị đặc biệt lớn. Các dấu hiệu phạm tội sẽ được chuyển cơ quan kiểm sát xử lý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "khai trừ Đảng",
+   "Biện Chí Cương",
+   "La Lận",
+   "Diêu Ngọc Châu"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/china-hoher-beamter-wegen-bestechung-und-veruntreuung-hingerichtet-a-fd200b07-9c1c-47e5-a12d-d208c3c00d53#ref=rss",
+    "title_orig": "China: Hoher Beamter wegen Bestechung und Veruntreuung hingerichtet"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "de47f36ceffff708",
+  "url": "https://thanhnien.vn/viet-nam-kien-dinh-chinh-sach-quoc-phong-4-khong-185261210114846668.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T05:09:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Việt Nam kiên định chính sách quốc phòng '4 không'",
+  "title_vi": "Tổng Bí thư Tô Lâm: Việt Nam kiên định chính sách quốc phòng '4 không'",
+  "summary_vi": "Sáng 10 tháng 12, Triển lãm Quốc phòng quốc tế Việt Nam lần thứ 3 khai mạc tại sân bay Gia Lâm, Hà Nội, với chủ đề \"Hòa bình, Hữu nghị, Hợp tác cùng phát triển\". Phát biểu tại lễ khai mạc, Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định Việt Nam nhất quán chính sách quốc phòng \"4 không\" mang tính hòa bình, tự vệ và giải quyết tranh chấp bằng biện pháp hòa bình trên cơ sở luật pháp quốc tế. Ông cho biết Việt Nam phát triển công nghiệp quốc phòng theo hướng tự chủ, tự lực, tự cường, lưỡng dụng, hiện đại, và tích cực hợp tác quốc phòng với các đối tác.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Quốc phòng",
+   "Triển lãm Quốc phòng",
+   "Hà Nội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "233234b47eef20a4",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T05:03:17+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+  "title_vi": "Quan hệ Iran - Azerbaijan xấu đi sau chuyến thăm Mỹ của ông Aliyev",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, quan hệ giữa Iran và Azerbaijan trở nên căng thẳng sau chuyến thăm Mỹ của Tổng thống Azerbaijan Ilham Aliyev. Các nhà phân tích cho rằng mâu thuẫn này phản ánh những căng thẳng kéo dài, và bị đẩy cao hơn bởi cuộc chiến của Mỹ và Israel nhằm vào Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Azerbaijan",
+   "Aliyev",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "7f70d429f48be00a",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-italie-le-secteur-de-l-acier-a-l-arret-a-cause-du-prix-de-l-electricite_6820216_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-10T05:00:27+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "En Italie, le secteur de l’acier à l’arrêt à cause du prix de l’électricité",
+  "title_vi": "Ngành thép Italy ngừng sản xuất vì giá điện tăng vọt",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ngành luyện thép Italy đã tạm dừng sản xuất đến ngày 15 tháng 1 do giá năng lượng tăng mạnh. Các doanh nghiệp trong ngành cũng đề nghị được bảo vệ tốt hơn trước hàng nhập khẩu từ bên ngoài châu Âu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Italy",
+   "ngành thép",
+   "giá điện",
+   "nhập khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "f6dded131c36395d",
+  "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-1012-dien-bien-nong-o-kharkov-vong-vay-siet-chat-20261210113351010.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T04:56:59+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Chiến sự Ukraine 10/12: Diễn biến nóng ở Kharkov, vòng vây siết chặt",
+  "title_vi": "Chiến sự Ukraine: Nga gây sức ép ở Kharkov, hai bên tập kích quy mô lớn",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Nga tiếp tục gây sức ép mạnh tại khu vực Burluk, phía đông bắc tỉnh Kharkov, trong khi Ukraine vẫn nỗ lực phá vây và giải cứu các đơn vị của mình. Theo các kênh tin được dẫn lại, Nga tập kích bằng tên lửa, UAV và bom lượn vào nhiều địa điểm ở Kiev, Chernihiv, Zaporizhia và Chernivtsi. Ukraine đáp trả bằng 125 UAV, hầu hết bị đánh chặn, nhưng một kho dầu gần Krasnodar bị hư hại nghiêm trọng. Bài cũng nhắc việc hai đặc phái viên Mỹ Jared Kushner và Steve Witkoff phối hợp với Moscow chuẩn bị trao đổi tù binh quy mô lớn trước Giáng sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Kharkov",
+   "Burluk",
+   "tập kích"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b5890451d497a378",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTU1QcFJydXpJdmJGTWhGZWZqRTUwYzBJdE5iQkZQRS1GYzVvQVVWeGJQQjQ0TURHTkV6ZDZubW02dGFKakdSbzhYcTMzV0h3N0xGa293bk50eWlhSVZ6Qmc2ZTU2Ui10LXBtTVlIaXZJZXpBRDlFYkliZDdrbTZkYWVXZFJnQWFXd0pEaWFjZHVGSW5FbWFQN2Z1SXlBeWxNR19ZODMzWkZHZDZOVlpwNUpfMm5rZkZLOTVaOHUxSTlHYTdrdEFyMWxVeHdRUU0?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T04:50:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Bắc Ninh: Kiên quyết xử lý các hành vi đầu cơ, găm hàng xăng, dầu gây thiếu hụt nguồn cung",
+  "title_vi": "Bắc Ninh kiên quyết xử lý hành vi đầu cơ, găm hàng xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tỉnh Bắc Ninh khẳng định sẽ kiên quyết xử lý các hành vi đầu cơ, găm hàng xăng dầu gây thiếu hụt nguồn cung.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bắc Ninh",
+   "xăng dầu",
+   "đầu cơ",
+   "nguồn cung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "cd8c30712cf227cf",
+  "url": "https://www.lemonde.fr/international/article/2026/12/10/le-territoire-de-kaliningrad-une-obsession-de-vladimir-poutine-au-c-ur-de-la-montee-des-tensions-entre-la-russie-et-l-europe_6820182_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-10T04:45:03+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Le territoire de Kaliningrad, une obsession de Vladimir Poutine au cœur de la montée des tensions entre la Russie et l’Europe",
+  "title_vi": "Kaliningrad, nỗi ám ảnh của ông Putin trong căng thẳng Nga và châu Âu",
+  "summary_vi": "Theo bài đăng ngày 10 tháng 12 của Le Monde, Điện Kremlin duy trì quan điểm rằng người châu Âu và Ukraine muốn sáp nhập Kaliningrad. Đây là vùng đất của Nga nằm giữa Ba Lan và Litva, có ý nghĩa chiến lược về quân sự. Bài viết nói Moscow gia tăng các hành động khiêu khích, trong đó có một cuộc đối thoại giả mạo giữa ông Emmanuel Macron và ông Andy Burnham.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kaliningrad",
+   "Nga",
+   "Putin",
+   "châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "4d5706b2280884a7",
+  "url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T04:38:04+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
+  "title_vi": "Norinco ra mắt trung đội tự hành điều khiển bằng AI tại triển lãm Chu Hải",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tập đoàn quốc phòng nhà nước Trung Quốc Norinco đã ra mắt một trung đội quân sự không người lái tự hành tại triển lãm hàng không Chu Hải, tỉnh Quảng Đông. Trung đội gồm 17 người và 116 thiết bị, được thiết kế để quét sạch lực lượng kháng cự còn lại sau giao tranh chính. Theo Norinco, trung đội này có thể tạo ra sức mạnh chiến đấu cấp đại đội. Một trung đội truyền thống có khoảng 30 người.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Norinco",
+   "Chu Hải",
+   "trí tuệ nhân tạo",
+   "quân sự",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11SzRqbUw5ZWpMQlVDVTdoZnRodTdtcVhtZjRyWjR2TlAxWmlranhhNHVuTEE0YlZwS0h2YU5wVlV0NjFQalBMRlRuOFU2ZFRrbmFoOU1MS2h5UQ?oc=5",
+    "title_orig": "ANALYSIS: Humanoid robot soldier wows China air show, but combat use may be years away"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "b0a6c48271c24bd5",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeGZfSy12YV9haTNNQW1lUWJfSGhRUklobERZeEJjNXQ3U1M3NHp1YWxfTEJqRDJaWWJuVUR5cW1BLU9lUUJmcU1yMDFhVURkanRER1pvcm04eEFWcHA0UV9oQmR6Y1liRnd6NUVqRkUyUE1YUHdyUjRwbmRoUU9FMlF4WTBQX1duRlRlM21QQ0dYWUE5WTh3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T04:30:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Bảo đảm nguồn cung xăng dầu, điện dịp cuối năm và Tết Nguyên đán",
+  "title_vi": "Bảo đảm nguồn cung xăng dầu, điện dịp cuối năm và Tết Nguyên đán",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, báo chí đề cập đến việc bảo đảm nguồn cung xăng dầu và điện trong dịp cuối năm và Tết Nguyên đán.",
+  "category": "thoi-su",
+  "keywords": [
+   "xăng dầu",
+   "điện",
+   "Tết Nguyên đán",
+   "nguồn cung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
   "id": "995273a0ec5afc77",
   "url": "https://vtv.vn/eu-thuc-day-da-dang-hoa-nguon-cung-chien-luoc-100261210065604328.htm",
   "source_id": "vtv",
@@ -140,6 +697,26 @@
   "focus": false
  },
  {
+  "id": "0cb0c72125d96725",
+  "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T04:07:08+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+  "title_vi": "WHO kêu gọi ngừng bắn sáu tháng để khống chế dịch Ebola ở CHDC Congo",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Tổ chức Y tế Thế giới kêu gọi một lệnh ngừng bắn kéo dài sáu tháng để kiềm chế dịch Ebola ở Cộng hòa Dân chủ Congo. Bạo lực ở miền đông nước này đang ảnh hưởng đến các nỗ lực ngăn dịch, vốn là đợt dịch Ebola nghiêm trọng nhất từng được ghi nhận tại quốc gia này.",
+  "category": "suc-khoe",
+  "keywords": [
+   "WHO",
+   "Ebola",
+   "CHDC Congo",
+   "ngừng bắn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "1eee3a12a5bcdd96",
   "url": "https://thanhnien.vn/khach-quoc-te-den-viet-nam-tang-truong-gap-11-lan-binh-quan-the-gioi-185261210103720175.htm",
   "source_id": "thanhnien",
@@ -157,6 +734,33 @@
   ],
   "importance": 6,
   "related": [],
+  "focus": false
+ },
+ {
+  "id": "eeac1aa0fb3fbb1f",
+  "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-10T04:04:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Colombia president says he was targeted by drone strike",
+  "title_vi": "Tổng thống Colombia nói bị nhắm mục tiêu trong vụ tấn công bằng drone",
+  "summary_vi": "Ngày 9 tháng 12 (giờ địa phương), Tổng thống Colombia Abelardo De La Espriella cho biết một vụ tấn công bằng drone ở thành phố Pasto, tây nam nước này, dường như nhắm vào ông. Ông gọi đây là vụ tấn công khủng bố. Theo ông, drone trượt trực thăng và rơi xuống một ngôi nhà cách bãi đáp vài dãy phố, khiến một phụ nữ thiệt mạng và một người bị thương nặng. Ngoại trưởng Mỹ Marco Rubio bày tỏ quan ngại sâu sắc. Ông De La Espriella đã ra lệnh cho lực lượng an ninh truy bắt thủ phạm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "De La Espriella",
+   "Pasto",
+   "drone",
+   "Marco Rubio"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+    "title_orig": "Colombia’s president says drone missed him but killed a woman"
+   }
+  ],
   "focus": false
  },
  {
@@ -196,6 +800,33 @@
    "Thái Bình Dương"
   ],
   "importance": 6,
+  "related": [
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Why this super El Niño is raising new questions about our changing climate"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "d9448a554556bd68",
+  "url": "https://vnexpress.net/viettel-construction-phan-phoi-ba-thuong-hieu-dien-mat-troi-quoc-te-5154373.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-10T04:00:00+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Viettel Construction phân phối ba thương hiệu điện mặt trời quốc tế",
+  "title_vi": "Viettel Construction phân phối ba thương hiệu điện mặt trời quốc tế",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Tổng công ty Cổ phần Công trình Viettel (Viettel Construction) trở thành nhà phân phối cấp một của ba thương hiệu LONGi, SolaX và Sigenergy tại Việt Nam. LONGi phát triển tấm pin quang điện, SolaX tập trung vào biến tần và lưu trữ năng lượng, còn Sigenergy phát triển hệ sinh thái năng lượng tích hợp trí tuệ nhân tạo. Viettel Construction cho biết sẽ đẩy mạnh phân khúc thương mại và công nghiệp, với tấm pin, biến tần và hệ thống lưu trữ pin công suất lớn. Đơn vị này có mạng lưới kỹ thuật tại 34 tỉnh, thành phố.",
+  "category": "kinh-te",
+  "keywords": [
+   "Viettel Construction",
+   "điện mặt trời",
+   "LONGi",
+   "SolaX",
+   "Sigenergy"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false
  },
@@ -241,6 +872,26 @@
   "focus": false
  },
  {
+  "id": "c091e8c3f65edbb8",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T03:49:12+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "This year could be the hottest yet as November warming exceeds 2 degrees, EU climate service finds",
+  "title_vi": "Năm 2026 có thể nóng nhất lịch sử khi nhiệt độ tháng 11 vượt mốc 2 độ",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, cơ quan khí hậu của Liên minh châu Âu cho biết mức tăng nhiệt độ trong tháng 11 vượt 2 độ. Theo tiêu đề bài báo của Reuters, năm nay có thể trở thành năm nóng nhất từ trước đến nay.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "nóng lên toàn cầu",
+   "khí hậu",
+   "Liên minh châu Âu",
+   "tháng 11"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "19dca0abbb5c8ee9",
   "url": "https://dantri.com.vn/kinh-doanh/chung-khoan-du-bao-tich-cuc-du-fed-tang-lai-suat-2027-chon-co-phieu-nao-20261210090444775.htm",
   "source_id": "dantri",
@@ -258,6 +909,32 @@
   ],
   "importance": 6,
   "related": [],
+  "focus": false
+ },
+ {
+  "id": "888ca6c7a47c88e0",
+  "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-trien-lam-quoc-phong-nham-minh-bach-nang-luc-tu-ve-5154529.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-10T03:45:37+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước: Triển lãm quốc phòng nhằm minh bạch năng lực tự vệ",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước: Triển lãm quốc phòng nhằm minh bạch năng lực tự vệ",
+  "summary_vi": "Sáng 10 tháng 12, tại lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026, Tổng Bí thư, Chủ tịch nước Tô Lâm khẳng định triển lãm không nhằm phô trương sức mạnh quân sự hay thúc đẩy chạy đua vũ trang. Theo ông, đây là cơ hội để các nước đối thoại, làm rõ ý định, chia sẻ thông tin, xây dựng lòng tin và ngăn ngừa nguy cơ xung đột từ sớm. Ông nhắc lại chính sách quốc phòng \"4 không\" của Việt Nam và cho biết Đảng, Nhà nước xác định phát triển công nghiệp quốc phòng theo hướng tự chủ, tự lực, tự cường, lưỡng dụng, hiện đại, trở thành mũi nhọn của công nghiệp quốc gia.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Triển lãm Quốc phòng",
+   "quốc phòng",
+   "Việt Nam"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-10026121011251206.htm",
+    "title_orig": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026"
+   }
+  ],
   "focus": false
  },
  {
@@ -335,7 +1012,33 @@
    "chính phủ mới"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+    "title_orig": "Israeli parliament to vote on new government, pushing Netanyahu from office"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+    "title_orig": "Israeli parliament to vote on installing new government led by Gadi Eisenkot"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+    "title_orig": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html",
+    "title_orig": "Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
+    "title_orig": "News: Manuela Schwesig kandidiert für SPD-Vorsitz, Ulrich Siegmund bei Ministerpräsidentenkonferenz, Knesset stimmt über neue Regierung ab"
+   }
+  ],
   "focus": false
  },
  {
@@ -561,6 +1264,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/russland-fbi-chef-kash-patel-reist-unangekuendigt-nach-moskau-a-0cb58c79-a5c0-4165-a9ac-4598998b7cf2#ref=rss",
     "title_orig": "Russland: FBI-Chef Kash Patel reist unangekündigt nach Moskau"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/de-nghi-cua-my-voi-ukraine-khi-giam-doc-fbi-bi-mat-tham-nga-20261210112802573.htm",
+    "title_orig": "Đề nghị của Mỹ với Ukraine khi giám đốc FBI bí mật thăm Nga"
    }
   ],
   "focus": false
@@ -1009,7 +1717,18 @@
    "Saxony-Anhalt"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
+    "title_orig": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-richterbund-draengt-nach-afd-wahlerfolg-mehr-schutz-fuer-justiz-a-39aad05c-dea9-4224-a5ee-f9c19782810a#ref=rss",
+    "title_orig": "Sachsen-Anhalt: Richterbund drängt nach AfD-Wahlerfolg mehr Schutz für Justiz"
+   }
+  ],
   "focus": false
  },
  {
@@ -1136,7 +1855,18 @@
    "lạm phát"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week",
+    "title_orig": "BOJ to raise its policy rate to 1.5% next week"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmdHVmk5Ukk1RGo5NFM2RlQ1Sml4V1hnUzVUam84SnJfcXdqSXplcDdRYVV0VmF1TkdUTWVpTnRFZ3BuNFdFSXc2eEMtWmlDVUJOMG45ZXRUMmV6VGw2cDByLW9DcDBPZHZrLW5xXzNobklIdlFqdGQ5cl9La2FISkg2Z1Fxa1RaY0czM3NaWDFTcVNxbFBYd1BzYUNkUXJfQ0NxZXduX2FCbUtGV2JtdEh6Z0Vkem9WTU5WLXpn?oc=5",
+    "title_orig": "BOJ seen raising rates to 2% by September, ex-central bank executive says"
+   }
+  ],
   "focus": false
  },
  {
@@ -1213,6 +1943,27 @@
    "Triều Tiên",
    "phi hạt nhân hóa",
    "Kim Jong-un"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "dfb26dcb1a356a75",
+  "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-10T00:26:50+00:00",
+  "fetched_at": "2026-12-10T06:07:27.334737+00:00",
+  "title_orig": "What can Germany's far-right AfD do with its new power in the east?",
+  "title_vi": "Đảng AfD cực hữu Đức sẽ làm gì với quyền lực mới ở miền đông?",
+  "summary_vi": "Sáng 9 tháng 12, tại quốc hội bang Saxony-Anhalt của Đức, đảng Lựa chọn vì nước Đức (AfD) lần đầu tiên kể từ sau Thế chiến thứ hai đứng ra điều hành một bang. Ông Ulrich Siegmund, 36 tuổi, trở thành thủ hiến bang và nhanh chóng bổ nhiệm nội các. Việc ông Laurens Nothdurft làm người đứng đầu văn phòng thủ hiến gây chú ý, vì theo báo cáo tình báo trong nước, ông từng hoạt động trong một nhóm thanh niên bị cấm năm 2009 do có liên hệ với chủ nghĩa Quốc xã. AfD đã công bố cương lĩnh dài và kế hoạch hành động 100 ngày, trong đó ưu tiên chấm dứt các hiệp ước về truyền thông công, nhằm tiến tới bãi bỏ phí truyền hình.",
+  "category": "the-gioi",
+  "keywords": [
+   "AfD",
+   "Đức",
+   "Saxony-Anhalt",
+   "Ulrich Siegmund",
+   "Alice Weidel"
   ],
   "importance": 7,
   "related": [],
@@ -1662,7 +2413,13 @@
    "đối ngoại"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/nang-tam-vi-the-viet-nam-thuc-day-hop-tac-voi-my-20261210121241749.htm",
+    "title_orig": "Nâng tầm vị thế Việt Nam, thúc đẩy hợp tác với Mỹ"
+   }
+  ],
   "focus": false
  },
  {
@@ -1814,6 +2571,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/chinh-thuc-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-post1153647.vnp",
     "title_orig": "Chính thức khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLWtLZ0hNMnFCbnVTSzhiSEpnS3lHMEJWQ0dkSV9uVkx4b1oxNXNSc3p0NU5HSll2cXpkZGNsci1UNnc0UHIyalJPSTd6RFJtTkFBNURGY2ZjR2N4OFVsdno0bWhQS2NIa3FncnhSaE1LYVQ1MlhyTld6cTVaVDFXX0JqSVpJZDF1S0owZEJlQ2hKQVhPVHNRcGFqcXozdW5ycEdrSEtSWTRrdkJXeDllYXVfbWNTajNlbS1HWEJVaU9DUlVZX1E?oc=5",
+    "title_orig": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains"
    }
   ],
   "focus": false
@@ -1920,6 +2682,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/ha-vien-my-thong-qua-du-luat-chi-tieu-10026121006544928.htm",
     "title_orig": "Hạ viện Mỹ thông qua dự luật chi tiêu"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/vuot-ai-ha-vien-my-du-luat-ngan-sach-con-tac-o-thuong-vien-185261210123003573.htm",
+    "title_orig": "Vượt ải Hạ viện Mỹ, dự luật ngân sách còn tắc ở Thượng viện"
    }
   ],
   "focus": false
@@ -1992,6 +2759,16 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
     "title_orig": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
+    "title_orig": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties"
    }
   ],
   "focus": false
@@ -2724,6 +3501,16 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/ngoai-truong-my-chi-trich-tong-thong-ukraine-thieu-long-biet-on-185261210121051473.htm",
+    "title_orig": "Ngoại trưởng Mỹ chỉ trích Tổng thống Ukraine 'thiếu lòng biết ơn'"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDB1D07VDBUHBI00VM.html?ref=rss",
+    "title_orig": "ゼレンスキー氏「米政権は勝利望まず」 ルビオ氏「恩知らず」と反論"
    }
   ],
   "focus": false
@@ -3114,6 +3901,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/09/en-direct-guerre-en-ukraine-la-france-a-livre-de-nouveaux-mirage-a-kiev_6818765_3210.html",
     "title_orig": "Guerre en Ukraine : Vladimir Poutine fait de « la libération de Donetsk » une priorité, selon le ministère de la défense russe"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-thong-putin-neu-uu-tien-trong-chien-dich-quan-su-o-ukraine-185261210114916768.htm",
+    "title_orig": "Tổng thống Putin nêu ưu tiên trong chiến dịch quân sự ở Ukraine"
    }
   ],
   "focus": false

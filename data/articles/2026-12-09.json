@@ -888,6 +888,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/israel-lien-minh-cua-ong-eisenkot-vuot-rao-can-lon-truoc-bo-phieu-tin-nhiem-post1153622.vnp",
     "title_orig": "Israel: Liên minh của ông Eisenkot vượt rào cản lớn trước bỏ phiếu tín nhiệm"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/chinh-truong-israel-chuyen-bien-lon-ong-eisenkot-tien-gan-ghe-thu-tuong-100261210104801566.htm",
+    "title_orig": "Chính trường Israel chuyển biến lớn, ông Eisenkot tiến gần ghế thủ tướng"
    }
   ],
   "focus": false
@@ -2391,6 +2396,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/vi-sao-cac-thanh-vien-apec-dong-thuan-voi-nhieu-sang-kien-cua-viet-nam-1852612091614363.htm",
     "title_orig": "Vì sao các thành viên APEC đồng thuận với nhiều sáng kiến của Việt Nam?"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/viet-nam-nhan-duoc-dong-thuan-cao-ve-cac-uu-tien-hop-tac-apec-2027-20261209201632269.htm",
+    "title_orig": "Việt Nam nhận được đồng thuận cao về các ưu tiên hợp tác APEC 2027"
    }
   ],
   "focus": false
@@ -2758,7 +2768,13 @@
    "dư cung"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/morgan-stanley-ha-du-bao-gia-dau-truoc-kha-nang-du-cung-100261210091601275.htm",
+    "title_orig": "Morgan Stanley hạ dự báo giá dầu trước khả năng dư cung"
+   }
+  ],
   "focus": true
  },
  {
