@@ -171,6 +171,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
     "title_orig": "Hezbollah supporters clash with riot police on ninth day of protests"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/10/liban-les-manifestants-du-hezbollah-bloquent-le-siege-du-gouvernement-a-beyrouth_6820332_3210.html",
+    "title_orig": "Liban : les manifestants du Hezbollah bloquent le siège du gouvernement à Beyrouth"
    }
   ],
   "focus": false
@@ -4183,6 +4188,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
     "title_orig": "Indian state races to fight spread of deadly Nipah virus"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377633/hong-kong-steps-airport-checks-travellers-india-over-nipah-outbreak",
+    "title_orig": "Hong Kong steps up airport checks for travellers from India over Nipah outbreak"
    }
   ],
   "focus": false
