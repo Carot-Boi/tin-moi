@@ -14,6 +14,7 @@ import time
 from datetime import datetime, timezone
 
 from . import digest as digest_mod
+from . import market
 from . import podcast
 from . import store
 from .ai import AIError, get_provider
@@ -33,8 +34,8 @@ def parse_args(argv=None):
     p.add_argument("--max-items", type=int, help="ghi đè select.max_items_per_run")
     p.add_argument("--sources", help="chỉ chạy các nguồn này (id, cách nhau bằng dấu phẩy)")
     p.add_argument("--no-extract", action="store_true", help="không lấy nội dung bài")
-    p.add_argument("--digest", choices=["auto", "sang", "toi", "off"], default="auto",
-                   help="bản tin tổng hợp: auto = theo khung giờ (mặc định), sang/toi = ép tạo, off = không tạo")
+    p.add_argument("--digest", choices=["auto", "sang", "toi", "tuan", "off"], default="auto",
+                   help="bản tin tổng hợp: auto = theo khung giờ (mặc định), sang/toi/tuan = ép tạo, off = không tạo")
     p.add_argument("--podcast", choices=["auto", "on", "off"], default="auto",
                    help="podcast MP3: auto = theo cấu hình, nhưng tắt khi --provider mock (mặc định); on = luôn tạo; off = không tạo")
     return p.parse_args(argv)
@@ -116,6 +117,13 @@ def run(argv=None) -> int:
     if summarized:
         store.save_articles(summarized, settings)
 
+    # ⛽ bảng giá xăng dầu: giá dầu thô, tỷ giá (tải mạng) + giá bán lẻ Claude vừa đọc từ bài báo
+    try:
+        market.update_retail(summarized, sources_by_id, settings, now)
+        market.update_market(settings, now)
+    except Exception as e:  # bảng giá lỗi không được làm hỏng cả lần chạy
+        log.error("Bảng giá xăng dầu lỗi: %s", e)
+
     # ⑥ bản tin tổng hợp (sáng/tối)
     if args.digest != "off":
         if args.digest == "auto":
@@ -126,6 +134,11 @@ def run(argv=None) -> int:
             log.info("⑥ Viết %s...", slot["label"])
             made = digest_mod.make_digest(slot, ai, sources_by_id, settings, now)
             stats["digest"] = made["id"] if made else None
+        # báo cáo tuần xăng dầu (Chủ nhật)
+        if args.digest == "tuan" or (args.digest == "auto" and digest_mod.due_weekly(settings, now)):
+            log.info("⑥ Viết báo cáo tuần...")
+            made = digest_mod.make_weekly(ai, sources_by_id, settings, now)
+            stats["weekly"] = made["id"] if made else None
 
     # ⑥b podcast MP3 cho bản tin (giọng neural)
     want_podcast = args.podcast == "on" or (args.podcast == "auto" and args.provider != "mock")

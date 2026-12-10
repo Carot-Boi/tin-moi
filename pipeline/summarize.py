@@ -24,8 +24,25 @@ SUMMARY_SCHEMA = {
                     "category": {"type": "string", "enum": list(CATEGORIES)},
                     "keywords": {"type": "array", "items": {"type": "string"}},
                     "importance": {"type": "integer", "minimum": 1, "maximum": 10},
+                    "story": {"type": "string"},
+                    "perspectives": {"type": "string"},
+                    "gia_hieu_luc": {"type": "string"},
+                    "gia_ban_le": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "mat_hang": {"type": "string"},
+                                "gia": {"type": "integer"},
+                                "thay_doi": {"type": "integer"},
+                            },
+                            "required": ["mat_hang", "gia", "thay_doi"],
+                            "additionalProperties": False,
+                        },
+                    },
                 },
-                "required": ["id", "title_vi", "summary_vi", "category", "keywords", "importance"],
+                "required": ["id", "title_vi", "summary_vi", "category", "keywords", "importance",
+                             "story", "perspectives", "gia_hieu_luc", "gia_ban_le"],
                 "additionalProperties": False,
             },
         }
@@ -42,16 +59,28 @@ def _posted(iso: str | None, tz: ZoneInfo) -> str:
     return f"{t.hour} giờ {t.minute:02d} ngày {t.day} tháng {t.month} năm {t.year} (giờ Việt Nam)"
 
 
+def multi_source(it: dict, sources_by_id: dict) -> bool:
+    """Sự kiện có từ 3 báo trở lên, thuộc ít nhất 2 quốc gia → viết thêm "góc nhìn các bên"."""
+    srcs = [it["source_id"]] + [r["source_id"] for r in it.get("related") or []]
+    countries = {sources_by_id.get(s, {}).get("country") for s in srcs} - {None}
+    return len(set(srcs)) >= 3 and len(countries) >= 2
+
+
 def _format_items(items: list[dict], sources_by_id: dict, tz: ZoneInfo | None = None) -> str:
     tz = tz or ZoneInfo("Asia/Ho_Chi_Minh")
     blocks = []
     for it in items:
         src = sources_by_id[it["source_id"]]
+        tag = " · [ĐA NGUỒN]" if multi_source(it, sources_by_id) else ""
         parts = [
-            f"[id:{it['id']}] Nguồn: {src['name']} · Ngôn ngữ: {src['lang']} · Điểm gợi ý: {it.get('importance', 5)}",
+            f"[id:{it['id']}] Nguồn: {src['name']} ({src.get('country', '?')}) · Ngôn ngữ: {src['lang']}"
+            f" · Điểm gợi ý: {it.get('importance', 5)}{tag}",
             f"Đăng lúc: {_posted(it.get('published_at'), tz)}",
             f"Tiêu đề: {it['title_orig']}",
         ]
+        for r in it.get("related") or []:
+            rs = sources_by_id.get(r["source_id"], {})
+            parts.append(f"Cùng đưa tin: {rs.get('name', r['source_id'])} ({rs.get('country', '?')}): {r.get('title_orig', '')}")
         if it.get("description"):
             parts.append(f"Mô tả: {it['description']}")
         if it.get("content"):
@@ -67,8 +96,12 @@ def _summarize_batch(batch, sources_by_id, ai, system, template, tz=None) -> dic
 
 
 def summarize_items(items: list[dict], sources_by_id: dict, ai: AIProvider, settings: dict) -> list[dict]:
+    from .store import open_stories  # tránh import vòng
+
     system = load_prompt("system")
-    template = load_prompt("summarize")
+    stories = open_stories()
+    template = load_prompt("summarize").replace(
+        "{{STORIES}}", "\n".join(f"- {s}" for s in stories) or "(chưa có)")
     size = settings["ai"]["summarize_batch_size"]
     tz = ZoneInfo(settings.get("timezone", "Asia/Ho_Chi_Minh"))
     done: list[dict] = []
@@ -92,6 +125,11 @@ def summarize_items(items: list[dict], sources_by_id: dict, ai: AIProvider, sett
             it["category"] = r["category"] if r["category"] in CATEGORIES else it.get("category", "khac")
             it["keywords"] = [k.strip() for k in r.get("keywords", []) if k.strip()][:5]
             it["importance"] = max(1, min(10, int(r.get("importance", it.get("importance", 5)))))
+            it["story"] = (r.get("story") or "").strip()[:80] or None
+            persp = (r.get("perspectives") or "").strip()
+            it["perspectives"] = persp if persp and multi_source(it, sources_by_id) else None
+            if r.get("gia_ban_le"):  # giá bán lẻ trong nước mới công bố → bảng giá ⛽ (market.py)
+                it["_retail"] = {"effective": r.get("gia_hieu_luc", ""), "items": r["gia_ban_le"]}
             done.append(it)
     log.info("Đã dịch/tóm tắt %d/%d tin", len(done), len(items))
     return done

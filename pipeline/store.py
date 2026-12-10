@@ -12,6 +12,7 @@ from .config import ARTICLES_DIR, CATEGORIES, DATA_DIR
 ARTICLE_FIELDS = (
     "id", "url", "source_id", "published_at", "fetched_at",
     "title_orig", "title_vi", "summary_vi", "category", "keywords", "importance", "related", "focus",
+    "story", "perspectives",
 )
 
 
@@ -83,6 +84,59 @@ def recent_articles(hours: int = 36, limit: int = 80) -> list[dict]:
     return items[:limit]
 
 
+def _story_key(name: str) -> str:
+    return " ".join(unicodedata.normalize("NFC", name).lower().replace("–", "-").replace("—", "-").split())
+
+
+def open_stories(days: int = 14, limit: int = 40) -> list[str]:
+    """Tên các dòng sự kiện gần đây (nhiều bài nhất trước) để Claude dùng lại cho thống nhất."""
+    count: dict[str, int] = {}
+    name: dict[str, str] = {}
+    for a in _recent_day_articles(days):
+        if a.get("story"):
+            k = _story_key(a["story"])
+            count[k] = count.get(k, 0) + 1
+            name.setdefault(k, a["story"])
+    return [name[k] for k in sorted(count, key=lambda k: -count[k])[:limit]]
+
+
+STORIES_FILE = DATA_DIR / "stories.json"   # tạo lại mỗi lần build, KHÔNG lưu trong git
+
+
+def build_stories(days: int = 30, min_items: int = 3, min_days: int = 2, max_items: int = 60) -> list[dict]:
+    """Dòng thời gian: gom các bài cùng dòng sự kiện (trường `story`) trong N ngày, mới cập nhật trước."""
+    groups: dict[str, list[dict]] = {}
+    names: dict[str, dict[str, int]] = {}
+    for path in sorted(ARTICLES_DIR.glob("*.json"), reverse=True)[:days]:
+        for a in _read(path, []):
+            if not a.get("story"):
+                continue
+            k = _story_key(a["story"])
+            groups.setdefault(k, []).append(a)
+            names.setdefault(k, {})
+            names[k][a["story"]] = names[k].get(a["story"], 0) + 1
+    stories = []
+    for k, arts in groups.items():
+        arts.sort(key=lambda a: a["published_at"])
+        n_days = len({a["published_at"][:10] for a in arts})
+        if len(arts) < min_items or n_days < min_days:
+            continue
+        stories.append({
+            "id": k,
+            "name": max(names[k], key=names[k].get),
+            "count": len(arts),
+            "days": n_days,
+            "first": arts[0]["published_at"],
+            "last": arts[-1]["published_at"],
+            "focus": any(a.get("focus") for a in arts),
+            "items": [{f: a.get(f) for f in ("id", "published_at", "title_vi", "summary_vi", "source_id", "url",
+                                             "importance", "focus")} for a in arts[-max_items:]],
+        })
+    stories.sort(key=lambda s: s["last"], reverse=True)
+    _write(STORIES_FILE, stories)
+    return stories
+
+
 def add_related(updates: dict[str, list[dict]], max_related: int = 8) -> int:
     """Gắn tin mới (cùng sự kiện) vào mục "Cùng đưa tin" của bài đã đăng. Trả về số tin đã gắn."""
     if not updates:
@@ -141,6 +195,7 @@ def rebuild_latest(sources: list[dict], settings: dict) -> dict:
     Không gọi mạng, không gọi AI → chạy được ở bất kỳ đâu (build, deploy lại).
     """
     from .digest import latest_digests  # tránh import vòng
+    from .market import market_for_site
 
     tz = ZoneInfo(settings["timezone"])
     status = _read(STATUS_FILE, {})
@@ -163,6 +218,8 @@ def rebuild_latest(sources: list[dict], settings: dict) -> dict:
         "digests": latest_digests(),
         "focus": {k: v for k, v in (settings.get("focus") or {}).items() if k in ("id", "name", "icon")},
         "tts": {k: v for k, v in settings.get("tts", {}).items() if k in ("server", "voice")},
+        "market": market_for_site(),
+        "stories": [{k: s[k] for k in ("id", "name", "count", "last", "focus")} for s in build_stories()],
         "articles": recent,
     }
     _write(LATEST_FILE, latest)

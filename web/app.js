@@ -122,7 +122,8 @@
     TTS.loadAudioIndex((state.data.tts || {}).server); // danh sách tin đã có giọng đọc sẵn
     renderHeader();
     renderDays();
-    renderDigest();
+    // mặc định mở bản tin sáng/tối mới nhất; báo cáo tuần mở từ nút trong mục ⛽ hoặc danh sách bên dưới
+    renderDigest(Math.max(0, (state.data.digests || []).findIndex((g) => g.kind !== "weekly")));
     renderSystem();
     render();
     // ghi nhận lần truy cập sau vài giây (để các tin "Mới" còn hiển thị trong phiên này)
@@ -210,7 +211,11 @@
     const words = [g.intro, ...g.items.map((i) => i.text), ...focusItems.map((i) => i.text), g.outro].join(" ").split(/\s+/).length;
     const mins = g.audio ? Math.max(1, Math.round(g.audio.duration_s / 60)) : Math.max(1, Math.round(words / 150));
     const extra = focusItems.length ? ` + ${focusItems.length} tin ${(state.data.focus || {}).name || ""}`.trimEnd() : "";
-    $("#digest-meta").textContent = `${g.items.length} tin nóng${extra} · ${g.audio ? "podcast" : "khoảng"} ${mins} phút · viết lúc ${fmtTime(g.created_at)}`;
+    const weekly = g.kind === "weekly";
+    $("#digest-kicker").textContent = weekly ? `📊 Báo cáo tuần ${(state.data.focus || {}).name || ""}`.trimEnd() : "🎧 Bản tin để nghe";
+    $("#digest-meta").textContent = weekly
+      ? `${g.items.length} phần, tổng hợp từ ${g.articles || "nhiều"} tin · ${g.audio ? "podcast" : "khoảng"} ${mins} phút`
+      : `${g.items.length} tin nóng${extra} · ${g.audio ? "podcast" : "khoảng"} ${mins} phút · viết lúc ${fmtTime(g.created_at)}`;
     $("#digest-intro").textContent = g.intro;
 
     const chapters = Object.fromEntries(((g.audio || {}).chapters || []).map((c) => [c.article_id, c.start]));
@@ -404,18 +409,220 @@
         s.textContent = n;
         b.appendChild(s);
       }
-      b.onclick = () => { state.category = key; state.shown = PAGE; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+      b.onclick = () => { state.category = key; state.story = null; state.shown = PAGE; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
       chips.appendChild(b);
     };
     mk("all", "Tất cả", state.category === "_saved" ? undefined : state.articles.length);
     const focus = state.data.focus || {};
     if (focus.name) mk("_focus", `${focus.icon || "📌"} ${focus.name}`, state.articles.filter((a) => a.focus).length, "chip-focus");
+    const nStories = (state.data.stories || []).length;
+    if (nStories) mk("_stories", "🕒 Dòng thời gian", nStories, "chip-special");
     if (state.watch.length) mk("_watch", "⭐ Theo dõi", state.articles.filter(watchHit).length, "chip-special");
     const nNew = state.articles.filter(isNew).length;
     if (nNew) mk("_new", "🆕 Mới", nNew, "chip-special");
     const nSaved = Object.keys(state.saved).length;
     if (nSaved) mk("_saved", "🔖 Đã lưu", nSaved, "chip-special");
     Object.entries(cats).forEach(([k, label]) => { if (counts[k]) mk(k, label, counts[k]); });
+  }
+
+  /* ── Bảng giá xăng dầu (đầu mục ⛽) ── */
+  const fmtNum = (n, d = 0) => Number(n).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const fmtDM = (iso) => { const [y, m, d] = iso.slice(0, 10).split("-"); return `${d}/${m}`; };
+  const WEEKDAY = ["Chủ nhật", "thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy"];
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+  function signed(n, d = 0) { return `${n > 0 ? "▲ +" : n < 0 ? "▼ −" : "■ "}${fmtNum(Math.abs(n), d)}`; }
+  function trendCls(n) { return n > 0 ? "up" : n < 0 ? "down" : "flat"; }
+
+  // Đường giá 30 ngày (một chuỗi, một trục), rê chuột/chạm để xem giá từng ngày
+  function sparkline(c) {
+    const pts = c.series || [];
+    const box = el("div", "spark");
+    if (pts.length < 2) return box;
+    const W = 220, H = 52, P = 5;
+    const vals = pts.map((p) => p[1]);
+    const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+    const x = (i) => P + (i * (W - 2 * P)) / (pts.length - 1);
+    const y = (v) => H - P - ((v - lo) * (H - 2 * P)) / span;
+    const NS = "http://www.w3.org/2000/svg";
+    const svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", `Giá ${c.name} ${pts.length} phiên gần nhất: thấp nhất ${fmtNum(lo, 2)}, cao nhất ${fmtNum(hi, 2)} USD/thùng`);
+    const line = document.createElementNS(NS, "polyline");
+    line.setAttribute("points", pts.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" "));
+    line.setAttribute("class", "spark-line");
+    const guide = document.createElementNS(NS, "line");
+    guide.setAttribute("class", "spark-guide");
+    guide.setAttribute("y1", 0); guide.setAttribute("y2", H);
+    const dot = document.createElementNS(NS, "circle");
+    dot.setAttribute("class", "spark-dot");
+    dot.setAttribute("r", 4);
+    svg.append(guide, line, dot);
+    const tip = el("div", "spark-tip muted small");
+    const show = (i) => {
+      const [d, v] = pts[i];
+      dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(v));
+      guide.setAttribute("x1", x(i)); guide.setAttribute("x2", x(i));
+      guide.style.opacity = i === pts.length - 1 ? 0 : 1;
+      tip.textContent = `${fmtDM(d)}: ${fmtNum(v, 2)} USD`;
+    };
+    const reset = () => { show(pts.length - 1); tip.textContent = `${pts.length} phiên · thấp ${fmtNum(lo, 2)} · cao ${fmtNum(hi, 2)}`; };
+    svg.addEventListener("pointermove", (e) => {
+      const r = svg.getBoundingClientRect();
+      const i = Math.round(((e.clientX - r.left) / r.width * W - P) / ((W - 2 * P) / (pts.length - 1)));
+      show(Math.max(0, Math.min(pts.length - 1, i)));
+    });
+    svg.addEventListener("pointerleave", reset);
+    reset();
+    box.append(svg, tip);
+    return box;
+  }
+
+  function renderMarket() {
+    const box = $("#market");
+    const m = (state.data || {}).market || {};
+    const show = state.category === "_focus" && !state.query && !state.day && (m.crude || m.retail || m.fx);
+    box.hidden = !show;
+    if (!show) return;
+    box.innerHTML = "";
+    const head = el("div", "market-head");
+    head.append(el("h2", "market-title", "⛽ Bảng giá xăng dầu"));
+    if (m.next_cycle) {
+      const d = new Date(`${m.next_cycle}T12:00:00+07:00`);
+      head.append(el("span", "market-next", `Kỳ điều hành tới: ${WEEKDAY[d.getUTCDay()]} ${fmtDM(m.next_cycle)} (dự kiến)`));
+    }
+    box.append(head);
+
+    const r = m.retail;
+    if (r && r.items && r.items.length) {
+      const sec = el("div", "market-retail");
+      sec.append(el("div", "market-sub", `Giá bán lẻ trong nước · áp dụng từ ${fmtTime(r.effective)} ${fmtDM(r.effective)}`));
+      const table = el("table", "retail-table");
+      const thead = el("thead");
+      const hr = el("tr");
+      ["Mặt hàng", "Giá (đồng)", "So với kỳ trước"].forEach((h) => hr.append(el("th", "", h)));
+      thead.append(hr);
+      const tb = el("tbody");
+      r.items.forEach((it) => {
+        const tr = el("tr");
+        tr.append(el("td", "", it.name), el("td", "num", fmtNum(it.price)), el("td", `num ${trendCls(it.change)}`, signed(it.change)));
+        tb.append(tr);
+      });
+      table.append(thead, tb);
+      sec.append(table);
+      const src = el("p", "muted small market-src");
+      src.append(`Theo `);
+      const a = el("a", "", r.source);
+      a.href = safeUrl(r.url); a.target = "_blank"; a.rel = "noopener noreferrer";
+      src.append(a, " (Claude đọc từ bài báo; giá tối đa vùng 1, nên đối chiếu thông báo chính thức)");
+      sec.append(src);
+      box.append(sec);
+    } else {
+      box.append(el("p", "muted small", "Chưa có giá bán lẻ: sẽ tự cập nhật khi có bài báo về kỳ điều hành giá tiếp theo."));
+    }
+
+    const grid = el("div", "market-grid");
+    ["brent", "wti"].forEach((k) => {
+      const c = (m.crude || {})[k];
+      if (!c) return;
+      const card = el("div", "crude");
+      const top = el("div", "crude-top");
+      top.append(el("span", "crude-name", `Dầu ${c.name}`), el("span", "crude-date muted small", `giá ngày ${fmtDM(c.date)}`));
+      const val = el("div", "crude-val");
+      val.append(el("b", "", fmtNum(c.value, 2)), el("span", "muted small", " USD/thùng"));
+      const chg = el("div", "crude-chg small");
+      chg.append(el("span", trendCls(c.change), `${signed(c.change, 2)} (${fmtNum(c.change_pct, 1)}%)`));
+      if (c.week_change_pct !== null && c.week_change_pct !== undefined) chg.append(el("span", "muted", ` · 7 ngày ${c.week_change_pct > 0 ? "+" : ""}${fmtNum(c.week_change_pct, 1)}%`));
+      card.append(top, val, chg, sparkline(c));
+      grid.append(card);
+    });
+    if (m.fx) {
+      const card = el("div", "crude fx");
+      const top = el("div", "crude-top");
+      top.append(el("span", "crude-name", "Tỷ giá USD"), el("span", "crude-date muted small", "Vietcombank"));
+      const val = el("div", "crude-val");
+      val.append(el("b", "", fmtNum(m.fx.sell)), el("span", "muted small", " đồng (bán ra)"));
+      card.append(top, val, el("div", "muted small", `Mua chuyển khoản ${fmtNum(m.fx.transfer)} · tiền mặt ${fmtNum(m.fx.buy)}`));
+      grid.append(card);
+    }
+    box.append(grid);
+
+    const weeklyIdx = (state.data.digests || []).findIndex((g) => g.kind === "weekly");
+    const foot = el("div", "market-foot");
+    if (weeklyIdx >= 0) {
+      const b = el("button", "secondary-btn", `📊 ${state.data.digests[weeklyIdx].title}`);
+      b.type = "button";
+      b.onclick = () => { renderDigest(weeklyIdx); $("#digest").scrollIntoView({ behavior: "smooth" }); };
+      foot.append(b);
+    }
+    foot.append(el("span", "muted small", "Giá dầu thô: FRED/EIA (giá giao ngay, chậm 1–3 ngày). Báo cáo tuần xăng dầu có vào tối Chủ nhật."));
+    box.append(foot);
+  }
+
+  /* ── Dòng thời gian sự kiện kéo dài ── */
+  let storiesFull = null;
+  async function loadStories() {
+    if (!storiesFull) {
+      try { storiesFull = await fetchJSON("data/stories.json"); } catch { storiesFull = []; }
+    }
+    return storiesFull;
+  }
+  function openStory(id) {
+    state.category = "_stories";
+    state.story = id;
+    state.shown = PAGE;
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  async function renderStories() {
+    const container = $("#list");
+    const list = (state.data.stories || []);
+    $("#btn-more").hidden = true;
+    $("#btn-play-all").disabled = true;
+    container.innerHTML = "";
+    if (!state.story) {
+      $("#count").textContent = `${list.length} dòng sự kiện`;
+      if (!list.length) { container.innerHTML = '<p class="empty">Chưa có sự kiện kéo dài nào (cần ít nhất 3 tin trong 2 ngày).</p>'; return; }
+      container.append(el("p", "muted small story-intro", "Các sự kiện diễn biến nhiều ngày, gom theo thời gian. Bấm để xem từ đầu đến nay."));
+      list.forEach((s) => {
+        const b = el("button", "story-card");
+        b.type = "button";
+        b.append(el("span", "story-name", `${s.focus && state.data.focus ? `${state.data.focus.icon} ` : ""}${s.name}`),
+          el("span", "muted small", `${s.count} tin · mới nhất ${timeAgo(s.last)}`));
+        b.onclick = () => openStory(s.id);
+        container.append(b);
+      });
+      return;
+    }
+    const full = (await loadStories()).find((s) => s.id === state.story);
+    if (state.category !== "_stories") return; // người dùng đã chuyển mục khi đang tải
+    container.innerHTML = "";
+    const back = el("button", "linklike story-back", "← Tất cả dòng sự kiện");
+    back.type = "button";
+    back.onclick = () => { state.story = null; render(); };
+    container.append(back);
+    if (!full) { container.append(el("p", "empty", "Không tải được dòng thời gian này.")); return; }
+    $("#count").textContent = `${full.count} tin`;
+    container.append(el("h2", "story-title", full.name),
+      el("p", "muted small", `${full.count} tin trong ${full.days} ngày · từ ${fmtDay(full.first.slice(0, 10))} đến ${fmtDateTime(full.last)}`));
+    const ol = el("ol", "tl");
+    let lastDay = "";
+    [...full.items].reverse().forEach((a) => {
+      const day = new Date(a.published_at).toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit" });
+      if (day !== lastDay) { ol.append(el("li", "tl-day", day)); lastDay = day; }
+      const li = el("li", "tl-item");
+      const meta = el("div", "tl-meta muted small", `${fmtTime(a.published_at)} · ${flag(srcOf(a.source_id).country)} ${srcOf(a.source_id).name}`);
+      const t = el("a", "tl-title", a.title_vi);
+      t.href = safeUrl(a.url); t.target = "_blank"; t.rel = "noopener noreferrer";
+      li.append(meta, t, el("p", "tl-sum", a.summary_vi));
+      ol.append(li);
+    });
+    container.append(ol);
   }
 
   /* ── Danh sách ── */
@@ -428,6 +635,9 @@
       ({ base, list } = applyFilters());
     }
     renderChips(state.category === "_saved" ? base : applyFiltersBaseForChips());
+    renderMarket();
+    document.body.classList.toggle("view-stories", state.category === "_stories");
+    if (state.category === "_stories") { state.visible = []; renderStories(); return; }
     state.visible = list;
 
     const container = $("#list");
@@ -501,6 +711,18 @@
         box.appendChild(link);
       });
       $(".related", node).hidden = false;
+    }
+    if (a.perspectives) {
+      $(".persp", node).hidden = false;
+      $(".persp-text", node).textContent = a.perspectives;
+    }
+    const story = a.story && (state.data.stories || []).find((s) => s.name === a.story || s.id === a.story.toLowerCase().replace(/[–—]/g, "-").split(/\s+/).join(" "));
+    if (story) {
+      const p = $(".story-tag", node);
+      p.hidden = false;
+      const b = $(".story-btn", p);
+      b.textContent = `🕒 ${story.name} · ${story.count} tin`;
+      b.onclick = () => openStory(story.id);
     }
     $(".cat", node).textContent = cats[a.category] || a.category;
     $(".kw", node).textContent = (a.keywords || []).slice(0, 3).join(" · ");

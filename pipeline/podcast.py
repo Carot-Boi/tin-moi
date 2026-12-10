@@ -108,7 +108,10 @@ def synthesize(segments: list[str], cfg: dict) -> tuple[bytes, list[float] | Non
 
 # ── Lưu trữ ──
 def _digest_files(limit: int) -> list[Path]:
-    return sorted(DIGESTS_DIR.glob("*.json"), key=lambda p: p.stem, reverse=True)[:limit]
+    """N bản tin gần nhất + báo cáo tuần còn hiển thị trên web (xem digest.active_digest_paths)."""
+    from .digest import active_digest_paths
+
+    return active_digest_paths(limit, DIGESTS_DIR)
 
 
 def fetch_existing(site_url: str, keep: int) -> int:

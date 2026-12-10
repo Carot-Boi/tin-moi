@@ -49,7 +49,7 @@
     <section id="digest" class="digest" hidden aria-label="Bản tin tổng hợp">
       <div class="digest-head">
         <div>
-          <div class="digest-kicker">🎧 Bản tin để nghe</div>
+          <div id="digest-kicker" class="digest-kicker">🎧 Bản tin để nghe</div>
           <h2 id="digest-title" class="digest-title"></h2>
           <p id="digest-meta" class="digest-meta"></p>
         </div>
@@ -73,6 +73,7 @@
       <div id="digest-others" class="digest-others"></div>
     </section>
 
+    <section id="market" class="market" hidden aria-label="Bảng giá xăng dầu"></section>
     <div class="listen-all">
       <button id="btn-play-all" class="secondary-btn big">▶ Nghe các tin đang hiển thị</button>
       <span id="count" class="muted"></span>
@@ -179,6 +180,8 @@
       <p class="orig"></p>
       <p class="summary"></p>
       <p class="related" hidden>Cùng đưa tin: <span class="related-links"></span></p>
+      <details class="persp" hidden><summary>🌐 Góc nhìn các bên</summary><p class="persp-text"></p></details>
+      <p class="story-tag" hidden><button class="story-btn" type="button" title="Xem dòng thời gian của sự kiện này"></button></p>
       <div class="foot">
         <span class="cat"></span>
         <span class="kw"></span>

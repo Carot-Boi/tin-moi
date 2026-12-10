@@ -7,5 +7,6 @@ dist/
 
 # Tạo lại mỗi lần build từ data/articles + data/status.json (không lưu để repo không phình to)
 data/latest.json
+data/stories.json
 # Podcast MP3: lưu trên web, tải lại mỗi lần chạy (không lưu git để repo không phình to)
 data/audio/

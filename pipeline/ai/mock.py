@@ -15,6 +15,15 @@ class MockProvider(AIProvider):
 
     def complete_json(self, task: str, system: str, prompt: str, schema: dict) -> dict:
         rnd = random.Random(prompt[:200])
+        if task == "digest" and "BÁO CÁO TUẦN" in prompt:
+            return {
+                "intro": "Chào bạn, đây là báo cáo tuần thử nghiệm.",
+                "items": [{"article_id": f"w{k}", "headline": h, "text": f"Nội dung thử của phần {h.lower()}."}
+                          for k, h in enumerate(["Giá dầu thế giới", "Giá bán lẻ trong nước", "Sự kiện chính",
+                                                 "Tuần tới cần theo dõi"], 1)],
+                "focus_items": [],
+                "outro": "Hẹn gặp lại tuần sau.",
+            }
         if task == "digest":
             ids = re.findall(r"^\[([0-9a-f]{16})\]", prompt, re.MULTILINE)[:8]
             return {
@@ -39,6 +48,10 @@ class MockProvider(AIProvider):
                     "category": rnd.choice(_CATS),
                     "keywords": ["thử nghiệm", "mock"],
                     "importance": rnd.randint(5, 10),
+                    "story": rnd.choice(["", "", "Chiến sự Nga – Ukraine", "Thuế quan Mỹ", "Giá xăng dầu trong nước"]),
+                    "perspectives": "Thử: các báo đưa tin với cách nhấn mạnh khác nhau." if "[ĐA NGUỒN]" in prompt else "",
+                    "gia_hieu_luc": "",
+                    "gia_ban_le": [],
                 }
             )
         return {"items": items}

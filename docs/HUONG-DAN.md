@@ -32,6 +32,20 @@
 - Claude đánh dấu tin xăng dầu khi chấm điểm. Một tin vẫn ở chủ đề chính (ví dụ tin OPEC+ ở Kinh tế) và có thêm nhãn **⛽ Xăng dầu** trên thẻ tin.
 - Tin xăng dầu được ưu tiên: tin nhỏ (điểm từ 3) vẫn được dịch, và có thêm tối đa 8 chỗ mỗi lần cập nhật, không chiếm chỗ tin chung.
 - Có thêm 3 nguồn chuyên về xăng dầu: tin giá xăng dầu của báo Việt Nam (qua Google News), Reuters mảng năng lượng, OilPrice.com.
+- **Bảng giá xăng dầu** ở đầu tab ⛽:
+  - **Giá bán lẻ trong nước** từng mặt hàng, mức tăng giảm so với kỳ trước, thời điểm áp dụng, kèm link bài báo. Claude tự đọc giá từ bài báo đưa tin kỳ điều chỉnh giá (trang Petrolimex mã hoá bảng giá nên không lấy trực tiếp được). Đây là giá tối đa vùng 1; việc quan trọng nên đối chiếu thông báo chính thức.
+  - **Kỳ điều hành tới**: thứ Năm tuần tới (dự kiến, theo Nghị định 80/2023).
+  - **Dầu thô Brent, WTI**: giá mới nhất, tăng giảm so với phiên trước và 7 ngày, đường giá 30 phiên (rê chuột hoặc chạm vào đường để xem giá từng ngày). Số liệu giao ngay của EIA Mỹ qua FRED, chậm 1–3 ngày.
+  - **Tỷ giá USD** Vietcombank (mua, bán).
+- **📊 Báo cáo tuần xăng dầu**: tối Chủ nhật (17–23 giờ), Claude tổng kết tuần: giá dầu thế giới, các kỳ điều hành giá trong nước, sự kiện chính, doanh nghiệp và chính sách, tuần tới cần theo dõi. Có podcast giọng Hải Đăng, mở bằng nút 📊 trong bảng giá hoặc trong danh sách bản tin. Muốn tạo ngay: Actions → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `tuan`.
+
+### 🕒 Dòng thời gian
+- Chip **🕒 Dòng thời gian** liệt kê các sự kiện kéo dài nhiều ngày (chiến sự, thuế quan, kỳ điều hành giá xăng…). Bấm một sự kiện để xem các tin từ đầu đến nay, xếp theo ngày, mới nhất ở trên.
+- Claude ghi tên dòng sự kiện khi tóm tắt từng tin. Một sự kiện hiện ra khi có ít nhất 3 tin trong 2 ngày (giữ 30 ngày).
+- Thẻ tin thuộc một dòng sự kiện có nút **🕒 tên sự kiện · N tin**: bấm để mở dòng thời gian.
+
+### 🌐 Góc nhìn các bên
+- Tin được từ 3 báo trở lên ở ít nhất 2 nước cùng đưa có thêm mục **🌐 Góc nhìn các bên** (bấm để mở): Claude so sánh các báo nhấn mạnh điều gì, dùng cách gọi nào, ví dụ báo Việt Nam, báo phương Tây, báo Trung Quốc.
 
 ### 🎧 Bản tin sáng / tối (podcast)
 - Khung **"Bản tin để nghe"** ở đầu trang. Claude chọn **5–10 tin nóng nhất** trong khoảng 14 giờ qua, tuỳ hôm nhiều hay ít sự kiện, cộng mục **⛽ Góc xăng dầu** tối đa 3 tin nếu có tin đáng kể.
@@ -85,15 +99,15 @@ Sau khi cài, app mở toàn màn hình như ứng dụng thật và **xem đư�
 
 ## B. Đưa lên cloud: làm một lần, khoảng 30 phút
 
-Sau khi làm xong, hệ thống **tự chạy mỗi 2 giờ trên máy chủ của GitHub**. Máy tính của bạn có thể tắt; bạn chỉ cần mở trang web trên điện thoại.
+Sau khi làm xong, hệ thống **tự chạy mỗi giờ trên máy chủ của GitHub**. Máy tính của bạn có thể tắt; bạn chỉ cần mở trang web trên điện thoại.
 
 ```
-GitHub Actions (mỗi 2 giờ) → lấy tin → Claude (gói Pro) dịch/tóm tắt → Cloudflare Pages → điện thoại của bạn
+GitHub Actions (mỗi giờ) → lấy tin → Claude (gói Pro) dịch/tóm tắt → Cloudflare Pages → điện thoại của bạn
 ```
 
 ### Bước 1: Kho code trên GitHub ✅ (đã xong)
 Claude đã tạo repo https://github.com/Carot-Boi/tin-moi và đẩy code lên (08/12/2026). Từ 09/12/2026 kho này **công khai** (xem Phần F).
-Workflow **Cập nhật tin** đang **tạm tắt** cho tới khi có đủ secret (tránh email báo lỗi mỗi 2 giờ).
+Workflow **Cập nhật tin** đang **tạm tắt** cho tới khi có đủ secret (tránh email báo lỗi mỗi giờ).
 
 ### Bước 2: Token Claude cho máy chủ (gói Pro)
 Mở PowerShell, chạy lệnh dưới. Trình duyệt mở ra, bạn đăng nhập tài khoản Claude rồi cho phép. Terminal sẽ in ra một **token dài**, copy lại.
@@ -154,7 +168,7 @@ Báo Claude "đã thêm secret" để Claude bật lại workflow và theo dõi 
 3. Chờ 3–5 phút đến khi có dấu ✅ xanh.
 4. Mở **https://bantinmoi.pages.dev** trên điện thoại → xem tin → cài lên màn hình chính (Phần A).
 
-Xong. Từ giờ hệ thống **tự chạy mỗi 2 giờ**. Nếu một lần chạy lỗi, GitHub sẽ gửi email báo cho bạn.
+Xong. Từ giờ hệ thống **tự chạy mỗi giờ**. Nếu một lần chạy lỗi, GitHub sẽ gửi email báo cho bạn.
 
 ---
 
@@ -207,7 +221,7 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 
 ### Bộ hẹn giờ dự phòng (Cloudflare)
 Lịch chạy của GitHub hay bị trễ hoặc bỏ lượt với kho mới. Vì vậy có thêm một "đồng hồ" trên Cloudflare (Worker `tin-moi-hen-gio`, miễn phí):
-- Phút 07 của mỗi 2 giờ: nếu "Cập nhật tin" chưa chạy trong 90 phút qua thì bấm chạy giúp.
+- Phút 27 mỗi giờ: nếu "Cập nhật tin" chưa chạy trong 50 phút qua (GitHub lẽ ra tự chạy lúc phút 07) thì bấm chạy giúp.
 - Phút 20 và 50 mỗi giờ: nếu kho giọng chưa chạy trong 20 phút qua thì bấm chạy giúp.
 - Worker cần khoá GitHub `DISPATCH_TOKEN` (fine-grained, chỉ 2 kho tin-moi và tin-moi-giong, chỉ quyền Actions). Lưu khoá: copy khoá rồi chạy `(Get-Clipboard -Raw) -replace '\s','' | gh secret set DISPATCH_TOKEN --repo Carot-Boi/tin-moi`, sau đó vào Actions chạy lại workflow **Bộ hẹn giờ dự phòng (Cloudflare)**.
 
@@ -227,7 +241,7 @@ Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **
 | Reuters/AP/CNN/Kyodo thỉnh thoảng lỗi `HTTP 429` | Google News tạm giới hạn | Không cần làm gì, lần sau tự lấy lại |
 | Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `bantinmoi` | Kiểm tra lại Bước 3 |
 | Không nghe được / giọng nước ngoài | Máy chưa có giọng tiếng Việt | Phần A → Nghe đọc |
-| Bản tin không có podcast (chỉ có giọng máy) | Tạo giọng lỗi trong lần chạy đó | Lần chạy sau (2 giờ) tự tạo lại. Nhiều ngày liền không có: xem log dòng `Podcast ... lỗi` |
+| Bản tin không có podcast (chỉ có giọng máy) | Tạo giọng lỗi trong lần chạy đó | Lần chạy sau (1 giờ) tự tạo lại. Nhiều ngày liền không có: xem log dòng `Podcast ... lỗi` |
 | Nút loa luôn đọc giọng máy, thanh đọc không hiện "🎙 Hải Đăng" | Tin chưa được đọc sẵn, kho tin-moi-giong lỗi, hoặc đã tắt trong ⚙ | Kiểm tra ⚙ → "Đọc tin bằng giọng tự nhiên"; xem tab Actions của github.com/Carot-Boi/tin-moi-giong |
 | Điện thoại dừng đọc khi tắt màn hình | Giới hạn của trình duyệt điện thoại | Bật "Giữ màn hình sáng" (mặc định đã bật) |
 | Giao diện chưa đổi sau khi cập nhật | Trình duyệt giữ bản cũ | Đóng app mở lại (app tự tải bản mới); hoặc kéo để tải lại |
@@ -244,7 +258,7 @@ Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **
 | Giọng đọc | Miễn phí: VieNeu-TTS mã nguồn mở. Podcast chạy trên GitHub; nút loa đọc sẵn trên kho công khai tin-moi-giong (GitHub miễn phí không giới hạn cho kho công khai) |
 
 **Mức dùng AI đo được (07/12/2026):**
-- Lần chạy cập nhật (2 giờ/lần): 1 lần chấm điểm (~10 giây) và 1–3 lần dịch/tóm tắt (~30–60 giây mỗi lần).
+- Lần chạy cập nhật (mỗi giờ): 1 lần chấm điểm (~10 giây) và 1–3 lần dịch/tóm tắt (~30–60 giây mỗi lần).
 - Bản tin: 2 lần mỗi ngày (~50 giây mỗi lần).
 - Tổng cộng khoảng 25–40 lần gọi Claude mỗi ngày.
 

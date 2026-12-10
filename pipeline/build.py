@@ -20,6 +20,7 @@ def build() -> None:
     # latest.json không lưu trong git → luôn tạo lại từ dữ liệu theo ngày
     store.rebuild_latest(load_sources(), load_settings())
     shutil.copy2(DATA_DIR / "latest.json", DIST_DIR / "data" / "latest.json")
+    shutil.copy2(DATA_DIR / "stories.json", DIST_DIR / "data" / "stories.json")  # dòng thời gian (tạo cùng latest)
     for p in ARTICLES_DIR.glob("*.json"):
         shutil.copy2(p, DIST_DIR / "data" / "articles" / p.name)
 

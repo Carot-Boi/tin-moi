@@ -1,6 +1,6 @@
 name: Bộ hẹn giờ dự phòng (Cloudflare)
 
-# Deploy Worker trong worker/: đến giờ thì gọi GitHub chạy "Cập nhật tin" (2 giờ/lần) và kho tin-moi-giong
+# Deploy Worker trong worker/: đến giờ thì gọi GitHub chạy "Cập nhật tin" (mỗi giờ) và kho tin-moi-giong
 # (30 phút/lần) nếu lịch của GitHub bị trễ. Cần secret DISPATCH_TOKEN (khoá GitHub chỉ có quyền Actions).
 on:
   push:

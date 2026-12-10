@@ -70,7 +70,7 @@
 ```
 ┌─────────────────────────── GitHub (repo công khai) ───────────────────────────┐
 │                                                                              │
-│  GitHub Actions — chạy theo lịch (mặc định mỗi 2 giờ)                        │
+│  GitHub Actions — chạy theo lịch (mỗi giờ, phút 07)                          │
 │                                                                              │
 │   ① Đọc RSS các nguồn (config/sources.yaml)                                  │
 │   ② Chuẩn hoá + loại tin trùng (so với data/seen.json)                       │
@@ -409,7 +409,7 @@ jobs:
 - [x] Lớp AI `claude_cli` (+ `anthropic_api`, `mock`)
 - [x] Web tĩnh: trang chủ, lọc chủ đề, tìm kiếm, xem theo ngày, thẻ tin, nút 🔊 từng tin, nghe liên tục
 - [x] PWA cơ bản (cài lên màn hình chính, chế độ tối, xem offline)
-- [ ] GitHub Actions chạy 2 giờ/lần + deploy Cloudflare Pages + Access (đã viết workflow, chưa tạo tài khoản/đưa lên)
+- [x] GitHub Actions chạy theo lịch (nay mỗi giờ) + deploy Cloudflare Pages (không dùng Access: trang công khai)
 - [x] Chạy thật trên máy với Claude (gói Pro)
 
 ### Giai đoạn 2 — Tổng hợp thông minh & nghe tốt hơn (2–3 tuần)
@@ -424,15 +424,16 @@ jobs:
 
 ### Giai đoạn 3 — Thông báo & đa góc nhìn
 - [ ] Bot Telegram: gửi bản tin + tin nóng theo từ khoá (cách đơn giản nhất để có thông báo trên điện thoại)
-- [ ] So sánh đa góc nhìn cho sự kiện lớn
+- [x] So sánh đa góc nhìn cho sự kiện lớn (mục "🌐 Góc nhìn các bên", tin ≥ 3 báo, ≥ 2 nước)
 - [ ] Nhãn nguồn (nhà nước/tư nhân, quốc gia)
-- [ ] Dòng thời gian sự kiện kéo dài
+- [x] Dòng thời gian sự kiện kéo dài (trường `story`, data/stories.json, chip 🕒)
+- [x] Bảng giá xăng dầu (pipeline/market.py) + báo cáo tuần xăng dầu tối Chủ nhật (prompt weekly.md)
 
 ### Giai đoạn 4 — Cần API hoặc máy chủ (tuỳ nhu cầu)
 - [ ] Hỏi đáp với AI về tin tức ngay trên web
 - [ ] Cá nhân hoá theo thói quen đọc
 - [ ] Web Push notification
-- [ ] Cập nhật dày (15–30 phút/lần)
+- [x] Cập nhật mỗi giờ (09/12/2026, nhờ kho công khai nên Actions miễn phí); dày hơn nữa thì tốn hạn mức Pro
 
 ---
 
@@ -548,5 +549,11 @@ jobs:
 
 | 2026-12-09 | **Bộ hẹn giờ dự phòng**: Cloudflare Worker `tin-moi-hen-gio` (cron 7 */2 và 20,50 mỗi giờ) gọi GitHub API bấm chạy workflow nếu lần chạy gần nhất đã quá 90/20 phút; khoá `DISPATCH_TOKEN` (fine-grained, chỉ Actions của 2 kho) | Lịch GitHub với kho mới chạy trễ, bỏ lượt |
 | 2026-12-09 | **Kho `tin-moi` chuyển công khai**; trước đó viết lại lịch sử để thay email cá nhân bằng email noreply của GitHub, xoá lịch sử chạy Actions cũ (bản sao lưu: `G:/tin-moi-sao-luu-2026-12-09.bundle`) | Kho riêng tư dùng chung 2.000 phút Actions/tháng với các dự án cây xăng (ước tính tổng vượt hạn mức). Tin tức không cần riêng tư; dự án cây xăng thì tuyệt đối riêng tư |
+
+| 2026-12-10 | **Bảng giá xăng dầu** trên mục ⛽: Brent/WTI từ CSV công khai của FRED (EIA, không cần khoá; FRED chặn chuỗi nhận diện lạ nên dùng `TinMoi/0.1 (+https://bantinmoi.pages.dev)`), tỷ giá USD từ XML Vietcombank, **giá bán lẻ do Claude đọc từ bài báo** khi tóm tắt (trường `gia_ban_le`, kiểm tra khoảng giá hợp lý), kỳ điều hành tới = thứ Năm | Petrolimex mã hoá bảng giá (RSA/crypto-js) và đăng giá bằng ảnh → không lấy trực tiếp, không vượt cơ chế bảo vệ |
+| 2026-12-10 | **Báo cáo tuần xăng dầu** (Chủ nhật 17–23h, `digest.weekly`, lưu như bản tin `<ngày>-tuan`, có podcast); web mặc định mở bản tin ngày, báo cáo tuần mở từ mục ⛽ | Chủ dự án làm kinh doanh xăng dầu |
+| 2026-12-10 | **Dòng thời gian** (`story`) và **góc nhìn các bên** (`perspectives`, chỉ tin ≥ 3 báo ở ≥ 2 nước) do Claude viết ngay trong bước tóm tắt, không thêm lần gọi AI | Tiết kiệm hạn mức |
+| 2026-12-10 | **Cập nhật mỗi giờ** (cron phút 07; Worker dự phòng phút 27 nếu 50 phút chưa chạy) | Kho công khai nên Actions không giới hạn; tốn thêm hạn mức Pro chút ít |
+| 2026-12-10 | Hỏi đáp AI trên web **chưa làm**: cần Anthropic API trả tiền riêng (gói Pro không phục vụ web trực tiếp) | Chờ chủ dự án quyết |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

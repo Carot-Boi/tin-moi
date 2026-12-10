@@ -209,9 +209,101 @@ def make_digest(slot: dict, ai: AIProvider, sources_by_id: dict, settings: dict,
     return digest
 
 
+WEEKLY_SECTIONS = [f"w{i}" for i in range(1, 9)]
+
+
+def due_weekly(settings: dict, now: datetime) -> bool:
+    """Đến giờ viết báo cáo tuần (mặc định Chủ nhật 17–23 giờ) mà tuần này chưa có."""
+    w = (settings.get("digest") or {}).get("weekly") or {}
+    if not w.get("enabled"):
+        return False
+    local = now.astimezone(ZoneInfo(settings["timezone"]))
+    if local.weekday() != w.get("weekday", 6) or not (w.get("hour_from", 17) <= local.hour < w.get("hour_to", 23)):
+        return False
+    return not (DIGESTS_DIR / f"{local.date().isoformat()}-{w.get('id', 'tuan')}.json").exists()
+
+
+def _week_articles(now: datetime, days: int) -> list[dict]:
+    cutoff = (now - timedelta(days=days)).isoformat()
+    out = []
+    for p in sorted(ARTICLES_DIR.glob("*.json"), reverse=True)[: days + 1]:
+        out.extend(a for a in json.loads(p.read_text(encoding="utf-8")) if a.get("published_at", "") >= cutoff)
+    return out
+
+
+def make_weekly(ai: AIProvider, sources_by_id: dict, settings: dict, now: datetime) -> dict | None:
+    """Báo cáo tuần của mục theo dõi riêng (xăng dầu): tổng kết giá, sự kiện chính, tuần tới cần để ý."""
+    from .market import market_for_site, week_text
+
+    w = settings["digest"].get("weekly") or {}
+    fcfg = settings.get("focus") or {}
+    focus_name = fcfg.get("name", "Chủ đề riêng")
+    tz = ZoneInfo(settings["timezone"])
+    local = now.astimezone(tz)
+    days = w.get("days", 7)
+    arts = [a for a in _week_articles(now, days) if a.get("focus")]
+    arts.sort(key=lambda a: (a.get("importance", 0), a["published_at"]), reverse=True)
+    arts = arts[: w.get("candidates", 30)]
+    if len(arts) < w.get("min_articles", 3):
+        log.info("Báo cáo tuần: chỉ có %d tin %s → bỏ qua", len(arts), focus_name)
+        return None
+    arts.sort(key=lambda a: a["published_at"])
+    start = (local - timedelta(days=days - 1)).date()
+    date_vi = f"ngày {local.day} tháng {local.month} năm {local.year}"
+    period = f"từ ngày {start.day} tháng {start.month} đến ngày {local.day} tháng {local.month} năm {local.year}"
+    blocks = []
+    for a in arts:
+        src = sources_by_id.get(a["source_id"], {}).get("name", a["source_id"])
+        t = datetime.fromisoformat(a["published_at"]).astimezone(tz)
+        blocks.append(f"- [{t.day}/{t.month}] ({src}) {a['title_vi']}: {a['summary_vi']}")
+    prompt = (load_prompt("weekly").replace("{{FOCUS_NAME_UPPER}}", focus_name.upper()).replace("{{FOCUS_NAME}}", focus_name).replace("{{DATE}}", date_vi)
+              .replace("{{PERIOD}}", period).replace("{{MARKET}}", week_text(market_for_site(), start, local.date()))
+              .replace("{{ITEMS}}", "\n".join(blocks)))
+    try:
+        result = ai.complete_json("digest", load_prompt("system"), prompt, DIGEST_SCHEMA)
+    except AIError as e:
+        log.error("Báo cáo tuần lỗi: %s", e)
+        return None
+    items = [it for it in result.get("items") or [] if it.get("article_id") in WEEKLY_SECTIONS and it.get("text")]
+    if len(items) < 2:
+        log.error("Báo cáo tuần: kết quả rỗng")
+        return None
+    digest = {
+        "id": f"{local.date().isoformat()}-{w.get('id', 'tuan')}",
+        "slot": w.get("id", "tuan"),
+        "kind": "weekly",
+        "title": f"{w.get('label', 'Báo cáo tuần')} {start.strftime('%d/%m')}–{local.strftime('%d/%m/%Y')}",
+        "created_at": now.isoformat(),
+        "intro": result.get("intro", "").strip(),
+        "items": items,
+        "focus_title": "",
+        "focus_items": [],
+        "outro": result.get("outro", "").strip(),
+        "articles": len(arts),
+    }
+    DIGESTS_DIR.mkdir(parents=True, exist_ok=True)
+    from .store import _write  # tránh import vòng
+
+    _write(DIGESTS_DIR / f"{digest['id']}.json", digest)
+    log.info("⑥ Đã tạo %s (%d phần, từ %d tin, %d chữ)", digest["title"], len(items), len(arts),
+             sum(len(it["text"].split()) for it in items))
+    return digest
+
+
+def active_digest_paths(limit: int, folder=None) -> list:
+    """N bản tin sáng/tối gần nhất + báo cáo tuần gần nhất (nếu trong 7 ngày), mới trước."""
+    files = sorted((folder or DIGESTS_DIR).glob("*.json"), key=lambda p: p.stem, reverse=True)
+    daily = [p for p in files if not p.stem.endswith("-tuan")][:limit]
+    weekly = [p for p in files if p.stem.endswith("-tuan")][:1]
+    if weekly:
+        newest = daily[0].stem[:10] if daily else weekly[0].stem[:10]
+        if (datetime.fromisoformat(newest) - datetime.fromisoformat(weekly[0].stem[:10])).days <= 7:
+            daily.append(weekly[0])
+    return sorted(daily, key=lambda p: p.stem, reverse=True)
+
+
 def latest_digests(limit: int = 4) -> list[dict]:
-    files = sorted(DIGESTS_DIR.glob("*.json"), key=lambda p: p.stem, reverse=True)[:limit]
-    return [json.loads(p.read_text(encoding="utf-8")) for p in files]
+    return [json.loads(p.read_text(encoding="utf-8")) for p in active_digest_paths(limit)]
 
 
 def prune_digests(keep_days: int, now: datetime) -> None:

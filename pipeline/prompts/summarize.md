@@ -11,8 +11,18 @@ Dưới đây là các bài báo (nhiều ngôn ngữ). Với MỖI bài, hãy v
 - `category`: một trong thoi-su (thời sự trong nước Việt Nam), the-gioi, kinh-te, tai-chinh, cong-nghe, khoa-hoc, suc-khoe, the-thao, giai-tri, khac.
 - `keywords`: 2–5 từ khoá tiếng Việt (tên người, tổ chức, địa danh, chủ đề chính).
 - `importance`: điểm 1–10 (giữ hoặc điều chỉnh điểm gợi ý sau khi đọc nội dung).
+- `story`: nếu bài thuộc một **dòng sự kiện kéo dài nhiều ngày** (chiến sự, xung đột, bầu cử, đàm phán thương mại, vụ án lớn, thiên tai đang diễn biến, kỳ điều hành giá xăng dầu, chính sách thuế quan…), ghi tên ngắn của dòng sự kiện đó, 2–6 chữ, ví dụ "Chiến sự Nga – Ukraine", "Thuế quan Mỹ", "Giá xăng dầu trong nước". **Ưu tiên dùng đúng nguyên văn một tên trong danh sách dòng sự kiện đang theo dõi bên dưới** nếu bài thuộc dòng đó. Tin đơn lẻ, không có diễn biến tiếp nối thì để chuỗi rỗng "".
+- `perspectives`: CHỈ với bài có đánh dấu **[ĐA NGUỒN]**: viết 2–4 câu so sánh các báo ở các nước khác nhau đưa tin này khác nhau thế nào (nhấn mạnh điều gì, dùng cách gọi nào, đứng về phía nào), dựa đúng vào tiêu đề và nội dung được cung cấp, nêu tên báo. Nếu các báo đưa giống nhau thì nói ngắn gọn là các bên đưa tin tương đồng. Không suy đoán ngoài dữ liệu. Bài không có [ĐA NGUỒN] thì để "".
+- `gia_ban_le` và `gia_hieu_luc`: CHỈ khi bài **công bố giá bán lẻ xăng dầu trong nước chính thức của một kỳ điều hành** (liên Bộ Công Thương – Tài chính, Petrolimex… đã áp dụng hoặc sắp áp dụng, có giá cụ thể từng mặt hàng):
+  - `gia_ban_le`: mỗi mặt hàng một dòng: `mat_hang` (ví dụ "Xăng E5 RON 92", "Xăng RON 95-III", "Dầu diesel 0,05S", "Dầu hỏa", "Dầu mazut"), `gia` là giá bán tối đa (số nguyên, đồng/lít hoặc đồng/kg, ví dụ 20150), `thay_doi` là mức tăng (+) hoặc giảm (−) so với kỳ trước bằng đồng (số nguyên, không đổi thì 0). Chỉ chép đúng số trong bài, không tự tính, không đoán.
+  - `gia_hieu_luc`: thời điểm áp dụng dạng "YYYY-MM-DDTHH:MM" theo giờ Việt Nam, ví dụ "2026-12-10T15:00".
+  - Bài **dự báo** giá kỳ tới, bài giá thế giới, bài nói chung chung không có bảng giá: để `gia_ban_le` là [] và `gia_hieu_luc` là "".
 
 Trả về đủ tất cả các bài, dùng đúng `id` trong ngoặc vuông.
+
+DÒNG SỰ KIỆN ĐANG THEO DÕI (dùng lại đúng tên nếu bài thuộc dòng đó):
+
+{{STORIES}}
 
 CÁC BÀI BÁO:
 

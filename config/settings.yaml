@@ -67,6 +67,27 @@ digest:                      # bản tin tổng hợp để nghe (sáng/tối, g
   slots:
     - {id: sang, label: "Bản tin sáng", hour_from: 5, hour_to: 11}
     - {id: toi, label: "Bản tin tối", hour_from: 17, hour_to: 23}
+  weekly:                    # báo cáo tuần của mục theo dõi riêng (xăng dầu), có podcast
+    enabled: true
+    id: tuan
+    label: "Báo cáo tuần xăng dầu"
+    weekday: 6               # 0 = thứ Hai … 6 = Chủ nhật
+    hour_from: 17            # viết trong khung 17–23 giờ (giờ Việt Nam)
+    hour_to: 23
+    days: 7                  # tổng kết N ngày gần nhất
+    candidates: 30           # tối đa N tin xăng dầu gửi cho Claude
+    min_articles: 3
+
+market:                      # bảng giá trên đầu mục ⛽ (pipeline/market.py)
+  enabled: true
+  brent: DCOILBRENTEU        # mã chuỗi giá giao ngay trên FRED (số liệu EIA, chậm 1–3 ngày)
+  wti: DCOILWTICO
+  history_days: 60
+  vcb_url: "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx"   # tỷ giá USD
+  cycle_weekday: 3           # kỳ điều hành giá vào thứ Năm (Nghị định 80/2023), 15 giờ
+  cycle_hour: 15
+  timeout_seconds: 20
+  user_agent: "TinMoi/0.1 (+https://bantinmoi.pages.dev)"   # FRED chặn một số chuỗi nhận diện lạ
 
 podcast:                     # MP3 bản tin sáng/tối
   provider: vieneu           # vieneu (mã nguồn mở, miễn phí, chạy trên GitHub) | azure (chính thức, cần key) | off
