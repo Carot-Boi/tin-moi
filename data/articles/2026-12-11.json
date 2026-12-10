@@ -1,5 +1,330 @@
 [
  {
+  "id": "a418f41e69f6ba39",
+  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-eyes-new-ev-tax-of-about-25-a-year",
+  "source_id": "nikkei",
+  "published_at": "2026-12-10T22:27:29.314225+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Japan eyes new EV tax of about $25 a year",
+  "title_vi": "Nhật Bản cân nhắc đánh thuế xe điện khoảng 25 USD mỗi năm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Nhật Bản đang cân nhắc áp một loại thuế mới đối với xe điện, mức khoảng 25 USD mỗi năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "xe điện",
+   "thuế"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d1e41a387bc46a1a",
+  "url": "https://thanhnien.vn/tphcm-ho-tro-lap-dien-mat-troi-mai-nha-nguoi-dan-can-chuan-bi-ho-so-gi-18526121013030043.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T22:25:00+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "TP.HCM hỗ trợ lắp điện mặt trời mái nhà: Người dân cần chuẩn bị hồ sơ gì?",
+  "title_vi": "TP.HCM hỗ trợ lắp điện mặt trời mái nhà: Người dân cần chuẩn bị hồ sơ gì?",
+  "summary_vi": "Ngày 9 tháng 12, Hội đồng nhân dân TP.HCM thông qua nghị quyết hỗ trợ hộ gia đình lắp điện mặt trời mái nhà để tự sản xuất, tự tiêu thụ giai đoạn 2027 đến 2030, có hiệu lực từ ngày 1 tháng 1 năm 2027. Hộ nghèo, hộ cận nghèo, hộ gia đình chính sách và hộ dân tộc thiểu số tại xã Thạnh An, đặc khu Côn Đảo được hỗ trợ theo chi phí thực tế, tối đa 35 triệu đồng mỗi hộ. Các nhóm còn lại được hỗ trợ theo công suất, tối đa 12 triệu đồng nếu lắp kèm hệ thống lưu trữ điện. Hồ sơ gồm đơn đề nghị theo mẫu và các giấy tờ tùy từng trường hợp, hệ thống phải có công suất từ 1 kWp.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "điện mặt trời mái nhà",
+   "hỗ trợ",
+   "hồ sơ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6cb32ba694337a59",
+  "url": "https://thanhnien.vn/tphcm-se-khong-con-nam-giu-von-tai-sjc-ben-thanh-cung-loat-doanh-nghiep-lon-185261210220656313.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T22:20:00+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "TP.HCM sẽ không còn nắm giữ vốn tại SJC, Bến Thành cùng loạt doanh nghiệp lớn",
+  "title_vi": "TP.HCM sẽ không còn nắm giữ vốn tại SJC, Bến Thành cùng loạt doanh nghiệp lớn",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hội đồng nhân dân TP.HCM thông qua nghị quyết về tiêu chí, danh mục và tỷ lệ vốn Nhà nước tại doanh nghiệp giai đoạn 2026 đến 2030, có hiệu lực từ ngày 19 tháng 12. Theo phụ lục, 61 doanh nghiệp thuộc diện Nhà nước không tiếp tục nắm giữ vốn, trong đó có SJC, Tổng công ty Bến Thành, Tổng công ty xây dựng Sài Gòn và Tổng công ty địa ốc Sài Gòn. Ngược lại, 12 doanh nghiệp tiếp tục được Nhà nước nắm giữ 100% vốn điều lệ, như Tổng công ty cấp nước Sài Gòn và Công ty đường sắt đô thị số 1.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "vốn Nhà nước",
+   "SJC",
+   "Bến Thành",
+   "doanh nghiệp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2b52e2243ef0af94",
+  "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T22:04:32+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+  "title_vi": "Bà Navi Pillay bảo vệ báo cáo về diệt chủng ở Gaza khi nhận giải Nobel Hòa bình",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tại lễ trao giải Nobel Hòa bình ở Oslo, bà Navi Pillay đã bảo vệ báo cáo của Liên Hợp Quốc về nạn diệt chủng ở Gaza. Báo cáo này từng bị Mỹ và Israel chỉ trích.",
+  "category": "the-gioi",
+  "keywords": [
+   "Navi Pillay",
+   "Nobel Hòa bình",
+   "Gaza",
+   "Oslo",
+   "Liên Hợp Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1fff40e98438b5d1",
+  "url": "https://www.scmp.com/news/china/military/article/3377543/china-us-unlikely-reach-miami-consensus-military-crisis-communication-sources-say",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T22:00:13+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "China, US unlikely to reach Miami consensus on military crisis communication, sources say",
+  "title_vi": "Mỹ và Trung Quốc khó đạt đồng thuận tại Miami về liên lạc khủng hoảng quân sự",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Mỹ và Trung Quốc đang thảo luận để hoàn tất dự thảo thỏa thuận về liên lạc và ngăn ngừa khủng hoảng quân sự. Nguồn tin cho biết nhiều khả năng hai nhà lãnh đạo sẽ chưa đạt đồng thuận trong cuộc gặp tại Miami vào tuần sau. Một người biết trực tiếp cho hay bản ghi nhớ về quốc phòng này có thể chưa sẵn sàng công bố khi Tổng thống Donald Trump và Chủ tịch Tập Cận Bình gặp nhau bên lề hội nghị thượng đỉnh G20.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "Trump",
+   "Tập Cận Bình",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b29d94ab7e501610",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2NTcmFGMFFPMWExTVdDOGtTSjgxQmh4YUZSRkhlbndIZ0pOMF9OUGtZT0QtWmxVemhPTlNhSlFlSnV6RUVnUDlMMnZ5SzB1QnpoREpZejk5OVU5eklrYTAwNGVTdXBiMkJZaENhdDZfOEtvcDJvSUJMcWlwOHB0d09vLXVrU2Z5YUk1TGJETTJ0UHBFUlQ1b3J6Q2N4MWRQYmZxMkxlTUU3SEVURl8yZG9B?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T22:00:00+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 11/12: Giá dầu giảm trước dự báo nguồn cung dư thừa",
+  "title_vi": "Giá xăng dầu ngày 11/12: Giá dầu giảm trước dự báo nguồn cung dư thừa",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giá dầu thế giới giảm trước dự báo nguồn cung dư thừa. Bài thuộc chuyên mục cập nhật giá xăng dầu hằng ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu",
+   "nguồn cung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c04da0757824cc13",
+  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Can-Macrons-Nuclear-Push-Keep-France-Ahead-of-China.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-10T22:00:00+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Can Macron's Nuclear Push Keep France Ahead of China?",
+  "title_vi": "Kế hoạch điện hạt nhân của ông Macron có giúp Pháp đi trước Trung Quốc?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Tổng thống Pháp Emmanuel Macron công bố kế hoạch xây tối đa 20 lò phản ứng mới, bắt đầu với tám lò xây theo từng cặp. Ông cũng đã có khoản vay từ Liên minh châu Âu cho sáu lò khác từ năm tới và đề nghị tập đoàn EDF cân nhắc thêm sáu lò đến năm 2030. Theo Reuters, chi phí ban đầu lớn sẽ gây áp lực tài chính công, còn chuyên gia nghi ngờ kế hoạch tồn tại sau nhiệm kỳ của ông Macron. Bài cho rằng Trung Quốc có thể sớm vượt Pháp về công suất điện hạt nhân.",
+  "category": "kinh-te",
+  "keywords": [
+   "Pháp",
+   "Macron",
+   "điện hạt nhân",
+   "EDF",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzM5YnhJOTJ1SGplekxhazhna1NsX3pIZ3pJZDdPeGRZYVFmRHhCd3Ntb21QbmNzcHJqaVhCMFluVFMyLVE2b3VVcEZEVHFuams4aTI3UGE1bDFrVXBHbkNIVnprTlhtR2tFYXVyWVdVTXRpajdGRkZXdFRON2VQN2ZfSG01WE9tQ3FCdld1bF9wYXFiY2ZCU3ZyVXJuLXNfNkFTZndqM2h2VXdmU21ici1Gelk4Wnc?oc=5",
+    "title_orig": "France's EDF approves €100 billion plan to build six nuclear reactors"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "496773ac89b2861f",
+  "url": "http://www.asahi.com/articles/ASVDB75Y0VDBUHBI02KM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-10T21:58:52+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "NYダウ1500ドル超の大幅下落 データセンター建設停止など受け",
+  "title_vi": "Chỉ số Dow Jones giảm hơn 1.500 điểm do thông tin dừng xây dựng trung tâm dữ liệu",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, chỉ số Dow Jones của Phố Wall giảm mạnh hơn 1.500 điểm, sau thông tin về việc dừng xây dựng các trung tâm dữ liệu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Dow Jones",
+   "Phố Wall",
+   "trung tâm dữ liệu",
+   "chứng khoán Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1cef4d712047e8ec",
+  "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-10T21:51:00+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+  "title_vi": "Ông Gadi Eisenkot thay ông Netanyahu làm Thủ tướng Israel sau cuộc bỏ phiếu tín nhiệm",
+  "summary_vi": "Ngày 10 tháng 12 (giờ địa phương), chính phủ thiểu số mới của cựu tổng tham mưu trưởng quân đội Gadi Eisenkot giành 58 phiếu ủng hộ trong cuộc bỏ phiếu tín nhiệm tại Quốc hội Israel, thay ông Benjamin Netanyahu làm thủ tướng. Liên minh của ông gồm các đảng cánh hữu, Do Thái chính thống cực đoan, trung dung và cánh tả, được lập sáu tuần sau cuộc tổng tuyển cử không phân thắng bại. Ông Eisenkot, 66 tuổi, hứa \"thay đổi hướng đi\" của đất nước và hàn gắn quan hệ với các đồng minh, nhất là Mỹ. Ông Netanyahu, thủ tướng tại nhiệm lâu nhất của Israel, gọi đây là \"chính phủ của gian lận và dối trá\" và tuyên bố sẽ tìm cách lật đổ chính phủ mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "Quốc hội Israel"
+  ],
+  "importance": 9,
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
+    "title_orig": "Israel's economy poised for post-Netanyahu era"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+    "title_orig": "Gadi Eisenkot sworn in as Israel’s next prime minister"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/video/2026/12/10/en-images-gadi-eisenkot-devient-premier-ministre-d-israel-apres-avoir-ete-officiellement-investi_6820395_3210.html",
+    "title_orig": "En images, Gadi Eisenkot devient premier ministre d’Israël après avoir été officiellement investi"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
+    "title_orig": "La caída de Netanyahu"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVV3MTkyNmFIWERXYV9yemNWMVZlUUJOMkZzZGF4dXhISnEwM1JSemxSNzNkUnMxYlZyQ1FacjdXRmdPN1hVMUg4TXdlZ2trZEcxdHdUdHBkdlZKZlFuY1dxMzlaR3hCRWx0N05TVGZ3OGhFOUtyMlo3SmV6YnozVy1TbDRmdklPa2JDUXJyajJ6YUEta1pvMXVR?oc=5",
+    "title_orig": "Israel's Netanyahu loses power, faces uncertain future"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNemo5LXI0VGFWSURLLVNxa0FEdnhqaFRtOTkwRVZGbndrSjFWNFNkLUN4b1E4SHgzak00QWllZG5Rd2lZVmYzT3k1dURreVJuYTNZSjRSdEVodEFxdDdEZ0dlTDlfOGNUNkh3SW81Z1doRmpyUVhiemtiWjRCNEpGRE12WXRhN25fTjVZSm5tVkVtNkJhTFJ6ell4WHpTN3dBbUltaA?oc=5",
+    "title_orig": "Gadi Eisenkot is Israel’s new leader. Here’s what it means for the region and the world"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo đưa tin về việc ông Eisenkot nhậm chức thủ tướng và ông Netanyahu mất quyền lực. BBC, Al Jazeera và Le Monde nhấn mạnh việc ông Eisenkot được bỏ phiếu tín nhiệm và tuyên thệ. Reuters tập trung vào tương lai bất định của ông Netanyahu, El País gọi đây là sự sụp đổ của ông Netanyahu. France 24 nhìn từ góc độ kinh tế Israel thời hậu Netanyahu, còn CNN bàn về ý nghĩa với khu vực và thế giới."
+ },
+ {
+  "id": "1061602fce8f869c",
+  "url": "https://tass.com/politics/2233321",
+  "source_id": "tass",
+  "published_at": "2026-12-10T21:40:01+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "This year has shown how quickly oil market can shift into deficit — Novak",
+  "title_vi": "Ông Novak: Năm nay cho thấy thị trường dầu có thể nhanh chóng chuyển sang thiếu hụt",
+  "summary_vi": "Ngày 11 tháng 12, Phó Thủ tướng Nga Alexander Novak viết trên TASS nhân kỷ niệm 10 năm liên minh OPEC+ rằng các sự kiện ở Trung Đông năm 2026 cho thấy thị trường dầu có thể chuyển rất nhanh từ dư cung sang thiếu hụt nghiêm trọng. Theo ông, cơ chế phối hợp giúp hạn chế thời gian mất cân đối và giảm nguy cơ tình hình xấu thêm. Ông tin vai trò của hợp tác này sẽ tiếp tục tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Novak",
+   "OPEC+",
+   "thị trường dầu",
+   "Trung Đông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d477fe569d4aadb2",
+  "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T21:37:27+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "In a first, Canada has secretly launched its own overseas spy service, PM Mark Carney says",
+  "title_vi": "Canada bí mật lập cơ quan tình báo hải ngoại, Thủ tướng Carney xác nhận",
+  "summary_vi": "Ngày 10 tháng 12, Thủ tướng Canada Mark Carney xác nhận nước này đã lập cơ quan tình báo con người ở nước ngoài đầu tiên. Trong 18 tháng qua, các quan chức tình báo đã bí mật tuyển mộ điệp viên và triển khai tới nhiều nước. Chiến dịch mang mật danh Arcturus, chỉ một nhóm nhỏ quan chức chính phủ biết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "Mark Carney",
+   "tình báo",
+   "Arcturus"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9b7883beb50817e",
+  "url": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
+  "source_id": "france24",
+  "published_at": "2026-12-10T21:33:10+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
+  "title_vi": "Chuyên gia: Ông Putin chịu sức ép ngày càng lớn về tài khóa, chính trị và xã hội trong nước",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, ông Fabrice Pothier, giám đốc điều hành nhóm tư vấn Rasmussen Global và cựu giám đốc hoạch định chính sách của NATO, nhận định ông Putin đối mặt sức ép ngày càng tăng ở trong nước. Ông nêu sự bất mãn đang âm ỉ, khó khăn trong việc tiếp tế cho Crimea và áp lực lên kinh tế Nga. Theo ông, những điều này chưa đủ để ông Putin đổi hướng, và đây là cuộc chạy đua với thời gian của cả hai bên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "Fabrice Pothier",
+   "Crimea"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "c0ec3d07ed3ff872",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-10T21:33:00+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+  "title_vi": "Tấn công mạng ảnh hưởng đến trợ cấp thất nghiệp và lương công chức ở nhiều bang của Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, các vụ tấn công mạng đang ảnh hưởng đến việc chi trả trợ cấp thất nghiệp và lương của nhân viên chính quyền ở nhiều bang của Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "Mỹ",
+   "trợ cấp thất nghiệp",
+   "lương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "81558f0d65648e36",
   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
   "source_id": "techcrunch",
@@ -17,7 +342,13 @@
    "chip"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "title_orig": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -147,6 +478,27 @@
    "chi tiêu quốc phòng"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c8098b80d331c22b",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T20:55:51+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "Microsoft issues emergency fix for critical flaw under active attack",
+  "title_vi": "Microsoft phát hành bản vá khẩn cho lỗ hổng nghiêm trọng đang bị tấn công",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng Microsoft đã phát hành bản sửa lỗi khẩn cấp cho một lỗ hổng nghiêm trọng đang bị khai thác tấn công.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Microsoft",
+   "lỗ hổng bảo mật",
+   "bản vá khẩn"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -500,6 +852,27 @@
    "Trung Quốc"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "19c8fcb85a793710",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjE5dXY3a0ZIRE1wazYwMktwVUx2STFVcmRuSzR1TVJDY1VHVHcyNjRnT2thLXFXaUdyX3NONWRfYS1kOENYMXlNNjVxOFMxNzJXWEVVUkVmX01uSnNlT2JtV1ZtRERQZzFLSExla0dhOUg5Ry15WVN2QVhQUElhd0JaSXpCd0ZsNjJZU25Oa1RxaHdGUldhWXVzMWVIQXB3bkVzU25SX1dyejBGUk9oUk5idw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T19:25:59+00:00",
+  "fetched_at": "2026-12-10T22:27:29.314225+00:00",
+  "title_orig": "EU Commission President von der Leyen says she will not seek third term",
+  "title_vi": "Chủ tịch Ủy ban châu Âu von der Leyen nói sẽ không tranh cử nhiệm kỳ thứ ba",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Chủ tịch Ủy ban châu Âu Ursula von der Leyen cho biết bà sẽ không tìm kiếm nhiệm kỳ thứ ba.",
+  "category": "the-gioi",
+  "keywords": [
+   "von der Leyen",
+   "Ủy ban châu Âu",
+   "EU"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -1976,7 +2349,13 @@
    "lũ lụt"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/the-gioi-truoc-sieu-el-nino-manh-nhat-lich-su-185261210180932213.htm",
+    "title_orig": "Thế giới trước siêu El Nino mạnh nhất lịch sử"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
