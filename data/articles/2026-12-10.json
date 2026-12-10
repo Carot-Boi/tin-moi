@@ -1,5 +1,524 @@
 [
  {
+  "id": "995273a0ec5afc77",
+  "url": "https://vtv.vn/eu-thuc-day-da-dang-hoa-nguon-cung-chien-luoc-100261210065604328.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-10T04:07:27.425995+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "EU thúc đẩy đa dạng hóa nguồn cung chiến lược",
+  "title_vi": "EU thúc đẩy đa dạng hóa nguồn cung chiến lược",
+  "summary_vi": "Ngày 10 tháng 12, Ủy ban châu Âu công bố gói chính sách đa dạng hóa nguồn cung nhằm giảm phụ thuộc vào một số ít quốc gia về nguyên liệu chiến lược, linh kiện và sản phẩm công nghệ. Khoảng 17% mặt hàng nhập khẩu của EU phụ thuộc lớn vào số ít nhà cung cấp. EU đề xuất kết hợp hỗ trợ tài chính, thuế quan và hạn ngạch nhập khẩu. Ủy viên Maroš Šefčovič cho biết nam châm vĩnh cửu và bộ biến tần đứng đầu danh sách ưu tiên.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "Ủy ban châu Âu",
+   "chuỗi cung ứng",
+   "Maroš Šefčovič"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "8e4160ab14c4c758",
+  "url": "https://tuoitre.vn/ma-nam-2027-cho-nhung-thuong-vu-tram-trieu-usd-he-lo-nhung-linh-vuc-hut-tien-100261210084920068.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T04:07:26.320358+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "M&A năm 2027: Chờ những thương vụ trăm triệu USD, hé lộ những lĩnh vực hút tiền",
+  "title_vi": "M&A năm 2027: Chờ những thương vụ trăm triệu USD, hé lộ những lĩnh vực hút tiền",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, thị trường mua bán, sáp nhập doanh nghiệp Việt Nam được kỳ vọng sôi động hơn trong năm 2027 sau một năm khá trầm lắng. SHS Research dự báo ngành dược có 5 đến 7 thương vụ trên 100 triệu USD trong giai đoạn 2026 đến 2027. Lãnh đạo Chứng khoán ACB cho biết nhiều tập đoàn quốc tế quan tâm đến thép, tôn mạ và công nghiệp phụ trợ. Theo SSI Research, sản xuất công nghiệp 11 tháng năm 2026 tăng 13% so với cùng kỳ.",
+  "category": "kinh-te",
+  "keywords": [
+   "M&A",
+   "SHS Research",
+   "ACBS",
+   "ngành dược",
+   "sản xuất công nghiệp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "475dc00ea5cde8c6",
+  "url": "https://tuoitre.vn/quang-tri-kiem-tra-loat-mo-khoang-san-bi-phan-anh-o-nhiem-thong-bao-ket-qua-cho-dan-100261210062405477.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T04:07:26.320358+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Quảng Trị kiểm tra loạt mỏ khoáng sản bị phản ánh ô nhiễm, thông báo kết quả cho dân",
+  "title_vi": "Quảng Trị kiểm tra loạt mỏ khoáng sản bị phản ánh ô nhiễm, thông báo kết quả cho dân",
+  "summary_vi": "Ngày 10 tháng 12, UBND tỉnh Quảng Trị cho biết đã phê duyệt kế hoạch kiểm tra, giám sát các tồn tại về bảo vệ môi trường trong khai thác, chế biến, vận chuyển khoáng sản theo phản ánh của người dân. Có 32 trường hợp được kiểm tra đến ngày 30 tháng 6 năm 2027, trong đó nhiều nhất là 19 mỏ đá vôi. Đoàn sẽ rà soát hồ sơ môi trường, kiểm tra công trình xử lý chất thải và lấy mẫu nước thải, khí thải. Kết quả sẽ được thông báo cho người kiến nghị.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Trị",
+   "mỏ khoáng sản",
+   "ô nhiễm môi trường",
+   "HĐND tỉnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "0cd4fade98bd9bff",
+  "url": "https://tuoitre.vn/vien-kiem-sat-ly-giai-viec-nu-giam-doc-o-tphcm-nhan-32-ti-tu-shark-thuy-nhung-chi-bi-truy-to-nhan-hoi-lo-204-ti-100261210092933769.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T04:07:26.320358+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Viện kiểm sát lý giải việc nữ giám đốc ở TP.HCM nhận 32 tỉ từ Shark Thủy, nhưng chỉ bị truy tố nhận hối lộ 20,4 tỉ?",
+  "title_vi": "Viện kiểm sát giải thích vì sao nữ giám đốc nhận gần 32 tỉ từ Shark Thủy nhưng chỉ bị truy tố nhận hối lộ 20,4 tỉ",
+  "summary_vi": "Ngày 10 tháng 12, phiên tòa xét xử Nguyễn Ngọc Thủy, tức Shark Thủy, cùng 28 đồng phạm tiếp tục phần tranh luận, đối đáp. Bị cáo Tống Thị Kim Liên bị đề nghị 20 năm tù về tội nhận hối lộ và phải nộp lại gần 32 tỉ đồng. Luật sư của bà Liên cho rằng truy tố tội nhận hối lộ là không đúng, dù bị cáo đã nhận tội. Viện kiểm sát tiếp tục đối đáp để làm rõ vì sao chỉ 20,4 tỉ đồng được dùng làm căn cứ truy cứu trách nhiệm hình sự.",
+  "category": "thoi-su",
+  "keywords": [
+   "Shark Thủy",
+   "Tống Thị Kim Liên",
+   "nhận hối lộ",
+   "phiên tòa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "cb498a5a62bfd256",
+  "url": "https://tuoitre.vn/giai-quyet-dut-diem-tinh-trang-thieu-giao-vien-trong-nam-hoc-2026-2027-100261210072300518.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T04:07:26.320358+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Giải quyết dứt điểm tình trạng thiếu giáo viên trong năm học 2026 - 2027",
+  "title_vi": "Giải quyết dứt điểm tình trạng thiếu giáo viên trong năm học 2026 - 2027",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Phó Thủ tướng Lê Tiến Châu đã ký Quyết định số 2399 phê duyệt đề án phát triển đội ngũ nhà giáo và cán bộ quản lý giáo dục mầm non, phổ thông giai đoạn 2026 đến 2035. Mục tiêu là trong năm học 2026 - 2027 giải quyết dứt điểm tình trạng thiếu giáo viên so với số người làm việc được giao. Đến năm 2030, bảo đảm đủ giáo viên theo định mức. Khi đó, giáo viên mầm non trình độ đại học trở lên đạt ít nhất 75%, giáo viên trung học phổ thông trình độ thạc sĩ trở lên đạt ít nhất 23%.",
+  "category": "thoi-su",
+  "keywords": [
+   "thiếu giáo viên",
+   "Lê Tiến Châu",
+   "giáo dục phổ thông",
+   "đề án"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "1eb9165063c2d32f",
+  "url": "https://asia.nikkei.com/spotlight/society/crime/vietnam-trial-highlights-effort-to-prevent-scam-centers-from-taking-root",
+  "source_id": "nikkei",
+  "published_at": "2026-12-10T04:07:26.320358+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Vietnam trial highlights effort to prevent scam centers from taking root",
+  "title_vi": "Phiên tòa ở Việt Nam cho thấy nỗ lực ngăn các trung tâm lừa đảo bén rễ",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12 của Nikkei Asia, một phiên tòa ở Việt Nam cho thấy nỗ lực ngăn các trung tâm lừa đảo hình thành và bén rễ tại nước này.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "trung tâm lừa đảo",
+   "phiên tòa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "08644036f5600729",
+  "url": "https://asia.nikkei.com/business/automobiles/honda-taps-49-year-old-as-new-ceo-to-boost-software-match-china-s-speed",
+  "source_id": "nikkei",
+  "published_at": "2026-12-10T04:07:26.320358+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Honda taps 49-year-old as new CEO to boost software, match China's speed",
+  "title_vi": "Honda chọn người 49 tuổi làm Giám đốc điều hành mới để đẩy mạnh phần mềm, bắt kịp tốc độ Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12 của Nikkei Asia, hãng Honda chọn một người 49 tuổi làm Giám đốc điều hành mới. Mục tiêu là thúc đẩy mảng phần mềm và bắt kịp tốc độ của Trung Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Honda",
+   "Giám đốc điều hành",
+   "phần mềm",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "1eee3a12a5bcdd96",
+  "url": "https://thanhnien.vn/khach-quoc-te-den-viet-nam-tang-truong-gap-11-lan-binh-quan-the-gioi-185261210103720175.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T04:04:00+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Khách quốc tế đến Việt Nam tăng trưởng gấp 11 lần bình quân thế giới",
+  "title_vi": "Khách quốc tế đến Việt Nam tăng gấp 11 lần mức bình quân thế giới",
+  "summary_vi": "Theo báo cáo Tổ chức Du lịch Liên hợp quốc công bố ngày 7 tháng 12, khách quốc tế toàn cầu 9 tháng đầu năm 2026 tăng 1,3%. Cùng kỳ, Việt Nam đón 17,7 triệu lượt khách, tăng 14,5%, cao hơn hơn 11 lần mức bình quân thế giới. Lũy kế 11 tháng, Việt Nam đón gần 21,6 triệu lượt, tăng 12,6%, đạt khoảng 86,4% mục tiêu 25 triệu lượt của cả năm. Để cán đích, cần thêm khoảng 3,4 triệu lượt trong tháng cuối năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "du lịch",
+   "khách quốc tế",
+   "UN Tourism",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "19b2c7a7354a2de8",
+  "url": "https://www.vietnamplus.vn/xe-tang-t-1-buoc-tien-lam-chu-cong-nghe-xe-chien-dau-cua-viet-nam-post1153690.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T04:01:14+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Xe tăng T-1: Bước tiến làm chủ công nghệ xe chiến đấu của Việt Nam",
+  "title_vi": "Xe tăng hạng nhẹ T-1: bước tiến làm chủ công nghệ xe chiến đấu của Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, diễn ra từ ngày 10 đến 13 tháng 12 ở sân bay Gia Lâm, Hà Nội, xe tăng hạng nhẹ T-1 của Nhà máy Z125, Tổng cục Công nghiệp quốc phòng lần đầu được giới thiệu tới bạn bè quốc tế. Đây là xe tăng do Việt Nam thiết kế, chế tạo mới hoàn toàn, vừa chạy được trên bộ vừa bơi được qua sông, ra biển. Theo Trung tá Trần Hoàng Tùng, xe vượt trội so với các xe tăng khác trong trang bị về hỏa lực, cơ động và khả năng bảo vệ. Đây là lần đầu nhà máy chủ trì chế tạo một xe chiến đấu hoàn chỉnh, với sự tham gia của 12 đơn vị trong và ngoài quân đội.",
+  "category": "thoi-su",
+  "keywords": [
+   "xe tăng T-1",
+   "Nhà máy Z125",
+   "Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+   "Gia Lâm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "e0db66b01200124c",
+  "url": "https://thanhnien.vn/sieu-el-nino-dang-tro-thanh-su-kien-manh-nhat-lich-su-nhu-the-nao-185261210100856105.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T04:01:00+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Siêu El Nino đang trở thành sự kiện mạnh nhất lịch sử như thế nào?",
+  "title_vi": "Siêu El Nino đang trở thành sự kiện mạnh nhất lịch sử như thế nào?",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Cục Quản lý đại dương và khí quyển Mỹ (NOAA) cho biết siêu El Nino tiếp tục mạnh thêm, với 79% khả năng kéo dài đến tháng 3 năm 2027. Chỉ số RONI giai đoạn tháng 9 đến 11 năm 2026 là 2,2 độ C, cao hơn mức của đợt El Nino lịch sử 2015 đến 2016 ở cùng giai đoạn. Đợt 2015 đến 2016 có chỉ số đỉnh là 2,3 độ C. Sự kiện lần này được cho là có thể trở thành mạnh nhất từ khi có ghi nhận năm 1950.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "NOAA",
+   "RONI",
+   "Thái Bình Dương"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "3505df15644f3dc0",
+  "url": "https://www.vietnamplus.vn/phu-quoc-tang-toc-nang-cap-ha-tang-giao-thong-don-apec-2027-post1153682.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T03:52:23+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Phú Quốc tăng tốc nâng cấp hạ tầng giao thông đón APEC 2027",
+  "title_vi": "Phú Quốc tăng tốc nâng cấp hạ tầng giao thông đón APEC 2027",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, sân bay quốc tế Phú Quốc và tuyến tàu điện nhẹ đang được nâng cấp đồng bộ để phục vụ Hội nghị cấp cao APEC 2027 và du lịch. Tại dự án mở rộng sân bay, nhà ga hành khách T2 mang biểu tượng Phượng hoàng lửa đã khép kín bốn mặt kính, với khoảng 9.500 tấm kính và gần 33.000 tấn thép kết cấu. Nhà ga có tổng diện tích sàn gần 388.000 mét vuông. Công nhân đang làm xuyên đêm để hoàn thiện nội thất và kỹ thuật. Ngày 29 tháng 11, Tổng Bí thư, Chủ tịch nước Tô Lâm đã thị sát công trường này. Tuyến đường sắt nhẹ tại Phú Quốc đặt mục tiêu chạy thử trước ngày 30 tháng 6 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phú Quốc",
+   "APEC 2027",
+   "nhà ga T2",
+   "tàu điện nhẹ",
+   "Tô Lâm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "6f834cca6f13bba8",
+  "url": "https://www.vietnamplus.vn/ten-lua-co-loa-manh-ghep-moi-cho-bo-ba-ten-lua-make-in-viet-nam-post1153683.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T03:51:42+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Tên lửa Cổ Loa - mảnh ghép mới cho bộ ba tên lửa Make in Việt Nam",
+  "title_vi": "Tổ hợp tên lửa Cổ Loa của Viettel lần đầu ra mắt công chúng",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tại khu trưng bày ngoài trời của Triển lãm Quốc phòng quốc tế Việt Nam 2026, tổ hợp tên lửa đất đối đất Cổ Loa do Viettel nghiên cứu, chế tạo đã lần đầu ra mắt công chúng. Sức mạnh của tổ hợp nằm ở các cụm bệ phóng dạng module đặt trên xe cơ động. Đây là nơi bố trí đạn tên lửa đất đối đất Tia Chớp, ký hiệu VSS-01, được phát triển riêng cho tổ hợp Cổ Loa.",
+  "category": "thoi-su",
+  "keywords": [
+   "tên lửa Cổ Loa",
+   "Viettel",
+   "Tia Chớp VSS-01",
+   "Triển lãm Quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "19dca0abbb5c8ee9",
+  "url": "https://dantri.com.vn/kinh-doanh/chung-khoan-du-bao-tich-cuc-du-fed-tang-lai-suat-2027-chon-co-phieu-nao-20261210090444775.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T03:47:32+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Chứng khoán dự báo tích cực dù Fed tăng lãi suất: 2027 chọn cổ phiếu nào?",
+  "title_vi": "Chứng khoán dự báo tích cực dù Fed tăng lãi suất: 2027 chọn cổ phiếu nào?",
+  "summary_vi": "Sáng 10 tháng 12, VN-Index giảm hơn 7 điểm xuống 1.664 điểm, vùng thấp nhất trong nhiều tháng. Cục Dự trữ Liên bang Mỹ vừa tăng lãi suất thêm 25 điểm cơ bản, lên mức 4 đến 4,25% mỗi năm. Dù vậy, các chuyên gia kỳ vọng kịch bản tích cực cho thị trường cuối năm 2026 và đầu năm 2027. Theo Chứng khoán Vietcap, hệ số P/E của VN-Index quanh 11 lần, thấp hơn nhiều so với trung vị 10 năm. Thị trường năm 2027 được dự báo phân hóa mạnh, trong đó nhóm xây dựng hưởng lợi từ đầu tư hạ tầng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "Fed",
+   "cổ phiếu",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "c977da5381ea43fe",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWS1meUlRTzhRaUUtTmQ0ekEwTTc0djYxTUVLajZCRUZuR0FxbzZqZFVocmx3WWJ5ZmN1bVBybktRYVAyeDUzcy1kUEJrMnRWWFhRUXJoZXBOUE1oQ25OdWEzWnRaa1BrbnpiYnBfdFo2RDJwQjVLd2d5aXhUSWhyUGdscFhKeEJlQU5fb2lwZkRhaTJzcC1KLWQwRGJpVlVtVkIyaG1hWmNmeHM?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T03:23:47+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "EU institutions agree on legal framework for digital euro",
+  "title_vi": "Các thể chế EU thống nhất khung pháp lý cho đồng euro kỹ thuật số",
+  "summary_vi": "Theo tin của Reuters đăng ngày 10 tháng 12, các thể chế của Liên minh châu Âu đã đạt thỏa thuận về khung pháp lý cho đồng euro kỹ thuật số.",
+  "category": "tai-chinh",
+  "keywords": [
+   "EU",
+   "euro kỹ thuật số",
+   "khung pháp lý"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "6a3abebc7f6d587d",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVTFGaGtGTFgtSmRwOFRxNkRvS2pCeHVOUG9TUndvOFltOFd4UnpXTHl3d1Q1bnNEaXNCR2tDRlpOdzFqU0dLeGRBS3ZtTnRkLWNaMHUxQV9XQXpORFRZQkxDc0tIN0FIY1M1cnpoclBKY2NVZGVaa1FicTkxS3NxdA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T03:07:14+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ sáng nay 10.12",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 10 tháng 12",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Google News tổng hợp thông tin về giá xăng dầu bán lẻ trong nước cập nhật vào ngày này. Dữ liệu cung cấp chỉ có tiêu đề, không có số liệu cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "bán lẻ",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "062d759c06c34cde",
+  "url": "https://tass.com/economy/2232213",
+  "source_id": "tass",
+  "published_at": "2026-12-10T03:02:27+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Brent slides below $89 per barrel on London’s ICE",
+  "title_vi": "Giá dầu Brent giảm xuống dưới 89 USD một thùng",
+  "summary_vi": "Ngày 10 tháng 12, giá dầu Brent kỳ hạn giao tháng 1 năm 2027 trên sàn ICE ở London giảm xuống dưới 89 USD một thùng, lần đầu tiên kể từ ngày 24 tháng 11. Vào lúc 1 giờ 47 phút sáng theo giờ GMT, Brent giảm 0,84%, còn 88,95 USD một thùng. Đến 1 giờ 57 phút GMT, giá là 89,41 USD một thùng, giảm 0,32%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "dầu Brent",
+   "ICE",
+   "giá dầu",
+   "London"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "5d411507cc26363c",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzVFbmlJckxOMktKRExPVnd1TlNCVG1hbndwYjNOUzJkZExRdFEweUNJMFY4cUlzOEp1NXVna19ESS1qWUFSRWxUbGFNcW9sRXRrd3VXY0I5X2N6Nkg2dnN0Q3dndTNKaFJUTVRIMTF3ZGU5ZUNsTUNVWENGc2ozcm5qZDFGdUttYmRFTTZmVnZNUTVtUWFOOTVMdw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-10T03:00:00+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Netanyahu could come to a close as Israel’s parliament votes on new government",
+  "title_vi": "Quốc hội Israel bỏ phiếu về chính phủ mới, ông Netanyahu có thể sắp rời chức",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, kênh CNN đưa tin Quốc hội Israel bỏ phiếu về một chính phủ mới. Việc này có thể khiến nhiệm kỳ của Thủ tướng Benjamin Netanyahu đi đến hồi kết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Netanyahu",
+   "Quốc hội",
+   "chính phủ mới"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "f5b056781011d21a",
+  "url": "https://dantri.com.vn/kinh-doanh/gia-usd-dong-loat-giam-sau-quyet-dinh-lai-suat-cua-fed-20261210094108838.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T02:51:49+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Giá USD đồng loạt giảm sau quyết định lãi suất của Fed",
+  "title_vi": "Giá USD đồng loạt giảm sau quyết định lãi suất của Fed",
+  "summary_vi": "Ngày 10 tháng 12, Ngân hàng Nhà nước công bố tỷ giá trung tâm 25.692 đồng một USD, giảm 2 đồng so với phiên trước. Tại các ngân hàng thương mại, giá mua phổ biến quanh 25.700 đến 25.800 đồng, giá bán khoảng 26.140 đến 26.180 đồng, giảm 50 đến 100 đồng. Trên thị trường tự do, giá khoảng 26.300 đồng mua vào và 26.360 đồng bán ra. Trên thị trường quốc tế, chỉ số USD giảm 0,11% xuống 104,6 điểm sau khi Fed nâng lãi suất lên 4 đến 4,25%, trong bối cảnh phát biểu của Chủ tịch Fed Kevin Warsh được đánh giá ít cứng rắn hơn kỳ vọng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ giá",
+   "USD",
+   "Fed",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "4a64b8ea7d56db8b",
+  "url": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T02:47:23+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Colombia deploys troops after president says drone targeted his helicopter",
+  "title_vi": "Colombia triển khai quân đội sau khi tổng thống nói trực thăng của ông bị tấn công bằng drone",
+  "summary_vi": "Ngày 9 tháng 12 (giờ địa phương), Tổng thống Colombia Abelardo de la Espriella điều quân đến một thành phố phía tây nam sau vụ tấn công bằng drone bất thành nhằm vào trực thăng của ông. Vụ việc làm một người chết và một người bị thương nặng. Vụ tấn công xảy ra ở tỉnh Narino, gần biên giới Ecuador, khi ông thăm khu vực này. Bài báo nhận định đây có vẻ là bước leo thang đáng kể trong cuộc chiến giữa các nhóm vũ trang và chính phủ cánh hữu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "Abelardo de la Espriella",
+   "drone",
+   "Narino"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "f4b93dd81dbbc002",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDI0cXA2cVBhSXNFT3JIYzZhM1NJNnpra2piTDlaa2dVNEJDaEh6X25QLW5BTWxKM2NIY05ua2ZqZGtvZUt0aEtRV3ExRy03U2lpLXJFREJVVlI3SEtBUDBHcUFFSkxHUEVRb1BJTVJqREpsOEU4bV9SMGlhTUpEZEJEQXpqVGprQVRubmUyMXVVV1ZEV2VWQWdTeW9iN0VFNHl2OWRZUEtEUVk0?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T02:44:15+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Australia calls for global response to wave of AI-fuelled hacks",
+  "title_vi": "Australia kêu gọi ứng phó toàn cầu trước làn sóng tấn công mạng sử dụng AI",
+  "summary_vi": "Theo tin của Reuters đăng ngày 10 tháng 12, Australia kêu gọi một phản ứng toàn cầu trước làn sóng các vụ tấn công mạng có sự hỗ trợ của trí tuệ nhân tạo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Australia",
+   "trí tuệ nhân tạo",
+   "tấn công mạng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b81b21f04a67cf57",
+  "url": "https://dantri.com.vn/kinh-doanh/fed-tang-lai-suat-gia-vang-the-gioi-bien-dong-manh-vang-sjc-di-ngang-20261210091928686.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T02:40:00+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Fed tăng lãi suất, giá vàng thế giới biến động mạnh, vàng SJC đi ngang",
+  "title_vi": "Fed tăng lãi suất, giá vàng thế giới biến động mạnh, vàng SJC đi ngang",
+  "summary_vi": "Sáng 10 tháng 12 (giờ Việt Nam), giá vàng thế giới ở mức 3.762 USD một ounce, giảm 10 USD so với đầu giờ sáng hôm trước. Sau cuộc họp của Cục Dự trữ Liên bang Mỹ (Fed), giá vàng có lúc xuống 3.718 USD, rồi bật lên tới 3.850 USD trước khi giảm lại. Fed nhất trí nâng lãi suất thêm 25 điểm cơ bản, đưa biên độ mục tiêu lên 4 đến 4,25% một năm, và dự báo lãi suất đạt 4,6% vào cuối năm 2027. Trong nước, vàng miếng SJC niêm yết 132,5 đến 136,5 triệu đồng một lượng, đi ngang so với hôm trước. Chênh lệch giữa giá trong nước và thế giới khoảng 18 triệu đồng một lượng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "vàng SJC",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "11cec9f21c9a9ec0",
+  "url": "https://dantri.com.vn/kinh-doanh/quang-tri-dat-muc-tieu-thanh-trung-tam-nang-luong-quoc-gia-big-data-20261210091446311.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T02:38:10+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Quảng Trị đặt mục tiêu thành trung tâm năng lượng quốc gia, Big data",
+  "title_vi": "Quảng Trị đặt mục tiêu thành trung tâm năng lượng quốc gia và dữ liệu lớn",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tỉnh Quảng Trị đặt mục tiêu trở thành trung tâm năng lượng quốc gia, trung tâm dữ liệu lớn, trung tâm sản xuất công nghiệp công nghệ cao và trung tâm logistics có tính cạnh tranh. Năm 2026, GRDP của tỉnh ước tăng 9,52%, thu ngân sách ước đạt 15.000 tỷ đồng, vượt dự toán Trung ương giao. Tỉnh hiện có 39 dự án năng lượng với tổng công suất hơn 1.569 megawatt đã phát điện và vận hành thương mại. Du lịch đón 10,6 triệu lượt khách, doanh thu hơn 12.000 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Trị",
+   "năng lượng",
+   "dữ liệu lớn",
+   "GRDP",
+   "Quảng Trạch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "4f741bc6bd3b78d7",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-10T02:36:10+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Oil drifts down on supply outlook, stronger dollar",
+  "title_vi": "Giá dầu giảm nhẹ do triển vọng nguồn cung và đồng USD mạnh lên",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, hãng tin Reuters cho biết giá dầu thế giới giảm nhẹ. Nguyên nhân là triển vọng về nguồn cung và đồng USD mạnh lên.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "đồng USD",
+   "nguồn cung",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "825d4c47b65bba6b",
+  "url": "https://www.spiegel.de/ausland/rekordsumme-fuer-us-militaer-trump-plaene-gestrichen-a-366defaf-c208-4dba-81a8-3563820ae7dc#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-10T02:32:00+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Rekordsumme für US-Militär – Trump-Pläne gestrichen",
+  "title_vi": "Quốc hội Mỹ dự kiến chi kỷ lục 1,15 nghìn tỷ USD cho Lầu Năm Góc, bỏ hai dự án Trump ưa thích",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Hạ viện và Thượng viện Mỹ dự kiến chi mức kỷ lục 1,15 nghìn tỷ USD cho Lầu Năm Góc trong năm tới. Hai dự án được ông Donald Trump ưa thích không có trong dự luật, nên đề xuất này có thể không được ông hoan nghênh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lầu Năm Góc",
+   "ngân sách quốc phòng",
+   "Donald Trump",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "d96dd8c11b1916ab",
+  "url": "https://www.lemonde.fr/international/article/2026/12/10/les-etats-unis-font-un-pas-vers-l-interdiction-des-voitures-chinoises-sur-leur-territoire_6820049_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-10T02:30:46+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Les Etats-Unis font un pas vers l’interdiction des voitures chinoises sur leur territoire",
+  "title_vi": "Mỹ tiến một bước tới việc cấm xe hơi Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Hạ viện Mỹ đã thông qua một dự luật nhằm tiến tới cấm xe hơi Trung Quốc trên lãnh thổ nước này. Bà Debbie Dingell, dân biểu đảng Dân chủ bang Michigan, nói luật này ngăn xe và công nghệ ô tô Trung Quốc tràn vào thị trường Mỹ. Ngành ô tô Mỹ lo ngại bị đe dọa bởi sức cạnh tranh của xe điện Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "xe hơi Trung Quốc",
+   "Hạ viện",
+   "Debbie Dingell",
+   "xe điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "35557793b390f627",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdE8zM3l6Q2NfQW1nQkRZaGEwNzZ5S2RIQVNtcU83UjUwWllDWXIycXdaT0ROMkp6b0RqVnJ4Tzh5amtwTjNlSHdLRVlhXzNpZXJTMDdrRHpscjZWeE9SblZXMXlDX3gtallsWHRSMGpFeGZsdHNqb1dYaWN0a1Y4YWU5cVlmZXA2WEtpUUMwajMxSFh4Rnc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T02:18:07+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Giá xăng, dầu đồng loạt giảm từ 15 giờ hôm nay 12/11",
+  "title_vi": "Giá xăng dầu đồng loạt giảm từ 15 giờ",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, giá xăng dầu trong nước đồng loạt giảm từ 15 giờ cùng ngày. Dữ liệu cung cấp chỉ có tiêu đề, không có mức giảm cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giảm giá",
+   "điều chỉnh giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
   "id": "fd4b2535d86f44ce",
   "url": "https://vtv.vn/dai-tuong-phan-van-giang-hoi-kien-pho-thu-tuong-bo-truong-bo-quoc-phong-slovakia-100261209213539549.htm",
   "source_id": "vtv",
@@ -83,6 +602,21 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
     "title_orig": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
+    "title_orig": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Nvidia將黃仁勳年薪降至1美元 涉中國間諜醜聞恐面臨巨額罰款"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDB0QMBVDBUHBI00MM.html?ref=rss",
+    "title_orig": "エヌビディアCEO、基本給を年1ドルに減額 不倫問題の責任？"
    }
   ],
   "focus": false
@@ -142,6 +676,27 @@
    "Diogo Jota"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "768dcb2db1be8c16",
+  "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T02:00:56+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+  "title_vi": "Ngoại trưởng Mỹ Rubio kêu gọi ngừng bắn ngay lập tức 90 ngày ở Sudan",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Ngoại trưởng Mỹ Marco Rubio kêu gọi một lệnh ngừng bắn 90 ngày có hiệu lực ngay lập tức ở Sudan. Động thái này diễn ra ngay sau khi Các Tiểu vương quốc Ả Rập Thống nhất rút khỏi nhóm Bộ Tứ, khối các nước nhằm chấm dứt cuộc xung đột tàn khốc tại Sudan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Rubio",
+   "ngừng bắn",
+   "UAE",
+   "Bộ Tứ"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false
  },
@@ -292,6 +847,45 @@
   "focus": false
  },
  {
+  "id": "dca6285d87dced8c",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T01:28:19+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q",
+  "title_vi": "Chứng khoán châu Á hồi phục khi Fed tăng lãi suất và Nvidia nộp báo cáo 10-Q",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, các thị trường châu Á có nhịp hồi phục khi Cục Dự trữ Liên bang Mỹ tăng lãi suất và hãng Nvidia nộp báo cáo tài chính quý 10-Q.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Á",
+   "Fed",
+   "Nvidia"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "53da2573c199ffe2",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-10T01:28:00+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+  "title_vi": "Tấn công dùng AI nhắm vào hệ thống trợ cấp thất nghiệp của ít nhất 17 bang Mỹ",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, một nguồn tin của hãng AP cho biết các cuộc tấn công dùng trí tuệ nhân tạo đã nhắm vào hệ thống trợ cấp thất nghiệp của ít nhất 17 bang Mỹ. Bảy bang đã phải ngắt cổng thông tin trực tuyến.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "trợ cấp thất nghiệp",
+   "Mỹ",
+   "tấn công mạng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "9318d7fd788dee77",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanhiTE1GRk9uV2cycFZsUmRpWFg3aUFfYnlkT0hEek83ZGwwNzYwVWp5eVlIT2lGcS01eG5SMmRPSmRPY25uaHh4NTlfRnNkVGpvN0xUY0FlakNGZ3dpVzRQYUhtYlozQS03M2ZpVC1HeC1aRnZPN2FLYmduUUxuNWI4WGl0YURXeWY3T2dtRFN6ZzhvQTJ3WVB6aGZ4Zw?oc=5",
   "source_id": "xangdau-vn",
@@ -356,6 +950,24 @@
     "title_orig": "Giá xăng dầu hôm nay 10/12: Giá dầu giảm khi dự trữ dầu thô Mỹ tăng mạnh"
    }
   ],
+  "focus": true
+ },
+ {
+  "id": "5b11ceb472c489f0",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdm1lMERDQmp5b0lsUlhuX1dsM1lvcGZaS2FIWnpyWFhOa2U1eG5vRlRmMFZFYm9sV2dfM0dSY3prQjg0UEJ4T0tLd0NqY2ZtV2c5R29jTGQxZXFIVmEzY2NpRWd5SHgzeUpzb1pHTmJIWkxTY0FVZUI4Z2R4SE5nSGhFVVdlQU1QZlcwNTAybTlCU0VzUVNZaEhkRUVNd3M?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T01:15:59+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Giá xăng dầu hôm nay (12-11): Giá dầu thế giới tăng hơn 1%",
+  "title_vi": "Giá dầu thế giới tăng hơn 1%",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tiêu đề một bản tin giá xăng dầu cho biết giá dầu thế giới tăng hơn 1%. Dữ liệu cung cấp không có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu thế giới",
+   "giá xăng dầu"
+  ],
+  "importance": 4,
+  "related": [],
   "focus": true
  },
  {
@@ -504,6 +1116,26 @@
    "KPI"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "1a870a6547ecc7e3",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T00:50:54+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "BOJ to raise rates in December and twice more to reach 2% next year",
+  "title_vi": "BOJ dự kiến tăng lãi suất trong tháng 12 và hai lần nữa để đạt lạm phát 2% vào năm tới",
+  "summary_vi": "Theo tin của Reuters đăng ngày 10 tháng 12, Ngân hàng Trung ương Nhật Bản (BOJ) dự kiến tăng lãi suất trong tháng 12. Theo tiêu đề bài báo, BOJ sẽ còn tăng thêm hai lần nữa để đạt mục tiêu lạm phát 2% vào năm tới.",
+  "category": "tai-chinh",
+  "keywords": [
+   "BOJ",
+   "Nhật Bản",
+   "lãi suất",
+   "lạm phát"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false
  },
@@ -915,6 +1547,25 @@
   "focus": false
  },
  {
+  "id": "cd219608aca5bb86",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOemlQXzllMlNRamc4NVZjNE1sdXI4MEZiYUJudUhuWmJNVzlvV1hxTUFjY2VZRUhFTkE3UDF6Y2FWVlY5VGJyeHdnbHpzZ0wtdHpUQUVxclVGamYyTGtGaVkzdU1xV1J0VDNCU21TbTdHN0ZtR0RVbmItUDljeW5IU0pUV1NIWGxYMVE?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-09T23:22:32+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Rubio says he is ‘100% confident’ he did his job on Nvidia dangers, calling for a fulsome investigation",
+  "title_vi": "Ông Rubio khẳng định “100% tự tin” đã làm đúng việc về rủi ro liên quan Nvidia, đề nghị điều tra đầy đủ",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ông Rubio nói ông hoàn toàn tự tin đã làm đúng nhiệm vụ liên quan đến các mối nguy từ Nvidia. Ông kêu gọi tiến hành một cuộc điều tra đầy đủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rubio",
+   "Nvidia",
+   "điều tra"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "90510894f6efbd5d",
   "url": "https://en.yna.co.kr/view/AEN20261210001900315",
   "source_id": "yonhap",
@@ -953,7 +1604,18 @@
    "đàm phán"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+    "title_orig": "Ukraine, US and Europe weigh peace talks with Russia"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/podcasts/article/2026/12/10/ukraine-a-l-aube-d-un-nouvel-hiver-ou-en-sont-les-negociations_6820114_5463015.html",
+    "title_orig": "Ukraine : à l’aube d’un nouvel hiver, où en sont les négociations ?"
+   }
+  ],
   "focus": false
  },
  {
@@ -1023,6 +1685,26 @@
   "importance": 5,
   "related": [],
   "focus": false
+ },
+ {
+  "id": "1ce443794a0a2874",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXBmZnFXQVBtN3hKNHZCbzJIbm45cWVYelQ5UUd5RnNHeklkOUFsRXRGQm5XSW02LWxYME9kdndURWJ1U0JjdTRVQUNUaWlnUnh4OU11MkFIb3ZqRGVPUWdmWGtITm5uUFdtMXNOM092OTZaUVlxSGVLM3JOOVQtMGUzMDJ0TTVRT2s3eWZHcE9nR3FBWmNKcUllZzduRFRfTk5KUC0zRGhlNEVQeWhlOVVmLThkb2dm?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-09T23:05:59+00:00",
+  "fetched_at": "2026-12-10T04:07:26.320358+00:00",
+  "title_orig": "Japan firms see Middle East conflict, oil prices as top risk for 2027",
+  "title_vi": "Doanh nghiệp Nhật Bản xem xung đột Trung Đông và giá dầu là rủi ro hàng đầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, hãng tin Reuters cho biết các doanh nghiệp Nhật Bản coi xung đột ở Trung Đông và giá dầu là rủi ro hàng đầu trong năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "Trung Đông",
+   "giá dầu",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
  },
  {
   "id": "70b6b9a20323eea9",
@@ -1233,7 +1915,13 @@
    "Thượng viện"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ha-vien-my-thong-qua-du-luat-chi-tieu-10026121006544928.htm",
+    "title_orig": "Hạ viện Mỹ thông qua dự luật chi tiêu"
+   }
+  ],
   "focus": false
  },
  {
@@ -1405,7 +2093,13 @@
    "Mỹ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ong-rubio-my-khong-du-ten-lua-danh-chan-de-gui-ukraine-chi-co-2-cach-cham-dut-cuoc-chien-10026121008301697.htm",
+    "title_orig": "Ông Rubio: Mỹ không dư tên lửa đánh chặn để gửi Ukraine, chỉ có 2 cách chấm dứt cuộc chiến"
+   }
+  ],
   "focus": false
  },
  {
@@ -2025,6 +2719,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDR0dVJneVYyQkJYMEVDQ25paURwM2l5Vm5RZlpqcmVxeTBwRWkyWk5CcmRiLTltb29ZVk9JZE1WazFzNEVsWm0xYkVEamwtVk8yTER2aUtKczJoZFRGVjFLNjNOWEtTVlREakhkOGktNGRlZnUtWm0yMkJ0bDM4Q0VqWGlSMUhSS05zcUdzc2pMLUVwT1pSU05vMkx6MVB5ZXdLdzdwV1VQbUVT?oc=5",
     "title_orig": "Rubio calls Zelenskyy ‘ungrateful’ and offers a grim view of talks on the Russia-Ukraine war"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US"
    }
   ],
   "focus": false
