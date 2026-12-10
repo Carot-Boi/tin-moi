@@ -1,5 +1,636 @@
 [
  {
+  "id": "2fb0d55ef28d8507",
+  "url": "https://tuoitre.vn/4-diem-nghen-khien-benh-vien-tuyen-tren-mai-qua-tai-vi-benh-nhan-vuot-tuyen-10026120912472822.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T08:07:27.520452+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "4 điểm nghẽn khiến bệnh viện tuyến trên mãi quá tải vì bệnh nhân vượt tuyến",
+  "title_vi": "4 điểm nghẽn khiến bệnh viện tuyến trên quá tải vì bệnh nhân vượt tuyến",
+  "summary_vi": "Chiều 9 tháng 12, tại cuộc họp cung cấp thông tin báo chí, đại diện Bộ Y tế cho biết có 4 điểm nghẽn chính khiến bệnh viện tuyến trên quá tải. Đó là năng lực y tế cơ sở chưa đồng đều, nhân lực thiếu và phân bố chưa hợp lý, niềm tin và thói quen của người dân chưa thay đổi, cùng cơ chế phối hợp, chuyển tuyến và thanh toán bảo hiểm y tế chưa hoàn thiện. Tại các bệnh viện tuyến cuối ở TP.HCM, có lúc tới 60 đến 70 phần trăm bệnh nhân đến từ các tỉnh, thành khác. Các bệnh viện lớn ở Hà Nội cũng thường xuyên quá tải.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "quá tải bệnh viện",
+   "vượt tuyến",
+   "y tế cơ sở"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5fc16c39e42772f7",
+  "url": "https://tuoitre.vn/nghich-ly-bai-bao-khoa-hoc-ai-viet-ai-tong-hop-ai-phan-bien-10026121012223469.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T08:07:27.520452+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Nghịch lý bài báo khoa học: AI viết, AI tổng hợp, AI phản biện",
+  "title_vi": "Nghịch lý bài báo khoa học: AI viết, AI tổng hợp, AI phản biện",
+  "summary_vi": "Ngày 10 tháng 12, tại Hội thảo Công nghệ số thông minh và hệ thống thông tin do Trường Đại học Quốc tế, Đại học Quốc gia TP.HCM tổ chức, giáo sư Robert Kozma nêu một nghịch lý về AI trong xuất bản khoa học. Ông là giáo sư Đại học Memphis (Mỹ) và Đại học Óbuda (Hungary), hiện là Tổng biên tập tạp chí Acta Polytechnica Hungarica. Theo ông, AI được dùng để viết bài báo dài, người đọc nhờ AI tóm tắt, rồi lại dùng AI để đọc phần đã rút gọn. Ông lo ngại vai trò của con người và thừa nhận chưa có giải pháp. Ông cũng cho rằng sinh viên cần hiểu nền tảng công nghệ chứ không chỉ biết bấm nút.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "AI",
+   "Robert Kozma",
+   "bài báo khoa học",
+   "phản biện",
+   "Đại học Quốc tế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "f8a280b4a40dd11d",
+  "url": "https://tuoitre.vn/nhung-viet-kieu-tro-ve-tu-thung-lung-silicon-de-xay-dung-ai-hieu-nguoi-viet-100261209210626406.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-10T08:07:27.520452+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Những Việt kiều trở về từ Thung lũng Silicon để xây dựng AI hiểu người Việt",
+  "title_vi": "Việt kiều từ Thung lũng Silicon trở về xây dựng AI hiểu người Việt",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, tiến sĩ Hùng Trần cùng các trí thức, chuyên gia công nghệ người Việt ở nước ngoài đã thành lập tổ chức phi lợi nhuận AI for Vietnam. Mục tiêu là thúc đẩy AI mang bản sắc Việt Nam, bằng cách xây dựng dữ liệu phản ánh ngôn ngữ, văn hoá và cách diễn đạt của người Việt. Nhiều thành viên đang làm việc tại Google, TikTok và các công ty ở Thung lũng Silicon, tham gia tình nguyện và không nhận thù lao. Ông Vũ Anh Quân, người đứng đầu bộ phận đối tác, cho rằng phần lớn mô hình AI hiện nay được huấn luyện chủ yếu bằng tiếng Anh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI for Vietnam",
+   "Việt kiều",
+   "Thung lũng Silicon",
+   "dữ liệu tiếng Việt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "9f4ef0b71ad0cd99",
+  "url": "https://thanhnien.vn/4-tuyen-cao-toc-tang-phi-tu-112027-tai-xe-ton-them-bao-nhieu-tien-185261207130138721.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T08:01:00+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "4 tuyến cao tốc tăng phí từ 1.1.2027: Tài xế tốn thêm bao nhiêu tiền?",
+  "title_vi": "4 tuyến cao tốc tăng phí từ 1/1/2027, tài xế phải trả thêm bao nhiêu?",
+  "summary_vi": "Theo thông báo, từ 0 giờ ngày 1 tháng 1 năm 2027, bốn tuyến cao tốc dự kiến áp dụng biểu phí mới, gồm Hà Nội - Hải Phòng, Diễn Châu - Bãi Vọt, Nha Trang - Cam Lâm và Cam Lâm - Vĩnh Hảo. Mức tăng phổ biến gần 12% theo lộ trình trong hợp đồng BOT. Trên cao tốc Hà Nội - Hải Phòng, phí ô tô con đi hết tuyến tăng từ 220.000 lên 246.000 đồng mỗi lượt. Trên cao tốc Diễn Châu - Bãi Vọt, ô tô con phải trả gần 94.000 đồng thay vì hơn 82.000 đồng. Việc tăng phí làm chi phí về quê ăn Tết Nguyên đán 2027 bằng ô tô tăng thêm.",
+  "category": "thoi-su",
+  "keywords": [
+   "cao tốc",
+   "tăng phí",
+   "BOT",
+   "Tết 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "ad9219a9b969e4c1",
+  "url": "https://www.scmp.com/tech/policy/article/3377526/southeast-asias-data-centre-boom-hits-wall-amid-us-curbs-chinas-chip-access-sources",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T08:00:21+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Southeast Asia’s data centre boom hits wall amid US curbs on China’s chip access: sources",
+  "title_vi": "Các dự án trung tâm dữ liệu Đông Nam Á đình trệ vì Mỹ siết truy cập chip AI",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, nhiều dự án xây dựng trung tâm dữ liệu ở Đông Nam Á bị tạm dừng sau khi Mỹ đưa ra hạn chế mới về truy cập từ xa vào chip trí tuệ nhân tạo tiên tiến, theo hai nguồn tin của South China Morning Post. Khu vực này là trung tâm tính toán ngoài lãnh thổ quan trọng của các hãng công nghệ Trung Quốc. Tại Malaysia, một số dự án của Zdata Group của Trung Quốc và Damac Group của Dubai vừa bị đình hoãn, theo một nguồn tin.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trung tâm dữ liệu",
+   "Đông Nam Á",
+   "chip AI",
+   "Malaysia",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "a479c4b16e8071ec",
+  "url": "https://www.vietnamplus.vn/ngoai-truong-my-can-thuc-thi-nghiem-ngat-cac-bien-phap-kiem-soat-xuat-khau-chip-post1153737.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T07:59:47+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Ngoại trưởng Mỹ: Cần thực thi nghiêm ngặt các biện pháp kiểm soát xuất khẩu chip",
+  "title_vi": "Ngoại trưởng Mỹ: Cần thực thi nghiêm ngặt kiểm soát xuất khẩu chip",
+  "summary_vi": "Ngày 9 tháng 12, Ngoại trưởng Mỹ Marco Rubio khẳng định các biện pháp kiểm soát xuất khẩu chip tiên tiến phải được thực thi và tuân thủ nghiêm ngặt, sau sự việc liên quan đến Giám đốc điều hành Nvidia Jensen Huang. Ông cho rằng mọi vi phạm cần bị xử lý triệt để và Mỹ cần điều tra đầy đủ. Ông nhấn mạnh việc chuyển giao công nghệ cho quốc gia tìm cách vượt Mỹ là đi ngược lợi ích quốc gia. Ông Rubio cũng nói sẵn sàng tự nguyện điều trần về việc cấp phép bán một số dòng chip Nvidia sang Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marco Rubio",
+   "Nvidia",
+   "kiểm soát xuất khẩu",
+   "chip",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "4041605999e093b3",
+  "url": "https://elpais.com/economia/2026-12-10/el-gasoleo-encadena-su-decima-semana-de-bajada-de-precio-pero-sigue-por-encima-de-la-gasolina.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-10T07:58:51+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina",
+  "title_vi": "Giá dầu diesel ở Tây Ban Nha giảm tuần thứ mười liên tiếp nhưng vẫn cao hơn xăng",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, giá dầu diesel đã giảm tuần thứ mười liên tiếp nhưng vẫn cao hơn giá xăng. Từ cuối tháng 9, xăng rẻ đi gần 24,6%, trong khi diesel giảm 12,4%. Báo El País cho rằng nguyên nhân là thiếu nguồn cung do các lệnh trừng phạt Nga và việc eo biển Hormuz bị đóng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá diesel",
+   "giá xăng",
+   "eo biển Hormuz",
+   "trừng phạt Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "f20931add1d12fe5",
+  "url": "https://www.vietnamplus.vn/trung-quoc-dat-buoc-tien-moi-huong-toi-san-xuat-chip-tien-tien-post1153741.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T07:58:36+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Trung Quốc đạt bước tiến mới hướng tới sản xuất chip tiên tiến",
+  "title_vi": "Trung Quốc phát triển hệ thống tia X kiểm tra cấu trúc nano chip không phá hủy mẫu",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, các nhà khoa học Trung Quốc vừa phát triển hệ thống kiểm tra bằng tia X có thể thăm dò cấu trúc nano ẩn sâu mà không làm hỏng mẫu, với độ chính xác cộng trừ 0,1 nanomet. Nhóm thuộc Viện Nghiên cứu Tiên tiến Thượng Hải, Viện Hàn lâm Khoa học Trung Quốc, công bố trên tạp chí NDT & E International. Trong thử nghiệm hồi tháng 7, hệ thống tái tạo thành công các dãy vây silicon dưới lớp bạc dày 95 nanomet, thời gian tính toán còn khoảng 14 giây. Giới chuyên gia lưu ý công nghệ mới dừng ở cấu trúc nano tuần hoàn, chưa lập được bản đồ từng bóng bán dẫn trên chip thương mại.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "chip",
+   "tia X",
+   "bán dẫn",
+   "Thượng Hải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "2ced58e9030cccc4",
+  "url": "https://www.vietnamplus.vn/dong-nai-xep-thu-2-ca-nuoc-ve-muc-vuot-muc-tieu-tang-truong-post1153745.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T07:58:30+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Đồng Nai xếp thứ 2 cả nước về mức vượt mục tiêu tăng trưởng",
+  "title_vi": "Đồng Nai xếp thứ 2 cả nước về mức vượt mục tiêu tăng trưởng",
+  "summary_vi": "Ngày 10 tháng 12, kỳ họp thứ 8 Hội đồng Nhân dân thành phố Đồng Nai khóa I bế mạc sau hai ngày làm việc. Năm 2026, tốc độ tăng trưởng GRDP của thành phố ước đạt 11,13%, cao nhất từ trước đến nay. Mức này xếp thứ hai trong 34 địa phương về mức vượt mục tiêu Chính phủ giao, sau Hà Tĩnh. Kỳ họp thông qua nhiều nghị quyết về ngân sách, đầu tư công, đất đai, khoa học công nghệ, chuyển đổi số và an sinh xã hội. Năm 2027, thành phố tập trung triển khai Nghị quyết 16 của Bộ Chính trị và Nghị định 422 của Chính phủ về cơ chế, chính sách phát triển thành phố.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "GRDP",
+   "Hội đồng Nhân dân",
+   "tăng trưởng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "d16ab5680ef28af7",
+  "url": "https://en.yna.co.kr/view/AEN20261210007952320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T07:56:23+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "(2nd LD) Seoul stocks rise nearly 2 pct higher on eased uncertainties over AI trade, Fed",
+  "title_vi": "Chứng khoán Seoul tăng gần 2% khi lo ngại về AI và Fed dịu bớt",
+  "summary_vi": "Ngày 10 tháng 12, chỉ số KOSPI của Hàn Quốc đóng cửa tăng 90,21 điểm, tương ứng 1,71%, lên 5.351,09 điểm. Thị trường được hỗ trợ khi lo ngại về hướng chính sách của Cục Dự trữ Liên bang Mỹ và về nhóm cổ phiếu AI giảm bớt. Nvidia đã nộp báo cáo quý bị trễ, còn Broadcom công bố lợi nhuận quý 4 tốt hơn dự báo. Cổ phiếu Samsung Electronics tăng 2,47% và SK hynix tăng 3,17%. Đồng won giao dịch ở mức 1.321,2 won đổi một USD, giảm nhẹ so với phiên trước.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "chứng khoán Hàn Quốc",
+   "Fed",
+   "Nvidia",
+   "Broadcom"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "3b2acb9abb58a74a",
+  "url": "https://www.vietnamplus.vn/gia-xang-e10ron95-tang-len-18733-donglit-dau-diesel-giam-982-donglit-post1153743.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-10T07:55:01+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Giá xăng E10RON95 tăng lên 18.733 đồng/lít, dầu diesel giảm 982 đồng/lít",
+  "title_vi": "Giá xăng E10RON95-III tăng lên 18.733 đồng/lít, dầu diesel giảm 982 đồng/lít",
+  "summary_vi": "Từ 15 giờ ngày 10 tháng 12, Bộ Công Thương điều hành giá xăng dầu bán lẻ mới. Xăng E5RON92 không cao hơn 17.928 đồng một lít, tăng 84 đồng. Xăng E10RON95-III không cao hơn 18.733 đồng một lít, tăng 151 đồng. Dầu diesel 0.05S không cao hơn 23.805 đồng một lít, giảm 982 đồng. Dầu mazut 180CST 3.5S không cao hơn 18.363 đồng một ki-lô-gam, tăng 776 đồng. Kỳ điều hành này không trích lập và không chi Quỹ bình ổn giá xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Bộ Công Thương",
+   "Quỹ bình ổn giá",
+   "dầu diesel"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-xang-tang-sau-7-phien-giam-dau-diesel-giam-gan-1000-donglit-20261210134741040.htm",
+    "title_orig": "Giá xăng tăng sau 7 phiên giảm, dầu diesel giảm gần 1.000 đồng/lít"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gia-xang-tang-tro-lai-100261210144732959.htm",
+    "title_orig": "Giá xăng tăng trở lại"
+   },
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRzNzRnNsN3ZZVnI5RU05ZlVUcUg1VEs4YUVWVUZDbFFnSVZGS3pWVU5rR252dHQ0d1pyM2ljM2tFQ2FOR2hUbkFtSFFWVFhWODh5RlBVaEM3TWQwSEFUaGZIRkZJdVVHbldtb0NUdzBlNTlYUUJ1a2tyaFZidUlUYTc2ZW1BOXdrOEo4QWZfT09BWnNaNmpQZmJUZXdSTC0yTjBOZzlNWnVPdUlxZG9UQ2lzczluTHMtbjNxRnlyUVk0U1kwempWYlVmNmM4Ukk?oc=5",
+    "title_orig": "Giá xăng tăng nhẹ, dầu điêzen giảm gần 1.000 đồng/lít từ 15 giờ ngày 10/12"
+   }
+  ],
+  "focus": true
+ },
+ {
+  "id": "885734f256f85186",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-phat-thong-diep-moi-ve-cuoc-chien-iran-20261210141631865.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T07:49:17+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Tổng thống Donald Trump phát thông điệp mới về cuộc chiến Iran",
+  "title_vi": "Tổng thống Trump nói Mỹ không thể rút quân khỏi Trung Đông vì cuộc chiến với Iran",
+  "summary_vi": "Ngày 10 tháng 12, trên mạng xã hội Truth Social, Tổng thống Mỹ Donald Trump tuyên bố Mỹ không thể đưa quân về nước vì Washington đang trong quá trình giành chiến thắng trong cuộc chiến với Iran. Ông nói Iran không bao giờ được phép sở hữu vũ khí hạt nhân và cho rằng đảng Dân chủ đang đòi bỏ cuộc. Trước đó, Hạ viện Mỹ thông qua dự luật ngân sách với 344 phiếu thuận, 74 phiếu chống, nhưng Thượng viện vẫn chưa thể thúc đẩy dự luật. Mỹ phối hợp với Israel mở chiến dịch quân sự nhằm vào Iran từ cuối tháng 2. Cùng ngày, giới chức Iran nói Mỹ không đạt được mục tiêu chiến tranh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Iran",
+   "Mỹ",
+   "Quốc hội Mỹ",
+   "eo biển Hormuz"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "f3d6b217520de2e9",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUVEZTZRMnp3X2dHMWxwXzZ6d0hUeWhEOEhtZWI3bnRoZFBUek55aUphR1UydFN3Yi1wV1RVMnhtNVV0Q19DR3NXREt3d0dCc2FqamNGa2FNZ3RxUFN0U0xLM1lFd1Ezb2VDTEdNSU90OE1Pei1ldFJUSWpsMmRocV84aGVGaHlFTjktcEhUVWJpalpOdHdCUHhyRVpIV0VaVmNVeGhXOHBUSVRpWmdRV05R?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-10T07:39:08+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Giá xăng dầu giảm, vì sao giá cước vận tải chưa giảm?",
+  "title_vi": "Giá xăng dầu giảm, vì sao giá cước vận tải chưa giảm?",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, một bài viết đặt câu hỏi vì sao giá cước vận tải vẫn chưa giảm dù giá xăng dầu đã giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá cước vận tải",
+   "giá xăng dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "36fae2bd33278780",
+  "url": "https://thanhnien.vn/lai-suat-tiet-kiem-giam-noi-nao-con-duy-tri-9-nam-185261210094519156.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-10T07:38:00+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Lãi suất tiết kiệm giảm, nơi nào còn duy trì 9%/năm?",
+  "title_vi": "Lãi suất tiết kiệm giảm, nơi nào còn duy trì 9%/năm?",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, lãi suất tiết kiệm của các ngân hàng những ngày đầu tháng 12 vẫn có xu hướng giảm. Tuy vậy, một số ngân hàng nhờ khuyến mãi, cộng thêm ưu đãi nên lãi suất đạt 9% mỗi năm trở lên. Ngân hàng số Cake by VPBank cộng thêm 2,2% cho một số khách hàng, đưa lãi suất lên đến 9,1% mỗi năm. VIB cộng thêm 2,8 điểm phần trăm cho tiết kiệm trực tuyến, lãi suất cao nhất đến 8,6% mỗi năm. MBV giảm 0,5 điểm phần trăm lãi suất tiền gửi trực tuyến kỳ hạn 7 đến 11 tháng, xuống còn 6,5% mỗi năm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "lãi suất tiết kiệm",
+   "ngân hàng",
+   "Cake by VPBank",
+   "VIB",
+   "MBV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "5c6dc639619166be",
+  "url": "https://en.yna.co.kr/view/AEN20261210008351315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T07:34:47+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "(LEAD) Lee to attend G20 summit in Miami next week, followed by official visit to Peru",
+  "title_vi": "Tổng thống Lee Jae Myung dự thượng đỉnh G20 ở Miami rồi thăm chính thức Peru",
+  "summary_vi": "Ngày 10 tháng 12, một quan chức phủ tổng thống Hàn Quốc cho biết Tổng thống Lee Jae Myung sẽ sang Mỹ vào tuần sau để dự thượng đỉnh G20 tại Miami. Ông đến Miami vào Chủ nhật, dự thượng đỉnh vào thứ Hai và thứ Ba, và dự tiệc chiêu đãi do Tổng thống Mỹ Donald Trump chủ trì. Sau đó, vào thứ Tư và thứ Năm, ông thăm chính thức Peru theo lời mời của Tổng thống Keiko Fujimori, với cuộc hội đàm thượng đỉnh vào thứ Năm. Hai nước dự kiến trao các biên bản ghi nhớ và thảo luận hợp tác khai khoáng, thương mại, đầu tư, chuỗi cung ứng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "G20",
+   "Miami",
+   "Peru",
+   "Hàn Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "613b2f9ff51bf021",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Eyes-Revival-of-Idled-Louisiana-Oil-Refinery.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-10T07:30:00+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
+  "title_vi": "Shell tìm người mua cổ phần chi phối nhà máy lọc dầu Convent ở Louisiana",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, hãng Reuters đưa tin Shell đang đàm phán với các bên có thể mua cổ phần chi phối của nhà máy lọc dầu Convent ở bang Louisiana, Mỹ, nhằm khởi động lại nhà máy đã ngừng hoạt động. Nguồn tin cho biết các cuộc đàm phán bắt đầu từ đầu năm và Shell dự kiến chọn người mua vào cuối tháng 12, đồng thời giữ lại cổ phần thiểu số. Nhà máy công suất 211.000 thùng mỗi ngày bị Shell đóng cửa năm 2020. Chi phí khởi động lại có thể từ 1 tỷ đến 1,5 tỷ USD. Shell cho biết hiện chưa có kế hoạch hay quyết định nào được xác nhận.",
+  "category": "kinh-te",
+  "keywords": [
+   "Shell",
+   "Convent",
+   "Louisiana",
+   "nhà máy lọc dầu",
+   "Reuters"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "d69ecc99c3a99e92",
+  "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-10T07:27:46+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+  "title_vi": "Nigeria: Tay súng giết một giáo viên, bắt cóc 25 học sinh tại trường trung học",
+  "summary_vi": "Ngày 8 tháng 12 (giờ địa phương), các tay súng tấn công trường trung học Agunbelewo ở bang Kogi, miền trung bắc Nigeria. Vụ việc được công bố ngày 9 tháng 12. Cảnh sát cho biết một giáo viên tên Seun Abraham bị sát hại và ít nhất 25 học sinh bị bắt cóc, gồm 14 nữ và 11 nam, trên tổng số 85 học sinh của trường. Chưa rõ nhóm nào đứng sau. Cảnh sát đã tăng cường lực lượng và đang truy tìm để giải cứu học sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "bắt cóc học sinh",
+   "Kogi",
+   "an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "271bb38becad3896",
+  "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T07:25:54+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Storms claim more victims as they batter Gaza’s displaced population",
+  "title_vi": "Bão khiến thêm nhiều người chết ở Gaza",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ít nhất 15 người đã chết do gió và mưa lớn tại dải Gaza. Các cơn bão đang tác động đến người dân phải di dời tại khu vực này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "bão",
+   "người di dời"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "2d9365136dfe6f12",
+  "url": "https://dantri.com.vn/the-gioi/the-gioi-co-the-nong-ky-luc-trong-nam-2027-20261210134428747.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-10T07:25:00+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Thế giới có thể nóng kỷ lục trong năm 2027",
+  "title_vi": "Năm 2027 có thể là năm nóng kỷ lục của thế giới",
+  "summary_vi": "Ngày 10 tháng 12, Cơ quan Khí tượng Quốc gia Anh (Met Office) cho biết năm 2027 rất có khả năng là năm nóng nhất trong lịch sử quan trắc. Nhiệt độ trung bình toàn cầu dự báo cao hơn 1,7 độ C so với thời kỳ tiền công nghiệp. Dự báo đưa ra khi El Nino hiện tại là đợt mạnh nhất từng ghi nhận. Theo Copernicus, nhiệt độ tháng 11 cao hơn 2,05 độ C so với mức tiền công nghiệp, và 62 quốc gia ghi nhận tháng 11 nóng nhất. Năm 2026 nhiều khả năng cao hơn khoảng 1,5 độ C.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Met Office",
+   "nhiệt độ kỷ lục",
+   "El Nino",
+   "biến đổi khí hậu",
+   "2027"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "a6e11c01149c8658",
+  "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-10T07:17:47+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "La Eurozona despeja los obstáculos legales para tener su divisa digital esta década",
+  "title_vi": "Eurozone gỡ vướng pháp lý để có euro kỹ thuật số trong thập kỷ này",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Hội đồng Liên minh châu Âu và Nghị viện châu Âu đã đạt thỏa thuận về khung pháp lý cho đồng euro kỹ thuật số. Ngân hàng Trung ương châu Âu dự kiến hoàn tất việc chuẩn bị vào năm 2029.",
+  "category": "tai-chinh",
+  "keywords": [
+   "euro kỹ thuật số",
+   "Eurozone",
+   "Ngân hàng Trung ương châu Âu",
+   "Nghị viện châu Âu"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/eu-legt-entwurf-fuer-digitalen-euro-vor-a-42cc7258-3069-4614-810d-df9857b424e6#ref=rss",
+    "title_orig": "EU legt Entwurf für digitalen Euro vor"
+   }
+  ],
+  "focus": false
+ },
+ {
+  "id": "2e483a86ebe9c699",
+  "url": "https://en.yna.co.kr/view/AEN20261210009600320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T07:15:51+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "S. Korean won weakens against U.S. dollar after Fed's rate hike",
+  "title_vi": "Đồng won yếu đi so với USD sau khi Fed tăng lãi suất",
+  "summary_vi": "Ngày 10 tháng 12, đồng won Hàn Quốc giảm giá so với USD sau khi Cục Dự trữ Liên bang Mỹ tăng lãi suất thêm 0,25 điểm phần trăm. Lúc 15 giờ 30, tỷ giá là 1.321,2 won đổi một USD, giảm 1,3 won so với phiên trước. Fed nâng lãi suất chuẩn lên khoảng 4% đến 4,25% và gợi ý sẽ tăng thêm hai lần vào năm tới. Nhà đầu tư nước ngoài bán ròng 331,4 tỷ won cổ phiếu, trong khi KOSPI tăng 1,71%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng won",
+   "Fed",
+   "tăng lãi suất",
+   "USD"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "982925c914893be3",
+  "url": "https://en.yna.co.kr/view/AEN20261210003252315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-10T07:14:08+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "(2nd LD) U.S.-N.K. dialogue only way to resolve N.K. nuclear issue: FM nominee Lim",
+  "title_vi": "Ứng viên Ngoại trưởng Hàn Quốc: Đối thoại Mỹ - Triều là cách duy nhất giải quyết vấn đề hạt nhân",
+  "summary_vi": "Ngày 10 tháng 12, tại phiên điều trần xác nhận ở quốc hội, ứng viên Ngoại trưởng Hàn Quốc Lim Woong-soon nói đối thoại giữa Mỹ và Triều Tiên là cách duy nhất để phá vỡ bế tắc về vấn đề hạt nhân Triều Tiên. Ông cho thấy Seoul cởi mở xem xét việc nới lỏng trừng phạt để tạo điều kiện cho đối thoại. Ông nêu cách tiếp cận ba giai đoạn của chính quyền Tổng thống Lee Jae Myung là dừng, giảm và cuối cùng là tháo dỡ chương trình hạt nhân của Triều Tiên. Ông cũng cam kết làm sâu sắc liên minh với Mỹ và thúc đẩy quan hệ với Trung Quốc, Nhật Bản và các đối tác khác.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lim Woong-soon",
+   "Triều Tiên",
+   "Hàn Quốc",
+   "Mỹ",
+   "trừng phạt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "0efeb77b43c90232",
+  "url": "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-10T07:07:00+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "India news: Modi kicks off 4-nation tour with trip to Czech Republic",
+  "title_vi": "Thủ tướng Ấn Độ Modi bắt đầu chuyến công du bốn nước từ Cộng hòa Czech",
+  "summary_vi": "Ngày 10 tháng 12, Thủ tướng Ấn Độ Narendra Modi bắt đầu chuyến công du bốn nước, kéo dài đến ngày 17 tháng 12. Điểm dừng đầu tiên là Prague, Cộng hòa Czech, nơi ông hội đàm với Thủ tướng Andrej Babis và Tổng thống Petr Pavel. Sau đó ông đến Canada, rồi dự thượng đỉnh G20 tại Miami theo lời mời của Tổng thống Mỹ Donald Trump. Chặng cuối là Brussels, Bỉ, vào ngày 16 và 17 tháng 12. Cũng trong ngày 10 tháng 12, Bangladesh cho biết đã mời Ấn Độ đàm phán lại hiệp ước sông Hằng sắp hết hạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Narendra Modi",
+   "Ấn Độ",
+   "Cộng hòa Czech",
+   "G20",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "e2aa82b74fa32fd3",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T07:06:52+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "At least 12 dead as powerful storm hits Paraguay’s capital",
+  "title_vi": "Bão mạnh tại thủ đô Paraguay làm ít nhất 12 người chết",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ít nhất 12 người thiệt mạng sau khi bão dữ dội quét qua Asuncion, thủ đô của Paraguay. Phần lớn khu vực bị mất điện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Paraguay",
+   "Asuncion",
+   "bão"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b8f3ade019a859a4",
+  "url": "https://www.scmp.com/business/china-evs/article/3377452/sour-grapes-or-hard-truths-former-volkswagen-ceos-ev-warning-hits-nerve-china",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T07:00:11+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Sour grapes or hard truths? Former Volkswagen CEO’s EV warning hits a nerve in China",
+  "title_vi": "Cảnh báo về xe điện của cựu CEO Volkswagen gây tranh luận ở Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, cựu Tổng giám đốc Volkswagen Herbert Diess cảnh báo một số xe điện Trung Quốc có thể gần như mất hết giá trị trong vòng năm năm. Phát biểu này gây tranh luận sôi nổi tại Trung Quốc. Một số bình luận viên cho rằng ông nói vậy vì ghen tị, số khác nhận định lo ngại của ông phản ánh thách thức của ngành như dư thừa công suất và cạnh tranh giá gay gắt.",
+  "category": "kinh-te",
+  "keywords": [
+   "Herbert Diess",
+   "Volkswagen",
+   "xe điện",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "22d28d8abe34e549",
+  "url": "https://www.spiegel.de/ausland/usa-centcom-soll-vor-angriff-auf-iran-um-mehr-planung-gebeten-haben-a-ab1431ff-ea02-4996-8de5-172af071909e#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-10T06:56:00+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "USA: Centcom soll vor Angriff auf Iran um mehr Planung gebeten haben",
+  "title_vi": "Mỹ: Bộ Chỉ huy Trung tâm được cho là từng đề nghị lập kế hoạch kỹ hơn trước khi tấn công Iran",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, một tài liệu cho thấy Bộ Chỉ huy Trung tâm Mỹ được cho là đã yêu cầu lập kế hoạch kỹ hơn trước khi tấn công Iran. Tài liệu gợi ý quân đội Mỹ từng hoài nghi trước chiến dịch. Mỹ và Israel tấn công Iran hồi tháng 2. Báo Der Spiegel cho biết cuộc chiến chưa kết thúc và kinh tế thế giới chịu ảnh hưởng, còn Tổng thống Trump vẫn ca ngợi chiến dịch.",
+  "category": "the-gioi",
+  "keywords": [
+   "Centcom",
+   "Iran",
+   "Mỹ",
+   "Israel"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true
+ },
+ {
+  "id": "eef09d30297779ae",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-10T06:50:32+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Cyberattacks against Australia’s retailers expand",
+  "title_vi": "Các vụ tấn công mạng nhằm vào nhà bán lẻ Australia lan rộng",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, ít nhất 14 công ty của Australia, trong đó có Woolworths và Australia Post, đã báo cáo bị tấn công mạng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Australia",
+   "tấn công mạng",
+   "Woolworths",
+   "Australia Post"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "fca4f0dda49ba340",
+  "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on",
+  "source_id": "france24",
+  "published_at": "2026-12-10T06:35:05+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Live: Russia targets Ukrainian port ahead of Putin's year-end news conference",
+  "title_vi": "Nga tấn công cảng Chornomorsk của Ukraine trước họp báo cuối năm của ông Putin",
+  "summary_vi": "Ngày 10 tháng 12, Nga cho biết đã tấn công hai tàu chở hàng quân sự tại cảng Chornomorsk của Ukraine, vài giờ trước cuộc họp báo cuối năm của Tổng thống Vladimir Putin. Quan chức Mỹ xác nhận Giám đốc FBI Kash Patel gần đây có chuyến đi không báo trước tới Moscow. Ngày 9 tháng 12, một đợt tấn công bằng drone và tên lửa của Ukraine vào thành phố cảng Taganrog của Nga khiến ít nhất 8 người chết, 77 người bị thương. Cùng ngày, một vụ tấn công của Nga vào trung tâm mua sắm ở Chernihiv làm 20 người bị thương, trong đó có 4 trẻ em. Cuộc gặp giữa ông Zelensky và ông Macron dự kiến ngày 10 tháng 12 ở Paris bị hoãn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Putin",
+   "Chornomorsk",
+   "Kash Patel"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "030efc6e34cb4e1e",
+  "url": "https://www.scmp.com/economy/china-economy/article/3377552/what-chinas-economic-playbook-2027-state-media-offer-clues",
+  "source_id": "scmp",
+  "published_at": "2026-12-10T06:30:54+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "What is China’s economic playbook for 2027? State media offer clues",
+  "title_vi": "Truyền thông nhà nước Trung Quốc gợi mở định hướng kinh tế năm 2027",
+  "summary_vi": "Ngày 10 tháng 12 (theo tin đăng), South China Morning Post cho biết nhiều cơ quan truyền thông nhà nước Trung Quốc đăng loạt bình luận về kinh tế trước hội nghị công tác kinh tế trung ương. Các bài kêu gọi củng cố niềm tin bằng cách thúc đẩy nhu cầu trong nước, thương mại hóa tiến bộ công nghệ và mở cửa thị trường hơn nữa cho nhà đầu tư nước ngoài. Báo Kinh tế Nhật báo nhận định tăng trưởng của các ngành mới nổi chưa đủ bù đắp tác động kéo giảm của thị trường bất động sản lên các ngành truyền thống như thép.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "kinh tế 2027",
+   "hội nghị công tác kinh tế",
+   "nhu cầu trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "b66987bd4076fef0",
+  "url": "https://www.france24.com/en/tv-shows/sports/20261210-champions-league-real-madrid-deliver-a-statement-victory-against-arsenal",
+  "source_id": "france24",
+  "published_at": "2026-12-10T06:21:50+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Champions League: Real Madrid deliver a statement victory against Arsenal",
+  "title_vi": "Champions League: Real Madrid thắng Arsenal 4-2 ngay tại London",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, Real Madrid đã thắng Arsenal 4-2 trên sân khách ở Champions League. Kylian Mbappé ghi hai bàn, cả hai đều trong 20 phút đầu, còn Yan Diomandé và Jude Bellingham cũng góp công trong lối chơi tấn công của Madrid. Real có sáu trận thắng sau sáu trận, trở lại đầu bảng và giành suất vào vòng 16 đội. Arsenal rơi khỏi top 8, xuống thứ chín. Ở các trận khác, Lens thắng Bodo/Glimt 4-0, Lille thắng Stuttgart 1-0, Porto thắng Liverpool 2-1 và Borussia Dortmund thắng Inter Milan 2-1.",
+  "category": "the-thao",
+  "keywords": [
+   "Champions League",
+   "Real Madrid",
+   "Arsenal",
+   "Mbappé"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "3ee3d67588223aef",
   "url": "https://vtv.vn/gia-vang-the-gioi-tang-len-muc-cao-nhat-trong-3-tuan-100261210083930367.htm",
   "source_id": "vtv",
@@ -408,6 +1039,25 @@
    }
   ],
   "focus": false
+ },
+ {
+  "id": "7bf7fd44bccd08e0",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-10T05:15:22+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Lower gasoline prices likely provided some relief from US inflation in November",
+  "title_vi": "Giá xăng giảm có thể giúp lạm phát Mỹ hạ nhiệt trong tháng 11",
+  "summary_vi": "Theo tin đăng ngày 10 tháng 12, hãng tin Reuters cho biết giá xăng thấp hơn có thể đã phần nào giúp giảm áp lực lạm phát tại Mỹ trong tháng 11.",
+  "category": "kinh-te",
+  "keywords": [
+   "lạm phát",
+   "Mỹ",
+   "giá xăng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true
  },
  {
   "id": "de47f36ceffff708",
@@ -1058,6 +1708,16 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
     "title_orig": "News: Manuela Schwesig kandidiert für SPD-Vorsitz, Ulrich Siegmund bei Ministerpräsidentenkonferenz, Knesset stimmt über neue Regierung ab"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3377565/what-awaits-eisenkot-if-he-ousts-netanyahu-israel",
+    "title_orig": "What awaits Eisenkot if he ousts Netanyahu in Israel"
    }
   ],
   "focus": false
@@ -1515,6 +2175,48 @@
   "focus": false
  },
  {
+  "id": "3ab48dfd2b2601e3",
+  "url": "https://www.france24.com/en/europe/20261210-putin-holds-annual-year-end-news-conference-amid-ukraine-conflict",
+  "source_id": "france24",
+  "published_at": "2026-12-10T01:51:28+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Putin holds annual year-end news conference amid Ukraine conflict",
+  "title_vi": "Tổng thống Putin họp báo cuối năm khi xung đột Ukraine kéo dài",
+  "summary_vi": "Ngày 10 tháng 12, Tổng thống Nga Vladimir Putin tổ chức cuộc họp báo cuối năm, sự kiện truyền hình kéo dài nhiều giờ, được theo dõi để tìm tín hiệu về chiến lược quân sự ở Ukraine sau gần 5 năm xung đột. Một rò rỉ từ cơ quan thống kê Nga cho thấy tổn thất của Nga có thể từ 500.000 đến 700.000 người. Kinh tế Nga chịu sức ép do trừng phạt và chi tiêu quân sự lớn. Ngày 9 tháng 12, ông Putin gặp Tổng tham mưu trưởng Valery Gerasimov, người cho biết quân đội định mở đợt tấn công mới vào thành phố Zaporizhzhia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "Ukraine",
+   "họp báo cuối năm",
+   "Gerasimov"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false
+ },
+ {
+  "id": "d32664e78708d22b",
+  "url": "https://www.france24.com/en/middle-east/20261210-navi-pillay-to-receive-nobel-peace-prize-at-ceremony-snubbed-by-israel",
+  "source_id": "france24",
+  "published_at": "2026-12-10T01:47:27+00:00",
+  "fetched_at": "2026-12-10T08:07:27.520452+00:00",
+  "title_orig": "Navi Pillay to receive Nobel Peace Prize at ceremony snubbed by Israel",
+  "title_vi": "Navi Pillay nhận giải Nobel Hòa bình trong buổi lễ không có đại diện Israel",
+  "summary_vi": "Ngày 10 tháng 12, theo giờ địa phương ở Oslo, bà Navi Pillay, 85 tuổi, người Nam Phi, nhận giải Nobel Hòa bình tại buổi lễ vắng mặt Israel. Bà từng làm Cao ủy Liên Hợp Quốc về nhân quyền và chủ trì ủy ban điều tra độc lập của Liên Hợp Quốc, cơ quan năm ngoái cáo buộc Israel phạm tội diệt chủng ở Gaza. Bà bị Israel và Tổng thống Mỹ Donald Trump chỉ trích gay gắt. Bà nói công lý là tiến trình chậm nhưng không thể bị ngăn chặn, và gần như chắc chắn sẽ có ngày các lãnh đạo Israel ra trước Tòa Hình sự Quốc tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Navi Pillay",
+   "Nobel Hòa bình",
+   "Israel",
+   "Gaza",
+   "Tòa Hình sự Quốc tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false
+ },
+ {
   "id": "f93fc32baabca279",
   "url": "https://www.vietnamplus.vn/hop-tac-kinh-te-nga-viet-nam-xung-luc-moi-tren-nhieu-linh-vuc-truyen-thong-post1153644.vnp",
   "source_id": "vietnamplus",
@@ -1886,6 +2588,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmdHVmk5Ukk1RGo5NFM2RlQ1Sml4V1hnUzVUam84SnJfcXdqSXplcDdRYVV0VmF1TkdUTWVpTnRFZ3BuNFdFSXc2eEMtWmlDVUJOMG45ZXRUMmV6VGw2cDByLW9DcDBPZHZrLW5xXzNobklIdlFqdGQ5cl9La2FISkg2Z1Fxa1RaY0czM3NaWDFTcVNxbFBYd1BzYUNkUXJfQ0NxZXduX2FCbUtGV2JtdEh6Z0Vkem9WTU5WLXpn?oc=5",
     "title_orig": "BOJ seen raising rates to 2% by September, ex-central bank executive says"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDB218SVDBULFA02WM.html?ref=rss",
+    "title_orig": "日銀、1.5%程度に利上げの公算大 12月会合、37年ぶり年3回"
    }
   ],
   "focus": false
@@ -1966,7 +2673,13 @@
    "Kim Jong-un"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGZqZGxHNkNxUkZ2S3dBbUFLTkswblRKa00wdHdKLVAwLW0xdlFvUnpCSGJfU3E4TVE0clQ2djUxTlFQbTlIYW16WTNCUHp2WllEeEsxcGRxa3RaZHotX3AyeEpzcGtkSXhIbjVqcTBlTjBVYWIzMl9EZjQxV2dfeGdOY0tZSkdfUnJFN2VGUjF1eW9qc2I1SUV1TW1SVVB0dHNZdURkR3hWRk9YaW8tVlA3ZURSeUFCSHc?oc=5",
+    "title_orig": "South Korea, US reaffirm North Korea denuclearisation goal at talks"
+   }
+  ],
   "focus": false
  },
  {
@@ -1987,7 +2700,13 @@
    "Alice Weidel"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss",
+    "title_orig": "AfD-Chefin Alice Weidel: Ihr Plan fürs Kanzleramt"
+   }
+  ],
   "focus": false
  },
  {
@@ -2439,6 +3158,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/nang-tam-vi-the-viet-nam-thuc-day-hop-tac-voi-my-20261210121241749.htm",
     "title_orig": "Nâng tầm vị thế Việt Nam, thúc đẩy hợp tác với Mỹ"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-thuong-dinh-g20-nang-tam-vi-the-quoc-gia-cung-co-quan-he-viet-my-100261210102536252.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự thượng đỉnh G20: Nâng tầm vị thế quốc gia, củng cố quan hệ Việt - Mỹ"
    }
   ],
   "focus": false
@@ -2597,6 +3321,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLWtLZ0hNMnFCbnVTSzhiSEpnS3lHMEJWQ0dkSV9uVkx4b1oxNXNSc3p0NU5HSll2cXpkZGNsci1UNnc0UHIyalJPSTd6RFJtTkFBNURGY2ZjR2N4OFVsdno0bWhQS2NIa3FncnhSaE1LYVQ1MlhyTld6cTVaVDFXX0JqSVpJZDF1S0owZEJlQ2hKQVhPVHNRcGFqcXozdW5ycEdrSEtSWTRrdkJXeDllYXVfbWNTajNlbS1HWEJVaU9DUlVZX1E?oc=5",
     "title_orig": "Vietnam opens its biggest defence fair to seek bigger role in arms supply chains"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/le-khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-ngap-tran-sac-mau-hoa-binh-100261210114005438.htm",
+    "title_orig": "Lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam ngập tràn sắc màu hòa bình"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/defense/2232291",
+    "title_orig": "Pantsir-SMD-E air defense system first time showcased in Vietnam"
    }
   ],
   "focus": false
@@ -2790,6 +3524,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties",
     "title_orig": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Nvidia chief Jensen Huang's salary slashed to $1"
    }
   ],
   "focus": false

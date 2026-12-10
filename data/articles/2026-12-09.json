@@ -2350,6 +2350,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56SVgxWUhmdTQxZW54bzVHWUFXY3F6U0hmX3pHdmFkbHJ0V3gtbUxtdUhIalNTZVBfSkFfaEtsczZOZUlheks1YjlVeWVRRHQ5Mk5lWUJXNUlmZw?oc=5",
     "title_orig": "BREAKING NEWS: N. Korea's 2nd missile Wed. may have flown on irregular trajectory: Japan"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDB2GF2VDBUHBI014M.html?ref=rss",
+    "title_orig": "北朝鮮が日本海に向け飛翔体 弾道ミサイルなら2日連続 韓国軍"
    }
   ],
   "focus": false
@@ -2773,6 +2778,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/morgan-stanley-ha-du-bao-gia-dau-truoc-kha-nang-du-cung-100261210091601275.htm",
     "title_orig": "Morgan Stanley hạ dự báo giá dầu trước khả năng dư cung"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbjdUUnhXVjdlYUtPem5ZOTdQOURwNmt0R0k4MzZkTlJCRXQtek0xckRoTUxSU1BoVVRfRnFhcVdtS1ZEM0lKOHdMVEVzb2lKOWpmdzJROEJpcXBGNHJSSlF0QnJRRnpuaVR5dnpZMnZ4dU1GblhmV0o0NWtWdHRaa0UxcTEyaFBJcG1ERmZnS0xORXRQMnAtSHFBTkhRWnhra05CNThIbzZzNFJFVEtxRWphZ01HS1k?oc=5",
+    "title_orig": "Crude market likely to be oversupplied entering 2027, Centalion says"
    }
   ],
   "focus": true
@@ -3539,6 +3549,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/nordkorea-feuert-mehrere-kurzstreckenraketen-ab-a-43f9da44-12d9-46e2-8cbd-bdc7fb276432#ref=rss",
     "title_orig": "Nordkorea feuert mehrere Kurzstreckenraketen ab"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trieu-tien-phong-vat-the-chua-xac-dinh-ve-vung-bien-phia-dong-post1153736.vnp",
+    "title_orig": "Triều Tiên phóng vật thể chưa xác định về vùng biển phía Đông"
    }
   ],
   "focus": false
