@@ -277,5 +277,63 @@
   "fx": "Vietcombank",
   "retail": "tự đọc từ bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-10T14:51:30.891492+00:00"
+ "updated_at": "2026-12-10T14:51:30.891492+00:00",
+ "retail": {
+  "effective": "2026-12-10T15:00:00+07:00",
+  "items": [
+   {
+    "name": "Xăng E5 RON 92",
+    "price": 17928,
+    "change": 84
+   },
+   {
+    "name": "Xăng E10 RON 95-III",
+    "price": 18733,
+    "change": 151
+   },
+   {
+    "name": "Dầu diesel 0,05S",
+    "price": 23805,
+    "change": -982
+   },
+   {
+    "name": "Dầu mazut 180CST 3.5S",
+    "price": 18363,
+    "change": 776
+   }
+  ],
+  "article_id": "3b2acb9abb58a74a",
+  "source": "VietnamPlus (TTXVN)",
+  "url": "https://www.vietnamplus.vn/gia-xang-e10ron95-tang-len-18733-donglit-dau-diesel-giam-982-donglit-post1153743.vnp"
+ },
+ "retail_history": [
+  {
+   "effective": "2026-12-10T15:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 17928,
+     "change": 84
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 18733,
+     "change": 151
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 23805,
+     "change": -982
+    },
+    {
+     "name": "Dầu mazut 180CST 3.5S",
+     "price": 18363,
+     "change": 776
+    }
+   ],
+   "article_id": "3b2acb9abb58a74a",
+   "source": "VietnamPlus (TTXVN)",
+   "url": "https://www.vietnamplus.vn/gia-xang-e10ron95-tang-len-18733-donglit-dau-diesel-giam-982-donglit-post1153743.vnp"
+  }
+ ]
 }
