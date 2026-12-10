@@ -38,7 +38,13 @@
    "Nga"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tiep-pho-thu-tuong-chinh-phu-lien-bang-nga-post1153878.vnp",
+    "title_orig": "Thủ tướng Lê Minh Hưng tiếp Phó Thủ tướng Chính phủ Liên bang Nga"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -602,7 +608,23 @@
    "Mỹ"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/my-tuyen-bo-se-gia-han-thoa-thuan-dinh-chien-thuong-mai-voi-trung-quoc-post1153879.vnp",
+    "title_orig": "Mỹ tuyên bố sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+    "title_orig": "Trump says US will extend trade truce with China"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
+    "title_orig": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -753,7 +775,18 @@
    "Moskva"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-dang-hoa-tai-tuong-dai-chu-tich-ho-chi-minh-o-thu-do-moskva-post1153880.vnp",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn dâng hoa tại Tượng đài Chủ tịch Hồ Chí Minh ở thủ đô Moskva"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chu-tich-quoc-hoi-tran-thanh-man-va-phu-nhan-bat-dau-tham-chinh-thuc-lien-bang-nga-100261210230602259.htm",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân bắt đầu thăm chính thức Liên bang Nga"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1117,6 +1150,11 @@
    {
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+    "title_orig": "Putin doubles down on Ukraine war aims as Russians ask when it will end"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377637/putin-doubles-down-ukraine-war-aims-russians-ask-when-it-will-end",
     "title_orig": "Putin doubles down on Ukraine war aims as Russians ask when it will end"
    }
   ],
@@ -1936,6 +1974,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/lan-dau-trong-lich-su-han-quoc-luan-toi-chanh-an-toa-an-toi-cao-100261210184221606.htm",
     "title_orig": "Lần đầu trong lịch sử, Hàn Quốc luận tội Chánh án Tòa án tối cao"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/10/coree-du-sud-le-vote-d-une-motion-de-destitution-du-president-de-la-cour-supreme-menace-de-tourner-a-la-crise-politique_6820351_3210.html",
+    "title_orig": "Corée du Sud : le vote d’une motion de destitution du président de la Cour suprême menace de tourner à la crise politique"
    }
   ],
   "focus": false
@@ -3556,7 +3599,13 @@
    "Israel"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+    "title_orig": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong"
+   }
+  ],
   "focus": true
  },
  {
@@ -5947,6 +5996,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/politik/afd-chefin-alice-weidel-ihr-plan-fuers-kanzleramt-a-e38a141e-9b31-4b92-90d3-8cb4ab0cfd79#ref=rss",
     "title_orig": "AfD-Chefin Alice Weidel: Ihr Plan fürs Kanzleramt"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Jewish voices sound alarm as far-right AfD takes power in German state"
    }
   ],
   "focus": false
