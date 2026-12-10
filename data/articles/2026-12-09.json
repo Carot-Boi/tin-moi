@@ -2355,6 +2355,26 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDB2GF2VDBUHBI014M.html?ref=rss",
     "title_orig": "北朝鮮が日本海に向け飛翔体 弾道ミサイルなら2日連続 韓国軍"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/han-quoc-trieu-tien-tiep-tuc-phong-nhieu-ten-lua-tam-ngan-post1153797.vnp",
+    "title_orig": "Hàn Quốc: Triều Tiên tiếp tục phóng nhiều tên lửa tầm ngắn"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+    "title_orig": "North Korea spends second day launching ballistic missiles"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul",
+    "title_orig": "North Korea fires ballistic missiles for second straight day: Seoul"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/10/la-coree-du-nord-tire-des-missiles-balistiques-pour-le-deuxieme-jour-de-suite-annonce-l-armee-sud-coreenne_6820296_3210.html",
+    "title_orig": "La Corée du Nord tire des missiles balistiques pour le deuxième jour de suite, annonce l’armée sud-coréenne"
    }
   ],
   "focus": false
@@ -3628,6 +3648,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVD920X7VD9UHBI00JM.html?ref=rss",
     "title_orig": "韓国与党、最高裁長官の弾劾訴追案を提出 裁判官が反発、異例の対立"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3377600/south-korea-impeaches-chief-justice-over-martial-law-cases",
+    "title_orig": "South Korea impeaches chief justice over martial law cases"
    }
   ],
   "focus": false
@@ -4148,6 +4173,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak",
     "title_orig": "India races to curb Nipah virus outbreak"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Indian state races to fight spread of deadly Nipah virus"
    }
   ],
   "focus": false
