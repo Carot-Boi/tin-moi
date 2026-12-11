@@ -1,5 +1,519 @@
 [
  {
+  "id": "3448a4ff028b433e",
+  "url": "https://vtv.vn/unicef-keu-goi-tai-tro-hon-75-ty-usd-ho-tro-tre-em-10026121113433552.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T10:27:35.871999+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "UNICEF kêu gọi tài trợ hơn 7,5 tỷ USD hỗ trợ trẻ em",
+  "title_vi": "UNICEF kêu gọi tài trợ hơn 7,5 tỷ USD hỗ trợ trẻ em",
+  "summary_vi": "Ngày 11 tháng 12, Quỹ Nhi đồng Liên hợp quốc kêu gọi tài trợ 7,63 tỷ USD để cứu trợ thiết yếu cho 73 triệu trẻ em trên thế giới trong năm 2027. UNICEF cho biết khoảng 203 triệu trẻ em sẽ cần hỗ trợ, trong khi viện trợ từ các nước tài trợ đã giảm gần 36% trong năm 2025. Năm 2026, tổ chức mới nhận được gần 45% trong tổng số 7,7 tỷ USD kêu gọi. Sudan cần hỗ trợ lớn nhất, với 18 triệu trẻ em cần trợ giúp.",
+  "category": "the-gioi",
+  "keywords": [
+   "UNICEF",
+   "trẻ em",
+   "viện trợ",
+   "Sudan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bfeb2014a72fb6da",
+  "url": "https://tuoitre.vn/kiem-toan-nha-nuoc-hieu-qua-bien-phap-tam-hoan-xuat-canh-chua-cao-100261211161714686.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T10:27:27.766033+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Kiểm toán Nhà nước: Hiệu quả biện pháp tạm hoãn xuất cảnh chưa cao",
+  "title_vi": "Kiểm toán Nhà nước: Hiệu quả biện pháp tạm hoãn xuất cảnh chưa cao",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, báo cáo kiểm toán quyết toán ngân sách năm 2025 của Kiểm toán Nhà nước đánh giá biện pháp tạm hoãn xuất cảnh với người nợ thuế chưa hiệu quả cao. Cơ quan thuế đã ban hành 91.663 thông báo với số thuế nợ 97.631 tỉ đồng, nhưng mới thu được 6.001 tỉ đồng, tương đương 6,15%. Tổng nợ thuế cuối năm 2025 là hơn 245.484 tỉ đồng, tăng 20% so với cuối năm 2024. Cục Thuế cho rằng biện pháp này góp phần hạn chế tình trạng chây ì nợ thuế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Kiểm toán Nhà nước",
+   "nợ thuế",
+   "tạm hoãn xuất cảnh",
+   "Cục Thuế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3d0206f966e1a576",
+  "url": "https://tuoitre.vn/bo-sung-3-truong-hop-nha-nuoc-thu-hoi-dat-quy-dinh-moi-ve-cap-so-do-voi-dat-vi-pham-100261211153947315.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T10:27:27.766033+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Bổ sung 3 trường hợp Nhà nước thu hồi đất, quy định mới về cấp sổ đỏ với đất vi phạm",
+  "title_vi": "Luật Đất đai 2026 bổ sung 3 trường hợp thu hồi đất, có hiệu lực từ 1/7/2027",
+  "summary_vi": "Chiều 11 tháng 12, Văn phòng Chủ tịch nước họp báo công bố lệnh công bố các luật mới được Quốc hội thông qua, trong đó có Luật Đất đai 2026. Luật gồm 13 chương, 112 điều, có hiệu lực từ ngày 1 tháng 7 năm 2027. Theo Thứ trưởng Bộ Nông nghiệp và Môi trường Lê Trọng Yên, luật bổ sung một trường hợp thu hồi đất vì quốc phòng, an ninh và hai trường hợp thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng. Luật ưu tiên bồi thường bằng đất có cùng mục đích sử dụng, bồi thường bằng tiền là phương thức sau cùng, trừ trường hợp thu hồi đất ở, nhà ở.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Đất đai",
+   "thu hồi đất",
+   "Lê Trọng Yên",
+   "bồi thường"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aa412eba4269acda",
+  "url": "https://tuoitre.vn/bo-giao-duc-va-dao-tao-se-xay-dung-he-mien-dich-so-cho-hoc-sinh-sinh-vien-100261211153700275.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T10:27:27.766033+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Bộ Giáo dục và Đào tạo sẽ xây dựng 'Hệ miễn dịch số' cho học sinh, sinh viên",
+  "title_vi": "Bộ Giáo dục và Đào tạo sẽ xây dựng 'Hệ miễn dịch số' cho học sinh, sinh viên",
+  "summary_vi": "Sáng 11 tháng 12, tại TP.HCM, Bộ Giáo dục và Đào tạo tổ chức hội thảo đánh giá thực trạng giáo dục đạo đức, lối sống và việc thực hiện quy tắc ứng xử của học sinh, sinh viên, với hơn 2.000 cán bộ quản lý, giáo viên, giảng viên các tỉnh phía Nam. Đại biểu phản ánh khoảng trống trong giáo dục học sinh trên không gian mạng, như xung đột âm ỉ trong các nhóm chat kín. Bà Nguyễn Thị Nhung, Phó Vụ trưởng Vụ Học sinh, sinh viên, cho biết học sinh, sinh viên không thiếu kiến thức về điều đúng nhưng thiếu năng lực nhận diện và kiên trì làm điều đúng khi ở một mình trước màn hình. Theo bà, cần xây dựng hệ giá trị, giáo dục trải nghiệm và tương tác, cùng \"Hệ miễn dịch số\" cho người học.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "Hệ miễn dịch số",
+   "học sinh",
+   "không gian mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "796190de3f001a80",
+  "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T10:27:27.766033+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner",
+  "title_vi": "Japan Tobacco muốn thâu tóm Imperial Brands cùng chủ sở hữu Marlboro",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, trên Nikkei Asia, Japan Tobacco sẽ chào thâu tóm Imperial Brands cùng với chủ sở hữu thương hiệu Marlboro. Nguồn tin chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "Japan Tobacco",
+   "Imperial Brands",
+   "Marlboro",
+   "thâu tóm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cabe28e8e639308e",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/hanoi-annonce-la-construction-d-une-trump-tower-en-pleines-negociations-avec-washington-sur-les-droits-de-douane_6820689_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T10:26:09+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Hanoï annonce la construction d’une « Trump Tower », en pleines négociations avec Washington sur les droits de douane",
+  "title_vi": "Hà Nội công bố xây tháp Trump giữa lúc đàm phán thuế quan với Washington",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Le Monde cho biết chính quyền Việt Nam đã chấp thuận xây dựng một tòa tháp Trump tại Hà Nội. Việc này diễn ra trước thượng đỉnh G20 ở Miami, nơi Chủ tịch nước Tô Lâm hy vọng ký thỏa thuận giới hạn thuế quan của Mỹ với hàng Việt Nam ở mức 20%.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump Tower",
+   "Hà Nội",
+   "thuế quan",
+   "Tô Lâm",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "ae4800d8949771ce",
+  "url": "https://thanhnien.vn/thu-tuong-khat-vong-viet-nam-phai-duoc-khang-dinh-bang-nang-luc-sang-tao-185261211165131096.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T10:23:00+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Thủ tướng: Khát vọng Việt Nam phải được khẳng định bằng năng lực sáng tạo",
+  "title_vi": "Thủ tướng: Khát vọng Việt Nam phải được khẳng định bằng năng lực sáng tạo",
+  "summary_vi": "Ngày 11 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự khai mạc Ngày hội Khởi nghiệp sáng tạo quốc gia TECHFEST Việt Nam 2026. Thủ tướng yêu cầu tháo gỡ rào cản thể chế, để Nhà nước trở thành khách hàng đầu tiên của sản phẩm công nghệ mới. Chính phủ đặt mục tiêu đến năm 2030 có ít nhất 10.000 doanh nghiệp khởi nghiệp sáng tạo, trong đó tối thiểu 5 doanh nghiệp định giá từ 1 tỉ USD. Ngân sách cho khoa học công nghệ và đổi mới sáng tạo năm 2026 là 95.000 tỉ đồng, dự kiến tăng lên 120.000 tỉ đồng năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thủ tướng Lê Minh Hưng",
+   "TECHFEST",
+   "khởi nghiệp",
+   "đổi mới sáng tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "afdd6ec1118edc2c",
+  "url": "https://thanhnien.vn/tuyen-an-duong-day-buon-lau-762-vien-kim-cuong-tu-an-do-vao-viet-nam-185261211171025454.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T10:22:00+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Tuyên án đường dây buôn lậu 762 viên kim cương từ Ấn Độ vào Việt Nam",
+  "title_vi": "Tuyên án đường dây buôn lậu 762 viên kim cương từ Ấn Độ vào Việt Nam",
+  "summary_vi": "Ngày 11 tháng 12, TAND TP.HCM xét xử sơ thẩm vụ buôn lậu kim cương qua sân bay Tân Sơn Nhất và tuyên phạt 4 bị cáo từ 8 đến 17 năm tù. Shaileshkumar Hareshbhai Prajapati, quốc tịch Ấn Độ, bị phạt 10 năm tù; Nguyễn Thị Linh 17 năm tù về tội buôn lậu và đưa hối lộ. Lý Thị Ngọc Bích bị phạt 9 năm tù về tội lừa đảo chiếm đoạt tài sản, Lý Thị Ngọc Nga 8 năm tù về tội môi giới hối lộ. Theo cáo trạng, từ tháng 10 năm 2023 đến tháng 10 năm 2024, Shaileshkumar đã đưa trót lọt 762 viên kim cương vào Việt Nam trong 4 chuyến. Lần thứ 5, anh ta mang 715 viên, trị giá hơn 6,8 tỷ đồng, thì bị bắt tại Tân Sơn Nhất.",
+  "category": "thoi-su",
+  "keywords": [
+   "buôn lậu kim cương",
+   "TAND TP.HCM",
+   "Tân Sơn Nhất",
+   "Nguyễn Thị Linh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5f8d3e1d45f8a3fb",
+  "url": "https://tass.com/economy/2233569",
+  "source_id": "tass",
+  "published_at": "2026-12-11T10:20:12+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "IEA expects global oil demand to decline by 2.7 mln bpd in 2026",
+  "title_vi": "IEA dự báo nhu cầu dầu toàn cầu năm 2026 giảm 2,7 triệu thùng mỗi ngày",
+  "summary_vi": "Ngày 11 tháng 12, Cơ quan Năng lượng Quốc tế (IEA) dự báo nhu cầu dầu thế giới năm 2026 giảm 2,7 triệu thùng mỗi ngày, tương đương 2,5% so với năm trước. Dự báo gần như không đổi so với báo cáo tháng 11. IEA cho rằng năm tới nhu cầu sẽ tăng 2,2 triệu thùng mỗi ngày. Theo cơ quan này, nhu cầu năm 2026 đạt 102,204 triệu thùng mỗi ngày, giảm từ 104,869 triệu thùng năm 2025, và sẽ lên 104,389 triệu thùng năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "IEA",
+   "nhu cầu dầu",
+   "dự báo",
+   "dầu mỏ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2f0610362574fbcd",
+  "url": "http://www.asahi.com/articles/ASVDC33X5VDCUTIL008M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-11T10:14:20+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "軽油カルテル事件、5社に罰金求刑 検察「消費者より自社を優先」",
+  "title_vi": "Vụ cartel dầu diesel: công tố Nhật Bản đề nghị phạt tiền 5 công ty",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, báo Asahi Shimbun cho biết công tố viên đề nghị mức phạt tiền đối với 5 công ty trong vụ cartel dầu diesel. Công tố cho rằng các công ty này đã ưu tiên lợi ích của mình hơn người tiêu dùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "cartel",
+   "dầu diesel",
+   "công tố"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d900696490a9bd6f",
+  "url": "https://tass.com/economy/2233561",
+  "source_id": "tass",
+  "published_at": "2026-12-11T10:12:37+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "OPEC+ countries cut oil production by 1.49 mln bpd in November, lag behind plan — IEA",
+  "title_vi": "IEA: OPEC+ giảm sản lượng dầu 1,49 triệu thùng mỗi ngày trong tháng 11, vẫn chưa đạt kế hoạch",
+  "summary_vi": "Theo báo cáo của Cơ quan Năng lượng Quốc tế đăng ngày 11 tháng 12, các nước OPEC+ tham gia thỏa thuận cắt giảm đã giảm sản lượng 1,49 triệu thùng mỗi ngày trong tháng 11 năm 2026. Mức sản xuất thực tế là 30,82 triệu thùng mỗi ngày, trong khi mục tiêu là 34,45 triệu thùng, thiếu khoảng 3,63 triệu thùng. Toàn khối OPEC+ giảm 1,66 triệu thùng mỗi ngày, xuống 36,27 triệu thùng. Trong nhóm bảy nước, Ả Rập Xê Út giảm 740.000 thùng, Nga giảm 760.000 thùng, còn Iraq tăng 110.000 thùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC+",
+   "IEA",
+   "sản lượng dầu",
+   "Nga",
+   "Ả Rập Xê Út"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ece11da790fbf02c",
+  "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-kiev-l-explosion-d-une-voiture-fait-au-moins-quatre-morts_6818765_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T10:12:17+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : à Kiev, l’explosion d’une voiture fait au moins quatre morts",
+  "title_vi": "Kiev: nổ xe hơi làm ít nhất 4 người chết",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, cảnh sát thủ đô Kiev của Ukraine cho biết có 4 người chết trong vụ nổ một chiếc xe hôm thứ Sáu, tức ngày 11 tháng 12. Điều tra viên và chuyên gia chất nổ vẫn làm việc tại hiện trường. Danh tính nạn nhân và hoàn cảnh vụ nổ chưa được công bố.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kiev",
+   "nổ xe",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "ea70f5c4195ceead",
+  "url": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T10:09:00+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "What is a US government shutdown?",
+  "title_vi": "Chính phủ Mỹ có nguy cơ đóng cửa: Thượng viện bàn dự luật tài trợ tạm thời",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, các nghị sĩ Dân chủ và Cộng hòa ở Thượng viện Mỹ đang gặp khó khi thông qua dự luật tài trợ tạm thời, giúp chính phủ liên bang hoạt động đến giữa tháng 3 năm 2027. Nếu chính phủ đóng cửa, nhân viên liên bang và nhà thầu không được trả lương, còn các cơ quan không thiết yếu phải ngừng hoạt động. Các dịch vụ thiết yếu và các khoản chi bắt buộc như An sinh xã hội, Medicare vẫn tiếp tục. Báo El País của Tây Ban Nha đưa tin Thượng viện bỏ phiếu về dự luật chỉ vài giờ trước hạn chót.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Thượng viện",
+   "chính phủ đóng cửa",
+   "ngân sách"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-11/el-senado-vota-un-proyecto-de-financiacion-para-evitar-un-cierre-del-gobierno-de-ee-uu-a-pocas-horas-de-que-acabe-el-plazo.html",
+    "title_orig": "El Senado vota un proyecto de financiación para evitar un cierre del Gobierno de EE UU a pocas horas de que acabe el plazo"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4a7d43e7ccd3dce1",
+  "url": "https://www.france24.com/en/video/20261211-french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament",
+  "source_id": "france24",
+  "published_at": "2026-12-11T10:06:49+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "French PM likely to survive confidence votes, then ram budget through parliament",
+  "title_vi": "Thủ tướng Pháp nhiều khả năng vượt qua các cuộc bỏ phiếu bất tín nhiệm rồi thông qua ngân sách",
+  "summary_vi": "Ngày 11 tháng 12, Thủ tướng Pháp Sebastien Lecornu nhiều khả năng vượt qua hai cuộc bỏ phiếu bất tín nhiệm. Cùng ngày, ông dự kiến đẩy ngân sách năm 2027 qua Quốc hội mà không cần bỏ phiếu. Chính phủ thiểu số yếu thế của ông có thể tiếp tục đối mặt nguy cơ mất quyền lực. Quốc hội chia rẽ sâu sắc khi các đảng tranh giành vị thế trước cuộc bầu cử tổng thống vào tháng 4 và tháng 5 tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sebastien Lecornu",
+   "ngân sách 2027",
+   "bất tín nhiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "55492b21b6b73416",
+  "url": "https://www.vietnamplus.vn/sua-doi-nhieu-quy-dinh-ve-chinh-sach-bao-hiem-xa-hoi-bao-dam-quyen-loi-nguoi-lao-dong-post1154025.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T10:05:18+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Sửa đổi nhiều quy định về chính sách bảo hiểm xã hội, bảo đảm quyền lợi người lao động",
+  "title_vi": "Luật Bảo hiểm xã hội sửa đổi có hiệu lực từ 1/3/2027",
+  "summary_vi": "Ngày 11 tháng 12 năm 2026, Văn phòng Chủ tịch nước họp báo công bố lệnh công bố 19 luật được Quốc hội khóa XVI thông qua tại Kỳ họp thứ 2, trong đó có Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội. Luật số 53/2026/QH16 có hiệu lực từ ngày 1 tháng 3 năm 2027. Luật điều chỉnh để đồng bộ với việc sắp xếp bộ máy và chính quyền địa phương hai cấp, bỏ quy định ủy quyền tối đa 12 tháng, chỉ chi trả lương hưu qua tài khoản và cho phép mở rộng danh mục đầu tư quỹ bảo hiểm xã hội.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bảo hiểm xã hội",
+   "Luật sửa đổi",
+   "Quốc hội",
+   "người lao động"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "549b141aae0def60",
+  "url": "https://thanhnien.vn/microsoft-phat-canh-bao-khan-den-nguoi-dung-windows-185261211150616739.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T10:05:00+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Microsoft phát cảnh báo khẩn đến người dùng Windows",
+  "title_vi": "Microsoft phát bản vá khẩn cho lỗ hổng IIS trên Windows đang bị khai thác",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Microsoft phát hành bản vá khẩn cấp cho Windows sau khi xác nhận tin tặc đang khai thác lỗ hổng nghiêm trọng mang mã CVE-2026-105519 trên dịch vụ Internet Information Services (IIS). Lỗ hổng cho phép kẻ tấn công không được xác thực vượt qua một số hạn chế truy cập ứng dụng và có thể dẫn đến lộ thông tin nhạy cảm, từ chối dịch vụ hoặc thực thi mã từ xa. Bản vá áp dụng cho Windows 11, Windows Server, cả Windows 10 22H2 và các bản Windows Server cũ từ năm 2016. Microsoft khuyến cáo cài đặt ngay, nhất là với máy chủ kết nối internet.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Microsoft",
+   "Windows",
+   "IIS",
+   "lỗ hổng bảo mật",
+   "bản vá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dcf56949d6f45310",
+  "url": "https://www.vietnamplus.vn/viet-nam-hoa-ky-dong-luc-moi-cho-hop-tac-thuong-mai-post1154026.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T09:59:51+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Việt Nam-Hoa Kỳ: Động lực mới cho hợp tác thương mại",
+  "title_vi": "Việt Nam – Hoa Kỳ: Động lực mới cho hợp tác thương mại",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, ông Đỗ Ngọc Hưng, Tham tán thương mại, Trưởng Cơ quan Thương vụ Việt Nam tại Hoa Kỳ, nhận định quan hệ kinh tế, thương mại hai nước phát triển theo chiều sâu sau khi nâng cấp lên Đối tác Chiến lược Toàn diện năm 2023. Hợp tác mở rộng sang bán dẫn, trí tuệ nhân tạo, kinh tế số, năng lượng, hàng không và logistics. Việc Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị Thượng đỉnh G20 năm 2026 và làm việc song phương tại Hoa Kỳ được kỳ vọng tạo thêm động lực cho hợp tác thương mại.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Hoa Kỳ",
+   "thương mại",
+   "Tô Lâm",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca5c68a8bf9b4f34",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/israel-benyamin-netanyahou-appelle-a-manifester-samedi-contre-le-nouveau-gouvernement_6820685_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T09:57:27+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Israël : Benyamin Nétanyahou appelle à manifester samedi contre le nouveau gouvernement de Gadi Eisenkot",
+  "title_vi": "Ông Netanyahu kêu gọi biểu tình chống chính phủ mới của ông Gadi Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, ông Benjamin Netanyahu, cựu thủ tướng Israel, nay là thủ lĩnh phe đối lập sau tổng cộng 19 năm cầm quyền kể từ năm 1996, đã kêu gọi người dân tập hợp vào tối thứ Bảy tại Tel Aviv. Cuộc biểu tình nhằm phản đối chính phủ mới của ông Gadi Eisenkot.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Netanyahu",
+   "Gadi Eisenkot",
+   "Tel Aviv"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "09ad83bcf10ba797",
+  "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T09:57:12+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Colombia’s president declares 20 FARC rebels killed in gang camp strike",
+  "title_vi": "Tổng thống Colombia tuyên bố 20 tay súng FARC bị tiêu diệt trong cuộc không kích trại băng nhóm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Tổng thống Colombia Abelardo De La Espriella tuyên bố 20 tay súng thuộc lực lượng FARC đã thiệt mạng trong một cuộc không kích vào trại của băng nhóm. Theo Al Jazeera, ông đã chỉ đạo chiến dịch siết chặt đối với các nhóm vũ trang và băng nhóm ma túy kể từ khi nhậm chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "FARC",
+   "De La Espriella",
+   "không kích"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6785bd0a52995d31",
+  "url": "https://thanhnien.vn/nhat-ban-giup-truong-dai-hoc-viet-nam-dao-tao-ky-su-o-to-dien-185261211150340153.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T09:56:00+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Nhật Bản giúp trường đại học Việt Nam đào tạo kỹ sư ô tô điện",
+  "title_vi": "Nhật Bản giúp trường đại học Việt Nam đào tạo kỹ sư ô tô điện",
+  "summary_vi": "Ngày 11 tháng 12, tại Trường Đại học Công nghiệp TP.HCM, hội thảo tổng kết dự án đào tạo kỹ thuật viên và kỹ sư ngành ô tô được tổ chức dưới sự chủ trì của tập đoàn Murakami Shokai và nhà trường. Dự án nằm trong chương trình hỗ trợ doanh nghiệp vừa và nhỏ của Cơ quan Hợp tác Quốc tế Nhật Bản, thực hiện từ tháng 5 năm 2024 đến tháng 2 năm 2027. Tổng lãnh sự Nhật Bản tại TP.HCM Ono Masuo cho biết dự án sẽ được mở rộng ra phía Bắc, đặc biệt là Hà Nội.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhật Bản",
+   "JICA",
+   "ô tô điện",
+   "Đại học Công nghiệp TP.HCM"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "19ade394ba9611b1",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVldwUllyY2k0Z01FQ1I2UTRfQkNKX0NWX0Vsc05qczMtQ2l1MmhNdUs2RF9XcVh2bjhMV2Jla1dOMzFvS1I4WnRvZUNxcTEzblhic29xMU1HVHhuRHg0VGxzam5nbERhdE04dFpPVVdDSk83TlVOR1VDRi1Fc2pBVGxJNUtoQlU1aGhzeXFBWW9tSFdlNXY0RG5Yb0k3SkJ4cGV3S3ZyZXRDSzY3bGFSZjVR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T09:44:43+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Tây Ninh tổng rà soát an toàn phòng cháy, chữa cháy đối với xăng, dầu và khí gas",
+  "title_vi": "Tây Ninh tổng rà soát an toàn phòng cháy, chữa cháy với xăng, dầu và khí gas",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tỉnh Tây Ninh tiến hành tổng rà soát công tác an toàn phòng cháy, chữa cháy đối với xăng, dầu và khí gas.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tây Ninh",
+   "phòng cháy chữa cháy",
+   "xăng dầu",
+   "khí gas"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3422eb8e7397de7c",
+  "url": "https://www.vietnamplus.vn/viet-nam-va-cac-doi-tac-thuc-day-hop-tac-quoc-phong-thuc-chat-hieu-qua-post1154022.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T09:42:49+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Việt Nam và các đối tác thúc đẩy hợp tác quốc phòng thực chất, hiệu quả",
+  "title_vi": "Việt Nam và các đối tác thúc đẩy hợp tác quốc phòng thực chất, hiệu quả",
+  "summary_vi": "Chiều 11 tháng 12, tại Hà Nội, Đại tướng Nguyễn Tân Cương, Tổng Tham mưu trưởng Quân đội nhân dân Việt Nam, tiếp Đại tướng Kevin Schneider, Tư lệnh Không quân Thái Bình Dương của Hoa Kỳ, và ông Desmond Choo, Quốc vụ khanh Bộ Quốc phòng Singapore. Ông Cương đề nghị Hoa Kỳ tiếp tục hỗ trợ khắc phục hậu quả chiến tranh, sớm có ngân sách bổ sung cho dự án xử lý dioxin tại sân bay Biên Hòa để hoàn thành trước năm 2031. Ông cũng cho biết Việt Nam sẽ phối hợp tìm kiếm quân nhân Mỹ mất tích trong chiến tranh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nguyễn Tân Cương",
+   "quốc phòng",
+   "Hoa Kỳ",
+   "Singapore"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3bce21d56cdd4a19",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/11/en-rdc-l-epidemie-de-maladie-a-virus-ebola-depasse-les-13-000-cas-confirmes_6820684_3212.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T09:33:26+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "En RDC, l’épidémie de maladie à virus Ebola dépasse les 13 000 cas confirmés",
+  "title_vi": "Dịch Ebola ở CHDC Congo vượt 13.000 ca xác nhận",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, dịch Ebola ở Cộng hòa Dân chủ Congo đã vượt 13.000 ca xác nhận. Từ đầu đợt bùng phát gần đây, nước này ghi nhận 6.495 ca tử vong trên 13.037 ca xác nhận, tỷ lệ tử vong gần 50%, theo giới chức y tế Congo. Số ca thực tế có thể cao hơn nhiều.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "Congo",
+   "dịch bệnh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "a7fc93dde0984627",
   "url": "https://vtv.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-vua-duoc-thong-qua-100261211140757641.htm",
   "source_id": "vtv",
@@ -126,6 +640,49 @@
    "sở hữu công nghiệp"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "67be939d38eb7f8c",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T09:27:03+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "OpenAI sets up first mainland China subsidiary",
+  "title_vi": "OpenAI lập công ty con đầu tiên tại Trung Quốc đại lục",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng Reuters đưa tin OpenAI đã thành lập công ty con đầu tiên tại Trung Quốc đại lục.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "Trung Quốc",
+   "công ty con"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "77397d64862b1862",
+  "url": "https://www.vietnamplus.vn/vn-index-lui-ve-1660-diem-ap-luc-ban-gia-tang-tren-thi-truong-post1154018.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T09:25:53+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "VN-Index lùi về 1.660 điểm, áp lực bán gia tăng trên thị trường",
+  "title_vi": "VN-Index lùi về 1.660 điểm, áp lực bán gia tăng",
+  "summary_vi": "Ngày 11 tháng 12, kết thúc phiên giao dịch, VN-Index giảm 11,93 điểm xuống 1.660,1 điểm. Tổng khối lượng giao dịch đạt hơn 620,1 triệu đơn vị, giá trị 13.915 tỷ đồng, tăng 27% về khối lượng và 42% về giá trị so với phiên trước. Sàn HOSE có 115 mã tăng và 198 mã giảm, trong đó cặp cổ phiếu dầu khí BSR và GAS giảm khoảng 3%. HNX-Index giảm 0,81 điểm xuống 226,83 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "HOSE",
+   "HNX"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -339,6 +896,27 @@
   "focus": false,
   "story": null,
   "perspectives": "TASS và Reuters đưa tin chủ yếu theo thông báo của Bộ Ngoại giao Trung Quốc về việc ông Tập dự G20 ở Florida. TASS thêm chi tiết về việc Nga cử ông Lavrov dẫn đoàn. Asahi Shimbun của Nhật nhấn mạnh đây dự kiến là cuộc gặp thứ tư trong năm nay giữa ông Tập và ông Trump."
+ },
+ {
+  "id": "2d2ba42ac3262f26",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTVGNFJtM25RdFRtWFE5MlgwSmNCODVGX005ME50cnpIa0V5MFBISW5WYThTM01vZzZtZmZ1eGVfRkhmUUZyYm9xcm1RSUpuT1BNTS1uSmV4ZEtXZDNBSHBESTRuOFg4cExEajFwZnd6ODczb0EzUlpUQVctejJOTDBNdEhvSkhzb3ZZWlFPQnBqZ3pNOUZkcmpKOV9wSE1NSnBnVElYWHB1c1BrMms0RThRa1g?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T08:53:10+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Reliance to pay $1.8 billion to settle gas dispute with India",
+  "title_vi": "Reliance trả 1,8 tỷ USD để dàn xếp tranh chấp khí đốt với Ấn Độ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tập đoàn Reliance sẽ trả 1,8 tỷ USD để giải quyết tranh chấp về khí đốt với chính phủ Ấn Độ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Reliance",
+   "Ấn Độ",
+   "khí đốt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "6d9d208774bf8307",
@@ -675,6 +1253,28 @@
    "trí tuệ nhân tạo"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "917fe370b30995ef",
+  "url": "https://www.france24.com/en/asia-pacific/20261211-taliban-ban-on-afghan-women-polio-vaccine-workers-poses-serious-health-risk",
+  "source_id": "france24",
+  "published_at": "2026-12-11T08:19:28+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Taliban ban on Afghan women polio vaccine workers poses ‘serious’ health risk",
+  "title_vi": "Taliban cấm nữ nhân viên tiêm vaccine bại liệt, WHO cảnh báo rủi ro nghiêm trọng",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, bảy nhân viên y tế nói với hãng tin AFP rằng phụ nữ bị cấm tham gia chiến dịch tiêm vaccine bại liệt tại Afghanistan, và chính quyền Taliban đang thay họ bằng nam giới trước chiến dịch bắt đầu vào thứ Hai. Tổ chức Y tế Thế giới cho rằng việc này có tác động nghiêm trọng, vì nhân viên nữ rất cần để tiếp cận trẻ em tại nhà. Số ca bại liệt ở Afghanistan đã tăng hơn gấp đôi, từ 21 ca năm 2025 lên 50 ca trong năm nay.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Taliban",
+   "bại liệt",
+   "Afghanistan",
+   "WHO"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -2999,6 +3599,28 @@
   "perspectives": null
  },
  {
+  "id": "8421e9470df6eba5",
+  "url": "https://vnexpress.net/cuu-ceo-volkswagen-xe-dien-trung-quoc-co-the-gan-nhu-vo-gia-tri-sau-5-nam-5154938.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-11T03:57:30+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Cựu CEO Volkswagen: Xe điện Trung Quốc có thể 'gần như vô giá trị' sau 5 năm",
+  "title_vi": "Cựu CEO Volkswagen: Xe điện Trung Quốc có thể 'gần như vô giá trị' sau 5 năm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tạp chí Car News China dẫn lời ông Herbert Diess, cựu giám đốc điều hành Volkswagen, cảnh báo người dùng châu Âu thận trọng khi mua xe điện Trung Quốc. Ông cho rằng nhiều thương hiệu có thể không trụ vững trước cuộc chiến giá, và giá trị xe có thể gần bằng 0 sau 5 năm. Ông nói thị trường Trung Quốc có thể dư thừa sản xuất 50% đến 100%. Hiệp hội Ôtô Trung Quốc cho biết 11 tháng đầu năm, doanh số nội địa giảm 22,5%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Herbert Diess",
+   "Volkswagen",
+   "xe điện Trung Quốc",
+   "mất giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "51796cb1b3ac37c4",
   "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation",
   "source_id": "france24",
@@ -3095,6 +3717,28 @@
   "perspectives": null
  },
  {
+  "id": "cd881df11fe06ac8",
+  "url": "https://vnexpress.net/du-lich-viet-can-bao-lau-de-vuot-thai-lan-5154822.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-11T03:36:18+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Du lịch Việt cần bao lâu để vượt Thái Lan?",
+  "title_vi": "Du lịch Việt cần bao lâu để vượt Thái Lan?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Việt Nam đặt mục tiêu đón 45 đến 50 triệu lượt khách quốc tế vào năm 2030, trong khi Thái Lan ước tính phải đến 2031–2032 mới trở lại mốc 40 triệu lượt. Trong 11 tháng năm 2026, Việt Nam đón gần 21,6 triệu lượt khách, tăng 12,6%, còn Thái Lan khoảng 28,3 triệu lượt, giảm gần 5%. Chênh lệch thu hẹp còn khoảng 6,7 triệu lượt. Các chuyên gia Việt Nam đưa ra nhiều kịch bản, từ 1–3 năm đến 3–5 năm để Việt Nam bắt kịp hoặc vượt Thái Lan.",
+  "category": "kinh-te",
+  "keywords": [
+   "du lịch",
+   "Việt Nam",
+   "Thái Lan",
+   "khách quốc tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "e3c0bca9511add97",
   "url": "https://www.vietnamplus.vn/canh-bao-nguy-co-xay-ra-lu-quet-sat-lo-dat-o-ha-tinh-va-quang-tri-post1153940.vnp",
   "source_id": "vietnamplus",
@@ -3155,6 +3799,28 @@
    "năm 2027"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5ce9795185c96216",
+  "url": "https://vnexpress.net/dai-su-phap-viet-nam-da-thanh-nuoc-co-tiem-nang-xuat-khau-quoc-phong-5154890.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-11T03:33:45+00:00",
+  "fetched_at": "2026-12-11T10:27:27.766033+00:00",
+  "title_orig": "Đại sứ Pháp: Việt Nam đã thành nước có tiềm năng xuất khẩu quốc phòng",
+  "title_vi": "Đại sứ Pháp: Việt Nam đã có tiềm năng xuất khẩu quốc phòng",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, phát biểu tại Triển lãm Quốc phòng Quốc tế Việt Nam (VIDEX 2026) ở sân bay Gia Lâm, Đại sứ Pháp Didier Le Bret nhận định Việt Nam đang chuyển từ quốc gia chỉ mua hàng sang thiết kế vũ khí và có tiềm năng xuất khẩu. Ông cho rằng hai nước có thể hợp tác từng bước, gồm đào tạo, nghiên cứu chung, chuyển giao công nghệ và đồng sản xuất. Đóng tàu, trực thăng và dự án vệ tinh VNREDSat-2 là các lĩnh vực được nhắc tới.",
+  "category": "thoi-su",
+  "keywords": [
+   "VIDEX 2026",
+   "Pháp",
+   "Didier Le Bret",
+   "quốc phòng"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -4840,6 +5506,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEt0YXRFR2YwakxKcFpjVjduTkFXXzR4eWxINHFpWVRVOXJyVVBHUzlIaV9zQ0ZOT0ozTmNDTHBZMWIzUXFmeHgzazdXd0ZOcFpKNUxnd043djJrb1FxdjBLamhPMFlHQVNIVURZa0FyejB5cUJ1andBbl9sRzBVSXhRd3VoTDJYVzdWbVdXLTR1eDU4aTJHVGg3Q3d5eVI5Nmo0WDJZNjBlLTNRVnVScldRcnRWSWRLOWc?oc=5",
     "title_orig": "Gadi Eisenkot becomes Israel’s prime minister, in photos"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+    "title_orig": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu"
    }
   ],
   "focus": false,
@@ -4883,6 +5554,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-will-neues-kapitel-aufschlagen-telefoniert-mit-donald-trump-a-cdf7c5a5-d358-4f32-8d9e-db711417fda6#ref=rss",
     "title_orig": "Israel: Gadi Eisenkot will »neues Kapitel aufschlagen«, telefoniert mit Donald Trump"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-trump-moi-tan-thu-tuong-israel-toi-nha-trang-100261211160706813.htm",
+    "title_orig": "Tổng thống Trump mời tân Thủ tướng Israel tới Nhà Trắng"
    }
   ],
   "focus": false,

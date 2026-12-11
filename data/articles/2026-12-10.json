@@ -2214,7 +2214,13 @@
    "Reuters"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVhPRGNMSnF0clJsT0NrVnkyMlRNa0d2MXRKT28wc0dmVS1Tc1hsOHdRM3MxNlBrWi1sWmE4bmZudmVrcmFmTHFmRHlBVHlDX0hZYVIwSU4ta3FwRVZabjRmMjFMVUlEMlJsWTFOWXhLRmNCTzRsaGJ0b2xGd0xsVQ?oc=5",
+    "title_orig": "Russian nuclear plant blast killed scientists behind experimental military project, documents show"
+   }
+  ],
   "focus": false
  },
  {
