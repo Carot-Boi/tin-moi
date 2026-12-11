@@ -1,5 +1,205 @@
 [
  {
+  "id": "ed05ba96094ec32f",
+  "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T20:27:22.549202+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Toyota risks emissions fines if excluded from EU incentives for EVs",
+  "title_vi": "Toyota có nguy cơ bị phạt khí thải nếu bị loại khỏi ưu đãi xe điện của EU",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, hãng xe Nhật Bản Toyota có thể đối mặt nguy cơ bị phạt về khí thải nếu bị loại khỏi các ưu đãi dành cho xe điện của Liên minh châu Âu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Toyota",
+   "Liên minh châu Âu",
+   "xe điện",
+   "khí thải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "978590de79f37cd2",
+  "url": "https://tass.com/world/2233949",
+  "source_id": "tass",
+  "published_at": "2026-12-11T20:07:00+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Trump calls Zelensky after his phone conversation with Putin",
+  "title_vi": "Ông Trump gọi điện cho ông Zelensky sau cuộc điện đàm với ông Putin",
+  "summary_vi": "Ngày 11 tháng 12, Tổng thống Mỹ Donald Trump điện đàm với Tổng thống Ukraine Volodymyr Zelensky, theo cố vấn truyền thông của ông Zelensky là Dmitry Litvin, người không nêu chi tiết. Trước đó cùng ngày, trợ lý Điện Kremlin Yury Ushakov cho biết ông Trump ủng hộ ngay đề xuất của Tổng thống Nga Vladimir Putin về ngừng bắn dịp Năm mới và Giáng sinh Chính thống giáo. Ông Putin đề xuất ngừng bắn từ ngày 31 tháng 12 năm 2026 đến ngày 2 tháng 1 năm 2027, và từ ngày 6 đến ngày 8 tháng 1. Ông cũng đề xuất trao đổi tù binh quy mô lớn vào ngày 15 và 16 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Zelensky",
+   "Putin",
+   "ngừng bắn",
+   "trao đổi tù binh"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d3b4db03b30cd43e",
+  "url": "http://www.asahi.com/articles/ASVDC43QMVDCUTFK00YM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-11T20:00:00+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "高市首相の悲願の減税法案、特別委否決 自民も「いまだかつてない」",
+  "title_vi": "Dự luật giảm thuế của Thủ tướng Takaichi bị ủy ban đặc biệt bác bỏ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12 của báo Asahi Shimbun, dự luật giảm thuế mà Thủ tướng Nhật Bản Takaichi hằng tâm huyết đã bị ủy ban đặc biệt bác bỏ. Ngay trong đảng Dân chủ Tự do cầm quyền cũng nhận định đây là chuyện chưa từng có.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Takaichi",
+   "giảm thuế",
+   "ủy ban đặc biệt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c47ddd36405cf4a9",
+  "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+  "source_id": "theverge",
+  "published_at": "2026-12-11T19:55:45+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+  "title_vi": "LiveWire, công ty xe máy điện tách ra từ Harley-Davidson, nộp đơn phá sản",
+  "summary_vi": "Ngày 11 tháng 12 (giờ Mỹ), LiveWire thông báo nộp đơn xin bảo hộ phá sản theo Chương 11. Tháng 10, công ty này từng cảnh báo có nghi ngờ đáng kể về khả năng tiếp tục hoạt động. LiveWire dự kiến bán gần như toàn bộ tài sản. Harley-Davidson có thỏa thuận mua một phần tài sản với 25 triệu USD tín dụng đấu thầu và 2,5 triệu USD tiền mặt, đồng thời cam kết 10 triệu USD cho dịch vụ bảo hành, triệu hồi và sửa chữa. Nếu có giá thầu cạnh tranh, phiên đấu giá sẽ diễn ra ngày 28 tháng 1 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "LiveWire",
+   "Harley-Davidson",
+   "phá sản",
+   "xe máy điện"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6e6def0030e0e067",
+  "url": "https://tass.com/politics/2233945",
+  "source_id": "tass",
+  "published_at": "2026-12-11T19:52:27+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Russia-EU relations at worst point in history — Medvedev",
+  "title_vi": "Ông Medvedev: Quan hệ Nga – EU ở mức tồi tệ nhất trong lịch sử",
+  "summary_vi": "Ngày 11 tháng 12, tại Moskva, Phó Chủ tịch Hội đồng An ninh Nga Dmitry Medvedev nói quan hệ giữa Nga với Liên minh châu Âu và đa số nước châu Âu đang ở mức thấp nhất, kể cả so với thời Chiến tranh Lạnh. Ông phát biểu với các nghị sĩ Nghị viện châu Âu và đại diện quốc hội các nước châu Âu. Theo ông, tình hình không cải thiện so với cuộc gặp năm ngoái và có thể còn xấu đi ở một số mặt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Medvedev",
+   "Nga",
+   "Liên minh châu Âu",
+   "quan hệ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0d3cdb9104af112",
+  "url": "https://tass.com/world/2233943",
+  "source_id": "tass",
+  "published_at": "2026-12-11T19:50:28+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "December prisoner exchange to be largest — Witkoff",
+  "title_vi": "Đặc phái viên Mỹ: Vụ trao đổi tù binh Nga – Ukraine tháng 12 sẽ lớn nhất từ đầu xung đột",
+  "summary_vi": "Ngày 11 tháng 12, đặc phái viên của Tổng thống Mỹ Steve Witkoff cho biết Nga và Ukraine sẽ tiến hành vụ trao đổi tù binh lớn nhất kể từ khi xung đột bắt đầu. Theo Tổng thống Mỹ Donald Trump, mỗi bên sẽ trao 1.702 tù binh, tổng cộng 3.404 người. Ông Witkoff cho rằng việc này giúp xây dựng lòng tin và tạo đà hướng tới hòa bình, đồng thời các bên vẫn còn nhiều việc phải làm. Trợ lý Điện Kremlin Yury Ushakov cho biết ông Putin đề xuất trao đổi lớn vào ngày 15 và 16 tháng 12, cùng các đợt ngừng bắn dịp Năm mới và Giáng sinh Chính thống giáo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Steve Witkoff",
+   "trao đổi tù binh",
+   "Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "e2fb819ca915cb8b",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T19:50:14+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+  "title_vi": "OpenAI ra mắt GPT-6.3 Astra để theo kịp Anthropic",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, OpenAI đã giới thiệu mô hình trí tuệ nhân tạo GPT-6.3 Astra. Hãng này đang tìm cách theo kịp đối thủ Anthropic.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "Anthropic",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b74d3117cafe9c49",
+  "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T19:44:03+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+  "title_vi": "Đảng Dân chủ Mỹ nỗ lực phút chót chặn kinh phí cho chiến sự Iran giữa nguy cơ chính phủ đóng cửa",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, khi nguy cơ chính phủ Mỹ đóng cửa đang đến gần, Quốc hội Mỹ dường như sắp thông qua dự luật tài trợ tạm thời mà không kèm các ràng buộc về chiến sự Iran. Các nghị sĩ đảng Dân chủ đang nỗ lực phút chót nhằm chặn nguồn kinh phí cho cuộc chiến này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "đảng Dân chủ",
+   "Iran",
+   "chính phủ đóng cửa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0f04f41548913b9",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T19:30:00+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "U.S. Oil Drilling Inches Up Just as Prices Crash",
+  "title_vi": "Anh yêu cầu các nhà bán lẻ giảm giá xăng dầu sau báo cáo của cơ quan cạnh tranh",
+  "summary_vi": "Ngày 11 tháng 12, theo báo cáo của Cơ quan Cạnh tranh và Thị trường Anh, biên lợi nhuận bán lẻ xăng dầu tại nước này đã tăng. Biên lợi nhuận ở siêu thị tăng từ 9,8 pence mỗi lít năm 2025 lên 11,1 pence trong giai đoạn từ tháng 1 đến tháng 9 năm 2026. Một số trạm ít cạnh tranh bán đắt hơn 10 đến 12 pence mỗi lít. Bộ trưởng Tài chính John Healey yêu cầu các nhà bán lẻ giảm giá. Cùng ngày, dầu Brent giảm xuống dưới 85 USD một thùng, lần đầu tiên kể từ tháng 8.",
+  "category": "kinh-te",
+  "keywords": [
+   "Anh",
+   "giá xăng dầu",
+   "Cơ quan Cạnh tranh và Thị trường",
+   "dầu Brent"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "18a746ccb91adfeb",
   "url": "https://tuoitre.vn/bo-y-te-nguoi-60-tuoi-tro-len-mac-sot-xuat-huyet-nguy-co-tu-vong-cao-hon-3-5-lan-100261210115616854.htm",
   "source_id": "tuoitre",
@@ -19,6 +219,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b2e50da53c8f4890",
+  "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T19:25:49+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Kushner says ‘considerable’ work left to end Ukraine war",
+  "title_vi": "Ông Kushner: Còn nhiều việc phải làm để chấm dứt chiến sự Ukraine",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, đặc phái viên Mỹ Jared Kushner cho biết vẫn còn nhiều việc đáng kể phải làm để kết thúc cuộc chiến ở Ukraine. Phát biểu này được đưa ra khi chính quyền Tổng thống Donald Trump tìm cách khởi động lại các cuộc đàm phán hòa bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kushner",
+   "Ukraine",
+   "đàm phán hòa bình",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -355,6 +577,27 @@
   "importance": 4,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bcc7d42ba8a8f0d9",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T18:05:04+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Fed policymakers express concerns about inflation path",
+  "title_vi": "Các quan chức Fed lo ngại về diễn biến lạm phát",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, các quan chức Cục Dự trữ Liên bang Mỹ (Fed) bày tỏ lo ngại về diễn biến của lạm phát.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "lạm phát",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -1017,6 +1260,29 @@
   "perspectives": null
  },
  {
+  "id": "d570edfb12b8eced",
+  "url": "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T16:52:00+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "France: PM survives no-confidence votes to pass 2027 budget by decree",
+  "title_vi": "Pháp: Thủ tướng vượt qua hai cuộc bỏ phiếu bất tín nhiệm, tiếp tục thông qua ngân sách 2027 bằng sắc lệnh",
+  "summary_vi": "Ngày 11 tháng 12, Thủ tướng Pháp Sebastien Lecornu vượt qua hai cuộc bỏ phiếu bất tín nhiệm do đảng Xã hội và đảng Nước Pháp Bất khuất đưa ra. Hai kiến nghị nhận lần lượt 125 và 172 phiếu, chưa đạt mức 288 phiếu cần thiết. Đảng Cực hữu Tập hợp Quốc gia của bà Marine Le Pen không ủng hộ sau khi giành được nhượng bộ về lương hưu. Sau đó, ông Lecornu viện dẫn Điều 49.3 Hiến pháp để thúc đẩy phần hai của ngân sách an sinh xã hội. Ông được cho là sẽ còn đối mặt thêm các cuộc bỏ phiếu bất tín nhiệm trong những ngày tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sebastien Lecornu",
+   "ngân sách 2027",
+   "bất tín nhiệm",
+   "Marine Le Pen"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c39b445108138e16",
   "url": "https://tass.com/politics/2233825",
   "source_id": "tass",
@@ -1219,6 +1485,49 @@
    "Mark Kelly",
    "tòa phúc thẩm",
    "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cec1e8b45a10ae0a",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5laEp6cm1VeTFUYWZTN25SOU9iYjJOcVlzaWNkNnhRcENRVzVlbTdwVzhxZEJBLXlySXhIMjNwYU1Eb2ZPRUZDVF9POTYxMk1Ld0phRll3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T15:45:55+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Giá xăng dầu thế giới hôm nay 11/12/2026: Dầu Brent, WTI mới nhất",
+  "title_vi": "Giá xăng dầu thế giới ngày 11/12/2026: cập nhật dầu Brent, WTI",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, báo cập nhật giá dầu thế giới ngày 11 tháng 12 năm 2026, gồm dầu Brent và dầu WTI.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "WTI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f20bbc4970b9c566",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVBOWVdGTkpmZjRfeFZoRXRTcEJhTDN6TW1sTG1tcTVfMWVvSDl4aENhMS01anB1OGlCX2R2ekRwNklVWWVPdHN5eWpSbXgxaHJuY2RFZjFXTWlBZWo2M2NkOVZYb2RqQ3hmSVlHMUU5YUVXcFd0SU1nblBONnlqNDJVV2J3NVJqZ0VfakpHdUMyU2lkVkxzOVFCZWQ3bmJWcG16OW1sbkJrR21J?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T15:31:00+00:00",
+  "fetched_at": "2026-12-11T20:27:22.549202+00:00",
+  "title_orig": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
+  "title_vi": "Nhóm nghiên cứu công bố thêm số liệu một phần về các ca tử vong trong trại giam ở Tân Cương",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12 của hãng AP, một nhóm nghiên cứu đã công bố thống kê mới, chưa đầy đủ, về các trường hợp tử vong trong trại giam tại khu vực Tân Cương của Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tân Cương",
+   "Trung Quốc",
+   "tử vong",
+   "trại giam"
   ],
   "importance": 5,
   "related": [],
