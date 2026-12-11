@@ -1,5 +1,469 @@
 [
  {
+  "id": "ff6674a99366bd96",
+  "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-duel-us-china-pressure",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T14:27:25.710229+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Japan ramps 5-year defense budget to $413bn under duel US, China pressure",
+  "title_vi": "Nhật Bản nâng ngân sách quốc phòng 5 năm lên 413 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Nhật Bản sẽ chi 66,3 nghìn tỷ yên, khoảng 413 tỷ USD, cho quốc phòng trong năm năm tới. Nikkei Asia nói động thái này diễn ra dưới sức ép từ Mỹ và Trung Quốc, còn Kyodo News nêu con số 66,3 nghìn tỷ yên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "quốc phòng",
+   "ngân sách"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHdE5kMUpQcWVCX28zOGEzald2RGxXemR2dEdxOHBpZVpBYy1lSVVQQUZKdjV4U0VWOTRmOG96aWRiRVNBbG1KTXlqUlMtWnNQeU5xcGZnVDhLQQ?oc=5",
+    "title_orig": "Japan to spend 66.3 trillion yen on defense over next 5 years"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6bb19983483dcb25",
+  "url": "https://tass.com/world/2233731",
+  "source_id": "tass",
+  "published_at": "2026-12-11T14:22:45+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Two tankers hit mines in Hormuz, IRGC said",
+  "title_vi": "Hai tàu chở dầu trúng thủy lôi ở eo biển Hormuz, theo Vệ binh Cách mạng Hồi giáo Iran",
+  "summary_vi": "Ngày 11 tháng 12, hãng TASS dẫn thông cáo của hải quân Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết hai tàu chở dầu trúng thủy lôi ở khu vực eo biển Hormuz và bốc cháy. Một tàu trúng thủy lôi ở phía bắc đảo Al Ghanam, tàu còn lại ở phía đông eo biển. Thông cáo nói đã xảy ra các vụ nổ và đám cháy lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "eo biển Hormuz",
+   "tàu chở dầu",
+   "thủy lôi",
+   "IRGC",
+   "Iran"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31e77ce652c666b3",
+  "url": "https://thanhnien.vn/bi-thu-thu-nhat-tu-doan-gap-mat-thanh-nien-viet-nam-tai-lien-bang-nga-185261211212144155.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T14:21:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Bí thư thứ nhất T.Ư Đoàn gặp mặt thanh niên Việt Nam tại Liên bang Nga",
+  "title_vi": "Bí thư thứ nhất Trung ương Đoàn gặp mặt thanh niên Việt Nam tại Nga",
+  "summary_vi": "Chiều 11 tháng 12 (giờ địa phương), tại Moscow, Bí thư thứ nhất Trung ương Đoàn Bùi Quang Huy gặp mặt đoàn viên, thanh niên, sinh viên Việt Nam tiêu biểu tại Nga. Buổi gặp diễn ra trong chuyến thăm chính thức Nga của Chủ tịch Quốc hội Trần Thanh Mẫn từ ngày 10 đến 13 tháng 12. Ban Cán sự Đoàn tại Nga quản lý 51 tổ chức Đoàn với gần 2.700 đoàn viên. Du học sinh Việt Nam tại Nga công bố gần 2.500 công trình khoa học trong giai đoạn 2024–2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bùi Quang Huy",
+   "Trung ương Đoàn",
+   "Nga",
+   "Trần Thanh Mẫn"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-thong-doc-tinh-moscow-100261211204824144.htm",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Thống đốc tỉnh Moscow"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1eba675f9eabfc87",
+  "url": "https://tass.com/economy/2233723",
+  "source_id": "tass",
+  "published_at": "2026-12-11T14:16:48+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "OFAC not yet approved Lukoil’s assets sale deal — founder",
+  "title_vi": "Người sáng lập Lukoil: Mỹ chưa phê duyệt thương vụ bán tài sản nước ngoài",
+  "summary_vi": "Ngày 11 tháng 12, người sáng lập Lukoil Vagit Alekperov nói với phóng viên ở Astana rằng thương vụ bán tài sản quốc tế của Lukoil cho nhóm do doanh nhân Todd Boehly dẫn đầu đang tạm dừng. Đơn xin phê duyệt đã nộp cho Cơ quan Kiểm soát Tài sản Nước ngoài của Bộ Tài chính Mỹ (OFAC) nhưng chưa được chấp thuận. Ông cho biết tài sản ở Mexico đã bán và được OFAC phê duyệt, còn Chevron mua cổ phần dự án West Qurna 2 ở Iraq.",
+  "category": "kinh-te",
+  "keywords": [
+   "Lukoil",
+   "OFAC",
+   "Todd Boehly",
+   "Chevron"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9674b165de517b7a",
+  "url": "https://www.vietnamplus.vn/ket-luan-so-139-kltw-hoan-thanh-co-so-du-lieu-vi-tri-viec-lam-toan-he-thong-chinh-tri-truoc-31122026-post1154089.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T14:12:06+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Kết luận số 139-KL/TW: Hoàn thành cơ sở dữ liệu vị trí việc làm toàn hệ thống chính trị trước 31/12/2026",
+  "title_vi": "Bộ Chính trị yêu cầu hoàn thành cơ sở dữ liệu vị trí việc làm trước 31/12/2026",
+  "summary_vi": "Ngày 11 tháng 12 năm 2026, Bộ Chính trị ban hành Kết luận số 139-KL/TW do Thường trực Ban Bí thư Trần Cẩm Tú ký. Bộ Chính trị yêu cầu hoàn thiện cơ sở dữ liệu vị trí việc làm thống nhất toàn hệ thống chính trị trước ngày 31 tháng 12 năm 2026 và hoàn thiện phương án biên chế giai đoạn 2027–2031. Cơ quan, địa phương đề xuất tăng biên chế hoặc giảm chưa đạt mức tối thiểu 5% phải trực tiếp rà soát và giải trình.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Chính trị",
+   "biên chế",
+   "vị trí việc làm",
+   "Kết luận 139"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/bo-chinh-tri-de-xuat-tang-hoac-giam-bien-che-chua-dat-5-phai-giai-trinh-20261211201310392.htm",
+    "title_orig": "Bộ Chính trị: Đề xuất tăng hoặc giảm biên chế chưa đạt 5% phải giải trình"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0e28525441eb3aa2",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/israel-le-gouvernement-de-gadi-eisenkot-veut-retablir-la-detention-administrative-pour-les-colons-violents_6820712_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T14:10:50+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Israël : le gouvernement de Gadi Eisenkot veut rétablir la détention administrative pour les colons violents",
+  "title_vi": "Chính phủ Israel của ông Gadi Eisenkot muốn khôi phục biện pháp giam giữ hành chính với người định cư bạo lực",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, chính phủ Israel do ông Gadi Eisenkot đứng đầu muốn khôi phục việc giam giữ hành chính đối với những người định cư bạo lực. Biện pháp này đã bị bãi bỏ với công dân Israel dưới chính phủ trước. Nó cho phép quân đội giữ nghi phạm trong thời gian dài mà không truy tố, trong lúc tiếp tục thu thập chứng cứ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "giam giữ hành chính",
+   "người định cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93e030f49bf2a058",
+  "url": "https://tass.com/politics/2233719",
+  "source_id": "tass",
+  "published_at": "2026-12-11T14:07:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Putin receives Chairman of National Assembly of Vietnam Tran Thanh Man",
+  "title_vi": "Tổng thống Putin tiếp Chủ tịch Quốc hội Việt Nam Trần Thanh Mẫn",
+  "summary_vi": "Ngày 11 tháng 12, tại Điện Kremlin ở Moscow, Tổng thống Nga Vladimir Putin tiếp Chủ tịch Quốc hội Việt Nam Trần Thanh Mẫn. Chủ tịch Duma Quốc gia Nga Vyacheslav Volodin cùng dự. Ông Mẫn thăm chính thức Nga theo lời mời của ông Volodin. Ngày 10 tháng 12, ông đã hội kiến ông Volodin và đặt vòng hoa tại Mộ Chiến sĩ Vô danh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Putin",
+   "Nga",
+   "Quốc hội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93d0c999f8e758a5",
+  "url": "https://www.scmp.com/news/china/science/article/3377701/geologists-now-believe-chinas-rare-earth-reserves-are-enough-last-thousands-years",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T14:00:09+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Geologists now believe China’s rare earth reserves are ‘enough to last thousands of years’",
+  "title_vi": "Kenya chọn liên danh do Mỹ dẫn đầu cho dự án đất hiếm Mrima Hill",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Kenya chọn một liên danh do Mỹ dẫn đầu làm nhà thầu ưu tiên cho dự án đất hiếm Mrima Hill, sau khi hai công ty Trung Quốc trong danh sách rút lui. Ước tính sơ bộ trữ lượng hơn 105 triệu tấn, gồm niobi và đất hiếm, trị giá tới khoảng 63 tỷ USD. Công ty khai khoáng RareX của Úc phản đối thông báo ngày 19 tháng 11, khiến quy trình đấu thầu bị đình chỉ. Tiêu đề bài nói các nhà địa chất cho rằng trữ lượng đất hiếm của Trung Quốc đủ dùng hàng nghìn năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Kenya",
+   "đất hiếm",
+   "Mrima Hill",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c2e27cb6df076c8d",
+  "url": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T13:57:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "How strong is Hamas in Gaza after years of war?",
+  "title_vi": "Hamas còn mạnh đến đâu ở Gaza sau nhiều năm chiến tranh?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hơn ba năm sau vụ tấn công ngày 7 tháng 10 năm 2023, Hamas mất phần lớn giới chỉ huy quân sự và chịu thiệt hại nặng. Ngày 6 tháng 12, Israel cho biết đã tiêu diệt Nafiz Sobaih, người đứng đầu cánh quân sự Hamas, trong một cuộc không kích. Hamas vẫn có vũ khí và kiểm soát một phần Gaza. Theo báo cáo của Liên Hợp Quốc hồi tháng 11, Israel kiểm soát khoảng 65% lãnh thổ Gaza. Bộ Y tế Gaza cho biết hơn 74.800 người đã thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hamas",
+   "Gaza",
+   "Israel",
+   "Nafiz Sobaih"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a08c6b365a308ae0",
+  "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+  "source_id": "npr",
+  "published_at": "2026-12-11T13:55:39+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Indonesia elects new vice president as authorities probe alleged plot",
+  "title_vi": "Indonesia bầu phó tổng thống mới trong lúc điều tra âm mưu bị cáo buộc",
+  "summary_vi": "Ngày 11 tháng 12, tại Jakarta, Quốc hội Indonesia bầu Bộ trưởng Nông nghiệp Andi Amran Sulaiman, 58 tuổi, làm phó tổng thống của Tổng thống Prabowo Subianto, với 715 trên 727 phiếu. Ông kế nhiệm ông Gibran Rakabuming Raka, con trai cựu Tổng thống Joko Widodo, người đã từ chức ngày 12 tháng 11. Nhiều người thân cận ông Widodo đang bị điều tra vì cáo buộc nghe lén điện thoại ông Prabowo. Phiên họp bị một thượng nghị sĩ Tây Papua ngắt lời để nêu khủng hoảng nhân đạo ở Papua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Indonesia",
+   "Prabowo",
+   "Andi Amran Sulaiman",
+   "phó tổng thống"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e1ecdc0987738d0f",
+  "url": "https://www.vietnamplus.vn/cong-bo-lenh-cua-chu-tich-nuoc-doi-voi-19-luat-day-manh-phan-cap-phan-quyen-post1154086.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T13:55:37+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Công bố Lệnh của Chủ tịch nước đối với 19 luật: Đẩy mạnh phân cấp, phân quyền",
+  "title_vi": "Công bố Lệnh của Chủ tịch nước đối với 19 luật, đẩy mạnh phân cấp, phân quyền",
+  "summary_vi": "Chiều 11 tháng 12, tại Hà Nội, Văn phòng Chủ tịch nước họp báo công bố lệnh của Chủ tịch nước về 19 luật được Quốc hội khóa XVI thông qua tại Kỳ họp thứ 2. Các luật gồm Luật Đất đai, Luật Đấu thầu, Luật Ngân sách nhà nước và nhiều luật sửa đổi khác. Luật Đất đai có 13 chương, 112 điều, hiệu lực từ ngày 1 tháng 7 năm 2027. Các luật tập trung tháo gỡ vướng mắc thể chế, đơn giản hóa thủ tục hành chính và cải thiện môi trường đầu tư kinh doanh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Chủ tịch nước",
+   "19 luật",
+   "Luật Đất đai",
+   "Quốc hội khóa XVI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d2eec244f28b8a4c",
+  "url": "https://www.vietnamplus.vn/phap-thu-tuong-sebastien-lecornu-vuot-qua-hai-cuoc-bo-phieu-bat-tin-nhiem-post1154087.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T13:54:31+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Pháp: Thủ tướng Sébastien Lecornu vượt qua hai cuộc bỏ phiếu bất tín nhiệm",
+  "title_vi": "Thủ tướng Pháp Lecornu vượt qua hai cuộc bỏ phiếu bất tín nhiệm",
+  "summary_vi": "Ngày 11 tháng 12, Thủ tướng Pháp Sébastien Lecornu vượt qua hai cuộc bỏ phiếu bất tín nhiệm tại Hạ viện, sau khi viện dẫn Điều 49.3 để thông qua phần đầu dự luật ngân sách an sinh xã hội năm 2027 mà không cần biểu quyết. Hai kiến nghị nhận 125 và 172 phiếu, thấp hơn ngưỡng 288 phiếu cần thiết. Đảng Tập hợp Quốc gia không ủng hộ sau khi chính phủ chấp nhận điều chỉnh toàn bộ lương hưu theo lạm phát. Ông Lecornu tiếp tục viện dẫn Điều 49.3 với phần thứ hai của dự luật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sébastien Lecornu",
+   "bất tín nhiệm",
+   "ngân sách"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1prM2xTOUNBenhudEFlM2JldmkxZkZZWElJRWRZZDRmeVFwN1c4UWl2QW4tNFRBSS1vaVBqRjNCdjl3VVV2ZU1YY01aUFhEMlhnYzcwTDBtMFlyLVloeUlsenRhcTQyVUJaS0tsRmw2Mk5TOTRIdG1lY3QtZWltMk1mNUJENWlBdzZ6dXFNNG5Rd0s2RUtCc19Yckh6bVVqam9MN2hEYnAyZTVxYmNmN3F5OA?oc=5",
+    "title_orig": "French PM Lecornu survives no-confidence votes as far right declines to topple government"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0cb5461dbc050f6f",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tham-trien-lam-quoc-phong-post1154085.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T13:46:53+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng thăm Triển lãm Quốc phòng",
+  "title_vi": "Thủ tướng Lê Minh Hưng thăm Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "summary_vi": "Chiều 11 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng thăm Triển lãm Quốc phòng quốc tế Việt Nam 2026. Triển lãm diễn ra từ ngày 10 đến 13 tháng 12 tại sân bay Gia Lâm, với chủ đề Hòa bình, Hữu nghị, Hợp tác cùng phát triển. Thủ tướng nghe giới thiệu về các sản phẩm mới như tổ hợp tên lửa, xe thiết giáp, phương tiện bay không người lái và tàu quân sự do Việt Nam làm chủ. Ông cũng tham quan khu trưng bày của Bộ Công an.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Triển lãm Quốc phòng",
+   "Gia Lâm",
+   "công nghiệp quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a4457aad85dccdb9",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T13:39:37+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Volvo Cars in 'critical' situation, summons staff for meeting, GP reports, citing company email",
+  "title_vi": "Volvo Cars rơi vào tình trạng \"nghiêm trọng\", triệu tập nhân viên họp khẩn",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng xe Volvo Cars được cho là đang ở trong tình trạng \"nghiêm trọng\" và đã triệu tập nhân viên họp. Thông tin này do báo Göteborgs-Posten của Thụy Điển đưa, dẫn một email nội bộ của công ty, theo Reuters.",
+  "category": "kinh-te",
+  "keywords": [
+   "Volvo Cars",
+   "Reuters",
+   "Göteborgs-Posten",
+   "nhân viên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "afa44b593796271d",
+  "url": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T13:37:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Myanmar genocide ruling exposes limits of international law",
+  "title_vi": "Phán quyết diệt chủng với Myanmar cho thấy giới hạn của luật pháp quốc tế",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, ngày 19 tháng 11 năm 2026, Tòa án Công lý Quốc tế kết luận Myanmar chịu trách nhiệm về tội diệt chủng với người Rohingya trong các chiến dịch quân sự năm 2017. Đây là lần đầu tòa quy trách nhiệm trực tiếp cho một quốc gia về tội này. Tuy nhiên tòa không có cơ chế cưỡng chế, và ông Min Aung Hlaing nói Myanmar sẽ không tuân thủ những yêu cầu bị cho là không phù hợp. Khoảng 1,2 triệu người Rohingya đang sống trong các trại tị nạn ở Bangladesh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Myanmar",
+   "Rohingya",
+   "Tòa án Công lý Quốc tế",
+   "diệt chủng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ab2479beaff66495",
+  "url": "https://dantri.com.vn/suc-khoe/thu-truong-bo-y-te-tran-tro-vi-200000-nguoi-viet-dot-quy-moi-nam-20261211193123874.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T13:35:22+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Thứ trưởng Bộ Y tế trăn trở vì 200.000 người Việt đột quỵ mỗi năm",
+  "title_vi": "Thứ trưởng Bộ Y tế trăn trở vì 200.000 người Việt đột quỵ mỗi năm",
+  "summary_vi": "Chiều 11 tháng 12, tại Hội nghị Đột quỵ Quốc tế 2026 ở Hà Nội, Thứ trưởng Bộ Y tế Đào Xuân Cơ nói Việt Nam có 200.000 ca đột quỵ mỗi năm. Ông cho biết cả nước đã có 195 đơn vị đột quỵ, so với 12 đơn vị cách đây 10 năm. Tuy vậy, mạng lưới còn phân bố chưa đồng đều, cấp cứu ngoại viện và chuyển viện còn hạn chế. Thứ trưởng đề nghị sửa đổi Thông tư 47, hoàn thiện cơ chế thanh toán bảo hiểm y tế và tổ chức lại chuỗi cấp cứu đột quỵ từ cộng đồng đến bệnh viện.",
+  "category": "suc-khoe",
+  "keywords": [
+   "đột quỵ",
+   "Đào Xuân Cơ",
+   "Bộ Y tế",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d8eadb7b22c9343d",
+  "url": "https://tass.com/economy/2233695",
+  "source_id": "tass",
+  "published_at": "2026-12-11T13:32:32+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Russia increases LNG supplies to Europe by nearly 7% to 19.2 bcm in 11 months",
+  "title_vi": "Nga tăng gần 7% nguồn cung LNG cho châu Âu trong 11 tháng",
+  "summary_vi": "Ngày 11 tháng 12, hãng TASS cho biết, theo tính toán dựa trên số liệu của viện nghiên cứu Bruegel, nguồn cung khí hóa lỏng (LNG) của Nga cho Liên minh châu Âu từ tháng 1 đến tháng 11 năm 2026 tăng 6,6% lên 19,2 tỷ mét khối. Riêng tháng 11 đạt 1,75 tỷ mét khối, mức cao nhất trong năm tháng. Hội đồng Liên minh châu Âu đã thông qua lệnh cấm hoàn toàn LNG Nga từ ngày 1 tháng 1 năm 2027 và khí đường ống từ ngày 30 tháng 9 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "LNG",
+   "Nga",
+   "Liên minh châu Âu",
+   "Bruegel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57336fde20104cb2",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T13:30:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips",
+  "title_vi": "IEA hạ dự báo dư cung dầu năm 2027 do nguồn cung giảm",
+  "summary_vi": "Ngày 11 tháng 12, Cơ quan Năng lượng Quốc tế (IEA) công bố báo cáo thị trường dầu hằng tháng, hạ dự báo dư cung dầu năm 2027 xuống khoảng 2,5 triệu thùng mỗi ngày, từ mức 3,8 triệu thùng trước đó. Nguồn cung dầu toàn cầu tháng 11 giảm 2,3 triệu thùng mỗi ngày xuống 103,1 triệu thùng mỗi ngày do các vụ tấn công vào hạ tầng năng lượng ở Trung Đông và Nga. Xuất khẩu dầu vùng Vịnh giảm gần 1 triệu thùng mỗi ngày còn 17,8 triệu thùng, thấp hơn 28% so với trước chiến sự. IEA cho rằng việc bổ sung kho dự trữ sẽ hấp thụ phần lớn lượng dư cung.",
+  "category": "kinh-te",
+  "keywords": [
+   "IEA",
+   "dầu mỏ",
+   "dư cung",
+   "Trung Đông"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44d3b61064e0e46b",
+  "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T13:29:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "What does China want to achieve at Trump's G20 summit?",
+  "title_vi": "Trung Quốc muốn gì tại hội nghị thượng đỉnh G20 do ông Trump chủ trì?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tại hội nghị thượng đỉnh G20 ở Miami vào tuần tới, Chủ tịch Trung Quốc Tập Cận Bình sẽ có cơ hội trình bày tầm nhìn về trật tự thế giới đã thay đổi. Ông cũng muốn thể hiện Trung Quốc là bên ủng hộ chủ nghĩa đa phương. Các chuyên gia nhận định Bắc Kinh vừa muốn trật tự đa cực, vừa đòi vị thế nổi bật cho mình. Việc Trung Quốc nói thay cho Nam bán cầu cũng gây tranh cãi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "G20",
+   "Tập Cận Bình",
+   "Miami"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bce33bcc591de6c1",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/au-liban-le-hezbollah-manifeste-contre-le-pouvoir-hors-de-ses-bastions_6820707_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T13:28:14+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Au Liban, le Hezbollah manifeste contre le pouvoir hors de ses bastions",
+  "title_vi": "Tại Liban, Hezbollah biểu tình chống chính quyền bên ngoài các thành trì",
+  "summary_vi": "Ngày 11 tháng 12, ngày thứ 11 liên tiếp, Hezbollah tiếp tục huy động người ủng hộ chống chính phủ Liban. Sau buổi cầu nguyện hằng tuần, những người ủng hộ tập trung trước ít nhất hai nhà thờ Hồi giáo ở vùng ngoại ô phía bắc Beirut.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liban",
+   "Hezbollah",
+   "Beirut",
+   "biểu tình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "e89b48e7cab145f2",
   "url": "https://vtv.vn/du-bao-lan-song-ipo-dat-475-ty-usd-voi-loat-thuong-hieu-tieu-dung-cong-nghe-100261211145858527.htm",
   "source_id": "vtv",
@@ -155,6 +619,50 @@
    "hàng không vũ trụ"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "259acfe2b815a5cd",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdVdFUkZxeXJRbUlJQkVfTHhDQUQxZE1zSHFlUU1zbUNzS2IydTQ5Zlk1RW5FanZfZ05pTndIWHRUbmhlTVZKSDlpNzNCb25GWEZDOWVreTd3Q2NvNDd0aWd3cFA2TkZ3SEx5bGZjOG9BVV9rMGNrMmw5VzViZjNuUkZCSy1aT3BmZmtSOHJzdlRJV0hXWkVWM3pWLVJ1TFR2bU9LdDRYaUpiYTIxRWUwbUFWclpSbmtCSmJwQlNDbEZzODhua1JWR2g0Y2RRMjJXZ2x1LUkxYXA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T13:26:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Giá xăng dầu tối 11/12: Xăng E5, E10 vẫn trong vùng rẻ, dầu Diesel giảm sâu, iPhone 17e rẻ như bèo",
+  "title_vi": "Giá xăng dầu tối 11/12: xăng E5, E10 vẫn ở vùng thấp, dầu diesel giảm sâu",
+  "summary_vi": "Theo tin đăng tối ngày 11 tháng 12, Google News tổng hợp bài về giá xăng dầu: xăng E5, E10 vẫn ở vùng giá thấp, còn dầu diesel giảm sâu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5",
+   "xăng E10",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "42f81f969b7814ec",
+  "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T13:24:53+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+  "title_vi": "Israel tấn công chết người ở Gaza và Bờ Tây khi ông Eisenkot nhậm chức",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Al Jazeera cho biết Israel tiếp tục các cuộc tấn công gây thương vong ở Gaza và Bờ Tây khi ông Eisenkot nhậm chức. Bạo lực kéo dài làm tăng lo ngại việc thay đổi lãnh đạo Israel khó cải thiện tình hình thực địa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Bờ Tây",
+   "Eisenkot"
+  ],
+  "importance": 8,
   "related": [],
   "focus": false,
   "story": null,
@@ -403,6 +911,28 @@
   "perspectives": null
  },
  {
+  "id": "16d238fa7f7239cb",
+  "url": "https://dantri.com.vn/bat-dong-san/dieu-phoi-vat-lieu-xay-dung-giua-cac-dia-phuong-phuc-vu-du-an-trong-diem-20261211184452807.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T12:51:21+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Điều phối vật liệu xây dựng giữa các địa phương, phục vụ dự án trọng điểm",
+  "title_vi": "Điều phối vật liệu xây dựng giữa các địa phương, phục vụ dự án trọng điểm",
+  "summary_vi": "Ngày 10 tháng 12, Văn phòng Chính phủ ban hành Công văn số 12658 truyền đạt chỉ đạo của Phó Thủ tướng Thường trực Phạm Gia Túc về điều phối vật liệu xây dựng giữa các tỉnh, thành phục vụ dự án trọng điểm quốc gia. Bộ trưởng Bộ Công Thương phải quyết định điều chỉnh, bổ sung phương án điều phối tạm thời trong tháng 12. Các địa phương có tên trong phương án phải gửi nhu cầu vật liệu về Bộ Công Thương trước ngày 20 tháng 12. Phó Thủ tướng cũng yêu cầu ưu tiên cấp phép, nâng công suất mỏ và xử lý nghiêm vi phạm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Gia Túc",
+   "vật liệu xây dựng",
+   "Bộ Công Thương",
+   "dự án trọng điểm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "14014f04fbda32b7",
   "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc-zh",
@@ -426,6 +956,50 @@
     "title_orig": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "15228d96ea1962c6",
+  "url": "https://dantri.com.vn/thoi-su/can-tho-de-xuat-phat-trien-khu-kinh-te-dac-biet-ven-bien-tran-de-20261211175933933.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T12:46:07+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Cần Thơ đề xuất phát triển khu kinh tế đặc biệt ven biển Trần Đề",
+  "title_vi": "Cần Thơ đề xuất phát triển khu kinh tế đặc biệt ven biển Trần Đề",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, UBND thành phố Cần Thơ gửi văn bản cho Bộ Tài chính đề xuất phát triển khu kinh tế đặc biệt ven biển Trần Đề, rộng khoảng 535 ki-lô-mét vuông. Khu vực có dân số khoảng 157.125 người, định hướng là trung tâm cảng biển, logistics và thương mại tự do của Đồng bằng sông Cửu Long. Khu vực quanh Cảng hàng không quốc tế Cần Thơ chưa đáp ứng tiêu chí quy mô nên thành phố chưa đề xuất. Theo quy hoạch đến năm 2030, bến cảng ngoài khơi Trần Đề có thể thông qua từ 24,6 đến 32,5 triệu tấn mỗi năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cần Thơ",
+   "Trần Đề",
+   "khu kinh tế đặc biệt",
+   "Đồng bằng sông Cửu Long"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3aa1ab6504ecfa8c",
+  "url": "https://dantri.com.vn/thoi-su/chi-dao-moi-cua-pho-thu-tuong-ve-thi-tuyen-lop-10-thpt-voi-2-mon-toan-van-20261211194442350.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T12:45:00+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "Chỉ đạo mới của Phó Thủ tướng về thi tuyển lớp 10 THPT với 2 môn toán, văn",
+  "title_vi": "Chỉ đạo mới của Phó Thủ tướng về thi tuyển lớp 10 với hai môn toán, văn",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Văn phòng Chính phủ truyền đạt ý kiến của Phó Thủ tướng Lê Tiến Châu về đề xuất thi vào lớp 10 với hai môn toán và ngữ văn. Phó Thủ tướng yêu cầu Bộ trưởng Bộ Giáo dục và Đào tạo chủ động quyết định phương án và chịu trách nhiệm toàn diện. Ông lưu ý giảm áp lực thi cử, nhưng không làm giảm chất lượng dạy và học các môn khác, nhất là tiếng Anh. Phương án cần được công bố sớm để chuẩn bị cho kỳ tuyển sinh năm học 2027-2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Tiến Châu",
+   "thi lớp 10",
+   "Bộ Giáo dục và Đào tạo",
+   "tiếng Anh"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -787,6 +1361,26 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2233691",
     "title_orig": "Ukrainian general killed in car blast in Kiev — agency"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1hXTHZZR3lRMU9aUGx1VTlJQXhjejJlSXpKQmtLQW1IWWo2TE1mamM3bFdVUDRjRkxSb3dlNDhRcXh3c1RrN1ZMYlhxN3ZaZlhQcWpJODVtN3pTN3VWOTh0WG9VeE9pQThfWXdrUUh5cWZYUm1Iem5aVkpOMnVHa3BKSQ?oc=5",
+    "title_orig": "Ukrainian general among four killed in Kyiv car explosion"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss",
+    "title_orig": "Four killed in suspected car bombing in central Kyiv"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-krieg-autobombe-in-kyjiw-toetet-offenbar-ukrainischen-general-a-5f8767ef-6c79-4d1a-b47a-711ea87a4a48#ref=rss",
+    "title_orig": "Ukraine-Krieg: Autobombe in Kyjiw tötet offenbar ukrainischen General"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDC4GM6VDCSFVU2P2M.html?ref=rss",
+    "title_orig": "キーウの日本大使館近くで車両炎上、4人死亡 当局「ロシアのテロ」"
    }
   ],
   "focus": false,
@@ -2245,6 +2839,28 @@
   "perspectives": null
  },
  {
+  "id": "c06bed32f43492b7",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tYzlKTkhYc05mOXg2YU1ZN0U3WWNRQUREeEd0d1pfdkJGdzFZS29vWHV2WHZrUnJjaVBFYkpEeWd4TlhxUkc5dUhZUlVzYlBxWHhXOExsMnc1c1R3cGhLVmRaNmlsSWdBM2FsUVQxQlVDUGVZVjdMRkE4V3Blbzg?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-11T10:00:20+00:00",
+  "fetched_at": "2026-12-11T14:27:25.710229+00:00",
+  "title_orig": "GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia shares amid the spy scandal",
+  "title_vi": "Thượng nghị sĩ Rand Paul kêu gọi cấm giao dịch cổ phiếu nhưng bị nêu chuyện mua cổ phiếu Nvidia",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, CNN cho biết Thượng nghị sĩ Rand Paul của đảng Cộng hòa từng kêu gọi cấm giao dịch cổ phiếu. Theo tiêu đề bài báo, ông đã mua cổ phiếu hãng Nvidia trong lúc xảy ra vụ bê bối gián điệp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rand Paul",
+   "Nvidia",
+   "cổ phiếu",
+   "Thượng viện Mỹ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "dcf56949d6f45310",
   "url": "https://www.vietnamplus.vn/viet-nam-hoa-ky-dong-luc-moi-cho-hop-tac-thuong-mai-post1154026.vnp",
   "source_id": "vietnamplus",
@@ -2826,6 +3442,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDC2SL4VDCUHBI01XM.html?ref=rss",
     "title_orig": "習近平氏が13～16日に訪米 トランプ氏と今年4度目の会談見通し"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/chu-tich-trung-quoc-tap-can-binh-se-du-hoi-nghi-thuong-dinh-g20-tai-my-20261211194724083.htm",
+    "title_orig": "Chủ tịch Trung Quốc Tập Cận Bình sẽ dự Hội nghị Thượng đỉnh G20 tại Mỹ"
    }
   ],
   "focus": false,
@@ -4556,7 +5177,13 @@
    "Goldman Sachs"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlhrS3ZIbHZNbUQ0QWZkX1VTbi16ZFB2SHpRNzNhM2thWGxCajlmam9yQVVOblRLQ2RKMDBoMzljTzdqVFZLd1RhNEx5VVZnbFlaYXVnLWNkUGdPX2NYOFZkaFBIRnZ4MklWVVdQTEhLX0JiVDltaVQ0YWRsYm5WS1Zza3U2OXluNDFQTGNZRmk5ZV9qRnM3U2pFNEk?oc=5",
+    "title_orig": "Giá xăng dầu (12-9): Giá dầu thế giới quay đầu giảm mạnh"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -7794,6 +8421,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/iran-lai-cho-ca-nuoc-nghi-mot-ngay-vi-thieu-khi-dot-100261211190807477.htm",
     "title_orig": "Iran lại cho cả nước nghỉ một ngày vì thiếu khí đốt"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/iran-cho-ca-nuoc-nghi-them-mot-ngay-de-tiet-kiem-nhien-lieu-20261211200721573.htm",
+    "title_orig": "Iran cho cả nước nghỉ thêm một ngày để tiết kiệm nhiên liệu"
    }
   ],
   "focus": true,

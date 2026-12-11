@@ -16,7 +16,13 @@
    "Nga"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2233709",
+    "title_orig": "Russia interested in strategic partnership with Vietnam, deputy PM says"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
