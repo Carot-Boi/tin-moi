@@ -337,7 +337,13 @@
    "APEC 2027"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam-2026-va-lam-viec-song-phuong-tai-hoa-ky-y-nghia-dac-biet-quan-trong-cua-chuyen-cong-tac-post1154122.vnp",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự Hội nghị thượng đỉnh G20 năm 2026 và làm việc song phương tại Hoa Kỳ: Ý nghĩa đặc biệt quan trọng của chuyến công tác"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1942,6 +1948,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
     "title_orig": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach"
    }
   ],
   "focus": false,
@@ -4086,6 +4097,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
     "title_orig": "Ebola outbreak in Congo tops 13,000 confirmed cases"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmNGQnlDaHRDUlN1ck04Mm5MUGNsbndIdmlIeVZ1NGRWa25jODlDcnZUemx0algzT214YjZ1V0stcVg0U2hsOGpFcEl1MDVmX2pJNkJkZ3k5SUxCUzdVRGswVm45V1kwNWhIUDc1NzZ2eDZOSXRucW44MEhVVG5wajJKMk5sakVhU21rcnhaTmhxWmdQRmlmcW5WQmxWWmVoWGdiVGRUR2NFU3E0RndLTTI3ZDIzaktiRWU3S1d4Y1EtRVVzcFU5VlJUaXRrNDFGeXBrSE52aEc5dFdQc0E?oc=5",
+    "title_orig": "Gavi pledges $50 million more for Ebola in Congo as it reverses vaccine funding cuts"
    }
   ],
   "focus": false,
