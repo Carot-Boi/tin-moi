@@ -1,5 +1,300 @@
 [
  {
+  "id": "84a8b3d43e4e1e83",
+  "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T21:27:22.446241+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "China's industrial edge blocks Southeast Asia's growth path",
+  "title_vi": "Lợi thế công nghiệp của Trung Quốc cản đường tăng trưởng của Đông Nam Á",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Nikkei Asia cho rằng lợi thế công nghiệp của Trung Quốc đang cản trở con đường tăng trưởng của các nước Đông Nam Á. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "Đông Nam Á",
+   "công nghiệp",
+   "tăng trưởng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "017c0bdca3dfb42b",
+  "url": "https://tuoitre.vn/tin-tuc-sang-12-12-shs-du-bao-vn-index-dat-gia-tri-hop-ly-1900-diem-trong-nam-2027-100261211174952333.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T21:27:22.446241+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Tin tức sáng 12-12: SHS dự báo VN-Index đạt giá trị hợp lý 1.900 điểm trong năm 2027",
+  "title_vi": "Tin sáng 12-12: SHS dự báo VN-Index đạt giá trị hợp lý 1.900 điểm trong năm 2027",
+  "summary_vi": "Theo tin đăng sáng 12 tháng 12, Công ty cổ phần Chứng khoán Sài Gòn - Hà Nội (SHS) dự báo VN-Index dao động trong vùng 1.550 đến 1.950 điểm ở kịch bản cơ sở năm 2027, với mức hợp lý là 1.900 điểm, tương ứng dư địa tăng khoảng 14,5%. Nếu lãi suất giữ cao cả năm, mục tiêu này sẽ về quanh 1.800 điểm. Ngoài ra, ông Nguyễn Đỗ Lăng không bán cổ phiếu API nào trong 10 triệu cổ phiếu đã đăng ký. Trong phiên ngày 11 tháng 12, cổ phiếu LPB ghi nhận hơn 100 triệu cổ phiếu giao dịch thỏa thuận, trị giá gần 3.300 tỷ đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "SHS",
+   "chứng khoán",
+   "LPBank"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e37b20b6bba9eb62",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1RpMUpreWI0N28tWWJDLWNucGNiQTFIT2prTHllZ29KYm1fZ0hPa25iYjRjcEtjcVRieU5CanRzME02TFI1dzdLczNFQVRzMkFrVERHWUo0U0lZU0p0VmdCSzlzWF9qVkxrUlAtNGdDQzhYSm5lcWRBaEp6T1lubkkxRElHcDg0OG51OGNDZEFrMXJaTS1oMmFnaV9BNzhNaW1DNGlhYUFsQkMxNmVRdTItU0Y3eFY4LUl0QTQwbHk?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T21:15:14+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "US Democrats seek KPMG records on Trump administration and Venezuela oil funds",
+  "title_vi": "Đảng Dân chủ Mỹ đề nghị KPMG cung cấp hồ sơ về chính quyền Trump và quỹ dầu Venezuela",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, các nghị sĩ Đảng Dân chủ Mỹ yêu cầu công ty kiểm toán KPMG cung cấp hồ sơ liên quan đến chính quyền Tổng thống Trump và các quỹ từ dầu mỏ Venezuela. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "KPMG",
+   "Đảng Dân chủ",
+   "Venezuela",
+   "dầu mỏ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8580e5d419764581",
+  "url": "https://www.spiegel.de/ausland/usa-bundesstaat-maryland-verhaengt-notstand-nach-cyberangriffen-a-cac917a4-09c6-4d8a-899d-a855fd05c048#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T21:15:00+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "USA: Bundesstaat Maryland verhängt Notstand nach Cyberangriffen",
+  "title_vi": "Bang Maryland của Mỹ ban bố tình trạng khẩn cấp sau các cuộc tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, bang Maryland của Mỹ ban bố tình trạng khẩn cấp sau các cuộc tấn công mạng nhằm vào hệ thống bảo hiểm thất nghiệp. Đây là lần đầu tiên một bang của Mỹ làm vậy vì tấn công vào hệ thống máy tính. Vệ binh Quốc gia sẽ được huy động hỗ trợ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Maryland",
+   "tấn công mạng",
+   "tình trạng khẩn cấp",
+   "Vệ binh Quốc gia"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+    "title_orig": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e842ef523383f338",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMGFLX2d6S2VuMXFqcWN2UVlwbnhvY2FDZnltM1pOVmZBMk1HUEl0MHkyTkloOU5mM2RpQVdoVUNwRDBBVUNBNXRQQlA1OWpEa0d5a2xuT1dBNHkydFo2dG9YbjhiZDhudmtOdklhYWFsVHBteU04NDIzbWFVTGM5cjhYYndaOG9oZ2tubUdpUTI2SzJsZHk5WTBXZ2FCM3VZY2hjNW53WTRaVUZvbmwxc1g5eEhweTNxaFV3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T21:06:00+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 12/12: Xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "title_vi": "Giá xăng dầu ngày 12/12: xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, một bài báo cập nhật giá xăng dầu trong nước, gồm xăng E10, xăng E5 và dầu diesel. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "693dbb411250cdea",
+  "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T20:58:33+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Why India’s Modi visit to Canada is dividing the diaspora",
+  "title_vi": "Chuyến thăm Canada của Thủ tướng Ấn Độ Modi gây chia rẽ cộng đồng người gốc Ấn",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Thủ tướng Ấn Độ Narendra Modi đã tới Canada. Chuyến thăm khiến cộng đồng người gốc Ấn tại đây chia rẽ: một số nhóm hoan nghênh, số khác phản đối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Canada",
+   "Modi",
+   "cộng đồng người gốc Ấn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "11453289ffec48e2",
+  "url": "https://tass.com/world/2233963",
+  "source_id": "tass",
+  "published_at": "2026-12-11T20:55:01+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "IRGC says downs three US Red Dragon attack drones",
+  "title_vi": "Vệ binh Cách mạng Iran nói đã hạ ba UAV tấn công Red Dragon của Mỹ",
+  "summary_vi": "Ngày 11 tháng 12, Vệ binh Cách mạng Hồi giáo Iran (IRGC) tuyên bố đã chiếm quyền điều khiển ba máy bay không người lái tấn công Red Dragon của Mỹ và cho hạ cánh nguyên vẹn. IRGC nói việc này có giá trị lớn cả về tác chiến lẫn nghiên cứu công nghệ quân sự mới của Mỹ. Red Dragon do hãng AeroVironment phát triển, ra mắt năm 2025. Đây là thông tin theo tuyên bố của IRGC, qua hãng tin TASS của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "IRGC",
+   "Iran",
+   "Red Dragon",
+   "máy bay không người lái"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3953ce25f34cff20",
+  "url": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+  "source_id": "npr",
+  "published_at": "2026-12-11T20:54:21+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Trump set to meet Xi for the fourth time this year at G20 summit",
+  "title_vi": "Ông Trump dự kiến gặp ông Tập lần thứ tư trong năm tại thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, lãnh đạo các nền kinh tế lớn nhất thế giới sẽ tề tựu tại bang Florida, Mỹ, vào tuần tới. Cuộc gặp trực tiếp lần thứ tư trong năm giữa Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình được cho là một trong những sự kiện quan trọng nhất.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Tập Cận Bình",
+   "G20",
+   "Florida"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "12f0f1aeb05ebe33",
+  "url": "https://tass.com/politics/2233959",
+  "source_id": "tass",
+  "published_at": "2026-12-11T20:47:00+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Unlike European leaders, Trump wants to resolve conflict in Ukraine — Medvedev",
+  "title_vi": "Ông Medvedev: Khác các nhà lãnh đạo châu Âu, ông Trump muốn giải quyết xung đột ở Ukraine",
+  "summary_vi": "Ngày 11 tháng 12, tại cuộc gặp các nghị sĩ Nghị viện châu Âu và đại diện nghị viện các nước châu Âu, ông Dmitry Medvedev, Phó Chủ tịch Hội đồng An ninh Nga, nói Tổng thống Mỹ Donald Trump thể hiện mong muốn giải quyết xung đột ở Ukraine, còn các nhà lãnh đạo châu Âu hiện nay thì không. Ông cho rằng vai trò của Mỹ nhìn chung mang tính xây dựng. Theo ông, hành động của giới lãnh đạo châu Âu đang đẩy Liên minh châu Âu xa hơn khỏi đàm phán.",
+  "category": "the-gioi",
+  "keywords": [
+   "Medvedev",
+   "Trump",
+   "Ukraine",
+   "châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "77ea05f939a8289a",
+  "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+  "source_id": "france24",
+  "published_at": "2026-12-11T20:37:07+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+  "title_vi": "Xả súng tại trung tâm Hồi giáo ở Milwaukee, hai người chết gồm nghi phạm",
+  "summary_vi": "Ngày 11 tháng 12 (giờ Mỹ), cảnh sát Milwaukee, bang Wisconsin, đến ứng phó một vụ xả súng tại Trung tâm Hồi giáo Dawa. Theo một quan chức thực thi pháp luật nói với hãng AP, hai người đã chết, trong đó có nghi phạm, và một người khác bị thương. Văn phòng thị trưởng cho biết ban đầu có thể có nhiều nạn nhân. Cảnh sát hạt Milwaukee và Cục Điều tra Liên bang Mỹ (FBI) cũng hỗ trợ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Milwaukee",
+   "xả súng",
+   "Trung tâm Hồi giáo Dawa",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/milwaukee-shooting-multiple-victims-at-islamic-center/a-80205992?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Milwaukee shooting: 'Multiple victims' at Islamic center"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+    "title_orig": "Police responding to shooting at Milwaukee Islamic centre in US"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-11/la-policia-de-milwaukee-responde-a-un-tiroteo-en-una-mezquita.html",
+    "title_orig": "La policía de Milwaukee responde a un tiroteo en una mezquita"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+    "title_orig": "2 dead, including suspected shooter, after shooting at Milwaukee mosque, AP source says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRG1aeExhZ0h4eGZWc084OFc2ZkFOSENQWklCY2MzVWRScFE3aE5relZfTldFOWhOUTM2Y2tDN2MzaG55RHdPbXpFMFBfLTJaVVBHOHlWM0JJUElUUGtwZE1nZzVsMWozekhrbV9EVlA0N25kMlI2SVB3ejg1WnJicEpkb2hxa253aXNqYmJB?oc=5",
+    "title_orig": "Milwaukee police responding to shooting with possibly ‘multiple’ victims at Islamic center"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo France 24, DW, Al Jazeera, El País, AP và CNN đưa tin tương đồng về vụ xả súng. Một số báo như DW và CNN nhấn mạnh khả năng có nhiều nạn nhân ở giai đoạn đầu, trong khi France 24 và AP cập nhật việc hai người chết, gồm nghi phạm. El País và Al Jazeera tập trung vào việc cảnh sát đang ứng phó."
+ },
+ {
+  "id": "2b69aab62f76abd9",
+  "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T20:36:31+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+  "title_vi": "Netflix giành quyền phát sóng World Cup nam tại Mỹ, Fox mất hợp đồng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Netflix giành quyền phát sóng World Cup nam tại Mỹ, còn Fox mất hợp đồng. Theo các nguồn được truyền thông Mỹ trích dẫn, Netflix trả cho FIFA từ 3,5 đến 4 tỷ USD cho quyền này.",
+  "category": "the-thao",
+  "keywords": [
+   "Netflix",
+   "FIFA",
+   "World Cup",
+   "Fox"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4072e5d5d8684960",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T20:31:19+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Can Gadi Eisenkot deliver political change in Israel?",
+  "title_vi": "Ông Gadi Eisenkot có thể mang lại thay đổi chính trị ở Israel?",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Al Jazeera đặt câu hỏi liệu ông Gadi Eisenkot có thể tạo ra thay đổi chính trị ở Israel hay không. Theo mô tả, ông là thủ tướng mới của Israel và đang lãnh đạo một chính phủ liên minh gồm nhiều lực lượng khác biệt về chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gadi Eisenkot",
+   "Israel",
+   "chính phủ liên minh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ed05ba96094ec32f",
   "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs",
   "source_id": "nikkei",
@@ -18,6 +313,50 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c94241355bfa7936",
+  "url": "https://tass.com/politics/2233951",
+  "source_id": "tass",
+  "published_at": "2026-12-11T20:22:01+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Berlin’s transfer of Russian targets to Kiev means participation in hot war — Medvedev",
+  "title_vi": "Ông Medvedev: Đức chuyển mục tiêu của Nga cho Kiev là tham gia chiến tranh nóng",
+  "summary_vi": "Ngày 11 tháng 12, tại cuộc gặp các nghị sĩ châu Âu, ông Dmitry Medvedev, Phó Chủ tịch Hội đồng An ninh Nga, cảnh báo rằng việc tình báo Đức chuyển tọa độ các mục tiêu trên lãnh thổ Nga cho Kiev sẽ khiến Đức tham gia chiến tranh nóng chứ không còn là chiến tranh lai. Ông nói từ ngày 1 tháng 11 năm 2027, tình báo Đức sẽ được trao quyền này. Ông cũng nói từng tin các nhà lãnh đạo Đức trước đây là người sáng suốt, nhưng nay gọi tình hình là một thảm họa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Medvedev",
+   "Đức",
+   "Kiev",
+   "tình báo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "7ccf2d481b7fe3c9",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T20:17:52+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Dell shares slide as Nscale financing woes put AI data center project on hold",
+  "title_vi": "Cổ phiếu Dell giảm khi dự án trung tâm dữ liệu AI của Nscale bị hoãn do khó khăn tài chính",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, cổ phiếu Dell giảm sau khi một dự án trung tâm dữ liệu trí tuệ nhân tạo bị tạm dừng vì Nscale gặp khó khăn về nguồn vốn. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Dell",
+   "Nscale",
+   "trung tâm dữ liệu",
+   "AI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -175,6 +514,28 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d8cdf4ae65d151e7",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T19:37:00+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+  "title_vi": "Đánh bom xe ở Kyiv giết chết một chỉ huy cấp cao Ukraine, Nga nói là đòn đáp trả muộn",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, một vụ nổ bom xe ở Kyiv đã giết chết một chỉ huy cấp cao của Ukraine. Phía Nga nói đây là đòn đáp trả đã quá muộn. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kyiv",
+   "Ukraine",
+   "Nga",
+   "đánh bom xe"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -1025,6 +1386,27 @@
    "Israel",
    "Friedrich Merz",
    "Gadi Eisenkot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dba5caa600990f6e",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0dpb2x6WURCLThaVUtOOWZDT0VFRzgtNEFPY200UWZra0lVM0NobjNxVkhTWG41N0luRjFQVlFLaE9xS0N3OVNaUld2bVFsQ01ITGJKSDVfVkE5S05hcWtBMWpwZWVnWURlcjdlVTFCNFhhbDcxVlBkNFpFc2s2Xy1pMjFkbXRL?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-11T17:06:09+00:00",
+  "fetched_at": "2026-12-11T21:27:22.446241+00:00",
+  "title_orig": "Pope gives fresh instructions to church leaders in wake of damning abuse report",
+  "title_vi": "Giáo hoàng đưa chỉ dẫn mới cho các lãnh đạo Giáo hội sau báo cáo lạm dụng gây chấn động",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12 (giờ Việt Nam), Giáo hoàng đã đưa ra các chỉ dẫn mới cho các lãnh đạo Giáo hội. Động thái này diễn ra sau một báo cáo nặng nề về nạn lạm dụng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng",
+   "Giáo hội",
+   "báo cáo lạm dụng"
   ],
   "importance": 5,
   "related": [],
