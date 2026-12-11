@@ -1,5 +1,547 @@
 [
  {
+  "id": "e89b48e7cab145f2",
+  "url": "https://vtv.vn/du-bao-lan-song-ipo-dat-475-ty-usd-voi-loat-thuong-hieu-tieu-dung-cong-nghe-100261211145858527.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T13:27:28.840469+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Dự báo làn sóng IPO đạt 47,5 tỷ USD với loạt thương hiệu tiêu dùng, công nghệ",
+  "title_vi": "Dự báo làn sóng IPO đạt 47,5 tỷ USD với loạt thương hiệu tiêu dùng, công nghệ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Dragon Capital ước tính tổng giá trị các thương vụ chào bán cổ phiếu lần đầu ra công chúng tại Việt Nam giai đoạn 2027–2028 có thể đạt 47,5 tỷ USD. Danh sách tiềm năng có Long Châu, Highlands Coffee, MoMo, và năm 2028 mở rộng sang Bách Hóa Xanh, THACO Auto, VNPAY. Công ty Chứng khoán Sài Gòn Hà Nội ước tính dòng vốn thụ động theo chỉ số FTSE có thể khoảng 2,2 tỷ USD, 90% giải ngân qua ba đợt vào tháng 3, tháng 6 và tháng 9 năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "IPO",
+   "Dragon Capital",
+   "chứng khoán Việt Nam",
+   "FTSE"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c320115b65c570cf",
+  "url": "https://vtv.vn/gan-65-trieu-thua-dat-dap-ung-tieu-chi-dung-du-sach-song-100261211150526347.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T13:27:28.840469+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Gần 65 triệu thửa đất đáp ứng tiêu chí \"đúng, đủ, sạch, sống\"",
+  "title_vi": "Gần 65 triệu thửa đất đạt tiêu chí \"đúng, đủ, sạch, sống\"",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Bộ Nông nghiệp và Môi trường báo cáo cả nước có gần 65 triệu thửa đất đạt tiêu chí \"đúng, đủ, sạch, sống\". Tính đến đầu tháng 12 năm 2026, cơ sở dữ liệu đã được xây dựng cho hơn 74,8 triệu thửa đất, khoảng 71% tổng số. Cả nước còn gần 30,6 triệu thửa chưa có cơ sở dữ liệu. Năm 2027, mục tiêu là cơ bản hoàn thành đo đạc, lập bản đồ và xây dựng dữ liệu cho các khu vực còn trống.",
+  "category": "thoi-su",
+  "keywords": [
+   "thửa đất",
+   "cơ sở dữ liệu đất đai",
+   "Bộ Nông nghiệp và Môi trường",
+   "chuyển đổi số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a1740776fcbcaa5e",
+  "url": "https://vtv.vn/canh-giac-thu-doan-dua-nguoi-lao-dong-sang-han-quoc-bang-ho-so-xin-ti-nan-100261211184142383.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T13:27:28.840469+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Cảnh giác thủ đoạn đưa người lao động sang Hàn Quốc bằng hồ sơ xin tị nạn",
+  "title_vi": "Cảnh giác thủ đoạn đưa lao động sang Hàn Quốc bằng hồ sơ xin tị nạn",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, nhiều lao động nộp hàng trăm triệu đồng để sang Hàn Quốc làm việc hợp pháp nhưng thực chất bị đưa đi theo diện xin tị nạn. Sau đó họ bị bắt giữ và trục xuất. Một lao động cho biết năm 2024 đã nộp 340 triệu đồng cho đại diện Công ty DUO Life Việt Nam. Sau sự việc, công ty chuyển địa điểm, không rõ hiện ở đâu, và tiền không được hoàn trả.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hàn Quốc",
+   "lao động",
+   "lừa đảo",
+   "DUO Life",
+   "tị nạn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b2868e7fc8e2ec2b",
+  "url": "https://vtv.vn/thuc-day-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-lien-bang-nga-100261211195742205.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T13:27:28.840469+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Thúc đẩy quan hệ Đối tác chiến lược toàn diện Việt Nam - Liên bang Nga",
+  "title_vi": "Thúc đẩy quan hệ Đối tác chiến lược toàn diện Việt Nam - Liên bang Nga",
+  "summary_vi": "Sáng 11 tháng 12 (giờ địa phương), Chủ tịch Quốc hội Trần Thanh Mẫn và Chủ tịch Duma Quốc gia Nga Vyacheslav Volodin đồng chủ trì phiên họp lần thứ 5 của Ủy ban hợp tác liên nghị viện hai nước. Ông Mẫn cho biết kim ngạch thương mại hai chiều 10 tháng đầu năm 2026 đạt 4,46 tỷ USD, hướng tới mục tiêu 15 tỷ USD vào năm 2030. Ông nêu ba nhóm vấn đề trọng tâm, gồm chia sẻ kinh nghiệm lập pháp, phối hợp lập trường tại các diễn đàn đa phương và trao đổi kinh nghiệm tổ chức bầu cử.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Vyacheslav Volodin",
+   "Việt Nam",
+   "Nga",
+   "Quốc hội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "88caba25586dd001",
+  "url": "https://asia.nikkei.com/politics/defense/japan-s-takaichi-announces-413bn-defense-budget-for-next-five-years",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T13:27:27.037024+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Japan's Takaichi announces $413bn defense budget for next five years",
+  "title_vi": "Thủ tướng Nhật Takaichi công bố ngân sách quốc phòng 413 tỷ USD cho 5 năm tới",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Thủ tướng Nhật Bản Takaichi công bố tổng chi tiêu quốc phòng khoảng 413 tỷ USD cho năm năm tới. Báo Asahi Shimbun nêu con số khoảng 66,3 nghìn tỷ yen, áp dụng từ năm tài khóa tới, và cho biết sẽ xem xét cả việc tăng thuế doanh nghiệp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Takaichi",
+   "ngân sách quốc phòng"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDC4CR9VDCUQIP01RM.html?ref=rss",
+    "title_orig": "防衛費総額66.3兆円程度、来年度から5年間 法人増税含め検討へ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae2b2842204f3190",
+  "url": "https://tuoitre.vn/tu-vu-hang-ngan-lon-sua-gia-ensure-glucerna-ban-tren-shopee-lazada-mua-hang-online-nom-nop-lo-so-100261211173313489.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T13:27:27.037024+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Từ vụ hàng ngàn lon sữa giả Ensure, Glucerna bán trên Shopee, Lazada: Mua hàng online nơm nớp lo sợ",
+  "title_vi": "Từ vụ sữa giả Ensure, Glucerna bán trên Shopee, Lazada: người dùng lo ngại khi mua hàng online",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Tòa án nhân dân TP.HCM đang xét xử vụ hàng nghìn lon sữa Ensure, Glucerna giả được rao bán trên Shopee, Lazada. Nhiều bạn đọc bày tỏ lo ngại hàng giả đến tay người tiêu dùng. Họ đề nghị quản lý chặt các sàn thương mại điện tử, xem xét trách nhiệm của cơ sở in bao bì, nhãn mác và xử lý nghiêm người làm hàng giả.",
+  "category": "thoi-su",
+  "keywords": [
+   "hàng giả",
+   "Shopee",
+   "Lazada",
+   "thương mại điện tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef3ec4563a3a0a1a",
+  "url": "https://tuoitre.vn/doanh-nghiep-viet-hop-tac-airbus-mo-duong-tham-gia-san-xuat-truc-thang-100261211171645871.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T13:27:27.037024+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Doanh nghiệp Việt hợp tác Airbus, mở đường tham gia sản xuất trực thăng",
+  "title_vi": "Viettel hợp tác Airbus Helicopters, mở đường tham gia sản xuất trực thăng",
+  "summary_vi": "Ngày 11 tháng 12, tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Tổng Công ty Sản xuất thiết bị Viettel và Airbus Helicopters của Pháp ký thỏa thuận hợp tác chiến lược toàn diện trong lĩnh vực trực thăng. Hai bên xây dựng lộ trình dài hạn, bước đầu nghiên cứu nhu cầu phương tiện bay tại Việt Nam và đánh giá năng lực công nghiệp hàng không vũ trụ trong nước. Về lâu dài, Viettel hướng tới tham gia mạng lưới sản xuất toàn cầu của Airbus Helicopters, làm các kết cấu và linh kiện máy bay.",
+  "category": "kinh-te",
+  "keywords": [
+   "Viettel",
+   "Airbus Helicopters",
+   "trực thăng",
+   "hàng không vũ trụ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "69ad805b9f1f60a6",
+  "url": "https://www.vietnamplus.vn/napas-ra-mat-vietqrme-mo-rong-phuong-thuc-thanh-toan-qr-tai-viet-nam-va-quoc-te-post1154077.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T13:19:22+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "NAPAS ra mắt VietQRMe, mở rộng phương thức thanh toán QR tại Việt Nam và quốc tế",
+  "title_vi": "NAPAS ra mắt VietQRMe, mở rộng thanh toán QR tại Việt Nam và Hàn Quốc",
+  "summary_vi": "Ngày 10 tháng 12, tại Hà Nội, Công ty cổ phần Thanh toán Quốc gia Việt Nam (NAPAS) chính thức ra mắt dịch vụ VietQRMe, thanh toán bằng mã QR do người dùng hiển thị để điểm bán quét. Giai đoạn đầu, NAPAS phối hợp TPBank và Viettel Money triển khai trong nước và tại Hàn Quốc qua mạng lưới của đối tác GLN, có khoảng 1 triệu điểm bán. Dịch vụ phù hợp nơi đông khách như cửa hàng tiện lợi, trạm xăng, bãi đỗ xe và giao thông công cộng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "NAPAS",
+   "VietQRMe",
+   "thanh toán QR",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3202e3152309ab03",
+  "url": "http://www.asahi.com/articles/ASVDC46VKVDCUTFK01JM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-11T13:15:45+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "非核三原則見直し論に言及 安保有識者会議が報告書、原潜は「有効」",
+  "title_vi": "Báo cáo của hội đồng chuyên gia an ninh Nhật Bản đề cập việc xem xét lại ba nguyên tắc phi hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, báo Asahi Shimbun cho biết hội đồng chuyên gia về an ninh của Nhật Bản đã có báo cáo đề cập tranh luận xem xét lại ba nguyên tắc phi hạt nhân. Báo cáo cũng cho rằng tàu ngầm hạt nhân là \"hiệu quả\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "ba nguyên tắc phi hạt nhân",
+   "an ninh",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b8a2b202faebf134",
+  "url": "https://www.vietnamplus.vn/fitch-nang-du-bao-tang-truong-kinh-te-toan-cau-post1154076.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T13:14:05+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Fitch nâng dự báo tăng trưởng kinh tế toàn cầu",
+  "title_vi": "Fitch nâng dự báo tăng trưởng kinh tế toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tổ chức xếp hạng tín nhiệm Fitch nâng dự báo tăng trưởng toàn cầu cho cả hai năm 2026 và 2027 thêm 0,2 điểm phần trăm, chủ yếu nhờ làn sóng trí tuệ nhân tạo. Tăng trưởng thế giới được dự báo đạt 2,8% năm 2026 và 2,7% năm 2027. Kinh tế Mỹ dự báo tăng 2,5% năm 2026 và 2,4% năm 2027. Trung Quốc được dự báo tăng 4,6% năm 2026, còn khu vực đồng euro giảm 0,1 điểm xuống 1,1%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fitch",
+   "tăng trưởng toàn cầu",
+   "trí tuệ nhân tạo",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9cc1d7b498c95ac",
+  "url": "https://tass.com/economy/2233687",
+  "source_id": "tass",
+  "published_at": "2026-12-11T13:13:49+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "CPC to cover 1.3-1.7% of global oil demand by 2030 — CEO",
+  "title_vi": "CPC dự kiến đáp ứng 1,3–1,7% nhu cầu dầu thế giới vào năm 2030",
+  "summary_vi": "Ngày 11 tháng 12, tại Astana, Tổng giám đốc Tập đoàn Đường ống Caspi (CPC) Nikolay Gorban cho biết với sản lượng bơm 70,5 đến 80,3 triệu tấn mỗi năm, CPC có thể đáp ứng 1,3 đến 1,7% nhu cầu dầu thô toàn cầu. Năm 2025, CPC vận chuyển 70,5 triệu tấn dầu, tức 1,4 đến 1,5 triệu thùng mỗi ngày, bằng khoảng 1,4% nhu cầu thế giới.",
+  "category": "kinh-te",
+  "keywords": [
+   "CPC",
+   "dầu thô",
+   "Kazakhstan",
+   "Nikolay Gorban"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "70558d82fb772060",
+  "url": "https://tass.com/world/2233683",
+  "source_id": "tass",
+  "published_at": "2026-12-11T13:07:04+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "US redacts number of troops injured in Iranian attack on Kuwaiti base — newspaper",
+  "title_vi": "Mỹ che số lính bị thương trong vụ Iran tấn công căn cứ ở Kuwait",
+  "summary_vi": "Ngày 11 tháng 12, báo Washington Post cho biết quân đội Mỹ đã che số binh sĩ bị thương trong vụ máy bay không người lái Iran tấn công căn cứ tại cảng Shuwaikh, Kuwait ngày 1 tháng 3. Theo tài liệu nội bộ, 43 binh sĩ Mỹ bị thương, trong khi thông tin công khai trước đó nói sáu người chết và khoảng 30 người bị thương. Trung tướng Patrick Frank, phó tư lệnh Bộ Tư lệnh Trung tâm Mỹ, nói ông không biết vì sao con số bị che. Tin do hãng TASS của Nga dẫn lại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Kuwait",
+   "Mỹ",
+   "Washington Post"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "324bfdd005882eca",
+  "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T13:00:14+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+  "title_vi": "Trung Quốc trưng bày robot hình người có vũ trang tại triển lãm hàng không",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tại triển lãm hàng không trong tuần này, Trung Quốc đã giới thiệu robot hình người có vũ trang. Nước này cũng trưng bày máy bay chống ngầm nâng cấp, vũ khí máy bay không người lái mới và các năng lực khác.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "robot hình người",
+   "triển lãm hàng không",
+   "quân sự"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4b284fe201ac8926",
+  "url": "https://tass.com/world/2233677",
+  "source_id": "tass",
+  "published_at": "2026-12-11T13:00:12+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "IRGC calls on CENTCOM head to show real footage from Strait of Hormuz",
+  "title_vi": "Vệ binh Cách mạng Iran yêu cầu tư lệnh CENTCOM dùng hình ảnh thật về eo biển Hormuz",
+  "summary_vi": "Ngày 11 tháng 12, người phát ngôn Vệ binh Cách mạng Hồi giáo Iran Hossein Mohebi nói Đô đốc Brad Cooper, tư lệnh Bộ Tư lệnh Trung tâm Mỹ, nên dùng hình ảnh thật thay vì hình ảnh tư liệu khi nói về hoạt động tàu bè ở eo biển Hormuz. Ông đăng trên mạng X một ảnh ghép so sánh hình ảnh tàu container trong thông điệp của ông Cooper với hình trên một trang thương mại. Ông cũng nhắc việc quân đội Iran bắt giữ một máy bay không người lái dưới nước của Mỹ. Tin do hãng TASS của Nga đưa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "CENTCOM",
+   "Vệ binh Cách mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "58dbfe4159c67509",
+  "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T12:58:21+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+  "title_vi": "Giao tranh leo thang ở Yemen, Houthi siết chặt hạn chế với thành phố Taiz bị vây hãm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giao tranh ở Yemen đang leo thang khi lực lượng Houthi siết chặt hạn chế đối với thành phố Taiz bị vây hãm. Nhóm nổi dậy chặn các tuyến đường vào thành phố và cắt dịch vụ viễn thông, internet.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yemen",
+   "Houthi",
+   "Taiz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f20e5e7bf5476fba",
+  "url": "https://www.vietnamplus.vn/lam-dong-khan-truong-trien-khai-bien-phap-phong-chong-benh-nao-mo-cau-post1154070.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T12:55:08+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Lâm Đồng khẩn trương triển khai biện pháp phòng, chống bệnh não mô cầu",
+  "title_vi": "Lâm Đồng khẩn trương triển khai biện pháp phòng, chống bệnh não mô cầu",
+  "summary_vi": "Chiều 11 tháng 12, Sở Y tế Lâm Đồng báo cáo nhanh về một ca bệnh não mô cầu tại xã Hiệp Thạnh, là bệnh nhân sinh năm 1991, khởi phát ngày 29 tháng 11. Bệnh nhân đã ổn định, hồi phục tốt. Ngành y tế truy vết, điều trị dự phòng, giám sát người tiếp xúc gần và khử khuẩn các địa điểm liên quan; chưa ghi nhận ca mới. Sở Y tế cho biết có thông tin sai sự thật thổi phồng dịch bệnh trên mạng và đề nghị tuyên truyền thông tin chính thống.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Lâm Đồng",
+   "não mô cầu",
+   "Hiệp Thạnh",
+   "phòng chống dịch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e43e9d09ae6ae58d",
+  "url": "https://www.spiegel.de/mobilitaet/auto/verbrenner-aus-vor-dem-aus-wie-die-autolobby-uns-austrickst-und-sich-selbst-a-3d5e1a25-df1d-4c73-8b6b-c67b3226b2cb#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T12:55:00+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Verbrenner-Aus vor dem Aus: Wie die Autolobby uns austrickst – und sich selbst",
+  "title_vi": "Lệnh cấm động cơ đốt trong và chuyện hãng xe vận động hành lang",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tạp chí Der Spiegel của Đức cho rằng nhu cầu xe điện tăng đều, nhưng các chính trị gia Liên minh châu Âu và ngành công nghiệp vẫn cố cứu động cơ đốt trong. Tạp chí nhận định điều này đang tạo ra bộ quy tắc có thể là phi lý nhất mà Brussels từng có.",
+  "category": "the-gioi",
+  "keywords": [
+   "EU",
+   "xe điện",
+   "động cơ đốt trong",
+   "Der Spiegel"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5bf8eebdb11fdc22",
+  "url": "https://tass.com/world/2233671",
+  "source_id": "tass",
+  "published_at": "2026-12-11T12:53:28+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Grossi says Russia-US-China summit 'tremendously important' for arms control discourse",
+  "title_vi": "Ông Grossi: Hội nghị thượng đỉnh Nga - Mỹ - Trung rất quan trọng với kiểm soát vũ khí",
+  "summary_vi": "Ngày 11 tháng 12, hãng TASS dẫn lời Tổng giám đốc Cơ quan Năng lượng nguyên tử quốc tế Rafael Grossi cho biết ông rất hài lòng về cuộc gặp hồi tháng 11 giữa ông Putin, ông Tập Cận Bình và ông Trump. Theo ông, đối thoại là cách duy nhất để phá vỡ vòng luẩn quẩn về hạn chế kho vũ khí hạt nhân và khôi phục hệ thống kiểm soát vũ khí gần như đã bị phá bỏ. Ba nhà lãnh đạo gặp nhau tại hội nghị thượng đỉnh APEC và thông qua một tuyên bố hòa bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Grossi",
+   "Putin",
+   "Trump",
+   "Tập Cận Bình",
+   "kiểm soát vũ khí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "14014f04fbda32b7",
+  "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-11T12:51:10+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+  "title_vi": "Nhà nghiên cứu bảo mật công bố vụ rò rỉ dữ liệu hộ chiếu của nhiều nhân vật nổi tiếng",
+  "summary_vi": "Ngày 10 tháng 12, nhà nghiên cứu bảo mật người Mỹ Eaton Zveare đăng trên blog việc ông khai thác lỗ hổng trong hệ thống xuất nhập cảnh của sáu nước để truy cập dữ liệu hàng triệu hộ chiếu và thị thực. Sáu nước gồm Nigeria, Ethiopia, Ghana, Zambia, Fiji và Sri Lanka. Ông đăng hình ảnh đã che của các giấy tờ có vẻ thuộc về Hoàng tử Harry, bà Meghan, ông Tony Blair, ông Boris Johnson, cùng hồ sơ thị thực của Tổng thống Pháp Emmanuel Macron và ông Sam Altman. Ông cho biết các lỗ hổng nay đã được vá. BBC chưa thể xác minh độc lập các tài liệu. Chính phủ Anh nói đang khẩn cấp điều tra, còn Nigeria cho biết đã tăng cường hệ thống biên giới trực tuyến sau vụ rò rỉ năm 2025.",
+  "category": "cong-nghe",
+  "keywords": [
+   "rò rỉ hộ chiếu",
+   "Eaton Zveare",
+   "Nigeria",
+   "an ninh mạng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXlUZWcxazdiWDdKejQyZE1IMGVWLUotU0JGMHNnUjllQ2lZSHNaRVRRQU5qblJ3T3lfOGtxZjNsMUhGMlQ5THBIY0t5T18yVTNiT0p6dDhLcUhib2JsM3lZZDIwSGgwZ0ZpNlJDU1o3VGE3YWxIYzl6YlpKdnNfX0UyR2x6VjdxZXNOTlBZZw?oc=5",
+    "title_orig": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "43be2827dbd9be75",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2gtRE9OMEpSNHV1enZyaFg2T3RhMzRHc2lqa2NMRFJTeGhQR3p4ZElBR1JDUVdxWUNFTEJCLVd2R2g3MVJhUkI1YnVTV1pYajFEZTlPWl9OeXcxbjlZSndBNFNKSDVYcEN0enEyWlhqSS1DYmxSYWZ6cGNIMW1SMkg2VE1fc1BjLXRhcUZBTURobG5XcHpPak0tVUtaSWdjNUJrN084ZWJIcnprTXhBR093?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T12:42:43+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "EXCLUSIVE: Burnham will use G20 presidency to tell Moscow hard truths - UK official",
+  "title_vi": "Ông Burnham sẽ dùng vai trò chủ tịch G20 để nói thẳng với Moscow, theo quan chức Anh",
+  "summary_vi": "Theo tin độc quyền của Reuters đăng ngày 11 tháng 12, một quan chức Anh cho biết ông Burnham sẽ dùng vai trò chủ tịch G20 để nói với Moscow những sự thật khó nghe.",
+  "category": "the-gioi",
+  "keywords": [
+   "Burnham",
+   "G20",
+   "Nga",
+   "Anh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0281b7e624a4adfe",
+  "url": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt",
+  "source_id": "france24",
+  "published_at": "2026-12-11T12:39:15+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "French PM survives no-confidence votes as far right declines to topple govt",
+  "title_vi": "Thủ tướng Pháp vượt qua hai cuộc bỏ phiếu bất tín nhiệm khi cực hữu không lật đổ chính phủ",
+  "summary_vi": "Ngày 11 tháng 12 (giờ Pháp), Thủ tướng Pháp Sébastien Lecornu vượt qua hai cuộc bỏ phiếu bất tín nhiệm. Ngay sau đó, ông lại viện dẫn quyền hiến định đặc biệt để thông qua ngân sách năm tới mà không cần bỏ phiếu. Đảng Tập hợp Quốc gia cực hữu của bà Marine Le Pen không ủng hộ cả hai đề nghị sau khi giành được nhượng bộ về lương hưu. Điều này cho thấy chính phủ thiểu số phụ thuộc vào phe cực hữu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sébastien Lecornu",
+   "Marine Le Pen",
+   "bất tín nhiệm",
+   "ngân sách"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4510210686a8cea1",
+  "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T12:30:11+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+  "title_vi": "Đề xuất “biết khách hàng” của Mỹ với mô hình AI mở gây phản ứng từ ngành AI Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, nhiều nhân vật hàng đầu trong ngành trí tuệ nhân tạo Trung Quốc lên tiếng phản đối đề xuất của Mỹ yêu cầu xác minh danh tính thật người dùng tải và truy cập các mô hình AI mã trọng số mở của Trung Quốc tại Mỹ. Ngày 10 tháng 12, ông Ryan Lee của công ty MiniMax ở Thượng Hải viết trên mạng xã hội rằng đề xuất sẽ ảnh hưởng tới sinh viên, nhà nghiên cứu và doanh nghiệp nhỏ ở Mỹ đang dùng các mô hình này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI mã nguồn mở",
+   "Mỹ",
+   "Trung Quốc",
+   "MiniMax"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a2a8edc5554c7a46",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T12:30:00+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Europe’s Gas Prices Slide as LNG Imports Near Record Highs",
+  "title_vi": "Giá khí đốt châu Âu giảm khi nhập khẩu LNG gần mức kỷ lục",
+  "summary_vi": "Sáng 11 tháng 12, giờ Amsterdam, giá khí đốt chuẩn của châu Âu giảm 2,8% xuống 82,27 USD mỗi megawatt giờ, tương đương 75,96 euro. Giá hướng tới tuần giảm thứ tư liên tiếp, giảm khoảng 6% trong tuần, do lượng khí hóa lỏng nhập vào châu Âu gần mức kỷ lục. Giá đã giảm từ đỉnh bốn năm là 100 euro hồi cuối tháng 10, nhưng vẫn cao hơn gấp đôi so với khoảng 30 euro cùng kỳ năm ngoái. Châu Âu vào mùa đông với lượng khí dự trữ thấp nhất trong một thập kỷ.",
+  "category": "kinh-te",
+  "keywords": [
+   "khí đốt",
+   "châu Âu",
+   "LNG",
+   "TTF"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1e352ee19062e6e8",
+  "url": "https://www.vietnamplus.vn/dong-usd-huong-toi-chuoi-tang-tuan-dai-nhat-ke-tu-cuoi-nam-2024-post1154065.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T12:28:19+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Đồng USD hướng tới chuỗi tăng tuần dài nhất kể từ cuối năm 2024",
+  "title_vi": "Đồng USD hướng tới chuỗi tăng tuần dài nhất kể từ cuối năm 2024",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, chỉ số Bloomberg Dollar Spot Index dự kiến tăng 0,7% trong tuần, là tuần tăng thứ bảy liên tiếp. Đồng USD chạm mức cao nhất kể từ tháng 4 năm 2025, nhờ số liệu lạm phát củng cố kỳ vọng lãi suất cao hơn, nhu cầu trú ẩn an toàn và việc Fed tăng lãi suất 0,25 điểm phần trăm lần thứ hai trong năm. Các chuyên gia cho rằng đà tăng có thể chậm lại khi thị trường vắng hoạt động dịp cuối năm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng USD",
+   "Fed",
+   "lãi suất",
+   "ngoại hối"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "41b4aeac71bc8007",
   "url": "https://vtv.vn/thu-tuong-khoi-nghiep-sang-tao-la-dong-luc-then-chot-de-viet-nam-but-pha-100261211175041722.htm",
   "source_id": "vtv",
@@ -35,6 +577,50 @@
    "Indonesia",
    "Amran Sulaiman",
    "phó tổng thống"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "394312145ab1748e",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJpem50TXh4eDNCUElTcV9OemxweVZ1aEpldXRNOFBnOW1fcE9TRzREQTc3NWRSa0ExMFBFajNBZGc0RjBVZDVoM0dXMUpRYlE2bHUxQXJnZWxTbTJzMXNlNlF0amRrZDFYRDFEVEVzNl9IakJSZzg0UlRhWlN1OV84NnNOMjlGdW5LTFU1UzFXYU56MklST1A1LUtpQTFISVpWR2IzWmM0QQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T12:24:51+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Nissan to invest $1.4 billion in three US plants",
+  "title_vi": "Nissan đầu tư 1,4 tỷ USD vào ba nhà máy tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng xe Nissan sẽ đầu tư 1,4 tỷ USD vào ba nhà máy tại Mỹ, theo Reuters.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nissan",
+   "Mỹ",
+   "nhà máy",
+   "đầu tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "df885cd90886c5cc",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1ZKWWphOHVickJ4ZVA4Y04waGlpdy1tMi1ub2kzSzg3ZzJva21FR092ZU5RV2hDbS1WVmhCQ1pSMTFZUFNReTZRWExwVWZfUFpvLUdXcFJnazlsZmg2a3hORmU3LWVGNk9NcFhoZnNKR05wTWtpQkNWaC1yRHZyUC04d2hFcnNHSFY0emVhQXFNNjJWSm1KU1h1NGkwRWNQRmZqczlkNVlwd1Q4Y0VWMEtycGxTaHBSM0ktUG9WS2Q?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T12:23:25+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "EU ministers back censure of Bulgaria over deficit, paving way for first EU fine",
+  "title_vi": "Các bộ trưởng EU ủng hộ khiển trách Bulgaria vì thâm hụt, mở đường cho khoản phạt đầu tiên",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Reuters cho biết các bộ trưởng Liên minh châu Âu ủng hộ việc khiển trách Bulgaria về thâm hụt ngân sách. Động thái này mở đường cho khoản phạt đầu tiên của EU.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bulgaria",
+   "EU",
+   "thâm hụt",
+   "khiển trách"
   ],
   "importance": 5,
   "related": [],
@@ -131,6 +717,28 @@
   "perspectives": null
  },
  {
+  "id": "0ffec2a79dcb558c",
+  "url": "https://dantri.com.vn/bat-dong-san/chinh-phu-yeu-cau-go-vuong-hang-loat-du-an-ton-dong-keo-dai-20261211190147692.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T12:15:52+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Chính phủ yêu cầu gỡ vướng hàng loạt dự án tồn đọng, kéo dài",
+  "title_vi": "Chính phủ yêu cầu gỡ vướng hàng loạt dự án tồn đọng, kéo dài",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Văn phòng Chính phủ truyền đạt chỉ đạo của Phó Thủ tướng Thường trực Phạm Gia Túc về tháo gỡ vướng mắc cho các dự án tồn đọng, kéo dài. Với 91 dự án chưa có phương án xử lý, các bộ, ngành và địa phương phải triển khai theo chỉ đạo. Có 15 dự án đã có phương án và 3 dự án đang hoàn thiện phương án. Các cơ quan phải báo cáo kết quả trước ngày 31 tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Gia Túc",
+   "dự án tồn đọng",
+   "Bộ Tài chính",
+   "Chính phủ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "38a338198e3340b7",
   "url": "https://www.vietnamplus.vn/cac-nuoc-tim-giai-phap-ung-pho-voi-tan-cong-mang-su-dung-tri-tue-nhan-tao-post1154056.vnp",
   "source_id": "vietnamplus",
@@ -169,7 +777,18 @@
    "SBU"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-kyiv-car-explosion-kills-several/a-80200258?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine: Kyiv car explosion kills several"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2233691",
+    "title_orig": "Ukrainian general killed in car blast in Kiev — agency"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -308,6 +927,27 @@
   "perspectives": null
  },
  {
+  "id": "59541ee287d094d8",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR1JVUjNUQVQyNW9SMElkQm1QZHZ1VTdhN1RJT2doeUdRcWRUSzcyeWg5bzJCX2FOTlFKT1pERFZMeFktUzhLcERqRmliczVhOGppeUJrX3BMdWQ0NEpEQkRyZ1kzbmVtX0pxYWFSRWhlREVERXJkckphVU9TMXZkNDNENUgtdllKVXlfRnl5MDY2aTdUR2JkbTIyWW96MUhzUjJqZ2FpbktPc3lUUjJGYTlQWF90enBhbGRlZkpkVUZVQ2lNbllUSEN1RDQ2R0Z3cnFiaVJfc2ViMDRn?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T11:44:16+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Giá xăng dầu hôm nay tối 11/12 thấp nhất chỉ 17.928 đồng, E10 bật tăng sau 1 tháng, iPhone 16 Pro rẻ",
+  "title_vi": "Giá xăng dầu tối 11/12: mức thấp nhất 17.928 đồng, xăng E10 tăng trở lại",
+  "summary_vi": "Theo tin đăng tối 11 tháng 12, giá xăng dầu ghi nhận mức thấp nhất là 17.928 đồng. Xăng E10 tăng trở lại sau một tháng. Tiêu đề còn nhắc đến giá iPhone 16 Pro giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "17.928 đồng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "82115fed51c2a943",
   "url": "https://thanhnien.vn/amcham-ung-ho-viet-nam-trong-vu-my-dieu-tra-du-thua-cong-suat-1852612111744371.htm",
   "source_id": "thanhnien",
@@ -371,6 +1011,27 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86ef675c85eb2f48",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ibUpDNWxYOF9INUprRzdUWUxuZXdjQWQ5LWVjbF8yUTdqa0pWT3ZXZkE4WUpIRGNPWmpJRkFVbmVyVi0yZFNEWnBqNW55Zng5aHZqYXg3VzJSVmJwdUtkdzhVbzl4bG5Nc3FIRDI0OGpUbjdzTjRpcUJrb1NzVUU?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T11:28:16+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Giá xăng về dưới 20.000 đồng một lít",
+  "title_vi": "Giá xăng về dưới 20.000 đồng một lít",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giá xăng trong nước đã giảm xuống dưới mức 20.000 đồng một lít. Dữ liệu chỉ có tiêu đề, không có bảng giá cụ thể của từng mặt hàng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "xăng dầu",
+   "giá bán lẻ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -3475,6 +4136,28 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "56eb20c63ec04b11",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T07:11:00+00:00",
+  "fetched_at": "2026-12-11T13:27:27.037024+00:00",
+  "title_orig": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
+  "title_vi": "Dự luật chính sách quốc phòng Mỹ chặn việc đổi tên \"Bộ Chiến tranh\" và đòi thông tin về chiến sự Iran",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, AP cho biết dự luật chính sách quốc phòng của Mỹ sẽ chặn việc ông Trump đổi tên Bộ Quốc phòng thành \"Bộ Chiến tranh\". Dự luật cũng thúc đẩy việc cung cấp thông tin chi tiết về cuộc chiến với Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "dự luật quốc phòng",
+   "Trump",
+   "Iran"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -7106,6 +7789,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/11/l-iran-decrete-un-nouveau-jour-ferie-pour-economiser-l-energie_6820696_3210.html",
     "title_orig": "L’Iran décrète un nouveau jour férié pour économiser l’énergie"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/iran-lai-cho-ca-nuoc-nghi-mot-ngay-vi-thieu-khi-dot-100261211190807477.htm",
+    "title_orig": "Iran lại cho cả nước nghỉ một ngày vì thiếu khí đốt"
    }
   ],
   "focus": true,
