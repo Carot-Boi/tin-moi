@@ -61,6 +61,9 @@ Văn bản dài được tự chia theo dòng và theo câu, nghỉ `nghi_giay` 
 
   hoặc tải trực tiếp: https://aka.ms/vs/17/release/vc_redist.x64.exe
 
+- Trên Windows có thể hiện dòng cảnh báo "To support symlinks on Windows..." khi tải mô hình: vô hại, bỏ qua được.
+- Tốc độ tham khảo: laptop Core i5 đời 3 (2012) mất khoảng 40 giây cho một câu, gồm cả nạp mô hình; máy chủ GitHub nhanh hơn. Đọc nhiều câu thì nên gọi `doc()` trong cùng một lần chạy Python để chỉ nạp mô hình một lần.
+
 - Lần đầu chạy chậm (cài thư viện + tải mô hình, vài phút). Các lần sau nạp mô hình khoảng 10 giây, mỗi câu ngắn đọc vài giây trên CPU.
 - Muốn cài sẵn thay vì để file tự cài: `pip install vieneu==3.8.7 lameenc`.
 - Trên GitHub Actions nên lưu bộ nhớ đệm thư mục `~/.cache/huggingface` để không tải lại mô hình mỗi lần chạy.
