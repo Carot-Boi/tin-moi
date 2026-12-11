@@ -1,5 +1,336 @@
 [
  {
+  "id": "dcaeec1676a7cb00",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T18:27:29.828203+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+  "title_vi": "Làn sóng AI đưa số kỳ lân tiềm năng của Nhật Bản lên mức kỷ lục 19 công ty",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo Nikkei Asia cho biết đà bùng nổ trí tuệ nhân tạo đã đưa số công ty khởi nghiệp có khả năng trở thành kỳ lân của Nhật Bản lên mức kỷ lục là 19 công ty.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhật Bản",
+   "kỳ lân",
+   "trí tuệ nhân tạo",
+   "khởi nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bea537585cccd073",
+  "url": "https://tass.com/politics/2233909",
+  "source_id": "tass",
+  "published_at": "2026-12-11T18:18:47+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Putin promised firm response if threats to Kaliningrad Region created",
+  "title_vi": "Ông Putin cảnh báo đáp trả cứng rắn nếu Kaliningrad bị đe dọa",
+  "summary_vi": "Ngày 11 tháng 12, trợ lý Điện Kremlin Yury Ushakov cho biết sau cuộc điện đàm với Tổng thống Mỹ Donald Trump, Tổng thống Nga Vladimir Putin nói Nga sẽ có biện pháp đáp trả cứng rắn nhất nếu xuất hiện các mối đe dọa thực sự với vùng Kaliningrad từ việc sử dụng máy bay không người lái của Ukraine. Theo ông Ushakov, ông Putin cũng nêu bức tranh tình hình tại khu vực chiến sự và cho rằng Kiev đang tìm cách chứng tỏ hiệu quả tác chiến bằng cách tấn công các mục tiêu dân sự của Nga. Ông Putin nhấn mạnh sẽ thực hiện mọi bước cần thiết để bảo vệ vùng này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Trump",
+   "Kaliningrad",
+   "Ukraine",
+   "Ushakov"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "a096d41e5c49cfe1",
+  "url": "https://www.dw.com/en/eu-to-raise-minimum-tobacco-tax-extend-levies-to-vapes/a-80203535?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T18:15:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "EU to raise minimum tobacco tax, extend levies to vapes",
+  "title_vi": "EU nâng thuế tối thiểu với thuốc lá, mở rộng sang thuốc lá điện tử",
+  "summary_vi": "Ngày 11 tháng 12, các bộ trưởng tài chính Liên minh châu Âu nhất trí tăng thuế tiêu thụ tối thiểu với thuốc lá và mở rộng sang sản phẩm nicotine mới như thuốc lá điện tử, túi nicotine. Mức thuế tối thiểu sẽ tăng từ 90 euro lên 200 euro cho mỗi 1.000 điếu vào năm 2032, bắt đầu từ ngày 1 tháng 7 năm 2028. Bộ trưởng Tài chính Ireland Simon Harris nói mục tiêu là bảo vệ sức khỏe người dân, nhất là giới trẻ. EU đặt mục tiêu giảm tỷ lệ hút thuốc xuống dưới 5% dân số vào năm 2040.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "thuế thuốc lá",
+   "thuốc lá điện tử",
+   "Simon Harris"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/economia/2026-12-11/la-ue-sube-los-impuestos-minimos-al-tabaco-y-obliga-a-gravar-los-derivados-de-la-nicotina.html",
+    "title_orig": "La UE sube los impuestos mínimos al tabaco y obliga a gravar los derivados de la nicotina"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0092bbc1bb76102c",
+  "url": "https://www.dw.com/en/trump-says-putin-agreed-to-two-short-ceasefires-with-ukraine/live-80204878?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-11T18:14:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Trump says Putin agreed to two short ceasefires with Ukraine",
+  "title_vi": "Ông Trump nói ông Putin đồng ý hai đợt ngừng bắn ngắn dịp lễ ở Ukraine",
+  "summary_vi": "Ngày 11 tháng 12, Tổng thống Mỹ Donald Trump cho biết sau cuộc điện đàm trực tiếp, Tổng thống Nga Vladimir Putin đã đồng ý hai đợt ngừng bắn ở Ukraine. Đợt thứ nhất từ ngày 31 tháng 12 đến ngày 2 tháng 1, đợt thứ hai từ ngày 6 đến ngày 8 tháng 1. Theo ông Trump, hai bên cũng cân nhắc ngừng bắn từ ngày 24 đến ngày 26 tháng 12. Ông Trump còn nói hai nhà lãnh đạo chốt việc trao đổi 3.404 tù nhân, mỗi bên một nửa, theo thỏa thuận đạt được ở Abu Dhabi. Ukraine chưa xác nhận việc ngừng bắn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Putin",
+   "Ukraine",
+   "ngừng bắn",
+   "trao đổi tù nhân"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2233905",
+    "title_orig": "Trump immediately supports Putin’s ceasefire proposal — Kremlin aide"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+    "title_orig": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté des cessez-le-feu pour les fêtes"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+    "title_orig": "Trump asegura que Putin ha accedido a una tregua de Navidad en Ucrania"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+    "title_orig": "Trump says Russia's Putin has agreed to a holiday ceasefire"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5",
+    "title_orig": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": "Các báo như DW, Reuters, CNN, Le Monde, El País và South China Morning Post chủ yếu đưa tin theo lời ông Trump về ngừng bắn dịp lễ. Le Monde và El País nhấn mạnh yếu tố lễ hội, Giáng sinh. TASS của Nga dẫn trợ lý Điện Kremlin nói ông Trump ủng hộ ngay đề xuất ngừng bắn của ông Putin, tức nhấn mạnh đây là đề xuất của phía Nga."
+ },
+ {
+  "id": "f65be790165a2f69",
+  "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T18:14:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "U.S. Oil Rig Count Inches Up Just as Prices Crash",
+  "title_vi": "Số giàn khoan dầu của Mỹ tăng nhẹ khi giá dầu giảm mạnh",
+  "summary_vi": "Ngày 11 tháng 12, hãng Baker Hughes công bố tổng số giàn khoan dầu khí đang hoạt động ở Mỹ là 608, tăng 60 so với cùng kỳ năm trước. Trong đó có 472 giàn khoan dầu, 126 giàn khoan khí và 10 giàn loại khác. Cùng ngày, giá dầu Brent giảm 5,66% xuống 85,08 USD một thùng, dầu WTI giảm 5,75% xuống 77,20 USD. Sản lượng dầu thô hàng tuần của Mỹ đạt kỷ lục 14,215 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giàn khoan",
+   "Baker Hughes",
+   "giá dầu",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0b2276296463922c",
+  "url": "https://tass.com/economy/2233913",
+  "source_id": "tass",
+  "published_at": "2026-12-11T18:12:49+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Russia’s GDP reached $734.7 bln in Q3 2026 — statistics",
+  "title_vi": "GDP của Nga quý 3 năm 2026 đạt 734,7 tỷ USD",
+  "summary_vi": "Ngày 11 tháng 12, Cơ quan Thống kê Liên bang Nga Rosstat công bố ước tính đầu tiên: GDP quý 3 năm 2026 đạt 60,814 nghìn tỷ rúp, tương đương 734,7 tỷ USD theo giá hiện hành. Khối lượng GDP tăng 1% so với cùng kỳ, còn chỉ số giảm phát GDP tăng 10,1%. Tính chung chín tháng đầu năm, GDP đạt 166,85 nghìn tỷ rúp, khoảng 2 nghìn tỷ USD, tăng 0,8%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "GDP",
+   "Rosstat",
+   "quý 3"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9ed6bb00cce3779",
+  "url": "https://tass.com/economy/2233907",
+  "source_id": "tass",
+  "published_at": "2026-12-11T18:06:16+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Startup operations to kick off at Akkuyu plant unit 1 in December — Rosatom",
+  "title_vi": "Rosatom: Tổ máy số 1 nhà máy điện hạt nhân Akkuyu sẽ khởi động chạy thử trong tháng 12",
+  "summary_vi": "Ngày 11 tháng 12, Tổng giám đốc Tập đoàn năng lượng nguyên tử Nga Rosatom Alexey Likhachev cho biết việc khởi động tổ máy số 1 nhà máy điện hạt nhân Akkuyu ở Thổ Nhĩ Kỳ dự kiến bắt đầu trước cuối năm. Ông nói đội ngũ nhân viên đang làm việc không nghỉ để khởi động trong tháng 12. Theo ông, đại dịch Covid-19 và gián đoạn nguồn cung là những khó khăn của dự án. Rosatom cũng đang thảo luận với chính phủ và các đối tác Thổ Nhĩ Kỳ về các bước phát triển tiếp theo của ngành điện hạt nhân nước này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Rosatom",
+   "Akkuyu",
+   "Thổ Nhĩ Kỳ",
+   "điện hạt nhân"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f63238c89e424cb6",
+  "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+  "source_id": "france24",
+  "published_at": "2026-12-11T18:02:58+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+  "title_vi": "Tân Thủ tướng Israel Eisenkot cam kết tăng quân số, gặp ông Netanyahu",
+  "summary_vi": "Ngày 11 tháng 12, ngày đầu tiên làm việc trọn vẹn, tân Thủ tướng Israel Gadi Eisenkot cam kết mở rộng quân đội và lực lượng dự bị. Ông cũng gặp người tiền nhiệm Benjamin Netanyahu, nay là lãnh đạo phe đối lập. Ông Eisenkot nhậm chức tối 10 tháng 12 sau khi chính phủ thiểu số được quốc hội phê chuẩn. Liên minh của ông bất đồng sâu về nghĩa vụ quân sự của nam giới cực đoan chính thống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Eisenkot",
+   "Netanyahu",
+   "Israel",
+   "quân đội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5932dfdd0bdaa736",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T17:55:42+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
+  "title_vi": "Trước Trung Quốc, châu Âu khó làm Bắc Kinh lắng nghe dù nỗ lực ngoại giao",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, trong một tuần, Thủ tướng Ba Lan Donald Tusk cùng các ngoại trưởng Đức và Pháp đã đến Bắc Kinh. Họ nêu quan điểm châu Âu về mối đe dọa từ Nga và sức ép từ hàng xuất khẩu Trung Quốc lên công nghiệp châu Âu. Châu Âu cũng chuẩn bị các biện pháp bảo vệ để hạn chế làn sóng hàng Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "châu Âu",
+   "Trung Quốc",
+   "Donald Tusk",
+   "xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "629736fbc3bf7008",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/aux-nations-unies-la-succession-d-antonio-guterres-en-terrain-mine_6820752_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T17:50:17+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Aux Nations unies, la succession d’Antonio Guterres en terrain miné",
+  "title_vi": "Cuộc tìm người kế nhiệm ông Guterres ở Liên Hợp Quốc nhiều trắc trở",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo Le Monde cho biết còn 20 ngày nữa là hết nhiệm kỳ của Tổng thư ký Liên Hợp Quốc Antonio Guterres. Tuy vậy, chưa ứng viên nào thực sự thuyết phục được các thành viên thường trực đang chia rẽ của Hội đồng Bảo an.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Antonio Guterres",
+   "Hội đồng Bảo an",
+   "Tổng thư ký"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "079661373ad97b4b",
+  "url": "https://www.spiegel.de/ausland/brasilien-parlament-stimmt-fuer-digitalsteuer-und-nimmt-big-tech-ins-visier-a-fda356aa-a108-4284-9e7f-00ffd5b9083d#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T17:34:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Brasilien: Parlament stimmt für Digitalsteuer und nimmt Big-Tech ins Visier",
+  "title_vi": "Quốc hội Brazil thông qua thuế kỹ thuật số, nhắm vào các hãng công nghệ lớn",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo Der Spiegel cho biết quốc hội Brazil đã bỏ phiếu thông qua thuế kỹ thuật số. Theo đó, các tập đoàn internet sắp phải nộp 5% doanh thu. Nhiều nước đã áp dụng khoản thu tương tự, và báo này nhận định quyết định của Brazil có thể gây căng thẳng với Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Brazil",
+   "thuế kỹ thuật số",
+   "Big Tech",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2100153ef0676772",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T17:30:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+  "title_vi": "Sinopec: Nhu cầu dầu của Trung Quốc đã qua đỉnh",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, viện nghiên cứu của Sinopec, hãng lọc dầu lớn nhất Trung Quốc và châu Á, cho rằng nhu cầu dầu của Trung Quốc có thể đã đạt đỉnh từ năm 2025. Giá dầu tăng vọt trong cuộc chiến Iran đã thúc đẩy người dân chuyển sang xe điện. Sinopec dự báo tiêu thụ dầu năm 2026 giảm kỷ lục 8%, xăng giảm 9,8% và diesel giảm 11,9%. Năm 2027 tiêu thụ dầu phục hồi nhẹ lên 720 triệu tấn nhưng không về lại mức đỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Sinopec",
+   "Trung Quốc",
+   "nhu cầu dầu",
+   "xe điện"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e8203642270a381",
+  "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T17:28:49+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
+  "title_vi": "Tòa phúc thẩm Mỹ chặn Lầu Năm Góc trừng phạt Thượng nghị sĩ Mark Kelly",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, một tòa phúc thẩm Mỹ đã chặn việc Lầu Năm Góc trừng phạt Thượng nghị sĩ Mark Kelly vì phát biểu về quân đội. Phán quyết củng cố quyền tự do ngôn luận của các cựu quân nhân Mỹ khi chỉ trích chính sách của chính phủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mark Kelly",
+   "Lầu Năm Góc",
+   "tòa phúc thẩm",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5",
+    "title_orig": "US court blocks punishment of Senator Mark Kelly over troop remarks"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1ff20905d674afb2",
   "url": "https://vtv.vn/eu-siet-quan-ly-hang-hoa-ban-truc-tuyen-100261211205452758.htm",
   "source_id": "vtv",
@@ -169,6 +500,28 @@
    "Lana Nusseibeh",
    "Guterres",
    "UAE"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8d20747ed8e669fa",
+  "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T17:20:13+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
+  "title_vi": "Human Rights Watch đề nghị điều tra cáo buộc tội ác chiến tranh ở Tigray, Ethiopia",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Tổ chức Theo dõi Nhân quyền (Human Rights Watch) kêu gọi điều tra các cáo buộc tội ác chiến tranh ở vùng Tigray của Ethiopia. Tổ chức này nói quân đội Ethiopia nã pháo vào Alamata và Maichew, làm ít nhất 62 dân thường thiệt mạng hoặc bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Human Rights Watch",
+   "Ethiopia",
+   "Tigray",
+   "tội ác chiến tranh"
   ],
   "importance": 5,
   "related": [],
@@ -517,7 +870,13 @@
    "chính phủ đóng cửa"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IVjFMMnVQR01STGhiWk1PVHYyZHlIcU5BOGV5VXg4THlYN0FTVGJXZ0UwQlVHeTd6SEtVeWE5TFZ4RkNyVmpzWHhxUFNVUFotLUVnVzBsd3YzR2tUcXotWFgwZS1JeV9CS3ZpZnQ5UGtETmhId0tOanM5TQ?oc=5",
+    "title_orig": "Senate takes key step toward averting a midnight government shutdown"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -632,6 +991,50 @@
   "perspectives": null
  },
  {
+  "id": "90a05be8d6f663de",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9NSXMwalhvN09kTGpWMUVxbDZDQVhQN2FZLS0xMEEyT25raWVXX2xNV1VtcTIxN1B1OFZHQTQ1RzZvV3lwVGNYUkE3QWJrUTA5X2RMYkQ3ek45RXBMUFR3azdlMkZ4M3d3R0JmQzBVVENOQVZaX1lhTElYWXg2TVN4ZGhmU2syRWwzdG9FbEViTi02clloWENhRjZHd3gtM3c?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T14:53:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
+  "title_vi": "Stellantis hủy việc bán nhà máy ô tô ngừng hoạt động ở Canada dù chuyển sản xuất Jeep sang Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng AP cho biết tập đoàn Stellantis đã đảo ngược quyết định bán một nhà máy ô tô đang ngừng hoạt động ở Canada, dù kế hoạch sản xuất xe Jeep được chuyển sang Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Stellantis",
+   "Canada",
+   "Jeep",
+   "nhà máy ô tô"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e3a82c43b28055c9",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T14:51:20+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
+  "title_vi": "Houthi ở Yemen dọa tấn công các tòa tháp ở thủ đô Saudi Arabia và cảng Jeddah",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Reuters cho biết lực lượng Houthi ở Yemen đe dọa nhắm vào các tòa tháp ở thủ đô Saudi Arabia và cảng Jeddah.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Yemen",
+   "Saudi Arabia",
+   "Jeddah"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ce01d00c1cd9d71f",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5",
   "source_id": "reuters",
@@ -671,6 +1074,50 @@
    "trừng phạt"
   ],
   "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f76cf4ebd9ba2e62",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3VZQ0hnaDJLYVdBbWlkWjlGNE16cnJTRU9iV3lOcTBJSGVrSGVJcUhDajV5eWJzcVZpQ09PejhXcDJoYWJiWklOSmkxZkRDVF92R2FvYUNlcjlmMVNfU1dxc1N2VWxRMnliZDN3Q3dOWkdqdFNWcW1RQ1hROEJwdGVmSnpKQWtINXRZXzV4ZjhHZ0s5b3BtcU5n?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T13:16:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "Trump mixes his properties with the presidency for the G20, and some decry ‘bad optics’",
+  "title_vi": "Ông Trump gắn bất động sản riêng với hội nghị G20, bị chỉ trích vì hình ảnh không đẹp",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng AP cho biết Tổng thống Mỹ Donald Trump đưa các bất động sản của gia đình vào việc tổ chức hội nghị thượng đỉnh G20. Một số người chỉ trích đây là hình ảnh không đẹp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "G20",
+   "bất động sản",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f94f6b18ae3ea54b",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPbWdzR0h5c0FPemNDM2FVUXFmdFRVMXZPREFLbTZ3VGlFY3g0U2RWT2JOSzg2bS1rQ1ZiR3ZDamZPYng4TUlyRzZ3ZHhaZkJvMGRYTEphNWl0UQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-11T10:23:00+00:00",
+  "fetched_at": "2026-12-11T18:27:29.828203+00:00",
+  "title_orig": "2027 China Coal Trade Conference Held in Qingdao, Shandong",
+  "title_vi": "Hội nghị thương mại than Trung Quốc 2027 diễn ra tại Thanh Đảo, Sơn Đông",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hội nghị thương mại than Trung Quốc 2027 đã được tổ chức tại Thanh Đảo, tỉnh Sơn Đông.",
+  "category": "kinh-te",
+  "keywords": [
+   "than",
+   "Trung Quốc",
+   "Thanh Đảo",
+   "Sơn Đông"
+  ],
+  "importance": 4,
   "related": [],
   "focus": true,
   "story": null,
