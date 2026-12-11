@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-11T00:27:31.803642+00:00",
+ "updated_at": "2026-12-11T01:27:38.180112+00:00",
  "run": {
-  "fetched": 425,
-  "new": 71,
-  "ranked": 71,
-  "selected": 18,
-  "summarized": 18,
+  "fetched": 410,
+  "new": 83,
+  "ranked": 83,
+  "selected": 23,
+  "summarized": 23,
   "provider": "claude_cli",
-  "source_errors": 0,
-  "merged_into_existing": 2,
+  "source_errors": 1,
+  "merged_into_existing": 3,
   "podcasts": [],
-  "duration_s": 57.4
+  "duration_s": 104.4
  },
  "source_status": {
   "vnexpress": {
@@ -22,8 +22,8 @@
    "error": null
   },
   "thanhnien": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "ReadTimeout"
   },
   "vietnamplus": {
    "count": 15,

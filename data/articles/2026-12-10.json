@@ -1141,7 +1141,13 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/eu-dat-thoa-thuan-lap-schengen-quan-su-tao-thuan-loi-cho-trien-khai-luc-luong-post1153907.vnp",
+    "title_orig": "EU đạt thỏa thuận lập “Schengen quân sự” tạo thuận lợi cho triển khai lực lượng"
+   }
+  ],
   "focus": false
  },
  {
@@ -1398,7 +1404,13 @@
    "chứng khoán"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/11/les-marches-chutent-a-wall-street-apres-l-annonce-de-l-augmentation-des-taux-directeurs-par-la-fed_6820478_3234.html",
+    "title_orig": "Les marchés chutent à Wall Street après l’annonce de l’augmentation des taux directeurs par la Fed"
+   }
+  ],
   "focus": false
  },
  {
@@ -2937,7 +2949,13 @@
    "Ủy ban châu Âu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/economy/trade/eu-aims-new-trade-tools-at-china-as-critics-doubt-effectiveness",
+    "title_orig": "EU aims new trade tools at China as critics doubt effectiveness"
+   }
+  ],
   "focus": false
  },
  {

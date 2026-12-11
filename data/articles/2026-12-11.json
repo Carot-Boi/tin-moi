@@ -1,5 +1,411 @@
 [
  {
+  "id": "0c838504c2ef17b9",
+  "url": "https://vtv.vn/nhu-cau-dien-nam-2027-co-the-vuot-400-ty-kwh-100261210223848831.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T01:27:39.396667+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Nhu cầu điện năm 2027 có thể vượt 400 tỷ kWh",
+  "title_vi": "Nhu cầu điện năm 2027 có thể vượt 400 tỷ kWh",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Bộ Công Thương vừa phê duyệt ba phương án vận hành hệ thống điện quốc gia năm 2027. Phương án cơ sở dự báo nhu cầu điện hơn 395 tỷ kWh, và có thể lên gần 408 tỷ kWh theo kịch bản kiểm tra cao điểm mùa khô. Bộ yêu cầu đẩy nhanh các dự án nguồn và lưới điện trọng điểm. Ngành điện đặt mục tiêu lắp pin lưu trữ tổng công suất 805 MW trước ngày 30 tháng 4 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "nhu cầu điện",
+   "Bộ Công Thương",
+   "2027",
+   "pin lưu trữ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fb6bfbad3bb28fed",
+  "url": "https://vtv.vn/to-chuc-vung-nguyen-lieu-nang-gia-tri-xuat-khau-trai-cay-100261210215912228.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T01:27:39.396667+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Tổ chức vùng nguyên liệu, nâng giá trị xuất khẩu trái cây",
+  "title_vi": "Tổ chức vùng nguyên liệu, nâng giá trị xuất khẩu trái cây",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, xuất khẩu rau quả 11 tháng năm 2026 đạt 9,32 tỷ USD, tăng 20% so với cùng kỳ. Đại diện Cục Trồng trọt và Bảo vệ thực vật cho rằng sản xuất cây ăn quả vẫn phân tán, quy mô nhỏ, liên kết chưa bền vững và chất lượng chưa đồng đều. Ngành cần chuyển từ phát triển chiều rộng sang chiều sâu, hình thành các vùng nguyên liệu tập trung, đáp ứng đơn hàng xuất khẩu dài hạn.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất khẩu rau quả",
+   "vùng nguyên liệu",
+   "sầu riêng",
+   "cây ăn quả"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c94a7eaa06ecb50b",
+  "url": "https://vtv.vn/eu-de-xuat-ap-thue-moi-voi-buu-kien-nho-100261210202230907.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T01:27:39.396667+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "EU đề xuất áp thuế mới với bưu kiện nhỏ",
+  "title_vi": "EU đề xuất áp thuế mới với bưu kiện nhỏ",
+  "summary_vi": "Ngày 10 tháng 12, Liên minh châu Âu đề xuất áp một loại thuế mới đối với các bưu kiện nhỏ, nhằm ngăn dòng sản phẩm nguy hiểm và hàng giả. Theo số liệu chính thức, gần 6 tỷ bưu kiện nhỏ đã vào EU trong năm ngoái, phần lớn từ Trung Quốc. Phó Chủ tịch Ủy ban châu Âu Stéphane Séjourné cho biết năm 2025 các nước thành viên chỉ kiểm tra 65 sản phẩm trên một triệu sản phẩm nhập khẩu. Loại thuế mới sẽ áp dụng bên cạnh khoản phí 3 euro với bưu kiện dưới 150 euro, có hiệu lực từ tháng 7. Mức thuế cụ thể chưa được quyết định.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "bưu kiện nhỏ",
+   "thuế",
+   "Stéphane Séjourné",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b465f6ccd3e50d9b",
+  "url": "https://tuoitre.vn/gia-vang-hom-nay-11-12-vang-the-gioi-giam-manh-nhat-trong-hon-mot-thang-sjc-van-1365-trieu-dong-luong-100261211071348135.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T01:27:38.180112+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
+  "title_vi": "Giá vàng 11/12: Vàng thế giới giảm mạnh nhất hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
+  "summary_vi": "Lúc khoảng 7 giờ sáng 11 tháng 12, giá vàng thế giới quanh 3.665 USD một ounce, giảm gần 112 USD, tương đương 2,95% trong 24 giờ. Giá đã mất hơn 185 USD so với đỉnh sau cuộc họp của Fed. Trong nước, vàng miếng SJC niêm yết 132,5 triệu đồng mua vào và 136,5 triệu đồng một lượng bán ra, không đổi. Giá vàng thế giới quy đổi thấp hơn SJC khoảng 20,7 triệu đồng một lượng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "Fed",
+   "vàng thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e25efb6bb42c82b2",
+  "url": "https://tuoitre.vn/doc-nhanh-11-12-chung-khoan-my-giam-manh-mot-cong-ty-than-tinh-tra-co-tuc-254-100261211064046924.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T01:27:38.180112+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Đọc nhanh 11-12: Chứng khoán Mỹ giảm mạnh, một công ty than tính trả cổ tức 254%",
+  "title_vi": "Đọc nhanh 11/12: Chứng khoán Mỹ giảm mạnh, một công ty than tính trả cổ tức 254%",
+  "summary_vi": "Phiên 10 tháng 12, Dow Jones mất 3,13% xuống 49.148,59 điểm, S&P 500 giảm 2,91% và Nasdaq giảm 3,03% do lo ngại đầu tư vào trí tuệ nhân tạo. CPI Mỹ tháng 11 giảm 0,1% so với tháng trước nhưng tăng 3,7% so với cùng kỳ. Trong nước, VN-Index tăng nhẹ 0,05 điểm lên 1.672,03 điểm. Cổ phiếu Hoa Sen tăng trần sau thông tin muốn mua lại tối đa 100 triệu cổ phiếu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Mỹ",
+   "VN-Index",
+   "Hoa Sen",
+   "CPI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93df04003cec7d09",
+  "url": "https://tuoitre.vn/tin-tuc-the-gioi-11-12-tan-thu-tuong-israel-cong-bo-noi-cac-nvidia-cam-ket-thay-doi-cach-ban-chip-100261211061529148.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T01:27:38.180112+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Tin tức thế giới 11-12: Tân thủ tướng Israel công bố nội các; Nvidia cam kết thay đổi cách bán chip",
+  "title_vi": "Tin thế giới 11/12: Tân thủ tướng Israel công bố nội các; Nvidia cam kết đổi cách bán chip",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Quốc hội Israel thông qua chính phủ của ông Gadi Eisenkot, người trở thành tân Thủ tướng và công bố nội các. Ông Avigdor Liberman làm Bộ trưởng Quốc phòng, ông Yair Lapid làm Ngoại trưởng. Ngày 10 tháng 12, CEO Nvidia Jensen Huang cam kết cải tổ cách bán chip AI để ngăn việc chuyển hướng sang Trung Quốc. NBC News đưa tin Bộ Tư lệnh Không gian mạng Mỹ bị tấn công mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Eisenkot",
+   "Nvidia",
+   "Bộ Tư lệnh Không gian mạng Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d4e3e3d64845ba23",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13Umk5dVVJSnZweDhyNXJRX1FVQnRTTG5RMlZCc1dvdVRXNVBKNkc5ZC1EbmZGUThrVHVNQzRHQ2pHWGdVeG1PZ0VnSzhwOXlES2FsdFRYa1QwUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-11T01:18:39+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "BREAKING NEWS: Japan to take decisive action anytime vs. yen's slide: finance minister",
+  "title_vi": "Nhật Bản sẵn sàng hành động quyết liệt khi đồng yen mất giá",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng tin Kyodo cho biết Bộ trưởng Tài chính Nhật Bản tuyên bố Nhật Bản sẽ hành động quyết liệt vào bất cứ lúc nào trước đà giảm giá của đồng yen.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "đồng yen",
+   "Bộ trưởng Tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b96c85e862a7e6e4",
+  "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
+  "source_id": "france24",
+  "published_at": "2026-12-11T01:14:34+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+  "title_vi": "Giám đốc Nvidia cam kết siết kiểm soát để ngăn chip bị đưa lậu sang Trung Quốc",
+  "summary_vi": "Ngày 10 tháng 12 (giờ Mỹ), Giám đốc điều hành Nvidia Jensen Huang cam kết thay đổi cách cung cấp hệ thống AI cho khách hàng điện toán đám mây để ngăn chip bị chuyển trái phép sang Trung Quốc. Ông phát biểu trước phiên điều trần kín của Ủy ban Tình báo Hạ viện Mỹ. Theo kế hoạch, Nvidia giữ quyền sở hữu hệ thống, kiểm tra định kỳ và dùng công nghệ xác minh danh tính, vị trí chip. Nghị sĩ Jim Himes gọi mối quan hệ của ông Huang với bà Alice Huang, người bị nghi có liên hệ tình báo Trung Quốc, là thất bại phản gián nghiêm trọng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "chip AI",
+   "Trung Quốc",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/11/nvidia-auditionne-par-le-congres-jensen-huang-promet-de-meilleurs-controles-pour-eviter-le-detournement-de-puces_6820477_3210.html",
+    "title_orig": "Nvidia : auditionné par le Congrès, Jensen Huang promet de meilleurs contrôles pour éviter le détournement de puces"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c74114a7a456efcf",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1NwMlZOOUtGNTdkem5rV3J2WmlFZ1ZGRUpyOWxXTjY2d3NIUXEtU2R4Z1pLMDl5ZEFpTHo2ZGE3elBZTTU3dFlZLTRENGExdEgwZnIydFRTeVNVcW01V3FoN1RsSnAwa1NfQWszRU4tRWNVLVpaRGFibkhSNlNTTjNGbDVnRHVLdmw1ZQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T01:11:00+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Giá xăng dầu giảm, kéo giảm giá hàng hóa và dịch vụ",
+  "title_vi": "Giá xăng dầu giảm, kéo giảm giá hàng hóa và dịch vụ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giá xăng dầu giảm đã kéo giá hàng hóa và dịch vụ giảm theo.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "hàng hóa",
+   "dịch vụ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "729fb903edf1c032",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdk1qZlZOYklCa3ZldHBWSnVOMTJnOGs5M2gxaDVtNHVRRVVJd0ZTdnRqRHhvMHlGQ2Z1ZlpxSWk1eGxqSnFtMlp5RFRFbkJRdHd2WmRrN0lXWGNyaXVfVk95SmtqVzlkdzlzbndzei04WTJzUlZtNERiTDRDTmNZamFRckFYdVhZRGM2aTN3d3dlb2szeUYwMw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T01:05:00+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít",
+  "title_vi": "Giá xăng dầu ngày 11/12: Thế giới trái chiều, dầu diesel dưới 24.000 đồng/lít",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, giá xăng dầu thế giới biến động trái chiều. Giá dầu diesel trong nước ở dưới mức 24.000 đồng một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu diesel",
+   "trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "3b780e1575512815",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T01:00:00+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
+  "title_vi": "Standard Chartered: Việc tích trữ chiến lược sẽ đỡ giá dầu năm 2027",
+  "summary_vi": "Trong báo cáo gửi khách hàng ngày 8 tháng 12, ngân hàng Standard Chartered dự báo giá dầu và đồng tiếp tục giảm sang năm 2027. Tuy vậy, các nhà máy lọc dầu và nhà nhập khẩu kim loại vẫn phải trả giá cao để có hàng thực. Ngân hàng ước tính việc Trung Quốc và Mỹ mua dự trữ có thể vượt 500.000 thùng mỗi ngày trong năm 2027. Saudi Aramco đã giảm giá dầu Arab Light cho khách châu Á 8 USD một thùng so với mức trung bình Oman/Dubai cho tháng 1.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Standard Chartered",
+   "giá dầu",
+   "dự trữ chiến lược",
+   "giá đồng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5eb3084d2e6b77b6",
+  "url": "https://www.vietnamplus.vn/hoi-nghi-thuong-dinh-g20-thuc-day-tang-truong-va-duy-tri-doi-thoai-toan-cau-post1153910.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T00:52:33+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Hội nghị Thượng đỉnh G20: Thúc đẩy tăng trưởng và duy trì đối thoại toàn cầu",
+  "title_vi": "Thượng đỉnh G20 tại Mỹ: Thúc đẩy tăng trưởng và duy trì đối thoại toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hội nghị Thượng đỉnh G20 lần thứ 21 sẽ diễn ra ngày 14 và 15 tháng 12 tại bang Florida, Mỹ. Với tư cách chủ tịch G20 năm 2026, Mỹ đưa ra ba ưu tiên: giảm gánh nặng quy định, bảo đảm chuỗi cung ứng năng lượng chi phí hợp lý và an ninh, cùng đổi mới sáng tạo về trí tuệ nhân tạo và công nghệ mới nổi. G20 hiện đại diện khoảng 85% GDP và 70% dân số toàn cầu. Các chuyên gia Trung tâm Nghiên cứu Chiến lược và Quốc tế cho rằng Washington muốn thu hẹp chương trình nghị sự về các vấn đề kinh tế có thể tạo kết quả cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "G20",
+   "Mỹ",
+   "Florida",
+   "tăng trưởng",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0943b1ac6e92df91",
+  "url": "https://tass.com/politics/2233345",
+  "source_id": "tass",
+  "published_at": "2026-12-11T00:47:01+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Control over Zelyonaya Dolina to enable Russian troops to advance to Zaporozhye city",
+  "title_vi": "Chuyên gia Nga: kiểm soát Zelyonaya Dolina giúp tiến về thành phố Zaporozhye",
+  "summary_vi": "Ngày 10 tháng 12, Bộ Quốc phòng Nga thông báo lực lượng Nhóm tác chiến phía Đông đã kiểm soát khu dân cư Zelyonaya Dolina ở vùng Dnepropetrovsk. Ngày 11 tháng 12, chuyên gia quân sự Andrey Marochko nói với hãng TASS rằng việc này giúp mở rộng vùng đệm và tiến về thành phố Zaporozhye. Theo ông, quân Nga cũng làm gián đoạn một số tuyến tiếp tế của đối phương giữa hai vùng Zaporozhye và Dnepropetrovsk.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Zelyonaya Dolina",
+   "Zaporozhye",
+   "TASS"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "3b26068e5a2a7584",
+  "url": "https://www.vietnamplus.vn/my-tham-hut-ngan-sach-tang-len-gan-183-ty-usd-trong-thang-112026-post1153905.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T00:44:08+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Mỹ: Thâm hụt ngân sách tăng lên gần 183 tỷ USD trong tháng 11/2026",
+  "title_vi": "Thâm hụt ngân sách Mỹ tăng lên gần 183 tỷ USD trong tháng 11",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, thâm hụt ngân sách liên bang Mỹ tháng 11 năm 2026 là 182,6 tỷ USD, cao hơn mức 173,3 tỷ USD cùng kỳ năm trước. Hai tháng đầu năm tài chính 2027, thâm hụt đạt 586,6 tỷ USD, tăng 28,2%. Thu ngân sách tháng 11 là 357,1 tỷ USD, trong đó thuế quan 19,9 tỷ USD. Chi tiêu tăng chủ yếu do trả lãi nợ công và các khoản chi an sinh xã hội, quốc phòng, Medicare. Ngày 10 tháng 12, Văn phòng Ngân sách Quốc hội dự báo thâm hụt trung bình 2.400 tỷ USD mỗi năm giai đoạn 2027–2036.",
+  "category": "tai-chinh",
+  "keywords": [
+   "thâm hụt ngân sách",
+   "Mỹ",
+   "Scott Bessent",
+   "CBO"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0c92a59b096fdc55",
+  "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-des-frappes-russes-signalees-a-kiev-dnipro-et-zaporijia-le-gouverneur-de-la-banque-centrale-ukrainienne-demissionne_6818765_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T00:37:20+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : des frappes russes signalées à Kiev, Dnipro et Zaporijia ; le gouverneur de la banque centrale ukrainienne démissionne",
+  "title_vi": "Nga tấn công Kiev, Dnipro, Zaporijia; thống đốc ngân hàng trung ương Ukraine từ chức",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, các cuộc tấn công của Nga được ghi nhận tại Kiev, Dnipro và Zaporijia. Ông Andriy Pyshnyy, người đứng đầu Ngân hàng Quốc gia Ukraine từ tháng 10 năm 2022, đã từ chức. Trong lá thư công bố ngày 10 tháng 12, ông nói lý do là bất đồng với Tổng thống Volodymyr Zelensky nhưng không nêu rõ bất đồng đó là gì.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Andriy Pyshnyy",
+   "Zelensky",
+   "ngân hàng trung ương"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "00dff4f7472db4fc",
+  "url": "http://www.asahi.com/articles/ASVDC02RQVDCULFA001M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-11T00:33:51+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "日経平均、一時2000円安 米市場でのAI投資への不安が波及",
+  "title_vi": "Nikkei giảm tới 2.000 yên vì lo ngại đầu tư AI tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, chỉ số Nikkei của thị trường chứng khoán Tokyo có lúc giảm 2.000 điểm. Báo Asahi Shimbun cho biết nguyên nhân là lo ngại về đầu tư vào trí tuệ nhân tạo trên thị trường Mỹ lan sang Nhật Bản.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nikkei",
+   "chứng khoán Nhật Bản",
+   "AI",
+   "thị trường Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9eecb5bedc0a5ebe",
+  "url": "https://en.yna.co.kr/view/AEN20261211001551320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-11T00:31:14+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "(LEAD) Seoul stocks open sharply lower on AI funding, rate hike fears",
+  "title_vi": "Chứng khoán Seoul mở cửa giảm mạnh vì lo ngại vốn cho AI và tăng lãi suất",
+  "summary_vi": "Sáng 11 tháng 12, chỉ số KOSPI của Hàn Quốc mở cửa giảm 214,64 điểm, tương đương 4,01%, còn 5.136,45 điểm lúc 9 giờ 15. Sở giao dịch phải tạm dừng giao dịch chương trình trong năm phút. Phố Wall hôm trước giảm do lo ngại nguồn vốn cho hạ tầng trí tuệ nhân tạo và khả năng Fed tiếp tục tăng lãi suất. Samsung Electronics giảm 4,92%, SK hynix giảm 7,02%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Seoul",
+   "Phố Wall",
+   "Fed",
+   "AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "77e0b8ef811f1e73",
+  "url": "https://www.vietnamplus.vn/gia-dau-the-gioi-bien-dong-trai-chieu-truoc-lo-ngai-rui-ro-nguon-cung-post1153904.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T00:27:39+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Giá dầu thế giới biến động trái chiều trước lo ngại rủi ro nguồn cung",
+  "title_vi": "Giá dầu thế giới biến động trái chiều trước lo ngại rủi ro nguồn cung",
+  "summary_vi": "Ngày 10 tháng 12, giá dầu Brent giao kỳ hạn chốt phiên tăng 48 xu Mỹ, tương đương 0,5%, lên 90,18 USD một thùng do lo ngại các vụ tấn công tàu chở dầu tại Trung Đông. Dầu WTI của Mỹ giảm 10 xu, xuống 81,91 USD một thùng. Triển vọng dư cung vẫn gây sức ép lên giá. Cơ quan Thông tin Năng lượng Mỹ cho biết dự trữ dầu thô nước này tăng 2,4 triệu thùng, lên 424,6 triệu thùng trong tuần kết thúc ngày 4 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "WTI",
+   "Trung Đông",
+   "OPEC"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1b1a9122987c6f9f",
   "url": "https://tuoitre.vn/gia-vang-mat-toi-113-usd-ounce-sau-khi-my-cong-bo-cpi-thang-11-10026121100475317.htm",
   "source_id": "tuoitre",
@@ -123,6 +529,28 @@
   "perspectives": null
  },
  {
+  "id": "291cc3712ca6fd9d",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-my-dien-dam-moi-tan-thu-tuong-israel-toi-nha-trang-20261211065710228.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T00:11:54+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Tổng thống Mỹ điện đàm, mời tân Thủ tướng Israel tới Nhà Trắng",
+  "title_vi": "Tổng thống Mỹ điện đàm, mời tân Thủ tướng Israel tới Nhà Trắng",
+  "summary_vi": "Ngày 10 tháng 12, Quốc hội Israel phê chuẩn chính phủ mới do ông Gadi Eisenkot đứng đầu với 58 phiếu thuận, 50 phiếu chống và 11 phiếu trắng. Ông Eisenkot trở thành Thủ tướng thứ 15 của Israel, chấm dứt liên minh cầm quyền của ông Benjamin Netanyahu. Tổng thống Mỹ Donald Trump nói với Axios rằng ông đã điện đàm, chúc mừng và mời ông Eisenkot đến Nhà Trắng. Ông Eisenkot dự kiến gặp ông Trump tại Mỹ trong những tuần tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Donald Trump",
+   "Nhà Trắng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "df786dbb51fac53d",
   "url": "https://en.yna.co.kr/view/AEN20261211001700320",
   "source_id": "yonhap",
@@ -137,6 +565,28 @@
    "Hàn Quốc",
    "chứng khoán",
    "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5e3f74f439e140e7",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T00:11:13+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+  "title_vi": "Tân lãnh đạo Israel mở ra cơ hội cho ông Trump về Gaza và ngoại giao với Iran",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng tin Reuters nhận định nhà lãnh đạo mới của Israel đem lại cho Tổng thống Mỹ Donald Trump những cơ hội về vấn đề Gaza và ngoại giao với Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Iran",
+   "Donald Trump"
   ],
   "importance": 6,
   "related": [],
@@ -227,6 +677,28 @@
   "focus": false,
   "story": null,
   "perspectives": "Thanh Niên nhấn mạnh việc ông Huang nhận sai lầm cá nhân và các chi tiết trong phiên điều trần. France 24 và Nikkei Asia tập trung vào kế hoạch cải tổ bán chip nhằm ngăn chip chuyển sang Trung Quốc, Nikkei nêu thêm bối cảnh sức ép từ Quốc hội Mỹ. VTV đưa góc độ khác là mức lương cơ bản 1 USD một năm của ông."
+ },
+ {
+  "id": "063988f4376b27f1",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T00:05:00+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
+  "title_vi": "Thái tử Saudi Arabia sẽ không dự thượng đỉnh G20 ở Florida khi Houthi tăng tấn công",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, hãng tin AP cho biết Thái tử Saudi Arabia sẽ không dự Hội nghị Thượng đỉnh G20 tại Florida, Mỹ. Tin nói điều này diễn ra khi các cuộc tấn công của lực lượng Houthi nhằm vào vương quốc này leo thang.",
+  "category": "the-gioi",
+  "keywords": [
+   "Saudi Arabia",
+   "Thái tử",
+   "G20",
+   "Houthi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "6be20b71596bc30b",
@@ -452,6 +924,34 @@
   "perspectives": null
  },
  {
+  "id": "c11d51163c907382",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-10T23:22:15+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "US House backs resolution seeking to end Iran war",
+  "title_vi": "Hạ viện Mỹ thông qua nghị quyết đòi chấm dứt chiến sự với Iran",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hạ viện Mỹ đã thông qua nghị quyết nhằm chấm dứt cuộc chiến với Iran. Theo CNN, có bốn nghị sĩ Cộng hòa cùng bỏ phiếu với đảng Dân chủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "Iran",
+   "Trump",
+   "nghị quyết"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMNURtVnpaaklENFdRclQ2VmVjc1BpQ0FxSkQxUUVjVUdtRV9HNTZVeVM3OU4wMEFtVWJWUk14ZlgzLXl2Rkk2eFZ1R0JKZjdkZ3VNaDVyTzNqeHAxZmVNYmFTbWExbFpNU3ZwSlFZWnJvWEcwUVo0OQ?oc=5",
+    "title_orig": "Four Republicans join Democrats in House vote to rebuke Trump’s war in Iran"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "013adc4cc4dbb0fe",
   "url": "https://www.vietnamplus.vn/doanh-nghiep-trung-quoc-tim-cach-thue-nang-luc-dien-toan-nvidia-tai-my-post1153897.vnp",
   "source_id": "vietnamplus",
@@ -513,6 +1013,28 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a61c976242c63f2",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjY1aFRVZ3FDdjBYOHFBQTlscmhTZ01kakI0cEYtZXF1VnFoSUlqbDcxVDlJem0teFA4dGl6cUlZcndZaWlFRTlXMFdGQnpENG9HOXBuNFFfa0ZzdVM2YkhRbS1qZHhNM3I1ODJjMVJmNGJPZFRnOHpjeTdEdWNLY0VZRUl2bGNZOXZyVk05SUtqemlt?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-10T23:08:36+00:00",
+  "fetched_at": "2026-12-11T01:27:38.180112+00:00",
+  "title_orig": "Defense, surveillance bills stall in US House, a blow to Trump's Republicans",
+  "title_vi": "Các dự luật quốc phòng và giám sát bị đình trệ tại Hạ viện Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, các dự luật về quốc phòng và giám sát bị đình trệ tại Hạ viện Mỹ. Reuters nhận định đây là một đòn giáng vào đảng Cộng hòa của Tổng thống Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "dự luật quốc phòng",
+   "Trump",
+   "đảng Cộng hòa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
