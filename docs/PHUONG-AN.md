@@ -555,5 +555,6 @@ jobs:
 | 2026-12-10 | **Dòng thời gian** (`story`) và **góc nhìn các bên** (`perspectives`, chỉ tin ≥ 3 báo ở ≥ 2 nước) do Claude viết ngay trong bước tóm tắt, không thêm lần gọi AI | Tiết kiệm hạn mức |
 | 2026-12-10 | **Cập nhật mỗi giờ** (cron phút 07; Worker dự phòng phút 27 nếu 50 phút chưa chạy) | Kho công khai nên Actions không giới hạn; tốn thêm hạn mức Pro chút ít |
 | 2026-12-10 | Hỏi đáp AI trên web **chưa làm**: cần Anthropic API trả tiền riêng (gói Pro không phục vụ web trực tiếp) | Chờ chủ dự án quyết |
+| 2026-12-11 | Bộ giọng **`giong-doc/giong_hai_dang.py`** (một file, tự cài VieNeu-TTS, ra MP3/WAV) để dự án khác tải về dùng | Không trùng code với pipeline/voice.py để file đứng riêng được |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

@@ -1,0 +1,35 @@
+name: Thử bộ giọng đọc
+
+# Chạy tay để kiểm tra giong-doc/giong_hai_dang.py vẫn đọc được (tải file MP3 thử trong mục Artifacts).
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Câu đọc thử"
+        default: "Xin chào, đây là giọng Hải Đăng. Giá xăng E5 RON 92 hôm nay là 17.928 đồng một lít."
+
+permissions:
+  contents: read
+
+jobs:
+  thu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Đọc thử
+        env:
+          TEXT: ${{ inputs.text }}
+        run: |
+          cd giong-doc
+          python giong_hai_dang.py "$TEXT" -o thu.mp3
+          python giong_hai_dang.py "$TEXT" -o thu.wav --giong "Ngọc Huyền"
+          ls -la thu.*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: giong-doc-thu
+          path: giong-doc/thu.*
+          retention-days: 7

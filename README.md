@@ -7,6 +7,8 @@ Tự động lấy tin từ các báo lớn trong và ngoài nước, dịch và
 - Phương án chi tiết, kiến trúc, lộ trình: [`docs/PHUONG-AN.md`](docs/PHUONG-AN.md)
 
 Tính năng: 26 báo trong và ngoài nước · Claude chấm điểm, gộp tin trùng sự kiện, dịch/tóm tắt · bản tin sáng/tối kèm **podcast MP3 giọng tự nhiên** (VieNeu-TTS) · nút loa từng tin giọng tự nhiên (đọc sẵn bởi kho công khai [tin-moi-giong](https://github.com/Carot-Boi/tin-moi-giong)) · lọc chủ đề, theo dõi từ khoá, lưu tin, tìm kiếm, lưu trữ 90 ngày · mục ⛽ Xăng dầu có bảng giá (bán lẻ, Brent/WTI, tỷ giá) và báo cáo tuần · dòng thời gian sự kiện · góc nhìn các bên · PWA xem offline · cập nhật tự động mỗi giờ.
+
+Dùng giọng đọc Hải Đăng cho dự án khác: xem [giong-doc/](giong-doc/README.md) (một file Python, tải về là dùng).
 - Nguồn tin: [`config/sources.yaml`](config/sources.yaml) · Cấu hình: [`config/settings.yaml`](config/settings.yaml)
 
 ---
