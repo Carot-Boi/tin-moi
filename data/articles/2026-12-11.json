@@ -1,5 +1,576 @@
 [
  {
+  "id": "a7fc93dde0984627",
+  "url": "https://vtv.vn/cong-bo-lenh-cua-chu-tich-nuoc-ve-19-luat-vua-duoc-thong-qua-100261211140757641.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T09:27:27.351105+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Công bố Lệnh của Chủ tịch nước về 19 luật vừa được thông qua",
+  "title_vi": "Công bố Lệnh của Chủ tịch nước về 19 luật vừa được thông qua",
+  "summary_vi": "Sáng 11 tháng 12, Văn phòng Chủ tịch nước họp báo công bố Lệnh của Chủ tịch nước đối với 19 luật do Quốc hội khóa XVI thông qua tại Kỳ họp thứ 2. Phó Chủ nhiệm Văn phòng Cấn Đình Tài công bố lệnh, đại diện các bộ, ngành giới thiệu điểm mới. Các luật gồm Bộ luật Hình sự, Bộ luật Tố tụng hình sự, Luật An ninh dữ liệu, Luật Nhà ở, Luật Kinh doanh bất động sản và nhiều luật khác. Bộ luật Hình sự 2026 có 25 chương, 417 điều, mở rộng các trường hợp loại trừ trách nhiệm hình sự.",
+  "category": "thoi-su",
+  "keywords": [
+   "Chủ tịch nước",
+   "19 luật",
+   "Quốc hội khóa XVI",
+   "Bộ luật Hình sự"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3e0fddd577af3d5e",
+  "url": "https://vtv.vn/doi-thoai-chinh-sach-quoc-phong-viet-nam-han-quoc-lan-thu-13-10026121114121861.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T09:27:27.351105+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Đối thoại Chính sách Quốc phòng Việt Nam - Hàn Quốc lần thứ 13",
+  "title_vi": "Đối thoại Chính sách Quốc phòng Việt Nam - Hàn Quốc lần thứ 13",
+  "summary_vi": "Ngày 11 tháng 12, tại Hà Nội, Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng Việt Nam, và Thứ trưởng Quốc phòng Hàn Quốc Lee Doo Hee đồng chủ trì Đối thoại Chính sách Quốc phòng lần thứ 13. Hai bên thống nhất thúc đẩy hợp tác về công nghiệp quốc phòng, đào tạo và khắc phục hậu quả bom mìn. Thứ trưởng Lee Doo Hee sang dự Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "Hàn Quốc",
+   "quốc phòng",
+   "Nguyễn Trường Thắng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1bd974e3597f92c5",
+  "url": "https://tuoitre.vn/mat-ghe-thu-tuong-ong-netanyahu-doi-mat-phap-dinh-100261211151351637.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T09:27:25.698439+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Mất ghế Thủ tướng, ông Netanyahu đối mặt pháp đình",
+  "title_vi": "Mất ghế Thủ tướng, ông Netanyahu đối mặt pháp đình",
+  "summary_vi": "Theo Reuters, ngày 10 tháng 12, chính phủ thiểu số của cựu Tham mưu trưởng quân đội Gadi Eisenkot chính thức nắm quyền tại Israel. Ông Benjamin Netanyahu, 77 tuổi, đang bị xét xử tham nhũng và có lệnh bắt giữ của Tòa án Hình sự quốc tế. Ông tuyên bố ngày 8 tháng 12 sẽ chiến đấu đến cùng. Likud vẫn là đảng lớn nhất ở Quốc hội, nhưng ông cũng bị cạnh tranh từ ông Itamar Ben-Gvir và có thành viên Likud kêu gọi ông từ chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "Netanyahu",
+   "Israel",
+   "Gadi Eisenkot",
+   "Likud"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f2708a7edcd4b562",
+  "url": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-phuong-lam-duoc-thanh-pho-se-giao-quyen-tuong-xung-100261211132947112.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T09:27:25.698439+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Phường làm được, thành phố sẽ giao quyền tương xứng",
+  "title_vi": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Phường làm được, thành phố sẽ giao quyền tương xứng",
+  "summary_vi": "Sáng 11 tháng 12, Chủ tịch UBND TP.HCM Lê Quốc Phong làm việc với lãnh đạo 31 phường khu vực 1 tại phường An Đông. Ông cho biết thành phố sẽ tiếp tục rà soát, giao thêm thẩm quyền cho phường, xã, và những nơi đủ điều kiện có thể được thí điểm. Các phường nêu khoảng 57 kiến nghị, các sở ngành phải trả lời trước ngày 30 tháng 12. Tỷ lệ giải ngân đầu tư công của nhóm phường này đạt khoảng 76%, thấp hơn mức bình quân 87,2% của thành phố.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Lê Quốc Phong",
+   "phân quyền",
+   "giải ngân đầu tư công"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "90bb55debde5275e",
+  "url": "https://tuoitre.vn/chuyen-doi-rung-lam-cao-toc-quy-nhon-pleiku-duong-ven-bien-gia-lai-quang-ngai-100261211145858203.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T09:27:25.698439+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Chuyển đổi rừng làm cao tốc Quy Nhơn - Pleiku, đường ven biển Gia Lai - Quảng Ngãi",
+  "title_vi": "Gia Lai chuyển đổi rừng để làm cao tốc Quy Nhơn - Pleiku và đường ven biển",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hội đồng nhân dân tỉnh Gia Lai thông qua chủ trương chuyển mục đích sử dụng rừng cho các dự án giao thông. Dự án thành phần 2 cao tốc Quy Nhơn - Pleiku cần chuyển 2,33 ha rừng phòng hộ tại xã Bình Khê, để làm đường công vụ và hạng mục phụ trợ ở đoạn qua hầm An Khê có địa hình dốc, khó thi công. Dự án đường ven biển đoạn cầu Thiện Chánh đi Quảng Ngãi cần chuyển 2,32 ha rừng phòng hộ có nguồn gốc rừng trồng. Sau khi hoàn thành, tuyến đường sẽ tạo trục kết nối ven biển giữa Gia Lai và Quảng Ngãi.",
+  "category": "thoi-su",
+  "keywords": [
+   "Gia Lai",
+   "cao tốc Quy Nhơn - Pleiku",
+   "chuyển đổi rừng",
+   "đường ven biển"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "af005e1476896c6e",
+  "url": "https://tuoitre.vn/cong-an-quang-ngai-tim-nguoi-tung-mua-sam-qua-kenh-gia-lang-tay-nguyen-100261211151344432.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T09:27:25.698439+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Công an Quảng Ngãi tìm người từng mua sâm qua kênh Già làng Tây Nguyên",
+  "title_vi": "Công an Quảng Ngãi tìm người từng mua sâm qua kênh Già làng Tây Nguyên",
+  "summary_vi": "Ngày 11 tháng 12, Cơ quan Cảnh sát điều tra Công an tỉnh Quảng Ngãi thông báo tìm người từng mua sâm qua kênh Già làng Tây Nguyên để phối hợp giải quyết vụ án xâm phạm quyền sở hữu công nghiệp. Theo điều tra, từ năm 2021 đến tháng 8 năm 2026, hai bị can Đỗ Thành Tín và Dương Thị Phượng dùng mạng xã hội và website mang tên này để quảng cáo, bán sâm củ, sâm ngâm mật ong, sâm ngâm rượu. Vợ chồng này bị cáo buộc tự dán tem, nhãn chỉ dẫn địa lý Ngọc Linh lên sản phẩm khi chưa được cấp quyền sử dụng. Người từng mua hàng được đề nghị liên hệ điều tra viên Đinh Hữu Duy, số điện thoại 0965609179.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Ngãi",
+   "Già làng Tây Nguyên",
+   "sâm Ngọc Linh",
+   "sở hữu công nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6ba20215b086f28",
+  "url": "https://thanhnien.vn/sap-nhap-hang-loat-truong-nghe-nam-2026-mang-luoi-hien-tai-ra-sao-18526120910311261.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T09:23:00+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Sáp nhập hàng loạt trường nghề năm 2026: Mạng lưới hiện tại ra sao?",
+  "title_vi": "Sáp nhập trường nghề năm 2026: số trường công lập giảm còn 213",
+  "summary_vi": "Theo Bộ Giáo dục và Đào tạo, đến ngày 30 tháng 11 năm 2026, cả nước còn 213 trường cao đẳng, trung cấp công lập, giảm 131 trường, tương ứng khoảng 38,08% so với 344 trường tại thời điểm ngày 1 tháng 7 năm 2025. Mức giảm vượt mục tiêu tối thiểu 30%. Toàn hệ thống có 538 trường, gồm 213 trường công lập và 325 trường tư thục. Bộ cũng chỉ ra nguy cơ sáp nhập cơ học ở một số nơi và mạng lưới trường nghề chưa đồng đều.",
+  "category": "thoi-su",
+  "keywords": [
+   "trường nghề",
+   "sáp nhập",
+   "Bộ Giáo dục và Đào tạo",
+   "giáo dục nghề nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "84d029fcb8fa7e67",
+  "url": "https://www.vietnamplus.vn/khai-mac-ngay-hoi-khoi-nghiep-sang-tao-quoc-gia-techfest-viet-nam-2026-post1154014.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T09:18:30+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Khai mạc Ngày hội Khởi nghiệp sáng tạo quốc gia - TECHFEST Việt Nam 2026",
+  "title_vi": "Khai mạc Ngày hội Khởi nghiệp sáng tạo quốc gia - TECHFEST Việt Nam 2026",
+  "summary_vi": "Ngày 11 tháng 12, tại Hà Nội diễn ra lễ khai mạc Ngày hội Khởi nghiệp sáng tạo quốc gia TECHFEST Việt Nam 2026, chủ đề \"Hành động đột phá, kiến tạo giá trị\". Sự kiện do Bộ Khoa học và Công nghệ cùng Ủy ban nhân dân thành phố Hà Nội đồng chủ trì. Phát biểu khai mạc, Thủ tướng Lê Minh Hưng nhấn mạnh cần lấy khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số làm nền tảng và động lực chính để phát triển đất nước nhanh, bền vững. Ngày hội đánh dấu bước chuyển từ phát triển số lượng sang nâng cao chất lượng hệ sinh thái khởi nghiệp.",
+  "category": "cong-nghe",
+  "keywords": [
+   "TECHFEST 2026",
+   "khởi nghiệp sáng tạo",
+   "Lê Minh Hưng",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c3f3c8672478bd38",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Data-Center-Boom-Could-Triple-Texas-Electricity-Demand-by-2032.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T09:15:00+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Data Center Boom Could Triple Texas Electricity Demand by 2032",
+  "title_vi": "Trung tâm dữ liệu có thể khiến nhu cầu điện của Texas tăng gấp ba vào năm 2032",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hội đồng Độ tin cậy Điện lực Texas (ERCOT) cảnh báo nhu cầu điện của bang có thể tăng gấp ba đến năm 2032 do các trung tâm dữ liệu. Đánh giá do thống đốc Greg Abbott yêu cầu đã loại 18 dự án và coi 234 dự án khác là khả thi. Nếu cả 429 cơ sở được xây, nhu cầu điện đỉnh có thể tăng thêm 184,3 gigawatt. Các nhà phát triển dự định chi tới 4.000 tỷ USD, trong đó 1.500 tỷ USD gắn với Texas.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Texas",
+   "ERCOT",
+   "trung tâm dữ liệu",
+   "điện"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3079d642ba0d8168",
+  "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T09:14:30+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+  "title_vi": "Nhật Bản đặt tên lửa tầm xa ở Hokkaido, Nga dọa đáp trả",
+  "summary_vi": "Ngày 11 tháng 12, Nhật Bản triển khai tên lửa tầm xa tại Hokkaido, hòn đảo cực bắc của nước này. Địa điểm là doanh trại Kamifurano, căn cứ thứ hai của Nhật có khả năng tên lửa đất đối đất phản công. Việc triển khai diễn ra dù người dân địa phương phản đối và Moscow cảnh báo trả đũa. Giới phân tích lo ngại căng thẳng với Nga có thể tăng thêm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Hokkaido",
+   "tên lửa tầm xa",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e4340a9356108725",
+  "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T09:13:11+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+  "title_vi": "Những nhân vật chính trong nội các mới của Thủ tướng Israel Gadi Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Al Jazeera giới thiệu các thành viên nội các mới của Thủ tướng Israel Gadi Eisenkot. Nội các nghiêng về an ninh, với một cựu người đứng đầu Shin Bet và một thiếu tướng đã nghỉ hưu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "nội các"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d9d9fab35eecd9bd",
+  "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-11/la-bolsa-y-el-ibex-35.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-11T09:04:52+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Las Bolsas sufren fuertes caídas por las dudas sobre la financiación de la IA mientras el inversor busca refugio en la deuda",
+  "title_vi": "Chứng khoán châu Âu giảm mạnh vì lo ngại nguồn vốn cho AI, dầu Brent mất 5%",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, các sàn chứng khoán châu Âu và hợp đồng tương lai Phố Wall giảm mạnh theo đà giảm của châu Á. Nguyên nhân là những nghi ngại về nguồn tài chính cho trí tuệ nhân tạo, khiến nhà đầu tư tìm đến trái phiếu để trú ẩn. Chỉ số Ibex của Tây Ban Nha mất hơn 2%. Giá dầu Brent giảm 5% trước khả năng hạ nhiệt căng thẳng tại Iran.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Âu",
+   "trí tuệ nhân tạo",
+   "dầu Brent",
+   "Ibex",
+   "Iran"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8d46a19d1758cb8d",
+  "url": "https://www.vietnamplus.vn/airbus-va-viettel-hop-tac-nang-cao-nang-luc-hang-khong-vu-tru-cua-viet-nam-post1154000.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T09:04:03+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Airbus và Viettel hợp tác nâng cao năng lực hàng không vũ trụ của Việt Nam",
+  "title_vi": "Airbus và Viettel hợp tác nâng cao năng lực hàng không vũ trụ của Việt Nam",
+  "summary_vi": "Ngày 11 tháng 12, Airbus Helicopters và Tổng công ty Sản xuất thiết bị Viettel ký biên bản ghi nhớ tại Triển lãm Quốc phòng quốc tế Việt Nam 2026. Lộ trình hợp tác gồm nghiên cứu yêu cầu về trực thăng của Việt Nam, đánh giá hoạt động hàng không vũ trụ và bảo dưỡng, sửa chữa, đại tu máy bay trong nước, cùng khả năng sản xuất linh kiện hàng không tại Việt Nam. Năm 2026 đánh dấu 40 năm Airbus hiện diện tại Việt Nam.",
+  "category": "kinh-te",
+  "keywords": [
+   "Airbus",
+   "Viettel",
+   "VIDEX 2026",
+   "hàng không vũ trụ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00a4c7bc81806410",
+  "url": "https://en.yna.co.kr/view/AEN20261211005700320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-11T09:00:01+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Seoul cuts fuel price caps as oil prices ease",
+  "title_vi": "Hàn Quốc hạ giá trần nhiên liệu khi giá dầu giảm",
+  "summary_vi": "Ngày 11 tháng 12, Hàn Quốc hạ giá trần xăng, dầu diesel và dầu hỏa thêm 60 won mỗi lít, có hiệu lực từ ngày 12 tháng 12. Mức mới lần lượt là 1.724, 1.713 và 1.320 won mỗi lít. Bộ Thương mại, Công nghiệp và Tài nguyên nói giá dầu thế giới giảm, dù căng thẳng Trung Đông vẫn tiếp diễn. Trước đó giá trần được giữ nguyên 24 tuần kể từ ngày 26 tháng 6.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "giá trần nhiên liệu",
+   "giá dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5c51564fcf2eebc",
+  "url": "https://tass.com/world/2233481",
+  "source_id": "tass",
+  "published_at": "2026-12-11T08:57:43+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Xi to visit US December 13-16 for G20 summit — Chinese Foreign Ministry",
+  "title_vi": "Ông Tập Cận Bình sẽ thăm Mỹ từ 13 đến 16 tháng 12 dự thượng đỉnh G20",
+  "summary_vi": "Ngày 11 tháng 12, Bộ Ngoại giao Trung Quốc thông báo Chủ tịch Tập Cận Bình sẽ thăm Mỹ từ ngày 13 đến 16 tháng 12, theo lời mời của Tổng thống Donald Trump. Ông sẽ dự thượng đỉnh G20 lần thứ 21 và có bài phát biểu quan trọng về lập trường của Trung Quốc về tăng trưởng kinh tế. Mỹ chủ trì hội nghị ngày 14 và 15 tháng 12 tại Doral, bang Florida, gần Miami. Nga dự kiến cử Ngoại trưởng Sergey Lavrov dẫn đầu đoàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "G20",
+   "Mỹ",
+   "Trump",
+   "Miami"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0VYNFRRMGlyMGl0UEFNYTl5eE9rVUt0akROT09aRXl2LV9OeTR1SEpDdW94QThJR0JmelllZ2ZIbGpxS01YclJMY0JwMlc0Vy1MSmhyMW51WUpHbG5WRE1leEhDeGg0RTZVdExHaHdWc0VVbldvem00NnMyazFvcWVMUWkxY3ExRjVzcDNIWFFjbFBTUVp6dV91am5nUEZJQjVLaFI1dDJzNW5iOERaR0pnRTc?oc=5",
+    "title_orig": "China's Xi will attend G20 summit in Florida, Beijing says"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDC2SL4VDCUHBI01XM.html?ref=rss",
+    "title_orig": "習近平氏が13～16日に訪米 トランプ氏と今年4度目の会談見通し"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "TASS và Reuters đưa tin chủ yếu theo thông báo của Bộ Ngoại giao Trung Quốc về việc ông Tập dự G20 ở Florida. TASS thêm chi tiết về việc Nga cử ông Lavrov dẫn đoàn. Asahi Shimbun của Nhật nhấn mạnh đây dự kiến là cuộc gặp thứ tư trong năm nay giữa ông Tập và ông Trump."
+ },
+ {
+  "id": "6d9d208774bf8307",
+  "url": "https://thanhnien.vn/canh-bao-lu-quet-o-9-xa-phuong-tai-ha-tinh-quang-tri-185261211145841476.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T08:53:00+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Cảnh báo lũ quét ở 9 xã, phường tại Hà Tĩnh, Quảng Trị",
+  "title_vi": "Cảnh báo lũ quét ở 9 xã, phường tại Hà Tĩnh, Quảng Trị",
+  "summary_vi": "Ngày 11 tháng 12, Trung tâm Dự báo khí tượng thủy văn quốc gia cảnh báo nguy cơ lũ quét, sạt lở đất tại 9 xã, phường ở Hà Tĩnh và Quảng Trị. Mưa lớn kéo dài từ tối 10 tháng 12, có nơi như Kỳ Liên đo được 145,8 mm trong 12 giờ. Chiều và tối 11 tháng 12, hai tỉnh tiếp tục có mưa lớn. Không khí lạnh cũng gây gió mạnh và sóng cao trên vùng biển phía Bắc.",
+  "category": "thoi-su",
+  "keywords": [
+   "lũ quét",
+   "Hà Tĩnh",
+   "Quảng Trị",
+   "mưa lớn"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f0fd37e1b7c06c03",
+  "url": "https://thanhnien.vn/chinh-phu-yeu-cau-danh-gia-ky-phuong-an-thi-lop-10-voi-2-mon-toan-ngu-van-185261211150424651.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T08:52:00+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Chính phủ yêu cầu đánh giá kỹ phương án thi lớp 10 với 2 môn toán, ngữ văn",
+  "title_vi": "Chính phủ yêu cầu đánh giá kỹ phương án thi lớp 10 với hai môn toán, ngữ văn",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Văn phòng Chính phủ có văn bản truyền đạt ý kiến của Phó thủ tướng Lê Tiến Châu về phương án thi tuyển sinh lớp 10 chỉ với hai môn toán và ngữ văn. Phó thủ tướng yêu cầu Bộ Giáo dục và Đào tạo đánh giá đầy đủ tác động, lấy ý kiến học sinh, giáo viên, phụ huynh và bảo đảm quyền lợi học sinh. Bộ cần công bố sớm phương án tuyển sinh năm học 2027 - 2028. Các địa phương được yêu cầu phát triển mạng lưới trường lớp, không để kỳ thi thành công cụ sàng lọc vì thiếu chỗ học.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh lớp 10",
+   "Lê Tiến Châu",
+   "Bộ Giáo dục và Đào tạo",
+   "toán ngữ văn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "79b5f15060623912",
+  "url": "https://dantri.com.vn/the-gioi/ong-netanyahu-tuyen-bo-se-tro-lai-sau-khi-mat-chuc-thu-tuong-israel-20261211154718246.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T08:51:38+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Ông Netanyahu tuyên bố “sẽ trở lại” sau khi mất chức Thủ tướng Israel",
+  "title_vi": "Ông Netanyahu tuyên bố “sẽ trở lại” sau khi mất chức Thủ tướng Israel",
+  "summary_vi": "Ngày 10 tháng 12, ông Benjamin Netanyahu kết thúc nhiệm kỳ thủ tướng Israel sau khi quốc hội phê chuẩn chính phủ mới của ông Gadi Eisenkot với 58 phiếu thuận, 50 phiếu chống. Trong phỏng vấn đầu tiên với Channel 14 sau khi mất chức, ông nói: “Chúng ta sẽ trở lại. Chúng ta sẽ chiến thắng”. Ông Eisenkot, cựu Tổng tham mưu trưởng quân đội, tuyên thệ nhậm chức Thủ tướng thứ 15 của Israel. Ông Netanyahu cam kết hoạt động đối lập quyết liệt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Netanyahu",
+   "Israel",
+   "Gadi Eisenkot",
+   "Likud"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d2bd1556a96ea46c",
+  "url": "https://www.vietnamplus.vn/ngan-hang-giam-lai-suat-khoi-thong-dong-von-cho-doanh-nghiep-cuoi-nam-post1154006.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T08:50:18+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Ngân hàng giảm lãi suất, khơi thông dòng vốn cho doanh nghiệp cuối năm",
+  "title_vi": "Ngân hàng giảm lãi suất, khơi thông vốn cho doanh nghiệp cuối năm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Chính phủ yêu cầu tiếp tục giảm mặt bằng lãi suất cho vay và bảo đảm thanh khoản ngân hàng để doanh nghiệp có vốn cuối năm. Từ tháng 10 năm 2026, Ngân hàng Nhà nước yêu cầu các ngân hàng giảm tối thiểu 0,5 điểm phần trăm lãi suất tiền gửi kỳ hạn từ 6 tháng trở lên và giảm 1,5 đến 2 điểm phần trăm lãi suất cho vay lĩnh vực ưu tiên. Vietcombank đã giải ngân khoảng 100.000 tỷ đồng cho gần 17.000 khách hàng. BIDV cam kết gói tín dụng khoảng 100.000 tỷ đồng với lãi suất dự kiến 6 đến 7 phần trăm một năm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "lãi suất",
+   "Ngân hàng Nhà nước",
+   "Vietcombank",
+   "BIDV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3e29c0e8760d6da2",
+  "url": "https://www.spiegel.de/wirtschaft/boerse-zinsaengste-sorgen-fuer-anhaltende-dax-talfahrt-a-278523d5-b5a1-4c56-8b30-7b0d2730af28#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T08:46:00+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Börse: Zinsängste sorgen für anhaltende Dax-Talfahrt",
+  "title_vi": "Chứng khoán Đức: lo ngại lãi suất khiến chỉ số Dax tiếp tục giảm",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, nỗi lo của nhà đầu tư về việc lãi suất tăng đang đè nặng tâm lý trên các sàn chứng khoán. Chỉ số Dax của Đức mở phiên giao dịch giảm sâu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Dax",
+   "chứng khoán Đức",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "614073ee733e108c",
+  "url": "https://dantri.com.vn/thoi-su/them-3-truong-hop-nha-nuoc-thu-hoi-dat-dat-vi-pham-co-the-duoc-cap-so-do-20261211153753761.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T08:43:41+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Thêm 3 trường hợp Nhà nước thu hồi đất, đất vi phạm có thể được cấp sổ đỏ",
+  "title_vi": "Luật Đất đai mới bổ sung ba trường hợp thu hồi đất",
+  "summary_vi": "Chiều 11 tháng 12, tại họp báo công bố luật của Văn phòng Chủ tịch nước, Thứ trưởng Bộ Nông nghiệp và Môi trường Lê Trọng Yên nêu nội dung mới của Luật Đất đai 2026. Luật bổ sung một trường hợp thu hồi đất vì quốc phòng, an ninh và hai trường hợp thu hồi để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng. Luật có 13 chương, 112 điều, hiệu lực từ ngày 1 tháng 7 năm 2027. Hội đồng nhân dân cấp tỉnh quyết định bảng giá đất ba năm một lần, áp dụng từ ngày 1 tháng 1 năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Đất đai",
+   "thu hồi đất",
+   "Lê Trọng Yên",
+   "bảng giá đất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4fb30e26b2260f58",
+  "url": "https://dantri.com.vn/kinh-doanh/siet-kiem-tra-sau-vu-dau-tay-quyt-nhap-khau-vuot-nguong-thuoc-tru-sau-20261211151810080.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T08:38:54+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Siết kiểm tra sau vụ dâu tây, quýt nhập khẩu vượt ngưỡng thuốc trừ sâu",
+  "title_vi": "Siết kiểm tra trái cây nhập khẩu sau vụ dâu tây, quýt vượt ngưỡng thuốc trừ sâu",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Cục Trồng trọt và Bảo vệ thực vật thuộc Bộ Nông nghiệp và Môi trường có công văn đề nghị các địa phương tăng cường kiểm tra an toàn thực phẩm đối với thực phẩm nguồn gốc thực vật nhập khẩu. Công văn nêu một số lô hàng có dư lượng thuốc bảo vệ thực vật vượt giới hạn. Hai lô quýt tươi nhập khẩu từ Trung Quốc, tổng khối lượng gần 4 tấn, có dư lượng Abamectin 0,03 miligam trên ki-lô-gam, cao gấp 3 lần giới hạn. Các địa phương được yêu cầu ưu tiên lấy mẫu rau quả tươi, rút ngắn thời gian kiểm nghiệm và thu hồi sản phẩm vi phạm.",
+  "category": "suc-khoe",
+  "keywords": [
+   "dâu tây",
+   "quýt nhập khẩu",
+   "thuốc bảo vệ thực vật",
+   "an toàn thực phẩm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b686276e0a4f9d83",
+  "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T08:30:44+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "US chip controls are alienating allies rather than containing China",
+  "title_vi": "Kiểm soát chip của Mỹ đang làm xa lánh đồng minh thay vì kìm hãm Trung Quốc",
+  "summary_vi": "Theo bài đăng ngày 11 tháng 12 của Al Jazeera, các nỗ lực của Washington nhằm kìm hãm sự trỗi dậy công nghệ của Trung Quốc đang bộc lộ chia rẽ sâu sắc ở trong nước và với các đồng minh.",
+  "category": "the-gioi",
+  "keywords": [
+   "kiểm soát chip",
+   "Mỹ",
+   "Trung Quốc",
+   "đồng minh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b1321db26c96406",
+  "url": "https://www.scmp.com/opinion/world-opinion/article/3377341/european-fortress-unlikely-even-eu-wakes-china-shock-20",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T08:30:08+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "A European fortress is unlikely even as EU wakes up to ‘China shock 2.0’",
+  "title_vi": "Châu Âu khó thành \"pháo đài\" dù đã nhận ra \"cú sốc Trung Quốc 2.0\"",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, bài viết trên South China Morning Post cho rằng châu Âu đang nhận ra thách thức từ làn sóng xuất khẩu của Trung Quốc. Bài viết nhận định nhiều năm qua châu Âu nhìn cạnh tranh trong khuôn khổ thị trường chung, chưa lường hết quy mô và tốc độ chuyển đổi công nghiệp của Trung Quốc. Theo tiêu đề, việc châu Âu dựng lên một \"pháo đài\" là điều khó xảy ra.",
+  "category": "the-gioi",
+  "keywords": [
+   "châu Âu",
+   "Trung Quốc",
+   "xuất khẩu",
+   "cạnh tranh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae624b8ae6fa2739",
+  "url": "https://www.scmp.com/news/world/article/3377730/immigration-flaws-6-nations-exposed-passport-data-millions-including-royals",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T08:29:02+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Royals among millions exposed by immigration flaws across 6 nations, researcher says",
+  "title_vi": "Lỗ hổng hệ thống nhập cư ở sáu nước làm lộ dữ liệu hộ chiếu của hàng triệu người",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, một nhà nghiên cứu bảo mật độc lập cho biết lỗ hổng trong hệ thống hộ chiếu, thị thực và nhập cư của sáu quốc gia đã làm lộ thông tin du lịch và hộ chiếu của hàng triệu người. Trong số đó có thành viên hoàng gia châu Âu, quan chức chính phủ Anh và giám đốc doanh nghiệp như Sam Altman của OpenAI. Tin tặc có thể truy cập lượng lớn dữ liệu và trong một số trường hợp còn duyệt hoặc từ chối đơn xin thị thực.",
+  "category": "cong-nghe",
+  "keywords": [
+   "lỗ hổng bảo mật",
+   "hộ chiếu",
+   "nhập cư",
+   "Sam Altman"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+    "title_orig": "Immigration system flaws expose passport data of royals and business leaders, researcher says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMFpvcDNSamZYYURydi1yUWpudzRrdWVWUEhGaXpZV1RqYmdKX0RCTFV0Y0Y1UUw1NzRWNndZbGpxMkpCRENPc0lndXp6NE1pQTQ1TnpIbWJ3MmpyaGFnbnVSRkY4NmZtS0ZfdjF2djFyWHpmUEVzTUhjSDVrU25ZZEwwbjFBUTJfbmdn?oc=5",
+    "title_orig": "Travel documents of Harry and Meghan, Sam Altman and Bill Gates exposed in data breach"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "South China Morning Post và Reuters nhấn mạnh lỗ hổng ở hệ thống nhập cư, với các đối tượng bị lộ như hoàng gia và giới doanh nhân. CNN nêu đích danh Harry, Meghan, Sam Altman và Bill Gates. Nhìn chung các báo đưa tin tương đồng về nội dung."
+ },
+ {
   "id": "135f0c4e3f0148e1",
   "url": "https://vtv.vn/shb-nang-von-dieu-le-len-53228-ty-dong-100261211150958641.htm",
   "source_id": "vtv",
@@ -38,6 +609,50 @@
    "amoniac"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3a74b6ebae8c8edf",
+  "url": "https://www.spiegel.de/politik/deutschland/ukraine-was-friedrich-merz-von-donald-trump-noch-erwarten-kann-a-2369f7ce-04e2-4f95-9944-bdc0cfaf75fc#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T08:24:00+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Ukraine: Was Friedrich Merz von Donald Trump noch erwarten kann",
+  "title_vi": "Ukraine: Thủ tướng Merz còn có thể kỳ vọng gì ở ông Trump",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tạp chí Der Spiegel cho biết trước thềm hội nghị thượng đỉnh G20 tại Florida, Thủ tướng Đức Friedrich Merz không thể để mất lòng phía Mỹ trong các cuộc đàm phán về Ukraine. Bài viết nêu rằng vẫn có nhiều hoài nghi về nền ngoại giao của Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Friedrich Merz",
+   "Donald Trump",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "e0028eb3486a6d42",
+  "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T08:21:20+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+  "title_vi": "Giám đốc công nghệ quốc phòng Anh cảnh báo về tấn công bằng AI trong bảy phút",
+  "summary_vi": "Theo bài đăng ngày 11 tháng 12 của Al Jazeera, một quan chức đứng đầu mảng công nghệ quốc phòng của Anh cảnh báo về một cuộc chiến bảy phút có thể khiến các quốc gia đình trệ, còn chính phủ bất lực không thể can thiệp.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "Anh",
+   "quốc phòng",
+   "tấn công mạng"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -352,6 +967,27 @@
   "perspectives": null
  },
  {
+  "id": "1cfcc048d7684f91",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjZSMWg0NVNXMm9naURmZUkyMmNTT2xfMDJ3UUk4OC1OaWFtS0xydVpNTGhvWkg5T29PXzRob0Y0bjdad3QzNktfb0MzQUZ2VEtVYXB0RW01UGJjWjBsNmdZV3RPRVc2cml3N2FrTjVfOW9ReVhybjJ5OXlCTTNjcGF3V2JXaHhKQ1Rmd2hEM0pCLTU3YlRncDRmM1NYMnFQcFdPcDhyRW1SZ3hrVGcycDdQS29hbFlXVklNS2Y5U09VdWFrZW9zaGNTY3VLWThzbUVud1NhR19Vb05CeUUw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T07:49:22+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Giá xăng dầu hôm nay chiều 11/12: Cập nhật bảng giá Petrolimex, xăng E10 cao nhất vượt 21.400 đồng/lít",
+  "title_vi": "Giá xăng dầu chiều 11/12: bảng giá Petrolimex, xăng E10 cao nhất vượt 21.400 đồng/lít",
+  "summary_vi": "Theo tin đăng chiều ngày 11 tháng 12, báo cập nhật bảng giá xăng dầu của Petrolimex. Trong đó, giá xăng E10 cao nhất vượt 21.400 đồng một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Petrolimex",
+   "xăng E10"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "22ee743eb828799d",
   "url": "https://thanhnien.vn/chu-tich-ubnd-tphcm-le-quoc-phong-bat-tay-giai-ngan-dau-tu-cong-ngay-dau-nam-185261211141436679.htm",
   "source_id": "thanhnien",
@@ -390,6 +1026,28 @@
    "Donald Trump"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "625d7cb7a8f16df6",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSy1nSVBrYW5pRERPUDYxeGRGamRtSjk1YnJLcF9Bcm95eFhLeHhSVURHaGtYME1MUUV0bWVYQU9kNTBaWWlTMjVFMlIyM1V4eVE3Ul9RQW5VaGRuZmxEMTM0d1k3OGNEaXJNQXNNeFI3T0pKTGdaMFVEcUxQT1J1WHpyX05Fdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T07:41:19+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "UK economy stalls in October but AI-linked sectors race ahead",
+  "title_vi": "Kinh tế Anh đình trệ trong tháng 10, các ngành liên quan AI tăng nhanh",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, kinh tế Anh đình trệ trong tháng 10. Trong khi đó, các ngành liên quan đến trí tuệ nhân tạo tăng trưởng nhanh, theo hãng tin Reuters.",
+  "category": "kinh-te",
+  "keywords": [
+   "Anh",
+   "kinh tế",
+   "trí tuệ nhân tạo",
+   "tháng 10"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1955,6 +2613,28 @@
   "perspectives": null
  },
  {
+  "id": "e034eb84586ef2cf",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T04:41:20+00:00",
+  "fetched_at": "2026-12-11T09:27:25.698439+00:00",
+  "title_orig": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia",
+  "title_vi": "Chứng khoán Ấn Độ đi ngang khi dầu giảm bù lo ngại lãi suất Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Reuters cho biết chứng khoán Ấn Độ ít biến động. Giá dầu thô giảm bù đắp lo ngại về lãi suất Mỹ, trong khi đợt bán tháo cổ phiếu trí tuệ nhân tạo kéo thị trường châu Á đi xuống.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Ấn Độ",
+   "lãi suất Mỹ",
+   "dầu thô",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9baf92b1488990aa",
   "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-1112-nga-bao-vay-thanh-tri-kien-co-orekhov-20261211101254028.htm",
   "source_id": "dantri",
@@ -2037,7 +2717,13 @@
    "quỹ bình ổn giá"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ2FsZlktVW5heFRtbHlMU05TT1VrbngxdU5tdFVMZVFzRVEtUC1kRm0yaUFJNEVHNnJpQ3dvemN3S25rRjg0NXZtZU45Wno1c3FPX3hTSkgzczR0enFpYmdNaHQ5VkREMmJwdWlSX01EU1RhU1hVM25LUUhCVHZiQnZ3ZTJNMGpESGxEZG5WTlZRZEJzQi1Ed3loUUk1WUtlUjgxMm9mN203cm12LUZPeW5DV0c5V3RQdDRMMmVpajA0UU5xVWh2SDhQckt1TVZvOEplV3lMb0oyN1Jza2c?oc=5",
+    "title_orig": "Cập nhật giá xăng dầu hôm nay 11/12: Vì sao giá xăng bất ngờ quay đầu tăng sau 7 lần giảm liên tiếp?"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null
@@ -4569,6 +5255,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-hoi-dam-voi-chu-tich-duma-quoc-gia-quoc-hoi-lien-bang-nga-post1153952.vnp",
     "title_orig": "Chủ tịch Quốc hội hội đàm với Chủ tịch Duma Quốc gia, Quốc hội Liên bang Nga"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/viet-nam-nga-thuc-day-hop-tac-nang-luong-thao-go-rao-can-thuong-mai-185261211131521049.htm",
+    "title_orig": "Việt Nam - Nga thúc đẩy hợp tác năng lượng, tháo gỡ rào cản thương mại"
    }
   ],
   "focus": true,
@@ -7336,6 +8027,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
     "title_orig": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2233507",
+    "title_orig": "UN unable to provide legal assessment of Ukrainian strike on Russia's Taganrog"
    }
   ],
   "focus": false,
