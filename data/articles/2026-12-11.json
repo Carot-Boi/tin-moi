@@ -1,5 +1,466 @@
 [
  {
+  "id": "135f0c4e3f0148e1",
+  "url": "https://vtv.vn/shb-nang-von-dieu-le-len-53228-ty-dong-100261211150958641.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T08:27:24.021230+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "SHB nâng vốn điều lệ lên 53.228 tỷ đồng",
+  "title_vi": "SHB nâng vốn điều lệ lên 53.228 tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Ngân hàng Nhà nước chấp thuận sửa đổi vốn điều lệ của SHB từ 45.942 tỷ đồng lên 53.228 tỷ đồng, sau khi ngân hàng hoàn tất ba đợt phát hành cổ phiếu. Mức tăng tương ứng gần 750 triệu cổ phiếu phát hành thêm. Sau khi chi trả cổ tức bằng cổ phiếu được chấp thuận, vốn điều lệ sẽ tăng lên hơn 58.000 tỷ đồng. Chín tháng năm 2026, SHB lãi trước thuế 14.309 tỷ đồng, tăng 17% so với cùng kỳ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "SHB",
+   "vốn điều lệ",
+   "Ngân hàng Nhà nước",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "055b6cc0f053edd0",
+  "url": "https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T08:27:22.548055+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia",
+  "title_vi": "Liên danh do Itochu dẫn đầu mua hãng vận tải biển Singapore, nhắm tới amoniac",
+  "summary_vi": "Theo tin của Nikkei Asia đăng ngày 11 tháng 12, một nhóm doanh nghiệp Nhật Bản do Itochu dẫn đầu sẽ mua một hãng vận tải biển của Singapore, với mục tiêu hướng tới lĩnh vực amoniac.",
+  "category": "kinh-te",
+  "keywords": [
+   "Itochu",
+   "Singapore",
+   "vận tải biển",
+   "amoniac"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "77a2d310761added",
+  "url": "https://www.vietnamplus.vn/so-hoa-dang-kiem-xe-may-tang-giam-sat-bang-camera-va-tri-tue-nhan-tao-post1154008.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T08:20:56+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Số hóa đăng kiểm xe máy, tăng giám sát bằng camera và trí tuệ nhân tạo",
+  "title_vi": "Số hóa đăng kiểm xe máy, tăng giám sát bằng camera và trí tuệ nhân tạo",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, quy trình kiểm định khí thải xe môtô, xe gắn máy được số hóa và giám sát bằng camera, trí tuệ nhân tạo cùng phần mềm quản lý tập trung. Cục Đăng kiểm Việt Nam đã thử nghiệm thành công ứng dụng Đăng kiểm Việt Nam, dự kiến chính thức hoạt động cuối năm 2026. Ứng dụng có giấy chứng nhận đăng kiểm điện tử, đặt lịch, thanh toán trực tuyến và tra cứu vi phạm. Đăng kiểm viên phải xác thực khuôn mặt khi làm nhiệm vụ.",
+  "category": "thoi-su",
+  "keywords": [
+   "đăng kiểm",
+   "xe máy",
+   "Cục Đăng kiểm Việt Nam",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3857bd261599686",
+  "url": "https://www.spiegel.de/ausland/israel-neue-regierung-eroeffnet-chancen-fuer-deutschen-kurswechsel-a-7c13e397-723c-4b4b-ac2e-a174be36e2ba#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T08:19:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Israel: Neue Regierung eröffnet Chancen für deutschen Kurswechsel",
+  "title_vi": "Israel: chính phủ mới mở ra cơ hội để Đức điều chỉnh đường lối",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, tạp chí Der Spiegel nhận định trong cuộc chiến Gaza, chính trường Đức theo đuổi đường lối thiếu nhất quán với Israel. Nay chính phủ liên bang Đức có cơ hội sửa những sai lầm trong quá khứ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Israel",
+   "Gaza"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f8dccdcbb7a3b49d",
+  "url": "https://thanhnien.vn/nong-vff-gia-han-hop-dong-voi-hlv-kim-sang-sik-185261211151756946.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T08:18:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Nóng: VFF gia hạn hợp đồng với HLV Kim Sang-sik",
+  "title_vi": "VFF gia hạn hợp đồng với HLV Kim Sang-sik",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Liên đoàn Bóng đá Việt Nam và huấn luyện viên Kim Sang-sik đã đạt được sự đồng thuận cơ bản về hợp đồng cho giai đoạn tiếp theo. Lễ công bố và ký kết chính thức sẽ được tổ chức trong thời gian tới. Ông Kim nhậm chức từ tháng 5 năm 2024 và cùng các đội tuyển giành nhiều danh hiệu, trong đó có hai lần vô địch ASEAN Cup.",
+  "category": "the-thao",
+  "keywords": [
+   "Kim Sang-sik",
+   "VFF",
+   "đội tuyển Việt Nam"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea6c02cfbbfd076a",
+  "url": "https://tass.com/world/2233455",
+  "source_id": "tass",
+  "published_at": "2026-12-11T08:12:01+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "China-Russia-US meeting sends positive signal on reduction of nuclear risks — diplomat",
+  "title_vi": "Trung Quốc: Cuộc gặp ba bên Trung – Nga – Mỹ gửi tín hiệu tích cực về giảm rủi ro hạt nhân",
+  "summary_vi": "Ngày 11 tháng 12, người phát ngôn Bộ Ngoại giao Trung Quốc Mao Ninh cho biết cuộc gặp thượng đỉnh ba bên giữa lãnh đạo Trung Quốc, Nga và Mỹ bên lề hội nghị APEC ở Thâm Quyến đã gửi tín hiệu tích cực. Theo bà, tín hiệu này liên quan đến ngăn ngừa chiến tranh hạt nhân, giảm rủi ro hạt nhân và ngăn phổ biến vũ khí hạt nhân. Bà trả lời câu hỏi về phát biểu của Tổng thống Nga Vladimir Putin.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mao Ninh",
+   "Trung Quốc",
+   "Nga",
+   "Mỹ",
+   "hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2531ec9051546040",
+  "url": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-cdu-ministerpraesident-boris-rhein-findet-proteste-gegen-siegmund-wahl-ganz-ganz-schwierig-a-ede55a20-6351-400e-b99e-b6d132db6aba#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T08:11:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "AfD in Sachsen-Anhalt: CDU-Ministerpräsident Boris Rhein findet Proteste gegen Siegmund-Wahl »ganz, ganz schwierig«",
+  "title_vi": "Thủ hiến bang Hessen chỉ trích biểu tình phản đối cuộc bầu ông Siegmund của đảng AfD ở Sachsen-Anhalt",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, việc bầu chính trị gia cực hữu Ulrich Siegmund tại Quốc hội bang Sachsen-Anhalt, Đức, diễn ra cùng các hoạt động phản đối trong nghị trường. Thủ hiến bang Hessen Boris Rhein, thuộc đảng Dân chủ Cơ đốc giáo (CDU), cho rằng các cuộc biểu tình này là \"rất, rất khó chấp nhận\". Ông nói cuộc bầu cử là một tiến trình \"hết sức dân chủ\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "AfD",
+   "Sachsen-Anhalt",
+   "Ulrich Siegmund",
+   "Boris Rhein"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4e8ec0be0790690",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkdzRFR5WjZrYmFpenRTRVVPUUxIWWRLRmc3dzBTOHV6ZHdRQUxOeTRDdWRZdncxT0kxYTBRYXRya0RlTTVSOXBsY3VZWlJKVGt6RVEtMXJtYnFIcVJkSlNvNER0ZjA1WUhmdlIyY0xUeTNBLVduWXpnZHFwcXdXZElsYVlKODlzLVNSX3VucmZfNDZyaEVtSQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T08:09:02+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Giá xăng dầu hạ nhiệt, đường nghìn tỷ đồng ở Hưng Yên tăng tốc thi công",
+  "title_vi": "Giá xăng dầu hạ nhiệt, đường nghìn tỷ đồng ở Hưng Yên tăng tốc thi công",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, báo đưa tin giá xăng dầu hạ nhiệt, đồng thời tuyến đường nghìn tỷ đồng ở Hưng Yên được đẩy nhanh tiến độ thi công.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Hưng Yên"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "daa5349eb65bda07",
+  "url": "https://dantri.com.vn/thoi-su/thu-truong-bo-y-te-nghiem-cam-lay-bo-phan-co-the-cua-nguoi-duoi-18-tuoi-20261211150200675.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T08:05:43+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Thứ trưởng Bộ Y tế: \"Nghiêm cấm lấy bộ phận cơ thể của người dưới 18 tuổi\"",
+  "title_vi": "Thứ trưởng Bộ Y tế: Nghiêm cấm lấy bộ phận cơ thể của người dưới 18 tuổi",
+  "summary_vi": "Chiều 11 tháng 12, tại cuộc họp công bố luật do Văn phòng Chủ tịch nước tổ chức, Thứ trưởng Thường trực Bộ Y tế Vũ Mạnh Hà thông tin về các điểm mới của Luật Hiến, lấy, ghép mô, bộ phận cơ thể người và hiến, lấy xác. Luật gồm 7 chương, 39 điều, có hiệu lực từ ngày 1 tháng 1 năm 2028. Luật quy định 29 hành vi bị nghiêm cấm, so với 10 hành vi trong luật năm 2006, và nghiêm cấm lấy bộ phận cơ thể của người dưới 18 tuổi. Riêng mô tái sinh, người dưới 18 tuổi chỉ được hiến cho anh, chị, em ruột khi không có người hiến trưởng thành phù hợp, với đầy đủ điều kiện và văn bản đồng ý của cha mẹ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Y tế",
+   "Vũ Mạnh Hà",
+   "hiến mô",
+   "ghép tạng",
+   "luật mới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "48573c119f34c8b6",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377727/indonesia-picks-prabowo-ally-amran-new-vp-amid-power-reconfiguration",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T08:04:55+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Indonesia picks Prabowo ally Amran as new VP amid ‘power reconfiguration’",
+  "title_vi": "Indonesia bầu Bộ trưởng Nông nghiệp Amran làm Phó Tổng thống mới",
+  "summary_vi": "Ngày 11 tháng 12, theo giờ địa phương, Quốc hội Indonesia bầu Bộ trưởng Nông nghiệp Andi Amran Sulaiman làm phó tổng thống, kế nhiệm ông Gibran Rakabuming Raka. Ông Amran do Tổng thống Prabowo Subianto trực tiếp lựa chọn. Ông Gibran, con trai cựu Tổng thống Joko Widodo, từ chức ngày 12 tháng 11. Việc này diễn ra sau nhiều tháng bất ổn chính trị, khi ông Prabowo đối phó các thách thức với quyền lực của mình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Indonesia",
+   "Prabowo",
+   "Amran",
+   "Gibran",
+   "phó tổng thống"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6167d11b8c2ef505",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T08:00:10+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI",
+  "title_vi": "Thị trường chip RISC-V của Trung Quốc dự kiến tăng hơn gấp ba",
+  "summary_vi": "Tại một hội nghị ngành ở Thượng Hải ngày 10 tháng 12, ông Ni Guangnan, thành viên Viện Hàn lâm Khoa học Trung Quốc, cho biết thị trường bộ vi xử lý RISC-V của nước này dự kiến tăng từ 24 tỷ USD năm 2025 lên 86,4 tỷ USD năm 2031. Ông Ni từng là kiến trúc sư trưởng của Lenovo. Điều này cho thấy Trung Quốc đẩy nhanh việc dùng kiến trúc chip nguồn mở trong lúc Mỹ siết kiểm soát xuất khẩu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "RISC-V",
+   "Trung Quốc",
+   "chip",
+   "Ni Guangnan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8ff89109abe02ff1",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Largest-LNG-Producer-Turns-to-China-Ahead-of-EU-Import-Ban.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T08:00:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Russia’s Largest LNG Producer Turns to China Ahead of EU Import Ban",
+  "title_vi": "Novatek tìm khách hàng Trung Quốc trước lệnh cấm LNG Nga của EU",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Novatek, nhà sản xuất khí tự nhiên hóa lỏng (LNG) lớn nhất của Nga, đang đàm phán với các công ty Trung Quốc để chuyển dòng khí sang châu Á. Nguồn tin của hãng Bloomberg cho biết Novatek bàn các hợp đồng dài hạn 10 năm và hợp đồng ngắn hạn một năm, với giá thấp hơn giá giao ngay. Liên minh châu Âu sẽ cấm mua LNG Nga từ ngày 1 tháng 1. Từ tháng 1 đến tháng 11, Nga xuất 31,87 triệu tấn LNG. Việc chuyển hướng sang châu Á có thể khó khăn vì Tuyến đường biển phương Bắc bị băng phủ phần lớn thời gian trong năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Novatek",
+   "LNG",
+   "Nga",
+   "Trung Quốc",
+   "EU"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6814eac14c26bb8c",
+  "url": "https://www.vietnamplus.vn/apec-2027-co-hoi-khang-dinh-hinh-anh-nang-luc-hoi-nhap-va-vi-the-cua-viet-nam-post1153998.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T07:56:55+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "APEC 2027: Cơ hội khẳng định hình ảnh, năng lực hội nhập và vị thế của Việt Nam",
+  "title_vi": "APEC 2027: Cơ hội khẳng định hình ảnh và vị thế của Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, bà Nguyễn Huyền Trang, Tổng Giám đốc Công ty WinViet, doanh nhân Việt Nam tại Thượng Hải, cho rằng việc đăng cai APEC 2027 là cơ hội để Việt Nam khẳng định hình ảnh, năng lực hội nhập và vị thế. Bà nêu ba hướng cần tận dụng: quảng bá hình ảnh, đẩy mạnh xúc tiến thương mại và thu hút đầu tư, nâng cao chất lượng tổ chức và dịch vụ. Bà cũng nhấn mạnh kiều bào là nguồn lực quan trọng cho hội nhập quốc tế.",
+  "category": "kinh-te",
+  "keywords": [
+   "APEC 2027",
+   "Việt Nam",
+   "kiều bào",
+   "Thượng Hải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "838261a153141ab7",
+  "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T07:56:26+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+  "title_vi": "Tây Ban Nha chờ thủ lĩnh ly khai lưu vong Carles Puigdemont trở về",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Al Jazeera cho biết sự chờ đợi đang dâng cao ở vùng Catalonia trước việc ông Carles Puigdemont, thủ lĩnh ly khai lưu vong, trở về. Ông sẽ được chào đón như người hùng, nhưng không phải ai cũng hoan nghênh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Puigdemont",
+   "Catalonia",
+   "Tây Ban Nha"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1247d80295203f86",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-du-ngay-hoi-khoi-nghiep-sang-tao-quoc-gia-post1154001.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T07:54:33+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng dự Ngày hội Khởi nghiệp sáng tạo quốc gia",
+  "title_vi": "Thủ tướng Lê Minh Hưng dự Ngày hội Khởi nghiệp sáng tạo quốc gia",
+  "summary_vi": "Chiều 11 tháng 12 năm 2026, tại Hà Nội, Thủ tướng Lê Minh Hưng dự và phát biểu tại Ngày hội Khởi nghiệp sáng tạo quốc gia, TECHFEST Việt Nam 2026. Chủ đề của sự kiện là “Hành động đột phá - Kiến tạo giá trị”.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "TECHFEST",
+   "khởi nghiệp",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ffebb81437aef4cd",
+  "url": "https://tass.com/world/2233451",
+  "source_id": "tass",
+  "published_at": "2026-12-11T07:50:55+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "North Korean MFA warns of potential invocation of nuclear doctrine — news agency",
+  "title_vi": "Triều Tiên cảnh báo có thể viện dẫn học thuyết hạt nhân",
+  "summary_vi": "Ngày 11 tháng 12, Bộ Ngoại giao Triều Tiên cảnh báo các hành động thù địch nhằm vào vị thế quốc gia hạt nhân có thể tạo điều kiện để viện dẫn học thuyết sử dụng vũ khí hạt nhân. Tuyên bố được Hãng thông tấn trung ương Triều Tiên đăng, sau cuộc họp lần thứ bảy của Nhóm Tham vấn Hạt nhân Mỹ – Hàn Quốc ngày 7 đến 8 tháng 12 tại Washington. Bình Nhưỡng gọi nhóm này là cơ chế chuẩn bị cho chiến tranh hạt nhân và nói sẽ không lùi một bước về vũ khí hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "hạt nhân",
+   "Mỹ",
+   "Hàn Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "22ee743eb828799d",
+  "url": "https://thanhnien.vn/chu-tich-ubnd-tphcm-le-quoc-phong-bat-tay-giai-ngan-dau-tu-cong-ngay-dau-nam-185261211141436679.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T07:48:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Bắt tay giải ngân đầu tư công ngay đầu năm",
+  "title_vi": "Chủ tịch TP.HCM Lê Quốc Phong yêu cầu giải ngân đầu tư công ngay từ đầu năm",
+  "summary_vi": "Ngày 11 tháng 12, Chủ tịch UBND TP.HCM Lê Quốc Phong làm việc với chủ tịch 31 phường vùng lõi. Ông yêu cầu các phường chủ động triển khai dự án và giải ngân đầu tư công từ đầu năm 2027, không dồn vào cuối năm. Phó chủ tịch Hoàng Nguyên Dinh cho biết phường nào chưa giải ngân hết trước ngày 14 tháng 12 sẽ bị cắt vốn chuyển cho các ban quản lý dự án lớn. Thành phố có 521 chung cư cũ đã kiểm định, trong đó 64 chung cư phải tháo dỡ. Sở Tài chính dự kiến bố trí 200 tỷ đồng để sửa chữa các hạng mục dùng chung.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Lê Quốc Phong",
+   "đầu tư công",
+   "chung cư cũ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b396a54cc2fcf87",
+  "url": "https://dantri.com.vn/the-gioi/ly-do-ong-jensen-huang-chap-nhan-muc-luong-1-usdnam-tu-nvidia-20261211143556475.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T07:41:37+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Lý do ông Jensen Huang chấp nhận mức lương 1 USD/năm từ Nvidia",
+  "title_vi": "Lý do ông Jensen Huang chấp nhận mức lương 1 USD mỗi năm từ Nvidia",
+  "summary_vi": "Theo hồ sơ Nvidia công bố ngày 10 tháng 12, Giám đốc điều hành Jensen Huang sẽ nhận lương cơ bản 1 USD mỗi năm đến hết năm tài chính 2028 và không nhận thêm thưởng tiền mặt hay cổ phiếu. Khi tạm thời từ chức ngày 11 tháng 11, ông đã từ bỏ khoản thưởng cổ phiếu chưa được trao quyền, trị giá khoảng 189 triệu USD. Ông sau đó được khôi phục vị trí sau sự can thiệp của Tổng thống Mỹ Donald Trump. Theo Al Jazeera, ông ít bị ảnh hưởng vì nắm 3,58% cổ phần Nvidia, trị giá khoảng 123,1 tỷ USD tính đến ngày 2 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "Jensen Huang",
+   "Nvidia",
+   "lương 1 USD",
+   "Donald Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea48f24f0dd395e2",
+  "url": "https://thanhnien.vn/mb-lap-ngan-hang-con-von-3000-ti-dong-trong-trung-tam-tai-chinh-tphcm-185261211144731238.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T07:41:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "MB lập ngân hàng con vốn 3.000 tỉ đồng trong trung tâm tài chính TP.HCM",
+  "title_vi": "MB lập ngân hàng con vốn 3.000 tỉ đồng trong trung tâm tài chính TP.HCM",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Hội đồng quản trị Ngân hàng Quân đội (MB) thông qua kế hoạch lập ngân hàng con do MB sở hữu 100% vốn tại Trung tâm Tài chính quốc tế Việt Nam. Ngân hàng dự kiến mang tên MB Toàn cầu, vốn điều lệ 3.000 tỉ đồng hoặc ngoại tệ tương đương. Phương án còn cần hoàn tất thủ tục và được cơ quan có thẩm quyền chấp thuận. Kế hoạch được công bố khoảng một tháng sau khi MB nâng vốn điều lệ từ 80.550 tỉ đồng lên hơn 100.687 tỉ đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "MB",
+   "ngân hàng con",
+   "Trung tâm Tài chính quốc tế",
+   "TP.HCM"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b57b5006c86bb4d",
+  "url": "http://www.asahi.com/articles/ASVDC2DGCVDCUTFK00SM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-11T07:38:33+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "非核三原則「持ち込ませず」の例外記述、政府案が判明「厳正に決断」",
+  "title_vi": "Nhật Bản: dự thảo của chính phủ nêu ngoại lệ với nguyên tắc không cho mang vũ khí hạt nhân vào",
+  "summary_vi": "Theo tin của báo Asahi Shimbun đăng ngày 11 tháng 12, dự thảo của chính phủ Nhật Bản được cho là có phần mô tả ngoại lệ đối với nguyên tắc \"không cho mang vào\" trong ba nguyên tắc phi hạt nhân, với cụm từ \"quyết định một cách nghiêm ngặt\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "ba nguyên tắc phi hạt nhân",
+   "chính phủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cf93b37fd8f2d70e",
+  "url": "https://www.vietnamplus.vn/but-toc-quy-4-tang-truong-kinh-te-cua-hue-dat-muc-tieu-tang-truong-tren-10-post1153992.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T07:37:24+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Bứt tốc quý 4, tăng trưởng kinh tế của Huế đạt mục tiêu tăng trưởng trên 10%",
+  "title_vi": "Kinh tế Huế năm 2026 tăng 10,02%, quý 4 bứt tốc",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, GRDP thành phố Huế năm 2026 ước tăng 10,02%, đạt mục tiêu hai con số. Quý 4 ước tăng 13,39%, trong đó công nghiệp tăng trên 20%, xây dựng tăng 18,3% và dịch vụ tăng 11,67%. Năm 2027, Huế đặt mục tiêu GRDP tăng từ 10% trở lên và tập trung tháo gỡ các điểm nghẽn về đầu tư, hạ tầng, giải phóng mặt bằng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Huế",
+   "GRDP",
+   "tăng trưởng",
+   "công nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9cd22f1419148d22",
   "url": "https://vtv.vn/san-bay-changi-dieu-tra-su-co-ro-ri-du-lieu-cua-17-trieu-hanh-khach-100261211133930406.htm",
   "source_id": "vtv",
@@ -161,6 +622,51 @@
   "perspectives": null
  },
  {
+  "id": "ae3d9714e2a49e55",
+  "url": "https://dantri.com.vn/the-thao/vi-sao-lien-doan-bong-da-chau-a-hoan-boc-tham-vong-loai-world-cup-2030-20261211133011567.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T07:30:32+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Vì sao Liên đoàn bóng đá châu Á hoãn bốc thăm vòng loại World Cup 2030?",
+  "title_vi": "Vì sao Liên đoàn bóng đá châu Á hoãn bốc thăm vòng loại World Cup 2030?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Liên đoàn bóng đá châu Á (AFC) hoãn lễ bốc thăm vòng loại World Cup 2030 khu vực châu Á, vốn dự kiến ngày 15 tháng 12. Theo báo giới Ả rập, lý do là chờ kết quả cuộc họp của Hội đồng FIFA tại Qatar ngày 16 tháng 12, nơi AFC dự kiến trình đề xuất cải cách thể thức. Một số nguồn tin cho biết lễ bốc thăm có thể dời sang tháng 2 năm 2027. AFC muốn tách vòng loại World Cup và vòng loại Asian Cup, đồng thời dự kiến tổ chức AFC Nations League hai năm một lần.",
+  "category": "the-thao",
+  "keywords": [
+   "AFC",
+   "FIFA",
+   "World Cup 2030",
+   "vòng loại",
+   "đội tuyển Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cf4f207808fea2b6",
+  "url": "https://thanhnien.vn/central-retail-rot-hon-2000-ti-dong-mo-rong-he-thong-go-tren-toan-quoc-185261211143825691.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T07:28:00+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Central Retail rót hơn 2.000 tỉ đồng mở rộng hệ thống GO! trên toàn quốc",
+  "title_vi": "Central Retail rót hơn 2.000 tỷ đồng mở rộng hệ thống GO!",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, từ nay đến cuối năm 2027, Central Retail Việt Nam dự kiến đưa vào vận hành thêm 4 trung tâm thương mại và đại siêu thị GO! tại Tuyên Quang, Thái Nguyên, Gia Lai và An Giang. Tổng vốn đầu tư hơn 2.000 tỷ đồng, nâng hệ thống lên 48 trung tâm. GO! Tuyên Quang dự kiến khai trương trước Tết Nguyên đán 2027. GO! Pleiku khởi công ngày 26 tháng 11 và dự kiến vận hành từ quý 4 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Central Retail",
+   "GO!",
+   "bán lẻ",
+   "Gia Lai"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "cd10f6b5f1e32516",
   "url": "https://vtv.vn/trung-tam-du-lieu-ai-von-dau-tu-lon-loi-ich-den-dau-100261211103914478.htm",
   "source_id": "vtv",
@@ -293,6 +799,28 @@
    "Mitsubishi Corporation",
    "Masan",
    "Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ffb750f1b517a692",
+  "url": "https://dantri.com.vn/kinh-doanh/nong-dan-chua-kip-mung-gia-heo-lai-giam-co-noi-xuong-duoi-50000-dongkg-20261211125442654.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T07:21:46+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "Nông dân chưa kịp mừng, giá heo lại giảm, có nơi xuống dưới 50.000 đồng/kg",
+  "title_vi": "Giá heo hơi giảm trở lại, có nơi xuống dưới 50.000 đồng/kg",
+  "summary_vi": "Ngày 11 tháng 12, giá heo hơi giảm 1.000 đồng/kg tại nhiều địa phương, đưa mặt bằng chung cả nước về 51.700 đồng/kg. Nhiều tỉnh như Phú Thọ, Sơn La, Tuyên Quang, Thanh Hóa, Nghệ An và Hà Tĩnh ở mức 49.000 đồng/kg. Tây Ninh giữ 55.000 đồng/kg, cao nhất cả nước. Trong khi đó giá thịt heo bán lẻ ở chợ truyền thống vẫn cao, chẳng hạn thịt ba rọi 155.000 đến 165.000 đồng/kg.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá heo hơi",
+   "thịt heo",
+   "nông dân",
+   "chợ truyền thống"
   ],
   "importance": 5,
   "related": [],
@@ -520,7 +1048,18 @@
    "trạm biến áp"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/kiev-bi-tap-kich-lon-tong-thong-zelensky-keu-goi-hanh-dong-khan-20261211144814216.htm",
+    "title_orig": "Kiev bị tập kích lớn, Tổng thống Zelensky kêu gọi hành động khẩn"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged",
+    "title_orig": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -725,6 +1264,28 @@
   "importance": 4,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86b6fca679ddf833",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T06:20:27+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "AI debt binge is starting to rattle credit markets",
+  "title_vi": "Vay nợ để đầu tư AI bắt đầu gây lo ngại cho thị trường tín dụng",
+  "summary_vi": "Theo tin của hãng Reuters đăng ngày 11 tháng 12, làn sóng vay nợ để đầu tư vào trí tuệ nhân tạo đang bắt đầu gây lo ngại cho thị trường tín dụng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "AI",
+   "nợ",
+   "thị trường tín dụng",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -2433,6 +2994,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
     "title_orig": "Stocks slide on AI financing worries; bonds and dollar gain"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+    "title_orig": "Asia’s stock markets plunge as AI, interest rate fears rattle investors"
    }
   ],
   "focus": false,
@@ -3721,6 +4287,28 @@
    "chứng khoán"
   ],
   "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e7ac1346275b201b",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVG9hNWR4SmdjQmdnZUl3b1NQS2Itdi1KekxKd0xmMVlxX0dOajN0YTVmYjlVZFYzOEJpUXRMWlgzdldMSFFodFVwd19uenRYeUdORVZMaUhZN0g1b0pscnNBcTFFeTJmRURFXzAzdWEyOW55NUgxeXllNnVwTThjUGJSUFF0cVMySVZkUnlESHpZSnV4blB6dlplODF1TWpuaFpIOFNUNUVhVlBIXy1lc0U0VzVORENISkdB?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T00:06:34+00:00",
+  "fetched_at": "2026-12-11T08:27:22.548055+00:00",
+  "title_orig": "UK signs £3.85 billion contract with BAE to maintain Typhoons",
+  "title_vi": "Anh ký hợp đồng 3,85 tỷ bảng với BAE để bảo dưỡng máy bay Typhoon",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Vương quốc Anh ký hợp đồng trị giá 3,85 tỷ bảng với hãng BAE Systems để bảo dưỡng các máy bay chiến đấu Typhoon.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "BAE Systems",
+   "Typhoon",
+   "hợp đồng quốc phòng"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
