@@ -3338,7 +3338,13 @@
    "eo biển Hormuz"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tong-thong-my-donald-trump-bac-bo-kha-nang-cham-dut-xung-dot-voi-iran-post1153836.vnp",
+    "title_orig": "Tổng thống Mỹ Donald Trump bác bỏ khả năng chấm dứt xung đột với Iran"
+   }
+  ],
   "focus": true
  },
  {
@@ -6069,6 +6075,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/11/en-allemagne-la-descente-aux-enfers-de-friedrich-merz-un-chancelier-a-l-impopularite-historique_6820617_3210.html",
     "title_orig": "En Allemagne, la descente aux enfers de Friedrich Merz, un chancelier à l’impopularité historique"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/noi-lo-buc-tuong-lua-suy-yeu-truoc-song-cuc-huu-o-duc-5154436.html",
+    "title_orig": "Nỗi lo 'bức tường lửa' suy yếu trước sóng cực hữu ở Đức"
    }
   ],
   "focus": false
@@ -6533,6 +6544,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-thuong-dinh-g20-nang-tam-vi-the-quoc-gia-cung-co-quan-he-viet-my-100261210102536252.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự thượng đỉnh G20: Nâng tầm vị thế quốc gia, củng cố quan hệ Việt - Mỹ"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chuyen-cong-tac-tham-du-g20-cua-tong-bi-thu-chu-tich-nuoc-to-lam-nhieu-hoat-dong-da-dang-phong-phu-100261211114455539.htm",
+    "title_orig": "Chuyến công tác tham dự G20 của Tổng Bí thư, Chủ tịch nước Tô Lâm: Nhiều hoạt động đa dạng, phong phú"
    }
   ],
   "focus": false
