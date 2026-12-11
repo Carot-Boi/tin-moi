@@ -1,5 +1,602 @@
 [
  {
+  "id": "3278596b66881333",
+  "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-khang-dinh-tam-cao-moi-cua-doi-ngoai-viet-nam-100261211212800815.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T15:27:33.698772+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự Hội nghị Thượng đỉnh G20: Khẳng định tầm cao mới của đối ngoại Việt Nam",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị Thượng đỉnh G20 tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, nhận lời mời của Tổng thống Mỹ Donald Trump, ngày 12 tháng 12 Tổng Bí thư, Chủ tịch nước Tô Lâm sẽ dẫn đầu đoàn cấp cao Việt Nam dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ. Đây là lần đầu ông Tô Lâm dự hội nghị này, tổ chức tại Miami, bang Florida. Thứ trưởng Ngoại giao Nguyễn Minh Hằng cho rằng chuyến đi cũng là dịp để Việt Nam thúc đẩy sự ủng hộ cho các ưu tiên của Năm APEC 2027, khi Việt Nam là nước chủ nhà.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "G20",
+   "Miami",
+   "Việt Nam – Hoa Kỳ",
+   "APEC 2027"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d798f9d76fa13223",
+  "url": "https://vtv.vn/hose-cong-bo-quy-dinh-giao-dich-doi-voi-co-phieu-chuyen-san-tu-hnx-100261211184624942.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T15:27:33.698772+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "HOSE công bố quy định giao dịch đối với cổ phiếu chuyển sàn từ HNX",
+  "title_vi": "HOSE công bố quy định giao dịch với cổ phiếu chuyển sàn từ HNX",
+  "summary_vi": "Ngày 11 tháng 12, Sở Giao dịch Chứng khoán TP. Hồ Chí Minh công bố quy định giao dịch đối với cổ phiếu chuyển từ Sở Hà Nội sang. Từ ngày 28 tháng 12 năm 2026, các cổ phiếu niêm yết trên HNX sẽ chuyển sang niêm yết và giao dịch tại HOSE, không gồm cổ phiếu trên UPCoM. Trong ngày đầu, các cổ phiếu này chỉ giao dịch bằng khớp lệnh và theo lô chẵn, đơn vị 100 cổ phiếu, tối đa 500.000 cổ phiếu mỗi lệnh. Giá tham chiếu ngày đầu là giá đóng cửa phiên cuối cùng trên HNX.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HOSE",
+   "HNX",
+   "chuyển sàn",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/gan-300-co-phieu-chuyen-san-hose-bien-do-gia-cach-dat-lenh-thay-doi-ra-sao-100261211205555803.htm",
+    "title_orig": "Gần 300 cổ phiếu chuyển sàn HoSE: Biên độ giá, cách đặt lệnh thay đổi ra sao?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "309d2b10977e6c74",
+  "url": "https://vtv.vn/thong-nhat-lap-co-so-du-lieu-quoc-gia-ve-phong-chong-tham-nhung-lang-phi-tieu-cuc-100261211214555275.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T15:27:33.698772+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Thống nhất lập cơ sở dữ liệu quốc gia về phòng, chống tham nhũng, lãng phí, tiêu cực",
+  "title_vi": "Thống nhất lập cơ sở dữ liệu quốc gia về phòng, chống tham nhũng, lãng phí, tiêu cực",
+  "summary_vi": "Ngày 8 tháng 12 năm 2026, Thường trực Ban Bí thư Trần Cẩm Tú thay mặt Bộ Chính trị ký Thông báo số 09-TB/TW về Đề án xây dựng Cơ sở dữ liệu quốc gia về phòng, chống tham nhũng, lãng phí, tiêu cực. Bộ Chính trị thống nhất phê duyệt đề án tại phiên họp ngày 27 tháng 11. Cơ sở dữ liệu được xây dựng theo hướng kết nối, kế thừa các cơ sở dữ liệu hiện có, không tăng biên chế và không thay đổi thẩm quyền các cơ quan. Theo mô tả của VTV, đề án yêu cầu hoàn thành trong quý III năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Chính trị",
+   "Trần Cẩm Tú",
+   "phòng, chống tham nhũng",
+   "cơ sở dữ liệu quốc gia"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a614ace88219618b",
+  "url": "https://vtv.vn/vn-index-lui-ve-1660-diem-100261211183652154.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-11T15:27:33.698772+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "VN-Index lùi về 1.660 điểm",
+  "title_vi": "VN-Index lùi về 1.660 điểm",
+  "summary_vi": "Trong phiên giao dịch ngày 11 tháng 12, VN-Index giảm 11,93 điểm xuống 1.660,1 điểm do áp lực bán gia tăng trên diện rộng. Sàn HOSE có 115 mã tăng và 198 mã giảm, tổng giá trị giao dịch đạt 13.915 tỷ đồng, tăng 42% so với phiên trước. Trên sàn HNX, HNX-Index giảm 0,81 điểm xuống 226,83 điểm. Tính chung cả tuần, VN-Index gần như đi ngang.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "HOSE",
+   "HNX",
+   "chứng khoán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "df02e27b89dffddb",
+  "url": "https://tuoitre.vn/phat-hien-them-ho-chon-tap-the-nghi-co-10-12-liet-si-trong-ray-keo-tai-da-nang-100261211205557438.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T15:27:32.238408+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Phát hiện thêm hố chôn tập thể nghi có 10-12 liệt sĩ trong rẫy keo tại Đà Nẵng",
+  "title_vi": "Phát hiện thêm hố chôn tập thể nghi có 10–12 liệt sĩ ở Đà Nẵng",
+  "summary_vi": "Chiều 11 tháng 12, lực lượng tìm kiếm, quy tập hài cốt liệt sĩ tại Đà Nẵng phát hiện hố chôn tập thể trong rẫy keo của gia đình ông Nguyễn Học, thôn Phú Văn, xã Tây Hồ. Tại hiện trường có nhiều mẩu xương, di vật, giấy tờ và vỏ đạn. Theo nhân chứng, khoảng năm 1968 một số chiến sĩ cách mạng bị giam giữ đã bị đưa đến đây sát hại. Khảo sát ban đầu cho thấy khu vực này có thể chôn khoảng 10 đến 12 liệt sĩ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đà Nẵng",
+   "liệt sĩ",
+   "xã Tây Hồ",
+   "hố chôn tập thể"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/da-nang-phat-hien-ho-chon-tap-the-liet-si-trong-ray-keo-o-xa-tay-ho-18526121121252017.htm",
+    "title_orig": "Đà Nẵng phát hiện hố chôn tập thể liệt sĩ trong rẫy keo ở xã Tây Hồ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b15be8cb8c12a68",
+  "url": "https://tuoitre.vn/bao-cao-bo-chinh-tri-phuong-an-giao-bien-che-giai-doan-2027-2031-truoc-ngay-26-12-100261211195033485.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T15:27:32.238408+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Báo cáo Bộ Chính trị phương án giao biên chế giai đoạn 2027-2031 trước ngày 26-12",
+  "title_vi": "Bộ Chính trị yêu cầu báo cáo phương án biên chế giai đoạn 2027–2031 trước ngày 26 tháng 12",
+  "summary_vi": "Tại phiên họp ngày 11 tháng 12, Bộ Chính trị đã có kết luận về việc thực hiện Kết luận 107, tiến độ hoàn thiện cơ sở dữ liệu vị trí việc làm và phương án biên chế giai đoạn 2027–2031. Kết luận 139 do Thường trực Ban Bí thư Trần Cẩm Tú ký ban hành. Cấp ủy và người đứng đầu cơ quan, địa phương đề xuất tăng biên chế hoặc giảm chưa đạt tối thiểu 5% phải trực tiếp rà soát và giải trình. Lộ trình giảm biên chế cần hợp lý theo từng năm, không dồn vào cuối giai đoạn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Chính trị",
+   "biên chế",
+   "Trần Cẩm Tú",
+   "Kết luận 139"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/chua-tinh-gian-du-5-bien-che-nguoi-dung-dau-phai-giai-trinh-18526121121214746.htm",
+    "title_orig": "Chưa tinh giản đủ 5% biên chế, người đứng đầu phải giải trình"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ff7b038726feefd2",
+  "url": "https://tuoitre.vn/xep-hang-chung-cuoc-dai-hoi-the-thao-toan-quoc-2026-tphcm-vuot-qua-ha-noi-sau-24-nam-de-dung-so-1-100261211205615974.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T15:27:32.238408+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Xếp hạng chung cuộc Đại hội thể thao toàn quốc 2026: TP.HCM vượt qua Hà Nội sau 24 năm để đứng số 1",
+  "title_vi": "Đại hội thể thao toàn quốc 2026: TP.HCM vượt Hà Nội sau 24 năm để đứng nhất toàn đoàn",
+  "summary_vi": "Theo tổng kết đến hết ngày thi đấu cuối 11 tháng 12, đoàn TP.HCM giành 554 huy chương, gồm 197 vàng, 145 bạc và 212 đồng, đứng nhất toàn đoàn tại Đại hội thể thao toàn quốc 2026. Đây là lần đầu sau 24 năm TP.HCM vượt Hà Nội. Hà Nội về nhì với 447 huy chương, trong đó có 166 vàng. Đoàn Quân Đội xếp thứ ba với 262 huy chương.",
+  "category": "the-thao",
+  "keywords": [
+   "Đại hội thể thao toàn quốc",
+   "TP.HCM",
+   "Hà Nội",
+   "huy chương vàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7db49947d91cb64a",
+  "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T15:27:32.238408+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria",
+  "title_vi": "Japan Tobacco tìm cách mua Imperial Brands cùng Altria, chủ sở hữu Marlboro",
+  "summary_vi": "Theo tin Nikkei Asia đăng ngày 11 tháng 12, Japan Tobacco muốn mua Imperial Brands cùng với Altria, hãng sở hữu thương hiệu Marlboro.",
+  "category": "kinh-te",
+  "keywords": [
+   "Japan Tobacco",
+   "Imperial Brands",
+   "Altria",
+   "Marlboro"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3f28636bb7bd804f",
+  "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure",
+  "source_id": "nikkei",
+  "published_at": "2026-12-11T15:27:32.238408+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Japan ramps 5-year defense budget to $413bn under dual US, China pressure",
+  "title_vi": "Nhật Bản nâng ngân sách quốc phòng 5 năm lên 413 tỷ USD giữa sức ép từ Mỹ và Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Nhật Bản nâng ngân sách quốc phòng giai đoạn 5 năm lên 413 tỷ USD. Nikkei Asia cho biết quyết định này diễn ra dưới sức ép đồng thời từ Mỹ và Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "ngân sách quốc phòng",
+   "Mỹ",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2ee0d92cc4257314",
+  "url": "https://tuoitre.vn/ngoai-giao-van-hoa-dat-muc-tieu-nang-cao-suc-manh-mem-vi-the-va-uy-tin-quoc-te-cua-viet-nam-10026121119553709.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T15:27:32.238408+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Ngoại giao văn hóa: đặt mục tiêu nâng cao sức mạnh mềm, vị thế và uy tín quốc tế của Việt Nam",
+  "title_vi": "Phê duyệt Chiến lược Ngoại giao văn hóa đến năm 2035, tầm nhìn đến năm 2045",
+  "summary_vi": "Ngày 11 tháng 12, Phó Thủ tướng Phạm Thị Thanh Trà ký quyết định phê duyệt Chiến lược Ngoại giao văn hóa đến năm 2035, tầm nhìn đến năm 2045. Chiến lược nhằm nâng cao sức mạnh mềm, vị thế và uy tín quốc tế của Việt Nam. Đến năm 2030, đặt mục tiêu có ít nhất 3 sáng kiến, nghị quyết về văn hóa do Việt Nam đề xuất được thông qua ở các diễn đàn đa phương. Tầm nhìn đến năm 2045 là Việt Nam thuộc nhóm 3 nước dẫn đầu ASEAN và nhóm 30 nước dẫn đầu thế giới về chỉ số sức mạnh mềm.",
+  "category": "thoi-su",
+  "keywords": [
+   "ngoại giao văn hóa",
+   "sức mạnh mềm",
+   "Phạm Thị Thanh Trà",
+   "UNESCO"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/phe-duyet-chien-luoc-ngoai-giao-van-hoa-den-nam-2035-tam-nhin-den-nam-2045-post1154104.vnp",
+    "title_orig": "Phê duyệt Chiến lược Ngoại giao văn hóa đến năm 2035, tầm nhìn đến năm 2045"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00f84d57b99e7977",
+  "url": "https://tass.com/world/2233771",
+  "source_id": "tass",
+  "published_at": "2026-12-11T15:26:17+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Two US emissaries developing security guarantees for Europe",
+  "title_vi": "Hai đặc phái viên Mỹ xây dựng phương án bảo đảm an ninh cho châu Âu",
+  "summary_vi": "Ngày 11 tháng 12, theo TASS, ông Jared Kushner cho biết ông và đặc phái viên Steve Witkoff đang xây dựng các phương án bảo đảm an ninh cho châu Âu để Tổng thống Donald Trump và các nhà lãnh đạo khác xem xét. Ông viết trên mạng X rằng chưa có cam kết cuối cùng nào và con đường giải quyết xung đột ở Ukraine sẽ không dễ dàng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kushner",
+   "Witkoff",
+   "Ukraine",
+   "bảo đảm an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "46042b59d911317f",
+  "url": "https://thanhnien.vn/thanh-tra-chinh-phu-traphaco-dung-phu-gia-thuc-pham-khong-phai-nguyen-lieu-san-xuat-hon-1300-lo-thuoc-185261211212321426.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T15:06:00+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Thanh tra Chính phủ: Traphaco dùng phụ gia thực phẩm không phải nguyên liệu sản xuất hơn 1.300 lô thuốc",
+  "title_vi": "Thanh tra Chính phủ: Traphaco dùng phụ gia thực phẩm không phải nguyên liệu sản xuất hơn 1.300 lô thuốc",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, kết luận của Thanh tra Chính phủ cho biết năm doanh nghiệp gồm DKSH, Zuellig, Hoàng Đức, Delta và Traphaco kê khai không chính xác các yếu tố hình thành giá thuốc. Việc này làm giá của 303 lượt thuốc tăng từ 2% đến 50%, giá bán thực tế cao hơn giá xác định 70,2 tỉ đồng. Traphaco còn bị nêu việc dùng phụ gia thực phẩm không phải nguyên liệu sản xuất hơn 1.300 lô thuốc. Do vi phạm xảy ra khi Nghị định 90/2026 chưa có hiệu lực, đoàn thanh tra chỉ lập biên bản và kiến nghị điều chỉnh giá theo Nghị định 163/2025.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "Traphaco",
+   "giá thuốc",
+   "Cục Quản lý Dược"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thanh-tra-chinh-phu-ket-luan-nhieu-vi-pham-trong-kinh-doanh-duoc-post1154101.vnp",
+    "title_orig": "Thanh tra Chính phủ kết luận nhiều vi phạm trong kinh doanh dược"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/de-nghi-lam-ro-trach-nhiem-cua-cuc-quan-ly-duoc-20261211201751570.htm",
+    "title_orig": "Đề nghị làm rõ trách nhiệm của Cục Quản lý Dược"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "061eb2b084c61462",
+  "url": "https://www.vietnamplus.vn/phan-cong-soan-thao-103-van-ban-quy-dinh-chi-tiet-thi-hanh-37-luat-nghi-quyet-post1154105.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T15:00:07+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Phân công soạn thảo 103 văn bản quy định chi tiết thi hành 37 luật, nghị quyết",
+  "title_vi": "Phân công soạn thảo 103 văn bản quy định chi tiết thi hành 37 luật, nghị quyết",
+  "summary_vi": "Ngày 11 tháng 12, Phó Thủ tướng Lê Tiến Châu ký Quyết định số 2427/QĐ-TTg phân công các bộ, cơ quan ngang bộ soạn thảo 103 văn bản quy định chi tiết thi hành 36 luật và 1 nghị quyết do Quốc hội khóa XVI thông qua tại Kỳ họp thứ 2. Bộ Tài chính được giao soạn thảo các nghị định liên quan thuế thu nhập doanh nghiệp, thuế sử dụng đất phi nông nghiệp và thuế thu nhập cá nhân. Bộ Nội vụ và Bộ Tài chính soạn thảo 2 văn bản thi hành Luật Bảo hiểm xã hội sửa đổi, có hiệu lực từ ngày 1 tháng 3 năm 2027. Bộ Xây dựng chủ trì các văn bản thi hành Luật Nhà ở sửa đổi, có hiệu lực từ ngày 1 tháng 7 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Tiến Châu",
+   "văn bản quy định chi tiết",
+   "Quốc hội khóa XVI",
+   "Bộ Tài chính"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50892be9a1fb53e9",
+  "url": "https://www.vietnamplus.vn/viet-nam-tang-cuong-hop-tac-quoc-phong-voi-cuba-burundi-azerbaijan-post1154102.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T14:57:17+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Việt Nam tăng cường hợp tác quốc phòng với Cuba, Burundi, Azerbaijan",
+  "title_vi": "Việt Nam tăng cường hợp tác quốc phòng với Cuba, Burundi, Azerbaijan",
+  "summary_vi": "Tối 11 tháng 12, tại trụ sở Bộ Quốc phòng ở Hà Nội, Đại tướng Phan Văn Giang gặp Bộ trưởng Các Lực lượng vũ trang cách mạng Cuba Álvaro López Miera, bên lề Triển lãm Quốc phòng quốc tế Việt Nam 2026. Ông cũng gặp Bộ trưởng Quốc phòng Burundi và Bộ trưởng Công nghiệp Quốc phòng Azerbaijan để trao đổi các biện pháp tăng cường hợp tác song phương. Với Cuba, ông đề nghị triển khai hiệu quả Kế hoạch hợp tác quốc phòng giai đoạn 2026–2028 và cho biết sẵn sàng tiếp nhận học viên quân sự Cuba.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phan Văn Giang",
+   "Cuba",
+   "Burundi",
+   "Azerbaijan",
+   "hợp tác quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5eeaa3281a1dc082",
+  "url": "https://dantri.com.vn/kinh-doanh/toi-1112-gia-vang-bac-tang-tro-lai-20261211152248607.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-11T14:54:08+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Tối 11/12, giá vàng, bạc tăng trở lại",
+  "title_vi": "Giá vàng, bạc thế giới tăng trở lại",
+  "summary_vi": "Tối 11 tháng 12 (giờ Việt Nam), giá vàng thế giới giao ngay tăng hơn 1%, lên 3.721 USD một ounce, tương đương 117,7 triệu đồng một lượng. Giá bạc cũng tăng hơn 1%, lên gần 44 USD một ounce. Kim loại quý vẫn chịu áp lực từ đồng USD mạnh lên và kỳ vọng Cục Dự trữ Liên bang Mỹ tiếp tục thắt chặt chính sách. Trong nước, vàng miếng SJC chốt phiên ở mức 131,3 triệu đồng mua vào và 135,3 triệu đồng bán ra.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "giá bạc",
+   "Fed",
+   "SJC",
+   "USD"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6de4fb1268749c38",
+  "url": "https://tass.com/economy/2233743",
+  "source_id": "tass",
+  "published_at": "2026-12-11T14:47:04+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Situation with Hormuz Strait makes oil price forecasting challenging — Novak",
+  "title_vi": "Ông Novak: Tình hình eo biển Hormuz khiến việc dự báo giá dầu khó khăn",
+  "summary_vi": "Ngày 11 tháng 12, Phó Thủ tướng Nga Alexander Novak nói với chương trình Vesti rằng việc dự báo giá dầu năm 2027 hiện rất khó vì thị trường còn nhiều bất định. Theo ông, eo biển Hormuz vẫn đóng cửa. Một phần lượng dầu và sản phẩm dầu từng đi qua đây đã được khôi phục, nhưng tuyến vận chuyển này chưa hoạt động đầy đủ. Ông cho biết tình hình thị trường sẽ phụ thuộc phần lớn vào cán cân cung cầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Alexander Novak",
+   "giá dầu",
+   "eo biển Hormuz",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "69ecd6b5d4837669",
+  "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-11T14:41:39+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+  "title_vi": "Mỹ gây sức ép để giới lãnh đạo Cuba chấp nhận lưu vong hoặc đối mặt nguy cơ bị xâm lược",
+  "summary_vi": "Theo tin El País đăng ngày 11 tháng 12, dẫn The New York Times, Mỹ gây sức ép để các lãnh đạo Cuba chấp nhận lưu vong, nếu không sẽ đối mặt nguy cơ bị xâm lược. Giới lãnh đạo Cuba được cho là đã từ chối trao quyền ở La Habana dù được đề nghị lưu vong ở Thổ Nhĩ Kỳ, đề nghị tương tự đã đưa ra với ông Nicolás Maduro.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "La Habana",
+   "Maduro"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4c9d8b9689fc87bb",
+  "url": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
+  "source_id": "france24",
+  "published_at": "2026-12-11T14:39:54+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "What could Eisenkot’s new government mean for Palestinian territories?",
+  "title_vi": "Chính phủ mới của ông Eisenkot có ý nghĩa gì với các vùng lãnh thổ Palestine?",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, việc ông Gadi Eisenkot được bổ nhiệm làm thủ tướng Israel làm dấy lên hy vọng thận trọng ở một số người Palestine về thay đổi giọng điệu và chính sách sau thời ông Netanyahu. Trả lời France 24, chuyên gia Trung Đông Jean-Paul Chagnollaud đánh giá những điều có thể kỳ vọng từ chính phủ này đối với Gaza và Bờ Tây bị chiếm đóng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Eisenkot",
+   "Palestine",
+   "Gaza",
+   "Bờ Tây"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50887f6b6baa15e4",
+  "url": "https://www.spiegel.de/ausland/japan-russland-hat-den-reporter-yuki-imai-festgesetzt-a-bb7c26b9-aa79-4c11-bdef-d8f5ed5ce69c#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-11T14:39:00+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Japan: Russland hat den Reporter Yuki Imai festgesetzt",
+  "title_vi": "Nhật Bản: Nga bắt giữ phóng viên Yuki Imai",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, phóng viên Yuki Imai, người đưa tin từ Nga trong hai năm, đã bị Điện Kremlin bắt giam với cáo buộc gián điệp. Der Spiegel đặt câu hỏi liệu Tokyo có đang bị tống tiền hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yuki Imai",
+   "Nga",
+   "Nhật Bản",
+   "gián điệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f6fc523bac072b15",
+  "url": "https://thanhnien.vn/pho-thu-tuong-ho-quoc-dung-lam-viec-voi-doanh-nghiep-chiem-15-thi-phan-xuat-khau-nuoc-dua-toan-cau-18526121118102959.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T14:34:00+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Phó thủ tướng Hồ Quốc Dũng làm việc với doanh nghiệp chiếm 15% thị phần xuất khẩu nước dừa toàn cầu",
+  "title_vi": "Phó Thủ tướng Hồ Quốc Dũng làm việc với doanh nghiệp chiếm 15% thị phần xuất khẩu nước dừa toàn cầu",
+  "summary_vi": "Chiều 11 tháng 12, Phó Thủ tướng Hồ Quốc Dũng cùng đoàn công tác thăm và làm việc với Công ty cổ phần xuất nhập khẩu Bến Tre (Betrimex) tại tỉnh Vĩnh Long. Doanh nghiệp chiếm khoảng 15% thị phần xuất khẩu nước dừa toàn cầu, có vùng nguyên liệu dừa hữu cơ hơn 16.082 ha và xuất khẩu đến hơn 80 quốc gia, vùng lãnh thổ. Phó Thủ tướng đề nghị tỉnh tạo điều kiện cho doanh nghiệp, và đề nghị doanh nghiệp đầu tư công nghệ, đẩy mạnh chế biến sâu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hồ Quốc Dũng",
+   "Betrimex",
+   "Vĩnh Long",
+   "ngành dừa"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/pho-thu-tuong-ho-quoc-dung-phat-trien-nganh-dua-phai-hai-hoa-loi-ich-giua-doanh-nghiep-va-nong-dan-100261211190003428.htm",
+    "title_orig": "Phó Thủ tướng Hồ Quốc Dũng: Phát triển ngành dừa phải hài hòa lợi ích giữa doanh nghiệp và nông dân"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "906b2a8ff87af379",
+  "url": "https://tass.com/economy/2233739",
+  "source_id": "tass",
+  "published_at": "2026-12-11T14:31:41+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Moldova pays highest gas price in Central and Eastern Europe — expert",
+  "title_vi": "Moldova mua khí đốt giá cao nhất khu vực Trung và Đông Âu",
+  "summary_vi": "Ngày 11 tháng 12, theo TASS, chuyên gia Veaceslav Ionita của viện nghiên cứu IDIS Viitorul cho biết năm 2025 công ty nhà nước Energocom của Moldova nhập khí đốt với giá trung bình 592 USD cho 1.000 mét khối. Mức này cao hơn 31,5% so với trung bình khu vực là 450 USD, và cao hơn 67% so với các nước mua rẻ nhất. Từ tháng 8, giá khí đốt ở Moldova đã tăng hơn 80% lên 26 lei mỗi mét khối, gây ra các cuộc biểu tình đòi bầu cử sớm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Moldova",
+   "khí đốt",
+   "Energocom",
+   "Trung và Đông Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "069c538079c0d06a",
+  "url": "https://tass.com/world/2233737",
+  "source_id": "tass",
+  "published_at": "2026-12-11T14:30:27+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "EU’s diplomacy chief wants bloc to make sure Russia respects current security architecture",
+  "title_vi": "Đại diện cấp cao EU Kallas: Cần bảo đảm Nga tôn trọng cấu trúc an ninh hiện có",
+  "summary_vi": "Ngày 11 tháng 12, tại cuộc họp báo ở Warsaw, Đại diện cấp cao về chính sách đối ngoại của Liên minh châu Âu Kaja Kallas nói EU cần bảo đảm Nga thực sự tôn trọng cấu trúc an ninh hiện có ở châu Âu, thay vì thảo luận một hệ thống mới với Moscow. Ngày 10 tháng 12, Tổng thống Nga Vladimir Putin nói Moscow sẵn sàng ký các văn bản bảo đảm an ninh trong khuôn khổ giải pháp cho Ukraine. Hồi tháng 11, cố vấn Điện Kremlin Yury Ushakov cho biết Nga sẵn sàng bắt đầu ngay việc thảo luận về cấu trúc an ninh mới cho châu Âu cùng Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kaja Kallas",
+   "EU",
+   "Nga",
+   "Putin",
+   "an ninh châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "255e997660001335",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Africa-Pitches-LNG-and-Mineral-Deals-to-Thaw-US-Relations.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T14:30:00+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations",
+  "title_vi": "Nam Phi đề xuất thỏa thuận khoáng sản và LNG để cải thiện quan hệ với Mỹ",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Financial Times cho biết đại sứ Nam Phi tại Mỹ, ông Roelf Meyer, đã đề xuất một thỏa thuận khoáng sản và việc mua tới 31 tỷ USD khí tự nhiên hóa lỏng của Mỹ trong 20 năm. Mục đích là làm dịu quan hệ căng thẳng và xin được mời dự hội nghị G20 tại Miami, dự kiến ngày 14 và 15 tháng 12. Theo ba nguồn tin của Financial Times, Tổng thống Cyril Ramaphosa và Ngoại trưởng Ronald Lamola dường như chưa ký duyệt bức thư này, điều gây lo ngại ở Nam Phi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nam Phi",
+   "Mỹ",
+   "LNG",
+   "khoáng sản",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00f570a205fa3715",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclJIc3RFUmNWdVNuU2FvcW0wcFZaYWhQMEhnaDZEaGdGRG0wOHlpdGZtUl8tOTUxMVd1aWpQblhBRlFRLTlfb0hUalFsX1VCMVU0d2hmSXhSU3lQYnRNTDBKMGN3dzlFRC1BaXEyS1FBWjc3YmVueVE0Z0hVcHo5T1dYR0VJd0c3MV83aERCdGJKQQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-11T14:30:00+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "11-day-old baby dies from cold in Gaza as winter storms flood tents and shelters",
+  "title_vi": "Trẻ sơ sinh 11 ngày tuổi chết vì lạnh ở Gaza khi bão mùa đông làm ngập lều trại",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, một em bé 11 ngày tuổi đã chết vì lạnh ở Gaza. Các đợt bão mùa đông làm ngập lều trại và nơi trú ẩn tại đây.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "bão mùa đông",
+   "trẻ sơ sinh",
+   "lều trại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cce1936b3a326521",
+  "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T14:28:05+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait 20 morts",
+  "title_vi": "Ukraine: Tên lửa Nga đánh trúng xe buýt ở Zaporizhzhia, 20 người chết",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, một cuộc tấn công của Nga nhằm vào một xe buýt ở thành phố Zaporizhzhia, đông nam Ukraine, làm 20 người chết và 11 người bị thương. Hình ảnh trên mạng xã hội cho thấy chiếc xe buýt hư hại nặng, dừng trên một cây cầu có lưới chống máy bay không người lái. Trước đó cùng ngày, năm người đã thiệt mạng trong một vụ pháo kích ở thành phố này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporizhzhia",
+   "Ukraine",
+   "Nga",
+   "xe buýt"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "ff6674a99366bd96",
   "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-duel-us-china-pressure",
   "source_id": "nikkei",
@@ -22,6 +619,28 @@
     "title_orig": "Japan to spend 66.3 trillion yen on defense over next 5 years"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1d3d723cab3de473",
+  "url": "https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-11T14:26:10+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania",
+  "title_vi": "Israel sẽ áp dụng lại biện pháp giam giữ hành chính người Do Thái để chống bạo lực của người định cư ở Bờ Tây",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, El País cho biết Israel sẽ áp dụng lại biện pháp giam giữ hành chính đối với người Do Thái nhằm chống bạo lực của người định cư ở Bờ Tây. Bộ trưởng Quốc phòng mới hướng tới chính sách “liên tục” ở Gaza so với thời ông Netanyahu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Bờ Tây",
+   "Gaza",
+   "giam giữ hành chính"
+  ],
+  "importance": 6,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -954,6 +1573,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXlUZWcxazdiWDdKejQyZE1IMGVWLUotU0JGMHNnUjllQ2lZSHNaRVRRQU5qblJ3T3lfOGtxZjNsMUhGMlQ5THBIY0t5T18yVTNiT0p6dDhLcUhib2JsM3lZZDIwSGgwZ0ZpNlJDU1o3VGE3YWxIYzl6YlpKdnNfX0UyR2x6VjdxZXNOTlBZZw?oc=5",
     "title_orig": "Celebrities, politicians and tech leaders appear to have been caught up in a huge passport hack"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/hackerangriff-sicherheitsexperte-erbeutet-passdaten-von-politikern-und-promis-a-21c3c69b-1409-4ffa-a8e0-71cd5381992f#ref=rss",
+    "title_orig": "Hackerangriff: Sicherheitsexperte erbeutet Passdaten von Politikern und Promis"
    }
   ],
   "focus": false,
@@ -1381,6 +2005,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDC4GM6VDCSFVU2P2M.html?ref=rss",
     "title_orig": "キーウの日本大使館近くで車両炎上、4人死亡 当局「ロシアのテロ」"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/no-bom-xe-tai-kiev-tuong-cap-cao-ukraine-co-the-da-thiet-mang-20261211214910909.htm",
+    "title_orig": "Nổ bom xe tại Kiev, tướng cấp cao Ukraine có thể đã thiệt mạng"
    }
   ],
   "focus": false,
@@ -1517,6 +2146,27 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dc685cdbee719c2d",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXdTbDFPRW0zQXo0Zkc0TEJYdTItemVYSjJ3QnB4X1U3dnlNczh1N0V2bFU0Y0thZ0prMk5rQmtrOVJLNkhOTUNEaWoxdGtWQ3hPUThjWmVhSlRIMmpoczQ3ODR6LW5xX0M1dk5MbjdrdExUUnFNXzhaYUZjTVRrS0lraXd3aVZfZVBKRkxoQzNyZ3czMVJJel9lbjBUaGRjNkRSWGRWRWNXdHRXbDNFeQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T11:45:24+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+  "title_vi": "OECD: Sử dụng AI sớm giúp tăng năng suất, các nước nghèo bị tụt lại",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Tổ chức Hợp tác và Phát triển Kinh tế (OECD) cho biết việc sử dụng trí tuệ nhân tạo sớm giúp nâng cao năng suất. Các nước nghèo hơn đang bị tụt lại phía sau.",
+  "category": "kinh-te",
+  "keywords": [
+   "OECD",
+   "trí tuệ nhân tạo",
+   "năng suất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -3014,6 +3664,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/dr-congo-s-worst-ebola-outbreak-surpasses-13-000-confirmed-cases/a-80199445?maca=en-rss-en-all-1573-rdf",
     "title_orig": "DR Congo's worst Ebola outbreak surpasses 13,000 confirmed cases"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+    "title_orig": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
    }
   ],
   "focus": false,
@@ -5731,6 +6386,28 @@
   "perspectives": null
  },
  {
+  "id": "c4fb9794e7c5ac01",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T05:00:00+00:00",
+  "fetched_at": "2026-12-11T15:27:32.238408+00:00",
+  "title_orig": "India’s Modi visits Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+  "title_vi": "Thủ tướng Ấn Độ Modi thăm Canada, hướng tới thỏa thuận thương mại tự do",
+  "summary_vi": "Theo tin đăng ngày 11 tháng 12, Thủ tướng Ấn Độ Narendra Modi thăm Canada, hai năm sau khi hai nước trục xuất các nhà ngoại giao của nhau. Chuyến thăm diễn ra khi hai bên đang hướng tới một thỏa thuận thương mại tự do.",
+  "category": "the-gioi",
+  "keywords": [
+   "Modi",
+   "Ấn Độ",
+   "Canada",
+   "thương mại tự do"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "58942a03fd272e1f",
   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTW8xWlFnQU5nSlFMNUQ3aThlRl9nT3BzeDRUUVJyNEo0a3RiY1JMc1ZyazdCekZFUUp1YnFSVXd5YUE1UHQ4NFRUMUhLNW9PeEdqWVkzMmd3d1RSRnIzMmhHUlF4TkJiLUFhNmF3Y2NZdW95dUFoU2tiTVUwaW5RQQ?oc=5",
   "source_id": "xangdau-vn",
@@ -6824,7 +7501,13 @@
    "Miami"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OSUpJemdnOFhhdG5XZnR3bW9KZWdQemRLWlZkbk9iSnh1MVBwalNpWFlMY1lva0o3OG45SmExQVJDX19QdVBiU1BZZ2NkVGp0WlVpSDdaeXQ5dw?oc=5",
+    "title_orig": "BREAKING NEWS: Japan PM Takaichi to visit U.S. from Sun. for G20 summit in Miami: gov't"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -8426,6 +9109,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/iran-cho-ca-nuoc-nghi-them-mot-ngay-de-tiet-kiem-nhien-lieu-20261211200721573.htm",
     "title_orig": "Iran cho cả nước nghỉ thêm một ngày để tiết kiệm nhiên liệu"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/middle-east/20261211-iran-declares-new-public-holiday-to-save-energy-as-war-exacerbates-shortages",
+    "title_orig": "Iran declares another public holiday as authorities fight energy shortages"
    }
   ],
   "focus": true,
@@ -10692,7 +11380,18 @@
    "trí tuệ nhân tạo"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+    "title_orig": "SNAPSHOT Wall St opens muted as chip recovery met with AI, rate-hike risks"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+    "title_orig": "US stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
