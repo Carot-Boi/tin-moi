@@ -1,5 +1,139 @@
 [
  {
+  "id": "18a746ccb91adfeb",
+  "url": "https://tuoitre.vn/bo-y-te-nguoi-60-tuoi-tro-len-mac-sot-xuat-huyet-nguy-co-tu-vong-cao-hon-3-5-lan-100261210115616854.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-11T19:27:22.362554+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "Bộ Y tế: Người 60 tuổi trở lên mắc sốt xuất huyết nguy cơ tử vong cao hơn 3-5 lần",
+  "title_vi": "Bộ Y tế: Người 60 tuổi trở lên mắc sốt xuất huyết nguy cơ tử vong cao hơn 3-5 lần",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Bộ Y tế vừa ban hành hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue, thay thế hướng dẫn năm 2023. Theo đó, người từ 60 tuổi trở lên có nguy cơ nhập viện và tử vong cao gấp 3 đến 5 lần người trẻ. Giai đoạn nguy hiểm được điều chỉnh từ ngày thứ 3 đến 7 xuống ngày thứ 3 đến 6, nguy cơ chuyển nặng thường tập trung vào ngày thứ 4 đến 5. Hướng dẫn mới bổ sung nội dung điều trị riêng cho người cao tuổi và người có bệnh nền.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "sốt xuất huyết",
+   "người cao tuổi",
+   "Dengue"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b908927432dc2630",
+  "url": "https://www.lemonde.fr/international/article/2026/12/11/budget-de-l-ue-emmanuel-macron-confirme-qu-il-participera-aux-negociations-en-janvier-au-plus-tard_6820770_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-11T19:15:25+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "Budget de l’UE : Emmanuel Macron confirme qu’il participera aux négociations en janvier au plus tard",
+  "title_vi": "Ngân sách EU: Tổng thống Macron xác nhận sẽ tham gia đàm phán chậm nhất vào tháng 1",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Tổng thống Pháp Emmanuel Macron xác nhận sẽ tham gia các cuộc đàm phán về ngân sách Liên minh châu Âu chậm nhất vào tháng 1. Theo Le Monde, lãnh đạo 27 nước đang đàm phán ngân sách khó khăn, trong khi khả năng cực hữu thắng cử tại Pháp vào mùa xuân tới là mối bận tâm chung.",
+  "category": "the-gioi",
+  "keywords": [
+   "Emmanuel Macron",
+   "ngân sách EU",
+   "Pháp",
+   "đàm phán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Ngân sách EU 2028–2034",
+  "perspectives": null
+ },
+ {
+  "id": "9ab59b03368fae54",
+  "url": "https://oilprice.com/Energy/Energy-General/Inside-the-New-Law-Designed-to-Unlock-Americas-Energy-Potential.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-11T19:00:00+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "Inside the New Law Designed to Unlock America’s Energy Potential",
+  "title_vi": "Mỹ ban hành luật mới nhằm đẩy nhanh việc cấp phép dự án hạ tầng năng lượng",
+  "summary_vi": "Ngày 3 tháng 12, Tổng thống Mỹ Donald Trump ký thành luật Đạo luật Việc làm và Khả năng chi trả của Mỹ với sự ủng hộ hai đảng, mã số H.R. 2347. Dự luật được Thượng viện thông qua ngày 19 tháng 11 với tỷ lệ 62 phiếu thuận, 33 phiếu chống, và Hạ viện thông qua ngày 1 tháng 12 với tỷ lệ 249 trên 176. Đây là một trong những đợt cải tổ rộng nhất về cấp phép hạ tầng liên bang trong nhiều thập kỷ, thay đổi thủ tục đánh giá môi trường và tác động đến đường ống, truyền tải điện, điện hạt nhân, địa nhiệt. Hiệu quả của luật còn phụ thuộc nhiều vào các cơ quan liên bang, nhà phát triển và tòa án.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "cấp phép hạ tầng",
+   "năng lượng",
+   "Donald Trump",
+   "H.R. 2347"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b981da76d36a5bc0",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source_id": "theverge",
+  "published_at": "2026-12-11T19:00:00+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "title_vi": "OpenAI ra mắt GPT-6.3 Astra, hiểu trực tiếp video và âm thanh",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, OpenAI bắt đầu triển khai GPT-6.3 Astra, mô hình hàng đầu mới hiệu quả hơn, lần đầu có thể tiếp nhận trực tiếp âm thanh và video thay vì chuyển thành ảnh tĩnh và văn bản. OpenAI cho biết mô hình dùng ít token hơn khi xử lý video và vượt Gemini 4 Neon cùng Claude Fable 5.2 trên bài đánh giá Terminal-Bench 4.1. Công ty cũng bổ sung chế độ bền bỉ trong Codex và Responses API, cho phép mô hình làm một nhiệm vụ độc lập, có khi hơn 24 giờ. OpenAI cho biết mô hình đạt ngưỡng nghiêm trọng về an ninh mạng trong khung chuẩn bị của hãng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "GPT-6.3 Astra",
+   "trí tuệ nhân tạo",
+   "video",
+   "âm thanh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f41b26bb0a7d182d",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+  "source_id": "scmp",
+  "published_at": "2026-12-11T18:59:20+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+  "title_vi": "Đại diện Thương mại Mỹ cáo buộc Trung Quốc và các đồng minh bóp méo thương mại trước thượng đỉnh G20",
+  "summary_vi": "Ngày 11 tháng 12 (giờ Mỹ), Đại diện Thương mại Mỹ Jamieson Greer cáo buộc Trung Quốc và các đồng minh của Mỹ bóp méo thương mại toàn cầu, đồng thời bảo vệ việc Washington dùng thuế quan. Trong bài viết trên Financial Times, ông cho rằng Trung Quốc là nguồn đóng góp lớn nhất cho tình trạng dư thừa công suất mang tính cấu trúc. Phát biểu đưa ra trước thượng đỉnh G20 tại Miami vào tuần tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jamieson Greer",
+   "Trung Quốc",
+   "G20",
+   "thuế quan",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "cf4f1c6a7ee37acd",
+  "url": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T18:31:54+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "US House passes a 5-year farm bill with rare buy-in from both parties",
+  "title_vi": "Hạ viện Mỹ thông qua dự luật nông nghiệp 5 năm với sự ủng hộ hiếm có của cả hai đảng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Hạ viện Mỹ đã thông qua dự luật nông nghiệp có hiệu lực 5 năm với sự ủng hộ hiếm có của cả hai đảng. Dự luật cần được Thượng viện thông qua mới trở thành luật, trong khi Thượng viện sẽ nghỉ họp vào cuối tuần tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "dự luật nông nghiệp",
+   "Thượng viện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "dcaeec1676a7cb00",
   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
   "source_id": "nikkei",
@@ -14,6 +148,28 @@
    "kỳ lân",
    "trí tuệ nhân tạo",
    "khởi nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "85742db592f3ea8b",
+  "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T18:23:22+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+  "title_vi": "Đại sứ Israel tại Mỹ được cho là sẽ từ chức khi chính phủ đổi chủ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Đại sứ Israel tại Mỹ Yechiel Leiter, người ủng hộ trung thành ông Netanyahu, được cho là đã nộp đơn từ chức lên tân Thủ tướng Eisenkot. Thông tin dựa trên các báo cáo chưa được xác nhận chính thức.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Yechiel Leiter",
+   "Eisenkot",
+   "Netanyahu"
   ],
   "importance": 5,
   "related": [],
@@ -120,6 +276,16 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5",
     "title_orig": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZXhRZjd3U29KTHlxVnpLVXpTXzFwT1JhN1pDQlJjTmdLRWlKd1JKQnREaDZVWTNBN21mcHZBYUpreDdsYlVjeXp3RTNzeWZnMTZJVWtsZnBtS0haMWFrNE1paGNDTUsyc0lKVmRtVEU5TWE0bHM1a3JscHBlcUhKRk5HNHdqNHFtdXFZU3ZoLTdZUQ?oc=5",
+    "title_orig": "Trump says Putin agreed to 2 holiday ceasefires with Ukraine and finalized a prisoner exchange"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-wladimir-putin-telefoniert-mit-donald-trump-und-ist-offenbar-zu-waffenruhe-bereit-a-f8a8b507-496b-4394-9340-ddbf91bd4888#ref=rss",
+    "title_orig": "Ukraine: Wladimir Putin telefoniert mit Donald Trump - und ist offenbar zu Waffenruhe bereit"
    }
   ],
   "focus": false,
@@ -215,6 +381,27 @@
   "perspectives": null
  },
  {
+  "id": "e08aaa193bd134e0",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3RvNTdjQm9iM3BHOFEyTGZ4bDFqVW1Gam1PQlQzYW5GQ2d4cV93enBNS1VUUEkxVXhaNjVWLWNsdkdJVzFGNUhxNlFSVndxTENpQmotQk0wMVRiQTNZMmJhRlFuQnlUdDhxZTZQZDFwMVJzX2pBdHB5ekFSSUtyT2Q4SDFWQmdndUJjR3BBT1ZrbDliVllpQzVha1ZlS1M4LTlBX1pDc2d1U2VuLUZlZXYzc1Uxemlua1BpbQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T18:00:54+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word",
+  "title_vi": "Trong ngôi nhà bị người định cư Israel đập phá, một người Palestine hy vọng ông Eisenkot giữ lời",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Reuters đưa tin về một người Palestine có ngôi nhà bị người định cư Israel đập phá. Người này hy vọng tân Thủ tướng Eisenkot sẽ giữ đúng lời hứa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Palestine",
+   "người định cư Israel",
+   "Eisenkot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5932dfdd0bdaa736",
   "url": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
   "source_id": "lemonde",
@@ -255,6 +442,28 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93b56fbe0f3a37ff",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDd1aGo2WHQzTm51ZmNpWWNtR003V2J4cXlxQTNqWk4ydEk2cEQ1UTl5bV9MNC1hQncwLUZKa2F1d3FmeWhuaU1VVkFxNnlXSmMzQXVabVJPcjBVOElkY3dNRXhJVFl3WXQ5c3dfVmZDaTQzTklRczBwR2NHR25PMlJsaUZZc3NTdVozX0ZFeU1LS3RhNk1LVg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T17:44:21+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "FTSE 100 snaps two-week rally as energy, bank stocks fall",
+  "title_vi": "Chỉ số FTSE 100 chấm dứt chuỗi hai tuần tăng do cổ phiếu năng lượng, ngân hàng giảm",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, chỉ số FTSE 100 của Anh chấm dứt chuỗi tăng kéo dài hai tuần. Nguyên nhân là cổ phiếu nhóm năng lượng và ngân hàng giảm điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "FTSE 100",
+   "chứng khoán Anh",
+   "cổ phiếu ngân hàng",
+   "năng lượng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -369,7 +578,13 @@
    "GDP"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oOUpORENCQXROYzM1QnoyQXhQNDJ5V0JrQUVUYW1WaWZfeUw1a2lEZVBfVlFZNUZ1OTZ5SW1XZDk3ZDR5bnR3bTFxdGNJbjhHRjZjSG8wYkdwUQ?oc=5",
+    "title_orig": "BREAKING NEWS: Japan aims to raise defense, related spending to 3% of GDP: PM Takaichi"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -594,6 +809,27 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "9695aba986f8803f",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T17:02:04+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+  "title_vi": "Ông Goolsbee: Fed có thể phải cứng rắn hơn nếu lạm phát xấu đi",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, ông Goolsbee của Cục Dự trữ Liên bang Mỹ (Fed) cho biết Fed có thể cần cứng rắn hơn nếu lạm phát trở nên tồi tệ hơn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "Goolsbee",
+   "lạm phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -1094,6 +1330,27 @@
    "G20",
    "bất động sản",
    "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "88a7e6014c482844",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81Z25kMDNUYU1LbG5ic214aUxqcHl0V3RVVzRUaWJkVVBIclhGT1ZHU0Y4QzBobHp6Z09xVWVSNXZyM3pPVU9ZNHM0ZHV5T1BnQmJXMEQ4QXR4Zw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-11T13:04:00+00:00",
+  "fetched_at": "2026-12-11T19:27:22.362554+00:00",
+  "title_orig": "BREAKING NEWS: Japan to consider measures including corporate tax hikes toward end of 2027",
+  "title_vi": "Nhật Bản sẽ xem xét các biện pháp, trong đó có tăng thuế doanh nghiệp, vào cuối năm 2027",
+  "summary_vi": "Theo tin nhanh của hãng thông tấn Kyodo đăng ngày 11 tháng 12, Nhật Bản sẽ xem xét các biện pháp, trong đó có tăng thuế doanh nghiệp, vào khoảng cuối năm 2027. Nguồn tin chỉ có tiêu đề nên chưa có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "thuế doanh nghiệp",
+   "Kyodo"
   ],
   "importance": 5,
   "related": [],

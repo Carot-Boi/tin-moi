@@ -169,7 +169,13 @@
    "gói thứ 22"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkJyNnRVb005U0VaZVc2ZUJvWWtoNGlBSlhRbkVIZnpqYXdzcndqa0Rvd2hQYlB6enJjbXRuQ0F1aERqRmRhb2MzaWdnS2VfNXVJUXhHeHpicFNRaXViVEpHWndfVldqSkhvcnVxcU9nbnZOV3NDd18tMldqdGhISXktdTZsMHlzUi1TRjBueWx0OC1uRm1qSG55T2c5N18xczhnQ0t1S3I2WTZINmtmSEZBLW4?oc=5",
+    "title_orig": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes"
+   }
+  ],
   "focus": true,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -1925,6 +1931,11 @@
     "source_id": "theverge",
     "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
     "title_orig": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss",
+    "title_orig": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak"
    }
   ],
   "focus": false,
@@ -4064,6 +4075,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
     "title_orig": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONWY0YzVUWnZDUTlrM3R2QVAyZU8xaUp0c0ZqYWNkWUVhT24wSE1RQlJncHJwaEtRSEVpMUZFRmU4NXBLa1VKOVktY0dHWFNhVjZjYTZ3X3IxQnd5VWI2YTE4UkhkcjFEaHhMa0xiMDBYQ0RyTTRrbFFaRWo0bk5aOTFMTWFHbld1QUdTVWFsdFZjcURINUE?oc=5",
+    "title_orig": "Ebola outbreak in Congo tops 13,000 confirmed cases"
    }
   ],
   "focus": false,
