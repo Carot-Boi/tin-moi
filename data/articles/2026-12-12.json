@@ -1,5 +1,281 @@
 [
  {
+  "id": "d385a08c46baa54b",
+  "url": "https://vtv.vn/103-van-ban-quy-dinh-chi-tiet-cac-luat-nghi-quyet-phai-bao-dam-tien-do-ban-hanh-100261212101807835.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T08:27:26.859928+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "103 văn bản quy định chi tiết các luật, nghị quyết phải bảo đảm tiến độ ban hành",
+  "title_vi": "103 văn bản quy định chi tiết luật, nghị quyết phải bảo đảm tiến độ ban hành",
+  "summary_vi": "Ngày 11 tháng 12, Phó Thủ tướng Lê Tiến Châu ký Quyết định số 2427 về danh mục và phân công soạn thảo văn bản quy định chi tiết thi hành các luật, nghị quyết Quốc hội thông qua tại Kỳ họp thứ 2. Theo đó, các bộ, cơ quan ngang bộ chủ trì soạn thảo 103 văn bản thi hành 36 luật và 1 nghị quyết. Bộ Tài chính được giao soạn thảo các nghị định liên quan đến thuế thu nhập doanh nghiệp, thuế sử dụng đất phi nông nghiệp và thuế thu nhập cá nhân. Bộ Xây dựng chủ trì các văn bản thi hành Luật Nhà ở sửa đổi, có hiệu lực từ ngày 1 tháng 7 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Tiến Châu",
+   "văn bản quy định chi tiết",
+   "Quốc hội",
+   "Bộ Tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "acc5722eb175013d",
+  "url": "https://tuoitre.vn/khu-vuc-bien-quy-hoach-lam-du-lich-nuoi-trong-thuy-san-logistics-co-the-duoc-dau-gia-tu-1-7-2027-100261211222707658.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T08:27:25.849322+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Khu vực biển quy hoạch làm du lịch, nuôi trồng thủy sản, logistics... có thể được đấu giá từ 1-7-2027",
+  "title_vi": "Khu vực biển quy hoạch làm du lịch, nuôi trồng thủy sản, logistics có thể được đấu giá từ 1-7-2027",
+  "summary_vi": "Tại hội nghị triển khai thi hành luật ngày 11 tháng 12, Bộ Nông nghiệp và Môi trường cho biết Luật Tài nguyên, môi trường biển và hải đảo sửa đổi 2026 bổ sung cơ chế đấu giá quyền sử dụng khu vực biển. Luật có hiệu lực từ ngày 1 tháng 7 năm 2027. Khu vực biển thuộc quỹ không gian biển được quy hoạch cho du lịch, nuôi trồng thủy sản, logistics sẽ được đưa ra đấu giá khi có từ hai nhà đầu tư quan tâm.",
+  "category": "thoi-su",
+  "keywords": [
+   "đấu giá",
+   "khu vực biển",
+   "luật mới",
+   "Bộ Nông nghiệp và Môi trường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "51b30aa593679da9",
+  "url": "https://tuoitre.vn/dai-hoi-the-thao-toan-quoc-2026-tai-tphcm-be-mac-hen-gap-tai-da-nang-nam-2030-100261211224822148.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T08:27:25.849322+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Đại hội Thể thao toàn quốc 2026 tại TP.HCM bế mạc, hẹn gặp tại Đà Nẵng năm 2030",
+  "title_vi": "Đại hội Thể thao toàn quốc 2026 bế mạc tại TP.HCM, hẹn gặp ở Đà Nẵng năm 2030",
+  "summary_vi": "Sáng 12 tháng 12, Đại hội Thể thao toàn quốc lần thứ X năm 2026 bế mạc tại Rạp xiếc và biểu diễn đa năng Phú Thọ, TP.HCM, sau hơn một tháng thi đấu. Ban tổ chức khen thưởng 10 đoàn có thành tích cao và 3 đoàn thể thao miền núi. Đà Nẵng là chủ nhà Đại hội lần thứ XI năm 2030.",
+  "category": "the-thao",
+  "keywords": [
+   "Đại hội Thể thao toàn quốc",
+   "TP.HCM",
+   "Đà Nẵng",
+   "bế mạc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/be-mac-dai-hoi-the-thao-toan-quoc-2026-nhung-con-so-an-tuong-185261212132248533.htm",
+    "title_orig": "Bế mạc Đại hội Thể thao toàn quốc 2026: Những con số ấn tượng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c698c4fd7ab8d171",
+  "url": "https://tuoitre.vn/1347-lo-thuoc-cua-traphaco-dung-phu-gia-thuc-pham-nam-2026-cong-ty-kinh-doanh-ra-sao-100261212111825439.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T08:27:25.849322+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "1.347 lô thuốc của Traphaco dùng phụ gia thực phẩm, năm 2026 công ty kinh doanh ra sao?",
+  "title_vi": "Traphaco bị nêu vi phạm khi dùng phụ gia thực phẩm cho 1.347 lô thuốc",
+  "summary_vi": "Ngày 11 tháng 12, Thanh tra Chính phủ công khai kết luận thanh tra về quản lý, kinh doanh dược, chỉ ra nhiều vi phạm tại Công ty cổ phần Traphaco. Trong giai đoạn 2023 đến 2025, công ty dùng bột talc có hồ sơ là phụ gia thực phẩm làm tá dược để sản xuất 1.347 lô của 21 loại thuốc. Sau chín tháng đầu năm 2026, Traphaco ghi nhận doanh thu thuần gần 2.068 tỷ đồng, tăng 6,8%. Lợi nhuận sau thuế hơn 197 tỷ đồng, giảm gần 2%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Traphaco",
+   "Thanh tra Chính phủ",
+   "thuốc",
+   "talc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0f9b37d8a2575bba",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORFRQODVKNEx5emRiQ0gwWTY2VHlxNmEyb3U1WVJZZmo3MU5QVHRlR0R1ZnpDWmpvQ3BUQjEwSjJvODdKS0NHMkRSbGt0RDJ5eVpQa0Q5MUhHNTNVYlNNTV9GZlFiQ2FsV2JxWGF0MVZNeVpQYWNUYXhVcFJoaFZmbTBR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T08:16:37+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Dự báo giá xăng dầu trong tuần sau",
+  "title_vi": "Dự báo giá xăng dầu trong tuần sau",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, một bài trên Google News đăng tải nội dung dự báo giá xăng dầu trong nước ở tuần sau. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dự báo",
+   "trong nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "093468f618ae0e1d",
+  "url": "https://elpais.com/espana/2026-12-12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-y-de-la-actualidad-politica-en-directo.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-12T08:15:00+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Última hora del regreso de Carles Puigdemont a España y de la actualidad política, en directo | El vuelo del expresidente ha salido ya de Bruselas",
+  "title_vi": "Ông Carles Puigdemont trở lại Tây Ban Nha, chuyến bay đã rời Brussels",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo El País đưa tin trực tiếp về việc cựu chủ tịch vùng Catalonia Carles Puigdemont trở lại Tây Ban Nha. Chuyến bay chở ông đã rời Brussels. Chủ tịch Nghị viện Catalonia Josep Rull sẽ đón ông tại Nghị viện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Carles Puigdemont",
+   "Tây Ban Nha",
+   "Catalonia",
+   "Josep Rull"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a4802b36147c0486",
+  "url": "https://www.vietnamplus.vn/vinh-long-dua-nganh-dua-tro-thanh-nganh-kinh-te-chu-luc-post1154193.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T08:03:22+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Vĩnh Long đưa ngành dừa trở thành ngành kinh tế chủ lực",
+  "title_vi": "Vĩnh Long đưa ngành dừa trở thành ngành kinh tế chủ lực",
+  "summary_vi": "Ngày 12 tháng 12, Phó Thủ tướng Hồ Quốc Dũng cùng đoàn công tác Chính phủ làm việc tại tỉnh Vĩnh Long về tình hình kinh tế - xã hội năm 2026. Phó Thủ tướng đề nghị tỉnh đưa ngành dừa thành ngành kinh tế chủ lực, phát triển đồng bộ từ giống, vùng nguyên liệu, chế biến đến xuất khẩu. Năm 2026, tăng trưởng của tỉnh ước đạt 8,5%, nhưng xếp thứ 31 trên 34 tỉnh, thành phố. Năm 2027, Vĩnh Long phấn đấu tăng trưởng 10,2%.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vĩnh Long",
+   "ngành dừa",
+   "Hồ Quốc Dũng",
+   "kinh tế"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/pho-thu-tuong-dua-thuong-hieu-dua-viet-nam-vuon-tam-the-gioi-20261212103540478.htm",
+    "title_orig": "Phó Thủ tướng: Đưa thương hiệu dừa Việt Nam vươn tầm thế giới"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e958c5eaf7413a7",
+  "url": "https://thanhnien.vn/sun-group-dat-muc-tieu-khung-100000-phong-luu-tru-100-tau-bay-va-70-trieu-luot-khach-185261212143609551.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T08:02:00+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Sun Group đặt mục tiêu 'khủng': 100.000 phòng lưu trú, 100 tàu bay và 70 triệu lượt khách",
+  "title_vi": "Sun Group đặt mục tiêu 100.000 phòng lưu trú, 100 tàu bay và 70 triệu lượt khách",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Sun Group tổ chức Hội nghị khách hàng 2026 - 2027 tại Phú Quốc với 400 khách mời từ khoảng 15 quốc gia và vùng lãnh thổ. Năm 2026, khối giải trí và nghỉ dưỡng của tập đoàn dự kiến đón hơn 20 triệu lượt khách, trong đó gần 8,8 triệu lượt khách quốc tế, tăng 26%. Năm 2027, Sun PhuQuoc Airways dự kiến nâng đội bay từ 33 lên 58 tàu và khai thác 62 đường bay quốc tế. Tập đoàn hướng tới phục vụ 70 triệu lượt khách mỗi năm vào năm 2030.",
+  "category": "kinh-te",
+  "keywords": [
+   "Sun Group",
+   "Phú Quốc",
+   "Sun PhuQuoc Airways",
+   "du lịch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bfa0ac87c797238f",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377705/why-niger-targeting-chinas-cnpc-sanctions-us5-billion-oil-stand",
+  "source_id": "scmp",
+  "published_at": "2026-12-12T08:00:06+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Why Niger is targeting China’s CNPC with sanctions in US$5 billion oil stand-off",
+  "title_vi": "Niger nhắm vào tập đoàn CNPC của Trung Quốc bằng biện pháp trừng phạt trong vụ tranh chấp dầu 5 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, chính quyền quân sự Niger cáo buộc Tập đoàn Dầu khí Quốc gia Trung Quốc (CNPC), đơn vị vận hành nhà máy lọc dầu Soraz và Công ty Đường ống Dầu Tây Phi (Wapco) không chuyển về nước khoảng 5 tỷ USD. Từ sau vụ lật đổ tổng thống năm 2023, CNPC chịu nhiều sức ép tại Niger, gồm việc trục xuất giám đốc, đòi nộp thuế và các vụ tấn công của phiến quân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Niger",
+   "CNPC",
+   "Trung Quốc",
+   "dầu mỏ",
+   "trừng phạt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a632e675dc1a90b5",
+  "url": "https://dantri.com.vn/bat-dong-san/vingroup-dieu-chinh-tang-von-du-an-ha-long-xanh-20261212145207907.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T07:56:19+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Vingroup điều chỉnh tăng vốn dự án Hạ Long Xanh",
+  "title_vi": "Vingroup điều chỉnh tăng vốn dự án Hạ Long Xanh",
+  "summary_vi": "Ngày 11 tháng 12, Hội đồng quản trị Vingroup thông qua nghị quyết điều chỉnh tổng mức đầu tư dự án Khu đô thị phức hợp Hạ Long Xanh tại Quảng Ninh lên 528.480 tỷ đồng. Mức này tăng hơn 71.800 tỷ đồng so với công bố hồi tháng 10 năm 2025. Vingroup cho biết việc điều chỉnh nhằm phù hợp thực tế triển khai và tiền sử dụng đất theo quyết định của cơ quan có thẩm quyền.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vingroup",
+   "Hạ Long Xanh",
+   "Quảng Ninh",
+   "tổng mức đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d2bff6306453e992",
+  "url": "https://dantri.com.vn/kinh-doanh/mien-thue-don-hang-den-1-trieu-dong-nguoi-mua-huong-loi-nguoi-ban-lo-hut-hoi-20261212141622491.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T07:52:04+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Miễn thuế đơn hàng đến 1 triệu đồng: Người mua hưởng lợi, người bán lo \"hụt hơi\"",
+  "title_vi": "Miễn thuế đơn hàng đến 1 triệu đồng: người mua hưởng lợi, người bán lo cạnh tranh",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, từ ngày 1 tháng 3 năm 2027, theo Nghị định 417/2026/NĐ-CP, đơn hàng nhập khẩu qua thương mại điện tử có trị giá hải quan không quá 1 triệu đồng được miễn thuế nhập khẩu, tối đa 48 triệu đồng mỗi năm cho mỗi người mua. Người mua vẫn phải nộp thuế giá trị gia tăng và các thuế khác. Nhiều hộ kinh doanh và doanh nghiệp trong nước lo bị cạnh tranh về giá.",
+  "category": "kinh-te",
+  "keywords": [
+   "miễn thuế",
+   "thương mại điện tử",
+   "Nghị định 417/2026/NĐ-CP",
+   "hàng nhập khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8e9c1bdc31716371",
+  "url": "https://tass.com/politics/2234039",
+  "source_id": "tass",
+  "published_at": "2026-12-12T07:49:36+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Over 600 drones detected flying toward Moscow Region since Friday — official",
+  "title_vi": "Hơn 600 máy bay không người lái bay về vùng Moscow, Nga nói",
+  "summary_vi": "Ngày 12 tháng 12, Thị trưởng Moscow Sergey Sobyanin cho biết hơn 600 máy bay không người lái bay về vùng Moscow từ 14 giờ ngày 11 tháng 12 đến 7 giờ 30 ngày 12 tháng 12 theo giờ địa phương. Theo ông, phòng không đã tiêu diệt phần lớn ở các hướng tiếp cận xa. Có 191 chiếc bị bắn hạ gần thủ đô.",
+  "category": "the-gioi",
+  "keywords": [
+   "Moscow",
+   "máy bay không người lái",
+   "Sobyanin",
+   "Nga"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "bc43d95df22e6aa4",
   "url": "https://tuoitre.vn/pho-thu-tuong-pham-gia-tuc-du-khoi-cong-khu-cong-nghiep-minh-hung-100261212112412399.htm",
   "source_id": "tuoitre",
@@ -92,11 +368,71 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
     "title_orig": "A huge blast at a Serbian explosives factory injures many, forcing evacuations"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORC1NQ2Z6RGlXRU1LOW5mUGV3Q1JkQ0xiTjVYNDB2c083RUx5UXRnek9TM2dmTjlWQlJibzhkOURzTFA2YVowNHI2NHd6NzhJUGtOcDBTZFFqVEpWUFI2YkxjY0M2LXhoblQ5QVR6WUtCMTRTM0V2Z21QMG9fWXJrWUhyY2VZdWpxQ01QYzY0MXk?oc=5",
+    "title_orig": "Massive blasts rip through Serbian explosives factory; ‘very many injured’"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html",
+    "title_orig": "En Serbie, environ 300 blessés admis aux urgences à Belgrade en raison des déflagrations survenues dans une usine d’explosifs"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/serbien-hunderte-verletzte-bei-explosion-in-ruestungsfabrik-nahe-belgrad-a-fe812ccb-66b7-4570-bcd5-3c58e85d166a#ref=rss",
+    "title_orig": "Serbien: Hunderte Verletzte bei Explosion in Rüstungsfabrik nahe Belgrad"
    }
   ],
   "focus": false,
   "story": null,
   "perspectives": "Các hãng tin France 24, DW, Al Jazeera, Reuters và AP đưa tin tương đồng, nhấn mạnh số người bị thương và việc sơ tán dân. TASS của Nga mô tả đây là vụ nổ tại cơ sở quốc phòng gần Belgrade và dẫn nguồn từ truyền thông."
+ },
+ {
+  "id": "e51546b9f2636d9d",
+  "url": "https://dantri.com.vn/thoi-su/khoi-chinh-phu-du-kien-giam-811-tong-so-bien-che-20261212141758053.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T07:24:57+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Khối Chính phủ dự kiến giảm 8,11% tổng số biên chế",
+  "title_vi": "Khối Chính phủ dự kiến giảm 8,11% tổng số biên chế",
+  "summary_vi": "Sáng 12 tháng 12, tại phiên họp thứ ba của Ban Chỉ đạo rà soát vị trí việc làm và quản lý biên chế, Đảng ủy Chính phủ cho biết đã báo cáo Ban Tổ chức Trung ương phương án bước đầu, theo đó khối Chính phủ dự kiến giảm 8,11% biên chế. Mức này cao hơn mức tối thiểu 5% theo Kết luận số 40 của Bộ Chính trị. Phó Thủ tướng Phạm Thị Thanh Trà yêu cầu các bộ hoàn thiện, chuẩn hóa dữ liệu vị trí việc làm trước ngày 15 tháng 12 và báo cáo Ban Chỉ đạo vào ngày 20 tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "biên chế",
+   "Chính phủ",
+   "Phạm Thị Thanh Trà",
+   "vị trí việc làm"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "09404dc88255ff78",
+  "url": "https://dantri.com.vn/the-gioi/dai-su-my-nga-va-ukraine-co-the-sap-dat-thoa-thuan-quan-trong-20261212140436417.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T07:24:03+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "Đại sứ Mỹ: Nga và Ukraine có thể sắp đạt thỏa thuận quan trọng",
+  "title_vi": "Đại sứ Mỹ: Nga và Ukraine có thể sắp đạt thỏa thuận quan trọng",
+  "summary_vi": "Ngày 11 tháng 12, trả lời Fox News, Đại sứ Mỹ tại NATO Matthew Whitaker cho rằng hai đợt ngừng bắn dịp lễ và thỏa thuận trao đổi tù binh có thể dẫn tới một thỏa thuận hòa bình rộng hơn trong những tháng tới. Tổng thống Donald Trump cho biết ông Putin đồng ý ngừng bắn từ ngày 31 tháng 12 đến hết ngày 2 tháng 1 và từ ngày 6 đến hết ngày 8 tháng 1. Hai bên cũng sẽ trao đổi tù binh theo tỷ lệ 1.702 đổi 1.702.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Whitaker",
+   "Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
  },
  {
   "id": "188125bc6085f06b",
@@ -1971,6 +2307,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
     "title_orig": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzZWaUdQQWs3MU1fd1pybHVwV21QSFRPVTU0cHNkR1VOaUNBSnJidk4wVkx4S091NlNvUlJzVFdCNmo0N0JFa0tJeDRsNDRhamptN2xtbWd2NnBWVU1feFB3UG5WM1VGS3FZNGhsT3ZhMFRmLUQ5LVNwWGppbEVtQURwWm5JOFU?oc=5",
+    "title_orig": "Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center"
    }
   ],
   "focus": false,
@@ -2691,6 +3032,29 @@
    "Canada",
    "người Sikh",
    "Ấn Độ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "14a1207e8a53f342",
+  "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-11T23:37:14+00:00",
+  "fetched_at": "2026-12-12T08:27:25.849322+00:00",
+  "title_orig": "How Canada's Carney and India's Modi are mending ruptured ties",
+  "title_vi": "Thủ tướng Canada Carney và Thủ tướng Ấn Độ Modi hàn gắn quan hệ",
+  "summary_vi": "Ngày 11 tháng 12, Thủ tướng Ấn Độ Narendra Modi bắt đầu chuyến thăm chính thức Canada đầu tiên kể từ năm 2015. Quan hệ hai nước căng thẳng hơn hai năm sau cáo buộc liên quan vụ sát hại một thủ lĩnh ly khai Sikh năm 2023. Hai nhà lãnh đạo dự kiến gặp nhau tại Ottawa vào ngày 12 tháng 12 để bàn về hiệp định đối tác kinh tế, với mục tiêu nâng thương mại lên 70 tỷ USD mỗi năm vào năm 2030.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "Ấn Độ",
+   "Carney",
+   "Modi",
+   "thương mại"
   ],
   "importance": 5,
   "related": [],
