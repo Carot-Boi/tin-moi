@@ -1,5 +1,307 @@
 [
  {
+  "id": "3ebf5d545483e4fd",
+  "url": "https://www.vietnamplus.vn/my-de-nghi-lien-minh-chau-au-don-gian-hoa-quy-dinh-chong-pha-rung-post1154167.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T04:24:33+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Mỹ đề nghị Liên minh châu Âu đơn giản hóa quy định chống phá rừng",
+  "title_vi": "Mỹ đề nghị EU đơn giản hóa quy định chống phá rừng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Đại sứ Mỹ tại Liên minh châu Âu Andrew Puzder đề nghị EU miễn trừ hoặc đơn giản hóa Quy định chống phá rừng với các nhà cung cấp từ nước có nguy cơ phá rừng không đáng kể. Theo ông, quy định này sẽ làm tăng chi phí sản xuất và giá thực phẩm ở châu Âu mà không thêm lợi ích bảo vệ rừng. Liên đoàn Công nghiệp Thức ăn chăn nuôi châu Âu dự báo giá khô đậu tương tăng 36 euro mỗi tấn trong năm 2027, trong đó 30 euro do quy định này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Andrew Puzder",
+   "EUDR",
+   "Liên minh châu Âu",
+   "đậu tương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c6899061ce83519f",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkxkT3RXTFc3NFJidW9ZSUFwQmpWbThNeDV5RThPU0VySjlfT1pPLWp2TjU4cjVleWJHaWh4WTFaaTQzS0tBU0FCQU53N3pORXE1dDQ5X253d0ZwS0MtMGx2VEVqSEZRSmJaZEJKbXh1Y1E2TEp5VmtXaGdGSnp3RzVrYkZHYi1FN3g1dHlSelQzZmlLVXBmMTc3QXlocXdzNU9zTmx3VHpBSlJuajA0SEw3TQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T04:21:40+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 12/12: Dầu thế giới lao dốc, kỳ vọng giảm giá xăng trong nước",
+  "title_vi": "Giá xăng dầu 12/12: Dầu thế giới giảm mạnh, kỳ vọng giá xăng trong nước giảm",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, giá dầu thế giới lao dốc. Nhờ vậy, giá xăng trong nước được kỳ vọng sẽ giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu thế giới",
+   "giá xăng trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "552075ebec81eb32",
+  "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-gap-go-cong-dong-nguoi-viet-nam-tai-lien-bang-nga-post1154162.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T04:20:51+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn gặp gỡ cộng đồng người Việt Nam tại Liên bang Nga",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn gặp cộng đồng người Việt tại Nga",
+  "summary_vi": "Chiều tối 11 tháng 12 (giờ địa phương), trong chuyến thăm chính thức Liên bang Nga, Chủ tịch Quốc hội Trần Thanh Mẫn và Phu nhân gặp cán bộ Đại sứ quán và cộng đồng người Việt Nam. Ông khẳng định Đảng và Nhà nước luôn hoàn thiện chính sách cho các cơ quan đại diện ở nước ngoài. Ông cũng mong cộng đồng giữ gìn bản sắc văn hóa và việc dạy, học tiếng Việt.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Liên bang Nga",
+   "cộng đồng người Việt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08f2ba8f6d295326",
+  "url": "https://thanhnien.vn/vi-sao-nguoi-dan-nha-be-muon-do-bo-nhung-buc-tuong-chong-ngap-18526121120521449.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T04:15:00+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Vì sao người dân Nhà Bè muốn dỡ bỏ những bức tường chống ngập?",
+  "title_vi": "Vì sao người dân Nhà Bè muốn dỡ bỏ các bờ tường chống ngập?",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, sau khi 8 cống ngăn triều với tổng mức đầu tư gần 10.000 tỉ đồng đi vào vận hành, mực nước ở một số khu vực tại xã Nhà Bè, TP.HCM đã giảm. Trong các đợt triều cường tháng 12 năm 2026, người dân nhận thấy tình hình khác trước. Một số hộ bắt đầu tính chuyện tháo bỏ tường chắn nước trước nhà, nhưng vẫn muốn theo dõi thêm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhà Bè",
+   "TP.HCM",
+   "triều cường",
+   "cống ngăn triều"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0c91d832cf088f20",
+  "url": "https://thanhnien.vn/anthony-joshua-thang-diem-tyson-fury-trong-tran-sieu-dai-chien-quyen-anh-nuoc-anh-185261212105947198.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T04:01:00+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Anthony Joshua thắng điểm Tyson Fury trong trận ‘siêu đại chiến’ quyền anh nước Anh",
+  "title_vi": "Anthony Joshua thắng điểm Tyson Fury trong trận đại chiến quyền anh Anh",
+  "summary_vi": "Sáng 12 tháng 12 (giờ Việt Nam), Anthony Joshua thắng điểm Tyson Fury tại sân Principality ở Cardiff. Ba trọng tài chấm 114-114, 116-112 và 116-112. Joshua lần thứ ba trở thành nhà vô địch hạng nặng thế giới khi giành đai WBA Super. Fury thừa nhận Joshua xuất sắc hơn. Theo Ring Magazine, tổng thù lao của trận đấu ước tính 195 triệu USD, chia đều cho hai võ sĩ.",
+  "category": "the-thao",
+  "keywords": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "quyền anh",
+   "Cardiff"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
+    "title_orig": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDNCazhNWGZnTGpLWHp0aDZVTDIyTTBjYXVZZkxCTDJWUm9ZM1BZLWNTSHd3MEpyNkRfZExTR1loRllBZW5Vb0FHNUJsd3Y2SDBZVzltNEhBQldBMGxIdkJNaDRJVWZQYTZOZUVTNGlZRmxvYncyM25CZE5EZ1V4Zl9FR1Zmakc1VnVVbEdn?oc=5",
+    "title_orig": "Anthony Joshua beats rival Tyson Fury by majority decision to become 3-time heavyweight champion"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Thanh Niên (Việt Nam), Al Jazeera (Qatar) và CNN (Mỹ) cùng đưa tin Joshua thắng Fury bằng điểm. CNN nêu rõ đây là thắng điểm theo đa số và Joshua trở thành nhà vô địch hạng nặng ba lần. Thanh Niên đưa thêm chi tiết về thù lao và nhận xét trận đấu thiếu kịch tính."
+ },
+ {
+  "id": "2f0ef547df2799fe",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQamFjSkRWNUx2UnBZSXFBaVViWUsyUXJKMkF0cXJ5dU1BeUxKMVU1VURzQ0NuZFUxRVRHSVlXY3JUcG5uemRIMXFzSGthQkZDbjVJT3NFMzVYbkN3S3I0Ym1XWXdVaW16bmw5RFFWY29wSTRxUjFtM1p6Y21ZanBZWkRFTXotUHpVYktoeXM5cHNqYmJDbEFoR0p6cFp0a1F1RDV5TDhsR09Td0REZldsbnlXX2k3MENhX2J0WVR1VGdtOUFJeVB2TzJQNGh1ZEhFZFdrZWU5TGZqWFlIYlIzQWZmMGh6YmZQZktwRWpjS0NEV2s?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T03:57:26+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Giá xăng dầu trưa nay 12/12: E10 RON95 và E5 RON92 đã cách đỉnh 13.000 đồng, Diesel 'về bờ', Honda Vario 125 2027 cực rẻ",
+  "title_vi": "Giá xăng dầu 12/12: E10 RON95 và E5 RON92 đã cách đỉnh 13.000 đồng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, giá xăng E10 RON95 và E5 RON92 đã thấp hơn mức đỉnh 13.000 đồng, còn giá dầu diesel được nhắc đến là đã \"về bờ\".",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E10 RON95",
+   "E5 RON92",
+   "diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "cbf712afe3cba23a",
+  "url": "https://www.vietnamplus.vn/tong-thong-my-yeu-cau-ra-soat-lo-hong-an-ninh-truoc-nguy-co-tan-cong-mang-post1154161.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T03:56:04+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Tổng thống Mỹ yêu cầu rà soát lỗ hổng an ninh trước nguy cơ tấn công mạng",
+  "title_vi": "Tổng thống Mỹ yêu cầu rà soát lỗ hổng an ninh trước nguy cơ tấn công mạng",
+  "summary_vi": "Theo bản ghi nhớ Nhà Trắng công bố ngày 11 tháng 12, Tổng thống Donald Trump yêu cầu các cơ quan liên bang đánh giá rủi ro an ninh mạng của các hệ thống truy cập qua Internet trong vòng 90 ngày. Ông cảnh báo nhiều hệ thống số của Mỹ đã lỗi thời và dễ bị tấn công. Từ đầu tháng 12, các cuộc tấn công đã làm gián đoạn dịch vụ bảo hiểm thất nghiệp ở một số bang. Tại Maryland, Thống đốc Wes Moore ban bố tình trạng khẩn cấp và huy động chuyên gia của Vệ binh Quốc gia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "an ninh mạng",
+   "Maryland",
+   "trợ cấp thất nghiệp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "690c5ca60a2bb27c",
+  "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-12T03:45:00+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Ryanair data breach exposes personal details of 500,000 passengers",
+  "title_vi": "Ryanair bị lộ dữ liệu cá nhân của 500.000 hành khách",
+  "summary_vi": "Ngày 11 tháng 12, hãng hàng không giá rẻ Ryanair của Ireland cho biết vụ xâm nhập tại nhà cung cấp dịch vụ thanh toán APEXX ở London làm lộ thông tin cá nhân của khoảng 500.000 hành khách. Thông tin bị lộ gồm tên, chi tiết liên hệ và mã đặt chỗ, còn thông tin ngân hàng hoặc thanh toán không bị ảnh hưởng. Hai hãng Wizz Air và Jet2 cũng báo cáo bị đánh cắp dữ liệu hành khách. Theo Financial Times, khoảng 75.000 khách của Jet2 bị ảnh hưởng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Ryanair",
+   "APEXX",
+   "rò rỉ dữ liệu",
+   "Wizz Air",
+   "Jet2"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/ryanair-wizz-air-jet2-hacker-erbeuten-daten-von-fast-600-000-billigflieger-kunden-a-f6e0015f-d9e2-4199-8c88-af9ca4ca86e3#ref=rss",
+    "title_orig": "Ryanair, Wizz Air, Jet2: Hacker erbeuten Daten von fast 600.000 Billigflieger-Kunden"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4f94ef3f76cba292",
+  "url": "https://thanhnien.vn/200-ti-dong-chay-vao-du-lich-quang-ninh-moi-ngay-vi-sao-khach-chiu-chi-185261212094535825.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T03:43:00+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "200 tỉ đồng 'chảy' vào du lịch Quảng Ninh mỗi ngày, vì sao khách chịu chi?",
+  "title_vi": "Du lịch Quảng Ninh thu khoảng 200 tỉ đồng mỗi ngày",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Sở Văn hóa, Thể thao và Du lịch Quảng Ninh cho biết đến hết tháng 11, địa phương đón gần 22 triệu lượt khách, tăng 10,44% so với cùng kỳ năm 2025. Tổng doanh thu du lịch đạt 66.522 tỉ đồng, tăng 26,47%, gấp hơn 2,5 lần tốc độ tăng lượng khách. Khách quốc tế 11 tháng đạt 5,4 triệu lượt, tăng 33%. Bình quân mỗi ngày khách chi khoảng 3,04 triệu đồng, tăng khoảng 14,5%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Quảng Ninh",
+   "du lịch",
+   "doanh thu",
+   "khách quốc tế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ac6b531e66d04910",
+  "url": "https://dantri.com.vn/thoi-su/thanh-tra-chinh-phu-gia-thuoc-qua-cac-khau-luu-thong-chenh-lech-lon-20261212095728785.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T03:36:49+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Thanh tra Chính phủ: “Giá thuốc qua các khâu lưu thông chênh lệch lớn”",
+  "title_vi": "Thanh tra Chính phủ: giá thuốc qua các khâu lưu thông chênh lệch lớn",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Thanh tra Chính phủ vừa ban hành kết luận thanh tra về quản lý, kinh doanh dược tại Bộ Y tế và các doanh nghiệp. Xác minh 70 thuốc nhập khẩu của 32 doanh nghiệp cho thấy giá bán đến người bệnh cao hơn giá nhập khẩu bình quân 74,5%, có 13 loại thuốc cao hơn trên 100%. Chênh lệch tập trung ở khâu nhập khẩu và bán buôn, bình quân 58,4%. Bộ Y tế đã tiếp thu kiến nghị, đưa nội dung về công bố giá và phương pháp xác định giá vào dự án sửa đổi Luật Dược.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "giá thuốc",
+   "Bộ Y tế",
+   "Luật Dược"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0a0732a02e11adc2",
+  "url": "https://www.vietnamplus.vn/viet-nam-bulgaria-trao-doi-kinh-nghiem-ve-dien-hat-nhan-he-thong-dien-linh-hoat-post1154155.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T03:36:31+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Việt Nam-Bulgaria trao đổi kinh nghiệm về điện hạt nhân, hệ thống điện linh hoạt",
+  "title_vi": "Việt Nam – Bulgaria trao đổi kinh nghiệm về điện hạt nhân và hệ thống điện linh hoạt",
+  "summary_vi": "Ngày 11 tháng 12, hơn 100 đại biểu dự tọa đàm về điện hạt nhân và hệ thống điện linh hoạt, kết nối ba điểm cầu Sofia, Hà Nội và Đà Lạt. Tọa đàm do Đại sứ quán Việt Nam tại Bulgaria phối hợp với các đối tác của hai nước tổ chức. Nhân dịp này, Đại học Kinh tế Quốc dân và Thế giới của Bulgaria và Trường Đại học Đà Lạt ký bản ghi nhớ hợp tác. Đại sứ Nguyễn Thị Minh Nguyệt cho biết kinh nghiệm vận hành Nhà máy điện hạt nhân Kozloduy của Bulgaria có giá trị tham khảo với Việt Nam.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Bulgaria",
+   "điện hạt nhân",
+   "Kozloduy"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a880a990bfc6e02b",
+  "url": "https://dantri.com.vn/kinh-doanh/co-phieu-giam-32-nvidia-voi-cap-bu-quyen-loi-giu-chan-nhan-su-moi-20261212101846085.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T03:31:48+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Cổ phiếu giảm 32%, Nvidia vội cấp bù quyền lợi giữ chân nhân sự mới",
+  "title_vi": "Nvidia cấp thêm cổ phiếu bù cho nhân viên mới sau đợt giảm giá 32%",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, sau khi cổ phiếu giảm khoảng 32% kể từ khi có thông tin về cuộc điều tra nhắm vào Giám đốc điều hành Jensen Huang hồi tháng 11, Nvidia triển khai thưởng cổ phiếu bổ sung cho nhân viên mới tuyển. Hãng cũng áp dụng khoản thưởng cổ phiếu một lần với thời hạn nhận quyền sở hữu rút còn 2 năm cho một số nhân sự. Hồ sơ gửi cơ quan quản lý cho thấy bốn lãnh đạo chủ chốt, gồm Colette Kress và Tim Teter, mỗi người được duyệt 15 triệu USD cổ phiếu hạn chế. Nvidia từ chối bình luận về tiêu chí và cách tính.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "cổ phiếu",
+   "nhân sự"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b140913b5ba08a94",
+  "url": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-12T03:30:00+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Man held over suspected Cologne Christmas market attack plot",
+  "title_vi": "Đức bắt giữ nghi phạm âm mưu tấn công chợ Giáng sinh ở Cologne",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, cảnh sát Cologne của Đức cho biết ngày 11 tháng 12 (giờ địa phương) đã bắt giữ phòng ngừa một người đàn ông Iraq 38 tuổi sau khi nhận tin báo về kế hoạch tấn công bằng xe tại chợ Giáng sinh. Người này được cho là có liên hệ với tổ chức khủng bố Nhà nước Hồi giáo. Cảnh sát cũng nói không loại trừ khả năng ông ta bị tố cáo có chủ đích và không liên quan. Nhà chức trách cho biết mối đe dọa chung với các chợ Giáng sinh ở Đức vẫn ở mức cao.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cologne",
+   "Đức",
+   "chợ Giáng sinh",
+   "Nhà nước Hồi giáo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3b4455340d3f463c",
   "url": "https://vtv.vn/chu-tich-quoc-hoi-tran-thanh-man-gap-go-cong-dong-nguoi-viet-nam-tai-lien-bang-nga-100261212092459465.htm",
   "source_id": "vtv",
@@ -57,6 +359,28 @@
    "Donald Trump",
    "an ninh mạng",
    "trí tuệ nhân tạo",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d9a7d548488efb0",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T03:14:14+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Maryland declares State of Emergency over cyberattacks",
+  "title_vi": "Bang Maryland ban bố tình trạng khẩn cấp vì tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Thống đốc bang Maryland của Mỹ Wes Moore đã ban bố tình trạng khẩn cấp. Nguyên nhân là các cuộc tấn công mạng làm các trang web chính quyền ngừng hoạt động trên khắp nước Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Maryland",
+   "Wes Moore",
+   "tấn công mạng",
    "Mỹ"
   ],
   "importance": 6,
@@ -291,6 +615,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6213b6b3696751b4",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLUhtaTUzNE9nbEMtcVFNSHRud01rVmVjWlBmVWJ6enhmRTlwdVZ4dk10aThFcW0wWkFIY0VzWDlSY3QyVElJQTJvVWlBUW10VGtuSUxyNnF6MXN0dGsxbDZwTnB2dWtkODZkZU5nMDJxYXZLVEN2SF9Md1pHZ2kxVzZDQ1JHaGZZQ2ZDWTJvY0l2TTFKMDhmQk5KVzhxM2lhQzhNQWhPMGRTc1VQZVow?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T02:14:24+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "10 ô tô động cơ xăng, dầu bán chạy nhất tháng 11.2026: Mitsubishi Xforce vượt Yaris Cross",
+  "title_vi": "10 ô tô xăng, dầu bán chạy nhất tháng 11: Mitsubishi Xforce vượt Yaris Cross",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, có danh sách 10 mẫu ô tô động cơ xăng, dầu bán chạy nhất tháng 11 năm 2026. Trong đó Mitsubishi Xforce vượt Yaris Cross.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô",
+   "Mitsubishi Xforce",
+   "Yaris Cross"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1774,6 +2119,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-12122026-the-gioi-lao-doc-6-185261212094205629.htm",
     "title_orig": "Giá xăng dầu hôm nay 12.12.2026: Thế giới lao dốc 6%"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ky-vong-cham-dut-xung-dot-voi-iran-keo-gia-dau-giam-manh-post1154159.vnp",
+    "title_orig": "Kỳ vọng chấm dứt xung đột với Iran kéo giá dầu giảm mạnh"
    }
   ],
   "focus": true,
@@ -2800,7 +3150,13 @@
    "trí tuệ nhân tạo"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/openai-ra-mat-mo-hinh-tri-tue-nhan-tao-moi-nhan-manh-yeu-to-an-toan-post1154166.vnp",
+    "title_orig": "OpenAI ra mắt mô hình Trí tuệ Nhân tạo mới, nhấn mạnh yếu tố an toàn"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -3321,6 +3677,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de8b6b7a39137834",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1NqdVVmQ3pSY3dfVF9OWEx4clJybHJaNkNPeXc5VGdXdTZLWXk5UHA1LUQ4cU9KeHdseF9lYW5JX0RYM0QxcGFmZWZENFdIaHpFRDlwbnpoTFNqSE1nZlVhMUwxMXhjcUkxVjFiQ1hZTlhNeXcyLVRqbHRhZ2VkTXQxUjBka2pCRFFrNkJ1cExqS2JFbGM3ay1COUUwM095MDJrSHRRYTdXZFJURWd1enJiTm1YLVBlaHFwUg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T18:03:35+00:00",
+  "fetched_at": "2026-12-12T04:27:25.641469+00:00",
+  "title_orig": "Ukraine cannot issue new debt without risking IMF sustainability rules, sources say",
+  "title_vi": "Ukraine không thể phát hành thêm nợ nếu không vi phạm quy tắc bền vững nợ của IMF",
+  "summary_vi": "Theo tin của Reuters đăng ngày 12 tháng 12, các nguồn tin cho biết Ukraine không thể phát hành nợ mới mà không đối mặt nguy cơ vi phạm quy tắc về tính bền vững nợ của Quỹ Tiền tệ Quốc tế.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ukraine",
+   "IMF",
+   "nợ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -4177,6 +4554,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/usa-uebergangsbudget-beschlossen-shutdown-vorerst-abgewendet-a-34e93145-b091-42d4-b7ad-4caee198ec69#ref=rss",
     "title_orig": "USA: Übergangsbudget beschlossen – Shutdown vorerst abgewendet"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thuong-vien-my-thong-qua-du-luat-ngan-sach-post1154157.vnp",
+    "title_orig": "Thượng viện Mỹ thông qua dự luật ngân sách"
    }
   ],
   "focus": false,

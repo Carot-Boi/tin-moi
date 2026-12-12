@@ -759,7 +759,13 @@
    "Maduro"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2233999",
+    "title_orig": "Trump may order military operation in Cuba by year-end — magazine"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
