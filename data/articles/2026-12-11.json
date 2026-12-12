@@ -3518,7 +3518,13 @@
    "bồi thường"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/nhung-truong-hop-dat-co-vi-pham-nao-duoc-cap-so-hong-185261212160801069.htm",
+    "title_orig": "Những trường hợp đất có vi phạm nào được cấp sổ hồng?"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
