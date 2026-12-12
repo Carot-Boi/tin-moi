@@ -1,5 +1,434 @@
 [
  {
+  "id": "d8ef900bdadc207c",
+  "url": "https://tuoitre.vn/pho-thu-tuong-ho-quoc-dung-dat-nong-dan-o-vi-tri-trung-tam-chuoi-gia-tri-nganh-dua-100261212113151112.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T11:27:36.563987+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Phó Thủ tướng Hồ Quốc Dũng: Đặt nông dân ở vị trí trung tâm chuỗi giá trị ngành dừa",
+  "title_vi": "Phó Thủ tướng Hồ Quốc Dũng: Đặt nông dân vào trung tâm chuỗi giá trị ngành dừa",
+  "summary_vi": "Ngày 12 tháng 12, tại Vĩnh Long, UBND tỉnh phối hợp Công ty Betrimex tổ chức Hội thảo quốc tế ngành Dừa CocoNext 2026. Phó Thủ tướng Hồ Quốc Dũng đề nghị đẩy mạnh liên kết chuỗi giá trị, ứng dụng công nghệ, chế biến sâu và đặt nông dân ở vị trí trung tâm. Vĩnh Long có hơn 121.000 ha dừa, chiếm trên 60% diện tích cả nước. Kim ngạch xuất khẩu ngành dừa của tỉnh 11 tháng đầu năm 2026 đạt 722 triệu USD, tăng 16,03% so với cùng kỳ.",
+  "category": "kinh-te",
+  "keywords": [
+   "ngành dừa",
+   "Vĩnh Long",
+   "Hồ Quốc Dũng",
+   "Betrimex"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee99d05f731a5e0e",
+  "url": "https://tuoitre.vn/viettel-lam-chu-cac-cong-nghe-loi-cong-nghe-chien-luoc-trong-san-pham-quoc-phong-cong-nghe-cao-100261212110125378.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T11:27:36.563987+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Viettel làm chủ các công nghệ lõi, công nghệ chiến lược trong sản phẩm quốc phòng công nghệ cao",
+  "title_vi": "Viettel giới thiệu sản phẩm quốc phòng công nghệ cao tại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "summary_vi": "Chiều 11 tháng 12, Thủ tướng Lê Minh Hưng thăm gian hàng của Tập đoàn Viettel tại Triển lãm Quốc phòng quốc tế Việt Nam 2026. Viettel trưng bày 160 sản phẩm quốc phòng, gần một nửa là sản phẩm mới, trong đó có UAV đa năng tầm xa sải cánh 17 mét và bộ thiết bị nâng cấp bom thành bom thông minh. Trong hai ngày đầu triển lãm, Viettel ký nhiều hợp đồng và thỏa thuận hợp tác với đối tác như Roketsan của Thổ Nhĩ Kỳ và lực lượng vũ trang Indonesia.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Viettel",
+   "Triển lãm Quốc phòng",
+   "Lê Minh Hưng",
+   "UAV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5ff5f1d181b53ac",
+  "url": "https://tuoitre.vn/viet-nam-da-dong-duoc-tau-ho-ve-ten-lua-chong-ngam-da-nang-100261212151813441.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T11:27:36.563987+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Việt Nam đã đóng được tàu hộ vệ tên lửa chống ngầm đa năng",
+  "title_vi": "Việt Nam đã đóng được tàu hộ vệ chống ngầm đa năng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Thiếu tướng Nguyễn Hồng Sơn thuộc Tổng cục Công nghiệp quốc phòng cho biết Việt Nam đã đóng được tàu hộ vệ tên lửa, trong đó có tàu hộ vệ chống ngầm đa năng lượng giãn nước 2.100 tấn. Ông nói trên tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 ở sân bay Gia Lâm, Hà Nội. Mức tự chủ của các vũ khí trang bị trưng bày đạt khoảng 95%.",
+  "category": "thoi-su",
+  "keywords": [
+   "tàu hộ vệ",
+   "công nghiệp quốc phòng",
+   "Nguyễn Hồng Sơn",
+   "Triển lãm Quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0880d5fbb5acca6a",
+  "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs",
+  "source_id": "nikkei",
+  "published_at": "2026-12-12T11:27:36.563987+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "US-China AI safety talks falter under fresh chip export curbs",
+  "title_vi": "Đàm phán an toàn AI Mỹ – Trung chững lại do siết xuất khẩu chip mới",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo Nikkei Asia cho biết các cuộc đàm phán về an toàn trí tuệ nhân tạo giữa Mỹ và Trung Quốc đang chững lại do các hạn chế mới về xuất khẩu chip.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "trí tuệ nhân tạo",
+   "xuất khẩu chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93d506987f266c4a",
+  "url": "https://tuoitre.vn/quy-dau-tu-phat-trien-can-tho-gap-kho-trong-thu-hoi-no-100261212121158032.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T11:27:36.563987+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Quỹ đầu tư phát triển Cần Thơ gặp khó trong thu hồi nợ",
+  "title_vi": "Quỹ đầu tư phát triển Cần Thơ gặp khó trong thu hồi nợ",
+  "summary_vi": "Ngày 12 tháng 12, theo thông tin từ HĐND TP Cần Thơ, UBND thành phố báo cáo về hoạt động các quỹ tài chính nhà nước ngoài ngân sách năm 2026. Quỹ đầu tư phát triển thành phố đang triển khai 38 dự án với tổng giá trị hợp đồng gần 747 tỉ đồng. Ước đến cuối năm 2026, quỹ có 8 khách hàng nợ quá hạn, dư nợ 95,7 tỉ đồng, tỉ lệ nợ xấu 27,42%. Việc thu hồi phải qua tòa án hoặc thi hành án nên kéo dài.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cần Thơ",
+   "Quỹ đầu tư phát triển",
+   "nợ xấu",
+   "thu hồi nợ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8df1fea3bc636beb",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGVLdkhPcnd2bjYxcUZ2MXhBeG95QXpCVXpfanp3TEFpbFM0WG4wbUp0U2RpQklCUjNaN2JjZHZ1T05odEhobERHMG1ZSVNmamw5RXEwd2I4U1R6Qnl0eUxRV3JXbjA3ZnQ4b3Uwb2FaYVNtWTRySGNfeFJsbmIyakZzSGhXa1NteG5xWXRIVXpLWkFCTVAwOEEwbmtZLURyYjVwRQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T11:07:07+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Giá xăng dầu 12/12: Xăng đảo chiều tăng nhẹ, dầu diesel tiếp tục giảm",
+  "title_vi": "Giá xăng dầu 12/12: Xăng tăng nhẹ, dầu diesel tiếp tục giảm",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, giá xăng đảo chiều tăng nhẹ, còn dầu diesel tiếp tục giảm. Bài không cung cấp bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "d3b83c8bef2d7497",
+  "url": "https://en.yna.co.kr/view/AEN20261212001351315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-12T11:04:25+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "(LEAD) College students rise up against chief justice's impeachment",
+  "title_vi": "Sinh viên Hàn Quốc phản đối luận tội Chánh án Tòa tối cao",
+  "summary_vi": "Ngày 12 tháng 12, Yonhap đưa tin sinh viên các trường đại học lớn ở Hàn Quốc lên tiếng phản đối việc đảng cầm quyền luận tội Chánh án Tòa án Tối cao Jo Hee-de. Sinh viên Đại học Korea và Đại học Quốc gia Seoul ra tuyên bố kêu gọi bảo vệ độc lập tư pháp và phân quyền. Quốc hội đã thông qua kiến nghị luận tội, viện dẫn việc ông Jo không bảo vệ quyền tư pháp trong vụ ban bố thiết quân luật của cựu Tổng thống Yoon Suk Yeol. Ông Jo bị đình chỉ chức vụ và Tòa án Hiến pháp đã bắt đầu xem xét vụ việc. Giới chỉ trích cho rằng đây là sự trả đũa chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Jo Hee-de",
+   "luận tội",
+   "sinh viên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cb4daa11a25e6971",
+  "url": "https://www.vietnamplus.vn/can-canh-xe-thiet-giap-chien-dau-xtc-03-lan-dau-ra-mat-tai-viet-nam-post1154219.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T11:00:13+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Cận cảnh xe thiết giáp chiến đấu XTC-03 lần đầu ra mắt tại Việt Nam",
+  "title_vi": "Xe thiết giáp chiến đấu XTC-03 lần đầu ra mắt tại Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, xe thiết giáp chiến đấu XTC-03 lần đầu được giới thiệu tại Triển lãm Quốc phòng quốc tế Việt Nam 2026. Xe do Việt Nam chế tạo với sự tham gia của Nhà máy Z111, thiết kế 8 bánh 8x8, trang bị pháo 30 mm và súng máy PKT. Xe chở được 8 bộ binh cùng kíp lái 3 người, chạy tối đa 85 km/h trên đường bộ và 10 km/h khi bơi. Xe cũng có thể tham gia cứu hộ, cứu nạn khi có thiên tai.",
+  "category": "thoi-su",
+  "keywords": [
+   "XTC-03",
+   "xe thiết giáp",
+   "Triển lãm Quốc phòng",
+   "Z111"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d357c7f580aef2d3",
+  "url": "https://www.scmp.com/news/china/military/article/3377828/why-first-footage-no-3-catapult-use-marks-key-milestone-chinas-fujian-carrier",
+  "source_id": "scmp",
+  "published_at": "2026-12-12T11:00:06+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Why first footage of No 3 catapult use marks a key milestone for China’s Fujian carrier",
+  "title_vi": "Lần đầu có hình ảnh máy phóng số 3 trên tàu sân bay Phúc Kiến của Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Trung Quốc công bố đoạn phim đầu tiên về máy phóng điện từ thứ ba trên tàu sân bay Phúc Kiến phóng một tiêm kích, trong khi một máy bay khác chờ sẵn ở đường phóng bên cạnh. South China Morning Post cho biết đài CCTV phát hình ảnh này, được coi là cột mốc quan trọng hướng tới năng lực hoạt động đầy đủ của tàu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Phúc Kiến",
+   "tàu sân bay",
+   "Trung Quốc",
+   "máy phóng điện từ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "def4e279c1b4ff22",
+  "url": "https://www.spiegel.de/ausland/katalonien-separatistenfuehrer-carles-puigdemont-ist-zurueck-in-spanien-a-018268cf-2faf-4637-9aa8-bf548fa02fa5#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-12T10:58:00+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Katalonien: Separatistenführer Carles Puigdemont ist zurück in Spanien",
+  "title_vi": "Thủ lĩnh ly khai Carles Puigdemont trở lại Tây Ban Nha sau 9 năm lưu vong",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, ông Carles Puigdemont, thủ lĩnh ly khai vùng Catalonia, đã trở về Tây Ban Nha sau 9 năm sống lưu vong tự nguyện. Ông từng tổ chức cuộc bỏ phiếu về độc lập của Catalonia rồi sang Bỉ. Báo Der Spiegel cho rằng ông trở về vào thời điểm nhạy cảm về chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Puigdemont",
+   "Catalonia",
+   "Tây Ban Nha"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
+    "title_orig": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7711aa6014cac713",
+  "url": "https://tass.com/politics/2234079",
+  "source_id": "tass",
+  "published_at": "2026-12-12T10:55:23+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Russia expects G20 summit to provide impetus for return to equal cooperation — MFA",
+  "title_vi": "Nga kỳ vọng thượng đỉnh G20 tạo động lực quay lại hợp tác bình đẳng",
+  "summary_vi": "Ngày 12 tháng 12, Bộ Ngoại giao Nga cho biết Moscow kỳ vọng kết quả thượng đỉnh G20 sắp tới ở Miami sẽ góp phần khôi phục sự toàn vẹn của hệ thống kinh tế thế giới. Theo bộ này, thượng đỉnh sẽ tạo động lực để quay lại hợp tác bình đẳng, cùng có lợi. Đoàn Nga do Ngoại trưởng Sergey Lavrov dẫn đầu, gồm các quan chức cấp cao và chuyên gia từ Văn phòng Tổng thống, Bộ Ngoại giao và các cơ quan kinh tế. Bộ Ngoại giao Nga cũng gọi việc Nam Phi bị đình chỉ tham gia các hoạt động của G20 là sự vi phạm trắng trợn, và hy vọng Pretoria sớm trở lại bàn đàm phán.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "G20",
+   "Sergey Lavrov",
+   "Miami",
+   "Nam Phi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2a526eb026eb933d",
+  "url": "https://dantri.com.vn/the-thao/anthony-joshua-danh-bai-tyson-fury-tran-dai-chien-200-trieu-usd-bi-la-o-20261212175410563.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T10:54:17+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Anthony Joshua đánh bại Tyson Fury, trận đại chiến 200 triệu USD bị la ó",
+  "title_vi": "Anthony Joshua đánh bại Tyson Fury, trận đấu 200 triệu USD bị khán giả la ó",
+  "summary_vi": "Sáng 12 tháng 12 (giờ Việt Nam), Anthony Joshua thắng Tyson Fury bằng điểm sau 12 hiệp tại sân vận động Principality, Cardiff, xứ Wales, và giành đai WBA Super hạng nặng. Hai giám định chấm 116-112 nghiêng về Joshua, một giám định chấm 114-114. Trận đấu có tổng thù lao 200 triệu USD, mỗi võ sĩ 100 triệu USD, nhưng bị gián đoạn bởi nhiều pha ôm ghì nên hơn 74.000 khán giả la ó, một số ra về sớm. Đây là chiến thắng thứ 31 trong sự nghiệp của Joshua, gồm 27 trận thắng knock-out, và anh có 4 thất bại.",
+  "category": "the-thao",
+  "keywords": [
+   "Anthony Joshua",
+   "Tyson Fury",
+   "WBA Super",
+   "Cardiff",
+   "quyền anh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1aca853fa09d8c32",
+  "url": "https://www.vietnamplus.vn/apec-2027-viet-nam-chuyen-sang-chu-the-dinh-hinh-chuong-trinh-nghi-su-khu-vuc-post1154221.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T10:49:55+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "APEC 2027: Việt Nam chuyển sang chủ thể định hình chương trình nghị sự khu vực",
+  "title_vi": "APEC 2027: Học giả Italy nói Việt Nam chuyển sang vai trò định hình nghị trình khu vực",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, ông Andrea Margelletti, Chủ tịch Trung tâm Nghiên cứu Quốc tế của Italy, nhận định năm 2026 Việt Nam chuyển từ củng cố quan hệ sang chủ động định hình các chương trình nghị sự khu vực và đa phương. Theo ông, việc đăng cai APEC 2027 là cơ hội để Việt Nam dẫn dắt hợp tác thực chất và nâng tầm tiếng nói. Ông cũng nhắc việc Việt Nam bắt đầu nhiệm kỳ 2026–2028 tại Hội đồng Nhân quyền Liên hợp quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "APEC 2027",
+   "Việt Nam",
+   "Italy",
+   "đối ngoại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "81fb312d92dbd004",
+  "url": "https://www.spiegel.de/ausland/mark-kelly-pentagon-darf-demokratischen-senator-nicht-wegen-video-bestrafen-a-5f3d82a1-c9f1-4d64-917d-64c53d34c1c9#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-12T10:49:00+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Mark Kelly: Pentagon darf demokratischen Senator nicht wegen Video bestrafen",
+  "title_vi": "Tòa án: Lầu Năm Góc không được trừng phạt Thượng nghị sĩ Mark Kelly vì video",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, các thẩm phán xác định Lầu Năm Góc không được trừng phạt Thượng nghị sĩ đảng Dân chủ Mark Kelly vì video ông kêu gọi quân nhân không thi hành mệnh lệnh bất hợp pháp. Quân đội Mỹ đang truy quét những kẻ bị nghi buôn ma túy ở Thái Bình Dương, và cách làm này gây tranh cãi trên thế giới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mark Kelly",
+   "Lầu Năm Góc",
+   "Thượng viện Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "29fc5b3b2a5a28db",
+  "url": "https://dantri.com.vn/the-gioi/noi-cac-moi-cua-tan-thu-tuong-israel-gay-chu-y-voi-10-nu-bo-truong-20261212155757260.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T10:46:01+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Nội các mới của tân Thủ tướng Israel gây chú ý với 10 nữ Bộ trưởng",
+  "title_vi": "Nội các mới của Thủ tướng Israel có 10 nữ bộ trưởng",
+  "summary_vi": "Ngày 10 tháng 12, chính phủ thứ 38 của Israel do tân Thủ tướng Gadi Eisenkot đứng đầu chính thức nhậm chức. Nội các có 10 nữ bộ trưởng trong tổng số 23, vượt kỷ lục 9 người năm 2021. Bà Liran Avisar Ben-Horin trở thành nữ Bộ trưởng Tài chính đầu tiên trong lịch sử Israel.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "nội các",
+   "nữ bộ trưởng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a94c6ed7298d0993",
+  "url": "https://thanhnien.vn/sap-co-dot-khong-khi-lanh-moi-mien-bac-ret-manh-hon-18526121217012043.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T10:36:00+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Sắp có đợt không khí lạnh mới, miền Bắc rét mạnh hơn",
+  "title_vi": "Sắp có đợt không khí lạnh mới, miền Bắc rét mạnh hơn",
+  "summary_vi": "Chiều 12 tháng 12, Trung tâm Dự báo khí tượng thủy văn quốc gia cho biết một đợt không khí lạnh mới sẽ ảnh hưởng đến miền Bắc từ gần sáng và sáng 14 tháng 12. Nhiệt độ thấp nhất ở Đông Bắc Bộ phổ biến 16 đến 19 độ C, vùng núi cao có nơi dưới 14 độ C. Hà Nội chuyển rét, có lúc có mưa. Các tỉnh từ Thanh Hóa đến Huế có mưa rào rải rác, có nơi có giông. Trên biển, gió đông bắc mạnh dần, sóng cao 1,5 đến 4 mét.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "miền Bắc",
+   "Hà Nội",
+   "dự báo thời tiết"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ngay-1412-xuat-hien-dot-khong-khi-lanh-tang-cuong-anh-huong-bac-bo-thanh-hoa-post1154216.vnp",
+    "title_orig": "Ngày 14/12, xuất hiện đợt không khí lạnh tăng cường ảnh hưởng Bắc Bộ, Thanh Hóa"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2fa7fa2368159b3f",
+  "url": "https://www.vietnamplus.vn/bang-tong-sap-huy-chuong-chung-cuoc-dai-hoi-the-thao-toan-quoc-lan-thu-x-2026-post1154214.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T10:35:17+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Bảng tổng sắp huy chương chung cuộc Đại hội Thể thao toàn quốc lần thứ X-2026",
+  "title_vi": "Bảng tổng sắp huy chương chung cuộc Đại hội Thể thao toàn quốc lần thứ X",
+  "summary_vi": "Ngày 12 tháng 12, Đại hội Thể thao toàn quốc lần thứ X khép lại sau các ngày thi đấu từ 14 tháng 11. Đoàn Thành phố Hồ Chí Minh dẫn đầu với 197 huy chương Vàng, 145 Bạc và 212 Đồng. Đoàn Hà Nội đứng thứ hai với 166 huy chương Vàng, đoàn Quân đội thứ ba với 80 huy chương Vàng.",
+  "category": "the-thao",
+  "keywords": [
+   "Đại hội Thể thao toàn quốc",
+   "TP Hồ Chí Minh",
+   "Hà Nội",
+   "Quân đội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08c21610072e4f6f",
+  "url": "https://www.vietnamplus.vn/trien-vong-hop-tac-cong-nghiep-quoc-phong-giua-viet-nam-va-cac-doi-tac-post1154220.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T10:34:50+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Triển vọng hợp tác công nghiệp quốc phòng giữa Việt Nam và các đối tác",
+  "title_vi": "Triển vọng hợp tác công nghiệp quốc phòng giữa Việt Nam và các đối tác",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 mở ra cơ hội kết nối và hợp tác công nghiệp quốc phòng. Lần đầu tiên Canada có gian hàng quốc gia với 8 doanh nghiệp quốc phòng. Trung tướng Derek Macaulay của Lực lượng Quốc phòng Canada cho biết ưu tiên của Canada là lắng nghe nhu cầu của Việt Nam, và ông ấn tượng với quy mô, chất lượng triển lãm. Doanh nghiệp Anh cũng tham dự tích cực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Triển lãm Quốc phòng",
+   "Canada",
+   "Vương quốc Anh",
+   "hợp tác quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0de5173826dfd45",
+  "url": "https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export-a-8a224bb9-179e-45cb-a75b-74c4632b39bd#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-12T10:28:00+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Quantencomputer: US-Regierung beschränkt Export",
+  "title_vi": "Chính phủ Mỹ siết xuất khẩu máy tính lượng tử",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, chính phủ Mỹ đưa ra quy định mới hạn chế xuất khẩu máy tính lượng tử. Der Spiegel cho biết thế hệ máy tính mới này có thể phá vỡ các kỹ thuật bảo mật hiện có, và Mỹ muốn giữ lợi thế công nghệ của mình.",
+  "category": "cong-nghe",
+  "keywords": [
+   "máy tính lượng tử",
+   "Mỹ",
+   "xuất khẩu",
+   "bảo mật"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "01ab78863e5d1c8a",
   "url": "https://thanhnien.vn/trong-ngay-xuat-canh-neu-kieu-bao-phat-hien-no-thue-van-kip-xu-ly-185261210111051111.htm",
   "source_id": "thanhnien",
@@ -16,6 +445,28 @@
    "eTax Mobile"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "12c3c1a64cb727f8",
+  "url": "https://dantri.com.vn/kinh-doanh/4-nam-nha-dau-tu-nuoc-ngoai-ban-rong-144-ty-usd-chung-khoan-viet-20261212163805255.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T10:09:52+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "4 năm, nhà đầu tư nước ngoài bán ròng 14,4 tỷ USD chứng khoán Việt",
+  "title_vi": "4 năm, nhà đầu tư nước ngoài bán ròng 14,4 tỷ USD chứng khoán Việt",
+  "summary_vi": "Trong tuần giao dịch từ ngày 7 đến 11 tháng 12, VN-Index dừng quanh mốc 1.660 điểm, còn khối ngoại bán ròng khoảng 2.200 tỷ đồng. Từ đầu năm 2026, nhà đầu tư nước ngoài bán ròng khoảng 137.200 tỷ đồng, tương đương 5,2 tỷ USD. Theo Chứng khoán SHS, trong 4 năm gần nhất khối ngoại bán ròng tổng cộng 375.800 tỷ đồng, tức 14,4 tỷ USD. Tỷ lệ sở hữu của khối ngoại giảm từ đỉnh 19,2% năm 2018 xuống còn khoảng 13%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "khối ngoại",
+   "bán ròng",
+   "VN-Index",
+   "chứng khoán"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -146,6 +597,28 @@
    "Cuba",
    "Álvaro López Miera",
    "quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cffbdbe2fbcf5e00",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc1k1QmcxbDc1eTdyZVNVcWFJLWs1cGdiOGd4ZXJCcHNqejQweGMtUUhyajdqMjQzdzdZdGJYWEJFNEljS0lDUXdmcVNjZlhzVUJ5MkJtVTVDa2Exa2RBYkkzbDdLREo0dVJoaHBzVkRZUnRJdEwxTGh0c3lSLWZ6VDFMY1IyRHFwR3pJN2NUT1MyUQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-12T09:50:42+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+  "title_vi": "Công tố viên ví vụ sát hại CEO UnitedHealthcare với hành động khủng bố",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, CNN đưa tin các công tố viên so sánh vụ sát hại Brian Thompson, giám đốc điều hành UnitedHealthcare, với một hành động khủng bố. Bị cáo trong vụ án là Luigi Mangione.",
+  "category": "the-gioi",
+  "keywords": [
+   "Luigi Mangione",
+   "Brian Thompson",
+   "UnitedHealthcare",
+   "công tố"
   ],
   "importance": 5,
   "related": [],
@@ -683,6 +1156,27 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dbb4573e1e7ba74d",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG5wMXhzRGs5SnlGM1lFb3JGOXkzZTNkOUZQQ0NnTGU2V19rSGJMTGRxdUlyaFdaZVhsSzJ1RlI0TkFlZFJwcFBaWUFvOHpNSXgtUXh5NlF3aV9jM3d3cU5zel9tWnRIZ1dqbVIzdUVMcUZETEhTU0ozRDBwZkpSUkM5T3NZT1RlZmt2UVFPM0JjVDQ5MzRjWVdqYzFkVHNnUWVKYlhuTFdzYU1VVFdSTERRUQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T08:50:00+00:00",
+  "fetched_at": "2026-12-12T11:27:36.563987+00:00",
+  "title_orig": "Đồng Nai: Ra quy định thời gian bán xăng dầu trên cao tốc, quốc lộ, khu công nghiệp",
+  "title_vi": "Đồng Nai quy định thời gian bán xăng dầu trên cao tốc, quốc lộ, khu công nghiệp",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, tỉnh Đồng Nai ban hành quy định về thời gian bán xăng dầu trên cao tốc, quốc lộ và khu công nghiệp.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "xăng dầu",
+   "quy định"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -3729,6 +4223,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/viet-nam-mong-muon-don-tong-thong-putin-du-hoi-nghi-cap-cao-apec-tai-phu-quoc-100261212090815548.htm",
     "title_orig": "Việt Nam mong muốn đón Tổng thống Putin dự Hội nghị cấp cao APEC tại Phú Quốc"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-chu-tich-dang-cong-san-nga-1852612121711025.htm",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Chủ tịch Đảng Cộng sản Nga"
    }
   ],
   "focus": false,
@@ -6758,6 +7257,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/ukraine-krieg-mindestens-25-menschen-sterben-bei-angriffen-auf-linienbusse-in-saporischschja-a-4f9bd266-ab7d-45d7-afaf-c1ae0af8975b#ref=rss",
     "title_orig": "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-a-zaporijia-le-bilan-s-alourdit-avec-27-personnes-tuees-dont-un-enfant-apres-le-bombardement-d-un-car-et-d-un-minibus_6818765_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : à Zaporijia, le bilan s’alourdit avec 27 personnes tuées, dont un enfant, dans le bombardement d’un car et d’un minibus"
    }
   ],
   "focus": false,
