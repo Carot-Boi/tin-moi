@@ -1,5 +1,325 @@
 [
  {
+  "id": "2fed8f21383b8109",
+  "url": "https://vtv.vn/microsoft-phat-hanh-ban-va-khan-cap-cho-lo-hong-dang-bi-tin-tac-khai-thac-100261211161401156.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T00:27:27.708828+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Microsoft phát hành bản vá khẩn cấp cho lỗ hổng đang bị tin tặc khai thác",
+  "title_vi": "Microsoft phát hành bản vá khẩn cấp cho lỗ hổng đang bị tin tặc khai thác",
+  "summary_vi": "Ngày 10 tháng 12, Microsoft cho biết phát hành bản cập nhật bảo mật khẩn cấp ngoài lịch trình để vá lỗ hổng CVE-2026-105519 trong Internet Information Services, máy chủ web trên Windows. Hãng hành động sớm vì thông tin về lỗ hổng đã bị công khai và tin tặc đang khai thác. Lỗ hổng có thể cho phép kẻ tấn công không cần đăng nhập đánh cắp dữ liệu hoặc chiếm quyền điều khiển máy chủ từ xa. Microsoft kêu gọi khách hàng cài bản vá khẩn trương.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Microsoft",
+   "lỗ hổng",
+   "Windows",
+   "tin tặc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f847f675fa90e3d0",
+  "url": "https://vtv.vn/hoan-thanh-co-so-du-lieu-vi-tri-viec-lam-toan-he-thong-chinh-tri-truoc-31-12-100261211211059881.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T00:27:27.708828+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Hoàn thành cơ sở dữ liệu vị trí việc làm toàn hệ thống chính trị trước 31/12",
+  "title_vi": "Bộ Chính trị yêu cầu hoàn thành cơ sở dữ liệu vị trí việc làm trước ngày 31 tháng 12",
+  "summary_vi": "Ngày 11 tháng 12, thay mặt Bộ Chính trị, Thường trực Ban Bí thư Trần Cẩm Tú ký ban hành Kết luận số 139 về tiến độ hoàn thiện cơ sở dữ liệu vị trí việc làm và phương án biên chế giai đoạn 2027–2031. Bộ Chính trị yêu cầu các cơ quan, địa phương đề xuất tăng biên chế hoặc giảm chưa đạt mức tối thiểu 5% phải rà soát, giải trình và hoàn thiện phương án. Cùng với biên chế, phải có phương án cụ thể về sắp xếp, đào tạo, tuyển dụng và cơ cấu lại đội ngũ theo yêu cầu vị trí việc làm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Chính trị",
+   "Trần Cẩm Tú",
+   "biên chế",
+   "vị trí việc làm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98cb6111c4a513d4",
+  "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
+  "source_id": "nikkei",
+  "published_at": "2026-12-12T00:27:26.103208+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "US battery probe poses new tariff threat for China and Asian suppliers",
+  "title_vi": "Cuộc điều tra pin của Mỹ đe dọa thuế quan mới với Trung Quốc và các nhà cung cấp châu Á",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Nikkei Asia cho biết một cuộc điều tra của Mỹ về pin có thể tạo ra nguy cơ thuế quan mới đối với Trung Quốc và các nhà cung cấp châu Á.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế quan",
+   "pin",
+   "Mỹ",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "5e2dac451c530f9f",
+  "url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-nga-vladimir-putin-20261212072017992.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T00:20:26+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Nga Vladimir Putin",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Nga Vladimir Putin",
+  "summary_vi": "Chiều 11 tháng 12 (giờ địa phương), tại Điện Kremlin ở Moskva, Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Nga Vladimir Putin nhân chuyến thăm chính thức Nga. Ông Putin đánh giá quan hệ hai nước phát triển rất tốt đẹp và nói hai nước hướng tới kỷ niệm 77 năm thiết lập quan hệ ngoại giao vào năm 2027. Ông chúc mừng Việt Nam làm chủ nhà APEC 2027 và khẳng định Nga sẵn sàng hỗ trợ. Ông Mẫn cũng đồng chủ trì phiên họp thứ 5 Ủy ban hợp tác liên Nghị viện hai nước.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Putin",
+   "Nga",
+   "Quốc hội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be52b0d54edab55b",
+  "url": "https://thanhnien.vn/tan-thu-tuong-israel-eisenkot-gap-ong-netanyahu-tuyen-bo-tang-cuong-quan-doi-185261212070021219.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T00:17:00+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Tân Thủ tướng Israel Eisenkot gặp ông Netanyahu, tuyên bố tăng cường quân đội",
+  "title_vi": "Tân Thủ tướng Israel Eisenkot gặp ông Netanyahu, tuyên bố tăng cường quân đội",
+  "summary_vi": "Ngày 11 tháng 12, trong ngày làm việc trọn vẹn đầu tiên, tân Thủ tướng Israel Gadi Eisenkot có cuộc họp bàn giao kéo dài hai giờ với người tiền nhiệm Benjamin Netanyahu tại Jerusalem. Theo Reuters, ông tuyên bố sẽ tăng quy mô quân đội và mở rộng lực lượng dự bị. Ông lên nắm quyền tối 10 tháng 12 sau khi liên minh thiểu số được Quốc hội chấp thuận. Để có sự ủng hộ của đảng UTJ, ông đồng ý miễn nghĩa vụ quân sự cho học viên toàn thời gian tại các chủng viện Do Thái.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "quân đội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a326b4bdd4882ffc",
+  "url": "https://www.vietnamplus.vn/thuc-day-va-lam-sau-sac-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-hoa-ky-post1154125.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T00:14:47+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Thúc đẩy và làm sâu sắc quan hệ Đối tác Chiến lược Toàn diện Việt Nam-Hoa Kỳ",
+  "title_vi": "Thúc đẩy quan hệ Đối tác Chiến lược Toàn diện Việt Nam – Hoa Kỳ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự Hội nghị thượng đỉnh G20 năm 2026 tại Hoa Kỳ từ ngày 12 đến 15 tháng 12. Trong chuyến công tác, đoàn đại biểu cấp cao Việt Nam còn có các hoạt động làm việc song phương tại Hoa Kỳ. Chuyến đi được nêu là nhằm củng cố tin cậy chính trị và thúc đẩy các thỏa thuận cấp cao giữa hai nước. Hai nước thiết lập quan hệ Đối tác Chiến lược Toàn diện vào tháng 9 năm 2023.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "G20",
+   "Việt Nam",
+   "Hoa Kỳ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d75be0de2177ee07",
+  "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-12T00:14:00+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+  "title_vi": "Xả súng tại trung tâm Hồi giáo ở Milwaukee, một người chết",
+  "summary_vi": "Ngày 11 tháng 12 (giờ Mỹ), một vụ xả súng xảy ra tại Trung tâm Hồi giáo Milwaukee Islamic Dawah Center ở bang Wisconsin, Hoa Kỳ, vào ngày cầu nguyện thứ Sáu. Ít nhất một người thiệt mạng và một người bị thương. Cảnh sát cho biết đây là vụ tấn công nhằm vào cộng đồng Hồi giáo, nghi phạm 19 tuổi mặc áo giáp có hình chữ vạn. Nghi phạm bị một người dân có vũ trang bắn và chết sau đó tại bệnh viện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Milwaukee",
+   "xả súng",
+   "trung tâm Hồi giáo",
+   "Wisconsin"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
+    "title_orig": "Scene inside mosque moments after Milwaukee shooter stopped"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/milwaukee-angreifer-mit-hakenkreuz-weste-toetet-mann-in-moschee-a-1a2690f2-000e-48bb-bf50-1c00c1ca4534#ref=rss",
+    "title_orig": "Milwaukee: Angreifer mit Hakenkreuz-Weste tötet Mann in Moschee"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "DW và Der Spiegel nhấn mạnh chi tiết áo giáp có hình chữ vạn của nghi phạm; Der Spiegel nêu là một người đàn ông bị giết trong nhà thờ Hồi giáo. Al Jazeera tập trung vào cảnh bên trong nhà thờ ngay sau khi kẻ xả súng bị chặn lại. DW đưa thêm phản ứng của giới chức Mỹ."
+ },
+ {
+  "id": "8f344776033bb67f",
+  "url": "https://dantri.com.vn/o-to-xe-may/cuu-ceo-volkswagen-canh-bao-mot-nguy-co-lon-khi-mua-xe-dien-trung-quoc-20261211214438278.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T00:06:58+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Cựu CEO Volkswagen cảnh báo một nguy cơ lớn khi mua xe điện Trung Quốc",
+  "title_vi": "Cựu CEO Volkswagen cảnh báo rủi ro khi mua xe điện Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, cựu CEO Volkswagen Herbert Diess cảnh báo người tiêu dùng châu Âu rằng một số thương hiệu xe Trung Quốc có thể không trụ nổi cuộc chiến giảm giá. Ông cho rằng nếu hãng biến mất thì xe có thể gần như không còn giá trị. Ông nói Trung Quốc dư thừa công suất sản xuất ít nhất 50%, có thể tới 100%. Ông cũng cho rằng xe điện Đức vẫn cạnh tranh được với đối thủ Trung Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Herbert Diess",
+   "Volkswagen",
+   "xe điện",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "02d05a772674631c",
+  "url": "https://dantri.com.vn/thoi-su/viet-nam-tinh-tu-san-xuat-ray-cho-duong-sat-toc-do-cao-20261212061958844.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T00:04:28+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Việt Nam tính tự sản xuất ray cho đường sắt tốc độ cao",
+  "title_vi": "Việt Nam tính tự sản xuất ray cho đường sắt tốc độ cao",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Bộ Xây dựng vừa họp hội đồng xét đặt hàng nhiệm vụ nghiên cứu làm chủ công nghệ sản xuất ray và phụ kiện cho đường sắt đô thị và đường sắt tốc độ cao. Viện Công nghệ thuộc Tổng cục Công nghiệp Quốc phòng đăng ký chủ trì trong 48 tháng, từ tháng 1 năm 2027 đến tháng 12 năm 2030. Sản phẩm hướng tới tiêu chuẩn châu Âu hoặc tương đương và tỷ lệ nội địa hóa từ 40% trở lên. Nhóm sản phẩm cho đường sắt đô thị dự kiến hoàn thành trước ngày 31 tháng 12 năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "đường sắt tốc độ cao",
+   "Bộ Xây dựng",
+   "ray",
+   "Hòa Phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8a05bc6f6f7f6950",
+  "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
+  "source_id": "scmp",
+  "published_at": "2026-12-12T00:00:13+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Bound: the Southeast Asians fighting and dying for Russia",
+  "title_vi": "Những người Đông Nam Á chiến đấu cho Nga",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo South China Morning Post cho biết một số người Đông Nam Á hiện chiến đấu cho Nga nói rằng họ bị lừa. Một cựu trưởng bộ phận an ninh người Philippines, 50 tuổi, xin giấu tên thật, nói ông muốn nhập ngũ vì tiền và không ảo tưởng gì. Ông từng phụ trách an ninh cho vùng đất thuê tư nhân rộng hàng nghìn héc ta phía bắc Manila, hiện thất nghiệp và chưa từng ra trận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đông Nam Á",
+   "Nga",
+   "Philippines",
+   "lính đánh thuê"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "2c82ad2b49e2e795",
+  "url": "https://tass.com/politics/2233981",
+  "source_id": "tass",
+  "published_at": "2026-12-11T23:55:00+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Kherson Region boosts energy facility security with federal support — governor",
+  "title_vi": "Vùng Kherson tăng cường bảo vệ cơ sở năng lượng với hỗ trợ của chính quyền liên bang Nga",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, thống đốc vùng Kherson do Nga bổ nhiệm là ông Vladimir Saldo nói với hãng TASS rằng vùng đang tăng cường an ninh cho các cơ sở năng lượng với sự hỗ trợ đáng kể của chính quyền liên bang. Ông cho biết không thể công bố biện pháp cụ thể. Ông Saldo cho rằng lực lượng Ukraine tiếp tục tấn công hạ tầng năng lượng của vùng, gây gián đoạn điện, nước và sưởi. Ông nhắc đến phát biểu của Tổng thống Nga Vladimir Putin về việc tăng cường phòng thủ các cơ sở năng lượng ở khu vực tiền tuyến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kherson",
+   "Vladimir Saldo",
+   "năng lượng",
+   "Nga",
+   "Ukraine"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "53f8e70e603704d2",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-11T23:49:15+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Why some Sikhs say Modi isn’t welcome in Canada",
+  "title_vi": "Vì sao một số người Sikh nói ông Modi không được chào đón ở Canada",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Al Jazeera cho biết Thủ tướng Ấn Độ Narendra Modi đang thăm Canada. Các nhà hoạt động nói ông không được chào đón sau vụ sát hại một lãnh đạo người Sikh năm 2023.",
+  "category": "the-gioi",
+  "keywords": [
+   "Modi",
+   "Canada",
+   "người Sikh",
+   "Ấn Độ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "03d82b8b02c59a0b",
+  "url": "https://www.vietnamplus.vn/thong-tin-co-ban-ve-g20-va-hoi-nghi-thuong-dinh-g20-nam-2026-post1154123.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-11T23:37:07+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Thông tin cơ bản về G20 và Hội nghị Thượng đỉnh G20 năm 2026",
+  "title_vi": "Thông tin cơ bản về G20 và Hội nghị Thượng đỉnh G20 năm 2026",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Hội nghị Thượng đỉnh G20 năm 2026 diễn ra trong hai ngày 14 và 15 tháng 12 tại Hoa Kỳ. Với tư cách nước chủ tịch, Hoa Kỳ ưu tiên đưa G20 trở lại sứ mệnh cốt lõi là thúc đẩy tăng trưởng, thịnh vượng và xử lý các vấn đề kinh tế toàn cầu. Chương trình nghị sự tập trung vào các trụ cột gồm tăng trưởng và dỡ bỏ rào cản quy định, công nghệ và đổi mới sáng tạo với trọng tâm là trí tuệ nhân tạo, cùng năng lượng và thương mại.",
+  "category": "kinh-te",
+  "keywords": [
+   "G20",
+   "Hoa Kỳ",
+   "Hội nghị Thượng đỉnh",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "267f7d9cab29f691",
+  "url": "https://thanhnien.vn/bang-xep-hang-huy-chuong-chung-cuoc-dai-hoi-the-thao-toan-quoc-2026-tphcm-xep-ngoi-dau-185261212063121451.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-11T23:34:00+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Bảng xếp hạng huy chương chung cuộc Đại hội Thể thao toàn quốc 2026: TP.HCM xếp ngôi đầu",
+  "title_vi": "Đại hội Thể thao toàn quốc 2026: TP.HCM xếp nhất toàn đoàn",
+  "summary_vi": "Ngày 12 tháng 12, Đại hội Thể thao toàn quốc 2026 bế mạc tại Rạp xiếc và biểu diễn đa năng Phú Thọ, TP.HCM. Chủ nhà TP.HCM xếp nhất toàn đoàn với 197 huy chương vàng, 145 bạc và 212 đồng, lần đầu sau 24 năm vượt Hà Nội. Hà Nội xếp nhì với 166 vàng, 146 bạc, 135 đồng. Đoàn Quân đội xếp thứ ba, Hải Phòng thứ tư và Công an Nhân dân thứ năm. Ở bảng các đoàn miền núi, Thái Nguyên đứng đầu.",
+  "category": "the-thao",
+  "keywords": [
+   "Đại hội Thể thao toàn quốc",
+   "TP.HCM",
+   "Hà Nội",
+   "huy chương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "935faeaccd266a7a",
   "url": "https://vtv.vn/du-bao-nam-nong-nhat-lich-su-100261210235014909.htm",
   "source_id": "vtv",
@@ -94,6 +414,28 @@
     "title_orig": "Nam Bộ ngày nắng to, chiều tối có mưa dông vài nơi"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6a05c0b7adeab28f",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmNJbEVDSW1mbDY2V0xsdEpIM2VHN0xJNC1jQzJmcGhvVXJuYmdYQWJPbGplWFljdVMxOVp6Q0lrNzFCRk9oTW5qa3lCT3FqZG1BQW8xVFRwbzFxRHRfcngzMzI1aEpXUzBuVkIxQllKN2RVcXE0d0V6X3JhUzVoMm9SdDNRbE44VVZyckh6c050bTU3N09tdC1GcGlHUjJ6b3hnTlRjclp2Nk01ZGdOeFZLWlhnNVFl?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T23:23:05+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
+  "title_vi": "Mỹ phê duyệt thuốc viên Foundayo của Lilly cho người lớn mắc tiểu đường type 2",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Reuters đưa tin Cục Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) đã phê duyệt thuốc viên Foundayo của hãng Lilly cho người lớn mắc tiểu đường type 2.",
+  "category": "suc-khoe",
+  "keywords": [
+   "FDA",
+   "Lilly",
+   "Foundayo",
+   "tiểu đường"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -390,6 +732,28 @@
   "perspectives": null
  },
  {
+  "id": "11ff268f40a01bc0",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiNkJkZDZGalQ3TExPVW9HcUg2NUpXX3R3cHR3QThWcW5lS0EybUdTdFBVVTZmLUJiX05kUC15SnZldG1nelEtYmZ2WGRTZk9OQjVodkpmeTV1RTVTNjhEOFFSeWtMQW1CVThjZEh3Zm5rdDN2OE9fTEQ5cUhYZw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-11T22:50:36+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
+  "title_vi": "Ông Lutnick đổ trách nhiệm vụ chip sang Trung Quốc cho ông Bessent",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, CNN cho biết Bộ trưởng Thương mại Mỹ Howard Lutnick cố đẩy trách nhiệm về việc chip chuyển sang Trung Quốc sang ông Bessent.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lutnick",
+   "Bessent",
+   "chip",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0c7a857a544af9a5",
   "url": "https://tass.com/politics/2233973",
   "source_id": "tass",
@@ -473,6 +837,72 @@
    "Trần Quyết Chiến",
    "World Cup",
    "Ai Cập"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a35b3030419f95e5",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFp6WHRQUVpHU0Fxb3p5NmtnbWFIZzV4amUwZmVZWWxHa0g0dE51ZEhjT1gyamdwazNtT1Z1dmJTOWR1emxRa3FBczB2cU15bEFsaG43ZEltX2ZualU3Y2NZUTVjNmtmQlRyQ0ZVWmxYSTl0M2RUR01PMXpacXh6TDE0dDlUX2pQRkZLUzFJVEF4RWlfbHlqTlh1ME9FeTgyMUNXSm9BZFlQRGJzdWlrdG4tNFhQLTdSeXljWFYwbWE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T22:13:32+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "US to require export licenses for quantum-related tech amid encryption fears",
+  "title_vi": "Mỹ sẽ yêu cầu giấy phép xuất khẩu với công nghệ liên quan lượng tử vì lo ngại về mã hóa",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Reuters cho biết Mỹ sẽ yêu cầu giấy phép xuất khẩu đối với công nghệ liên quan đến lượng tử, trong bối cảnh lo ngại về mã hóa.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Mỹ",
+   "công nghệ lượng tử",
+   "giấy phép xuất khẩu",
+   "mã hóa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c3e43657bf221e1",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbDZfVmkwR3kxUC0yVlBBVGtIbjd1YnlKY2d5VTJHU3paSThWSWpiQW1obUdmcGk0NTVXU3pmb21rbWZGRzhoUVc1b0J0ZVktZkxrRDNWWGM5T3ROcVZTUW12enFzMk4xQXpZcFlZNC02dUdNUWp0aXBRUkt3NXRSdjEyd3h1cDVzMnZBb2FpYkdUZjFjeHItR2hIWTc5QmpfVmVtbnk2NE41Q2c2WV80cjR6MzBlaEZITWZtNFBZQXFuY25pRFVBVTRReERFWFVqS1E?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T22:13:26+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
+  "title_vi": "Chuyên gia cảnh báo máy bay không người lái Nga dùng AI nhắm mục tiêu khiến người Ukraine nguy hiểm hơn",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Reuters cho biết các chuyên gia cảnh báo việc máy bay không người lái của Nga dùng trí tuệ nhân tạo để nhắm mục tiêu khiến người dân Ukraine đối mặt nguy hiểm lớn hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "máy bay không người lái",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "f97aa6ed9c1502af",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-11T22:09:29+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
+  "title_vi": "Dự luật ngân sách có thể trao ông Trump quyền kiểm soát Văn phòng Bản quyền Mỹ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Reuters đưa tin một dự luật cấp ngân sách sẽ trao cho Tổng thống Donald Trump quyền kiểm soát Văn phòng Bản quyền Mỹ, điều có thể có lợi cho các công ty trí tuệ nhân tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Văn phòng Bản quyền Mỹ",
+   "Trump",
+   "trí tuệ nhân tạo",
+   "dự luật ngân sách"
   ],
   "importance": 5,
   "related": [],
@@ -660,6 +1090,27 @@
     "title_orig": "Supreme Court to decide if Trump’s top prosecutors can serve without Senate confirmation"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6134889d6428dc6c",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1hER3EyNXk5TThJRk1Vc29hSTVhb3BGS3ZUaXl1NWlMQmc2endkY0JGdk1qN3BPTjBwc2FaMHcxQ0NuMVRHbG5QT0o3dmxYTUJRUU1hNHJ3RUNiLXp2VDFBakFwUDV3d1oyVFRrWFRIYTQ4SW5QQV9YX3YyRFRndG42ZWhjTWhHMVR1MFZvUUt2VnQ1bkE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-11T21:29:15+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans",
+  "title_vi": "Tối cao Pháp viện Mỹ tạm dừng lệnh có thể khôi phục bảo vệ khỏi trục xuất cho người Venezuela",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, hãng AP cho biết Tối cao Pháp viện Mỹ tạm thời chặn một lệnh của tòa cấp dưới có thể khôi phục quyền bảo vệ khỏi bị trục xuất cho người Venezuela.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tối cao Pháp viện Mỹ",
+   "Venezuela",
+   "trục xuất"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1392,6 +1843,28 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "997c11c3fc9c25e0",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T19:17:50+00:00",
+  "fetched_at": "2026-12-12T00:27:26.103208+00:00",
+  "title_orig": "Fed's Cook says financial system resilient amid volatility",
+  "title_vi": "Thống đốc Fed Cook: Hệ thống tài chính vẫn vững vàng trước biến động",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, bà Lisa Cook, thành viên Hội đồng Thống đốc Cục Dự trữ Liên bang Mỹ (Fed), cho rằng hệ thống tài chính vẫn có khả năng chống chịu tốt trong bối cảnh thị trường biến động.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "Cook",
+   "hệ thống tài chính",
+   "biến động"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -2746,7 +3219,13 @@
    "Jeddah"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+    "title_orig": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
