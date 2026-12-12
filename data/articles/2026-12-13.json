@@ -1,5 +1,48 @@
 [
  {
+  "id": "c0fed7fe3dbf921e",
+  "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+  "source_id": "scmp",
+  "published_at": "2026-12-12T22:20:25+00:00",
+  "fetched_at": "2026-12-12T22:27:21.767447+00:00",
+  "title_orig": "Gaza baby saved from womb of mother killed in Israeli strike",
+  "title_vi": "Em bé ở Gaza được cứu từ bụng người mẹ thiệt mạng trong cuộc không kích của Israel",
+  "summary_vi": "Ngày 12 tháng 12, các bác sĩ ở Gaza cho biết đã cứu sống một bé trai từ bụng người mẹ vừa thiệt mạng cùng chồng trong một cuộc không kích của Israel. Theo cơ quan phòng vệ dân sự Gaza, hai vợ chồng nằm trong số bảy người thiệt mạng vì hỏa lực Israel trong ngày. Quân đội Israel nói đã nhắm vào các phần tử khủng bố trong loạt không kích và nổ súng trên khắp lãnh thổ. Các cuộc tấn công diễn ra vào ngày đầy đủ thứ hai của ông Gadi Eisenkot trên cương vị thủ tướng mới của Israel.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "Gadi Eisenkot",
+   "không kích"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "890d035c25299f15",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaEx1NDJHM0p3NkJ0TEgwZDEtTHMycXRZNGdVZkZtLVpqcjBYNVlIb3JpOWVmaXdHOHp0eVdqN3NfVlBvdm5kNVlNNUlObWVOa21yTjlrUmNPYkk1T1RoQmdVOEdCbUk0TEJCQ3pGeklzTFliZGhnREVNQUkxV3VqN2Z3LU5NeGcwT05faG95VExUMFRiamJ2N2VWZ2Q3X2Vk?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T22:00:00+00:00",
+  "fetched_at": "2026-12-12T22:27:21.767447+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 13/12: Giá dầu giảm hai tuần liên tiếp",
+  "title_vi": "Giá xăng dầu ngày 13/12: Giá dầu giảm hai tuần liên tiếp",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, giá dầu thế giới đã giảm hai tuần liên tiếp. Bài đăng trên mục giá xăng dầu cập nhật trong ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu",
+   "thị trường dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "aa7831de7158cd5e",
   "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
   "source_id": "france24",
@@ -169,7 +212,13 @@
    "G20"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
+    "title_orig": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -366,6 +415,27 @@
   "perspectives": null
  },
  {
+  "id": "25b1738894198cac",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDBvOFMycXlzLTFFb1R6MlBPNW1jdnE3UUM2U3EtVFBSWjhhdW15a2ZGZm0wZ084VVdvUU1RTUpQRHFiNUJxWmxuei0yYUxjbWIxVjVZZ0V6WUtibVdreUkxVjAyWENCREJTY2xsR1FmMVlNTHhSQnFrV09Sdl9xaEZiYVNFV01wSlYwOWxMV3lyN3ZsYjhuSlNfTjJlN3VUdHNLTTI3VldDQQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-12T19:18:09+00:00",
+  "fetched_at": "2026-12-12T22:27:21.767447+00:00",
+  "title_orig": "Mexico moves to freeze accounts of governors in corruption probe",
+  "title_vi": "Mexico tiến hành phong tỏa tài khoản các thống đốc trong cuộc điều tra tham nhũng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Mexico đang tiến hành phong tỏa tài khoản của các thống đốc trong một cuộc điều tra tham nhũng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mexico",
+   "tham nhũng",
+   "thống đốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c0bd4b18aa4bdedb",
   "url": "https://www.spiegel.de/ausland/trumps-g20-einladungsliste-sorgt-fuer-aerger-abendessen-mit-xi-geplant-a-86d32a22-204b-403a-a3e1-c0f627bfd5ce#ref=rss",
   "source_id": "spiegel",
@@ -488,6 +558,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
     "title_orig": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+    "title_orig": "Trump urges Zelenskyy to make deal to end Ukraine war"
    }
   ],
   "focus": false,
@@ -575,6 +650,28 @@
    "Donald Trump",
    "an ninh mạng",
    "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc49c3f1c74f6b99",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlIxMm1CNTNsVnFHQWVHUlFBaHVtendBRTh6UGROZG9tdGtTODJ3SWhBdXNMUzhMSHNaVkVMNnV6SnUtWXZwOU03emdzVFliOVRDYklpMmtWVUlhTVI1Y3ZuVDFIS2NUV0daZWJWZER5UVZhd3l5RVMzVkgzNzA2djVTQXhnOHBlOTlrRlQtOGw1djUwYVI2SXhucHdacE1PSVlBSjNlOEFjVnVhMU9KcFhtaDhERXBmcTh2WVFmejZpbUliTzg3VG1DaTRWZzFtTVp1MEJ3?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-12T18:26:04+00:00",
+  "fetched_at": "2026-12-12T22:27:21.767447+00:00",
+  "title_orig": "China summons GM, other US automakers over connected-vehicle security bill",
+  "title_vi": "Trung Quốc triệu tập GM và các hãng xe Mỹ về dự luật an ninh xe kết nối",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Trung Quốc đã triệu tập General Motors và một số hãng ô tô Mỹ khác liên quan đến dự luật về an ninh xe kết nối.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "General Motors",
+   "xe kết nối",
+   "hãng xe Mỹ"
   ],
   "importance": 5,
   "related": [],
@@ -877,5 +974,28 @@
   "focus": false,
   "story": null,
   "perspectives": "DW (Đức) nêu số liệu của cảnh sát và ban tổ chức, mô tả đây là thủ hiến đầu tiên thuộc đảng cực hữu kể từ khi chế độ Quốc xã bị đánh bại. Le Monde (Pháp) và Der Spiegel (Đức) đưa tin tương tự, cùng nói về hàng chục nghìn người biểu tình; Le Monde nhấn mạnh việc AfD lên nắm quyền ở Saxony-Anhalt, còn Der Spiegel gọi đây là chính quyền AfD và đặt trong chủ đề chủ nghĩa cực hữu."
+ },
+ {
+  "id": "c62f104bc7b309ae",
+  "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-12T05:29:00+00:00",
+  "fetched_at": "2026-12-12T22:27:21.767447+00:00",
+  "title_orig": "India, Canada end trade talks to cut tariffs, Carney says",
+  "title_vi": "Ấn Độ và Canada kết thúc đàm phán hiệp định thương mại tự do",
+  "summary_vi": "Ngày 12 tháng 12, tại Ottawa, Thủ tướng Canada Mark Carney cho biết Canada và Ấn Độ đã kết thúc đàm phán hiệp định thương mại tự do với Thủ tướng Ấn Độ Narendra Modi. Hiệp định sẽ cắt giảm hoặc xóa bỏ thuế quan đối với 95% hoạt động thương mại. Ông Modi có chuyến thăm song phương đầu tiên tới Canada sau 11 năm, rồi sẽ tới dự hội nghị thượng đỉnh G20 ở Miami. Hai nước từng trục xuất ngoại giao của nhau cách đây hai năm, và cả hai đang tìm cách đa dạng hóa thương mại khỏi Mỹ do thuế quan của ông Donald Trump.",
+  "category": "kinh-te",
+  "keywords": [
+   "Canada",
+   "Ấn Độ",
+   "Mark Carney",
+   "Narendra Modi",
+   "thương mại tự do"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
  }
 ]
