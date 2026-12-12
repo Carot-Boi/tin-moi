@@ -469,7 +469,13 @@
    "Khan Yunis"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5",
+    "title_orig": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -7183,6 +7189,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
     "title_orig": "Trump to host Xi for dinner at end of G20 summit"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-12/los-objetivos-de-trump-para-el-g-20-cena-privada-con-xi-jinping-cara-a-cara-con-erdogan-y-acuerdo-comercial-con-vietnam-e-india.html",
+    "title_orig": "Los objetivos de Trump para el G-20: cena privada con Xi Jinping, cara a cara con Erdogan y acuerdo comercial con Vietnam e India"
    }
   ],
   "focus": false,
@@ -8411,6 +8422,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDD0BJ8VDDUHBI002M.html?ref=rss",
     "title_orig": "防衛費増額は「半分失敗」、米専門家の見方 トランプ氏はどう反応?"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/nhat-ban-tang-chi-quoc-phong-100261212183339861.htm",
+    "title_orig": "Nhật Bản tăng chi quốc phòng"
    }
   ],
   "focus": false,
