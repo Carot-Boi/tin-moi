@@ -1,5 +1,341 @@
 [
  {
+  "id": "bc43d95df22e6aa4",
+  "url": "https://tuoitre.vn/pho-thu-tuong-pham-gia-tuc-du-khoi-cong-khu-cong-nghiep-minh-hung-100261212112412399.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T07:27:25.176330+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Phó Thủ tướng Phạm Gia Túc dự khởi công khu công nghiệp Minh Hưng",
+  "title_vi": "Phó Thủ tướng Phạm Gia Túc dự khởi công khu công nghiệp Minh Hưng",
+  "summary_vi": "Ngày 12 tháng 12, tại phường Minh Hưng, thành phố Đồng Nai, lễ khởi công Khu công nghiệp Minh Hưng được tổ chức với sự tham dự của Phó Thủ tướng thường trực Phạm Gia Túc. Dự án có quy mô 484,65 ha, tổng vốn gần 2.000 tỉ đồng, do Công ty cổ phần đầu tư bất động sản Thành Phương làm chủ đầu tư. Khu công nghiệp hướng đến doanh nghiệp công nghệ cao, điện tử, cơ khí chế tạo và chế biến. Chủ đầu tư dự kiến bàn giao mặt bằng sạch trong quý 1 năm 2027 và cơ bản hoàn thành dự án vào quý 4 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Minh Hưng",
+   "Đồng Nai",
+   "khu công nghiệp",
+   "Phạm Gia Túc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-khoi-cong-kcn-minh-hung-20261212125308109.htm",
+    "title_orig": "Phó Thủ tướng Thường trực Phạm Gia Túc dự khởi công KCN Minh Hưng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1e153c1c6fcd1628",
+  "url": "https://tuoitre.vn/sau-hon-12-nam-tay-ninh-cham-dut-du-an-nha-may-bot-giay-phuong-nam-3400-ti-dong-100261212095904968.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T07:27:25.176330+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Sau hơn 12 năm, Tây Ninh chấm dứt dự án Nhà máy bột giấy Phương Nam 3.400 tỉ đồng",
+  "title_vi": "Sau hơn 12 năm, Tây Ninh chấm dứt dự án Nhà máy bột giấy Phương Nam 3.400 tỉ đồng",
+  "summary_vi": "Ngày 12 tháng 12, Ủy ban nhân dân tỉnh Tây Ninh cho biết đã thống nhất chấm dứt hoạt động dự án Nhà máy bột giấy Phương Nam tại xã Thạnh Phước. Chủ đầu tư là Tổng công ty Giấy Việt Nam, tổng vốn hơn 3.400 tỉ đồng. Dự án hơn 12 năm không thể hoạt động. Tỉnh giao các sở và xã liên quan xử lý đất đai, tài sản và nghĩa vụ tài chính của dự án.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tây Ninh",
+   "bột giấy Phương Nam",
+   "VINAPACO",
+   "dự án thua lỗ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "342fe266116db417",
+  "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
+  "source_id": "france24",
+  "published_at": "2026-12-12T07:26:13+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Massive blast at Serbian explosives factory injures many, forces evacuations",
+  "title_vi": "Nổ lớn tại nhà máy thuốc nổ ở Serbia, nhiều người bị thương, phải sơ tán dân",
+  "summary_vi": "Sáng sớm 12 tháng 12 (giờ địa phương), một vụ nổ lớn xảy ra tại nhà máy sản xuất thuốc nổ của công ty Prva Iskra-Namenska Proizvodnja ở khu Baric, ngoại ô tây nam thủ đô Belgrade, Serbia. Vụ nổ làm nhiều người bị thương và hư hại nhiều nhà dân. Một bác sĩ của Trung tâm Cấp cứu Belgrade cho biết bệnh viện đã tiếp nhận khoảng 300 bệnh nhân. Chính quyền sơ tán cư dân Baric và các khu lân cận, còn lực lượng cứu hỏa cố ngăn lửa lan sang khu chứa nhiều thuốc nổ. Nguyên nhân vụ nổ chưa được nêu rõ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Belgrade",
+   "vụ nổ",
+   "nhà máy thuốc nổ",
+   "sơ tán"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-leaves-many-injured/a-80206839?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Blast at Serbian explosives factory leaves many injured"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234035",
+    "title_orig": "Powerful explosion hits defense facility near Belgrade — media"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+    "title_orig": "Huge blasts at Serbian explosives factory force evacuation of residents"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
+    "title_orig": "Powerful explosion rips through industrial area in Serbia"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+    "title_orig": "A huge blast at a Serbian explosives factory injures many, forcing evacuations"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các hãng tin France 24, DW, Al Jazeera, Reuters và AP đưa tin tương đồng, nhấn mạnh số người bị thương và việc sơ tán dân. TASS của Nga mô tả đây là vụ nổ tại cơ sở quốc phòng gần Belgrade và dẫn nguồn từ truyền thông."
+ },
+ {
+  "id": "188125bc6085f06b",
+  "url": "https://www.vietnamplus.vn/chuyen-gia-gia-vang-co-the-khep-lai-nam-2026-voi-xu-huong-tich-cuc-hon-post1154190.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T07:23:17+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Chuyên gia: Giá vàng có thể khép lại năm 2026 với xu hướng tích cực hơn",
+  "title_vi": "Chuyên gia: Giá vàng có thể khép lại năm 2026 với xu hướng tích cực hơn",
+  "summary_vi": "Trong tuần từ 7 đến 12 tháng 12, giá vàng trong nước và thế giới đều giảm. Vàng miếng SJC có lúc xuống 131,3–135,3 triệu đồng một lượng, rồi phục hồi lên 132–136 triệu đồng vào sáng 12 tháng 12, tính cả tuần giảm 2 triệu đồng. Giá vàng thế giới giảm khoảng 1,7% trong tuần, chịu tác động từ tín hiệu chính sách của Cục Dự trữ Liên bang Mỹ. Giới phân tích cho rằng giai đoạn khó khăn có thể đã qua.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "Fed",
+   "vàng thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e414ef5819869f03",
+  "url": "https://www.vietnamplus.vn/bo-y-te-bo-sung-nhieu-noi-dung-moi-trong-dieu-tri-benh-sot-xuat-huyet-post1154187.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T07:22:45+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Bộ Y tế bổ sung nhiều nội dung mới trong điều trị bệnh sốt xuất huyết",
+  "title_vi": "Bộ Y tế bổ sung nhiều nội dung mới trong điều trị sốt xuất huyết",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Bộ Y tế ban hành Quyết định số 3848/QĐ-BYT về hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue, thay thế hướng dẫn năm 2023. Giai đoạn nguy hiểm được xác định từ ngày thứ 3 đến ngày thứ 6 của bệnh. Hướng dẫn bổ sung công cụ đánh giá tưới máu, chương riêng về thể nặng và nội dung điều trị cho người cao tuổi, người có bệnh nền. Trong 10 tháng đầu năm, cả nước ghi nhận hơn 170.600 ca mắc và 21 trường hợp tử vong.",
+  "category": "suc-khoe",
+  "keywords": [
+   "sốt xuất huyết",
+   "Bộ Y tế",
+   "Dengue",
+   "hướng dẫn điều trị"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/suc-khoe/vi-sao-sot-xuat-huyet-van-la-ganh-nang-nhieu-nam-tai-viet-nam-20261210150012260.htm",
+    "title_orig": "Vì sao sốt xuất huyết vẫn là gánh nặng nhiều năm tại Việt Nam?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "469552a170fa8acd",
+  "url": "https://thanhnien.vn/vinh-long-dat-muc-tieu-mang-ve-ti-usd-tu-xuat-khau-dua-185261212134151757.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T07:21:00+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Vĩnh Long đặt mục tiêu mang về tỉ USD từ xuất khẩu dừa",
+  "title_vi": "Vĩnh Long đặt mục tiêu xuất khẩu dừa đạt 1 tỷ USD",
+  "summary_vi": "Sáng 12 tháng 12, tại hội thảo quốc tế ngành dừa CocoNext 2026 ở tỉnh Vĩnh Long, lãnh đạo tỉnh đặt mục tiêu kim ngạch xuất khẩu ngành dừa đạt 1 tỷ USD vào năm 2030. Vĩnh Long hiện có hơn 121.000 ha dừa, chiếm trên 60% diện tích dừa cả nước. Kim ngạch xuất khẩu năm 2025 đạt trên 680 triệu USD, còn 11 tháng đầu năm 2026 đạt 722 triệu USD, tăng 16,03% so với cùng kỳ. Nhân dịp này, tỉnh trao quyết định chấp thuận chủ trương đầu tư Nhà máy chế biến dừa Betrimex Càng Long.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vĩnh Long",
+   "xuất khẩu dừa",
+   "CocoNext 2026",
+   "Betrimex"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e5987d7fb7ffe8c6",
+  "url": "https://www.vietnamplus.vn/giai-ma-bo-thiet-bi-nang-cap-bom-hang-khong-thanh-bom-thong-minh-cua-viettel-post1154188.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T07:20:32+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Giải mã bộ thiết bị nâng cấp bom hàng không thành bom thông minh của Viettel",
+  "title_vi": "Viettel giới thiệu bộ thiết bị nâng cấp bom thường thành bom thông minh",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Tập đoàn Công nghiệp - Viễn thông Quân đội Viettel mang đến Triển lãm Quốc phòng quốc tế Việt Nam 2026 bộ thiết bị nâng cấp bom hàng không thông thường thành bom thông minh. Bộ thiết bị hoạt động độc lập, có thể tích hợp trên nhiều dòng máy bay, giúp thả bom từ độ cao và khoảng cách lớn hơn để tăng an toàn cho phi công. Sản phẩm do kỹ sư Việt Nam nghiên cứu, thiết kế và chế tạo, nằm trong 160 sản phẩm Viettel trưng bày tại gian công nghiệp quốc phòng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Viettel",
+   "bom thông minh",
+   "Triển lãm Quốc phòng 2026"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3433278081d9038b",
+  "url": "https://www.spiegel.de/ausland/donald-trump-macht-atomdeal-mit-saudi-arabien-von-israel-annaeherung-abhaengig-a-9d4c7d49-bd9d-4801-be13-a25a155328fb#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-12T07:08:00+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Donald Trump macht Atomdeal mit Saudi-Arabien von Israel-Annäherung abhängig",
+  "title_vi": "Ông Trump gắn thỏa thuận hạt nhân với Ả Rập Xê Út vào việc xích lại gần Israel",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Der Spiegel cho biết thỏa thuận hạt nhân giữa Mỹ và Ả Rập Xê Út bị tạm dừng. Đảng Dân chủ Mỹ không thành công trong việc ngăn thỏa thuận, nhưng chính quyền Mỹ tự tạm dừng. Tổng thống Donald Trump gắn thỏa thuận với việc xích lại gần Israel.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Ả Rập Xê Út",
+   "Israel",
+   "thỏa thuận hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4fc653a82a7291b2",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOXRqVVVMVlBvaWJ5TWNHbHl2Wmxva0pQOVVlOGREVkdpWkhqMktubFVvZ1NKNjVLN19uajJlSElPVHMwTGJqZVNXX29STVZrU2JDU05BWUd1ejZFcVVPcERVSGZqckhHaUZKVExsRVJKVGFKdFNhSmdHS1dRTkNaNm9zUGRxWnhGaDhOTk05SlUzeXhSTjdKQk1TMlpPbU1Ob3psVV8tQzJoa18wc2pKdV9NSXJaLU9HTTdUOQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T07:06:37+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Top 10 mẫu xe xăng, dầu bán chạy nhất tháng 11/2026: Mitsubishi bứt tốc, Hyundai Palisade tạo bất ngờ",
+  "title_vi": "Top 10 mẫu xe bán chạy nhất tháng 11/2026",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, danh sách 10 mẫu xe bán chạy nhất tháng 11 năm 2026 ghi nhận Mitsubishi tăng tốc và Hyundai Palisade tạo bất ngờ.",
+  "category": "khac",
+  "keywords": [
+   "xe bán chạy",
+   "Mitsubishi",
+   "Hyundai Palisade"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86eef9b1a6b06e0e",
+  "url": "https://dantri.com.vn/noi-vu/de-xuat-them-dau-moi-giam-dinh-adn-de-hoan-thanh-18000-mau-hai-cot-liet-si-20261212100341211.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T06:45:00+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Đề xuất thêm đầu mối giám định ADN để hoàn thành 18.000 mẫu hài cốt liệt sĩ",
+  "title_vi": "Đề xuất thêm đầu mối giám định ADN để hoàn thành 18.000 mẫu hài cốt liệt sĩ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Bộ Nội vụ đề xuất huy động thêm tổ chức đủ năng lực tham gia giám định ADN. Mục tiêu là giám định khoảng 18.000 mẫu hài cốt liệt sĩ trước ngày 27 tháng 7 năm 2027. Ông Vũ Xuân Hân, Cục trưởng Cục Người có công, nêu bốn nhóm giải pháp, gồm bổ sung điều kiện giám định, phân bổ mẫu theo năng lực từng đơn vị, hoàn thiện cơ chế pháp lý và thiết lập cơ chế điều phối tiến độ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Nội vụ",
+   "giám định ADN",
+   "hài cốt liệt sĩ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fd971abac5678c41",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T06:39:01+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "India’s Modi faces Sikh protesters at Toronto rally",
+  "title_vi": "Thủ tướng Ấn Độ Modi đối mặt người biểu tình Sikh tại cuộc mít tinh ở Toronto",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, các nhà hoạt động Sikh đòi ly khai bị la ó khi tìm cách biểu tình phản đối Thủ tướng Ấn Độ Narendra Modi tại cuộc mít tinh ở Toronto, Canada. Le Monde đưa tin ông Modi được Thủ tướng Canada Mark Carney tiếp đón nhằm hoàn tất việc hàn gắn quan hệ sau khủng hoảng ngoại giao nghiêm trọng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Narendra Modi",
+   "Toronto",
+   "Canada",
+   "Sikh",
+   "Mark Carney"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html",
+    "title_orig": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7117a00823caee32",
+  "url": "https://www.vietnamplus.vn/my-siet-chat-tieu-chuan-xet-duyet-thi-thuc-post1154182.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T06:35:49+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Mỹ siết chặt tiêu chuẩn xét duyệt thị thực",
+  "title_vi": "Mỹ siết chặt tiêu chuẩn xét duyệt thị thực",
+  "summary_vi": "Ngày 10 tháng 12 (giờ địa phương), Nhà Trắng công bố sắc lệnh của Tổng thống Donald Trump mang tên “Bảo vệ người dân Mỹ trước chủ nghĩa cực đoan từ nước ngoài”. Sắc lệnh yêu cầu viên chức lãnh sự thẩm tra kỹ hơn hồ sơ thị thực, xem xét 8 nhóm hành vi và quan điểm như bạo lực, gian lận trợ cấp công và thái độ thù nghịch với người Mỹ. Tiêu chuẩn có thể áp dụng cho nhiều diện thị thực như du lịch, du học, lao động H-1B. Bộ Ngoại giao và Sở Di trú và Nhập tịch Mỹ có trách nhiệm ban hành hướng dẫn thực thi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "thị thực",
+   "Donald Trump",
+   "sắc lệnh",
+   "di trú"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d61b8d45a5b9741d",
+  "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T06:34:14+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+  "title_vi": "Ông Puigdemont trở về Catalonia, liệu có làm sống lại phong trào đòi độc lập?",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, cựu Chủ tịch vùng Catalonia Carles Puigdemont trở về Catalonia sau gần chín năm sống lưu vong tại Bỉ. Việc ông trở về diễn ra khi đảng của ông mất dần ảnh hưởng ở Madrid. Al Jazeera đặt câu hỏi liệu ông có thể làm sống lại phong trào đòi độc lập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Puigdemont",
+   "Catalonia",
+   "Tây Ban Nha",
+   "độc lập"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html",
+    "title_orig": "El regreso de Carles Puigdemont a Cataluña cierra el ciclo político del ‘procés’"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f7b195a99b3ee070",
   "url": "https://thanhnien.vn/dong-nai-khoi-cong-khu-cong-nghiep-minh-hung-gan-2000-ti-dong-185261212103538023.htm",
   "source_id": "thanhnien",
@@ -91,6 +427,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "708cbdb7459eea3f",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHptZlI3NFRWZVBMWmVoSGJldGtxYXRCSWo1NEhqTFBNbkRDeE1ncGx6eWNndzd3LXJoU3ptSk5tQ2dPTFRKa0k0UXpmblk1UkVaT053SVdKcXNjcmx1eld3OXdXaEl4MFhnemx5OWp0b1BEQ1lDTlo0dHc2UUJMSlB0djJ2dUY2SEhCSm1BTFpyM1k1eWZOZFQzZmZQQ2lJYVduZFdfaUprWVY2bzFMUDVQNmZFRDFTTExj?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T05:45:40+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "[VIDEO] TẬP 10: Trung Đông căng thẳng, Việt Nam ổn định xăng dầu như thế nào?",
+  "title_vi": "Video: Trung Đông căng thẳng, Việt Nam ổn định xăng dầu như thế nào?",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, một video thuộc loạt chương trình, tập 10, đề cập việc Việt Nam giữ ổn định nguồn cung xăng dầu trong bối cảnh Trung Đông căng thẳng.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "Trung Đông",
+   "Việt Nam"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -660,6 +1017,27 @@
    "APEC"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9690192b5654c668",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-12T04:04:24+00:00",
+  "fetched_at": "2026-12-12T07:27:25.176330+00:00",
+  "title_orig": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
+  "title_vi": "Anthropic sẽ vào rổ chỉ số Nasdaq 100 từ ngày 21 tháng 12",
+  "summary_vi": "Theo tin Reuters đăng ngày 12 tháng 12, Anthropic sẽ gia nhập chỉ số Nasdaq 100 cùng các tập đoàn công nghệ lớn vào ngày 21 tháng 12.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Anthropic",
+   "Nasdaq 100",
+   "Reuters"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
