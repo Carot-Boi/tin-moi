@@ -1,5 +1,180 @@
 [
  {
+  "id": "aa7831de7158cd5e",
+  "url": "https://www.france24.com/en/middle-east/20261212-iran-s-mojtaba-khamenei-declines-title-of-top-religious-authority",
+  "source_id": "france24",
+  "published_at": "2026-12-12T21:24:15+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "Iran's Mojtaba Khamenei declines title of top religious authority",
+  "title_vi": "Lãnh tụ tối cao Iran Mojtaba Khamenei từ chối vai trò Marja",
+  "summary_vi": "Ngày 12 tháng 12, truyền thông nhà nước Iran đưa tin Lãnh tụ tối cao Ayatollah Mojtaba Khamenei bác bỏ đề nghị của một số giáo sĩ và người ủng hộ về việc đảm nhận vai trò Marja, tức thẩm quyền tôn giáo cao nhất trong Hồi giáo dòng Shia. Ông nói trong thông điệp bằng văn bản rằng đã có nhiều giáo sĩ cao cấp đảm nhiệm vai trò này, và dù không có họ, ông vẫn không nhận. Ông Khamenei được Hội đồng chuyên gia bầu làm lãnh tụ tối cao hồi tháng 3 và chưa xuất hiện trước công chúng kể từ đó. Các thông điệp của ông chỉ được đăng và phát trên truyền hình nhà nước dưới dạng văn bản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mojtaba Khamenei",
+   "Marja",
+   "Hồi giáo Shia"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ffd83e5b458eb87b",
+  "url": "http://www.asahi.com/articles/ASVDD6J3JVDDUHBI02WM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-12T21:00:00+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "米でG20 中東情勢は公式議題にせず 注目は15日の米中首脳会談",
+  "title_vi": "G20 tại Mỹ không đưa tình hình Trung Đông vào chương trình chính thức; chú ý cuộc gặp thượng đỉnh Mỹ – Trung ngày 15 tháng 12",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Hội nghị G20 tại Mỹ sẽ không đưa tình hình Trung Đông vào chương trình nghị sự chính thức. Sự chú ý đổ dồn vào cuộc gặp thượng đỉnh Mỹ – Trung dự kiến ngày 15 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Mỹ",
+   "Trung Quốc",
+   "Trung Đông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a8ce0bacc6cb56c1",
+  "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T20:55:33+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "Italian police fire water cannon as clashes erupt at Rome protest",
+  "title_vi": "Cảnh sát Italy dùng vòi rồng khi biểu tình ở Rome xảy ra xô xát",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, cảnh sát Italy đã dùng vòi rồng khi xô xát nổ ra tại cuộc biểu tình ở Rome. Hàng nghìn người đòi tăng lương, nhà ở giá phải chăng và đòi chính phủ của Thủ tướng Giorgia Meloni từ chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "Italy",
+   "Rome",
+   "biểu tình",
+   "Giorgia Meloni"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "63cd5768ea9a71fb",
+  "url": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T20:51:05+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+  "title_vi": "Tỷ lệ nghèo ở Argentina dưới thời ông Milei lại tăng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, lạm phát ở Argentina đã giảm nhưng tỷ lệ nghèo đang tăng trở lại. Cuộc bầu cử ở nước này sẽ diễn ra trong chưa đầy một năm nữa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Argentina",
+   "Milei",
+   "nghèo đói",
+   "lạm phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7ab397d0a08ae9ed",
+  "url": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis",
+  "source_id": "scmp",
+  "published_at": "2026-12-12T20:47:54+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "Nicaragua President Ortega in hospital, amid reports of health crisis",
+  "title_vi": "Tổng thống Nicaragua Ortega nhập viện giữa tin đồn về khủng hoảng sức khỏe",
+  "summary_vi": "Ngày 12 tháng 12, theo hai hãng tin độc lập của Nicaragua hoạt động lưu vong, Tổng thống Daniel Ortega, 81 tuổi, đang nằm viện trong tình trạng nghiêm trọng. Chính phủ Nicaragua chưa bình luận về sức khỏe của ông và không phản hồi yêu cầu bình luận. Sau các cuộc biểu tình lớn năm 2018 bị đàn áp đẫm máu làm hàng trăm người chết, ông Ortega cùng vợ là đồng Tổng thống Rosario Murillo vẫn nắm quyền.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nicaragua",
+   "Daniel Ortega",
+   "Rosario Murillo",
+   "sức khỏe"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3c66c7c1b7e3cc90",
+  "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-12T20:46:00+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+  "title_vi": "Morocco cân bằng quan hệ với Israel và viện trợ cho người Palestine tại Gaza",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Morocco dự kiến cử quân tham gia lực lượng ổn định quốc tế tại Gaza. Đầu tháng 12, Thiếu tướng Mỹ Jasper Jeffers, người sẽ chỉ huy lực lượng này, cho biết tối đa 500 binh sĩ từ Morocco, Kosovo và Albania sẽ được triển khai đến Gaza trong vòng 60 ngày. Rabat nhấn mạnh huấn luyện và viện trợ cho người Palestine, trong khi Israel kỳ vọng lực lượng này sẽ giải giáp Hamas. Các chuyên gia cho rằng việc tham gia giúp Morocco củng cố quan hệ với Mỹ và Israel, liên quan đến vấn đề Tây Sahara.",
+  "category": "the-gioi",
+  "keywords": [
+   "Morocco",
+   "Gaza",
+   "Israel",
+   "lực lượng ổn định"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a63533ef2d1feb1b",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-12T20:29:21+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+  "title_vi": "Peru mất gần 60% diện tích sông băng trong 62 năm do nóng lên toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Bộ Môi trường Peru cho biết nước này đã mất gần 60% diện tích sông băng trong 62 năm do biến đổi khí hậu. Trong bốn năm qua, diện tích sông băng giảm 70 kilômét vuông. Giám đốc Viện nghiên cứu quốc gia về sông băng và hệ sinh thái miền núi cho biết từ năm 2020 đến 2024 có 121 sông băng biến mất, và từ năm 1962 đã mất 1.635 sông băng.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Peru",
+   "sông băng",
+   "biến đổi khí hậu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b974a2b7ea4c89b3",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-12T20:00:32+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+  "title_vi": "Tổng thống Trump sẽ ký thỏa thuận thương mại với Việt Nam bên lề Hội nghị G20",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12 (giờ Anh), Nhà Trắng cho biết Tổng thống Mỹ Donald Trump sẽ ký thỏa thuận thương mại với Việt Nam trong thời gian diễn ra Hội nghị thượng đỉnh G20. Tin do hãng Reuters đưa.",
+  "category": "kinh-te",
+  "keywords": [
+   "Donald Trump",
+   "Việt Nam",
+   "thỏa thuận thương mại",
+   "G20"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
   "id": "58d782a410b51482",
   "url": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
   "source_id": "oilprice",
@@ -208,7 +383,13 @@
    "Putin"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWVjZ2lwenNIVlU4bC0yQjBWb04tb1BVU2lkR2ZhVzI1eE9RWFFHazdSdDFWOG9HbXJXM0ZvclhqYmZqMTlUVnRaejVnYV85T25RUVE2MGNfa3hsWlpCOUJlb29zSVdxdnFlQXV3SzFzQzBKQlAyV3J2OUE4cmJZTVQwUEFiY255bm9BR0JyU2lWMGJYVllKYUg0TnZPNERn?oc=5",
+    "title_orig": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -302,7 +483,13 @@
    "đàm phán hòa bình"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+    "title_orig": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -594,6 +781,28 @@
   "perspectives": null
  },
  {
+  "id": "a6b6f777c6f40978",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-12T17:00:00+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "Modi arrives in Ottawa as Trump’s trade war draws Canada and India closer",
+  "title_vi": "Thủ tướng Modi đến Ottawa khi cuộc chiến thương mại của ông Trump kéo Canada và Ấn Độ lại gần nhau",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12 (giờ Việt Nam), Thủ tướng Ấn Độ Narendra Modi đã đến Ottawa, Canada. Hãng AP cho rằng cuộc chiến thương mại của Tổng thống Mỹ Donald Trump đang kéo Canada và Ấn Độ lại gần nhau hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Modi",
+   "Canada",
+   "Ấn Độ",
+   "thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
   "id": "b6c869b82b0cd4a3",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
   "source_id": "reuters",
@@ -611,6 +820,28 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b0300c1a4cd0c0f8",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-12T16:44:31+00:00",
+  "fetched_at": "2026-12-12T21:27:27.591191+00:00",
+  "title_orig": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
+  "title_vi": "Mỹ: chưa có thỏa thuận hạt nhân dân sự cuối cùng với Saudi Arabia chừng nào Riyadh chưa công nhận Israel",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Mỹ cho biết sẽ không có thỏa thuận cuối cùng về năng lượng hạt nhân dân sự với Saudi Arabia cho đến khi Riyadh công nhận Israel. Tin do hãng Reuters đưa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Saudi Arabia",
+   "Mỹ",
+   "Israel",
+   "hạt nhân dân sự"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
