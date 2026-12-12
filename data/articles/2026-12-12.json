@@ -45,6 +45,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bd21EZGsyMjRPeFBRTmJaNENVUHhfYWxKMWZxbjZoN2F1RjdPWlZ2OUMyQkdzemxScC1JQ2hIeWdlQ2UxbmNpcFhXZlRxeVgxQkp5eGNVZ29FZw?oc=5",
     "title_orig": "BREAKING NEWS: N. Korea denounces Japan's recent deployment of long-range missiles"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeG1KZWNZd3hVMUV4Rkd0cTQ2bFdVV0xMNmFwbFNucC1NZldGaERYbmFfRDNnVHZCYjh3ZlJFWVV5dm80RndldEs3Um5neGpuQlJVMkFfVmxvWllFZWlFMGp6anV3M1E3SVBwMjB6MWhxWkhqUmhwWlBNc3dIZjRHSGloNVhXWFVsYVYyTDVKb0lsSGpkMzhtNHhxaDJybm1kdVVMYUthcGY3R3Nfc0ZYTkNTQjZUTHFUZDRBd1NUWmRybnUxVXdaeVN2SHpKaW0tSVEyWTlfcHY?oc=5",
+    "title_orig": "North Korea warns Japan's missile deployments will become targets for its strategic weapons"
    }
   ],
   "focus": false,
@@ -69,7 +74,13 @@
    "Ai Cập"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/billiards-tran-quyet-chien-nhan-gan-nua-ti-dong-vi-vo-dich-the-gioi-but-pha-vao-top-duoc-dac-cach-185261213033824534.htm",
+    "title_orig": "Billiards: Trần Quyết Chiến nhận gần nửa tỉ đồng vì vô địch thế giới, bứt phá vào tốp được đặc cách"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -575,7 +586,13 @@
    "USCIS"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/my-tang-cuong-tham-tra-ho-so-xin-thi-thuc-100261212192750069.htm",
+    "title_orig": "Mỹ tăng cường thẩm tra hồ sơ xin thị thực"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
