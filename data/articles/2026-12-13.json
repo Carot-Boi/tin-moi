@@ -1,5 +1,95 @@
 [
  {
+  "id": "58d782a410b51482",
+  "url": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-12T20:00:00+00:00",
+  "fetched_at": "2026-12-12T20:27:27.016601+00:00",
+  "title_orig": "China and Europe Lead a Global Push for Electrification",
+  "title_vi": "Trung Quốc và châu Âu dẫn đầu nỗ lực điện khí hóa toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, hội nghị khí hậu COP31 của Liên Hợp Quốc kết thúc mà không có nhiều đồng thuận về bước đi tiếp theo. Dù vậy, Trung Quốc, châu Âu và một số nước khác ra về với kế hoạch điện khí hóa mạnh hơn. Ông Wang Yi, cố vấn cấp cao của chính phủ Trung Quốc, nói điện khí hóa ở khâu tiêu dùng cuối cùng là hướng đi rất rõ ràng. Bài viết cho rằng việc thiếu đồng thuận cụ thể có thể khiến các nhà máy điện khí phát triển nhiều hơn. Điện đã chiếm gần 30% mức sử dụng năng lượng của Trung Quốc năm 2025 và dự kiến đạt 35% vào năm 2030.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "COP31",
+   "Trung Quốc",
+   "điện khí hóa",
+   "châu Âu",
+   "khí hậu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "77fef6f16654d480",
+  "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-12T19:57:00+00:00",
+  "fetched_at": "2026-12-12T20:27:27.016601+00:00",
+  "title_orig": "Großbritannien: Atomenergiebehörde meldet Hackerangriff",
+  "title_vi": "Cơ quan năng lượng nguyên tử Anh báo cáo bị tin tặc tấn công",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, một cơ sở nghiên cứu hạt nhân của Anh xảy ra sự cố công nghệ thông tin do bị tin tặc tấn công. Sự cố được cho là vẫn tiếp diễn, nhưng các cơ sở vận hành được cho là an toàn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anh",
+   "tin tặc",
+   "hạt nhân",
+   "an ninh mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "61b7ea7087e3b64f",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T19:31:28+00:00",
+  "fetched_at": "2026-12-12T20:27:27.016601+00:00",
+  "title_orig": "Who should be responsible for ISIL-linked detainees?",
+  "title_vi": "Ai chịu trách nhiệm với các đối tượng bị giam giữ liên quan IS?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Al Jazeera đặt câu hỏi ai nên chịu trách nhiệm với những người bị giam giữ có liên hệ với tổ chức Nhà nước Hồi giáo (ISIL). Mỹ muốn các nước đưa công dân của mình từ Syria và Iraq trở về.",
+  "category": "the-gioi",
+  "keywords": [
+   "ISIL",
+   "Mỹ",
+   "Syria",
+   "Iraq",
+   "hồi hương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31359bbb7d40e8d4",
+  "url": "https://tass.com/politics/2234143",
+  "source_id": "tass",
+  "published_at": "2026-12-12T19:28:42+00:00",
+  "fetched_at": "2026-12-12T20:27:27.016601+00:00",
+  "title_orig": "Dmitriev to participate in G20 summit events as part of Russian delegation",
+  "title_vi": "Ông Dmitriev tham gia hội nghị thượng đỉnh G20 trong đoàn Nga",
+  "summary_vi": "Ngày 12 tháng 12, TASS dẫn nguồn tin cho biết ông Kirill Dmitriev, đặc phái viên của Tổng thống Nga về đầu tư và hợp tác kinh tế nước ngoài, sẽ tham gia các sự kiện của hội nghị thượng đỉnh G20 tại Mỹ trong đoàn chính thức của Nga. Trước đó, Bộ Ngoại giao Nga cho biết theo chỉ đạo của Tổng thống Vladimir Putin, đoàn do Ngoại trưởng Sergey Lavrov dẫn đầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Dmitriev",
+   "G20",
+   "Nga",
+   "Lavrov"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c32d7cb9937f4ca0",
   "url": "https://tuoitre.vn/tin-tuc-sang-13-12-nha-nuoc-co-co-che-bu-dap-chi-phi-hop-ly-khi-gia-dien-chua-kip-dieu-chinh-100261212221203201.htm",
   "source_id": "tuoitre",
@@ -19,6 +109,34 @@
   "importance": 6,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ce8ab2b55a35fb75",
+  "url": "https://www.france24.com/en/tv-shows/spotlight/20261212-the-return-of-the-spanish-separatist",
+  "source_id": "france24",
+  "published_at": "2026-12-12T19:23:21+00:00",
+  "fetched_at": "2026-12-12T20:27:27.016601+00:00",
+  "title_orig": "The return of the Spanish Separatist",
+  "title_vi": "Ông Puigdemont trở về Tây Ban Nha sau gần một thập kỷ lưu vong",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, cựu chủ tịch vùng Catalonia Carles Puigdemont trở về Tây Ban Nha sau gần một thập kỷ sống lưu vong. Ông từng rời đi bí mật, sống ở Waterloo (Bỉ) và làm nghị sĩ châu Âu một thời gian. Bài cho biết Thủ tướng Pedro Sánchez, người ân xá cho ông, đã rời chức, và một chính phủ cánh hữu đang hình thành ở Madrid. France 24 hỏi phong trào độc lập Catalonia sẽ đi về đâu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Puigdemont",
+   "Catalonia",
+   "Tây Ban Nha",
+   "ly khai"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
+    "title_orig": "Puigdemont, en otra Cataluña"
+   }
+  ],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -61,7 +179,13 @@
    "đóng cửa chính phủ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky?oc=5",
+    "title_orig": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -268,6 +392,28 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dd26f9de3ed6eb35",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kTERZOTcwR215S1ZBRGVodjhhQUstMzVUeEEzMXdVcmdlYlhxMlFzSDRqWlMwTVlaaG9uc2ZaTFVSY2owT2RjS0JsYw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T18:04:00+00:00",
+  "fetched_at": "2026-12-12T20:27:27.016601+00:00",
+  "title_orig": "TP Đồng Nai quy định thời gian bán lẻ xăng dầu trên cao tốc, quốc lộ",
+  "title_vi": "TP Đồng Nai quy định thời gian bán lẻ xăng dầu trên cao tốc, quốc lộ",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, thành phố Đồng Nai quy định thời gian bán lẻ xăng dầu trên các tuyến cao tốc và quốc lộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "xăng dầu",
+   "bán lẻ",
+   "cao tốc"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },

@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-12T19:27:30.118187+00:00",
+ "updated_at": "2026-12-12T20:27:27.016601+00:00",
  "run": {
-  "fetched": 410,
-  "new": 33,
-  "ranked": 33,
-  "selected": 11,
-  "summarized": 11,
+  "fetched": 425,
+  "new": 28,
+  "ranked": 28,
+  "selected": 6,
+  "summarized": 6,
   "provider": "claude_cli",
-  "source_errors": 1,
-  "merged_into_existing": 2,
+  "source_errors": 0,
+  "merged_into_existing": 1,
   "podcasts": [],
-  "duration_s": 38.9
+  "duration_s": 23.5
  },
  "source_status": {
   "vnexpress": {
@@ -114,8 +114,8 @@
    "error": null
   },
   "asahi": {
-   "count": 0,
-   "error": "HTTP 403"
+   "count": 15,
+   "error": null
   },
   "xangdau-vn": {
    "count": 15,
