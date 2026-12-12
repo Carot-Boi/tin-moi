@@ -1,5 +1,334 @@
 [
  {
+  "id": "ff8c5de24c54f558",
+  "url": "https://vtv.vn/tong-thong-trump-noi-se-gia-han-hiep-dinh-thue-quan-tam-thoi-voi-trung-quoc-100261211153011766.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T05:27:25.999056+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Tổng thống Trump nói sẽ gia hạn hiệp định thuế quan tạm thời với Trung Quốc",
+  "title_vi": "Tổng thống Trump nói sẽ gia hạn thỏa thuận thuế quan tạm thời với Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Tổng thống Mỹ Donald Trump tuyên bố sẽ gia hạn thỏa thuận thuế quan tạm thời với Trung Quốc, ngay trước cuộc gặp Chủ tịch Tập Cận Bình tại Hội nghị Thượng đỉnh G20 ở Florida vào tuần tới. Thỏa thuận hiện dự kiến hết hạn ngày 10 tháng 1, với mức trần thuế bổ sung của Mỹ là 20%. Hai nước cũng đang đàm phán giảm thuế cho 30 tỷ USD hàng nhập khẩu phi chiến lược của mỗi bên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Tập Cận Bình",
+   "thuế quan",
+   "G20"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "3d9f9ef16b91aea0",
+  "url": "https://vtv.vn/nong-nghiep-tang-toc-xuat-khau-ve-dich-ca-nam-100261211201716658.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T05:27:25.999056+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Nông nghiệp tăng tốc xuất khẩu về đích cả năm",
+  "title_vi": "Xuất khẩu nông, lâm, thủy sản tăng tốc về đích cả năm",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, kim ngạch xuất khẩu nông, lâm, thủy sản của Việt Nam ước đạt trên 70 tỷ USD sau 11 tháng, vượt mức kỷ lục của cả năm ngoái và hoàn thành gần 95% mục tiêu năm nay. Ngành rau quả tiến sát mốc 10 tỷ USD, sầu riêng lần đầu vượt Thái Lan thành nguồn cung số một thế giới. Tháng 12, nhu cầu từ Trung Quốc, Hàn Quốc và các nước ASEAN được dự báo tiếp tục tăng mạnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất khẩu",
+   "nông sản",
+   "sầu riêng",
+   "thủy sản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "73946b2afc672bc3",
+  "url": "https://vtv.vn/lam-ro-tieu-chi-xac-dinh-xuat-xu-viet-nam-voi-doanh-nghiep-hoa-ky-100261211225348872.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T05:27:25.999056+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Làm rõ tiêu chí xác định xuất xứ Việt Nam với doanh nghiệp Hoa Kỳ",
+  "title_vi": "Làm rõ tiêu chí xác định xuất xứ Việt Nam với doanh nghiệp Hoa Kỳ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Thứ trưởng Bộ Công Thương Lương Hoàng Thái làm việc với lãnh đạo Hiệp hội Thương mại Hoa Kỳ tại Việt Nam (AmCham) và đại diện doanh nghiệp thành viên. Nội dung chính là tiêu chí xác định xuất xứ Việt Nam và việc dùng nhãn hàng hóa đã lưu thông trên thị trường. Theo Bộ Công Thương, Nghị định 384/2026 quy định tiêu chí hàng hóa xuất xứ thuần túy tại Điều 5 và không thuần túy tại Điều 6. Bộ sẽ duy trì đối thoại kỹ thuật và đẩy mạnh tập huấn, cung cấp tài liệu hướng dẫn cho doanh nghiệp.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Công Thương",
+   "AmCham",
+   "xuất xứ",
+   "Nghị định 384/2026"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee03df6bb60f711e",
+  "url": "https://tuoitre.vn/thanh-tra-gia-thuoc-chenh-lech-hon-283-ti-so-voi-gia-thanh-tra-tinh-lai-co-noi-ban-le-cao-hon-gia-mua-180-100261212094836978.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T05:27:24.550514+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Thanh tra giá thuốc: Chênh lệch hơn 283 tỉ so với giá thanh tra tính lại, có nơi bán lẻ cao hơn giá mua 180%",
+  "title_vi": "Thanh tra giá thuốc: chênh lệch hơn 283 tỉ đồng so với giá tính lại, có nơi bán lẻ cao hơn giá mua 180%",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, kết quả thanh tra giá thuốc cho thấy chênh lệch hơn 283 tỉ đồng so với giá thanh tra tính lại, có nơi giá bán lẻ cao hơn giá mua 180%. Do bán thuốc vượt giá đã kê khai, công bố, hai công ty DKSH và Zuellig đã hoàn trả gần 9 tỉ đồng cho người mua.",
+  "category": "thoi-su",
+  "keywords": [
+   "thanh tra giá thuốc",
+   "DKSH",
+   "Zuellig"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e342887304a79536",
+  "url": "https://tuoitre.vn/dai-su-israel-tai-my-yechiel-leiter-tu-chuc-sau-khi-ong-netanyahu-thoi-lam-thu-tuong-100261212085619859.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T05:27:24.550514+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Đại sứ Israel tại Mỹ Yechiel Leiter từ chức sau khi ông Netanyahu thôi làm Thủ tướng",
+  "title_vi": "Đại sứ Israel tại Mỹ Yechiel Leiter từ chức sau khi ông Netanyahu thôi làm Thủ tướng",
+  "summary_vi": "Ngày 11 tháng 12, theo Hãng tin AFP, Đại sứ Israel tại Mỹ Yechiel Leiter cho biết đã thông báo với tân Thủ tướng Gadi Eisenkot việc ông sẽ rời nhiệm sở trong những tuần tới. Ông Eisenkot trở thành Thủ tướng sau cuộc bỏ phiếu tín nhiệm tại Quốc hội ngày 10 tháng 12, thay ông Benjamin Netanyahu. Ông Leiter được bổ nhiệm khi Tổng thống Donald Trump trở lại Nhà Trắng năm 2025. Thủ tướng Eisenkot cam kết cải thiện hình ảnh Israel tại các nước phương Tây.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Yechiel Leiter",
+   "Gadi Eisenkot",
+   "Netanyahu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0d01d885a167fdc6",
+  "url": "https://www.vietnamplus.vn/my-de-xuat-siet-kiem-soat-xuat-khau-cong-nghe-may-tinh-luong-tu-post1154175.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T05:19:46+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Mỹ đề xuất siết kiểm soát xuất khẩu công nghệ máy tính lượng tử",
+  "title_vi": "Mỹ đề xuất siết kiểm soát xuất khẩu công nghệ máy tính lượng tử",
+  "summary_vi": "Ngày 11 tháng 12, Bộ Thương mại Mỹ đề xuất các biện pháp hạn chế xuất khẩu mới đối với phần mềm và một số thiết bị liên quan đến máy tính lượng tử. Các biện pháp dự kiến có hiệu lực từ ngày 15 tháng 12, nhắm vào phần mềm thiết kế máy tính hoạt động ở nhiệt độ cực thấp, hệ thống làm mát quy mô lớn và hạ tầng thiết yếu khác. Mọi hoạt động xuất khẩu công nghệ thuộc diện kiểm soát đều phải được cấp phép, không phân biệt nước đến. Bộ này cho rằng cần ngăn các công nghệ này bị dùng vào hiện đại hóa quân sự gây mất ổn định.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Bộ Thương mại Mỹ",
+   "máy tính lượng tử",
+   "kiểm soát xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "21c7e21f71cfdcc6",
+  "url": "https://www.vietnamplus.vn/cuoc-dua-tri-tue-nhan-tao-chuyen-trong-tam-sang-hieu-qua-nang-luong-post1154174.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T05:19:30+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Cuộc đua Trí tuệ nhân tạo chuyển trọng tâm sang hiệu quả năng lượng",
+  "title_vi": "Cuộc đua trí tuệ nhân tạo chuyển trọng tâm sang hiệu quả năng lượng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, bà Maya Hawlasewicz, chuyên gia đầu tư tại quỹ Pitango Venture Capital của Israel, cho rằng khả năng tạo ra nhiều kết quả tính toán hơn với cùng lượng điện đang trở thành lợi thế cạnh tranh của ngành trí tuệ nhân tạo. Theo bà, các nhà cung cấp chịu sức ép kép từ việc khách hàng so sánh giá và chi phí công suất tính toán khan hiếm. Bà dự báo các công nghệ giải phóng công suất sẵn có sẽ tiếp tục thu hút đầu tư và mua bán doanh nghiệp.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "năng lượng",
+   "Israel",
+   "Pitango"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "279d1dc529c7b952",
+  "url": "https://www.vietnamplus.vn/noi-lo-ve-nguon-von-cho-tri-tue-nhan-tao-keo-pho-wall-di-xuong-post1154169.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T05:15:34+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Nỗi lo về nguồn vốn cho Trí tuệ Nhân tạo kéo Phố Wall đi xuống",
+  "title_vi": "Lo ngại nguồn vốn cho trí tuệ nhân tạo kéo chứng khoán Phố Wall đi xuống",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, trong tuần từ 7 đến 11 tháng 12, chứng khoán Mỹ giảm điểm giữa những hoài nghi về giá trị các khoản đầu tư vào trí tuệ nhân tạo. Tính cả tuần, chỉ số Dow Jones giảm 3,5%, S&P 500 giảm khoảng 3,2% và Nasdaq Composite giảm 2,5%. Ngày 9 tháng 12, Cục Dự trữ Liên bang Mỹ tăng lãi suất thêm 0,25 điểm phần trăm, đưa biên độ lên 4 đến 4,25%, và phát tín hiệu tiếp tục thắt chặt trong năm 2027. Cổ phiếu Nvidia giảm mạnh sau khi hãng thông báo chậm nộp báo cáo tài chính quý III.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Phố Wall",
+   "Fed",
+   "Nvidia",
+   "trí tuệ nhân tạo",
+   "lãi suất"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cd76b0c78ba8a0ce",
+  "url": "https://thanhnien.vn/10-o-to-ban-chay-nhat-viet-nam-thang-112026-xe-nho-nhat-cua-vinfast-dan-dau-185261212095640008.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T05:09:00+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "10 ô tô bán chạy nhất Việt Nam tháng 11.2026: Xe nhỏ nhất của VinFast dẫn đầu",
+  "title_vi": "10 ô tô bán chạy nhất Việt Nam tháng 11: xe nhỏ nhất của VinFast dẫn đầu",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, trong 10 ô tô bán chạy nhất Việt Nam tháng 11 năm 2026, đa số là các mẫu xe điện của VinFast. Bốn vị trí còn lại thuộc về các mẫu xe của Mazda, Toyota, Mitsubishi và Kia.",
+  "category": "kinh-te",
+  "keywords": [
+   "VinFast",
+   "ô tô",
+   "doanh số",
+   "tháng 11"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44f6536b36788ecb",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-12T05:00:30+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
+  "title_vi": "Vụ Nvidia – Megaspeed làm chậm đà phát triển trung tâm dữ liệu ở Đông Nam Á",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, báo Le Monde cho biết các hạn chế mới do chính quyền Tổng thống Trump ban hành ngày 19 tháng 11 đối với các trung tâm dữ liệu ở Malaysia, Singapore, Thái Lan và Indonesia đang làm chậm một lĩnh vực phát triển quá nóng. Theo báo, các chính phủ trong khu vực vốn đang khó hạn chế những tác động tiêu cực về môi trường, tiêu thụ năng lượng và dân cư xung quanh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Megaspeed",
+   "trung tâm dữ liệu",
+   "Đông Nam Á"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "54941790c34e7ccf",
+  "url": "https://www.vietnamplus.vn/tu-nong-san-den-ban-dan-du-dia-tang-truong-thuong-mai-viet-nam-hoa-ky-post1154168.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T04:52:33+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Từ nông sản đến bán dẫn: Dư địa tăng trưởng thương mại Việt Nam-Hoa Kỳ",
+  "title_vi": "Từ nông sản đến bán dẫn: dư địa tăng trưởng thương mại Việt Nam – Hoa Kỳ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, thương mại hai chiều Việt Nam – Hoa Kỳ đạt khoảng 200,4 tỷ USD trong 11 tháng năm 2026, tăng 29,5% so với cùng kỳ. Hoa Kỳ là thị trường xuất khẩu lớn nhất của Việt Nam với 179,03 tỷ USD, còn nhập khẩu từ Hoa Kỳ ước đạt 21,36 tỷ USD. Dư địa tăng trưởng mở rộng sang bán dẫn, trí tuệ nhân tạo, trung tâm dữ liệu, năng lượng và logistics.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Hoa Kỳ",
+   "thương mại",
+   "bán dẫn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "80b7d6aa340469d7",
+  "url": "https://dantri.com.vn/giao-duc/chinh-phu-yeu-cau-ra-soat-chinh-sach-tien-luong-phu-cap-cua-giao-vien-20261212110539929.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T04:48:41+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Chính phủ yêu cầu rà soát chính sách tiền lương, phụ cấp của giáo viên",
+  "title_vi": "Chính phủ yêu cầu rà soát chính sách tiền lương, phụ cấp của giáo viên",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Thủ tướng Chính phủ vừa phê duyệt đề án phát triển đội ngũ nhà giáo và cán bộ quản lý cơ sở giáo dục mầm non, phổ thông giai đoạn 2026–2035. Đề án yêu cầu rà soát, đánh giá để đề xuất sửa đổi chính sách tiền lương, phụ cấp, nhằm thu hút và giữ chân giáo viên. Trọng tâm là địa bàn khó khăn, cấp học, môn học thiếu giáo viên và nhóm giáo viên có nguy cơ nghỉ việc. Bộ Giáo dục và Đào tạo được giao chủ trì nhiệm vụ này.",
+  "category": "thoi-su",
+  "keywords": [
+   "giáo viên",
+   "tiền lương",
+   "phụ cấp",
+   "Bộ Giáo dục và Đào tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9b3f388c4e7ac76f",
+  "url": "https://dantri.com.vn/the-gioi/trieu-tien-sap-mo-cua-100-co-so-cong-nghiep-va-dich-vu-tren-ca-nuoc-20261212112808512.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T04:45:59+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Triều Tiên sắp mở cửa 100 cơ sở công nghiệp và dịch vụ trên cả nước",
+  "title_vi": "Triều Tiên sắp đưa vào hoạt động gần 100 cơ sở công nghiệp và dịch vụ",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, nhà lãnh đạo Triều Tiên Kim Jong-un công bố gần 100 cơ sở công nghiệp và dịch vụ công sẽ lần lượt đi vào hoạt động tại hơn 20 thành phố, huyện. Ông nói tại lễ khánh thành các nhà máy công nghiệp nhẹ và một trung tâm dịch vụ tổng hợp ở huyện Kangnam, Bình Nhưỡng, theo Thông tấn xã Trung ương Triều Tiên. Các cơ sở gồm nhà máy, bệnh viện, nhà kính và nhà máy chế biến rau, ngũ cốc. Đây là lần xuất hiện công khai đầu tiên của ông Kim sau chuyến thăm Trung Quốc từ ngày 1 đến 3 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Kim Jong-un",
+   "Kangnam",
+   "phát triển địa phương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5c9d73cff5f0d02d",
+  "url": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-12T04:30:11+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
+  "title_vi": "Chiến sự Ukraine: Thị trưởng Zaporizhzhia nói về làn sóng máy bay không người lái của Nga",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, bà Rehina Kharchenko, người đứng đầu thành phố Zaporizhzhia ở miền nam Ukraine, kể với báo Le Monde rằng Moscow đang đẩy mạnh tấn công bằng cách cho máy bay không người lái bay trên đầu dân thường. Thành phố cách tiền tuyến 20 km và có 700.000 dân. Theo báo, 25 người đã thiệt mạng trên các phương tiện giao thông công cộng vào ngày 11 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporizhzhia",
+   "Ukraine",
+   "máy bay không người lái",
+   "Le Monde"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "0e4398c180998a44",
+  "url": "https://dantri.com.vn/kinh-doanh/pho-thu-tuong-dat-muc-tieu-xuat-khau-dua-vinh-long-dat-1-ty-usd-nam-2027-20261212102107497.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T04:26:00+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Phó Thủ tướng đặt mục tiêu xuất khẩu dừa Vĩnh Long đạt 1 tỷ USD năm 2027",
+  "title_vi": "Phó Thủ tướng đặt mục tiêu xuất khẩu dừa Vĩnh Long đạt 1 tỷ USD năm 2027",
+  "summary_vi": "Ngày 12 tháng 12, tại Hội thảo quốc tế ngành dừa CocoNext 2026 ở Vĩnh Long, Phó Thủ tướng Hồ Quốc Dũng nhận định tỉnh có thể đạt kim ngạch xuất khẩu dừa 1 tỷ USD vào năm 2027 nếu đẩy mạnh chế biến sâu. Mục tiêu này sớm hơn 3 năm so với kế hoạch của tỉnh là năm 2030. Trong 11 tháng đầu năm, xuất khẩu dừa Vĩnh Long đạt 722 triệu USD, tăng 16,03% so với cùng kỳ. Vĩnh Long có hơn 121.000 ha dừa, chiếm trên 60% diện tích cả nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vĩnh Long",
+   "xuất khẩu dừa",
+   "Hồ Quốc Dũng",
+   "CocoNext 2026"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3ebf5d545483e4fd",
   "url": "https://www.vietnamplus.vn/my-de-nghi-lien-minh-chau-au-don-gian-hoa-quy-dinh-chong-pha-rung-post1154167.vnp",
   "source_id": "vietnamplus",
@@ -86,6 +415,28 @@
   "perspectives": null
  },
  {
+  "id": "155d46dbd0a5c8c8",
+  "url": "https://vnexpress.net/sun-phuquoc-airways-du-kien-khai-thac-62-duong-bay-quoc-te-nam-2027-5154765.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-12T04:15:00+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Sun PhuQuoc Airways dự kiến khai thác 62 đường bay quốc tế năm 2027",
+  "title_vi": "Sun PhuQuoc Airways dự kiến khai thác 62 đường bay quốc tế năm 2027",
+  "summary_vi": "Tối 10 tháng 12, tại Hội nghị Khách hàng 2026 – 2027 của Sun Group ở Phú Quốc, Sun PhuQuoc Airways công bố kế hoạch năm 2027. Hãng dự kiến nâng đội bay từ 33 lên 58 tàu, khai thác 62 đường bay quốc tế và 22 đường bay nội địa. Phú Quốc là trọng tâm mạng bay quốc tế, với kế hoạch nối thẳng tới Melbourne, Sydney, Mumbai, New Delhi, Saint Petersburg. Hãng dự kiến chở 5,1 triệu lượt khách năm 2026 và đặt mục tiêu đạt chuẩn 5 sao Skytrax giai đoạn 2028–2029.",
+  "category": "kinh-te",
+  "keywords": [
+   "Sun PhuQuoc Airways",
+   "Phú Quốc",
+   "đường bay quốc tế",
+   "APEC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0c91d832cf088f20",
   "url": "https://thanhnien.vn/anthony-joshua-thang-diem-tyson-fury-trong-tran-sieu-dai-chien-quyen-anh-nuoc-anh-185261212105947198.htm",
   "source_id": "thanhnien",
@@ -117,6 +468,34 @@
   "focus": false,
   "story": null,
   "perspectives": "Thanh Niên (Việt Nam), Al Jazeera (Qatar) và CNN (Mỹ) cùng đưa tin Joshua thắng Fury bằng điểm. CNN nêu rõ đây là thắng điểm theo đa số và Joshua trở thành nhà vô địch hạng nặng ba lần. Thanh Niên đưa thêm chi tiết về thù lao và nhận xét trận đấu thiếu kịch tính."
+ },
+ {
+  "id": "de6203282925d8ab",
+  "url": "https://vnexpress.net/ve-may-bay-du-lich-trong-nuoc-tet-duong-lich-len-toi-gan-8-trieu-5154946.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-12T04:00:00+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Vé máy bay du lịch trong nước Tết Dương lịch lên tới gần 8 triệu",
+  "title_vi": "Vé máy bay du lịch trong nước dịp Tết Dương lịch lên tới gần 8 triệu đồng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, vé máy bay khứ hồi dịp Tết Dương lịch 2027 đến các điểm du lịch trong nước dao động từ 3 đến 8 triệu đồng. Theo khảo sát của Trip.com, chặng Hà Nội đi Phú Quốc có giá 5,4 đến 7,8 triệu đồng mỗi người, Hà Nội đi Đà Lạt 5,7 đến 7,7 triệu đồng. Từ TP HCM, vé đi Phú Quốc khoảng 3,2 đến 4,8 triệu đồng. Tết Dương lịch 2027 vào thứ sáu, người lao động nghỉ ba ngày liên tiếp từ 1 đến 3 tháng 1. Lượng đơn đặt vé máy bay tăng gần 72% so với cùng kỳ năm trước, riêng vé nội địa tăng 126%.",
+  "category": "kinh-te",
+  "keywords": [
+   "vé máy bay",
+   "Tết Dương lịch",
+   "Phú Quốc",
+   "Trip.com"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ve-tau-may-bay-tet-them-chuyen-nhung-gia-kho-ha-nhiet-100261211212525502.htm",
+    "title_orig": "Vé tàu, máy bay Tết: Thêm chuyến nhưng giá khó hạ nhiệt"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "2f0ef547df2799fe",
@@ -155,6 +534,29 @@
    "an ninh mạng",
    "Maryland",
    "trợ cấp thất nghiệp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "84d08601c398e0eb",
+  "url": "https://vnexpress.net/arab-saudi-vet-sach-dan-phao-tren-toan-cau-5155307.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-12T03:47:03+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "Arab Saudi 'vét sạch đạn pháo trên toàn cầu'",
+  "title_vi": "Arab Saudi bị cho là gom sạch đạn pháo trên toàn cầu",
+  "summary_vi": "Ngày 11 tháng 12, ông Vladyslav Belbas, giám đốc công ty Ukrainian Armor, cho biết Arab Saudi đang gom mọi loại đạn pháo trên thị trường, làm cạn khả năng tiếp cận nguồn cung của phía Ukraine. Việc này diễn ra khi giao tranh với nhóm Houthi ở Yemen leo thang. Chuyên gia Mohammed Albasha cho rằng Arab Saudi thu mua đạn để chuẩn bị chiến dịch trên bộ ở biên giới với Yemen. Trang Middle East Eye cho biết nước này đẩy mạnh mua đạn pháo từ tháng 11.",
+  "category": "the-gioi",
+  "keywords": [
+   "Arab Saudi",
+   "Houthi",
+   "Yemen",
+   "đạn pháo",
+   "Ukraine"
   ],
   "importance": 6,
   "related": [],
@@ -588,6 +990,27 @@
    "Quốc hội",
    "Nga",
    "Đại sứ quán Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8d1543611ec78b5c",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-12T02:23:28+00:00",
+  "fetched_at": "2026-12-12T05:27:24.550514+00:00",
+  "title_orig": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+  "title_vi": "OpenAI sẽ không ra mắt thiết bị phần cứng trong năm 2026 như kế hoạch, theo Fortune",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Reuters dẫn báo Fortune cho biết OpenAI sẽ không công bố thiết bị phần cứng trong năm 2026 như dự kiến ban đầu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "thiết bị phần cứng",
+   "Fortune"
   ],
   "importance": 5,
   "related": [],
@@ -1376,6 +1799,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-lien-bang-nga-vladimir-putin-post1154135.vnp",
     "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Liên bang Nga Vladimir Putin"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/viet-nam-mong-muon-don-tong-thong-putin-du-hoi-nghi-cap-cao-apec-tai-phu-quoc-100261212090815548.htm",
+    "title_orig": "Việt Nam mong muốn đón Tổng thống Putin dự Hội nghị cấp cao APEC tại Phú Quốc"
    }
   ],
   "focus": false,
@@ -3128,7 +3556,13 @@
    "Trump"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/my-neu-huong-giai-quyet-xung-dot-ukraine-trong-nam-2027-20261212105033098.htm",
+    "title_orig": "Mỹ nêu hướng giải quyết xung đột Ukraine trong năm 2027"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
