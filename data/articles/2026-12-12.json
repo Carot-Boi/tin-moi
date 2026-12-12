@@ -1,5 +1,387 @@
 [
  {
+  "id": "6b0782bfd101a1a2",
+  "url": "https://vtv.vn/xu-ly-no-thue-cu-tiep-suc-doanh-nghiep-tro-lai-thi-truong-100261211184125805.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T01:27:20.836608+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Xử lý nợ thuế cũ, tiếp sức doanh nghiệp trở lại thị trường",
+  "title_vi": "Xử lý nợ thuế cũ, tiếp sức doanh nghiệp trở lại thị trường",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Nghị quyết số 63/2026/QH16 do Quốc hội thông qua ngày 21 tháng 11 năm 2026 có hiệu lực đến hết ngày 30 tháng 6 năm 2028. Nghị quyết đặt ra chính sách đặc thù xử lý nợ lệ phí môn bài và tiền chậm nộp của các doanh nghiệp đã ngừng hoạt động nhưng chưa hoàn tất thủ tục chấm dứt mã số thuế. Cục Thuế cho biết chính sách giúp tháo gỡ vướng mắc kéo dài, tạo điều kiện để doanh nghiệp khôi phục hoặc chấm dứt hoạt động.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cục Thuế",
+   "lệ phí môn bài",
+   "Nghị quyết 63",
+   "nợ thuế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08665a0c4dc8636c",
+  "url": "https://vtv.vn/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-100261211222343603.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-12T01:27:20.836608+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm",
+  "title_vi": "Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Chính phủ vừa ban hành Nghị định 436 sửa đổi Nghị định 52/2024 về thanh toán không dùng tiền mặt, có hiệu lực từ tháng 3 năm sau. Ngân hàng được đóng tài khoản thanh toán không phát sinh giao dịch từ 3 năm trở lên và có thông tin hồ sơ hết hiệu lực hoặc khách hàng chưa đối chiếu sinh trắc học. Số dư còn lại sẽ được ngân hàng theo dõi để trả khi người thụ hưởng hợp pháp yêu cầu. Quy định nhằm xử lý tài khoản không hoạt động và tài khoản \"rác\", hạn chế lừa đảo trực tuyến.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nghị định 436",
+   "tài khoản ngân hàng",
+   "thanh toán không dùng tiền mặt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08ac32552d0c0e04",
+  "url": "https://tuoitre.vn/tin-tuc-the-gioi-12-12-nga-ukraine-ngung-ban-dip-le-cuoi-nam-ukraine-xac-dinh-nghi-pham-danh-bom-xe-100261212055655571.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T01:27:19.239627+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Tin tức thế giới 12-12: Nga - Ukraine ngừng bắn dịp lễ cuối năm; Ukraine xác định nghi phạm đánh bom xe",
+  "title_vi": "Tin thế giới 12/12: Nga – Ukraine ngừng bắn dịp lễ; Ukraine xác định nghi phạm đánh bom xe",
+  "summary_vi": "Ngày 11 tháng 12, Tổng thống Mỹ Donald Trump cho biết ông Vladimir Putin đồng ý ngừng bắn với Ukraine từ ngày 31 tháng 12 đến 2 tháng 1 và từ ngày 6 đến 8 tháng 1. Điện Kremlin xác nhận, ông Zelensky ủng hộ. Cùng ngày, ông Zelensky nói nghi phạm vụ đánh bom xe ở Kiev làm bốn người chết, trong đó có Chuẩn tướng Serhii Sirchenko, có nhiều liên hệ với Nga. Thượng viện Mỹ cũng vượt rào cản quan trọng với 85 phiếu thuận, 14 phiếu chống để ngăn chính phủ đóng cửa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Zelensky",
+   "Trump"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1212-chi-dao-moi-cua-ong-trump-dien-bien-trung-dong-ukraine-185261212081304809.htm",
+    "title_orig": "Tin tức quốc tế ngày 12.12: Chỉ đạo mới của ông Trump; diễn biến Trung Đông, Ukraine"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/12/en-direct-guerre-en-ukraine-volodymyr-zelensky-affirme-que-le-suspect-de-l-attentat-a-kiev-a-des-liens-avec-la-russie_6818765_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky affirme que le suspect de l’attentat à Kiev a des « liens avec la Russie »"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": "Tuổi Trẻ và Thanh Niên đưa tin tổng hợp tin quốc tế, còn Le Monde tập trung vào phát biểu của ông Zelensky về nghi phạm vụ đánh bom ở Kiev có liên hệ với Nga. Các báo đưa tin tương đối tương đồng về diễn biến."
+ },
+ {
+  "id": "0083a9f67712aa42",
+  "url": "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T01:27:19.239627+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Cú bứt phá lịch sử: Thể thao TP.HCM lấy lại ngôi đầu Đại hội Thể thao toàn quốc sau 24 năm chờ đợi",
+  "title_vi": "Thể thao TP.HCM lấy lại ngôi đầu Đại hội Thể thao toàn quốc sau 24 năm",
+  "summary_vi": "Tính đến chiều 11 tháng 12, đoàn TP.HCM giành 197 HCV, 145 HCB và 212 HCĐ tại Đại hội Thể thao toàn quốc 2026, hơn Hà Nội 31 HCV. Đây là lần đầu tiên sau 24 năm TP.HCM trở lại ngôi đầu. Thành phố được bổ sung vận động viên nhờ hợp nhất với Bình Dương và Bà Rịa - Vũng Tàu, đồng thời thu 18 HCV từ năm môn mới.",
+  "category": "the-thao",
+  "keywords": [
+   "TP.HCM",
+   "Đại hội Thể thao toàn quốc",
+   "Hà Nội",
+   "huy chương"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/dan-vdv-tre-giup-tphcm-thong-linh-dai-hoi-the-thao-toan-quoc-2026-voi-554-hc-185261212072834331.htm",
+    "title_orig": "Dàn VĐV trẻ giúp TP.HCM 'thống lĩnh' Đại hội Thể thao toàn quốc 2026 với 554 HC"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6702ca2aa793ff30",
+  "url": "https://tuoitre.vn/xe-dien-bat-khach-vao-tu-cua-cop-pin-nho-van-di-xa-10026121116501945.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T01:27:19.239627+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Xe điện bắt khách vào từ cửa cốp, pin nhỏ vẫn đi xa",
+  "title_vi": "Xe điện có ghế sau quay ngược, vào xe từ cửa cốp",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, công ty Prism của Anh đề xuất xe điện hatchback có hàng ghế sau quay ngược chiều, hành khách vào từ cửa cốp, bộ pin đặt giữa hai hàng ghế. Cách bố trí giúp hạ thấp thân xe và giảm cản gió. Theo Autocar, nguyên mẫu đã chạy hơn 400 dặm, khoảng 644 km.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Prism",
+   "xe điện",
+   "pin",
+   "Anh"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de536f35909eb0ee",
+  "url": "https://tuoitre.vn/ngay-dau-cam-quyen-cua-tan-thu-tuong-israel-co-gi-dang-chu-y-10026121206492722.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-12T01:27:19.239627+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Ngày đầu cầm quyền của tân Thủ tướng Israel có gì đáng chú ý?",
+  "title_vi": "Ngày làm việc đầu tiên của tân Thủ tướng Israel Gadi Eisenkot",
+  "summary_vi": "Ngày 11 tháng 12, theo Reuters, ông Gadi Eisenkot trong ngày làm việc trọn vẹn đầu tiên với tư cách Thủ tướng Israel đã cam kết tăng quân số và mở rộng lực lượng dự bị. Ông gặp người tiền nhiệm Benjamin Netanyahu khoảng hai giờ để bàn giao. Tối 10 tháng 12 (giờ địa phương), sau khi nhậm chức, ông điện đàm với Tổng thống Mỹ Donald Trump và hai bên nhất trí sớm gặp nhau.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9007e0d148aca81",
+  "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-12T01:25:30+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+  "title_vi": "Xả súng tại nhà thờ Hồi giáo ở Milwaukee, một người chết",
+  "summary_vi": "Chiều 11 tháng 12 (giờ địa phương), khoảng 13 giờ 15, một nam thanh niên 19 tuổi mặc áo giáp có hình chữ vạn đã nổ súng bên ngoài Trung tâm Hồi giáo Dawah ở Milwaukee, bang Wisconsin, Mỹ. Một người thiệt mạng và một người bị thương. Nghi phạm bị một người có vũ khí bắn chết; cảnh sát trưởng Jeffrey Norman gọi đây là vụ tấn công có chủ đích nhằm vào cộng đồng Hồi giáo. Theo giới chức, nghi phạm là Kaiden Fitterer, đã phát trực tiếp vụ xả súng và đăng nội dung cực đoan, thể hiện tư tưởng tân phát xít và thù địch với người Hồi giáo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Milwaukee",
+   "Wisconsin",
+   "xả súng",
+   "nhà thờ Hồi giáo",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+    "title_orig": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e29792a09048e3db",
+  "url": "https://www.vietnamplus.vn/viet-nam-hoa-ky-tang-cuong-phoi-hop-tai-khuon-kho-apec-2027-va-hop-tac-ky-thuat-post1153936.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T01:15:00+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Việt Nam-Hoa Kỳ: Tăng cường phối hợp tại khuôn khổ APEC 2027 và hợp tác kỹ thuật",
+  "title_vi": "Việt Nam – Hoa Kỳ phối hợp về APEC 2027 và hợp tác kỹ thuật",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, trong tháng 12 Bộ trưởng Bộ Tài chính Ngô Văn Tuấn làm việc với ông Robert Kaproth, Bộ Tài chính Hoa Kỳ, và Đại sứ Jennifer Wicks. Việt Nam đề nghị Hoa Kỳ ủng hộ các ưu tiên APEC 2027 và hỗ trợ kỹ thuật. Phía Hoa Kỳ sẵn sàng hỗ trợ, trong đó có nâng cao năng lực phát hành trái phiếu quốc tế.",
+  "category": "thoi-su",
+  "keywords": [
+   "APEC 2027",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "Bộ Tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f0ca8b5d19e0a2d0",
+  "url": "https://thanhnien.vn/10-o-to-dong-co-xang-dau-ban-chay-nhat-thang-112026-mitsubishi-xforce-vuot-yaris-cross-185261211211138066.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T01:04:00+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "10 ô tô động cơ xăng, dầu bán chạy nhất tháng 11.2026: Mitsubishi Xforce vượt Yaris Cross",
+  "title_vi": "10 ô tô xăng, dầu bán chạy nhất tháng 11/2026",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, Mazda CX-5 dẫn đầu tháng 11 năm 2026 với 1.477 xe dù doanh số giảm. Mitsubishi Xforce bán 1.363 xe, vượt Toyota Yaris Cross với 1.330 xe. Tiếp theo là Kia Seltos 1.159 xe và Mitsubishi Xpander 860 xe.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô",
+   "Mazda CX-5",
+   "Mitsubishi Xforce",
+   "doanh số"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e3af1dbdd0688758",
+  "url": "https://en.yna.co.kr/view/AEN20261212000900315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-12T01:02:45+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "N. Korea leader touts regional development progress during visit to new industrial complex",
+  "title_vi": "Ông Kim Jong-un dự lễ hoàn thành khu công nghiệp nhẹ và khu nghỉ dưỡng mới gần Bình Nhưỡng",
+  "summary_vi": "Ngày 11 tháng 12, nhà lãnh đạo Triều Tiên Kim Jong-un dự lễ hoàn thành một nhà máy công nghiệp nhẹ và một khu nghỉ dưỡng ở huyện Kangnam, phía tây nam Bình Nhưỡng, theo truyền thông nhà nước đưa tin ngày 12 tháng 12. Ông cho biết hơn 100 cơ sở mới trên cả nước đã được khánh thành, và bày tỏ tin tưởng vào phát triển khu vực. Đây là lần xuất hiện công khai đầu tiên của ông sau chuyến thăm Trung Quốc từ ngày 1 đến 3 tháng 12. Ông cam kết tiếp tục hoàn thành các dự án ngay trong năm khởi công.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kim Jong-un",
+   "Triều Tiên",
+   "Bình Nhưỡng",
+   "phát triển khu vực"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f10e528af6b1ad7e",
+  "url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
+  "source_id": "scmp",
+  "published_at": "2026-12-12T01:00:09+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Malaysia’s oil-rich Sarawak votes as ruling coalition eyes another landslide",
+  "title_vi": "Bang Sarawak của Malaysia bỏ phiếu bầu cử",
+  "summary_vi": "Ngày 12 tháng 12, cử tri bang Sarawak trên đảo Borneo, Malaysia đi bỏ phiếu. Liên minh cầm quyền GPS, đồng minh của Thủ tướng Anwar Ibrahim, tìm kiếm nhiệm kỳ mới. Gần 1,4 triệu cử tri đủ điều kiện, 139 ứng viên tranh 53 ghế; GPS đã thắng 29 ghế không đối thủ và cần thêm 13 ghế để giữ đa số trong 82 ghế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sarawak",
+   "Malaysia",
+   "bầu cử",
+   "Anwar Ibrahim"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "19b7346839238d02",
+  "url": "https://thanhnien.vn/to-hop-ten-lua-co-loa-dung-dan-tia-chop-made-in-vietnam-co-gi-dac-biet-185261212064549954.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T00:57:00+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Tổ hợp tên lửa Cổ Loa dùng đạn Tia Chớp 'Made in Vietnam' có gì đặc biệt?",
+  "title_vi": "Tổ hợp tên lửa Cổ Loa dùng đạn Tia Chớp do Việt Nam sản xuất",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Bộ Quốc phòng giới thiệu tổ hợp tên lửa chiến thuật Cổ Loa, sử dụng đạn tên lửa Tia Chớp do Việt Nam nghiên cứu, sản xuất. Tổ hợp gồm xe chỉ huy chiến đấu, xe bệ phóng, xe vận chuyển và đạn tên lửa. Đạn Tia Chớp có tầm bắn tối đa 70 km, dùng dẫn đường quán tính kết hợp định vị vệ tinh. Tổ hợp dùng để chế áp hoặc tiêu diệt các mục tiêu diện rộng như sân bay, bến cảng, kho bãi, sở chỉ huy, trận địa pháo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cổ Loa",
+   "Tia Chớp",
+   "Triển lãm Quốc phòng",
+   "tên lửa"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/nhung-khi-tai-noi-bat-made-in-viet-nam-tai-trien-lam-quoc-phong-20261212060543278.htm",
+    "title_orig": "Những khí tài nổi bật \"made in Việt Nam\" tại Triển lãm Quốc phòng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "22793283020fa06b",
+  "url": "https://tass.com/politics/2233987",
+  "source_id": "tass",
+  "published_at": "2026-12-12T00:52:01+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Security council deputy chairman urges early groundwork for restoring Russia-Europe ties",
+  "title_vi": "Ông Medvedev kêu gọi sớm chuẩn bị khôi phục quan hệ Nga – châu Âu",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, ông Dmitry Medvedev, Phó Chủ tịch Hội đồng An ninh Nga kiêm Chủ tịch đảng Nước Nga Thống nhất, nói Nga và châu Âu cần bắt đầu chuẩn bị khôi phục quan hệ song phương ngay từ bây giờ. Phát biểu tại cuộc gặp với các thành viên Nghị viện châu Âu và đại diện cơ quan lập pháp các nước châu Âu, ông nói Nga sẵn sàng làm việc với mọi lực lượng chính trị hợp lý ở châu Âu. Ông nhấn mạnh quan hệ tương lai phải dựa trên những điều kiện hoàn toàn khác, vì Nga đã rút ra bài học và không còn tin lời nói của bất kỳ ai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Medvedev",
+   "Nga",
+   "châu Âu",
+   "Nghị viện châu Âu",
+   "quan hệ Nga – châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7ed165e90d0fda2d",
+  "url": "https://tass.com/world/2233985",
+  "source_id": "tass",
+  "published_at": "2026-12-12T00:34:00+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "US envoy to NATO sees prospect of broader Ukraine deal",
+  "title_vi": "Đặc phái viên Mỹ tại NATO: ngừng bắn dịp lễ có thể mở đường cho thỏa thuận rộng hơn về Ukraine",
+  "summary_vi": "Ngày 12 tháng 12, đại diện thường trực của Mỹ tại NATO Matthew Whitaker nói các lệnh ngừng bắn dịp Năm mới và Giáng sinh có thể mở đường cho một giải pháp rộng hơn cho Ukraine. Trước đó, theo trợ lý Tổng thống Nga Yury Ushakov, Tổng thống Putin đề xuất ngừng bắn từ ngày 31 tháng 12 đến 2 tháng 1 và từ ngày 6 đến 8 tháng 1. Ông Putin cũng đề xuất trao đổi tù binh quy mô lớn vào ngày 15 và 16 tháng 12. Ông Trump cho biết hai bên sẽ trao đổi tổng cộng 3.404 tù binh, mỗi bên thả 1.702 người.",
+  "category": "the-gioi",
+  "keywords": [
+   "Whitaker",
+   "NATO",
+   "Ukraine",
+   "ngừng bắn",
+   "trao đổi tù binh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "bdba51d06b8b2455",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSE1PT3VhbDBibU9qWGR5TWtPLXdYRE9hY0hScnBqdjF4ajhvSlpVMkNfd2RtQWRITDl5cGxZT21QNnIzLWFvRGlvaUpmNUF3cFRfYnJSaVFWdElVUDk2RmE1RzBqR0J5eHRGUVBzSXZRbWRqdGlibDRlV2JoQ3JaZ1prTHBxVGJTZDg5RmU0QkRDdzYtOVg2Y01EdzVXNC1kYmJ0WDFxd3Y2dmRuSGZJcHBXbHhkQ2xrNU4wLWpheEY1MERVZTJ4VWxocF9kejVjWXplM2VwQ1k0SGFoUUE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-12T00:32:47+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Giá xăng dầu hôm nay sáng 12/12: Có loại tăng gần 800 đồng, Diesel gần 24.000 đồng, iPhone 17 Pro giảm",
+  "title_vi": "Giá xăng dầu sáng 12/12: có loại tăng gần 800 đồng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, giá xăng dầu có loại tăng gần 800 đồng, trong đó dầu diesel gần 24.000 đồng. Tiêu đề còn nhắc iPhone 17 Pro giảm giá.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "1265b0ba550d17de",
+  "url": "https://dantri.com.vn/thoi-su/khi-nao-tinh-gia-dien-sinh-hoat-theo-khung-gio-cao-diem-thap-diem-20261211220302312.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T00:30:00+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Khi nào tính giá điện sinh hoạt theo khung giờ cao điểm - thấp điểm?",
+  "title_vi": "Khi nào tính giá điện sinh hoạt theo khung giờ cao điểm – thấp điểm?",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, tại cuộc họp báo của Văn phòng Chủ tịch nước công bố Luật sửa đổi, bổ sung một số điều của Luật Điện lực, Thứ trưởng Bộ Công Thương Trương Thanh Hoài cho biết Thông tư 60, có hiệu lực từ ngày 11 tháng 11, hiện mới áp dụng giá điện theo giờ cao điểm, thấp điểm cho khu vực sản xuất và dịch vụ. Cơ chế này chưa áp dụng cho điện sinh hoạt. Luật giao Bộ Công Thương trình Thủ tướng lộ trình áp dụng giá điện giờ cao điểm, thấp điểm cho nhóm sinh hoạt khi điều kiện kỹ thuật cho phép.",
+  "category": "thoi-su",
+  "keywords": [
+   "giá điện",
+   "Luật Điện lực",
+   "Bộ Công Thương",
+   "Trương Thanh Hoài"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2fed8f21383b8109",
   "url": "https://vtv.vn/microsoft-phat-hanh-ban-va-khan-cap-cho-lo-hong-dang-bi-tin-tac-khai-thac-100261211161401156.htm",
   "source_id": "vtv",
@@ -66,6 +448,28 @@
   "perspectives": null
  },
  {
+  "id": "f8cdf7c44b86455a",
+  "url": "https://www.vietnamplus.vn/hoi-dong-bao-an-lien-hop-quoc-gia-han-cac-bien-phap-trung-phat-sudan-post1154126.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T00:26:19+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Hội đồng Bảo an Liên hợp quốc gia hạn các biện pháp trừng phạt Sudan",
+  "title_vi": "Hội đồng Bảo an Liên hợp quốc gia hạn các biện pháp trừng phạt Sudan",
+  "summary_vi": "Ngày 11 tháng 12, Hội đồng Bảo an Liên hợp quốc thông qua Nghị quyết 2841 với sự nhất trí của cả 15 thành viên. Nghị quyết gia hạn kỹ thuật thêm 2 tháng, đến ngày 12 tháng 2 năm 2027, các biện pháp trừng phạt Sudan liên quan đến khu vực Darfur, gồm cấm vận vũ khí, cấm đi lại và phong tỏa tài sản. Nhiệm kỳ của nhóm chuyên gia hỗ trợ Ủy ban trừng phạt được gia hạn đến ngày 12 tháng 3 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hội đồng Bảo an",
+   "Sudan",
+   "Darfur",
+   "trừng phạt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5e2dac451c530f9f",
   "url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-nga-vladimir-putin-20261212072017992.htm",
   "source_id": "dantri",
@@ -82,7 +486,13 @@
    "Quốc hội"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-lien-bang-nga-vladimir-putin-100261212065900062.htm",
+    "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Liên bang Nga Vladimir Putin"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -126,7 +536,13 @@
    "Hoa Kỳ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/thuc-day-va-lam-sau-sac-quan-he-doi-tac-chien-luoc-toan-dien-viet-nam-my-20261212073745339.htm",
+    "title_orig": "Thúc đẩy và làm sâu sắc quan hệ Đối tác Chiến lược Toàn diện Việt Nam - Mỹ"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -201,6 +617,28 @@
    "Bộ Xây dựng",
    "ray",
    "Hòa Phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b418581e5a26acb",
+  "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T00:00:40+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Somali military helicopter crash kills 13",
+  "title_vi": "Rơi trực thăng quân sự Somalia, 13 người thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, một trực thăng quân sự của Somalia đã rơi làm 13 người thiệt mạng. Bộ Quốc phòng nước này cho biết máy bay rơi khi đang trên đường từ Baidoa trở về thủ đô Mogadishu. Baidoa là nơi quân đội đang giao tranh với lực lượng nổi dậy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Somalia",
+   "trực thăng",
+   "Mogadishu",
+   "Baidoa"
   ],
   "importance": 5,
   "related": [],
@@ -642,6 +1080,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "48bb7d910f3e10fd",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUnZQVUt1aXk0V0ZsTnQ5YVB2QWVDcmxPbURWdnEwV2dKbFViRTRYR1NrSU1Tdml1N3RELUxHeWExM0IyblhIT2ZLcmVXN0tKX29KR3ljbllISzI0cUhISEQ0d1Y4UnZoMUxVZzR3WEZPak5CRlZ0QTh1X3A1X0ZQTXdJT3p5SVFreUU5cjNJQVhJQlBxZGNZT0xLem5ZN09DWlc2Z3d6TjdDbzg3WEdMWHRMMGU0clpYSU8taEI5emJXbFB4S29IUjNCVDR3WWlpNUx2UHQ1Y3Q?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-11T23:00:28+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Bảng giá xăng dầu 12/12: Xăng rẻ hơn 12.000 đồng/lít so với đỉnh, dầu diesel thấp hơn đỉnh gần 47%",
+  "title_vi": "Bảng giá xăng dầu 12/12: xăng thấp hơn đỉnh 12.000 đồng/lít",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, xăng rẻ hơn đỉnh 12.000 đồng một lít, còn dầu diesel thấp hơn đỉnh gần 47%.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "diesel",
+   "xăng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -1343,6 +1802,27 @@
    "Florida"
   ],
   "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4e32e5abf30c09d9",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUVXbS1sZHBkdHYxdVR2blAzb0Rsb1Y0RTN2c2lnQ1VSUzdCRGE3d1NiOHAyQi1zS2g2UlJHTzNiYWV3Rkc4SjRFTFZXM25lVnMwR2lqQkJINDRCZHhSQTYyQ003aUdHcVZKR2pzejgwc0s5SzFNTmM4Zk1aVDJiZUk1dDRrSTZsb0V1emFRVVBNREpyZm1PQ3hKaHJlSDNFUFYzYVRFVXdaeFZjS1J0VmVIN094QWRGdU5qNFhn?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T20:48:28+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies",
+  "title_vi": "Cổ phiếu Principal Financial giảm 8% do sự cố ảnh hưởng truy cập tài khoản 401(k)",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, cổ phiếu của Principal Financial giảm 8% sau một sự cố gây gián đoạn việc truy cập tài khoản hưu trí 401(k) tại một số công ty lớn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Principal Financial",
+   "401(k)",
+   "cổ phiếu"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -2307,6 +2787,28 @@
    "Tổng thư ký"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d5c868a474305eff",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-11T17:47:40+00:00",
+  "fetched_at": "2026-12-12T01:27:19.239627+00:00",
+  "title_orig": "France's RN withdraws threat to topple Lecornu after new pension tax concession",
+  "title_vi": "Đảng RN của Pháp rút đe dọa lật đổ Thủ tướng Lecornu sau nhượng bộ mới về thuế lương hưu",
+  "summary_vi": "Theo tin đăng ngày 12 tháng 12, đảng Tập hợp Quốc gia (RN) của Pháp đã rút lại đe dọa lật đổ chính phủ của Thủ tướng Lecornu. Động thái này diễn ra sau khi có thêm một nhượng bộ mới liên quan đến thuế lương hưu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "RN",
+   "Lecornu",
+   "thuế lương hưu"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
