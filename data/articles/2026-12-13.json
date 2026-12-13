@@ -1,5 +1,276 @@
 [
  {
+  "id": "cc864f4653d8a2c4",
+  "url": "https://tuoitre.vn/boi-loi-viet-nam-nhin-tu-dai-hoi-co-dang-so-huu-nhung-anh-vien-moi-100261212204705573.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T02:27:22.120689+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Bơi lội Việt Nam nhìn từ Đại hội: có đang sở hữu những 'Ánh Viên mới'?",
+  "title_vi": "Bơi lội Việt Nam nhìn từ Đại hội: có \"Ánh Viên mới\" chưa?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, bơi lội ghi nhận 10 kỷ lục quốc gia và 22 kỷ lục đại hội tại Đại hội Thể thao toàn quốc 2026. Võ Thị Mỹ Tiên giành 9 huy chương vàng cá nhân, nhưng thành tích vẫn chậm gần 4 giây so với mức huy chương đồng Asiad ở 200m hỗn hợp. Các kình ngư nam như Phạm Thanh Bảo và Watson Nguyễn có thông số khả quan hơn. Khoảng cách với châu lục và thế giới vẫn còn đáng kể.",
+  "category": "the-thao",
+  "keywords": [
+   "bơi lội",
+   "Đại hội Thể thao toàn quốc",
+   "Võ Thị Mỹ Tiên",
+   "Ánh Viên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "090906c8a875d817",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUJPUjduS2paLVJMR0VQOTZsS3NsMllBVFh4QU5vc1RNcHZCVDJ5UzRtdVAzNVJwMy00M0FpM1VhZTlPdEJKdzl5NnViUUZ5TTgxbFlDWTFlVnE5T2g0NXFyNkN1SVltb3B1WEdUMkdONzk2ekEydFBvcHRwNUdOZFFNRnpxSnNsQnN1YURWRmJWQmtUWUZJc04xc2VCdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T02:23:00+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 13/12: Thế giới có tuần giảm mạnh, trong nước trái chiều",
+  "title_vi": "Giá xăng dầu ngày 13/12: thế giới giảm mạnh trong tuần, trong nước diễn biến trái chiều",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, giá xăng dầu thế giới có tuần giảm mạnh, trong khi giá trong nước diễn biến trái chiều.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "thị trường thế giới",
+   "trong nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "8f55172592f90d1a",
+  "url": "https://thanhnien.vn/tai-khoan-ngan-hang-khong-giao-dich-tu-3-nam-se-bi-dong-185261213085709632.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T02:15:00+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Tài khoản ngân hàng không giao dịch từ 3 năm sẽ bị đóng",
+  "title_vi": "Tài khoản ngân hàng không giao dịch từ 3 năm sẽ bị đóng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Chính phủ ban hành Nghị định 436/2026 sửa đổi Nghị định 52/2024 về thanh toán không dùng tiền mặt, có hiệu lực từ ngày 1 tháng 3 năm 2027. Ngân hàng được chủ động đóng tài khoản không phát sinh giao dịch ít nhất 3 năm, nếu hồ sơ mở tài khoản đã hết hiệu lực hoặc khách chưa đối chiếu sinh trắc học. Số dư còn lại được theo dõi riêng và chi trả khi người thụ hưởng hợp pháp yêu cầu. Theo Ngân hàng Nhà nước, quy định nhằm xử lý tài khoản không hoạt động lâu và tài khoản rác, hạn chế bị lợi dụng lừa đảo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nghị định 436/2026",
+   "tài khoản ngân hàng",
+   "sinh trắc học",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b39a588938b8cd48",
+  "url": "https://tass.com/world/2234169",
+  "source_id": "tass",
+  "published_at": "2026-12-13T02:14:38+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Poland moves to block Ukraine’s EU accession negotiations over agriculture — radio",
+  "title_vi": "Ba Lan chặn việc mở thêm hai cụm đàm phán gia nhập EU của Ukraine vì nông nghiệp",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, dẫn đài RMF24, Ba Lan đã chặn việc mở hai cụm đàm phán còn lại về nông nghiệp và giao thông trong tiến trình gia nhập Liên minh châu Âu của Ukraine. Hai cụm này dự kiến mở ngày 15 tháng 12. Warsaw đòi thêm bảo đảm để bảo vệ nông dân và yêu cầu Ukraine thực thi đầy đủ tiêu chuẩn an toàn thực phẩm châu Âu. Bulgaria, Hungary, Cộng hòa Czech và Pháp cũng gửi bảo lưu tới Ủy ban châu Âu, khiến việc chính thức mở cụm trong năm nay khó xảy ra hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ba Lan",
+   "Ukraine",
+   "Liên minh châu Âu",
+   "nông nghiệp",
+   "đàm phán gia nhập"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "600ad7dc188991c7",
+  "url": "https://thanhnien.vn/du-an-duong-sat-toc-do-cao-bac-nhat-viet-nam-mat-bang-tai-hai-phong-quang-ninh-da-den-dau-185261213070537637.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T02:02:00+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Dự án đường sắt tốc độ cao bậc nhất Việt Nam, mặt bằng tại Hải Phòng, Quảng Ninh đã đến đâu?",
+  "title_vi": "Đường sắt tốc độ cao Hà Nội – Quảng Ninh: tiến độ giải phóng mặt bằng tại Hải Phòng, Quảng Ninh",
+  "summary_vi": "Theo báo cáo ngày 12 tháng 12, xã Hợp Tiến và phường Phạm Sư Mạnh của Hải Phòng đã hoàn thành 100% giải phóng mặt bằng dự án đường sắt tốc độ cao Hà Nội – Quảng Ninh. Phường Bắc An Phụ đạt 99,7%, xã Trần Phú đạt 90,4%, phường Nhị Chiểu đạt 77,16%. Tại Quảng Ninh, đến hết tháng 11 đã giải phóng 163,05 ha, đạt 84% diện tích phải thu hồi. Dự án có tổng vốn hơn 147.000 tỉ đồng, tốc độ thiết kế 350 km một giờ.",
+  "category": "thoi-su",
+  "keywords": [
+   "đường sắt tốc độ cao",
+   "Hải Phòng",
+   "Quảng Ninh",
+   "giải phóng mặt bằng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0aea00dd689e6317",
+  "url": "https://www.scmp.com/economy/china-economy/article/3377784/chinas-19-seat-electric-plane-aced-test-flight-when-could-it-enter-service",
+  "source_id": "scmp",
+  "published_at": "2026-12-13T02:00:07+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "China’s 19-seat electric plane aced a test flight. When could it enter service?",
+  "title_vi": "Máy bay điện 19 chỗ của Trung Quốc bay thử thành công, khi nào đi vào khai thác?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, máy bay điện thương mại 19 chỗ CE-25A của Trung Quốc đã hoàn thành chuyến bay đầu tiên có phi công vào tháng 11. Đây được xem là cột mốc khi nhà chế tạo máy bay nhà nước của nước này muốn cạnh tranh trên thị trường quốc tế. Bài báo điểm lại tiến độ và lộ trình thương mại hóa.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "máy bay điện",
+   "CE-25A"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "78143e21186b41bd",
+  "url": "https://thanhnien.vn/luat-su-duoc-mac-ao-choang-den-deo-no-trang-khi-tham-gia-phien-toa-tu-112027-185261212183318925.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T02:00:00+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Luật sư được mặc áo choàng đen, đeo nơ trắng khi tham gia phiên tòa từ 1.1.2027",
+  "title_vi": "Luật sư mặc áo choàng đen, đeo nơ trắng khi dự phiên tòa từ ngày 1/1/2027",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Hội đồng luật sư toàn quốc đã ban hành Nghị quyết số 11 ngày 4 tháng 12 về trang phục mới của luật sư khi tham gia phiên tòa. Nghị quyết được 54 trên 54 ủy viên dự họp tại Hà Nội biểu quyết thông qua. Từ ngày 1 tháng 1 năm 2027, luật sư được dùng mẫu mới song song với trang phục hiện hành. Từ ngày 1 tháng 1 năm 2028, mẫu mới áp dụng thống nhất toàn quốc, thay mẫu quy định từ năm 2011. Trang phục gồm áo choàng đen dài qua đầu gối khoảng 20 đến 25 xăng-ti-mét, áo sơ mi trắng bên trong và nơ trắng.",
+  "category": "thoi-su",
+  "keywords": [
+   "luật sư",
+   "trang phục",
+   "Hội đồng luật sư toàn quốc",
+   "phiên tòa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93e13e8500f47a6f",
+  "url": "https://thanhnien.vn/co-che-moi-tren-iphone-khien-nguoi-mua-tra-gop-phai-de-chung-185261212155055409.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T01:49:00+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Cơ chế mới trên iPhone khiến người mua trả góp phải dè chừng",
+  "title_vi": "Apple có thể khóa ứng dụng trên iPhone trả góp nếu người mua chậm thanh toán",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, dẫn báo BGR, Apple triển khai chương trình Managed Financing giúp quản lý các khoản trả góp iPhone mới qua các đại lý bán lẻ được ủy quyền. Chương trình không yêu cầu kiểm tra tín dụng, nhưng nếu người dùng bỏ lỡ một khoản thanh toán, nhà cung cấp có thể đưa máy vào chế độ hạn chế và khóa nhiều ứng dụng. Hiện chương trình chỉ áp dụng cho iPhone 15 trở lên tại Nam Phi. Chỉ bên cho vay mới có quyền gỡ chế độ này, và khôi phục cài đặt gốc không giải quyết được.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Apple",
+   "iPhone",
+   "trả góp",
+   "Managed Financing"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1f4001acb6bf0aac",
+  "url": "https://dantri.com.vn/bat-dong-san/chuyen-dong-moi-tai-sieu-du-an-hon-12-trieu-ty-dong-cua-vingroup-20261213080919945.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T01:46:39+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Chuyển động mới tại siêu dự án hơn 1,2 triệu tỷ đồng của Vingroup",
+  "title_vi": "Điều chỉnh siêu dự án hơn 1,2 triệu tỷ đồng của Vingroup; Hà Nội sắp có Trump Tower 86 tầng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, UBND Hà Nội ban hành Quyết định số 6481 ngày 29 tháng 11 chấp thuận điều chỉnh dự án Khu đô thị thể thao Quốc tế, đổi tên thành Vinhomes Global Centre. Dự án rộng khoảng 9.139 héc-ta, tổng vốn hơn 1,22 triệu tỷ đồng, tăng khoảng 173,5 héc-ta so với phương án tháng 6. Ngoài ra, Sở Tài chính Hà Nội công bố dự án Tháp Trump cao 86 tầng tại Khu Đoàn ngoại giao, phường Xuân Đỉnh, vốn khoảng 23.866 tỷ đồng, dự kiến triển khai từ quý III năm 2027 đến quý III năm 2033.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vingroup",
+   "Vinhomes Global Centre",
+   "Trump Tower",
+   "Hà Nội",
+   "bất động sản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "09fa1fd31bd3cd50",
+  "url": "https://en.yna.co.kr/view/AEN20261213000500315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-13T01:33:55+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Lee set to depart for U.S. to attend G20 summit in Miami",
+  "title_vi": "Tổng thống Hàn Quốc Lee Jae Myung lên đường dự thượng đỉnh G20 tại Miami",
+  "summary_vi": "Ngày 13 tháng 12, Tổng thống Hàn Quốc Lee Jae Myung lên đường sang Mỹ dự thượng đỉnh nhóm G20 tại Miami. Dư luận chú ý việc ông có hội đàm song phương với Tổng thống Mỹ Donald Trump bên lề hay không. Ông sẽ dự hội nghị vào hai ngày 14 và 15 tháng 12, rồi thăm chính thức Peru hai ngày từ ngày 16 tháng 12 để hội đàm với Tổng thống Keiko Fujimori về công nghiệp quốc phòng và chuỗi cung ứng khoáng sản quan trọng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "G20",
+   "Miami",
+   "Donald Trump",
+   "Peru"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea7935113645202f",
+  "url": "https://tass.com/world/2234167",
+  "source_id": "tass",
+  "published_at": "2026-12-13T01:31:10+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Italy’s ex-PM Conte says Rome should stop supplying Ukraine with weapons",
+  "title_vi": "Cựu Thủ tướng Italy Conte kêu gọi ngừng cung cấp vũ khí cho Ukraine",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, cựu Thủ tướng Italy Giuseppe Conte, lãnh đạo phong trào đối lập Năm Sao, kêu gọi Italy lập tức ngừng viện trợ vũ khí cho Kyiv để tránh bị cuốn vào xung đột. Theo báo Il Fatto Quotidiano, ông nói Italy đã gửi vũ khí và viện trợ bốn năm rưỡi nhưng vô ích. Hãng TASS nêu phía Nga nhiều lần tuyên bố viện trợ vũ khí chỉ kéo dài xung đột.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giuseppe Conte",
+   "Italy",
+   "Ukraine",
+   "vũ khí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "c37ac0ea0cae24c0",
+  "url": "https://www.vietnamplus.vn/can-tho-triet-pha-diem-sang-chiet-gas-lau-thu-giu-hon-2500-vo-binh-post1154274.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T01:30:27+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Cần Thơ: Triệt phá điểm sang chiết gas lậu, thu giữ hơn 2.500 vỏ bình",
+  "title_vi": "Cần Thơ: triệt phá điểm sang chiết gas lậu, thu giữ hơn 2.500 vỏ bình",
+  "summary_vi": "Ngày 10 tháng 12, Công an thành phố Cần Thơ kiểm tra một nhà kho ở phường Phước Thới, bắt quả tang 3 đối tượng đang chiết nạp trái phép khí hóa lỏng vào gần 300 vỏ bình gas. Các đối tượng khai là nhân viên Công ty TNHH Gas A.T. Khám xét trụ sở công ty, công an thu thêm hơn 2.200 vỏ bình mang nhãn Totalenergies, 13.000 màng co và 13.200 tem chống giả. Đến sáng 13 tháng 12, cơ quan chức năng vẫn tạm giữ tang vật để điều tra.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cần Thơ",
+   "gas lậu",
+   "sang chiết",
+   "Công an"
+  ],
+  "importance": 4,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/can-tho-phat-hien-diem-sang-chiet-gas-trai-phep-thu-giu-2000-vo-binh-20261213081743352.htm",
+    "title_orig": "Cần Thơ: Phát hiện điểm sang chiết gas trái phép, thu giữ 2.000 vỏ bình"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "d47fe97e042f7a2c",
   "url": "https://tuoitre.vn/de-xuat-cong-khai-du-no-margin-hang-thang-nha-dau-tu-duoc-loi-gi-100261212163742182.htm",
   "source_id": "tuoitre",
@@ -58,6 +329,50 @@
    "công ty chứng khoán",
    "Bộ Tài chính",
    "TCBS"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "77c30c463085c833",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-13T01:27:14+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27",
+  "title_vi": "Giáo viên Ukraine kể lại vụ Nga tấn công xe buýt, số người chết lên 27",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, số người chết trong vụ Nga tấn công một xe buýt ở Ukraine đã lên 27. Một giáo viên Ukraine kể lại vụ việc như trong phim kinh dị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "xe buýt",
+   "tấn công"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "0b4c9cb366ac7233",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T01:18:16+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+  "title_vi": "Kick cấm cực đoan bạo lực, vậy vụ tấn công nhà thờ Hồi giáo ở Milwaukee vẫn được phát trực tiếp thế nào?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, một tay súng đã phát trực tiếp vụ tấn công chết người vào một nhà thờ Hồi giáo ở Milwaukee, dù nền tảng Kick cấm nội dung cực đoan bạo lực. Bài của Al Jazeera đặt câu hỏi vì sao điều đó xảy ra.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Kick",
+   "Milwaukee",
+   "nhà thờ Hồi giáo",
+   "phát trực tiếp"
   ],
   "importance": 5,
   "related": [],
@@ -886,6 +1201,16 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS01CY1IxeVp6Z1pIc0Z6d1BBcHRnU1ZBUFZZamotQlhnSWUzX3RkTVNCRlJoWGR2TjBYZ2tyUnczSktKckw0MEtpcV9seDcwalhSZTh2UkpkcUQ1Q3R1b2NRcEVuY0RrcU93TW9qRE5FWXd5bXVCOW9ienp1Q0JTREtCWUd2bVRXMkQwaFlXOEg3a3FoZWhVNVVPMmI0eUFo?oc=5",
     "title_orig": "Vance declares ‘era of globalism is over’ ahead of G20 summit"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ong-jd-vance-noi-voi-doanh-nghiep-my-ky-nguyen-toan-cau-hoa-da-ket-thuc-100261213074732903.htm",
+    "title_orig": "Ông JD Vance nói với doanh nghiệp Mỹ: 'Kỷ nguyên toàn cầu hóa đã kết thúc'"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+    "title_orig": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20"
    }
   ],
   "focus": false,
@@ -930,7 +1255,18 @@
    "sơ tán"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJUaVBZUUptRzFkaHViMEdKQ29YWmlmLUl4RUgzcmZZa1ZzM2VOazZjcGRSYktVSG5GNGxOeE41RUdoOHVweExnM3FMbUtuSUliejZQdUlhaXgybzczV2JCVXpnT21WUmhjM3VFS2RyUlY0QlMtakRpQWI1S3VtRjczMHNLVnRyQ1VxcENXbDV1S1Ey?oc=5",
+    "title_orig": "Thousands evacuated from a city near Haiti’s capital as international forces battle local gangs"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5",
+    "title_orig": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1480,6 +1816,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWVjZ2lwenNIVlU4bC0yQjBWb04tb1BVU2lkR2ZhVzI1eE9RWFFHazdSdDFWOG9HbXJXM0ZvclhqYmZqMTlUVnRaejVnYV85T25RUVE2MGNfa3hsWlpCOUJlb29zSVdxdnFlQXV3SzFzQzBKQlAyV3J2OUE4cmJZTVQwUEFiY255bm9BR0JyU2lWMGJYVllKYUg0TnZPNERn?oc=5",
     "title_orig": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "G20 summit: US downplays expectations for Trump-Xi dinner"
    }
   ],
   "focus": false,
@@ -1510,6 +1851,48 @@
     "title_orig": "Ron Prosor: Israels Botschafter in Deutschland wird in die USA befördert"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f633ea38d59fbae4",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQkRMRFVoTlZwMkdlS3E5VkNJeWtTZ0NUMklVZVQwY1YzaHM1c3pXYS11SUJ6WmQ1aC1QenJCY1RKN3VGdllua19BcDdlYkNCRmhYWXRjMjkteC1XVHRENjltSkZqeXIydDhWS0QteEZtYjl0amMxV3I0ZENYY2Y4ekg5R2lCN1ljLXlaTXNRcUM5OWtrQTVUSlJ0VEt2NFJwYkJ6c2d0NXNLTk9BQTlDYXFPWC1KXzN3U0NEOFU2SlM?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-12T19:10:51+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue",
+  "title_vi": "Engie chưa đạt thỏa thuận với Bỉ về tài sản hạt nhân, đàm phán tiếp tục",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, tập đoàn năng lượng Engie chưa chốt được thỏa thuận với chính phủ Bỉ về các tài sản hạt nhân. Hai bên sẽ tiếp tục đàm phán.",
+  "category": "kinh-te",
+  "keywords": [
+   "Engie",
+   "Bỉ",
+   "điện hạt nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6c8e06db27b923fa",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONlBuRDIyaGdDVjd1TEViRUk5d3kyeHdUX0kyNDNJVUR1c014dTR2Q2FQNFBzSGxTUjZmbmw5QjJDbHhzRjA4S0o1QVI0WkVydWladlZfQ19DREhRX0RHeDlzaUN2c2xwblRqRVF5Q2Z5a3lHWVJSc2ZkNjFfUWwwYkk0MHJJcEgwNmZxc3FBb1V2TWV0dm00?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-12T19:10:37+00:00",
+  "fetched_at": "2026-12-13T02:27:22.120689+00:00",
+  "title_orig": "Catalan separatist leader Puigdemont returns from nine-year exile",
+  "title_vi": "Lãnh đạo ly khai Catalonia Puigdemont trở về sau chín năm lưu vong",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, lãnh đạo ly khai Catalonia Carles Puigdemont đã trở về sau chín năm sống lưu vong.",
+  "category": "the-gioi",
+  "keywords": [
+   "Puigdemont",
+   "Catalonia",
+   "Tây Ban Nha"
+  ],
+  "importance": 6,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2057,6 +2440,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
     "title_orig": "Canada clinches India trade deal with farm tariff concessions, investment pledges"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
+    "title_orig": "Canada seals India trade deal after China outreach, as Trump tariff threat looms"
    }
   ],
   "focus": false,
