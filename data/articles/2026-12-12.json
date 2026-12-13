@@ -270,7 +270,13 @@
    "trao đổi tù binh"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-ukraine-moi-den-kiev-tong-thong-trump-tra-loi-ra-sao-10026121306593222.htm",
+    "title_orig": "Tổng thống Ukraine mời đến Kiev, Tổng thống Trump trả lời ra sao?"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -6814,7 +6820,13 @@
    "chính phủ thiểu số"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chinh-phu-moi-cua-israel-thong-qua-thanh-phan-noi-cac-100261212065855249.htm",
+    "title_orig": "Chính phủ mới của Israel thông qua thành phần nội các"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
