@@ -1,5 +1,99 @@
 [
  {
+  "id": "265c407b58d5f41b",
+  "url": "https://www.vietnamplus.vn/hoan-thien-he-thong-vi-tri-viec-lam-khac-phuc-tinh-trang-ke-khai-hinh-thuc-post1154374.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T15:21:28+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Hoàn thiện hệ thống vị trí việc làm, khắc phục tình trạng kê khai hình thức",
+  "title_vi": "Hoàn thiện hệ thống vị trí việc làm, khắc phục tình trạng kê khai hình thức",
+  "summary_vi": "Theo Thông báo số 626 của Văn phòng Chính phủ ban hành ngày 12 tháng 12, Phó Thủ tướng Phạm Thị Thanh Trà kết luận phiên họp thứ ba của Ban Chỉ đạo rà soát, hoàn thiện hệ thống vị trí việc làm. Về biên chế giai đoạn 2027–2031, Phó Thủ tướng yêu cầu tinh giản tối thiểu 5% biên chế, tính chung cả công chức và viên chức. Bà nêu chất lượng và tiến độ chưa đáp ứng yêu cầu, như dữ liệu vị trí việc làm và khung năng lực chưa được chuẩn hóa, và yêu cầu khắc phục ngay trong năm 2026. Cơ sở dữ liệu vị trí việc làm toàn hệ thống chính trị phải hoàn thành trước ngày 31 tháng 12 năm 2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "vị trí việc làm",
+   "biên chế",
+   "Phạm Thị Thanh Trà",
+   "Văn phòng Chính phủ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/bac-ninh-khan-truong-hoan-thien-vi-tri-viec-lam-nang-cao-chat-luong-can-bo-100261213220722758.htm",
+    "title_orig": "Bắc Ninh khẩn trương hoàn thiện vị trí việc làm, nâng cao chất lượng cán bộ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4d486be0c3933276",
+  "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T15:12:09+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
+  "title_vi": "Ngoại trưởng Iraq: Quyền quyết định đang trở lại tay Iraq",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12 của Al Jazeera, Ngoại trưởng Iraq Fuad Hussein nói việc cân bằng quan hệ với Tehran và Washington là chìa khóa cho ổn định khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Fuad Hussein",
+   "Iran",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a71b0cc6dc13726",
+  "url": "https://www.spiegel.de/panorama/wien-sieben-personen-verletzt-polizei-erschiesst-mutmasslichen-angreifer-a-28c2ab6d-93ce-4f6f-b38b-559925fbbbc8#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-13T14:52:00+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Wien: Sieben Personen verletzt – Polizei erschießt mutmaßlichen Angreifer",
+  "title_vi": "Vienna: bảy người bị thương, cảnh sát bắn chết nghi phạm tấn công",
+  "summary_vi": "Ngày 12 tháng 12 (thứ Bảy), theo Der Spiegel, một thanh niên 22 tuổi bị cho là đã tấn công nhiều người và một chó nghiệp vụ của cảnh sát ở Vienna, Áo. Bảy người bị thương. Nghi phạm bị một cảnh sát bắn chết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vienna",
+   "Áo",
+   "cảnh sát",
+   "tấn công"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6683335e3db6224a",
+  "url": "https://dantri.com.vn/thoi-su/dong-thai-moi-cua-vietnam-airlines-vietjet-ve-tien-do-san-bay-long-thanh-20261213201933890.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T14:31:08+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Động thái mới của Vietnam Airlines, Vietjet về tiến độ sân bay Long Thành",
+  "title_vi": "Vietnam Airlines, Vietjet đề nghị lùi tiến độ công trình tại sân bay Long Thành",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Vietnam Airlines và Vietjet gửi báo cáo tới Bộ Xây dựng, đề xuất lùi tiến độ các công trình của hãng tại sân bay Long Thành từ năm 2026 sang 2027–2028. Vietnam Airlines đánh giá khai thác thương mại sân bay trong tháng 10 năm 2027 là khả thi nhất. Hãng đề nghị lùi hoàn thành 3 công trình đang thi công sang ngày 30 tháng 9 năm 2027. Vietjet đề xuất đưa hangar số 3 và số 4 vào khai thác trong quý III năm 2027 và đề nghị không phạt vi phạm tiến độ trong thời gian điều chỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Long Thành",
+   "Vietnam Airlines",
+   "Vietjet",
+   "ACV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c669cbbdf416ff68",
   "url": "https://tuoitre.vn/nha-tinh-bao-tran-quoc-huong-duoc-de-nghi-truy-tang-danh-hieu-anh-hung-100261213192736087.htm",
   "source_id": "tuoitre",
@@ -16,6 +110,28 @@
    "tình báo"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e0f5c532177fd93d",
+  "url": "https://www.vietnamplus.vn/samsung-xem-xet-dau-tu-300-ty-won-vao-doanh-nghiep-thiet-ke-chip-ai-post1154366.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T14:27:05+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Samsung xem xét đầu tư 300 tỷ won vào doanh nghiệp thiết kế chip AI",
+  "title_vi": "Samsung xem xét đầu tư 300 tỷ won vào doanh nghiệp thiết kế chip AI",
+  "summary_vi": "Theo phóng viên TTXVN tại Hàn Quốc ngày 13 tháng 12, Samsung Electronics đang xem xét đầu tư khoảng 300 tỷ won, tương đương 225,9 triệu USD, vào Rebellions, doanh nghiệp Hàn Quốc thiết kế chip AI. Khoản đầu tư dự kiến qua một công ty con tại Mỹ và có thể giúp Samsung nắm 5–6% cổ phần. Nếu triển khai, Rebellions có thể được định giá khoảng 5.000 tỷ won. Quy mô và cơ cấu cụ thể chưa hoàn tất, thương vụ có thể xong trong quý I năm 2027.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Samsung Electronics",
+   "Rebellions",
+   "chip AI",
+   "Hàn Quốc"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -149,9 +265,36 @@
    "điều tra"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+    "title_orig": "Israel’s Eisenkot to establish inquiry into October 7 attack failures"
+   }
+  ],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ec610068229340b5",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ29LSkd4VHFlUHRIcjZMcVB3ZXYwMVlGc1FPbmtfaFRBWV8xV3RyMXFNamk0U1RkdE9kZDZ1SHRfYVpJcDNKaDNTVllrdl9DblVGTFhRdW9MQ2p5NDhoYjdKR1RIQjRpVFEyVnhaUEtCdXFhQ3ZKOTRZUUVBRDZpOEtDck1wRUxIMFpyeG5McXNBeFZnZE9SOUYxVGQyMEN1ZlpLNFlwUlJTaGtvXzQ0WEdRLUgwdm5RVjViWTVR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T13:45:00+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Bản tin Kinh tế: Giá xăng tăng, người dân tăng tiền gửi, chứng khoán phân hóa",
+  "title_vi": "Bản tin Kinh tế: Giá xăng tăng, người dân tăng tiền gửi, chứng khoán phân hóa",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, bản tin kinh tế điểm các nội dung: giá xăng tăng, người dân tăng gửi tiền và thị trường chứng khoán phân hóa.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "tiền gửi",
+   "chứng khoán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -378,6 +521,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
     "title_orig": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/giao-hoang-leo-xiv-bo-nhiem-7-hong-y-dua-so-cu-tri-mat-nghi-vuot-muc-thong-thuong-100261213203502457.htm",
+    "title_orig": "Giáo hoàng Leo XIV bổ nhiệm 7 hồng y, đưa số cử tri mật nghị vượt mức thông thường"
    }
   ],
   "focus": false,
@@ -538,6 +686,16 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2234271",
     "title_orig": "Palestinian State not to be established in near future — top Israeli diplomat"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tan-ngoai-truong-israel-danh-nhieu-hua-hen-cho-nguoi-palestine-o-bo-tay-gaza-10026121320420406.htm",
+    "title_orig": "Tân ngoại trưởng Israel dành nhiều hứa hẹn cho người Palestine ở Bờ Tây, Gaza"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
+    "title_orig": "Lapid says Gaza suffering contributes nothing to Israel’s security"
    }
   ],
   "focus": false,
@@ -625,7 +783,13 @@
    "Việt Nam 2026"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ban-be-quoc-te-danh-gia-cao-trien-lam-quoc-phong-quoc-te-viet-nam-2026-10026121321493954.htm",
+    "title_orig": "Bạn bè quốc tế đánh giá cao Triển lãm Quốc phòng quốc tế Việt Nam 2026"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -728,7 +892,18 @@
    "Nga"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-putin-noi-ten-lua-sarmat-co-the-bay-qua-ca-bac-cuc-va-nam-cuc-gui-thong-diep-cung-ran-100261213200849615.htm",
+    "title_orig": "Tổng thống Putin nói tên lửa Sarmat có thể bay qua cả Bắc Cực và Nam Cực, gửi thông điệp cứng rắn"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nga-dua-ten-lua-dan-dao-chien-luoc-sarmat-vao-trang-thai-truc-chien-20261213170348821.htm",
+    "title_orig": "Nga đưa tên lửa đạn đạo chiến lược Sarmat vào trạng thái trực chiến"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -931,6 +1106,28 @@
    "đảng Cộng hòa"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7c1c5c1c0aba6e5c",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUkxCbWNpWmljVHZ4dnNWNS1CeVk4N2hsbV9PUzR3RnpQTExRcGNsYTlYeERhbkV1cGw1WXYzaTZtZzMtd2FsWDZoSF8tS3RlTGFWSFhWc3czZjhoQk5OSVI2UVdKanZ5LWpFcVpBMlJuLWU4dVZuTl9pZlFHcThlSGNuWWMzT0QxMkVUTlNTZkw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-13T11:33:13+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Weakened Trump goes to G20 in Florida in search of win",
+  "title_vi": "Ông Trump suy yếu dự thượng đỉnh G20 ở Florida, tìm kiếm thành quả",
+  "summary_vi": "Theo tin của Reuters đăng ngày 13 tháng 12, Tổng thống Mỹ Donald Trump, đang ở thế suy yếu, tới dự thượng đỉnh G20 ở Florida với hy vọng đạt được một thành quả.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "G20",
+   "Florida",
+   "Mỹ"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -1926,6 +2123,27 @@
    "GPT-6.3 Astra",
    "ChatGPT",
    "hạn mức"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0af22e5d6f495fcc",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYlpHRk92MUpDVEdwQlk1aU8xeDY5RmlIOEpva1Fab0VEQnY3MVBybW13QUFtaGJtTHo3RGgwemZiX19kYkdxSlhEOGVGSHp2SHo0U0sxZHVtVEpYYmhHcmpLTk1sYmZHUDc5ZXJibGVJOVpPOGVwUmRjMVdwZUlkdUljNTk5eVplcEFNSG1hMkc4NjhaWHIycTV5NEFNZGlINzFPMHM4TU8wbzR5WE9pNXhDTkVGTHMwWHc?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-13T09:01:28+00:00",
+  "fetched_at": "2026-12-13T15:27:25.634422+00:00",
+  "title_orig": "Dubai ruler says he approved record $110 billion budget for 2027-2029",
+  "title_vi": "Người cai trị Dubai cho biết đã phê duyệt ngân sách kỷ lục 110 tỷ USD cho giai đoạn 2027–2029",
+  "summary_vi": "Theo tin Reuters đăng ngày 13 tháng 12, người cai trị Dubai cho biết đã phê duyệt ngân sách kỷ lục 110 tỷ USD cho giai đoạn 2027–2029.",
+  "category": "kinh-te",
+  "keywords": [
+   "Dubai",
+   "ngân sách",
+   "110 tỷ USD"
   ],
   "importance": 5,
   "related": [],
@@ -7189,6 +7407,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
     "title_orig": "India, Canada announce trade deal: How do they each gain?"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
+    "title_orig": "Canada concludes talks for 'historic' trade deal with India, Carney says"
    }
   ],
   "focus": false,
