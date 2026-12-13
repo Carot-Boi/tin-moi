@@ -4169,7 +4169,13 @@
    "Trung Quốc"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump-companies-say",
+    "title_orig": "US-China trade breakthrough ‘unlikely’ at G20 meeting between Xi and Trump, companies say"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -6570,6 +6576,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/13/uss-vance-tells-ceos-that-era-of-globalism-is-over?traffic_source=rss",
     "title_orig": "US’s Vance tells CEOs that ‘era of globalism is over’"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+    "title_orig": "The era of globalism is over, says the Trump administration ahead of G20 summit"
    }
   ],
   "focus": false,
