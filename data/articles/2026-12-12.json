@@ -5357,6 +5357,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
     "title_orig": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234171",
+    "title_orig": "Netanyahu says Saturday’s riots in Tel Aviv marked start of his struggle for power"
    }
   ],
   "focus": false,
@@ -7233,6 +7238,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/us/2026-12-12/los-objetivos-de-trump-para-el-g-20-cena-privada-con-xi-jinping-cara-a-cara-con-erdogan-y-acuerdo-comercial-con-vietnam-e-india.html",
     "title_orig": "Los objetivos de Trump para el G-20: cena privada con Xi Jinping, cara a cara con Erdogan y acuerdo comercial con Vietnam e India"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點"
    }
   ],
   "focus": false,
