@@ -1,5 +1,316 @@
 [
  {
+  "id": "7969a35a7c8a711d",
+  "url": "https://vtv.vn/xam-nhap-man-o-dong-bang-song-cuu-long-gay-gat-hon-100261213065816429.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-13T00:27:25.935390+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Xâm nhập mặn ở Đồng bằng sông Cửu Long gay gắt hơn",
+  "title_vi": "Xâm nhập mặn ở Đồng bằng sông Cửu Long gay gắt hơn",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, xâm nhập mặn ở Đồng bằng sông Cửu Long trong mùa khô 2026-2027 được dự báo cao hơn mọi năm do hiện tượng El Nino mạnh và nguồn nước thượng nguồn sông Mekong thấp. Trên sông Cửu Long, ranh mặn 4 gam trên lít có thể vào sâu 55 đến 75 km vào tháng 3. Trên sông Vàm Cỏ, ranh mặn có thể vào sâu 110 đến 130 km vào tháng 3 và tháng 4. Mức xâm nhập mặn cao hơn năm 2016 nhưng chưa gay gắt như năm 2020. Các địa phương cần chủ động trữ nước ngọt và điều chỉnh lịch thời vụ.",
+  "category": "thoi-su",
+  "keywords": [
+   "xâm nhập mặn",
+   "Đồng bằng sông Cửu Long",
+   "El Nino",
+   "mùa khô"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "49b593524565725d",
+  "url": "https://dantri.com.vn/noi-vu/3-bang-luong-cua-can-bo-cong-chuc-vien-chuc-se-duoc-sua-doi-20261212225303428.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T00:14:04+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "3 bảng lương của cán bộ, công chức, viên chức sẽ được sửa đổi",
+  "title_vi": "Ba bảng lương của cán bộ, công chức, viên chức sẽ được sửa đổi",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Quyết định 2386/QĐ-TTg mới ban hành xác định 84 văn bản pháp luật cần xử lý trước ngày 31 tháng 12 để thực hiện Kết luận 107 của Bộ Chính trị. Trong đó có việc sửa đổi, bổ sung bảng 1, bảng 2 và bảng 3 kèm Nghị định 204 năm 2004 về chế độ tiền lương, nhằm đồng bộ với hệ thống vị trí việc làm. Ba bảng này gồm bảng lương chuyên gia cao cấp, bảng lương công chức cơ quan nhà nước và bảng lương viên chức đơn vị sự nghiệp.",
+  "category": "thoi-su",
+  "keywords": [
+   "bảng lương",
+   "Nghị định 204",
+   "cán bộ công chức",
+   "Bộ Chính trị"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3ba0d7e024e97ee7",
+  "url": "https://www.vietnamplus.vn/80-nam-ngay-toan-quoc-khang-chien-quyet-dinh-lich-su-post1154270.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T00:10:54+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "80 năm Ngày Toàn quốc kháng chiến: Quyết định lịch sử",
+  "title_vi": "80 năm Ngày Toàn quốc kháng chiến: Quyết định lịch sử",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, bài viết nhân dịp 80 năm Ngày Toàn quốc kháng chiến nhắc lại quyết định ngày 19 tháng 12 năm 1946 của Đảng và Chủ tịch Hồ Chí Minh phát động toàn quốc kháng chiến trước dã tâm xâm lược của thực dân Pháp. Bài điểm lại các nỗ lực tìm giải pháp hòa bình, gồm Hiệp định Sơ bộ ngày 6 tháng 3 năm 1946, Hội nghị Fontainebleau và Tạm ước ngày 14 tháng 9 năm 1946.",
+  "category": "thoi-su",
+  "keywords": [
+   "Toàn quốc kháng chiến",
+   "Hồ Chí Minh",
+   "80 năm",
+   "lịch sử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "41f43399d3aa1c67",
+  "url": "https://thanhnien.vn/quyet-tam-lam-sau-sac-hon-quan-he-dac-biet-viet-nam-cuba-185261212223930239.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T00:10:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Quyết tâm làm sâu sắc hơn quan hệ đặc biệt Việt Nam - Cuba",
+  "title_vi": "Quyết tâm làm sâu sắc hơn quan hệ đặc biệt Việt Nam – Cuba",
+  "summary_vi": "Ngày 12 tháng 12, tại trụ sở Chính phủ, Thủ tướng Lê Minh Hưng tiếp Bộ trưởng Bộ các Lực lượng vũ trang cách mạng Cuba Alvaro Lopez Miera, người đang thăm Việt Nam và dự Triển lãm Quốc phòng quốc tế Việt Nam 2026. Thủ tướng khẳng định Việt Nam coi trọng và quyết tâm làm sâu sắc hơn quan hệ đoàn kết đặc biệt với Cuba. Ông đề nghị đẩy mạnh hợp tác nông nghiệp, y tế, sản xuất hàng tiêu dùng và quốc phòng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "Cuba",
+   "Lê Minh Hưng",
+   "quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c394e7ce64799062",
+  "url": "https://thanhnien.vn/chuyen-gia-quoc-te-den-da-nang-ban-giai-phap-thuc-day-y-hoc-chinh-xac-185261212152654409.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T00:10:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Chuyên gia quốc tế đến Đà Nẵng bàn giải pháp thúc đẩy y học chính xác",
+  "title_vi": "Chuyên gia quốc tế đến Đà Nẵng bàn giải pháp thúc đẩy y học chính xác",
+  "summary_vi": "Ngày 12 tháng 12, tại Đà Nẵng, Viện - Trường đại học Y khoa Phan Châu Trinh tổ chức Hội nghị khoa học quốc tế FMC 2026 với chủ đề hội tụ công nghệ cao hướng tới y học chính xác. Hội nghị quy tụ gần 300 chuyên gia, nhà khoa học, bác sĩ trong và ngoài nước. Nội dung tập trung vào trí tuệ nhân tạo, dữ liệu lớn, công nghệ gien và liệu pháp tế bào nhằm cá thể hóa chẩn đoán, điều trị. Hội nghị có 6 phiên chuyên đề và 40 báo cáo poster điện tử.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Đà Nẵng",
+   "y học chính xác",
+   "FMC 2026",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6f14b087a49c7d6e",
+  "url": "https://dantri.com.vn/kinh-doanh/yeu-to-phia-sau-khien-gia-vang-khong-tang-nhu-ky-vong-20261213064706693.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T00:07:35+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Yếu tố phía sau khiến giá vàng không tăng như kỳ vọng",
+  "title_vi": "Yếu tố khiến giá vàng không tăng như kỳ vọng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, giá vàng không tăng vọt dù bất ổn địa chính trị và giá dầu leo thang. Theo Goldsilver, vàng liên tục giảm từ đầu tháng 3 đến cuối tháng 10. Cuối tuần, giá lùi về 3.731,24 USD một ounce, mất khoảng một phần ba so với đỉnh hồi đầu năm. Các chuyên gia cho rằng giá dầu đẩy kỳ vọng lạm phát và lãi suất cao lên, làm lợi suất thực và đồng USD tăng, bất lợi cho vàng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "lợi suất thực",
+   "giá dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "45966bcb7951e622",
+  "url": "https://thanhnien.vn/giam-ganh-nang-chi-phi-y-te-185261212224738722.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T00:04:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Giảm gánh nặng chi phí y tế",
+  "title_vi": "Giảm gánh nặng chi phí y tế",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Bộ Y tế sẽ trình Chính phủ trong năm 2027 các giải pháp giảm chi phí y tế cho người bệnh, trong đó giảm mức cùng chi trả khi khám chữa bệnh bảo hiểm y tế với một số nhóm. Người hiện hưởng 80% dự kiến lên 85% từ ngày 1 tháng 7 năm 2027 và 90% từ ngày 1 tháng 7 năm 2029. Bộ cũng đề xuất mở rộng tiêm vắc xin miễn phí và để bảo hiểm y tế chi trả sàng lọc sớm một số bệnh ung thư theo lộ trình.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "bảo hiểm y tế",
+   "chi phí y tế",
+   "vắc xin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d3328119c859d6ab",
+  "url": "https://www.scmp.com/business/article/3377743/why-hotel-investors-remain-bullish-asia-despite-surging-fuel-costs",
+  "source_id": "scmp",
+  "published_at": "2026-12-13T00:00:09+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Why hotel investors remain bullish on Asia despite surging fuel costs",
+  "title_vi": "Vì sao nhà đầu tư khách sạn vẫn lạc quan về châu Á dù chi phí nhiên liệu tăng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, các nhà điều hành khách sạn và lưu trú thấy nhiều cơ hội hơn ở châu Á dù chi phí đi lại tăng do giá nhiên liệu leo thang trong cuộc chiến của Mỹ và Israel nhằm vào Iran. Lãnh đạo Swire Hotels, Marriott International, Minor Hotels và Bangkok Dusit Medical Services cho biết tăng trưởng du lịch của khu vực vẫn là lý do hấp dẫn để đầu tư.",
+  "category": "kinh-te",
+  "keywords": [
+   "khách sạn",
+   "châu Á",
+   "giá nhiên liệu",
+   "Marriott"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a4418b7fa3ed721",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T00:00:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+  "title_vi": "Iran nói đã xây lại phòng không; Israel giết 9 người ở Gaza",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, một chỉ huy Iran cho biết nước này đã xây dựng lại hệ thống phòng không. Cùng lúc, Mỹ nói lệnh phong tỏa của họ đã cắt đứt xuất khẩu dầu của Iran sang Trung Quốc. Tin cũng cho biết Israel đã giết 9 người ở Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Israel",
+   "Gaza",
+   "phong tỏa"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dcd3480a16bd6acd",
+  "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-13T00:00:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+  "title_vi": "Các hãng hàng không chi nhiên liệu cao hơn 18% khi hợp đồng bảo hiểm giá rẻ hết hạn",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, các hãng hàng không dự kiến chi cho nhiên liệu nhiều hơn 18% vào năm tới, dù giá nhiên liệu máy bay chỉ được dự báo tăng dưới 4%. Nguyên nhân chính là các hợp đồng bảo hiểm giá rẻ đã hết hạn. Hiệp hội Vận tải Hàng không Quốc tế dự báo hóa đơn nhiên liệu của ngành là 372 tỷ USD năm 2026 và 438 tỷ USD năm 2027. Lợi nhuận ròng của ngành dự kiến giảm từ 21,6 tỷ USD xuống 13,9 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "hàng không",
+   "nhiên liệu",
+   "IATA",
+   "bảo hiểm giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "193f15cbabdd129d",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-12T23:54:21+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+  "title_vi": "Ông Ben-Gvir bị xịt vòi rồng trong cuộc biểu tình chống ông Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, cựu Bộ trưởng An ninh Quốc gia Israel Itamar Ben-Gvir bị xịt vòi rồng trong cuộc biểu tình phản đối Thủ tướng Eisenkot.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Ben-Gvir",
+   "Eisenkot",
+   "biểu tình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1d628f4d7859e828",
+  "url": "https://www.vietnamplus.vn/ba-quoc-gia-trung-dong-mo-rong-duong-ong-dan-dau-tranh-eo-bien-hormuz-post1154269.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-12T23:48:51+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Ba quốc gia Trung Đông mở rộng đường ống dẫn dầu tránh eo biển Hormuz",
+  "title_vi": "Ba nước Trung Đông mở rộng đường ống dẫn dầu để tránh eo biển Hormuz",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Saudi Arabia, Các Tiểu vương quốc Arab Thống nhất và Iraq đang đẩy nhanh việc mở rộng đường ống dẫn dầu, phát triển tuyến xuất khẩu thay thế eo biển Hormuz. Các dự án dự kiến bổ sung công suất vận chuyển 7 đến 8 triệu thùng dầu mỗi ngày vào năm 2028. Saudi Arabia muốn nâng công suất đường ống Đông–Tây từ 7 lên 10 triệu thùng mỗi ngày trong 2 đến 3 năm tới. Abu Dhabi muốn tăng gấp đôi công suất xuất khẩu qua cảng Fujairah vào năm 2027. Iraq, hiện xuất khẩu khoảng 90% dầu thô qua Hormuz, đã đạt thỏa thuận hồi tháng 8 năm 2026 với liên danh do Chevron đứng đầu về đường ống trị giá 15 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hormuz",
+   "Saudi Arabia",
+   "UAE",
+   "Iraq",
+   "đường ống dẫn dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1df0e1046f941ded",
+  "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1312-dien-bien-moi-o-israel-185261213063236914.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-12T23:48:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "Tin tức quốc tế ngày 13.12: Diễn biến mới ở Israel",
+  "title_vi": "Tin quốc tế: Biểu tình ở Israel, ông Trump ký luật ngân sách, Ấn Độ và Canada chốt thỏa thuận thương mại",
+  "summary_vi": "Ngày 12 tháng 12, cảnh sát Israel bắt 16 người trong cuộc biểu tình phản đối chính phủ mới của Thủ tướng Gadi Eisenkot ở Tel Aviv, 4 cảnh sát bị thương. Cùng ngày, Tổng thống Mỹ Donald Trump ký luật cấp ngân sách cho hầu hết cơ quan liên bang đến ngày 19 tháng 3 năm 2027, ngăn chính phủ đóng cửa. Ấn Độ và Canada cũng thông báo hoàn tất đàm phán thỏa thuận thương mại tự do, cắt giảm hoặc bỏ thuế với hơn 95% hàng hóa thương mại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Eisenkot",
+   "Trump",
+   "Ấn Độ",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c832dd0cbc13c79b",
+  "url": "https://dantri.com.vn/thoi-su/tphcm-du-kien-khoi-cong-7-du-an-hon-246000-ty-dong-vao-ngay-3112-20261212171010800.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-12T23:33:00+00:00",
+  "fetched_at": "2026-12-13T00:27:24.371099+00:00",
+  "title_orig": "TPHCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng vào ngày 31/12",
+  "title_vi": "TPHCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng vào ngày 31/12",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Ủy ban nhân dân TPHCM giao các đơn vị khẩn trương hoàn thiện thủ tục để khởi công 7 dự án trọng điểm, dự kiến vào ngày 31 tháng 12. Công tác chuẩn bị phải hoàn thành trước ngày 20 tháng 12. Bảy dự án có tổng mức đầu tư hơn 246.200 tỷ đồng, gồm 4 dự án giao thông, 1 dự án dân dụng và 2 tuyến đường sắt đô thị. Hai tuyến metro số 1 và số 2 có tổng vốn 220.000 tỷ đồng, nhưng chủ đầu tư chưa trình thẩm định báo cáo nghiên cứu khả thi cuối kỳ.",
+  "category": "thoi-su",
+  "keywords": [
+   "TPHCM",
+   "khởi công",
+   "metro",
+   "dự án trọng điểm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "014c232af485a3f5",
   "url": "https://tuoitre.vn/man-city-chelsea-3-3-day-kich-tinh-100261213043938234.htm",
   "source_id": "tuoitre",
@@ -234,7 +545,13 @@
    "cực hữu"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hon-130000-nguoi-bieu-tinh-phan-doi-dang-su-lua-chon-vi-nuoc-duc-post1154268.vnp",
+    "title_orig": "Hơn 130.000 người biểu tình phản đối đảng Sự lựa chọn vì nước Đức"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -261,6 +578,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
     "title_orig": "'Era of globalism is over,' Vance to tell CEOs ahead of G20"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234161",
+    "title_orig": "US vice president declares end of globalism"
    }
   ],
   "focus": false,
@@ -1117,7 +1439,13 @@
    "không kích"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/houthi-a-rap-xe-ut-tap-kich-dap-tra-lan-nhau-xung-dot-leo-thang-20261213063326134.htm",
+    "title_orig": "Houthi - Ả rập Xê út tập kích đáp trả lẫn nhau, xung đột leo thang"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
