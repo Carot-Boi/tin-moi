@@ -1,5 +1,342 @@
 [
  {
+  "id": "6b41c1606d6b0833",
+  "url": "https://tuoitre.vn/gan-5000-nguoi-tham-gia-bao-duong-to-hop-hoa-dau-hon-61-ti-usd-o-tphcm-100261213163149838.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T11:27:37.133871+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Gần 5.000 người tham gia bảo dưỡng tổ hợp hóa dầu hơn 6,1 tỉ USD ở TP.HCM",
+  "title_vi": "Gần 5.000 người tham gia bảo dưỡng tổ hợp hóa dầu hơn 6,1 tỉ USD ở TP.HCM",
+  "summary_vi": "Ngày 13 tháng 12, Công ty TNHH Hóa dầu Long Sơn cho biết tổ hợp hóa dầu đang tạm dừng sản xuất để bảo dưỡng tổng thể định kỳ, kéo dài từ tháng 11 năm 2026 đến tháng 3 năm 2027. Giai đoạn cao điểm có gần 5.000 người lao động và hơn 30 nhà thầu tham gia. Công ty cũng tổ chức cho hơn 100 người dân xã Long Sơn tham quan nhà máy. Công ty đang đẩy nhanh dự án cải tạo vốn 500 triệu USD để dùng thêm khí etan làm nguyên liệu từ năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Long Sơn",
+   "hóa dầu",
+   "TP.HCM",
+   "bảo dưỡng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c857679542f375b0",
+  "url": "https://tuoitre.vn/nam-2027-doanh-nghiep-ung-dung-ai-se-soi-ky-bai-toan-chi-phi-thay-vi-chay-theo-trao-luu-100261213152257086.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T11:27:37.133871+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Năm 2027, doanh nghiệp ứng dụng AI sẽ soi kỹ bài toán chi phí thay vì chạy theo trào lưu",
+  "title_vi": "Năm 2027, doanh nghiệp ứng dụng AI sẽ soi kỹ bài toán chi phí",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, báo cáo của Dell Technologies cho biết doanh nghiệp khu vực châu Á - Thái Bình Dương, Nhật Bản và Trung Quốc đại lục đang chuyển sang tư duy thực tế. Có 72% đơn vị được khảo sát yêu cầu thấy kết quả kinh doanh rõ ràng trước khi mở rộng AI. Dell dự báo năm 2027 doanh nghiệp tập trung quản trị tác nhân AI và tối ưu chi phí vận hành.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Dell Technologies",
+   "AI",
+   "tác nhân AI",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fdaf60e49dfb9295",
+  "url": "https://tuoitre.vn/benh-vien-tu-du-dua-vao-hoat-dong-400-giuong-bhyt-chat-luong-cao-100261213135712567.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T11:27:37.133871+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Bệnh viện Từ Dũ đưa vào hoạt động 400 giường BHYT chất lượng cao",
+  "title_vi": "Bệnh viện Từ Dũ đưa vào hoạt động 400 giường BHYT chất lượng cao",
+  "summary_vi": "Ngày 13 tháng 12, Bệnh viện Từ Dũ ở TP.HCM tổ chức lễ đưa khu M vào hoạt động sau 60 ngày thi công, với 400 giường phục vụ người bệnh bảo hiểm y tế. Bộ trưởng Bộ Y tế Đào Hồng Lan dự buổi lễ. Giám đốc bệnh viện cho biết mỗi năm bệnh viện có gần 50.000 ca sinh, công suất giường bệnh khoảng 125% và không ghi nhận tử vong mẹ trong 3 năm liên tiếp.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bệnh viện Từ Dũ",
+   "BHYT",
+   "TP.HCM",
+   "Đào Hồng Lan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae83b7cc3b4abe58",
+  "url": "https://tass.com/defense/2234257",
+  "source_id": "tass",
+  "published_at": "2026-12-13T11:26:32+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Russia upgrading weapons used on battlefield — Putin",
+  "title_vi": "Ông Putin: Nga nâng cấp vũ khí dùng trên chiến trường",
+  "summary_vi": "Ngày 13 tháng 12, Tổng thống Nga Vladimir Putin nói với phóng viên Pavel Zarubin của đài Vesti rằng Nga đang nâng cấp vũ khí dùng trên chiến trường. Ông nhắc đến tên lửa hành trình mới Banderol, đạn bay lảng vảng, rocket mới cho hệ thống Tornado-S, pháo Malva và các loại máy bay không người lái mới như Roy và Molniya.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "vũ khí",
+   "Banderol"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "36bc9f3b202785a3",
+  "url": "https://thanhnien.vn/y-kien-moi-nhat-cua-bo-ve-ap-gia-dien-san-xuat-cho-trung-tam-du-lieu-185261213180130292.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T11:13:00+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Ý kiến mới nhất của Bộ về áp giá điện sản xuất cho trung tâm dữ liệu",
+  "title_vi": "Ý kiến mới nhất của Bộ Công Thương về áp giá điện sản xuất cho trung tâm dữ liệu",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Bộ Công Thương công bố bản tổng hợp, giải trình ý kiến góp ý về dự thảo thông tư sửa đổi Thông tư 60 năm 2025 về giá bán điện. Đề xuất áp giá điện sản xuất cho trung tâm dữ liệu nhận nhiều ý kiến. Điện lực miền Bắc đề nghị có nhóm giá riêng, còn Điện lực miền Trung lo ngại rủi ro cho hệ thống điện. Tập đoàn Điện lực Việt Nam đề nghị xác định rõ đối tượng và sản lượng điện được áp giá, còn Viettel IDC muốn phạm vi áp dụng rộng hơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "trung tâm dữ liệu",
+   "giá điện",
+   "Bộ Công Thương",
+   "EVN"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "10a7bfc5b968eb32",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GOTNDV25QcllKeVJFVjk1WG5ONkVhWU9xY3hsV1Q5Tk1XWUU2aE1GMTR4dzdEaHhTT0VWR0wySTJjZmJrOUVERFVvVmpVSENlcTJRMnk3bFp2QQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-13T11:02:39+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "BREAKING NEWS: Probe confirms 3 inside crashed aircraft in waters off western Japan",
+  "title_vi": "Xác nhận có 3 người trong máy bay rơi ngoài khơi miền tây Nhật Bản",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Kyodo News đưa tin cuộc khảo sát xác nhận có 3 người bên trong chiếc máy bay rơi xuống vùng biển ngoài khơi miền tây Nhật Bản. Asahi Shimbun cho biết camera dưới nước của một công ty tư nhân ghi được hình ảnh giống bóng người trong chiếc máy bay nhỏ bị rơi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "máy bay rơi",
+   "Kyodo"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDF3DF2VDFTIPE00YM.html?ref=rss",
+    "title_orig": "墜落の小型機、水中カメラに「人影らしきもの」 民間会社が機体調査"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0172abf06d5c290",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTJIUjRRM2NDUDRhYUlUa19OQ1VCOV9yRFNkLWhJU0JuSGVnb0tVX1NKbW5wRG1hbEZJcGhNSWJnOHYzMklrWVFQT1AzeU8xR2VBQS1WN0JPeHVYb2R6UHpPRXJMS19xblFMeU5xTXUwNjVSWTdvNXNKa002TURXdUlZYWc4SzctTG9KelhjblA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T11:02:25+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ ngày 13.12 tại hệ thống MIPEC",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 13.12 tại hệ thống MIPEC",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, bài đăng giá xăng dầu bán lẻ ngày 13 tháng 12 tại hệ thống MIPEC.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "MIPEC",
+   "giá bán lẻ"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e2f436c25f518de9",
+  "url": "https://tass.com/politics/2234223",
+  "source_id": "tass",
+  "published_at": "2026-12-13T11:01:44+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Russia ready to repel potential attack by Europe — Putin",
+  "title_vi": "Tổng thống Putin: Nga sẵn sàng đáp trả nếu châu Âu tấn công",
+  "summary_vi": "Ngày 13 tháng 12, Tổng thống Nga Vladimir Putin nói với phóng viên Pavel Zarubin của kênh Vesti rằng Nga sẵn sàng đẩy lùi một cuộc tấn công nếu châu Âu quyết định gây chiến. Khi được hỏi Nga có sẵn sàng cho kịch bản đó không, ông Putin trả lời: \"Tất nhiên\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "châu Âu",
+   "TASS"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "347660f0d990ebbb",
+  "url": "https://www.vietnamplus.vn/mua-lon-tiep-dien-o-lam-dong-nhieu-vung-bien-co-gio-manh-song-lon-post1154342.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T11:01:14+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Mưa lớn tiếp diễn ở Lâm Đồng, nhiều vùng biển có gió mạnh, sóng lớn",
+  "title_vi": "Mưa lớn tiếp diễn ở Lâm Đồng, nhiều vùng biển có gió mạnh, sóng lớn",
+  "summary_vi": "Theo Trung tâm Dự báo khí tượng thủy văn Quốc gia, từ 17 giờ 30 phút đến 22 giờ 30 phút ngày 13 tháng 12, tỉnh Lâm Đồng tiếp tục có mưa, lượng mưa tích lũy phổ biến từ 20 đến 40 milimét, có nơi trên 70 milimét. Cơ quan này cảnh báo nguy cơ lũ quét trên sông, suối nhỏ và sạt lở đất trên sườn dốc tại nhiều xã, phường của Lâm Đồng, với cấp độ rủi ro thiên tai là cấp 1. Trên biển, từ đêm 13 đến ngày 15 tháng 12, Bắc vịnh Bắc Bộ và phía Bắc khu vực Bắc Biển Đông có gió Đông Bắc mạnh cấp 5 đến cấp 6, giật cấp 7 đến 8, sóng cao từ 1,5 đến 4 mét. Vùng biển phía Bắc khu vực Bắc Biển Đông có cấp độ rủi ro thiên tai là cấp 2.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lâm Đồng",
+   "mưa lớn",
+   "lũ quét",
+   "sạt lở đất",
+   "Biển Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1013d3ebdb9a8569",
+  "url": "https://www.scmp.com/news/china/military/article/3377894/zhuhai-air-show-what-did-world-make-chinas-latest-military-technology",
+  "source_id": "scmp",
+  "published_at": "2026-12-13T11:00:30+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Zhuhai air show: what did the world make of China’s latest military technology?",
+  "title_vi": "Triển lãm hàng không Chu Hải: thế giới nhìn nhận thế nào về công nghệ quân sự mới của Trung Quốc",
+  "summary_vi": "Ngày 13 tháng 12, triển lãm hàng không lớn nhất của Trung Quốc khép lại tại Chu Hải, tỉnh Quảng Đông, sau khi diễn ra từ ngày 7 đến 13 tháng 12. Theo South China Morning Post, khách quốc tế và giới quan sát đánh giá những tiến bộ công nghệ của Trung Quốc. Một số khách khen tốc độ đổi mới và muốn tăng hợp tác công nghiệp quốc phòng, số khác nêu các vấn đề chiến lược.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chu Hải",
+   "Trung Quốc",
+   "triển lãm hàng không",
+   "quân sự"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d9e25e835bcaaa91",
+  "url": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T10:53:09+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+  "title_vi": "Ngoại trưởng Iran thăm Libya, Niger: vì sao Tehran tìm đến Tripoli và khu vực Sahel?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Ngoại trưởng Iran Araghchi thăm Libya và Niger. Al Jazeera dẫn các chuyên gia cho rằng Tehran tìm kiếm thị trường mới và quan hệ gần gũi hơn với các nước châu Phi đã xa rời phương Tây.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Araghchi",
+   "Libya",
+   "Niger"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ed61b209776e4b95",
+  "url": "https://www.spiegel.de/ausland/suedsudan-uno-warnt-vor-hungersnot-2027-a-1f31a19b-e584-4447-8201-384be4dfcd24#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-13T10:45:00+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Südsudan: Uno warnt vor Hungersnot 2027",
+  "title_vi": "Liên hợp quốc cảnh báo nạn đói tại Nam Sudan năm 2027",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Der Spiegel dẫn cảnh báo của Liên hợp quốc rằng nếu không có hành động, năm sau ít nhất 100.000 đàn ông, phụ nữ và trẻ em ở Nam Sudan sẽ chịu đói. Nước láng giềng Sudan năm thứ tư liên tiếp đứng đầu danh sách các cuộc khủng hoảng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "Liên hợp quốc",
+   "nạn đói",
+   "Sudan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0c701ed305933a4d",
+  "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon",
+  "source_id": "france24",
+  "published_at": "2026-12-13T10:44:32+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "French Green Party members approve alliance with far-left Mélenchon",
+  "title_vi": "Đảng Xanh Pháp thông qua liên minh với ông Mélenchon thuộc cánh tả cực đoan",
+  "summary_vi": "Ngày 13 tháng 12, Đảng Xanh Pháp công bố 67% đảng viên bỏ phiếu ủng hộ thỏa thuận liên minh với đảng France Unbowed (Nước Pháp bất khuất) của ông Jean-Luc Mélenchon. Cuộc bỏ phiếu diễn ra từ thứ Năm đến Chủ nhật. Như vậy bà Marine Tondelier, lãnh đạo đảng Xanh, rút khỏi cuộc đua tổng thống Pháp năm 2027 và ủng hộ ông Mélenchon. Cùng lúc, ông Mélenchon đang bị cáo buộc bài Do Thái sau thông tin từ trang Mediapart về các bài đăng trên Facebook của ông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Đảng Xanh",
+   "Mélenchon",
+   "Tondelier",
+   "bầu cử 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "179a1f50a3b2ed00",
+  "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T10:42:33+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+  "title_vi": "Nhà máy lọc dầu Trung Quốc nói nhu cầu dầu đã đạt đỉnh: tác động với vùng Vịnh và các nước khác",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, một nhà máy lọc dầu của Trung Quốc cho rằng nhu cầu dầu đã đạt đỉnh. Al Jazeera nêu rằng các nước sản xuất dầu, từ vùng Vịnh đến châu Mỹ Latinh, đã dựa vào nhu cầu của Trung Quốc suốt hai thập kỷ. Bài đặt câu hỏi điều gì sẽ xảy ra tiếp theo.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "nhu cầu dầu",
+   "vùng Vịnh",
+   "lọc dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "01d3755860769656",
+  "url": "https://www.vietnamplus.vn/nga-san-sang-cap-phep-san-xuat-thiet-bi-bay-khong-nguoi-lai-tai-dong-nam-a-post1154338.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T10:38:26+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Nga sẵn sàng cấp phép sản xuất thiết bị bay không người lái tại Đông Nam Á",
+  "title_vi": "Nga sẵn sàng cấp phép sản xuất thiết bị bay không người lái tại Đông Nam Á",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, bên lề Triển lãm Quốc phòng quốc tế Việt Nam 2026 tại Hà Nội, đại diện Rosoboronexport, tập đoàn xuất khẩu vũ khí nhà nước Nga, nói với hãng tin TASS rằng Nga sẵn sàng đề xuất sản xuất theo giấy phép thiết bị bay không người lái ở Đông Nam Á. Các hướng hợp tác còn gồm súng bộ binh, đạn dược, tên lửa phòng không, tên lửa chống tăng, xe bọc thép và tàu đổ bộ. Phía Nga nhấn mạnh tỷ lệ nội địa hóa cao, đào tạo nhân sự và hỗ trợ kỹ thuật. Triển lãm diễn ra tại khu vực sân bay Gia Lâm từ ngày 10 đến 13 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rosoboronexport",
+   "Nga",
+   "UAV",
+   "Triển lãm Quốc phòng Việt Nam",
+   "Đông Nam Á"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "bcec5c51885ed486",
   "url": "https://tuoitre.vn/hoi-nghi-g20-tong-thong-trump-nhac-lai-ukraine-khong-phai-thanh-vien-tong-thong-zelensky-that-vong-100261213143038979.htm",
   "source_id": "tuoitre",
@@ -94,6 +431,27 @@
   "perspectives": null
  },
  {
+  "id": "2c2944eb089e3c66",
+  "url": "https://www.vietnamplus.vn/chuyen-gia-noi-gi-ve-3-uu-the-noi-bat-trong-thiet-ke-xe-tang-t-1-cua-viet-nam-post1154336.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T10:22:47+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Chuyên gia nói gì về 3 ưu thế nổi bật trong thiết kế xe tăng T-1 của Việt Nam",
+  "title_vi": "Chuyên gia nói về 3 ưu thế nổi bật trong thiết kế xe tăng T-1 của Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, xe tăng hạng nhẹ T-1 do Việt Nam nghiên cứu, chế tạo có tốc độ bơi 11,5 kilômét một giờ. Xe tích hợp hệ thống điều khiển hỏa lực thông minh, nạp đạn tự động và khả năng vừa cơ động vừa khai hỏa.",
+  "category": "thoi-su",
+  "keywords": [
+   "xe tăng T-1",
+   "Việt Nam",
+   "quốc phòng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "afd163e12f8e5888",
   "url": "https://www.vietnamplus.vn/truyen-thong-lao-danh-gia-cao-nhung-thanh-tuu-cong-nghiep-quoc-phong-viet-nam-post1154332.vnp",
   "source_id": "vietnamplus",
@@ -132,7 +490,13 @@
    "chi tiêu quốc phòng"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Y056d28weERPdzdKakVUQ180YlJiNWVYdE1WczRNdm9TMFdSc2ZIZmQzRTdaUEpDUnNQQVp1YmowRFFGOERiT2dxUC1ONWNxcDJTUGV2Z0hmZw?oc=5",
+    "title_orig": "PM Takaichi leaves for U.S. to attend G20 summit, seeks talks with Trump"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -400,6 +764,28 @@
   "perspectives": null
  },
  {
+  "id": "b749f3c0a2ee3b7b",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-13T09:25:54+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Ukraine hits back on battlefield while suffering under Russian strikes",
+  "title_vi": "Ukraine phản công trên chiến trường dù chịu các đợt tấn công của Nga",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Reuters đưa tin Ukraine đang phản công trên chiến trường trong khi chịu các đợt không kích của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "chiến sự",
+   "Reuters"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "4da9ec6289151d07",
   "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
   "source_id": "aljazeera",
@@ -573,6 +959,28 @@
    "Gia Lâm"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "644b304e21b8facb",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzIzd0w5UUNMdzA3VWljZmt6V3ItempHQ0szSUNVRlRvOW5HYU52VlZvY1ZuU29JSzFDeGJlSmVZdHFyWjYxNkdoUUpINUw3TmxZN3hWWnQ1bVNxb2k2Y2NxTHIxcV93M0stRHVtb0NhNW1ibXFleV93dXU3amFDODNR?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-13T09:00:20+00:00",
+  "fetched_at": "2026-12-13T11:27:37.133871+00:00",
+  "title_orig": "Tensions are flaring over an isolated patch of Russian territory in eastern Europe. Here’s why",
+  "title_vi": "Căng thẳng quanh vùng lãnh thổ biệt lập của Nga ở Đông Âu",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, CNN đưa tin căng thẳng đang gia tăng quanh một vùng lãnh thổ biệt lập của Nga ở Đông Âu và giải thích nguyên nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Đông Âu",
+   "căng thẳng",
+   "CNN"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -772,7 +1180,13 @@
    "công nghệ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+    "title_orig": "Trump sets a ‘back to basics’ approach for G20 summit"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -816,7 +1230,13 @@
    "Triển lãm Quốc phòng"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/sap-hoan-thanh-tau-ho-ve-chong-ngam-da-nang-dau-tien-do-viet-nam-che-tao-185261213145844655.htm",
+    "title_orig": "Sắp hoàn thành tàu hộ vệ chống ngầm đa năng đầu tiên do Việt Nam chế tạo"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -5733,6 +6153,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/kanada-und-indien-schliessen-freihandelsabkommen-a-d3b7362c-6032-4e95-bb85-9a37f01c0de5#ref=rss",
     "title_orig": "Kanada und Indien schließen Freihandelsabkommen"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Canada and India will cut or eliminate most bilateral tariffs, Carney says"
    }
   ],
   "focus": false,
