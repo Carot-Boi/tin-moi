@@ -1,5 +1,265 @@
 [
  {
+  "id": "451c57e277bade91",
+  "url": "https://tuoitre.vn/luat-bao-ve-moi-truong-sua-doi-cam-lam-sai-lech-thong-tin-ngat-ket-noi-du-lieu-moi-truong-100261213103206987.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T04:27:21.443749+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Luật Bảo vệ môi trường sửa đổi: Cấm làm sai lệch thông tin, ngắt kết nối dữ liệu môi trường",
+  "title_vi": "Luật Bảo vệ môi trường sửa đổi: cấm làm sai lệch thông tin, ngắt kết nối dữ liệu môi trường",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường có hiệu lực từ ngày 1 tháng 3 năm 2027. Riêng quy định về năng lực của tổ chức tư vấn môi trường có hiệu lực từ ngày 1 tháng 1 năm 2028. Luật nghiêm cấm làm sai lệch, làm giả thông tin hoặc cố ý ngắt kết nối dữ liệu môi trường. Luật cũng giảm thủ tục, đẩy mạnh phân cấp cho địa phương gắn với hậu kiểm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Bảo vệ môi trường",
+   "dữ liệu môi trường",
+   "đánh giá tác động môi trường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "85f5ac5941616383",
+  "url": "https://tuoitre.vn/phat-hien-nhom-nguoi-sang-chiet-gas-trai-phep-dua-binh-ve-cong-ty-dan-tem-chong-gia-100261213093350082.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T04:27:21.443749+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Phát hiện nhóm người sang chiết gas trái phép, đưa bình về công ty dán tem chống giả",
+  "title_vi": "Cần Thơ phát hiện nhóm sang chiết gas trái phép",
+  "summary_vi": "Ngày 13 tháng 12, Công an thành phố Cần Thơ cho biết đang điều tra vụ sang chiết khí hóa lỏng trái phép tại một nhà kho ở phường Phước Thới. Ngày 10 tháng 12, công an phát hiện 3 người chiết gas vào gần 300 bình. Kiểm tra công ty liên quan, lực lượng chức năng thu giữ 13.000 màng co, 13.200 tem chống giả và hơn 2.200 vỏ bình. Công ty chưa cung cấp được hóa đơn, chứng từ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cần Thơ",
+   "gas",
+   "sang chiết trái phép"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b5280e25a59268d",
+  "url": "https://tuoitre.vn/ai-duoc-nhan-qua-tet-500000-dong-o-ha-noi-nam-2027-100261213095700775.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T04:27:21.443749+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Ai được nhận quà Tết 500.000 đồng ở Hà Nội năm 2027?",
+  "title_vi": "Ai được nhận quà Tết 500.000 đồng ở Hà Nội năm 2027?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Bảo hiểm xã hội Hà Nội hướng dẫn triển khai kế hoạch tặng quà Tết Đinh Mùi 2027, mức 500.000 đồng mỗi người. Đối tượng gồm người hưởng lương hưu và trợ cấp bảo hiểm xã hội hằng tháng, cùng người được giải quyết chế độ trước ngày 6 tháng 2 năm 2027. Danh sách lập theo 3 đợt, vào ngày 28 tháng 12 năm 2026, ngày 21 tháng 1 năm 2027 và ngày làm việc thứ hai sau kỳ nghỉ Tết. Người nhận tiền mặt được bưu điện trao quà cùng kỳ lương hưu tháng 1, người nhận qua tài khoản được chuyển trực tiếp.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "quà Tết",
+   "bảo hiểm xã hội",
+   "lương hưu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be9df2e9dcc8b73c",
+  "url": "https://tuoitre.vn/robot-tuan-tra-an-ninh-do-viet-nam-phat-trien-gam-nhu-xe-dia-hinh-cong-nghe-nhu-o-to-tu-lai-100261213081515542.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-13T04:27:21.443749+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Robot tuần tra an ninh do Việt Nam phát triển: Gầm như xe địa hình, công nghệ như ô tô tự lái",
+  "title_vi": "Robot tuần tra an ninh NEO O1 do Việt Nam phát triển",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, tại TECHFEST 2026, robot tuần tra NEO O1 của Neo Robotics di chuyển trên phố đi bộ Hồ Gươm, Hà Nội. Robot nặng 59 kg, có hệ thống treo độc lập ở cả bốn bánh, mô-tơ điện tích hợp trong bánh xe và cảm biến LiDAR. Tốc độ tối đa 25 km/h, chở được 75 kg, hoạt động tối đa 8 tiếng. Robot có hai chế độ điều khiển thủ công và tự hành, tích hợp trí tuệ nhân tạo phục vụ giám sát an ninh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "NEO O1",
+   "Neo Robotics",
+   "robot tuần tra",
+   "TECHFEST 2026"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "690e34cd88f295bf",
+  "url": "https://thanhnien.vn/bo-luat-hinh-su-moi-bo-sung-11-toi-danh-them-27-toi-voi-phap-nhan-thuong-mai-185261213100125589.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T04:11:00+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Bộ luật Hình sự mới: Bổ sung 11 tội danh, thêm 27 tội với pháp nhân thương mại",
+  "title_vi": "Bộ luật Hình sự mới bổ sung 11 tội danh, thêm 27 tội với pháp nhân thương mại",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Bộ luật Hình sự năm 2026 do Quốc hội khóa XVI thông qua có hiệu lực từ ngày 1 tháng 3 năm 2027. Bộ luật bổ sung 11 tội danh mới, trong đó có tội liên quan đến tài sản mã hóa và dữ liệu cá nhân. Bộ luật cũng mở rộng thêm 27 tội danh mà pháp nhân thương mại phải chịu trách nhiệm hình sự.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ luật Hình sự",
+   "tội danh mới",
+   "pháp nhân thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bae9511240276273",
+  "url": "https://www.vietnamplus.vn/anthropic-gia-nhap-nasdaq-100-chi-mot-thang-sau-khi-ipo-post1154291.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T04:09:54+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Anthropic gia nhập Nasdaq 100 chỉ một tháng sau khi IPO",
+  "title_vi": "Anthropic gia nhập chỉ số Nasdaq 100 chỉ một tháng sau IPO",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, sàn Nasdaq thông báo công ty trí tuệ nhân tạo Anthropic, nhà phát triển chatbot Claude, sẽ gia nhập chỉ số Nasdaq 100 từ ngày 21 tháng 12. Việc này diễn ra khoảng một tháng sau đợt chào bán cổ phiếu lần đầu ra công chúng, nhờ quy chế ưu tiên mới của Nasdaq. Bốn công ty khác cùng vào chỉ số là General Motors, Hilton Worldwide Holdings, Kimberly-Clark và Medline. Năm công ty bị loại gồm CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology và Old Dominion Freight Line.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Anthropic",
+   "Nasdaq 100",
+   "IPO",
+   "CoreWeave"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3fbb614aa358ea80",
+  "url": "https://tass.com/world/2234175",
+  "source_id": "tass",
+  "published_at": "2026-12-13T03:58:10+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Zelensky losing people, country, he `got to make a deal,’ Trump insists",
+  "title_vi": "Ông Trump nói ông Zelensky phải đạt thỏa thuận",
+  "summary_vi": "Ngày 13 tháng 12, Tổng thống Mỹ Donald Trump nói với các phóng viên ở Miami rằng ông Zelensky đang mất người và mất đất nước, nên phải đạt thỏa thuận. Ông Trump cho biết cuộc điện đàm với ông Zelensky hôm thứ Sáu, ngày 12 tháng 12, không căng thẳng. Ông cho rằng ông Putin muốn có thỏa thuận hơn ông Zelensky. Trước đó, Axios đưa tin ông Trump đã nhiều lần lớn tiếng với ông Zelensky trong cuộc gọi này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Zelensky",
+   "Ukraine",
+   "Putin"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "88f386dabe2afad7",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMmJ2LXRwdVgtemtPYjU4WXN0T2VneFJ1WkpmWDRMdGs4Wld5T2FGMnpnTTBMU0FpWTRBcXBCeUZSb2pnaFFwMW1WNWZWQThrUVBOdV80UnVHNU1RakhoQUMwTGVMRllzRGw0VzctVU5hUmVVaEtCN2lsS29vZG56cWVXcHNmRkMyVnBZLVVZSW5ZODRqRldmOUNwWnpUWGFlMDRNR0wxcXNOanA3eHZkZWpMYkZGa3NiOFFmVjVrLURVV2NuanZfZkQzWm1iTTZZeTdxUjdxSjhCUnh2NjdqYnZGRm9EVGJ1TWpqeDVfMUdzQQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T03:56:03+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Giá xăng dầu trưa 13/12: E10 RON 95 còn cách đáy 151 đồng, E5 RON 92 tụt 12.000 đồng từ đỉnh, giá đầy bình ô tô Honda",
+  "title_vi": "Giá xăng dầu trưa 13/12: xăng E10 RON 95 còn cách đáy 151 đồng",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, bài báo cập nhật giá xăng dầu trong nước vào trưa cùng ngày. Tiêu đề cho biết xăng E10 RON 95 còn cách mức đáy 151 đồng, còn xăng E5 RON 92 đã giảm 12.000 đồng so với đỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E10 RON 95",
+   "E5 RON 92"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e81cd7bc89d7cdfd",
+  "url": "https://thanhnien.vn/cong-ty-pouyuen-chi-1000-ti-dong-thuong-tet-cho-hon-40500-cong-nhan-185261213100831584.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T03:50:00+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Công ty PouYuen chi 1.000 tỉ đồng thưởng tết cho hơn 40.500 công nhân",
+  "title_vi": "Công ty PouYuen chi 1.000 tỉ đồng thưởng Tết cho hơn 40.500 công nhân",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, công ty PouYuen Việt Nam chi 1.000 tỉ đồng thưởng Tết 2027 cho công nhân, từ 1 đến 2,2 tháng lương theo 8 bậc thâm niên. Lần đầu tiên sau 30 năm, công ty lì xì từ 300.000 đến 500.000 đồng trong ngày làm việc đầu năm 11 tháng 2 năm 2027. Công nhân nghỉ Tết từ ngày 3 đến hết ngày 10 tháng 2. Từ ngày 1 tháng 1 năm 2027, công ty tăng lương 500.000 đồng mỗi người mỗi tháng.",
+  "category": "thoi-su",
+  "keywords": [
+   "PouYuen",
+   "thưởng Tết",
+   "công nhân",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "540bcc3f6a63b534",
+  "url": "https://thanhnien.vn/bac-si-cuu-duoc-dua-be-tu-tu-cung-cua-nguoi-me-da-qua-doi-o-gaza-185261213094125304.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T03:50:00+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Bác sĩ cứu được đứa bé từ tử cung của người mẹ đã qua đời ở Gaza",
+  "title_vi": "Bác sĩ cứu được đứa bé từ tử cung của người mẹ đã tử vong ở Gaza",
+  "summary_vi": "Sáng sớm ngày 12 tháng 12, một cuộc tấn công của Israel ở phía tây Khan Yunis, miền nam Gaza, làm một người đàn ông và vợ đang mang thai thiệt mạng. Tại Bệnh viện Nasser, các bác sĩ mổ lấy thai khẩn cấp và hồi sức được đứa bé, nhưng bé phải thở máy và rất nguy kịch. Theo AFP, hơn 1.720 người Palestine đã chết tại Gaza kể từ khi ngừng bắn bắt đầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Khan Yunis",
+   "Israel",
+   "Bệnh viện Nasser"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1b245f38b7c53a03",
+  "url": "https://www.vietnamplus.vn/my-tang-cuong-an-ninh-san-sang-cho-hoi-nghi-thuong-dinh-g20-tai-miami-post1154289.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T03:41:51+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Mỹ tăng cường an ninh, sẵn sàng cho Hội nghị Thượng đỉnh G20 tại Miami",
+  "title_vi": "Mỹ tăng cường an ninh cho Hội nghị Thượng đỉnh G20 tại Miami",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Mỹ tăng cường an ninh cho Hội nghị Thượng đỉnh G20 dự kiến diễn ra ngày 14 và 15 tháng 12 tại Miami, bang Florida. Nhiều tuyến đường quanh khu nghỉ dưỡng Trump National Doral bị phong tỏa từ ngày 12 đến 16 tháng 12. Cơ quan Mật vụ Mỹ chủ trì công tác an ninh. Nước chủ nhà đặt ba ưu tiên: giảm gánh nặng quy định, xây dựng chuỗi cung ứng năng lượng và đi đầu về trí tuệ nhân tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Mỹ",
+   "an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "15b5b252b1a86eb7",
+  "url": "https://www.vietnamplus.vn/xuat-khau-han-quoc-lap-ky-luc-nho-bung-no-nhu-cau-ban-dan-post1154286.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T03:28:44+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Xuất khẩu Hàn Quốc lập kỷ lục nhờ bùng nổ nhu cầu bán dẫn",
+  "title_vi": "Xuất khẩu Hàn Quốc lập kỷ lục nhờ nhu cầu bán dẫn tăng mạnh",
+  "summary_vi": "Theo số liệu Cơ quan Hải quan Hàn Quốc công bố ngày 11 tháng 12, xuất khẩu của nước này trong 10 ngày đầu tháng 12 năm 2026 đạt 37,668 tỷ USD, tăng 83,4% so với cùng kỳ năm trước. Xuất khẩu bán dẫn đạt 18,123 tỷ USD, tăng 243,8%, chiếm 48,1% tổng kim ngạch. Xuất khẩu sang Việt Nam tăng 55,3%, đạt khoảng 3,31 tỷ USD. Cán cân thương mại thặng dư 11,129 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "xuất khẩu",
+   "bán dẫn",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "e78a8c636b82d012",
   "url": "https://tuoitre.vn/nvidia-chuyen-sang-hinh-thuc-cho-thue-chip-ai-de-ngan-buon-lau-100261213090953463.htm",
   "source_id": "tuoitre",
@@ -61,6 +321,159 @@
    "Bentiu"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c622f4ee6240cc8f",
+  "url": "http://www.asahi.com/articles/ASVDF0GWGVDFUHBI00CM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-13T03:26:18+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "米中間選挙、下院は民主党36年ぶり大勝で確定 ゲリマンダー通じず",
+  "title_vi": "Bầu cử giữa kỳ Mỹ: Đảng Dân chủ thắng lớn tại Hạ viện lần đầu sau 36 năm",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, báo Asahi Shimbun cho biết kết quả bầu cử giữa kỳ của Mỹ đã được xác nhận, trong đó Đảng Dân chủ giành thắng lợi lớn tại Hạ viện, lần đầu tiên sau 36 năm. Tiêu đề cũng nói việc chia lại khu vực bầu cử có lợi cho một đảng không phát huy tác dụng.",
+  "category": "the-gioi",
+  "keywords": [
+   "bầu cử giữa kỳ Mỹ",
+   "Hạ viện",
+   "Đảng Dân chủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "07f992d76f0054b6",
+  "url": "https://dantri.com.vn/kinh-doanh/gelex-byd-viet-nam-mavin-dang-chuyen-doi-xanh-manh-me-ra-sao-20261212201637219.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T03:26:09+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Gelex, BYD Việt Nam, Mavin... đang chuyển đổi xanh mạnh mẽ ra sao?",
+  "title_vi": "Gelex, BYD Việt Nam, Mavin chuyển đổi xanh ra sao?",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Dân trí cho biết chuyển đổi xanh đang đi vào dây chuyền sản xuất, phương tiện và tài chính của nhiều doanh nghiệp. BYD Việt Nam đã mở rộng lên 10 mẫu xe kể từ khi gia nhập thị trường tháng 7 năm 2024. Tập đoàn Mavin vận hành mô hình khép kín từ nông trại tới bàn ăn.",
+  "category": "kinh-te",
+  "keywords": [
+   "chuyển đổi xanh",
+   "Gelex",
+   "BYD Việt Nam",
+   "Mavin"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "59c7358a5adf6e48",
+  "url": "https://dantri.com.vn/noi-vu/nhung-diem-moi-ve-luong-huu-tro-cap-bao-hiem-xa-hoi-tu-ngay-132027-20261212184800170.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T03:26:00+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Những điểm mới về lương hưu, trợ cấp bảo hiểm xã hội từ ngày 1/3/2027",
+  "title_vi": "Những điểm mới về lương hưu, trợ cấp bảo hiểm xã hội từ ngày 1/3/2027",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Luật Sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội được Văn phòng Chủ tịch nước công bố ngày 11 tháng 12 và có hiệu lực từ ngày 1 tháng 3 năm 2027. Luật bỏ thời hạn 12 tháng của giấy ủy quyền nhận lương hưu. Luật cũng quy định doanh nghiệp nộp hồ sơ chậm gây thiệt hại cho người thụ hưởng phải bồi thường.",
+  "category": "thoi-su",
+  "keywords": [
+   "bảo hiểm xã hội",
+   "lương hưu",
+   "luật sửa đổi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3874a395081a6e6f",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T03:25:13+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Vance warns against the rise of socialism in US",
+  "title_vi": "Phó Tổng thống Mỹ Vance cảnh báo nguy cơ chủ nghĩa xã hội trỗi dậy tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Phó Tổng thống Mỹ JD Vance cảnh báo các lãnh đạo doanh nghiệp rằng nếu không chia sẻ thịnh vượng với người lao động, điều đó có thể thúc đẩy chủ nghĩa xã hội ở Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vance",
+   "Mỹ",
+   "chủ nghĩa xã hội",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d19aeb5633a9dc92",
+  "url": "https://dantri.com.vn/the-gioi/5-diem-mau-chot-voi-ke-hoach-hoa-binh-gaza-sau-thay-doi-quyen-luc-o-israel-20261213102007538.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T03:24:47+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "5 điểm mấu chốt với kế hoạch hòa bình Gaza sau thay đổi quyền lực ở Israel",
+  "title_vi": "5 điểm mấu chốt của kế hoạch hòa bình Gaza sau thay đổi quyền lực ở Israel",
+  "summary_vi": "Ngày 10 tháng 12, ông Gadi Eisenkot, cựu Tổng tham mưu trưởng quân đội Israel, chính thức trở thành Thủ tướng, chấm dứt thời kỳ cầm quyền của ông Benjamin Netanyahu. Chính phủ mới được quốc hội thông qua với 58 phiếu thuận, 50 phiếu chống và 11 phiếu trắng. Ông Eisenkot ủng hộ kế hoạch hòa bình do Mỹ bảo trợ nhưng vẫn yêu cầu giải giáp Hamas. Theo Viện Trung Đông, trong 20 nội dung của kế hoạch, mới có 7 nội dung được thực hiện toàn bộ hoặc một phần.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Gaza",
+   "Hamas",
+   "kế hoạch hòa bình"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98945f1d20fcf8b0",
+  "url": "https://dantri.com.vn/kinh-doanh/dang-sau-lan-song-loat-ngan-hang-o-at-tang-von-hon-5-ty-usd-20261213094427654.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T03:22:29+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Đằng sau làn sóng loạt ngân hàng ồ ạt tăng vốn hơn 5 tỷ USD",
+  "title_vi": "Làn sóng ngân hàng tăng vốn hơn 5 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, SSI Research ước tính từ quý IV đến năm 2027 có 8 ngân hàng lên kế hoạch phát hành cổ phiếu, tổng giá trị 143.830 tỷ đồng, khoảng 5,4 tỷ USD. HDBank đưa ra hai phương án tăng vốn, gồm chuyển đổi trái phiếu và chào bán riêng lẻ, với tối đa khoảng 977 triệu cổ phiếu. Ngân hàng SHB được chấp thuận nâng vốn điều lệ từ 45.942 tỷ đồng lên 53.228 tỷ đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân hàng",
+   "tăng vốn",
+   "HDBank",
+   "SHB",
+   "SSI Research"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "124ef49eb9b953b2",
+  "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-13T03:14:13+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+  "title_vi": "Ông Trump về khả năng hành động quân sự với Cuba: \"Tôi chưa nghĩ đến\", nhưng \"sẽ có chuyện xảy ra trong tương lai không xa\"",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, Tổng thống Mỹ Donald Trump nói chưa nghĩ đến hành động quân sự nhằm vào Cuba. Tuy nhiên, ông cảnh báo sẽ có chuyện xảy ra trong tương lai không xa trước sự sụp đổ kinh tế của hòn đảo. El País cho biết ông hiện loại trừ một cuộc can thiệp quân sự sắp xảy ra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Cuba",
+   "Mỹ"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -129,6 +542,28 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dae47f8ccca693bf",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYW5sRkFmMVpyd2RERGJpWXRvT0tJUEJwWDBNX2RuemQ3U1J2RkNFWUQ2MC04TXJmZkM5aWZ4TW8tdTYtX2trc0lzNk5TMVk3ajlzUVAzX0JwRXhKMEZYNjBVRFVZYmtTc21yczRlVVVENkZPYW53b3dXa3VOc2dYcnFjZ3Z5UDg2aUdoSnIxOFpUU1FLRnpUanpUMVRUQlM2c0FOaFJCUFg?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T02:43:13+00:00",
+  "fetched_at": "2026-12-13T04:27:21.443749+00:00",
+  "title_orig": "TP Đồng Nai quy định thời gian bán lẻ xăng dầu trên cao tốc, quốc lộ",
+  "title_vi": "TP Đồng Nai quy định thời gian bán lẻ xăng dầu trên cao tốc, quốc lộ",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, thành phố Đồng Nai đã có quy định về thời gian bán lẻ xăng dầu trên các tuyến cao tốc và quốc lộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "xăng dầu",
+   "bán lẻ",
+   "cao tốc"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -217,7 +652,18 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234173",
+    "title_orig": "Russia is G20 member, and Zelensky’s not, Trump says"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -1184,6 +1630,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
     "title_orig": "Israelis hold rival rallies for and against Eisenkot’s new government"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/tel-aviv-israels-polizei-setzt-wasserwerfer-gegen-demonstranten-ein-a-3fe2a18c-0fae-4bff-871c-5d4ce8b1cd26#ref=rss",
+    "title_orig": "Tel Aviv: Israels Polizei setzt Wasserwerfer gegen Demonstranten ein"
    }
   ],
   "focus": false,
@@ -1229,7 +1680,13 @@
    "VAR"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-thao/cong-nghe-var-gay-buc-xuc-bien-dai-chien-man-city-va-chelsea-thanh-tro-he-20261213101109742.htm",
+    "title_orig": "Công nghệ VAR gây bức xúc, biến đại chiến Man City và Chelsea thành trò hề"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1602,6 +2059,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Haiti: Gang violence near capital city sees thousands evacuated"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+    "title_orig": "Haiti evacuates thousands from city near capital as forces battle gangs"
    }
   ],
   "focus": false,
@@ -2158,6 +2620,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
     "title_orig": "G20 summit: US downplays expectations for Trump-Xi dinner"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/he-lo-van-de-tong-thong-my-va-chu-tich-trung-quoc-thao-luan-ben-le-g20-20261213103850212.htm",
+    "title_orig": "Hé lộ vấn đề Tổng thống Mỹ và Chủ tịch Trung Quốc thảo luận bên lề G20"
    }
   ],
   "focus": false,
@@ -2493,6 +2960,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/houthi-a-rap-xe-ut-tap-kich-dap-tra-lan-nhau-xung-dot-leo-thang-20261213063326134.htm",
     "title_orig": "Houthi - Ả rập Xê út tập kích đáp trả lẫn nhau, xung đột leo thang"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/houthi-tuyen-bo-tien-hanh-5-chien-dich-nham-vao-cac-muc-tieu-cua-saudi-arabia-100261213104028389.htm",
+    "title_orig": "Houthi tuyên bố tiến hành 5 chiến dịch nhằm vào các mục tiêu của Saudi Arabia"
    }
   ],
   "focus": false,
