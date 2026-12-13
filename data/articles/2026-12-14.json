@@ -1,5 +1,98 @@
 [
  {
+  "id": "7a3fd0c36cc72713",
+  "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-tap-doan-tai-my-185261214012325979.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T22:41:00+00:00",
+  "fetched_at": "2026-12-13T22:47:33.766079+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp lãnh đạo các công ty, tập đoàn tại Mỹ",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp lãnh đạo các công ty, tập đoàn tại Mỹ",
+  "summary_vi": "Ngày 13 tháng 12 (giờ địa phương), tại thành phố Miami, Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm đã tiếp lãnh đạo các công ty, tập đoàn của Mỹ. Ông hoan nghênh việc Moderna và Công ty cổ phần Vacxin Việt Nam (VNVC) ký bản ghi nhớ hợp tác trong lĩnh vực y tế và công nghệ sinh học. Với Boeing, ông đánh giá cao hợp tác thương mại lâu dài với các hãng hàng không Việt Nam và nhấn mạnh việc chuyển cam kết thành kết quả thực tế, bảo đảm chất lượng và tiến độ bàn giao tàu bay.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Mỹ",
+   "Moderna",
+   "VNVC",
+   "Boeing"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-cac-cong-ty-tap-doan-tai-hoa-ky-post1154381.vnp",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp các công ty, tập đoàn tại Hoa Kỳ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5e16e2b0622448b8",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb0tzT1NVQjVMb2RJUThIdUdtTUhtN1VhaTk4QVJzR2dIdjlUQ1hlZGJpekdkcmVLWXNSMUd0cnZXYXFibm1yUWtaYlM0b3BUT1BxdHNtbTZIWHRRbHdVWDJySWJpNXlfWVhxWXFhNDFqUmFLcHpTaWRiRW1UM2djbXR3djl0ZWNUTF9CSFB6MDdWWHhkaS1lN2ZtekhxY3N6ZS1IVnNSUQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T22:40:27+00:00",
+  "fetched_at": "2026-12-13T22:47:33.766079+00:00",
+  "title_orig": "Giá xăng dầu hôm nay (14-12): Giá dầu thế giới có xu hướng giảm",
+  "title_vi": "Giá xăng dầu ngày 14-12: giá dầu thế giới có xu hướng giảm",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu thế giới có xu hướng giảm. Bài báo cập nhật giá xăng dầu trong ngày 14 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "8364cadc5fd192d1",
+  "url": "https://dantri.com.vn/suc-khoe/benh-vien-o-tphcm-ngay-nao-cung-co-3-5-ca-hiv-moi-chuyen-gia-noi-gi-20261213184257028.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T22:30:00+00:00",
+  "fetched_at": "2026-12-13T22:47:33.766079+00:00",
+  "title_orig": "Bệnh viện ở TPHCM ngày nào cũng có 3-5 ca HIV mới: Chuyên gia nói gì?",
+  "title_vi": "Bệnh viện ở TPHCM ngày nào cũng có 3-5 ca HIV mới: Chuyên gia nói gì?",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, một bệnh viện tuyến cuối ở TPHCM ngày nào cũng ghi nhận 3-5 ca nhiễm HIV mới vào điều trị, hầu hết phát hiện muộn. Theo Trung tâm Kiểm soát bệnh tật TPHCM, trong 6 tháng đầu năm toàn thành phố phát hiện 1.236 ca mới, 64% thuộc nhóm nam quan hệ tình dục đồng giới. TPHCM quản lý hơn 66.000 người nhiễm còn sống, hơn 61.000 người đang điều trị ARV. Tỷ lệ tử vong tại khoa Nhiễm E, Bệnh viện Bệnh nhiệt đới TPHCM, dưới 20%.",
+  "category": "suc-khoe",
+  "keywords": [
+   "HIV",
+   "TPHCM",
+   "Bệnh viện Bệnh nhiệt đới",
+   "ARV"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5fc7fb940661943",
+  "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T22:29:02+00:00",
+  "fetched_at": "2026-12-13T22:47:33.766079+00:00",
+  "title_orig": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+  "title_vi": "Vì sao ông Lula gặp ông Tập, ông Carney và bà Sheinbaum bên lề G20 của ông Trump?",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổng thống Brazil Lula đã xác nhận các cuộc hội đàm với Trung Quốc và một cuộc gặp ba bên với Canada và Mexico. Hiện chưa có lịch gặp riêng với ông Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lula",
+   "Brazil",
+   "G20",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "58ec6284ee8469ee",
   "url": "https://www.vietnamplus.vn/ninh-binh-nuoc-rut-hoan-thanh-du-toan-thu-ngan-sach-nam-2026-post1154345.vnp",
   "source_id": "vietnamplus",
@@ -258,6 +351,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDR5UUhHMV9Zbllrbk9ERkhqMW1HWVpkcXdvRUNSTEVtanNQQ0gxUUtYRVA2aFU1UXNhanppeVMtTE15UGl0Z2ZDanY4V2ZWTkNyX1Q2U1FjQTNFZWZiNkthX1NBTF9BLTQzWkgwTXhxQTUyUUdHM1JZXzhndnhvX2toOVBkakpXSHU0bzBqQzljcWI1VU5OVFRzbnUtYS1FZ3hSTGRuNG9McnVtb180?oc=5",
     "title_orig": "Shocked survivors rebuild after blast shatters Serbian suburb"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/serbia-dieu-tra-vu-no-nha-may-tham-khoc-18526121320462537.htm",
+    "title_orig": "Serbia điều tra vụ nổ nhà máy thảm khốc"
    }
   ],
   "focus": false,
@@ -655,6 +753,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
     "title_orig": "Israel's Eisenkot expected to meet Trump in Florida later this month"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
+    "title_orig": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say"
    }
   ],
   "focus": false,
