@@ -5264,6 +5264,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzZWaUdQQWs3MU1fd1pybHVwV21QSFRPVTU0cHNkR1VOaUNBSnJidk4wVkx4S091NlNvUlJzVFdCNmo0N0JFa0tJeDRsNDRhamptN2xtbWd2NnBWVU1feFB3UG5WM1VGS3FZNGhsT3ZhMFRmLUQ5LVNwWGppbEVtQURwWm5JOFU?oc=5",
     "title_orig": "Milwaukee police responding to shooting with ‘multiple’ victims at Islamic center"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUZkeDhHbUlrazZjR2szV2o2WVFqS3RpMVVKOEFMMmNnNEU4SVZQc3VZTU1nWVBjRzBCSWdBOFdpZHQweVI3MmlpaURiV2dGX1hlNHhGMW9RdEttcV9HMVRXaFJ0dVlGR0V6VlRyODhUV0V6cXo1T29CN0I4VDFEWnFfNm1fUU4wc0l6bENJbWZzbldaZTRJYXhlT1BtZXJqbGVObmZkem04a2JTb1htTHZwS3d1SE15ejRyT2Jn?oc=5",
+    "title_orig": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims"
    }
   ],
   "focus": false,
@@ -5362,6 +5367,16 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2234171",
     "title_orig": "Netanyahu says Saturday’s riots in Tel Aviv marked start of his struggle for power"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/iran-noi-gi-khi-ong-netanyahu-mat-chuc-thu-tuong-israel-185261213110301772.htm",
+    "title_orig": "Iran nói gì khi ông Netanyahu mất chức thủ tướng Israel?"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-13/netanyahu-batalla-para-que-eisenkot-sea-un-breve-parentesis-en-su-reinado.html",
+    "title_orig": "Netanyahu batalla para que Eisenkot sea un breve paréntesis en su reinado"
    }
   ],
   "focus": false,
