@@ -1,5 +1,182 @@
 [
  {
+  "id": "51f580e10f82a2e2",
+  "url": "https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains",
+  "source_id": "nikkei",
+  "published_at": "2026-12-13T20:27:24.402355+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "US and India should invest together to break China's grip on supply chains",
+  "title_vi": "Mỹ và Ấn Độ nên cùng đầu tư để phá thế kìm kẹp của Trung Quốc trong chuỗi cung ứng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, bài viết trên Nikkei Asia cho rằng Mỹ và Ấn Độ nên cùng đầu tư để phá vỡ sự kiểm soát của Trung Quốc đối với chuỗi cung ứng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "Ấn Độ",
+   "Trung Quốc",
+   "chuỗi cung ứng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b8f6d1257786cb0a",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbHZGUzIwWnVScDJReEp0eXcycDAzaVJVVFUzdVpyNHlQX21nRlJIVU1GVlFYejZONS01Z05QOEJNWUtBdEFIS0Q2cmxqWjRMVi1JTjk5aVpyUkEyNHJnVXU1ek55S1BaY0twdTRUaGpDWEJfZUdkNVpmcjhQcWpXNmhsaVJwd2JYNERmLVR5dUlRRzZrdkRFdFpXVW5yWmp6Z1J0YjRwUE9XelRKZElVWWpCbVRwcVh6R3c?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-13T20:21:43+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "BP's US shale unit reaches agreement with SOCAR for natural gas assets",
+  "title_vi": "Đơn vị dầu đá phiến Mỹ của BP đạt thỏa thuận với SOCAR về tài sản khí đốt",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Reuters cho biết đơn vị dầu đá phiến tại Mỹ của tập đoàn BP đã đạt thỏa thuận với công ty SOCAR liên quan đến các tài sản khí tự nhiên.",
+  "category": "kinh-te",
+  "keywords": [
+   "BP",
+   "SOCAR",
+   "khí tự nhiên",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a2cbee404d5209b",
+  "url": "https://oilprice.com/Energy/Energy-General/Britains-Energy-Storage-Push-Risks-Deepening-Dependence-on-China.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-13T20:00:00+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Britain’s Energy Storage Push Risks Deepening Dependence on China",
+  "title_vi": "Anh thúc đẩy lưu trữ năng lượng, nguy cơ phụ thuộc thêm vào Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Anh đã phê duyệt hỗ trợ tài chính cho nhiều dự án lưu trữ năng lượng có liên quan đến Trung Quốc, dù có lo ngại về rủi ro can thiệp từ nước ngoài. Ngày 4 tháng 12, cơ quan quản lý Ofgem xác nhận cả 16 dự án trong danh sách rút gọn, tổng công suất khoảng 7,6 gigawatt, được hỗ trợ theo cơ chế trần và sàn. Mười một dự án pin lithium-ion vượt các dự án công nghệ do Anh phát triển nhờ chi phí thấp. Trung Quốc sản xuất khoảng 80 phần trăm pin của thế giới.",
+  "category": "kinh-te",
+  "keywords": [
+   "Anh",
+   "Ofgem",
+   "lưu trữ năng lượng",
+   "Trung Quốc",
+   "pin lithium-ion"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "43a11596aaed2369",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T19:50:40+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Are altered allegiances affecting the Ukraine war?",
+  "title_vi": "Quan hệ ngoại giao Mỹ, Nga, Ukraine đang thay đổi",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Al Jazeera đặt câu hỏi liệu việc thay đổi liên minh có ảnh hưởng đến cuộc chiến ở Ukraine hay không. Bài cho biết quan hệ ngoại giao giữa Mỹ, Nga và Ukraine đang có những dịch chuyển.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Mỹ",
+   "ngoại giao"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "54d7acc15da2cb83",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377917/republicans-win-louisiana-run-offs-settle-final-balance-us-house",
+  "source_id": "scmp",
+  "published_at": "2026-12-13T19:48:20+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Republicans win Louisiana run-offs to settle final balance in US House",
+  "title_vi": "Đảng Cộng hòa thắng hai vòng bầu cử bổ sung ở Louisiana, chốt cán cân Hạ viện Mỹ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, đảng Cộng hòa thắng hai cuộc bầu cử vòng hai vào cuối tuần cho các ghế Hạ viện Mỹ tại Louisiana. Truyền thông Mỹ dự báo ông Gabe Firment thắng ở khu vực bầu cử số 5 và ông Blake Miguez thắng ở khu vực số 6, gồm Baton Rouge. Kết quả chốt cán cân cuối cùng của Hạ viện, trong đó đảng Dân chủ chiếm đa số 85 ghế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Louisiana",
+   "Hạ viện Mỹ",
+   "Cộng hòa",
+   "bầu cử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "009ee34a540fc704",
+  "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-13T19:33:17+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Claude users’ biggest request is AI safety",
+  "title_vi": "Người dùng Claude đề nghị Anthropic ưu tiên an toàn AI",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Anthropic công bố kết quả khảo sát 490.074 người dùng Claude và Claude Code về tác động của AI và mong muốn của họ với công ty. Đề nghị phổ biến nhất là phát triển AI an toàn hơn, chiếm 32 phần trăm, tiếp theo là cải thiện khả năng tiếp cận AI, 27 phần trăm. Anthropic thừa nhận mẫu khảo sát không đại diện cho công chúng và có thiên lệch do người tham gia tự chọn. Người dùng từ 180 quốc gia trả lời; nước càng giàu càng muốn AI an toàn hơn, nước càng nghèo càng cho rằng AI quá đắt.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "an toàn AI",
+   "khảo sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc060f5b90b44134",
+  "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-13T19:30:08+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
+  "title_vi": "Steve Witkoff và Jared Kushner, hai đặc phái viên của ông Trump về xung đột Ukraine",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Le Monde cho biết hội nghị G20 họp từ thứ Hai tại Miami, nơi hai đặc phái viên của ông Donald Trump là Steve Witkoff và Jared Kushner tiến hành phần lớn các cuộc thảo luận. Báo này đánh giá thành tích của họ rất khiêm tốn, nhất là về Ukraine, và nhận định hai doanh nhân này nổi bật ở sự gần gũi với Moscow.",
+  "category": "the-gioi",
+  "keywords": [
+   "Witkoff",
+   "Kushner",
+   "Trump",
+   "Ukraine",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b17c5a47b8a22422",
+  "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-13T19:30:00+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+  "title_vi": "Tái định vị hình ảnh Israel: huyền thoại về ông Eisenkot “ôn hòa”",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Al Jazeera cho rằng ông Gadi Eisenkot, người sắp làm thủ tướng Israel, đang được khắc họa như sự cứu rỗi của Israel. Bài viết đặt nghi vấn về hình ảnh “ôn hòa” đó.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "thủ tướng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "931272de7132511b",
   "url": "https://tass.com/emergencies/2234319",
   "source_id": "tass",
@@ -38,7 +215,13 @@
    "Florida"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
+    "title_orig": "Israel's Eisenkot expected to meet Trump in Florida this month, officials say"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -341,6 +524,27 @@
   "perspectives": null
  },
  {
+  "id": "54d54e51a09a26f0",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlFnLVhwQmR5QmlTNWRqWGdvbXVWMTlpeWozTmRudVlKOW91SzNPQ1AxWWM2MTY0cVFxMlNqRGRNb0VqVGFJUGNoT29OeVA5ZTlfRGpZSkVVLW40ZTBCa1BfcE9aNGxyMHdwUlFtNE9FUkZiYk45Sk9ReDh1SHFSU2E1VTMxcnYzS2JhU2Q0V0tGTkRTUDFpNzI1SzNDUi1ncDJmX3ZaeUxFYURFLUE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-13T17:05:30+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Armed clashes disrupt MSF operations at Congo displacement camp",
+  "title_vi": "Xung đột vũ trang làm gián đoạn hoạt động của MSF tại trại tản cư ở Congo",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Reuters cho biết các cuộc đụng độ vũ trang đã làm gián đoạn hoạt động của tổ chức Bác sĩ không biên giới (MSF) tại một trại tản cư ở Congo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Congo",
+   "MSF",
+   "trại tản cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "b1cde6c15d2aa71d",
   "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
   "source_id": "aljazeera",
@@ -511,6 +715,28 @@
     "title_orig": "Gaza : quatre morts, dont une fillette de sept ans, dans des tirs israéliens"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b94b10caca1d478f",
+  "url": "https://www.france24.com/en/live-news/20261213-ten-year-old-girl-holocaust-survivors-the-bondi-beach-victims",
+  "source_id": "france24",
+  "published_at": "2026-12-13T16:05:24+00:00",
+  "fetched_at": "2026-12-13T20:27:24.402355+00:00",
+  "title_orig": "Ten-year-old girl, Holocaust survivors: the Bondi Beach victims",
+  "title_vi": "Các nạn nhân vụ xả súng bãi biển Bondi, từ bé gái 10 tuổi đến người sống sót sau thảm sát Holocaust",
+  "summary_vi": "Theo tin đăng ngày 13 tháng 12, vụ xả súng nhằm vào buổi lễ Hanukkah của cộng đồng Do Thái tại bãi biển Bondi, Australia, đã tròn một năm vào thứ Hai. Vụ tấn công làm 15 người chết, và tháng trước một phụ nữ lớn tuổi trở thành nạn nhân thứ 16 do biến chứng từ vết thương. Kẻ nổ súng Sajid Akram, 50 tuổi, bị cảnh sát bắn chết. Con trai ông, Naveed, 25 tuổi, bị truy tố nhiều tội danh, gồm khủng bố và 15 tội giết người. Các nạn nhân tuổi từ 10 đến 90.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bondi",
+   "Australia",
+   "xả súng",
+   "Hanukkah"
+  ],
+  "importance": 6,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
