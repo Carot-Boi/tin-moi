@@ -1,5 +1,246 @@
 [
  {
+  "id": "06bb9ace852e9b9d",
+  "url": "https://www.npr.org/2026/12/14/nx-s1-6078187/un-sounds-alarm-over-rising-civilian-deaths-in-ukraine",
+  "source_id": "npr",
+  "published_at": "2026-12-14T23:24:06+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "UN sounds alarm over rising civilian deaths in Ukraine",
+  "title_vi": "Liên Hợp Quốc báo động thương vong dân thường ở Ukraine tăng mạnh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Liên Hợp Quốc cảnh báo cuộc chiến của Nga ở Ukraine đang gây thiệt hại về người cao nhất kể từ năm 2022. Thương vong dân thường tăng 76% trong sáu tháng qua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Ukraine",
+   "Nga",
+   "dân thường"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "2115cd2513dd15fc",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdU4zc3k0MGZWeTB6bU9pc2hOUDRIaVRXeVRtVkhhd2w4SWtFRTY5dVNVNnZxdDEtTC1fTzVxMXZONDMwVTV3cV9TbHJFZlZyTU4yNnlWR2NGZWFTTjdQaHBBUXVQNTJxNm82YzdVbVVlZmRxT3phcHpQVlVQQjVjZGIzVkg2R1Z1VWVVUWtlQkJpSkNiRkgteUtKTVR6ZDJSN2xYZ24wLWtiWktuX2FyWnFuMG03bVNCYmZMckptNGh5Ul9hRlRaWXZ3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T23:18:11+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 15/12: Dầu thế giới tăng nhẹ, trong nước chờ điều chỉnh",
+  "title_vi": "Giá xăng dầu ngày 15/12: dầu thế giới tăng nhẹ, trong nước chờ điều chỉnh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá dầu thế giới tăng nhẹ, còn giá xăng dầu trong nước đang chờ kỳ điều chỉnh tiếp theo.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu thế giới",
+   "điều chỉnh giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "7d17fb698a0a273f",
+  "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-14T23:13:28+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+  "title_vi": "Kodiak AI chạy xe tải không người lái thương mại trên đường cao tốc",
+  "summary_vi": "Ngày 14 tháng 12, công ty xe tải tự lái Kodiak AI cho biết một xe tải không người lái của hãng đang chở hàng mỗi ngày cho Ikea trên đoạn cao tốc ở bang Texas, không có nhân viên an toàn trên xe. Hiện hãng chỉ có một xe chạy tuyến Interstate 45 giữa Dallas và Houston, và đặt mục tiêu có năm xe vào cuối năm 2026. Từ ngày 5 tháng 12, xe không còn người lái an toàn. Kodiak nay cạnh tranh trực tiếp với Aurora, hãng cũng chạy vận tải thương mại không người lái ở Texas.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Kodiak AI",
+   "xe tải tự lái",
+   "Ikea",
+   "Texas",
+   "Aurora"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0e92a6c8985cbc00",
+  "url": "https://thanhnien.vn/sua-mon-tich-hop-du-kien-cua-bo-gd-dt-va-mong-muon-cua-nha-giao-185261214220243865.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T23:03:00+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Sửa môn tích hợp: Dự kiến của Bộ GD-ĐT và mong muốn của nhà giáo",
+  "title_vi": "Sửa môn tích hợp: dự kiến của Bộ GD-ĐT và mong muốn của nhà giáo",
+  "summary_vi": "Từ ngày 10 đến 14 tháng 12, Bộ Giáo dục và Đào tạo tổ chức phiên họp các ban chỉnh sửa chương trình môn học trong Chương trình giáo dục phổ thông 2018. Theo phương án đang nghiên cứu, môn lịch sử và địa lý ở THCS sẽ tách thành hai môn độc lập. Môn khoa học tự nhiên có thể vẫn tích hợp, nhưng xem lại các mạch tích hợp: lớp 6 và 7 một giáo viên dạy cả môn, lớp 8 và 9 phân công tùy điều kiện thực tế. Nhiều trường hiện dạy ghép cơ học do giáo viên phần lớn được đào tạo theo từng môn riêng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ GD-ĐT",
+   "môn tích hợp",
+   "THCS",
+   "Chương trình 2018"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "930ba8642adb3d0e",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tham-du-hoi-nghi-thuong-dinh-g20-nam-2026-post1154349.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T23:02:17+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự Hội nghị Thượng đỉnh G20 năm 2026",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự Hội nghị Thượng đỉnh G20 năm 2026",
+  "summary_vi": "Sáng 14 tháng 12 năm 2026, giờ địa phương, Hội nghị Thượng đỉnh G20 khai mạc tại thành phố Miami, bang Florida, Hoa Kỳ. Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự hội nghị với tư cách khách mời.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "G20",
+   "Miami",
+   "Hoa Kỳ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6bb1aa1a1703bcc4",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Shale-Oil-Bet-Pays-Off.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "China’s Shale Oil Bet Pays Off",
+  "title_vi": "Trung Quốc đẩy mạnh khai thác dầu đá phiến",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, PetroChina dự báo sản lượng dầu đá phiến của Trung Quốc sẽ vượt 10 triệu tấn mỗi năm, nhưng chưa nêu mốc thời gian. Năm ngoái, sản lượng đạt 8,5 triệu tấn, tương đương khoảng 170.000 thùng mỗi ngày và gấp tám lần năm 2018. Con số này còn nhỏ so với sản lượng dầu trong nước khoảng 5,5 triệu thùng mỗi ngày. Trung Quốc ước tính có khoảng 32 tỷ thùng dầu đá phiến, đứng thứ ba thế giới.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "dầu đá phiến",
+   "PetroChina"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4c2ceb0500a31cd9",
+  "url": "https://thanhnien.vn/gia-vang-co-con-quay-dau-di-len-185261214221026956.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Giá vàng có còn quay đầu đi lên?",
+  "title_vi": "Giá vàng có còn quay đầu đi lên?",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, ngày 14 tháng 12 giá vàng thế giới giảm khoảng 24 USD, còn xấp xỉ 3.703 USD một ounce. Giá đã giảm gần 15% so với đầu tháng 1 và khoảng 34% so với đỉnh kỷ lục 5.595 USD ngày 28 tháng 1. Ngân hàng UBS hạ dự báo giá vàng cuối năm 2026 xuống 4.250 USD một ounce, do lãi suất thực tăng; ngày 9 tháng 12 Fed tăng lãi suất thêm 25 điểm cơ bản lên 4 đến 4,25%. Hội đồng Vàng thế giới cho rằng năm 2027 giá có thể dao động khoảng 5% so với cuối tháng 11.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "UBS",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e895b1bfa57c7f42",
+  "url": "https://thanhnien.vn/thi-truong-am-dam-vi-sao-thu-tu-dat-tang-manh-185261214205357955.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Thị trường ảm đạm, vì sao thu từ đất tăng mạnh?",
+  "title_vi": "Thị trường bất động sản ảm đạm nhưng thu từ đất vẫn tăng mạnh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Bộ Tài chính cho biết lũy kế 10 tháng năm 2026, thu ngân sách nhà nước đạt 2,43 triệu tỷ đồng, tăng 11% so với cùng kỳ năm 2025. Riêng thu từ nhà, đất đạt 479.000 tỷ đồng, tăng 7,4%, trong đó tiền sử dụng đất gần 399.000 tỷ đồng. Con số này tăng trong lúc thị trường bất động sản ảm đạm, giao dịch chững lại. Ông Lê Hoàng Châu, Chủ tịch Hiệp hội Bất động sản TP.HCM, cho rằng khung pháp luật mới sẽ tác động tích cực đến thị trường. Tiến sĩ Trần Việt Anh cho rằng đây không phải nghịch lý, vì khó khăn của thị trường chủ yếu đến từ các điểm nghẽn về thể chế và thủ tục.",
+  "category": "kinh-te",
+  "keywords": [
+   "thu ngân sách",
+   "bất động sản",
+   "tiền sử dụng đất",
+   "Bộ Tài chính",
+   "HoREA"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "955363872977e6a9",
+  "url": "https://en.yna.co.kr/view/AEN20261215000751315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T22:56:28+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "(LEAD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
+  "title_vi": "Triều Tiên coi cuộc họp răn đe hạt nhân Hàn – Mỹ là động lực tăng cường vũ khí hạt nhân",
+  "summary_vi": "Ngày 15 tháng 12, Triều Tiên cho biết cuộc họp răn đe hạt nhân gần đây giữa Seoul và Washington tạo thêm động lực để đẩy nhanh chương trình hạt nhân. Phát biểu được đưa qua hãng thông tấn trung ương Triều Tiên, của ông Kim Jong-sik, thành viên Quân ủy Trung ương đảng Lao động. Ông nói lãnh đạo Kim Jong-un đã thăm một căn cứ vũ khí hạt nhân lớn, và vấn đề này sẽ là nội dung quan trọng tại hội nghị toàn thể của đảng vào cuối năm. Trước đó, Hàn Quốc và Mỹ tái khẳng định mục tiêu phi hạt nhân hóa Triều Tiên tại cuộc họp lần thứ bảy của Nhóm Tham vấn Hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Hàn Quốc",
+   "Mỹ",
+   "hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d247623a3a5e9640",
+  "url": "https://thanhnien.vn/xu-ly-the-nao-voi-hon-380000-xe-chua-sang-ten-185261215000840429.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T22:43:00+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Xử lý thế nào với hơn 380.000 xe chưa sang tên?",
+  "title_vi": "Hơn 380.000 xe mua bán chưa sang tên, xử lý thế nào?",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Cục Cảnh sát giao thông thuộc Bộ Công an cho biết đến ngày 14 tháng 11 năm 2026, cả nước có hơn 84 triệu phương tiện đã đăng ký. Qua đợt làm sạch dữ liệu, cục ghi nhận hơn 380.000 trường hợp người dân khai báo đã mua bán xe nhưng chưa sang tên. Theo luật Trật tự, an toàn giao thông đường bộ năm 2024, người bán phải thu hồi đăng ký, biển số, còn người mua phải đăng ký sang tên. Bộ Công an chỉ đạo rà soát dữ liệu, người dân có thể kê khai qua công an cơ sở hoặc ứng dụng VNeTraffic.",
+  "category": "thoi-su",
+  "keywords": [
+   "sang tên xe",
+   "Cục CSGT",
+   "Bộ Công an",
+   "VNeTraffic"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6c99bd13759ff5ae",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T22:30:37+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Qatar’s PM says country is committed to being an investor and mediator",
+  "title_vi": "Thủ tướng Qatar: Qatar cam kết là nhà đầu tư và bên hòa giải quốc tế",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, tại hội nghị thượng đỉnh G20, Thủ tướng Qatar khẳng định nước này cam kết giữ vai trò nhà đầu tư và bên hòa giải trên trường quốc tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Qatar",
+   "G20",
+   "hòa giải"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4c33012d472187c8",
   "url": "https://tuoitre.vn/viet-nam-va-my-chinh-thuc-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-cong-bang-va-can-bang-10026121422320676.htm",
   "source_id": "tuoitre",
@@ -27,6 +268,26 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
     "title_orig": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/viet-nam-va-my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-cong-bang-va-can-bang-185261215060558246.htm",
+    "title_orig": "Việt Nam và Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/viet-nam-hoa-ky-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-cong-bang-va-can-bang-post1154350.vnp",
+    "title_orig": "Việt Nam-Hoa Kỳ ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng công bằng và cân bằng"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/viet-nam-va-my-chinh-thuc-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-20261215060132901.htm",
+    "title_orig": "Việt Nam và Mỹ chính thức kết thúc đàm phán Hiệp định Thương mại đối ứng"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUxaazUyN2lKRTJyS21aN1d0c2F4S0pGNnJ4bGVHLW5hSXhXekxHNTZoNVNGY3k0OGxnZmNSOEQ1ZjFmMkZKSGhGZ2hqQmwtT3dBSHJtUkliR2VTNkl3TVlqaUd5QnphZDFGeVlPdWpEZ1FXWDNOcS1IVlRxSzhnb2JjazFScG5pWThuUjJCVHhzY0hVd25yNg?oc=5",
+    "title_orig": "Trump, Vietnamese president Lam sign trade agreement"
    }
   ],
   "focus": false,
@@ -53,6 +314,71 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0194bfc64d68318b",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2tneGs0QkVHRkNFekp0MkhmNm1oWi1iakpjRHpFYndwRERJTV9BSzlMQzR2TGFhTnZ1Y3g3djAxUWd5Uno3eXYtVV84b1JUS3FSeWZDblk3MmRyRG9qNzRqLWRWU09qRjBvX1U0SFVzWXlERVVnMDRVd1Q1VmVCSnBPc1J5WjVadWluX3Q4VHVNdWtrYmlfRXNudlpDeUViaEFwTkh0OHdITlEwQXVzTWQ2a2wtLTNUNkZmek5maURRZXc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T22:25:41+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Congress approves legislation to lift US ban on supersonic airplanes",
+  "title_vi": "Quốc hội Mỹ thông qua dự luật dỡ bỏ lệnh cấm máy bay siêu thanh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), Reuters đưa tin Quốc hội Mỹ đã thông qua dự luật nhằm dỡ bỏ lệnh cấm máy bay siêu thanh tại Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "máy bay siêu thanh",
+   "lệnh cấm"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d4ea1d4865c07ce",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMlJleHZEeC1aSmo0TjB4TG9yemtNVEdhRGVZeWwyRlh6WWxXeDE0VE5vaWtGNW9hZFFCb3o5X2FCcWpBbFhOU0dIdDhPX21oOUYyejRLcGw4YTYwSWZYYlZPVjVYdDZlYkppZV9XLWUtY1NPTFNZd0ZvbVVsY2cxV253?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-14T22:23:21+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "12 Republican states join Trump critics to sue administration over prediction markets",
+  "title_vi": "12 bang của đảng Cộng hòa cùng giới chỉ trích ông Trump kiện chính quyền về thị trường dự đoán",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), CNN đưa tin 12 bang do đảng Cộng hòa nắm quyền đã cùng những người chỉ trích ông Trump kiện chính quyền liên quan đến thị trường dự đoán.",
+  "category": "the-gioi",
+  "keywords": [
+   "thị trường dự đoán",
+   "Trump",
+   "các bang Mỹ",
+   "kiện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4626e2ead553fb13",
+  "url": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T22:21:49+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "US lawmakers, advocates push for reforms to prevent military suicides",
+  "title_vi": "Nghị sĩ Mỹ và các nhóm vận động thúc đẩy cải cách phòng ngừa tự tử trong quân đội",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Hải quân Mỹ thừa nhận có 124 vụ toan tự tử kể từ khi cuộc chiến với Iran bắt đầu. Điều này làm dấy lên câu hỏi về chăm sóc sức khỏe tâm thần, và các nghị sĩ cùng nhóm vận động đang thúc đẩy cải cách.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hải quân Mỹ",
+   "Iran",
+   "tự tử",
+   "sức khỏe tâm thần"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -107,6 +433,27 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "48c2c0389f52df56",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ1B1UWRGQ3VWRWw2dG53QzVOODVQRDZsOXQxWnkxMFRWZEtqTElsckpkQjE5b2NTa1ZYYjc0LXVmNk9scDFlNGZqbzdrX1JFbEpzbDl0Z1VueHRDN1JsX1N5U0FjYzZFQTFUN01vZnVELXRNZmo0Q05TT2Naemg5TTBUS0M2ajJXMm5NWDJLTUZsTUJRbEcxV0FYb1ZyUWVCSDZDR3ln?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T22:06:33+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "COMMENTARY: Trading Day: AI gloom thickens",
+  "title_vi": "Bình luận Reuters: Lo ngại về trí tuệ nhân tạo ngày càng tăng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), mục bình luận thị trường Trading Day của Reuters có tiêu đề cho rằng tâm lý bi quan về trí tuệ nhân tạo đang dày lên.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Reuters",
+   "trí tuệ nhân tạo",
+   "thị trường"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -242,6 +589,28 @@
   "perspectives": null
  },
  {
+  "id": "0adf14c787255e45",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T21:35:50+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Eight states sue Trump administration over deal to cancel offshore wind lease",
+  "title_vi": "Tám bang kiện chính quyền Trump về thỏa thuận hủy hợp đồng thuê điện gió ngoài khơi",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), Reuters đưa tin tám bang của Mỹ đã kiện chính quyền ông Trump về thỏa thuận hủy một hợp đồng thuê khu vực điện gió ngoài khơi.",
+  "category": "the-gioi",
+  "keywords": [
+   "điện gió ngoài khơi",
+   "chính quyền Trump",
+   "các bang Mỹ",
+   "kiện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c192af761202dc32",
   "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
   "source_id": "dw",
@@ -347,7 +716,18 @@
    "kinh tế toàn cầu"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-de-xuat-3-dinh-huong-chien-luoc-tai-hoi-nghi-thuong-dinh-g20-185261215044718215.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất 3 định hướng chiến lược tại Hội nghị thượng đỉnh G20"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-phien-thao-luan-toan-the-g20-post1154630.vnp",
+    "title_orig": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Phiên thảo luận toàn thể G20"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -484,6 +864,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc080ZlZYX0doMkVCTGtBZU5pV1h2bWpEZHpOOWR2dzhseEY2OTZTSTNRRmpNWGpSQjRzazVsQ1dPZXRzY2hveURhNDlCXzBVTm03TUVzY0lteW04bTRvdGNIdm5JZGx3S0NKMFlWVHpIaHVKWjBwVGhIT0Vma0hMVHd3TlY1WkNQMU5ORGFRMzVYM2dlOFdselNOcHJDUjAwUHhyYmVVclBsWG93MnJETFI4RlVjNFBDYlNVQg?oc=5",
     "title_orig": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nga-san-sang-ky-thoa-thuan-hoa-binh-dam-bao-an-ninh-voi-ukraine-20261215055955469.htm",
+    "title_orig": "Nga sẵn sàng ký thỏa thuận hòa bình, đảm bảo an ninh với Ukraine"
    }
   ],
   "focus": false,
@@ -799,6 +1184,27 @@
    "châu Âu",
    "châu Á",
    "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eaa7ddd81e2f5bd5",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZElqdHBuYzVuNUJ4YVJZbHdzX2NTMk5DQm13YmM3NVFsa2V3TWZvRDBQNkJXbXRLamY1cW1GZ2ZSRmdXdkRBWnhTSG9Fek81VFpKZUc3RkMyd0FSLWVvdUhPUGZSMTdKeVRrQWFxUll2ak5SNl9POFNBZW5Xdmp5Tml4M0pkZHhpWF91RUQ0aklSOURPSTh2V3FEV1BUd2dwUlJUa1hsckpwXzRtT0xURHJnWlZGZw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-14T20:27:00+00:00",
+  "fetched_at": "2026-12-14T23:27:28.799831+00:00",
+  "title_orig": "Departing UN chief to AP: Deepening division of major powers is the greatest obstacle to peace",
+  "title_vi": "Tổng Thư ký Liên Hợp Quốc sắp mãn nhiệm: Chia rẽ giữa các cường quốc là trở ngại lớn nhất với hòa bình",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Tổng Thư ký Liên Hợp Quốc sắp mãn nhiệm nói với hãng tin AP rằng sự chia rẽ ngày càng sâu giữa các cường quốc là trở ngại lớn nhất đối với hòa bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Tổng Thư ký",
+   "hòa bình"
   ],
   "importance": 5,
   "related": [],
