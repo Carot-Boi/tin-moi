@@ -1,5 +1,490 @@
 [
  {
+  "id": "5e459afedcc58696",
+  "url": "https://vtv.vn/gan-300-co-phieu-hnx-se-giao-dich-voi-bien-do-7-100261214080916472.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T05:27:27.463864+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Gần 300 cổ phiếu HNX sẽ giao dịch với biên độ 7%",
+  "title_vi": "Gần 300 cổ phiếu HNX sẽ giao dịch với biên độ 7%",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, gần 300 cổ phiếu chuyển từ Sở Giao dịch Chứng khoán Hà Nội sang Sở Giao dịch Chứng khoán TP.HCM sẽ áp dụng biên độ giá 7% thay vì 10% từ ngày 28 tháng 12. Giá đóng cửa phiên cuối trên HNX sẽ là giá tham chiếu phiên đầu tiên tại HOSE. Toàn bộ cổ phiếu chuyển sàn được tính vào VN-Index từ ngày giao dịch đầu tiên. Chỉ số VNXAllshare sẽ dừng tính toán, còn VNX50 tiếp tục được duy trì.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HNX",
+   "HOSE",
+   "biên độ giao dịch",
+   "VN-Index",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "054cf0189dbf9ca5",
+  "url": "https://tuoitre.vn/nam-2026-nganh-y-te-dat-nhieu-chi-tieu-duoc-giao-100261214085951795.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T05:27:25.681245+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Năm 2026, ngành y tế đạt nhiều chỉ tiêu được giao",
+  "title_vi": "Năm 2026, ngành y tế đạt nhiều chỉ tiêu được giao",
+  "summary_vi": "Sáng 14 tháng 12, Bộ Y tế tổ chức hội nghị triển khai công tác y tế năm 2027, có Thủ tướng Lê Minh Hưng tham dự. Theo báo cáo, năm 2026 ngành đạt và vượt cả 3 chỉ tiêu chủ yếu: 15,3 bác sĩ và 35,7 giường bệnh trên 10.000 dân, tỉ lệ bảo hiểm y tế 95,5% dân số. Tỉ lệ dân số được khám sức khỏe định kỳ đạt trên 87%. Ngành đặt mục tiêu năm 2027 đạt trên 95%.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "khám sức khỏe định kỳ",
+   "bảo hiểm y tế",
+   "Đào Hồng Lan"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nam-2026-nganh-y-te-doi-moi-nang-cao-chat-luong-cham-soc-suc-khoe-nhan-dan-post1154461.vnp",
+    "title_orig": "Năm 2026: Ngành Y tế đổi mới, nâng cao chất lượng chăm sóc sức khỏe nhân dân"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "907887764e2e65a3",
+  "url": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T05:27:25.681245+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Japan passes 2-year food tax cut as fiscal pressures rise",
+  "title_vi": "Nhật Bản thông qua luật giảm thuế thực phẩm trong hai năm",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Nhật Bản đã thông qua luật cắt giảm thuế đối với thực phẩm trong hai năm, giữa lúc áp lực tài khóa tăng. Theo báo Asahi Shimbun, thuế tiêu dùng với thực phẩm sẽ giảm xuống 1% từ tháng 4 năm sau, đây là lần giảm thuế đầu tiên.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "thuế tiêu dùng",
+   "thực phẩm",
+   "giảm thuế"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDG1FCYVDGULFA003M.html?ref=rss",
+    "title_orig": "消費減税法、逆転可決で成立 食料品、来年4月から1%へ 初の減税"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "da787b7cbfa2d892",
+  "url": "https://www.vietnamplus.vn/quoc-hoi-iran-giu-nguyen-bo-truong-lao-dong-giua-khung-hoang-kinh-te-post1154475.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T05:22:05+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Quốc hội Iran giữ nguyên Bộ trưởng Lao động giữa khủng hoảng kinh tế",
+  "title_vi": "Quốc hội Iran giữ nguyên Bộ trưởng Lao động giữa khủng hoảng kinh tế",
+  "summary_vi": "Ngày 13 tháng 12, Quốc hội Iran bác bỏ đề xuất bãi nhiệm Bộ trưởng Lao động và Phúc lợi Xã hội Ahmad Maydari. Trong 277 nghị sĩ có mặt, 144 người bỏ phiếu chống, 116 người ủng hộ và 5 người bỏ phiếu trắng. Tổng thống Masoud Pezeshkian cảnh báo việc cách chức có thể gây bất ổn cho bộ này. Iran đang chịu sức ép từ lệnh phong tỏa hải quân của Mỹ, không xuất khẩu được dầu bằng đường biển trong 3 tháng qua, còn lạm phát hằng năm tăng lên 86%.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Quốc hội Iran",
+   "Pezeshkian",
+   "lạm phát",
+   "phong tỏa hải quân"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b93ae7f3d604ce4e",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1lkQ1FlSk9VTlZ5Tjh3bEdOWFJIMTRoc1d4aWFXUmZFMTJtMFhtcFN5VFEwOWFRTk4yMWUxang0WmY2SHJOSjZOdVYwd2dVdlZZMklWa3NuTWFTdC00UWJLSUNOTUlBUUs2MGxjRThiQW9oa05hZ1ZDNTNodFNGWko0bVlfX3VtLVNoZldIcmd1NkVUZG5tcHB2RThGSE5sdWFtQ2V1VktFYWx4YlBGbjNyck9fSWJ2cEtwS0s4VTh1V1RjOXYxckg2TnFIem5raGdvdHVkRQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T05:13:03+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "COMMENTARY: Asia's fuel imports remain soft. Is weak demand replacing supply concerns?",
+  "title_vi": "Bình luận: Nhập khẩu nhiên liệu của châu Á vẫn yếu, nhu cầu thấp đang thay thế lo ngại về nguồn cung?",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Reuters có bài bình luận về việc nhập khẩu nhiên liệu của châu Á vẫn yếu. Bài đặt câu hỏi liệu nhu cầu yếu có đang thay thế những lo ngại về nguồn cung hay không.",
+  "category": "kinh-te",
+  "keywords": [
+   "châu Á",
+   "nhập khẩu nhiên liệu",
+   "nhu cầu",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2497f8d3f7c0a721",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/14/stephane-audoin-rouzeau-historien-face-a-ce-qui-pourrait-se-jouer-entre-l-otan-et-la-russie-nous-demeurons-dans-une-inconscience-dangereuse_6821514_3232.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-14T05:00:30+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »",
+  "title_vi": "Sử gia Audoin-Rouzeau: Châu Âu vẫn \"vô thức nguy hiểm\" trước nguy cơ NATO – Nga đối đầu",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, trả lời báo Le Monde, nhà sử học Stéphane Audoin-Rouzeau, chuyên gia về Thế chiến thứ nhất, cho rằng châu Âu vẫn ở trong trạng thái \"vô thức nguy hiểm\" trước điều có thể xảy ra giữa NATO và Nga. Ông nhấn mạnh cần nhìn thẳng vào chiến tranh, không theo chủ nghĩa hòa bình thụ động, bốn năm sau khi Nga xâm lược Ukraine năm 2022.",
+  "category": "the-gioi",
+  "keywords": [
+   "NATO",
+   "Nga",
+   "Ukraine",
+   "Audoin-Rouzeau",
+   "Le Monde"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b361072657f26b66",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGc3WUJLVVhaR3dhNDNjZkZtM2hpbVJRTHlWNDNYYWFKSG5Qd3RweFd6UWxLa3ljNWppNUZFemVhcV9kTzA2WHFwTVQ1RGFQaEl1WThfQVNNc05fSDEzeUJURU9maEVMVHdhT3NVa2daYUFSenJWcEN6ZUVSTHhabUJQRmxLUmpBUEd3MA?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-14T05:00:20+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "A critical week opens for Trump as Lutnick faces Nvidia firestorm",
+  "title_vi": "Tuần then chốt với ông Trump khi ông Lutnick đối mặt chỉ trích về Nvidia",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, CNN cho biết một tuần quan trọng đang mở ra với Tổng thống Trump, trong lúc ông Lutnick đối mặt làn sóng chỉ trích liên quan đến Nvidia. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Lutnick",
+   "Nvidia",
+   "CNN"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1109ec8a4548bddb",
+  "url": "https://dantri.com.vn/kinh-doanh/ure-the-gioi-lao-doc-hon-50-vi-sao-chi-phi-phan-bon-trong-nuoc-van-cao-20261214111621487.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T04:58:45+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Urê thế giới lao dốc hơn 50%, vì sao chi phí phân bón trong nước vẫn cao?",
+  "title_vi": "Urê thế giới giảm hơn 50%, vì sao chi phí phân bón trong nước vẫn cao?",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Ngân hàng Thế giới cho biết chỉ số giá phân bón toàn cầu tháng 11 giảm gần 6% so với tháng trước, xuống thấp nhất từ đầu năm. Giá urê giảm hơn một nửa so với đỉnh tháng 4, còn 414 USD một tấn, trong khi kali MOP còn 354 USD một tấn. Tuy nhiên giá phân DAP vẫn neo cao do thiếu lưu huỳnh, chi phí nguyên liệu cao và hạn chế thương mại, khiến nông dân trong nước còn chịu áp lực chi phí. Ngân hàng Thế giới dự báo chỉ số giá phân bón giảm 12% trong năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "phân bón",
+   "urê",
+   "DAP",
+   "Ngân hàng Thế giới",
+   "nông dân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "41cc59985324400d",
+  "url": "https://thanhnien.vn/facebook-messenger-dong-loat-loi-tren-toan-cau-185261214115215338.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T04:54:00+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Facebook, Messenger đồng loạt lỗi trên toàn cầu",
+  "title_vi": "Facebook, Messenger đồng loạt gặp lỗi trên toàn cầu",
+  "summary_vi": "Sáng 14 tháng 12, nhiều người dùng Facebook ở Việt Nam cho biết không gửi được ảnh, video trong Messenger, nền tảng báo \"Không thể gửi\" dù tin nhắn chữ vẫn hiển thị bình thường. Người dùng nhiều nơi trên thế giới cũng báo không tải được ảnh khi đăng bài. Theo trang theo dõi sự cố DownDetector, lượng báo lỗi các dịch vụ của Meta tăng vọt từ 10 giờ 52 ngày 14 tháng 12 theo giờ Việt Nam. WhatsApp, Instagram, Threads cũng gặp lỗi, còn Meta chưa đưa ra thông báo nào.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Facebook",
+   "Messenger",
+   "Meta",
+   "DownDetector",
+   "sự cố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "756a6ef23cee63d5",
+  "url": "https://thanhnien.vn/ngan-hang-huy-dong-hon-6-trieu-ti-dong-tren-dia-ban-tphcm-185261214113706139.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T04:44:00+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Ngân hàng huy động hơn 6 triệu tỉ đồng trên địa bàn TP.HCM",
+  "title_vi": "Ngân hàng huy động hơn 6 triệu tỉ đồng trên địa bàn TP.HCM",
+  "summary_vi": "Theo thông tin đăng ngày 14 tháng 12, tính đến cuối tháng 11, tổng huy động vốn của các ngân hàng trên địa bàn TP.HCM đạt 6,097 triệu tỉ đồng, tăng 15,9% so với cuối năm và tăng 19,1% so với cùng kỳ. Dư nợ cho vay gần 6 triệu tỉ đồng, tăng 15,2% so với cuối năm 2025 và tăng 19,1% so với cùng kỳ. Ông Nguyễn Đức Lệnh, Phó giám đốc Ngân hàng Nhà nước chi nhánh khu vực 2, cho biết huy động tăng cao hơn tín dụng trong bối cảnh lãi suất ổn định. Cho vay sản xuất kinh doanh chiếm khoảng 72% tổng dư nợ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "TP.HCM",
+   "ngân hàng",
+   "huy động vốn",
+   "tín dụng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "355c19ed27e2a5d7",
+  "url": "https://www.scmp.com/week-asia/politics/article/3377951/how-north-koreas-warning-japan-hands-seoul-new-leverage-trump-talks",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T04:43:42+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "How North Korea’s warning to Japan hands Seoul new leverage for Trump talks",
+  "title_vi": "Lời cảnh báo của Triều Tiên với Nhật Bản có thể giúp Seoul thêm lợi thế khi nói chuyện với ông Trump",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Triều Tiên đe dọa nhắm vũ khí chiến lược vào các bệ phóng tên lửa tầm xa của Nhật Bản ở Hokkaido. Việc này diễn ra sau khi Nga và Trung Quốc lên án Tokyo triển khai đạn lượn siêu vượt âm tại Camp Kamifurano. Theo giới quan sát, điều này khiến Hàn Quốc thêm cấp thiết trong việc thúc đẩy tàu ngầm hạt nhân và răn đe mạnh hơn trước hội nghị G20 ở Miami.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Nhật Bản",
+   "Hàn Quốc",
+   "Hokkaido",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "37c534bd597af015",
+  "url": "https://en.yna.co.kr/view/AEN20261214004752315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T04:43:19+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "(2nd LD) Supreme Court finalizes 9-yr prison sentence for ex-interior minister over martial law involvement",
+  "title_vi": "Tòa án Tối cao Hàn Quốc giữ nguyên án 9 năm tù với cựu Bộ trưởng Nội vụ Lee Sang-min",
+  "summary_vi": "Ngày 14 tháng 12, Tòa án Tối cao Hàn Quốc tuyên giữ nguyên bản án chín năm tù với cựu Bộ trưởng Nội vụ Lee Sang-min vì liên quan đến việc ban bố thiết quân luật bất thành của cựu Tổng thống Yoon Suk Yeol. Ông Lee bị kết luận đóng vai trò quan trọng trong cuộc nổi loạn khi truyền lệnh cắt điện, cắt nước các cơ quan truyền thông chỉ trích chính quyền. Ông cũng bị kết tội khai man trong phiên xét xử luận tội ông Yoon. Đây là người đầu tiên có bản án nổi loạn được tuyên chung thẩm trong vụ thiết quân luật. Phiên phúc thẩm với ông Yoon dự kiến diễn ra vào tháng tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Lee Sang-min",
+   "Yoon Suk Yeol",
+   "thiết quân luật"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93f242a3770067ca",
+  "url": "https://www.vietnamplus.vn/ong-trump-he-lo-kha-nang-dua-van-de-ukraine-ra-ban-thao-tai-hoi-nghi-g20-post1154457.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T04:42:40+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Ông Trump hé lộ khả năng đưa vấn đề Ukraine ra bàn thảo tại Hội nghị G20",
+  "title_vi": "Ông Trump hé lộ khả năng đưa vấn đề Ukraine ra bàn tại Hội nghị G20",
+  "summary_vi": "Theo bản tin đăng ngày 14 tháng 12, Tổng thống Mỹ Donald Trump cho biết các vấn đề liên quan đến Ukraine có thể được đưa ra thảo luận tại Hội nghị thượng đỉnh G20. Bản tin podcast còn nhắc tin Đức sắp mua vũ khí kỷ lục trị giá 7 tỷ euro từ Israel, và Israel đặt mục tiêu trở thành trung tâm kinh tế của Trung Đông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Ukraine",
+   "G20",
+   "Đức",
+   "Israel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8e477b13bab92771",
+  "url": "https://thanhnien.vn/sieu-el-nino-da-tan-252-trieu-km2-bang-185261214112658088.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T04:42:00+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Siêu El Nino 'rã' tan 2,52 triệu km2 băng trên toàn cầu",
+  "title_vi": "Siêu El Nino khiến 2,52 triệu km2 băng toàn cầu biến mất",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổ chức Khí tượng Thế giới cho biết nhiều kỷ lục nhiệt độ bị phá vỡ trong tháng 11 năm 2026. Nhiệt độ toàn cầu cao hơn 2,05 độ C so với mức tiền công nghiệp, còn nhiệt độ mặt nước biển đạt kỷ lục 20,92 độ C. Diện tích băng biển toàn cầu thấp hơn trung bình giai đoạn 1991–2020 là 2,52 triệu km2. Tổ chức này dự báo năm 2027 có thể nóng hơn năm 2026.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "WMO",
+   "băng biển",
+   "nhiệt độ toàn cầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8038e94c34d36a0e",
+  "url": "https://thanhnien.vn/chong-buon-lau-buoc-kho-ngoai-quan-lap-camera-24-24-ket-noi-du-lieu-voi-hai-quan-185261214112836092.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T04:38:00+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Chống buôn lậu, buộc kho ngoại quan lắp camera 24/24, kết nối dữ liệu với hải quan",
+  "title_vi": "Kho ngoại quan phải lắp camera 24/24 và kết nối dữ liệu với hải quan",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Chính phủ ban hành Nghị định số 439/2026 về kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất nhập khẩu, do Phó thủ tướng Nguyễn Văn Thắng ký. Nghị định bắt buộc lắp camera giám sát liên tục 24/24 giờ, kết nối trực tuyến với hệ thống của cơ quan hải quan và lưu dữ liệu hình ảnh tối thiểu 6 tháng. Kho, bãi còn phải có hệ thống quản lý hàng hóa kết nối với hệ thống dữ liệu điện tử hải quan. Kho ngoại quan chứa xăng dầu, hóa chất, khí phải lắp thêm thiết bị theo quy định chuyên ngành. Nghị định có hiệu lực từ ngày 1 tháng 2 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "kho ngoại quan",
+   "hải quan",
+   "Nghị định 439/2026",
+   "camera giám sát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98f989d8e4654c27",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377946/china-commits-dynamic-balance-trade-xi-jinping-tells-eu-leaders-g20-sidelines",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T04:37:09+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "China commits to ‘dynamic balance’ in trade, Xi Jinping tells EU leaders on G20 sidelines",
+  "title_vi": "Ông Tập Cận Bình cam kết \"cân bằng động\" trong thương mại với EU",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, bên lề hội nghị G20, Chủ tịch Trung Quốc Tập Cận Bình nói với các lãnh đạo Liên minh châu Âu là bà Ursula von der Leyen và ông Antonio Costa rằng Bắc Kinh cam kết \"cân bằng động\" trong thương mại với EU. Ông gọi Trung Quốc là \"người đồng hành\" của châu Âu, có thể giúp giải quyết các thách thức. Trong cuộc gặp riêng với Thủ tướng Đức Friedrich Merz, ông Tập kêu gọi Berlin giúp thúc đẩy EU cùng Bắc Kinh hướng tới sự cân bằng \"ở cấp độ cao hơn, chất lượng tốt hơn\" trong hợp tác kinh tế Trung Quốc – EU.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "EU",
+   "Trung Quốc",
+   "G20",
+   "thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6a8a80e66734fa5c",
+  "url": "https://dantri.com.vn/the-gioi/dau-se-la-muc-tieu-then-chot-chien-luoc-cua-nga-o-ukraine-trong-mua-dong-20261214083007641.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T04:34:38+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Đâu sẽ là mục tiêu then chốt chiến lược của Nga ở Ukraine trong mùa đông?",
+  "title_vi": "Mục tiêu chiến lược của Nga ở Ukraine trong mùa đông: tỉnh Zaporizhia",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Nga đang chuyển trọng tâm sang tỉnh Zaporizhia của Ukraine. Ngày 9 tháng 12, Tổng tham mưu trưởng Nga Valery Gerasimov báo cáo Tổng thống Putin rằng quân đội Nga đã hoàn thành kiểm soát thành phố Orekhov. Hơn 85% diện tích tỉnh Zaporizhia hiện nằm dưới sự kiểm soát của Nga, còn thành phố Zaporizhia vẫn do Ukraine giữ. Có thông tin Nga dự kiến tiến đến vùng ngoại ô thành phố này vào cuối tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Zaporizhia",
+   "Orekhov",
+   "Gerasimov"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "894d6eea0181865f",
+  "url": "https://elpais.com/opinion/2026-12-14/solo-puede-quedar-una-ia.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-14T04:30:01+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Solo puede quedar una (IA)",
+  "title_vi": "Mỹ bắt đầu \"cuộc chiến\" với các mô hình trí tuệ nhân tạo mã nguồn mở",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo El País của Tây Ban Nha cho rằng sau khi \"dẹp yên\" ông Jensen Huang, Mỹ bắt đầu cuộc chiến chống các mô hình trí tuệ nhân tạo mở. Dữ liệu cung cấp chỉ có tiêu đề và mô tả ngắn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "Mỹ",
+   "Jensen Huang",
+   "mô hình mở"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "310b41da3a4b3390",
+  "url": "https://elpais.com/opinion/2026-12-14/el-aventurismo-de-trump-en-cuba.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-14T04:30:01+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "El aventurismo de Trump en Cuba",
+  "title_vi": "Chủ nghĩa phiêu lưu của ông Trump ở Cuba",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo El País của Tây Ban Nha có bài bình luận về chính sách của Tổng thống Mỹ Donald Trump với Cuba. Bài viết cho rằng người dân Cuba không cần những lời đe dọa can thiệp quân sự, mà cần một tiến trình chuyển sang dân chủ trật tự và hòa bình, không thể trì hoãn thêm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Donald Trump",
+   "El País",
+   "dân chủ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "75a275751364540b",
+  "url": "https://dantri.com.vn/kinh-doanh/tt-group-cung-doi-tac-hoa-ky-phat-trien-nha-may-san-xuat-biocarbon-tai-viet-nam-20261214111431429.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T04:28:16+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "T&T Group cùng đối tác Hoa Kỳ phát triển nhà máy sản xuất biocarbon tại Việt Nam",
+  "title_vi": "T&T Group cùng đối tác Hoa Kỳ phát triển nhà máy biocarbon tại Việt Nam",
+  "summary_vi": "Chiều 13 tháng 12 (giờ địa phương), tại Miami, bang Florida, Mỹ, T&T Group, Hanwa American Corp. và National Carbon Technologies trao biên bản ghi nhớ hợp tác phát triển nhà máy sản xuất biocarbon và khí tổng hợp giàu hydro tại Việt Nam. Sự kiện diễn ra dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước Tô Lâm. Nguyên liệu sẽ lấy từ rừng trồng và phụ phẩm nông nghiệp.",
+  "category": "kinh-te",
+  "keywords": [
+   "T&T Group",
+   "biocarbon",
+   "Hanwa",
+   "Aymium",
+   "Tô Lâm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3bee654877be8728",
+  "url": "https://tass.com/economy/2234389",
+  "source_id": "tass",
+  "published_at": "2026-12-14T04:27:42+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "AI oversight to be priority of Britain’s G20 presidency in 2027 — PM",
+  "title_vi": "Giám sát trí tuệ nhân tạo là ưu tiên của Anh khi giữ chủ tịch G20 năm 2027",
+  "summary_vi": "Ngày 14 tháng 12, hãng tin TASS dẫn thông cáo của văn phòng Thủ tướng Anh Andy Burnham cho biết giám sát công nghệ trí tuệ nhân tạo sẽ là một trong các ưu tiên của Anh khi giữ chủ tịch Nhóm 20 nước (G20) năm 2027. Theo báo Daily Telegraph, ông Burnham nói Trung Quốc cũng cần tham gia các thảo luận này. Ông đã tới Miami dự hội nghị thượng đỉnh G20 diễn ra ngày 14 và 15 tháng 12 tại khu nghỉ dưỡng Mar-a-Lago của Tổng thống Mỹ Donald Trump. Nga sẽ do Ngoại trưởng Sergey Lavrov đại diện.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Anh",
+   "Andy Burnham",
+   "trí tuệ nhân tạo",
+   "Mar-a-Lago"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "7511d4c3c95906c1",
   "url": "https://tuoitre.vn/vu-no-nhu-bom-hat-nhan-o-serbia-co-nguoi-nuoc-ngoai-bi-thuong-100261214092719111.htm",
   "source_id": "tuoitre",
@@ -21,6 +506,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/14/en-serbie-apres-l-explosion-l-ampleur-des-devastations-sidere-c-etait-comme-une-tempete-orange-avec-des-objets-volants-dans-les-airs_6821501_3210.html",
     "title_orig": "En Serbie, après l’explosion, l’ampleur des dévastations sidère : « c’était comme une tempête orange avec des objets volants dans les airs »"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-14/serbia-afronta-una-de-sus-peores-tragedias-con-un-gobierno-en-funciones-y-sin-credibilidad.html",
+    "title_orig": "Serbia afronta una de sus peores tragedias con un Gobierno en funciones y sin credibilidad"
    }
   ],
   "focus": false,
@@ -139,6 +629,29 @@
   "perspectives": null
  },
  {
+  "id": "401f6eb66512abe9",
+  "url": "https://dantri.com.vn/the-gioi/nga-co-the-da-dieu-dong-loat-may-bay-van-tai-quan-su-den-kaliningrad-20261214110410165.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T04:18:07+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Nga có thể đã điều động loạt máy bay vận tải quân sự đến Kaliningrad",
+  "title_vi": "Nga có thể đã điều loạt máy bay vận tải quân sự đến Kaliningrad",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, một nhà phân tích tình báo nguồn mở cho biết ít nhất 14 máy bay Il-76 của Nga đã hạ cánh xuống Kaliningrad trong ba ngày, từ 9 đến 11 tháng 12. Ngày 10 tháng 12 còn có thêm một máy bay An-124. Tuy vậy, tổng số lượt máy bay quân sự Nga hạ cánh vẫn tương đương cùng kỳ năm ngoái. Cũng ngày 10 tháng 12, Tổng thống Vladimir Putin tuyên bố sẽ tăng cường phòng thủ Kaliningrad, trong khi Moscow cáo buộc phương Tây tìm cách phong tỏa vùng này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kaliningrad",
+   "Nga",
+   "NATO",
+   "Putin",
+   "máy bay vận tải"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "73eef1ca5d8fd040",
   "url": "https://thanhnien.vn/fedex-va-vietnam-airlines-hop-tac-phat-trien-ha-tang-logistics-thuong-mai-toan-cau-185261214111239424.htm",
   "source_id": "thanhnien",
@@ -183,6 +696,124 @@
   "perspectives": null
  },
  {
+  "id": "987eb65610a552ca",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUFiZEpmVHFxVUx5cW5SY3NlMGdwYzNuaTBWX1lzanJwVzlyYjctdTB4b05hWWhycFZWejdWT083Sk9wcDU5S3pFb0RKcG15SjlJT1hkUVA3eHliaVMtajV0S3RvNk51T290Vnd6ZVZ6SU81WC1adEdIRFJtaVNvcDhFaGpQV3JvZjUxWDRB?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-14T04:14:00+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Documents show Vietnamese authorities have approved plans for a $920 million Trump Tower in Hanoi",
+  "title_vi": "Hà Nội được phê duyệt kế hoạch xây Trump Tower 920 triệu USD",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, hãng tin AP cho biết các tài liệu cho thấy chính quyền Việt Nam đã phê duyệt kế hoạch xây dựng tòa nhà Trump Tower trị giá 920 triệu USD tại Hà Nội.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trump Tower",
+   "Hà Nội",
+   "AP",
+   "đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1e101b3302e22e76",
+  "url": "https://vnexpress.net/viet-nam-ky-hon-1-ty-usd-hop-dong-tai-trien-lam-quoc-phong-5155867.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T04:12:52+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Việt Nam ký hơn 1 tỷ USD hợp đồng tại triển lãm quốc phòng",
+  "title_vi": "Việt Nam ký hơn 1 tỷ USD hợp đồng tại triển lãm quốc phòng",
+  "summary_vi": "Theo thông tin ban tổ chức công bố sáng 14 tháng 12, các cơ quan, đơn vị Việt Nam đã ký 23 hợp đồng thương mại trị giá hơn 1,04 tỷ USD và 449 tỷ đồng tại Triển lãm Quốc phòng quốc tế 2026. Giá trị này tăng hơn 3,6 lần so với năm 2024. Ngoài ra còn có 18 thỏa thuận, chương trình hợp tác. Triển lãm đón 80 đoàn khách quốc tế từ 44 quốc gia và gần 700.000 lượt khách tham quan, gấp đôi năm 2024.",
+  "category": "thoi-su",
+  "keywords": [
+   "Triển lãm Quốc phòng",
+   "hợp đồng",
+   "Viettel",
+   "quốc phòng Việt Nam"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trien-lam-quoc-phong-quoc-te-viet-nam-2026-tong-gia-tri-hop-dong-tang-gap-36-lan-so-voi-nam-2024-post1154468.vnp",
+    "title_orig": "Triển lãm Quốc phòng quốc tế Việt Nam 2026: Tổng giá trị hợp đồng tăng gấp 3,6 lần so với năm 2024"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "153e5bfacafcc9ce",
+  "url": "https://vnexpress.net/cuu-thai-nhi-trong-bung-nguoi-me-thiet-mang-vi-khong-kich-o-gaza-5155778.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T04:12:12+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Cứu thai nhi trong bụng người mẹ thiệt mạng vì không kích ở Gaza",
+  "title_vi": "Cứu thai nhi từ bụng người mẹ thiệt mạng trong vụ không kích ở Gaza",
+  "summary_vi": "Ngày 12 tháng 12, bệnh viện Nasser ở thành phố Khan Younis, Gaza, tiếp nhận thi thể thai phụ Rawya Abu Musa, 37 tuổi, thiệt mạng trong một cuộc không kích của Israel; chồng cô cũng tử vong. Nhân viên y tế phát hiện thai nhi còn dấu hiệu sự sống nên phẫu thuật lấy thai khẩn cấp. Theo trưởng khoa điều dưỡng, ngày 13 tháng 12 tình trạng em bé rất nguy kịch, cơ hội sống là \"50-50\". Quân đội Israel xác nhận đã không kích một tay súng tại Khan Younis. Theo cơ quan phòng vệ dân sự Gaza, các cuộc tấn công trong hai ngày qua làm ít nhất 15 người chết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Khan Younis",
+   "Israel",
+   "không kích",
+   "Bệnh viện Nasser"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c31241d00940ae9b",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T04:10:17+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
+  "title_vi": "Tại G20, ông Trump nói sẽ gặp lãnh đạo Pháp, Italy và bộ trưởng quốc phòng Saudi Arabia",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, bên lề hội nghị thượng đỉnh G20, Tổng thống Mỹ Donald Trump nói sẽ gặp lãnh đạo Pháp, Italy và Bộ trưởng Quốc phòng Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "G20",
+   "Pháp",
+   "Italy",
+   "Saudi Arabia"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4cb21bd4047eec5a",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNek9vTmRadmhYc3pSX3BMdXRsb2hkQ3VJWjhqZUIwMzBwSGNudWJSOGUySE50VHZZeENPdWF4bG5ITjlrbzI3Tjd5OEdtQWpQb05iOTJEVlJ6Q3BMUm5KbzlWRlhmcjhyZGswUURlcGZyOUNwTDZUVmp1b3U0Y003d3RiZkxzUTNtSXZsNld4UQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-14T04:02:00+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Brian Thompson’s family, in emotional letters, urges life sentence for Luigi Mangione ahead of sentencing",
+  "title_vi": "Gia đình Brian Thompson gửi thư đề nghị án chung thân với Luigi Mangione",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, CNN cho biết gia đình ông Brian Thompson đã gửi những lá thư xúc động, đề nghị tuyên án chung thân với Luigi Mangione trước phiên tuyên án.",
+  "category": "the-gioi",
+  "keywords": [
+   "Brian Thompson",
+   "Luigi Mangione",
+   "tuyên án",
+   "CNN"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "687640526d3365bc",
   "url": "http://www.asahi.com/articles/ASVDG151WVDGUHBI01MM.html?ref=rss",
   "source_id": "asahi",
@@ -220,7 +851,18 @@
    "G20"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/viet-nam-mong-muon-tham-gia-sau-hon-vao-chuoi-gia-tri-cong-nghe-toan-cau-20261214115430280.htm",
+    "title_orig": "\"Việt Nam mong muốn tham gia sâu hơn vào chuỗi giá trị công nghệ toàn cầu\""
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-dien-dan-cong-nghe-toan-cau-nam-2026-hoa-ky-100261214095321037.htm",
+    "title_orig": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Diễn đàn Công nghệ Toàn cầu năm 2026 (Hoa Kỳ)"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -288,6 +930,29 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2d2ce0793b9ce916",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T03:42:21+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Iran's IRGC says it targeted US drone communication centre in Kuwait",
+  "title_vi": "Lực lượng Vệ binh Cách mạng Iran nói đã nhắm vào trung tâm liên lạc máy bay không người lái của Mỹ ở Kuwait",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết đã nhắm vào một trung tâm liên lạc máy bay không người lái của Mỹ tại Kuwait. Dữ liệu cung cấp chỉ có tiêu đề của hãng tin Reuters.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Vệ binh Cách mạng",
+   "Kuwait",
+   "Mỹ",
+   "máy bay không người lái"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1400,7 +2065,23 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/au-g20-de-miami-les-europeens-spectateurs-du-show-de-donald-trump_6821507_3210.html",
+    "title_orig": "Au G20 de Miami, les Européens spectateurs du « show » de Donald Trump"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/g20-treffen-in-trump-resort-in-florida-gipfel-nach-donald-trumps-gusto-a-be42c1fe-93b9-4108-a62c-16b418991ce9#ref=rss",
+    "title_orig": "G20-Treffen in Trump-Resort in Florida: Gipfel nach Donald Trumps Gusto"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "G20峰會：特朗普如何將邁阿密變成全球政治中心"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -2518,6 +3199,28 @@
    "Giáo hoàng Leo XIV",
    "Serbia",
    "Gadi Eisenkot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7094de5d5a164487",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNakVpb3Axa1V5MkxfOTJ0RUIxY3dNTGotQWU0M0xrc0VQRl9sSUZkWXd5YjVXYkpnVUhycXBaM1JTdnE2dDBPUEJkNm1Pd244bWlZVEVCVXJ0dVVlOXhldmRvbmxteG9ObHpfQTVLZG9ERXRhZ0FCTjVhSy1mS2JKTEJfQjkyNTk2TTZLZFJfX0dzaXZMZVU5UjJGYkxWZ19VVHJEaE1WNF9VVW1pRkxXUlhINjIydW1HTjlSS2JMR1d3bExiMnJqbHpUZ1VLM2EwcEtnYjgyeWZ3enQ4VHFESXFiYzVuLWxVUThIb1lRMlA3QmM?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-13T23:24:25+00:00",
+  "fetched_at": "2026-12-14T05:27:25.681245+00:00",
+  "title_orig": "Israelis clash with police in protest over new Eisenkot government",
+  "title_vi": "Người Israel xô xát với cảnh sát trong cuộc biểu tình phản đối chính phủ Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, đài CNN cho biết người dân Israel đã xô xát với cảnh sát trong cuộc biểu tình phản đối chính phủ mới của ông Eisenkot.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Eisenkot",
+   "biểu tình",
+   "cảnh sát"
   ],
   "importance": 5,
   "related": [],
