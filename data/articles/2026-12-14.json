@@ -1,5 +1,461 @@
 [
  {
+  "id": "4d2bee38eff49b3d",
+  "url": "http://www.asahi.com/articles/ASVDF5QN8VDFUHBI03YM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-14T03:27:28.530411+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "【まとめてわかる】形骸化進むG20 議長国米国は重要問題扱わず",
+  "title_vi": "G20 ngày càng hình thức, Mỹ giữ ghế chủ tịch không bàn vấn đề trọng yếu",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo Asahi Shimbun của Nhật Bản có bài tổng hợp về Nhóm các nền kinh tế lớn G20. Tiêu đề bài cho biết G20 đang ngày càng mang tính hình thức, còn nước chủ tịch là Mỹ không đưa các vấn đề quan trọng ra thảo luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Mỹ",
+   "Asahi Shimbun"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2c34c29f91faca29",
+  "url": "https://vtv.vn/giai-ngan-dau-tu-cong-buoc-vao-chang-nuoc-rut-100261211232039191.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T03:27:27.791182+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Giải ngân đầu tư công bước vào chặng nước rút",
+  "title_vi": "Giải ngân đầu tư công bước vào chặng nước rút",
+  "summary_vi": "Theo Bộ Tài chính, đến ngày 3 tháng 12, cả nước giải ngân được 823.016,8 tỷ đồng vốn đầu tư công, bằng khoảng 85% kế hoạch Thủ tướng giao. Chính phủ đặt mục tiêu giải ngân 100% kế hoạch năm 2026 và yêu cầu điều chuyển vốn từ dự án chậm sang dự án tốt. Giá nhiên liệu và nhựa đường tăng cao trong năm gây áp lực lên chi phí và tiến độ thi công. Bộ Tài chính cho biết mỗi tuần cả nước có khả năng giải ngân trên 47.500 tỷ đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "đầu tư công",
+   "giải ngân",
+   "Bộ Tài chính",
+   "Chính phủ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44daa7bda717e3a8",
+  "url": "https://asia.nikkei.com/business/markets/commodities/china-rare-earth-access-improves-licensing-still-a-bottleneck-us-firms",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T03:27:26.358060+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "China rare-earth access improves, licensing still a bottleneck: US firms",
+  "title_vi": "Doanh nghiệp Mỹ: Tiếp cận đất hiếm Trung Quốc cải thiện nhưng cấp phép vẫn là điểm nghẽn",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các doanh nghiệp Mỹ cho biết khả năng tiếp cận đất hiếm của Trung Quốc đã cải thiện. Tuy nhiên, việc cấp phép vẫn là điểm nghẽn.",
+  "category": "kinh-te",
+  "keywords": [
+   "đất hiếm",
+   "Trung Quốc",
+   "doanh nghiệp Mỹ",
+   "cấp phép"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eeb9b9a2c8823949",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXRkQ3lqNzNYNHFhRUpzZ3pxWVVtbldYSGYtMkRXVGxqajI3UUdhOVcwUGdyck5KS1d3OTREbGdOOHg0bjZUZV9lbEJRTlJ5X2ZZT3hJWmNVRUoxNU5lVzVlZFBPVkFNbE1ydmNQYW1XZ3hJM05RdkNzQjlXOVRFU0FxWTlwRHhZTVFMS3c1S0FrUkNGNnFDMFdUellQQWJxOXlWdW5aalUxdUpvS3N3RDV4ZjQ4U3ptRnc?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T03:19:12+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Indian shares set for positive start; focus on crude oil prices, inflation data",
+  "title_vi": "Chứng khoán Ấn Độ dự kiến mở cửa tăng, chú ý giá dầu thô và số liệu lạm phát",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, cổ phiếu Ấn Độ được dự báo mở cửa phiên giao dịch với xu hướng tăng. Giới đầu tư chú ý đến giá dầu thô và số liệu lạm phát.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Ấn Độ",
+   "giá dầu thô",
+   "lạm phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "295f165694235598",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMlItUXRxRURFNngxRXI5M203a25SYzUxMUJ1a2FYLUNianZBVy1QZzktczltRTdfZWlVM1VPS09QX3prMmtWbzE5Y2NkY2txVU9GRGVXakh4cTdDVXcwUG9XaE5DUjVYdFBHdGljbWJzd2ZsNi1UdmpsQ3hrM1FPVEhsTGVGcjJ1Z1lpbmdnNEZ1eDVpYVdDclYya1Z0aVJFSmI2Mk9sQldIZG9v?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T03:17:39+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Oil to support rupee's underlying trend, dollar strength a headwind",
+  "title_vi": "Giá dầu hỗ trợ xu hướng của đồng rupee, USD mạnh là trở ngại",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Reuters có bài về triển vọng đồng rupee của Ấn Độ, trong đó giá dầu hỗ trợ xu hướng cơ bản còn đồng USD mạnh là trở ngại.",
+  "category": "tai-chinh",
+  "keywords": [
+   "rupee",
+   "giá dầu",
+   "USD"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8accbd94253dab53",
+  "url": "https://www.vietnamplus.vn/thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-cong-tac-kiem-sat-nhan-dan-nam-2027-post1154433.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T03:09:48+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Thường trực Ban Bí thư dự Hội nghị triển khai công tác Kiểm sát nhân dân năm 2027",
+  "title_vi": "Thường trực Ban Bí thư dự Hội nghị triển khai công tác Kiểm sát nhân dân năm 2027",
+  "summary_vi": "Sáng 14 tháng 12 năm 2026, tại Hà Nội, ông Trần Cẩm Tú, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư, dự và phát biểu chỉ đạo Hội nghị triển khai công tác Kiểm sát nhân dân năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "Kiểm sát nhân dân",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e82b779b36a0e1a",
+  "url": "https://www.vietnamplus.vn/trien-lam-quoc-phong-quoc-te-viet-nam-2026-khang-dinh-noi-luc-mo-rong-hop-tac-vi-hoa-binh-phat-trien-post1154432.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T03:07:42+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Triển lãm Quốc phòng quốc tế Việt Nam 2026: Khẳng định nội lực, mở rộng hợp tác vì hòa bình, phát triển",
+  "title_vi": "Triển lãm Quốc phòng quốc tế Việt Nam 2026 khép lại với quy mô lớn nhất từ trước đến nay",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Triển lãm Quốc phòng quốc tế Việt Nam lần thứ ba năm 2026 đã khép lại sau bốn ngày tại sân bay Gia Lâm, Hà Nội. Đây được đánh giá là kỳ triển lãm có quy mô lớn nhất từ trước đến nay. Theo Ban tổ chức, sự kiện có 371 đầu mối, công ty từ 37 quốc gia đăng ký trưng bày và 80 đoàn đại biểu từ 44 quốc gia đăng ký tham dự. Trong đó có 9 đoàn cấp Bộ trưởng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Triển lãm Quốc phòng",
+   "Gia Lâm",
+   "Hà Nội",
+   "công nghiệp quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7198888cc65ccbbe",
+  "url": "https://www.vietnamplus.vn/bo-y-te-thong-tin-lien-quan-den-vi-pham-ve-thuoc-cua-cong-ty-co-phan-traphaco-post1154421.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T03:07:04+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Bộ Y tế thông tin liên quan đến vi phạm về thuốc của Công ty cổ phần Traphaco",
+  "title_vi": "Bộ Y tế thông tin về vi phạm liên quan đến thuốc của Công ty cổ phần Traphaco",
+  "summary_vi": "Sáng 14 tháng 12, Cục Quản lý Dược thuộc Bộ Y tế thông tin về việc xử lý vi phạm tại Công ty cổ phần Traphaco, theo kết luận thanh tra của Thanh tra Chính phủ ngày 8 tháng 12 năm 2026. Ngày 8 tháng 10 năm 2026, Cục đã xử phạt công ty tổng cộng 160 triệu đồng vì sản xuất thay đổi so với hồ sơ đăng ký khi chưa được phê duyệt và không đúng quy trình theo hồ sơ đăng ký. Ngày 12 tháng 10, Cục yêu cầu công ty ngừng dùng phần bột Talc còn lại và biệt trữ. Thanh tra Chính phủ chưa phát hiện vi phạm về chất lượng thuốc ở các lô liên quan.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Traphaco",
+   "Cục Quản lý Dược",
+   "bột Talc",
+   "xử phạt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7d7eae519a9ba677",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5N0RsQmhpRWdBb3hwR2NpZFpKSDkyd2dZcTAyWVpVeExQbmlhdEd2VzNsZHd3N2NONGd3d19WT3ZXSm9lbVN1NzlOblhNUlY3ajU2b2hJS2dfdVh6RW9DZUZxSDlZSG02NXUySlQ2SVBpaE40c2ZBNjBzNHN6NTQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T03:03:38+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ hôm nay 14.12",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 14 tháng 12",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, một bài báo cập nhật giá xăng dầu bán lẻ trong nước. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "bán lẻ",
+   "trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "0e98610ba636291a",
+  "url": "https://www.scmp.com/news/china/science/article/3377717/us-and-developed-countries-owe-china-us25-trillion-climate-debt-finds-study",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T03:00:10+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "US and developed countries owe China up to US$25 trillion in ‘climate debt’, finds study",
+  "title_vi": "Nghiên cứu: Mỹ và các nước phát triển nợ Trung Quốc tới 25 nghìn tỷ USD “nợ khí hậu”",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các nhà nghiên cứu Trung Quốc xây dựng mô hình kế toán mới để đánh giá lại trách nhiệm khí hậu lịch sử. Họ ước tính lượng phát thải quá mức của các nước phát triển, khoảng một nửa đến từ Mỹ, đã chiếm dụng không gian carbon của Trung Quốc trong 64 năm. Chi phí kinh tế ước tính lên tới 25,24 nghìn tỷ USD, tương đương khoảng 62% nợ liên bang của Mỹ.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "nợ khí hậu",
+   "Mỹ",
+   "phát thải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0afa24d913e93dc3",
+  "url": "https://dantri.com.vn/the-gioi/da-tien-cong-cua-nga-ukraine-va-the-tran-giang-co-tren-khap-mat-tran-20261214090623020.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T02:56:49+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Đà tiến công của Nga - Ukraine và thế trận giằng co trên khắp mặt trận",
+  "title_vi": "Nga và Ukraine giằng co trên khắp mặt trận",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, hãng tin Reuters cho rằng quân đội Ukraine bước vào mùa đông với vị thế vững chắc nhất trong nhiều năm. Nhóm phân tích Black Bird của Phần Lan tính từ tháng 1 đến tháng 11, Nga kiểm soát thêm 562 km vuông, so với 4.232 km vuông cùng kỳ năm trước. Tổng tư lệnh Mykhailo Drapatyi nói Ukraine đã giành lại ít nhất 1.200 km vuông trong năm nay. Tuy vậy, Ukraine có thể đối mặt mùa đông khó khăn nhất vì các cuộc không kích nhằm vào hệ thống năng lượng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Reuters",
+   "mặt trận",
+   "Donetsk"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "7e97627db3a863f2",
+  "url": "https://tass.com/world/2234373",
+  "source_id": "tass",
+  "published_at": "2026-12-14T02:56:40+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Xi Jinping, Merz discuss Ukraine crisis during meeting in Miami",
+  "title_vi": "Ông Tập Cận Bình và Thủ tướng Merz thảo luận về Ukraine tại Miami",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Chủ tịch Trung Quốc Tập Cận Bình và Thủ tướng Đức Friedrich Merz đã thảo luận về cuộc khủng hoảng Ukraine trong cuộc gặp song phương tại Miami, theo Đài Truyền hình Trung ương Trung Quốc. Chưa có chi tiết về nội dung trao đổi. Hội nghị thượng đỉnh G20 diễn ra ngày 14 và 15 tháng 12 tại dinh thự Mar-a-Lago của Tổng thống Mỹ Donald Trump ở Florida. Tổng thống Nga Putin xác nhận Ngoại trưởng Lavrov sẽ đại diện Nga dự hội nghị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "Merz",
+   "Ukraine",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "afcbe19c782d2da4",
+  "url": "https://thanhnien.vn/tt-va-doi-tac-hoa-ky-hop-tac-san-xuat-biocarbon-tai-viet-nam-185261214095416777.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T02:50:00+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "T&T và đối tác Hoa Kỳ hợp tác sản xuất biocarbon tại Việt Nam",
+  "title_vi": "T&T Group và đối tác Hoa Kỳ hợp tác sản xuất biocarbon tại Việt Nam",
+  "summary_vi": "Chiều 13 tháng 12 giờ địa phương, tức rạng sáng 14 tháng 12 giờ Hà Nội, tại Miami, bang Florida, T&T Group, Hanwa American Corp. và National Carbon Technologies (Aymium) trao biên bản ghi nhớ hợp tác phát triển nhà máy sản xuất biocarbon và khí tổng hợp giàu hydro tại Việt Nam. Nguyên liệu lấy từ rừng trồng và phụ phẩm nông nghiệp. Aymium chuyển giao công nghệ, Hanwa American phụ trách thị trường và tiêu thụ. Sự kiện diễn ra trong chuyến công tác của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Hoa Kỳ.",
+  "category": "kinh-te",
+  "keywords": [
+   "T&T Group",
+   "biocarbon",
+   "Hoa Kỳ",
+   "Tô Lâm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5ebbaec307270d4b",
+  "url": "https://tass.com/world/2234369",
+  "source_id": "tass",
+  "published_at": "2026-12-14T02:47:21+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "US to tell Houthis that strikes on Saudi Arabia are unacceptable — Trump",
+  "title_vi": "Ông Trump: Mỹ sẽ nói với Houthi rằng tấn công Saudi Arabia là không thể chấp nhận",
+  "summary_vi": "Ngày 14 tháng 12, từ bang Florida, Tổng thống Mỹ Donald Trump nói với các phóng viên rằng Washington sẽ nói với phong trào Ansar Allah (Houthi) ở Yemen rằng các cuộc tấn công vào Saudi Arabia là không thể chấp nhận. Ông cho biết Houthi đang gặp khó khăn tài chính nghiêm trọng, đồng thời nói Mỹ \"hòa hợp\" với họ. Theo TASS, sau khi xung đột leo thang năm 2026, phiến quân tăng cường tấn công căn cứ không quân và hạ tầng năng lượng của Saudi Arabia, còn không quân nước này mở các đợt không kích lớn vào vị trí Houthi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Houthi",
+   "Saudi Arabia",
+   "Yemen"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f6131b99cc7a58b5",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VME1KSVJ1cnFjendMZ0xEQlh5bmZsbnpjY1ZmRnBHNGZXOU1SVUkxSFA5RkR1Tng5aW9wRThLYzNNck1iQjNBSHhKMWRCMlFsZDB5cWNWVFNSZw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-14T02:43:00+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "BREAKING NEWS: Japan may not mention exception to nonnuclear principles in security policy",
+  "title_vi": "Nhật Bản có thể không nêu ngoại lệ với các nguyên tắc phi hạt nhân trong chính sách an ninh",
+  "summary_vi": "Theo tin nhanh của hãng Kyodo đăng ngày 14 tháng 12, Nhật Bản có thể không đề cập ngoại lệ đối với các nguyên tắc phi hạt nhân trong văn bản chính sách an ninh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "phi hạt nhân",
+   "chính sách an ninh",
+   "Kyodo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e5d9192ebee5e141",
+  "url": "https://en.yna.co.kr/view/AEN20261214004751315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T02:37:30+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "(LEAD) Supreme Court finalizes 9-yr prison sentence for ex-interior minister over martial law involvement",
+  "title_vi": "Hàn Quốc: Tòa án Tối cao chốt án 9 năm tù với cựu Bộ trưởng Nội vụ Lee Sang-min",
+  "summary_vi": "Ngày 14 tháng 12, Tòa án Tối cao Hàn Quốc giữ nguyên bản án 9 năm tù đối với cựu Bộ trưởng Nội vụ Lee Sang-min liên quan đến âm mưu thiết quân luật bất thành của cựu Tổng thống Yoon Suk Yeol. Ông Lee bị kết tội giữ vai trò quan trọng trong cuộc nổi loạn khi chuyển lệnh cắt điện, nước các cơ quan truyền thông chỉ trích chính quyền, và tội khai man trong phiên xét xử luận tội. Ông được tuyên trắng án với cáo buộc lạm quyền. Ông là người đầu tiên bị tuyên án chung thẩm về tội nổi loạn trong vụ thiết quân luật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Lee Sang-min",
+   "Yoon Suk Yeol",
+   "thiết quân luật"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "483e8b20154f663a",
+  "url": "https://tass.com/world/2234365",
+  "source_id": "tass",
+  "published_at": "2026-12-14T02:33:39+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Democrats’ actions could lead to US defeat in conflict with Iran — Trump",
+  "title_vi": "Ông Trump: Đảng Dân chủ có thể khiến Mỹ thua trong xung đột với Iran",
+  "summary_vi": "Ngày 14 tháng 12, Tổng thống Mỹ Donald Trump nói tại Florida rằng hành động của Đảng Dân chủ có thể dẫn tới thất bại của Mỹ trong xung đột với Iran. Ông nói cách duy nhất để thua là nếu đảng này không cho phép Mỹ kết thúc cuộc chiến, khi trả lời câu hỏi về khả năng hạn chế ngân sách quân sự. Ông cũng cho rằng Mỹ đã thắng ở Iran vì đã xóa sổ năng lực hạt nhân của nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Iran",
+   "Đảng Dân chủ",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a3c60fd84a5359cb",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdkdmdTVEYUVwWTBLSWNCWnlGV0kxTWs5VDUwZkM4b3hLMl8wc2k2b1R6c0NTMVRNdXlCTXhsdGZUUXpzZnFNQ1h4UXdWZ2tkbThpSW94cjZIU3BzVklCUzZPZXMwMmJxLVlNeHlFTUcwTTR5T1ZyczFvV3RWbldhUkJR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T02:30:47+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Dự báo giá xăng dầu có thể sẽ giảm",
+  "title_vi": "Dự báo giá xăng dầu có thể giảm",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, một bài báo dự báo giá xăng dầu trong nước có thể sẽ giảm. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dự báo",
+   "giảm giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "a3fee946b5335d5a",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGtfYWZBUTRCQXhad2pFbjIweWdfZ29JZkF3RW9HaFdWTllNN041aHNrc1JST056WV9QU0x6OFVlTDE5a0dCdGhRcU1KRGpJQ3RrMHpWdUREcjd2MVhuaEdic1hnLW9GdGpQSF9rZ2tqNjlDTmZ3NnM2U0ZEekE1VnV0Ql9VM2YyMGdvRUowWTdaRU9PYmhvNnZfZllDRmhwWFE1NzNndlhuWVRnU3I5S2J5Wnp6cmFTVUxacVN1RlVVYll2UTV4YXkzdUFCdVp4bjkzcA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T02:30:00+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 14/12: Thế giới tăng, xăng trong nước ở mức 18.000 đồng/lít",
+  "title_vi": "Giá xăng dầu ngày 14/12: Thế giới tăng, xăng trong nước ở mức 18.000 đồng/lít",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu thế giới tăng, còn giá xăng trong nước ở mức 18.000 đồng một lít. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới",
+   "xăng trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "1f801e0ed1aa265b",
+  "url": "https://www.vietnamplus.vn/gia-vang-trong-nuoc-di-ngang-ty-gia-trung-tam-tang-toi-15-dong-post1154419.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T02:29:55+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Giá vàng trong nước đi ngang, tỷ giá trung tâm tăng tới 15 đồng",
+  "title_vi": "Giá vàng trong nước đi ngang, tỷ giá trung tâm tăng 15 đồng",
+  "summary_vi": "Sáng 14 tháng 12, giá vàng trong nước đồng loạt đi ngang. Lúc 9 giờ 20, các công ty Sài Gòn, Doji và Phú Quý niêm yết vàng SJC ở mức 132 triệu đồng một lượng mua vào và 136 triệu đồng một lượng bán ra. Tỷ giá trung tâm do Ngân hàng Nhà nước công bố tăng 15 đồng lên 25.704 đồng đổi một USD. Giá vàng thế giới dao động quanh 3.717 USD một ounce, tương đương khoảng 117,6 triệu đồng một lượng, thấp hơn vàng SJC 18,4 triệu đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "tỷ giá",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "32a63b29fc82cfa2",
+  "url": "https://tass.com/world/2234363",
+  "source_id": "tass",
+  "published_at": "2026-12-14T02:29:13+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Trump suggests US could intensify military operations against Iran",
+  "title_vi": "Ông Trump gợi ý Mỹ có thể đẩy mạnh hoạt động quân sự nhằm vào Iran",
+  "summary_vi": "Ngày 14 tháng 12, Tổng thống Mỹ Donald Trump nói với phóng viên tại Florida rằng Mỹ có thể chuyển sang tấn công và kết thúc hoàn toàn cuộc xung đột với Iran. Ông đặt câu hỏi vì sao đảng Dân chủ lại muốn Mỹ thua một cuộc chiến mà ông cho là không thể thua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Iran",
+   "quân sự",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "763239435847868c",
   "url": "https://tuoitre.vn/doc-nhanh-14-12-gia-dau-giam-chung-khoan-up-lai-muon-phat-hanh-co-phieu-100261214074941413.htm",
   "source_id": "tuoitre",
@@ -129,6 +585,21 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5",
     "title_orig": "Earthquake in northwest China kills 14, state media reports"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/dong-dat-58-do-o-trung-quoc-16-nguoi-chet-20261214092008177.htm",
+    "title_orig": "Động đất 5,8 độ ở Trung Quốc, 16 người chết"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+    "title_orig": "Earthquake in northwest China kills at least 39"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+    "title_orig": "At least 39 dead as powerful earthquake strikes north-western China"
    }
   ],
   "focus": false,
@@ -180,6 +651,50 @@
   "perspectives": null
  },
  {
+  "id": "6f8224e8e6a9db07",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T02:16:45+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+  "title_vi": "Ông Trump nói có thể phủ quyết dự luật chi tiêu quốc phòng nếu hạn chế hành động quân sự ở Iran",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổng thống Mỹ Donald Trump nói ông có thể phủ quyết dự luật chi tiêu quốc phòng nếu dự luật hạn chế hành động quân sự của Mỹ tại Iran. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Iran",
+   "dự luật quốc phòng",
+   "phủ quyết"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a19492a54af955a5",
+  "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T02:15:28+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Forty Indian coal miners feared trapped after mine explosion",
+  "title_vi": "Nổ mỏ than ở Ấn Độ, khoảng 40 thợ mỏ được cho là mắc kẹt",
+  "summary_vi": "Tối 13 tháng 12 (giờ địa phương), một vụ nổ xảy ra tại mỏ than ở bang Tây Bengal, Ấn Độ. Khoảng 40 thợ mỏ được cho là bị mắc kẹt. Giới chức cho biết lực lượng cứu hộ đang triển khai, còn truyền thông địa phương đưa tin có hai người chết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Tây Bengal",
+   "nổ mỏ than",
+   "cứu hộ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c6768e7a0890d20e",
   "url": "https://thanhnien.vn/xem-xet-trach-nhiem-trong-su-co-bui-thach-cao-tai-nhiet-dien-hai-phong-185261214083802641.htm",
   "source_id": "thanhnien",
@@ -225,6 +740,27 @@
     "title_orig": "Giá xăng dầu hôm nay 14/12: Dầu thế giới rời đáy 4 tháng, giá xăng trong nước sắp giảm?"
    }
   ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "ddecb8cfc5dffe73",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdnV2OFpMWEo5akxEREFidloxYUsxTUxxN1JzR2NaeXRUNEVtZ3ZSYjYtTzVNT3VoN01aR25HUHRta2pXcmV6a2JZOFZaYTZubmJLZmk5bkpjRjFkRjh1V21ZRVlZbjJfRWUzY1dxVUw0bWZ2SFRjRTRCSEg0WHBWLTB0bWIyMmlsUmg1akdraFMyUU9SRGxpQTNZNVdjVHRkdjB3LVhlbTJ6VzlySWNQTg?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T02:02:00+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 14.12.2026: Phục hồi nhẹ sau chạm đáy gần 5 tháng",
+  "title_vi": "Giá xăng dầu ngày 14/12/2026: Phục hồi nhẹ sau khi chạm đáy gần 5 tháng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu phục hồi nhẹ sau khi chạm đáy gần 5 tháng. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu",
+   "phục hồi"
+  ],
+  "importance": 6,
+  "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null
@@ -385,6 +921,26 @@
   "perspectives": null
  },
  {
+  "id": "eb91146fba322182",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2c1MTZzRndNVVQ0aFpKZl9fZzFFdDBvUmc5X2ZTWVQyUDBCN3FmS1Bva050WjhxQTdJLTUwQ2hNdUR0WVB5bDFLNkQtOEFScUFuYVZ1Yk5fT3VlZVdUNXJXSV9pbUxRUGJnZWFsVERUNHFHN3NHcnk2Y3hadnJrZnQzOENBclZ3Vkk3RmNnNDJReWQ1Mnhv?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T01:51:00+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 14/12: Giá dầu thế giới tăng nhẹ",
+  "title_vi": "Giá xăng dầu ngày 14/12: Giá dầu thế giới tăng nhẹ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu thế giới tăng nhẹ. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "72b9d3a8bcc84b7a",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HVVU1V053aGw4M29zSTB4Y196SHBJVGFFRVJzdWp4akpMdFBPRHNqTWQ0ZnVjdElCb1FPclA1OExkbGJNbFFzaS1PcUZoRUljY1daLW03SF9HQQ?oc=5",
   "source_id": "kyodo",
@@ -400,6 +956,28 @@
    "chiến lược an ninh"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cb3cdf0eb56ad714",
+  "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T01:45:17+00:00",
+  "fetched_at": "2026-12-14T03:27:26.358060+00:00",
+  "title_orig": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+  "title_vi": "Một năm sau vụ xả súng ở bãi biển Bondi, lực lượng cứu hộ nhớ lại ngày định mệnh",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, tròn một năm sau vụ xả súng ngày 14 tháng 12 năm 2025 tại bãi biển Bondi, Australia, các nhân viên cứu hộ trên biển kể lại ký ức với BBC. Đây là vụ xả súng hàng loạt tồi tệ nhất của Australia trong gần ba thập kỷ, làm 15 người chết. Một nạn nhân thứ 16 qua đời vì vết thương hồi tháng trước. Vụ tấn công nhằm vào lễ hội mừng đêm đầu tiên của lễ Hanukkah.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bondi",
+   "Australia",
+   "xả súng",
+   "Hanukkah"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
