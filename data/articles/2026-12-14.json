@@ -1,5 +1,453 @@
 [
  {
+  "id": "c821ca42d7cb55a7",
+  "url": "https://vtv.vn/cham-soc-suc-khoe-nhan-dan-la-uu-tien-hang-dau-100261214130700954.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T06:27:22.047971+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Chăm sóc sức khỏe nhân dân là ưu tiên hàng đầu",
+  "title_vi": "Thủ tướng: Chăm sóc sức khỏe nhân dân là ưu tiên hàng đầu",
+  "summary_vi": "Sáng 14 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự Hội nghị tổng kết công tác y tế năm 2026 và triển khai nhiệm vụ năm 2027. Theo báo cáo, đến cuối tháng 11, khoảng 89,3 triệu người, tương đương 87% dân số, được khám sức khỏe định kỳ hoặc sàng lọc miễn phí. Thủ tướng yêu cầu ngành y tế tập trung 6 nhóm nhiệm vụ, gồm xử lý nghiêm tham nhũng, tiêu cực và hướng dẫn 3 luật mới. Hội nghị cũng công bố sử dụng Sổ sức khỏe điện tử trên VNeID.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Thủ tướng Lê Minh Hưng",
+   "ngành y tế",
+   "VNeID",
+   "sổ sức khỏe điện tử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93b664c2ebd192c2",
+  "url": "https://tuoitre.vn/facebook-messenger-gap-loi-nguoi-dung-khong-gui-duoc-tin-nhan-hinh-anh-100261214115906791.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T06:27:20.494679+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Facebook, Messenger gặp lỗi, người dùng không gửi được tin nhắn, hình ảnh",
+  "title_vi": "Facebook, Messenger gặp lỗi, người dùng không gửi được tin nhắn, hình ảnh",
+  "summary_vi": "Sáng 14 tháng 12, nhiều người dùng Facebook, Messenger, WhatsApp và Instagram của Meta báo lỗi không gửi được tin nhắn, hình ảnh, bảng tin không cập nhật. Số báo lỗi trên Downdetector tăng mạnh từ khoảng 11 giờ 13 phút giờ Việt Nam. Sự cố xảy ra sau trục trặc dịch vụ lưu trữ của Microsoft Azure, nhưng chưa có thông tin cho thấy hai sự cố liên quan. Đến gần trưa, Meta chưa công bố nguyên nhân hay thời điểm khắc phục.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Facebook",
+   "WhatsApp",
+   "Instagram",
+   "sự cố"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hang-loat-mang-xa-hoi-facebook-instagram-messenger-gap-su-co-post1154479.vnp",
+    "title_orig": "Hàng loạt mạng xã hội Facebook, Instagram, Messenger gặp sự cố"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/cong-nghe/nguoi-dung-facebook-messenger-gap-loi-khi-gui-hinh-anh-20261214121144057.htm",
+    "title_orig": "Người dùng Facebook, Messenger gặp lỗi khi gửi hình ảnh"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/economy/2234403",
+    "title_orig": "Indian airline IndiGo cancels 281 flights due to Microsoft services outage"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+    "title_orig": "Instagram, Whatsapp, other Meta products down for thousands of US users, Downdetector shows"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Tuổi Trẻ, VietnamPlus và Dân Trí đưa tin về sự cố của người dùng Facebook, Messenger tại Việt Nam, trong đó Tuổi Trẻ dẫn thêm các trang nước ngoài. Reuters (Anh) tập trung vào số người dùng Mỹ báo lỗi theo Downdetector. TASS (Nga) lại đưa tin về sự cố dịch vụ Microsoft khiến hãng IndiGo của Ấn Độ hủy 281 chuyến bay."
+ },
+ {
+  "id": "cb3392c58bbb3739",
+  "url": "https://tuoitre.vn/ky-vong-logistics-ket-hop-du-lich-cong-dong-tao-don-bay-cho-kinh-te-cua-ngo-phia-nam-tphcm-cat-canh-100261214115718491.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T06:27:20.494679+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Kỳ vọng logistics kết hợp du lịch cộng đồng, tạo đòn bẩy cho kinh tế cửa ngõ phía Nam TP.HCM 'cất cánh'",
+  "title_vi": "Bạn đọc kỳ vọng logistics và du lịch cộng đồng giúp Bình Khánh phát triển",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, bạn đọc Tuổi Trẻ chia sẻ kỳ vọng về xã Bình Khánh, cửa ngõ phía Nam Thành phố Hồ Chí Minh. Nhiều ý kiến cho rằng khi nút giao cao tốc Bến Lức - Long Thành kết nối với đường Rừng Sác hoàn thành, Bình Khánh sẽ có thêm cửa ngõ giao thông liên vùng. Bạn đọc mong logistics, kho vận kết hợp du lịch cộng đồng trở thành đòn bẩy kinh tế, đồng thời cải thiện sinh kế cho người dân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bình Khánh",
+   "TP.HCM",
+   "logistics",
+   "du lịch cộng đồng"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a7faf8f3884f88a",
+  "url": "https://tuoitre.vn/giam-doc-so-y-te-tphcm-moi-nguoi-dan-du-song-o-khu-vuc-nao-deu-se-duoc-tiep-can-y-te-cong-bang-100261211153302161.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T06:27:20.494679+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Giám đốc Sở Y tế TP.HCM: Mọi người dân dù sống ở khu vực nào đều sẽ được tiếp cận y tế công bằng",
+  "title_vi": "Giám đốc Sở Y tế TP.HCM: Mọi người dân đều được tiếp cận y tế công bằng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo Tuổi Trẻ có cuộc trò chuyện với PGS.TS.BS Tăng Chí Thượng, Giám đốc Sở Y tế Thành phố Hồ Chí Minh, để khép lại tuyến bài đối thoại với lãnh đạo bệnh viện và trạm y tế. Ông cho biết sau sáp nhập, ngành y tế đang tái cấu trúc toàn bộ hệ thống, đưa năng lực chuyên sâu đến gần nơi người dân sống. Ngành vẫn phải tháo gỡ khó khăn về nhân lực, cơ sở vật chất, trang thiết bị và năng lực giữa các khu vực.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Sở Y tế TP.HCM",
+   "Tăng Chí Thượng",
+   "y tế",
+   "sáp nhập"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9432c541f8d2ba57",
+  "url": "https://thanhnien.vn/ba-chu-bat-dong-san-nhat-nam-chiem-doat-5000-ti-gan-1500-ti-tieu-ca-nhan-185261214130603339.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T06:21:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "'Bà chủ' Bất động sản Nhật Nam chiếm đoạt 5.000 tỉ, gần 1.500 tỉ tiêu cá nhân",
+  "title_vi": "Chủ tịch Bất động sản Nhật Nam bị cáo buộc chiếm đoạt gần 5.000 tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tòa án nhân dân Thành phố Hà Nội dự kiến xét xử ngày 16 tháng 12 bị cáo Vũ Thị Thúy, Chủ tịch Hội đồng quản trị kiêm Tổng giám đốc Bất động sản Nhật Nam, cùng 10 bị cáo khác về tội lừa đảo chiếm đoạt tài sản và rửa tiền. Theo cáo trạng, từ năm 2020 đến 2023, nhóm này ký 43.314 hợp đồng, huy động hơn 9.100 tỷ đồng với cam kết lợi nhuận 7 đến 8 phần trăm mỗi tháng. Gần 5.000 tỷ đồng bị cáo buộc bị chiếm đoạt, trong đó gần 1.500 tỷ đồng dùng cho mục đích cá nhân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "lừa đảo",
+   "xét xử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b095dcf08839cb02",
+  "url": "https://www.vietnamplus.vn/chuyen-doi-so-giup-tiet-giam-13-trieu-gio-lao-dong-moi-nam-tai-13-bo-co-quan-post1154483.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T06:19:41+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Chuyển đổi số giúp tiết giảm 1,3 triệu giờ lao động mỗi năm tại 13 bộ, cơ quan",
+  "title_vi": "Chuyển đổi số giúp tiết giảm 1,3 triệu giờ lao động mỗi năm tại 13 bộ, cơ quan",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, kết quả rà soát tại 13 bộ, cơ quan ngang bộ cho thấy chuyển đổi số dự kiến giảm khoảng 1,3 triệu giờ lao động mỗi năm, tương đương 683,4 người. Số liệu tính đến ngày 11 tháng 12; Bộ Tài chính và Bộ Y tế chưa gửi hồ sơ. Kết quả là căn cứ để rà soát vị trí việc làm và xác định nhu cầu nhân lực. Đến hết năm 2027, dự kiến có 826 thủ tục hành chính được thực hiện toàn trình về dữ liệu.",
+  "category": "thoi-su",
+  "keywords": [
+   "chuyển đổi số",
+   "Bộ Công an",
+   "vị trí việc làm",
+   "biên chế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e304cb1f73215b95",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T06:04:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
+  "title_vi": "Tưởng niệm tại bãi biển Bondi, Sydney nhân một năm vụ thảm sát Hanukkah",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các nhân viên cứu hộ lướt sóng tạm dừng hoạt động tại bãi biển Bondi, Sydney để tưởng niệm một năm vụ thảm sát Hanukkah.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bondi",
+   "Sydney",
+   "Hanukkah",
+   "tưởng niệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d7dd24968bc19b94",
+  "url": "https://www.scmp.com/business/markets/article/3377958/buy-chinese-gold-miners-shares-metal-will-return-record-levels-goldman-sachs-says",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T06:00:17+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Buy Chinese gold miners’ shares, as metal will return to record levels, Goldman Sachs says",
+  "title_vi": "Goldman Sachs khuyến nghị mua cổ phiếu các công ty khai thác vàng Trung Quốc",
+  "summary_vi": "Theo báo cáo nghiên cứu công bố ngày 14 tháng 12, ngân hàng đầu tư Goldman Sachs khuyến nghị mua cổ phiếu các công ty khai thác vàng lớn của Trung Quốc niêm yết tại Hồng Kông. Goldman Sachs dự báo giá vàng có thể lên 4.650 USD một ounce vào cuối năm 2027 và 5.600 USD vào cuối năm 2028. Ngân hàng dẫn lý do là các ngân hàng trung ương liên tục mua vào, và kỳ vọng thêm các thương vụ mua lại ở nước ngoài.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Goldman Sachs",
+   "vàng",
+   "cổ phiếu",
+   "Hồng Kông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4eb164db0b43d5c7",
+  "url": "https://dantri.com.vn/phap-luat/nguyen-giam-doc-so-tnmt-hai-phong-tran-van-phuong-bi-bat-20261214123311184.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T06:00:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Nguyên Giám đốc Sở TN&MT Hải Phòng Trần Văn Phương bị bắt",
+  "title_vi": "Nguyên Giám đốc Sở Tài nguyên và Môi trường Hải Phòng Trần Văn Phương bị bắt",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Ban Thường vụ Thành ủy Hải Phòng quyết định khai trừ Đảng đối với ông Trần Văn Phương, Bí thư Đảng ủy, Chủ tịch Hội đồng nhân dân đặc khu Cát Hải, nguyên Giám đốc Sở Tài nguyên và Môi trường Hải Phòng. Trước đó, trong tháng 11, Cơ quan Cảnh sát điều tra Bộ Công an khởi tố bị can, bắt tạm giam ông 4 tháng về tội nhận hối lộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Văn Phương",
+   "Hải Phòng",
+   "nhận hối lộ",
+   "khai trừ Đảng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "67b69d45eb2e5db2",
+  "url": "https://dantri.com.vn/kinh-doanh/vang-truot-doc-manh-nhat-tu-2013-bitcoin-mat-45-nha-dau-tu-nen-lam-gi-20261214121104087.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T05:57:42+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Vàng trượt dốc mạnh nhất từ 2013, bitcoin mất 45%: Nhà đầu tư nên làm gì?",
+  "title_vi": "Vàng giảm mạnh nhất từ 2013, bitcoin mất 45%: nhà đầu tư nên làm gì?",
+  "summary_vi": "Trong phiên sáng 14 tháng 12, giá vàng giao ngay giảm 0,46% xuống 3.703 USD một ounce. Tính từ đầu năm 2026, vàng giảm khoảng 14%, có thể là năm tệ nhất kể từ 2013. Bitcoin mất khoảng 45% giá trị từ đầu năm. Các quỹ ETF bitcoin bị rút ròng 6,2 tỷ USD trong tháng 11, còn ETF vàng bị rút khoảng 1,6 tỷ USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "vàng",
+   "bitcoin",
+   "ETF",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "59b544b359ef67f7",
+  "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-will-mit-china-gemeinsam-druck-auf-russland-ausueben-a-ca8c6458-d207-41cd-8e4b-7e822ab3bcaf#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-14T05:57:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Friedrich Merz will mit China gemeinsam Druck auf Russland ausüben",
+  "title_vi": "Thủ tướng Đức Merz muốn cùng Trung Quốc gây sức ép lên Nga",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổng thống Mỹ Donald Trump mời dự thượng đỉnh G20 và chỉ dự kiến các chủ đề kinh tế. Thủ tướng Đức Friedrich Merz lại muốn bàn về Ukraine và hy vọng có một đồng minh mạnh là Trung Quốc để gây sức ép lên Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Merz",
+   "Trung Quốc",
+   "Nga",
+   "G20",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8b749ff96fdbdf06",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T05:54:28+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Dollar advances as traders await slew of key central bank decisions",
+  "title_vi": "Đồng USD tăng khi giới đầu tư chờ loạt quyết định của các ngân hàng trung ương",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, đồng USD tăng giá khi giới giao dịch chờ một loạt quyết định quan trọng của các ngân hàng trung ương.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng USD",
+   "ngân hàng trung ương",
+   "tỷ giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c2790fd6944f7538",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-After-Reports-of-Houthi-Attacks-on-Saudi-Arabia.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T05:50:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Oil Prices Rebound After Reports of Houthi Attacks on Saudi Arabia",
+  "title_vi": "Giá dầu phục hồi sau thông tin Houthi tấn công Ả Rập Xê Út",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu thô tăng trở lại, bù đắp một phần mức giảm của tuần trước. Lực lượng Houthi ở Yemen cho biết hôm 13 tháng 12 đã đánh trúng cảng Jeddah và đường ống Đông – Tây của Ả Rập Xê Út, nhưng phía Ả Rập Xê Út chưa xác nhận. Tại thời điểm viết bài, dầu Brent giao dịch ở mức 85,71 USD một thùng, dầu WTI ở mức 77,93 USD một thùng. Cơ quan Năng lượng Quốc tế hạ dự báo dư cung dầu năm tới xuống 2,5 triệu thùng mỗi ngày, từ mức 3,8 triệu thùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Houthi",
+   "Ả Rập Xê Út",
+   "Brent",
+   "eo biển Hormuz"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ecdfafdacaf30808",
+  "url": "https://thanhnien.vn/4-tuyen-duong-sat-chinh-ket-noi-san-bay-gia-binh-185261214122204995.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T05:45:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "4 tuyến đường sắt chính kết nối sân bay Gia Bình",
+  "title_vi": "Bốn tuyến đường sắt chính kết nối sân bay Gia Bình",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Bộ Xây dựng tổng hợp từ đề xuất của các địa phương cho biết sẽ có 4 tuyến chính gồm đường sắt tốc độ cao và metro kết nối sân bay Gia Bình. Đường sắt tốc độ cao Hà Nội - Quảng Ninh dài khoảng 121 km, tổng mức đầu tư khoảng 157.640 tỷ đồng, dự kiến khởi công năm 2026 và hoàn thành năm 2028. Metro số 1 dài khoảng 48,5 km và metro số 8 dài khoảng 91 km, đoạn qua Hà Nội dự kiến hoàn thành năm 2030.",
+  "category": "thoi-su",
+  "keywords": [
+   "sân bay Gia Bình",
+   "đường sắt",
+   "metro",
+   "Bộ Xây dựng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a71f803365caf8a",
+  "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-emmanuel-macron-dit-avoir-insiste-aupres-de-donald-trump-sur-le-soutien-a-apporter-a-kiev-avant-le-sommet-du-g20_6821338_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-14T05:43:10+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dit avoir insisté auprès de Donald Trump sur le « soutien » à apporter à Kiev, avant le sommet du G20",
+  "title_vi": "Ông Macron nói đã nhấn mạnh với ông Trump việc hỗ trợ Kyiv trước thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổng thống Pháp Emmanuel Macron cho biết đã nhấn mạnh với Tổng thống Mỹ Donald Trump về việc hỗ trợ Kyiv trước thượng đỉnh G20. Hội nghị diễn ra hai ngày thứ Hai và thứ Ba tại bang Florida, Mỹ. Tổng thống Ukraine Volodymyr Zelensky không được mời, ông kêu gọi các đối tác không quên rằng Nga là bên xâm lược và tiếp tục ủng hộ Kyiv.",
+  "category": "the-gioi",
+  "keywords": [
+   "Macron",
+   "Trump",
+   "Ukraine",
+   "G20",
+   "Zelensky"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "4dbac08474121e41",
+  "url": "https://tass.com/politics/2234397",
+  "source_id": "tass",
+  "published_at": "2026-12-14T05:41:43+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "RDIF CEO says he held meetings with US administration officials on sidelines of G20 summit",
+  "title_vi": "Ông Dmitriev gặp quan chức chính quyền Mỹ bên lề thượng đỉnh G20",
+  "summary_vi": "Ngày 14 tháng 12, tại Miami, bang Florida, ông Kirill Dmitriev, Đặc phái viên của Tổng thống Nga về đầu tư và hợp tác kinh tế, đồng thời là Giám đốc Quỹ Đầu tư trực tiếp Nga, cho biết đã gặp đại diện chính quyền Mỹ bên lề thượng đỉnh G20. Ông nói hai bên tiếp tục nỗ lực khôi phục quan hệ Nga – Mỹ, kể cả trong lĩnh vực kinh tế. Ông cũng cho biết đã dự diễn đàn các nhà đầu tư hàng đầu của G20 theo chỉ đạo của Tổng thống Putin.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kirill Dmitriev",
+   "G20",
+   "Miami",
+   "quan hệ Nga – Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3aa3e5cb2f20e253",
+  "url": "https://dantri.com.vn/kinh-doanh/huy-dong-von-tai-tphcm-dat-61-trieu-ty-dong-vuot-toc-do-tang-tin-dung-20261214122438204.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T05:40:44+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Huy động vốn tại TPHCM đạt 6,1 triệu tỷ đồng, vượt tốc độ tăng tín dụng",
+  "title_vi": "Huy động vốn tại TP.HCM đạt 6,1 triệu tỷ đồng, vượt tốc độ tăng tín dụng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Ngân hàng Nhà nước Chi nhánh Khu vực 2 cho biết đến cuối tháng 11, vốn huy động tại Thành phố Hồ Chí Minh đạt 6,1 triệu tỷ đồng, tăng 15,9% so với cuối năm 2025. Dư nợ tín dụng gần 6 triệu tỷ đồng, tăng 15,2%. Khoảng 72% dư nợ dành cho sản xuất, kinh doanh.",
+  "category": "tai-chinh",
+  "keywords": [
+   "TP.HCM",
+   "huy động vốn",
+   "tín dụng",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9b96437e4f6321ea",
+  "url": "https://thanhnien.vn/hon-25-trieu-ho-kinh-doanh-phai-lam-dieu-nay-trong-thang-12027-185261214110441853.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T05:38:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Hơn 2,5 triệu hộ kinh doanh phải làm điều này trong tháng 1.2027",
+  "title_vi": "Hơn 2,5 triệu hộ kinh doanh phải thông báo doanh thu trong tháng 1 năm 2027",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, hộ kinh doanh có doanh thu năm 2026 từ 1 tỷ đồng trở xuống không phải nộp thuế giá trị gia tăng, thuế thu nhập cá nhân, lệ phí môn bài, nhưng vẫn phải thông báo doanh thu với cơ quan thuế. Thời gian thông báo từ ngày 1 đến ngày 31 tháng 1 năm 2027, theo mẫu 01/TKN-CNKD. Cả nước hiện có hơn 2,5 triệu hộ thuộc nhóm này. Doanh thu tính trên mọi kênh bán hàng và gồm cả tiền khách còn nợ.",
+  "category": "kinh-te",
+  "keywords": [
+   "hộ kinh doanh",
+   "thuế",
+   "thông báo doanh thu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef17f3d215d54320",
+  "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-hoan-nghenh-tap-doan-trump-dau-tu-tai-viet-nam-185261214115953453.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T05:31:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm hoan nghênh Tập đoàn Trump đầu tư tại Việt Nam",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm hoan nghênh Tập đoàn Trump đầu tư tại Việt Nam",
+  "summary_vi": "Ngày 13 tháng 12, nhân dịp dự Hội nghị Thượng đỉnh G20 tại Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp một số lãnh đạo tập đoàn và quỹ đầu tư Mỹ. Với ông Eric Trump, Phó chủ tịch điều hành Tập đoàn Trump, ông hoan nghênh hợp tác đầu tư trong du lịch, dịch vụ. Ông Eric Trump trao đổi kế hoạch thúc đẩy dự án Trump International Hưng Yên và Tháp Trump tại Hà Nội. Ông Tô Lâm cũng tiếp lãnh đạo các tập đoàn EMG, DAMAC và cố vấn cấp cao Carlyle Group.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Tập đoàn Trump",
+   "G20",
+   "đầu tư",
+   "Hưng Yên"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlhrN09IUzFvc3dyU1FDaFA4UVlQOGVqMVVKQnhONUlkcEpJYU9rdmU4S2JfODlqdlA4VlhqZEQtZktyS2pHRkY3REVESnBicjkxOG9FTHNsUk1FUWR4MWFXTGVWaEpHaVpnelRkaUpObVRvTWdZRnQ2UGplbGRNR2xNTjdDMERxbG9QR2NlUjNfTVJsMm43TDlsTDZpQQ?oc=5",
+    "title_orig": "Vietnam licences Trump Tower project in Hanoi"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5e459afedcc58696",
   "url": "https://vtv.vn/gan-300-co-phieu-hnx-se-giao-dich-voi-bien-do-7-100261214080916472.htm",
   "source_id": "vtv",
@@ -79,6 +527,29 @@
   "perspectives": null
  },
  {
+  "id": "a47f4e56a22996f6",
+  "url": "https://www.spiegel.de/ausland/grossbritannien-fuerchtet-mehr-hybride-angriffe-russlands-auf-die-nato-a-866ac269-f63f-4ce1-a104-d1613bb13299#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-14T05:27:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Großbritannien fürchtet mehr hybride Angriffe Russlands auf die Nato",
+  "title_vi": "Anh lo Nga tăng các cuộc tấn công lai ghép nhằm vào NATO",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, London cho rằng Nga sẽ mở rộng các cuộc tấn công nhằm vào châu Âu và NATO. Đó không phải chiến tranh công khai mà là những hành động khiêu khích mà phía Anh gọi là liều lĩnh. Quân đội Anh nêu một vụ tấn công nhằm vào Đức làm dẫn chứng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Nga",
+   "NATO",
+   "Đức",
+   "tấn công lai ghép"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "da787b7cbfa2d892",
   "url": "https://www.vietnamplus.vn/quoc-hoi-iran-giu-nguyen-bo-truong-lao-dong-giua-khung-hoang-kinh-te-post1154475.vnp",
   "source_id": "vietnamplus",
@@ -99,6 +570,48 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57d0487d3012130a",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa3pDa1dtZ21FdG9VcXBDLUFoV2RwQTYwY0UxU2REQVpWQ0RVaXAyVHYwdXVTYmdOM3dfSFhxdFptRjlMc0tXYkVPV1BVVUZtVkNZOHpYWFZnQXkwRmNTVFJmdm9wMHQ2NGwzdkRrcl9rTGt6T0ZhQVpfeFh6NzJoM082dG94NnJpQ3BtcUVST1otaThEQVlucUVrR2F1bC1IdmFhcllnVTVNWGM?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T05:20:36+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Giá xăng dầu hôm nay (14-12): Giá dầu thế giới có xu hướng giảm",
+  "title_vi": "Giá xăng dầu ngày 14-12: Giá dầu thế giới có xu hướng giảm",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu thế giới có xu hướng giảm. Bài chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e0d4c75209f9906e",
+  "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-1412-bao-dong-khan-o-zaporizhia-20261214102758318.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T05:13:45+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Chiến sự Ukraine 14/12: Báo động khẩn ở Zaporizhia",
+  "title_vi": "Chiến sự Ukraine 14/12: Báo động ở Zaporizhia",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các nhóm trinh sát đặc nhiệm Nga được cho là hoạt động tự do trên tuyến đường N08 nối Zaporizhia và Dnipro. Theo trang Rybar của Nga, tuyết dày cản trở các đợt tập kích bằng UAV vào sâu hậu phương Ukraine, nhưng đòn đánh ở tiền tuyến vẫn tiếp diễn. Nga tấn công cơ sở hạ tầng, nhà máy thủy điện Dnipro và trạm biến áp, gây mất điện ở nhiều nơi. Số UAV Ukraine phóng sang Nga trong 24 giờ qua giảm mạnh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Zaporizhia",
+   "Nga",
+   "UAV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -511,6 +1024,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/internacional/2026-12-14/serbia-afronta-una-de-sus-peores-tragedias-con-un-gobierno-en-funciones-y-sin-credibilidad.html",
     "title_orig": "Serbia afronta una de sus peores tragedias con un Gobierno en funciones y sin credibilidad"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/nguoi-dan-xep-hang-hien-mau-sau-vu-no-o-serbia-100261214125144895.htm",
+    "title_orig": "Người dân xếp hàng hiến máu sau vụ nổ ở Serbia"
    }
   ],
   "focus": false,
@@ -629,6 +1147,27 @@
   "perspectives": null
  },
  {
+  "id": "4552a4db41b9165f",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeGJfUGgwN2dWV0xCU1Fma2FPdWx4dGo3S1FKb3JtRThUZVBfUzhEbVVhR2U2dUQyYzdXM2lUZzk3RnJ0VjJnUG5hTXFCZ3R6ZGFEdWtnc0ItMXhfWFQ4c0FOS3JESTlCYWp2OWdWSnRhVVN5OWhKZ0g1bmdPNnlhX2VZUFFDR0daRmZ5bncxaTU?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-14T04:19:00+00:00",
+  "fetched_at": "2026-12-14T06:27:20.494679+00:00",
+  "title_orig": "Asian shares mostly gain after Wall Street halts a global sell-off",
+  "title_vi": "Chứng khoán châu Á phần lớn tăng sau khi Phố Wall chặn đà bán tháo toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, phần lớn thị trường chứng khoán châu Á tăng điểm. Điều này diễn ra sau khi Phố Wall chặn được đà bán tháo trên toàn cầu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Á",
+   "Phố Wall",
+   "bán tháo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "401f6eb66512abe9",
   "url": "https://dantri.com.vn/the-gioi/nga-co-the-da-dieu-dong-loat-may-bay-van-tai-quan-su-den-kaliningrad-20261214110410165.htm",
   "source_id": "dantri",
@@ -739,6 +1278,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/trien-lam-quoc-phong-quoc-te-viet-nam-2026-tong-gia-tri-hop-dong-tang-gap-36-lan-so-voi-nam-2024-post1154468.vnp",
     "title_orig": "Triển lãm Quốc phòng quốc tế Việt Nam 2026: Tổng giá trị hợp đồng tăng gấp 3,6 lần so với năm 2024"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/23-hop-dong-tong-gia-tri-hon-1-ti-usd-duoc-ky-tai-trien-lam-quoc-phong-2026-185261214111810777.htm",
+    "title_orig": "23 hợp đồng tổng giá trị hơn 1 tỉ USD được ký tại Triển lãm Quốc phòng 2026"
    }
   ],
   "focus": false,
@@ -951,7 +1495,18 @@
    "máy bay không người lái"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+    "title_orig": "Iran claims drone attack on Kuwaiti airbase"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234401",
+    "title_orig": "IRGC reports strike on communications center at US base in Kuwait"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -1816,6 +2371,16 @@
     "source_id": "tass",
     "url": "https://tass.com/emergencies/2234387",
     "title_orig": "Two miners killed, 48 trapped in coal mine explosion in India"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/no-mo-than-o-an-do-it-nhat-2-nguoi-thiet-mang-va-hang-chuc-nguoi-mac-ket-post1154477.vnp",
+    "title_orig": "Nổ mỏ than ở Ấn Độ, ít nhất 2 người thiệt mạng và hàng chục người mắc kẹt"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb2ZCQWd6TzFrWDUtZlhpbE1ndTFoZkh3VTBwcVJzS0JXMnU4RVJscDJETENiUHN3b0NuT0FpMXV5bFJVaDh3S05FNVp4aHNkZnZqMmh1TkdNdUNFN1k4MndMVUlXWVlkRk9Sd2ZFNmJRXzh4WFhkdnlFank3NnBxa3hseVk3dmYwNnZINXpjZ2hVVE10LTAxREd0TUFFVVlUV3JRY2pTcE0zeElra2JXSHZJY0xjc2RZVEZTRQ?oc=5",
+    "title_orig": "One dead, 50 feared trapped after coal mine explosion in eastern India"
    }
   ],
   "focus": false,
