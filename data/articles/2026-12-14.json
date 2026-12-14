@@ -1,5 +1,637 @@
 [
  {
+  "id": "54298b497d7b6a71",
+  "url": "https://asia.nikkei.com/business/automobiles/volkswagen-loses-1.25bn-indian-tax-appeal-threatening-investment",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T09:27:27.532451+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Volkswagen loses $1.25bn Indian tax appeal, threatening investment",
+  "title_vi": "Volkswagen thua kiện thuế 1,25 tỉ USD tại Ấn Độ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, hãng xe Volkswagen thua vụ kháng cáo về khoản thuế khoảng 1,25 tỉ USD tại Ấn Độ, theo Nikkei Asia. Tiêu đề cho biết kết quả này đe dọa các khoản đầu tư của hãng. Reuters mô tả đây là khoản thuế kỷ lục, khoảng 1,2 tỉ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Volkswagen",
+   "Ấn Độ",
+   "thuế"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5",
+    "title_orig": "Volkswagen loses Indian court fight over record $1.2 billion tax bill"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "42159ac9821a4d5c",
+  "url": "https://asia.nikkei.com/politics/international-relations/brics-diplomats-doubt-miami-g20-can-produce-consensus",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T09:27:27.532451+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "BRICS diplomats doubt Miami G20 can produce consensus",
+  "title_vi": "Các nhà ngoại giao BRICS nghi ngờ G20 tại Miami đạt được đồng thuận",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Nikkei Asia cho biết các nhà ngoại giao nhóm BRICS nghi ngờ hội nghị G20 ở Miami có thể đạt được đồng thuận.",
+  "category": "the-gioi",
+  "keywords": [
+   "BRICS",
+   "G20",
+   "Miami"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e2fbf6c6c4561726",
+  "url": "https://www.vietnamplus.vn/quan-chuc-fed-chua-thay-dau-hieu-bong-bong-thuc-su-trong-nganh-tri-tue-nhan-tao-post1154532.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T09:15:21+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Quan chức Fed: Chưa thấy dấu hiệu bong bóng thực sự trong ngành Trí tuệ Nhân tạo",
+  "title_vi": "Quan chức Fed: Chưa thấy dấu hiệu bong bóng thực sự trong ngành AI",
+  "summary_vi": "Ngày 13 tháng 12 (giờ Mỹ), Chủ tịch Cục Dự trữ Liên bang Mỹ chi nhánh Minneapolis Neel Kashkari cho biết ông chưa thấy dấu hiệu ngành trí tuệ nhân tạo rơi vào tình trạng bong bóng thực sự. Phát biểu trên chương trình Face the Nation của đài CBS, ông nói các doanh nghiệp đang tìm thấy ứng dụng thực chất và lợi ích về năng suất. Ông tin về dài hạn AI sẽ thúc đẩy kinh tế Mỹ, nhưng thừa nhận ngắn hạn chắc chắn có trục trặc và các khoản đầu tư sai lầm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Neel Kashkari",
+   "Fed",
+   "trí tuệ nhân tạo",
+   "bong bóng AI",
+   "chứng khoán Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c7d1a8d4647e5cee",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Vows-to-Stay-in-OPEC-as-It-Pushes-for-Higher-Oil-Production.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T09:15:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
+  "title_vi": "Iraq khẳng định không rời OPEC, muốn tăng sản lượng dầu",
+  "summary_vi": "Cuối tuần qua, tính đến ngày 14 tháng 12, Bộ trưởng Dầu mỏ Iraq Basim Mohammed Khudair nói nước này không có kế hoạch rời Tổ chức các nước xuất khẩu dầu mỏ OPEC. Iraq muốn tăng xuất khẩu từ khoảng 4 triệu lên hơn 5 triệu thùng mỗi ngày và đề nghị nâng hạn ngạch từ 4,4 triệu lên tối đa 5,9 triệu thùng mỗi ngày. Iraq chịu thiệt hại nặng vì phần lớn dầu xuất qua eo biển Hormuz. Tháng 10, Baghdad cho biết thiệt hại tích lũy khoảng 60 tỷ USD do cuộc chiến của Mỹ và Israel với Iran. Theo ngân hàng trung ương, quý I ngành dầu mỏ nước này co hẹp 45,7%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Iraq",
+   "OPEC",
+   "sản lượng dầu",
+   "eo biển Hormuz"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9b962f1e0428b41f",
+  "url": "https://www.vietnamplus.vn/nam-hoc-2026-2027-bao-dam-100-so-giao-vien-con-thieu-duoc-tuyen-dung-post1154534.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T09:13:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Năm học 2026-2027: Bảo đảm 100% số giáo viên còn thiếu được tuyển dụng",
+  "title_vi": "Năm học 2026-2027: Bảo đảm tuyển dụng đủ 100% giáo viên còn thiếu",
+  "summary_vi": "Theo Quyết định số 2399 ngày 8 tháng 12 năm 2026, Phó Thủ tướng Lê Tiến Châu phê duyệt Đề án phát triển đội ngũ nhà giáo và cán bộ quản lý cơ sở giáo dục mầm non, phổ thông giai đoạn 2026-2035. Một trong các mục tiêu của đề án là giải quyết dứt điểm tình trạng thiếu giáo viên ngay trong năm học 2026-2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "giáo viên",
+   "Lê Tiến Châu",
+   "Đề án",
+   "giáo dục"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "34aee4702f83065a",
+  "url": "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
+  "source_id": "france24",
+  "published_at": "2026-12-14T09:12:54+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Thousands of users report disruptions to Instagram, WhatsApp and other Meta platforms",
+  "title_vi": "Hàng nghìn người dùng báo lỗi Instagram, WhatsApp và các nền tảng của Meta",
+  "summary_vi": "Ngày 14 tháng 12 (giờ Mỹ là ngày 13 và 14), hàng nghìn người dùng Instagram, WhatsApp và các nền tảng khác của Meta báo gặp sự cố truy cập, chủ yếu ở Mỹ. Theo Downdetector, hơn 32.900 người báo lỗi Instagram lúc 23 giờ 36 ngày 13 tháng 12 (giờ miền Đông Mỹ). Meta xác nhận một số dịch vụ bị gián đoạn nhưng chưa nêu nguyên nhân và xin lỗi người dùng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Instagram",
+   "WhatsApp",
+   "sự cố"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGkyX0lUM1Y4ZXdwU3NRWEJTYW1JTkdPWmFPSGZmc1ZmVFBCam9wWVVGTDVjU20tZkpCbTJ0TzNxcTY3TnpmYkc1NzNUd3ZwWEQ0dzNyRzZ0eldwUU83OGMyZ1A2Wi13bzAzVll0MEdCX29yYXAyUHk5TzUzT0lKUHI0N1hPcTROLTRCMUJoV2dOQ1NYYmgxY21qek1XSTNiLUJYTGxjTEZPQldIdVRNNXdMeW5iWXRJb2ZCZUY2UQ?oc=5",
+    "title_orig": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog | CNN Business"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d4964939bc3a19d0",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-nganh-y-te-tung-buoc-thuc-hien-muc-tieu-mien-vien-phi-post1154536.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T09:12:14+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Ngành Y tế từng bước thực hiện mục tiêu miễn viện phí",
+  "title_vi": "Thủ tướng Lê Minh Hưng: Ngành y tế từng bước thực hiện mục tiêu miễn viện phí",
+  "summary_vi": "Sáng 14 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự hội nghị tổng kết công tác y tế năm 2026 và triển khai nhiệm vụ năm 2027, tổ chức trực tuyến toàn quốc. Thủ tướng yêu cầu ngành y tế lấy phòng bệnh làm nền tảng, y tế cơ sở làm nòng cốt, lấy sức khỏe và sự hài lòng của người dân làm thước đo. Mục tiêu năm 2027 là bao phủ bảo hiểm y tế đạt 96,86% và từng bước miễn viện phí ở mức cơ bản theo lộ trình.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "y tế",
+   "miễn viện phí",
+   "bảo hiểm y tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "72d971ed007a8b28",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZDBaNWRBYkVtU0Q0czJHbTNzbnFqYXJhLXAzTnpoVmhyaGdSNmpOdld6dnJGYUp4RS13b1pCMUlUMkRvY3BCU1c4S0p5Zkt0OTVzeHhNcFg2b3ZHQWVnTG0tcnVQa0lTcWFEMzB0WHJfZmxDbFl0OEUxQkJHN3U3TnRISXRXT1FfMTNJOUkwUkpfakNJSV80M0pzZk40cHQ1S2RsM0d2WW9BWWQyNzRR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T09:10:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Tập đoàn Xăng dầu Việt Nam hỗ trợ 15 tỷ đồng xây dựng Trạm Y tế xã Hội Hoan",
+  "title_vi": "Tập đoàn Xăng dầu Việt Nam hỗ trợ 15 tỷ đồng xây Trạm Y tế xã Hội Hoan",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tập đoàn Xăng dầu Việt Nam hỗ trợ 15 tỷ đồng để xây dựng Trạm Y tế xã Hội Hoan.",
+  "category": "thoi-su",
+  "keywords": [
+   "Petrolimex",
+   "Trạm Y tế",
+   "xã Hội Hoan",
+   "hỗ trợ"
+  ],
+  "importance": 2,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fe7ab2cb5c1894b6",
+  "url": "https://www.npr.org/2026/12/14/nx-s1-6074590/palestinian-human-rights-lawyer-discusses-israels-new-government",
+  "source_id": "npr",
+  "published_at": "2026-12-14T09:08:12+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Palestinian human rights lawyer discusses Israel's new government",
+  "title_vi": "Luật sư nhân quyền Palestine nói về chính phủ mới của Israel",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Leila Fadel của đài NPR trò chuyện với luật sư nhân quyền người Palestine Diana Butto. Nội dung xoay quanh chính phủ mới của Israel, vai trò của các đảng Arab và kế hoạch của chính phủ này đối với Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Palestine",
+   "Gaza",
+   "Diana Butto"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3d590599546a06b1",
+  "url": "https://www.vietnamplus.vn/chung-khoan-chau-a-phuc-hoi-sau-chuoi-ban-thao-post1154530.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T09:06:04+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Chứng khoán châu Á phục hồi sau chuỗi bán tháo",
+  "title_vi": "Chứng khoán châu Á phục hồi sau chuỗi bán tháo",
+  "summary_vi": "Ngày 14 tháng 12, phần lớn thị trường chứng khoán châu Á tăng nhờ lực mua bắt đáy cổ phiếu công nghệ, AI và giá dầu giảm. Nikkei 225 của Nhật tăng 1,94% lên 58.683,56 điểm, KOSPI của Hàn Quốc tăng 1,32% lên 5.131,24 điểm. Hang Seng tăng 0,47%, Shanghai Composite tăng 0,10%. Tại Việt Nam, VN-Index tăng 1,92 điểm lên 1.662,02 điểm. Nasdaq cho biết sẽ đưa Anthropic vào Nasdaq 100 từ ngày 21 tháng 12.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Á",
+   "Nikkei",
+   "KOSPI",
+   "VN-Index",
+   "Anthropic"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44e54b4012e80dc2",
+  "url": "https://www.npr.org/2026/12/14/nx-s1-6073173/former-chief-economist-on-key-issues-at-the-g20-summit",
+  "source_id": "npr",
+  "published_at": "2026-12-14T09:04:32+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Former chief economist on key issues at the G20 summit",
+  "title_vi": "Cựu kinh tế trưởng nói về các vấn đề chính của thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, NPR phỏng vấn bà Heidi Crebo-Rediker của Hội đồng Quan hệ Đối ngoại về hội nghị kinh tế G20. Tổng thống Mỹ Donald Trump tổ chức hội nghị trong tuần này tại sân golf của ông ở Miami.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Donald Trump",
+   "NPR"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9f2fbe9c34813967",
+  "url": "https://thanhnien.vn/nasa-cong-bo-ke-hoach-moi-giup-cac-phi-hanh-gia-tro-lai-mat-trang-185261214155035077.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T09:03:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "NASA công bố kế hoạch mới giúp các phi hành gia trở lại mặt trăng",
+  "title_vi": "NASA công bố kế hoạch mới đưa phi hành gia trở lại Mặt Trăng",
+  "summary_vi": "Ngày 12 tháng 12, NASA thông báo đang hợp tác với Northrop Grumman phát triển hệ thống đẩy bổ sung cho tàu Orion, nhằm đưa phi hành gia trở lại Mặt Trăng vào năm 2028. Hệ thống dùng động cơ CASTOR 30B, dự kiến tích hợp vào Mô-đun Dịch vụ châu Âu của Orion để tàu vào quỹ đạo thấp hơn, gần Mặt Trăng hơn. Công nghệ này vẫn đang phát triển và chưa được phê duyệt đưa vào các sứ mệnh Artemis. Artemis III dự kiến năm 2027, còn Artemis IV năm 2028 nhằm đưa người trở lại bề mặt Mặt Trăng.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "NASA",
+   "Artemis",
+   "Northrop Grumman",
+   "Mặt Trăng",
+   "Orion"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "26d96cb8dd8f5d2b",
+  "url": "https://dantri.com.vn/the-gioi/tan-ngoai-truong-israel-cam-ket-thay-doi-chinh-sach-doi-ngoai-20261214105226339.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T09:01:27+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Tân Ngoại trưởng Israel cam kết thay đổi chính sách đối ngoại",
+  "title_vi": "Tân Ngoại trưởng Israel cam kết thay đổi chính sách đối ngoại",
+  "summary_vi": "Ngày 13 tháng 12, tân Ngoại trưởng Israel Yair Lapid cam kết đảo ngược cách điều hành quan hệ quốc tế dưới thời cựu Thủ tướng Benjamin Netanyahu và thừa nhận thảm kịch nhân đạo ở Gaza. Ông nói Israel vẫn sẽ tấn công Hamas, nhưng nỗi đau của 1,4 triệu người sống trong lều bạt không đóng góp gì cho an ninh Israel. Ông cũng cam kết trấn áp bạo lực của người định cư cực đoan ở Bờ Tây. Ông cho rằng nhà nước Palestine sẽ không được thành lập trong những năm tới. Ai Cập hoan nghênh phát biểu này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Yair Lapid",
+   "Gaza",
+   "Ngoại trưởng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8851df1bab33161f",
+  "url": "https://thanhnien.vn/them-mot-quoc-gia-ban-bo-tinh-trang-khan-cap-90-ngay-vi-el-nino-185261214145533647.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T09:00:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Thêm một quốc gia ban bố tình trạng khẩn cấp 90 ngày vì El Nino",
+  "title_vi": "Ecuador ban bố tình trạng khẩn cấp 90 ngày vì El Nino",
+  "summary_vi": "Ngày 13 tháng 12 (giờ địa phương), Ecuador ban bố tình trạng khẩn cấp quốc gia 90 ngày do mưa lớn và lũ lụt liên quan El Nino, theo AFP đưa tin ngày 14 tháng 12. Tổng thống Daniel Noboa có thể huy động khoảng 980 triệu USD qua các khoản vay. Ít nhất 63 người chết liên quan El Nino kể từ tháng 8, lũ lụt phá hủy 281 ngôi nhà, 89 km đường và 17 cây cầu. Tổ chức Khí tượng thế giới cho biết El Nino năm nay mạnh nhất kể từ khi có số liệu năm 1950.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "El Nino",
+   "tình trạng khẩn cấp",
+   "lũ lụt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a2b9a7ec7e52f02",
+  "url": "https://tass.com/world/2234469",
+  "source_id": "tass",
+  "published_at": "2026-12-14T08:54:46+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "EU foreign ministers approve 22nd package of sanctions against Russia — Reuters",
+  "title_vi": "Ngoại trưởng EU thông qua gói trừng phạt thứ 22 nhằm vào Nga",
+  "summary_vi": "Ngày 14 tháng 12, theo Reuters dẫn nguồn ngoại giao, các ngoại trưởng Liên minh châu Âu đã thông qua về mặt chính trị gói trừng phạt thứ 22 nhằm vào Nga. Gói này gồm lệnh cấm cấp thị thực cho quân nhân và vận động viên Nga, cùng các biện pháp bổ sung với một số ngân hàng và nền tảng tiền mã hóa. Các biện pháp sẽ có hiệu lực khi được công bố trên Công báo của Liên minh châu Âu.",
+  "category": "the-gioi",
+  "keywords": [
+   "EU",
+   "Nga",
+   "trừng phạt",
+   "Kaja Kallas"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5",
+    "title_orig": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b166042ea49657be",
+  "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-14T08:50:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+  "title_vi": "Anh quy kết Nga tấn công mạng vào ngành năng lượng, trừng phạt đơn vị tình báo",
+  "summary_vi": "Ngày 14 tháng 12, Thủ tướng Anh Andy Burnham nói Anh “gần như chắc chắn” Cơ quan An ninh Liên bang Nga (FSB) thực hiện vụ tấn công mạng vào ngành năng lượng nước này hồi tháng 6. Anh áp lệnh trừng phạt đơn vị bị cho là chịu trách nhiệm, FSB Center 16, đơn vị cũng bị cho là nhắm vào lưới điện Ba Lan hồi tháng 12 năm 2025. Văn phòng ông Burnham cho biết tác động hạn chế và không đe dọa nguồn cung năng lượng. Đại sứ quán Nga bác bỏ có ý định tấn công Anh. Ông Burnham đang đến Miami dự thượng đỉnh G20 và sẽ lên án cuộc xâm lược Ukraine nếu ông Putin tham gia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Nga",
+   "tấn công mạng",
+   "FSB",
+   "G20"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
+    "title_orig": "UK 'almost certain' Russia behind energy cyberattack, Burnham says"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d0e25d051aabe0f5",
+  "url": "https://thanhnien.vn/tap-doan-aeon-se-dau-tu-them-khoang-2-ti-usd-vao-viet-nam-185261214150051473.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T08:48:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Tập đoàn AEON sẽ đầu tư thêm khoảng 2 tỉ USD vào Việt Nam",
+  "title_vi": "Tập đoàn AEON sẽ đầu tư thêm khoảng 2 tỉ USD vào Việt Nam",
+  "summary_vi": "Ngày 14 tháng 12, Tập đoàn AEON của Nhật Bản cho biết sau khoảng 2 tỉ USD vốn đầu tư lũy kế, tập đoàn dự kiến rót thêm khoảng 2 tỉ USD vào Việt Nam đến năm 2030. Riêng năm 2026, AEON khai trương bốn trung tâm mua sắm tại Đà Nẵng, Hải Dương, Thanh Hóa và Hạ Long. Năm 2027, AEON dự kiến vận hành thêm hai trung tâm mua sắm tại Phủ Lý (Ninh Bình) và Mỹ Tho (Đồng Tháp). Khoảng 90% hàng hóa tại các trung tâm của AEON là hàng Việt.",
+  "category": "kinh-te",
+  "keywords": [
+   "AEON",
+   "đầu tư",
+   "bán lẻ",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3af4d2cdae34f040",
+  "url": "https://tass.com/economy/2234463",
+  "source_id": "tass",
+  "published_at": "2026-12-14T08:47:10+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "OPEC Secretary General says cartel generates around $200 bln per year for global economy",
+  "title_vi": "Tổng thư ký OPEC: Tổ chức đem lại khoảng 200 tỷ USD mỗi năm cho kinh tế toàn cầu",
+  "summary_vi": "Ngày 14 tháng 12, Tổng thư ký OPEC Haitham Al Ghais nói trong phỏng vấn với Vesti rằng hoạt động của OPEC giúp giảm biến động thị trường dầu. Ông cho biết tác động tích cực này ước tính khoảng 200 tỷ USD mỗi năm cho kinh tế toàn cầu, dẫn nghiên cứu của Viện Nghiên cứu Năng lượng Oxford.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC",
+   "Haitham Al Ghais",
+   "thị trường dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fc1afaa038b616d8",
+  "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T08:44:45+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Can you guess how oil, gold and the dollar moved in 2026?",
+  "title_vi": "Giá dầu, vàng và đồng USD năm 2026 biến động trái dự báo của giới kinh tế",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Al Jazeera cho biết các nhà kinh tế từng dự báo giá dầu rẻ, lạm phát hạ nhiệt và lãi suất được cắt giảm trong năm 2026. Tuy nhiên, cuộc chiến của Mỹ và Israel nhằm vào Iran đã đem lại diễn biến ngược lại.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "vàng",
+   "đồng USD",
+   "Iran",
+   "năm 2026"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "27c9bcb101d1423c",
+  "url": "https://dantri.com.vn/kinh-doanh/bong-bong-ai-duoc-du-bao-la-mot-trong-cac-rui-ro-voi-kinh-te-toan-cau-nam-2027-20261214150508335.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T08:39:42+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Bong bóng AI được dự báo là một trong các rủi ro với kinh tế toàn cầu năm 2027",
+  "title_vi": "Bong bóng AI được dự báo là một trong các rủi ro với kinh tế toàn cầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, phân tích của Bloomberg chỉ ra 8 biến số có thể đảo lộn kinh tế năm 2027. Bloomberg Economics dự báo tăng trưởng toàn cầu năm 2027 chậm lại còn 3,1%, từ mức 3,3% của năm 2026, còn lạm phát giảm từ 4,2% xuống 3%. Rủi ro lớn gồm bong bóng AI vỡ, khi chi tiêu vốn cho hạ tầng AI của Mỹ dự kiến vượt 1.000 tỷ USD. Kịch bản này có thể khiến kinh tế thế giới thiệt hại 1.700 tỷ USD và giảm 1,3 điểm phần trăm tăng trưởng. Tấn công mạng bằng AI cũng được xem là mối đe dọa hệ thống.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bloomberg",
+   "bong bóng AI",
+   "kinh tế toàn cầu",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e2d1f4719a90fd5d",
+  "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T08:34:18+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
+  "title_vi": "Người định cư tấn công cả nghĩa trang của người Palestine",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Al Jazeera cho biết những người định cư đang tấn công mồ mả và nghĩa trang của người Palestine ở Bờ Tây bị chiếm đóng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bờ Tây",
+   "Palestine",
+   "người định cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "12fe4a5cd6bf8e34",
+  "url": "https://thanhnien.vn/phat-hien-lo-hong-cho-phep-truy-cap-wi-fi-khong-can-mat-khau-185261214114015357.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T08:34:00+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Phát hiện lỗ hổng cho phép truy cập Wi-Fi không cần mật khẩu",
+  "title_vi": "Phát hiện lỗ hổng cho phép truy cập Wi-Fi không cần mật khẩu",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, một nhà nghiên cứu bảo mật công bố hàng loạt lỗ hổng chưa được vá trong trình điều khiển Wi-Fi mt_wifi của MediaTek. Một lỗi cho phép kẻ ở gần truy cập mạng mã hóa WPA2 hoặc WPA3 mà không cần mật khẩu, kể cả khi đã tắt WPS. MediaTek từng cho biết năm 2021 hãng cung cấp chip cho khoảng một nửa số router bán lẻ toàn cầu, nhưng không phải thiết bị nào cũng dùng trình điều khiển này. Nhà nghiên cứu khuyến nghị chuyển sang phần mềm mã nguồn mở OpenWrt nếu phần cứng hỗ trợ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "MediaTek",
+   "Wi-Fi",
+   "lỗ hổng bảo mật",
+   "router"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c7d3f69d574d98ec",
+  "url": "https://tass.com/world/2234457",
+  "source_id": "tass",
+  "published_at": "2026-12-14T08:33:44+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Ukrainian air defenses struggle to counter new Russian drones — newspaper",
+  "title_vi": "Phòng không Ukraine khó đối phó với các mẫu UAV mới của Nga",
+  "summary_vi": "Ngày 14 tháng 12, báo Le Monde của Pháp đưa tin hệ thống phòng không Ukraine gặp khó khăn trước các mẫu máy bay không người lái mới nhất của Nga. Theo báo này, các loại Geran-4 và Geran-5 dùng động cơ phản lực và hệ thống dẫn đường hiện đại, còn mô-đun dẫn đường Susanin vô hiệu hóa hai lớp \"mái vòm\" tác chiến điện tử của Kiev. Ukraine cũng thiếu tên lửa đánh chặn Patriot vì Mỹ không muốn tiếp tục cung cấp. Hệ thống SAMP/T NG của Pháp và Italy chưa được đưa vào biên chế, các lô giao hàng nằm trong hợp đồng dài hạn cho giai đoạn 2028–2029, theo phát ngôn viên Không quân Ukraine Yury Ignat.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "phòng không",
+   "Patriot",
+   "Le Monde"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "ceb1c3b827309f4b",
+  "url": "https://www.scmp.com/week-asia/politics/article/3377996/indonesia-dangles-mystery-us200-billion-rare-earths-find-pitch-washington",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T08:32:51+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Indonesia dangles mystery US$200 billion rare earths find in pitch to Washington",
+  "title_vi": "Indonesia dùng phát hiện đất hiếm trị giá 200 tỷ USD để thu hút Mỹ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổng thống Indonesia Prabowo Subianto đã đến Miami, Mỹ vào thứ Bảy và dự kiến tận dụng nguồn đất hiếm dồi dào của nước này tại các cuộc thảo luận G20 trong tuần. Ông sẽ tham dự ba phiên chính: Tăng trưởng và bãi bỏ quy định, Năng lượng dồi dào, và Đổi mới. Giới phân tích đặt câu hỏi liệu Jakarta có đủ chuyên môn kỹ thuật và vốn để khai thác nguồn tài nguyên này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Indonesia",
+   "Prabowo Subianto",
+   "đất hiếm",
+   "G20",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9f8d605693d6ef21",
+  "url": "https://dantri.com.vn/the-gioi/khoanh-khac-am-anh-khi-nha-may-quoc-phong-serbia-no-nhu-bom-nguyen-tu-20261214145940261.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T08:32:28+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Khoảnh khắc ám ảnh khi nhà máy quốc phòng Serbia nổ \"như bom nguyên tử\"",
+  "title_vi": "Nhân chứng kể khoảnh khắc nhà máy quốc phòng Serbia nổ",
+  "summary_vi": "Vụ nổ xảy ra sáng 12 tháng 12 tại nhà máy sản xuất đạn dược ở khu dân cư Baric, đô thị Obrenovac, gần thủ đô Belgrade của Serbia. Vụ nổ làm 14 người chết, gần 1.800 người bị thương và gây thiệt hại diện rộng cho nhà ở, cơ sở kinh doanh. Theo tin đăng ngày 14 tháng 12, các nhân chứng kể có bốn tiếng nổ kèm luồng sáng chói lòa, như bom nguyên tử rơi xuống. Một số cư dân được sơ tán phải chờ tại các chốt kiểm soát để về lấy đồ dùng và thuốc men.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "vụ nổ",
+   "Belgrade",
+   "nhà máy đạn dược"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+    "title_orig": "Serbia bolsters security at military facilities following deadly blast"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWnpEZEtHSTkwaHNjME5TeTNYTHdKVkhNNWw4ckxRLVQ3RkNPWWZLZmVTd0pBUzNQdXJVVFViQnMzTmo0RmRDX2NPWnI4d09aUTl5eEJKbGMycGVuX0xWVkxEQTNDX09lNkdpTHpicFhSblZsUzVWVEJOR2tIUmZqTlN6c09GeWJGYzdlZUJ1MENPWFNUTHdIVkxGWWdzdjlqNGc?oc=5",
+    "title_orig": "Serbia reckons with aftermath from deadly blasts at explosives factory"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Dân Trí tập trung vào lời kể của nhân chứng và người dân bị thiệt hại. Al Jazeera nhấn mạnh việc Serbia tăng cường an ninh tại các cơ sở quân sự sau vụ nổ chết người. CNN nói về hậu quả mà Serbia phải đối mặt sau các vụ nổ tại nhà máy thuốc nổ."
+ },
+ {
+  "id": "41c2311fc1897455",
+  "url": "https://www.scmp.com/tech/tech-war/article/3377992/why-us-built-parts-put-dutch-chip-gear-giant-asml-washingtons-crosshairs-over-china",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T08:30:10+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Why US-built parts put Dutch chip gear giant ASML in Washington’s crosshairs over China",
+  "title_vi": "Vì sao linh kiện Mỹ đặt hãng ASML của Hà Lan vào tầm ngắm của Washington về Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Thủ tướng Hà Lan Rob Jetten cho biết sẽ thúc ép Tổng thống Mỹ Donald Trump tại hội nghị thượng đỉnh G20 ở Miami trong tuần này, nhằm ngăn hoặc thu hẹp các hạn chế mà Mỹ đề xuất về bán và bảo trì máy sản xuất chip của ASML tại Trung Quốc. Hà Lan lo Washington có thể dùng linh kiện sản xuất tại Mỹ, như tia laser của công ty con Cymer ở California, làm cơ sở pháp lý để áp đặt kiểm soát xuất khẩu lên thiết bị chế tạo tại Hà Lan.",
+  "category": "cong-nghe",
+  "keywords": [
+   "ASML",
+   "Hà Lan",
+   "Mỹ",
+   "Trung Quốc",
+   "chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "24a8af49a3fcefa3",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMnJLdHJ3a01tYXdiaHdwN1ZSaWFfcVRUcVdHRlFCQzJxSVkyLXZhcU4tWGJjaDhMb0t6SWVONHp5bmpaSmQtUmx1Ui1jZGxSNEZVV3dPamNzOFM2QmtsR3NzZWtsN1hHUFBEYUpDUnNEdlVjel9YYWM3WmtfNUhqQWZ0UExJM21rOXpydHpUcWsxMUo3MC04?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T08:29:57+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ ngày 14.12 tại hệ thống Petrolimex",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 14.12 tại hệ thống Petrolimex",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo đưa thông tin giá xăng dầu bán lẻ tại hệ thống Petrolimex. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Petrolimex",
+   "bán lẻ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "ca932c11a6043023",
   "url": "https://vtv.vn/day-manh-hop-tac-cong-nghe-viet-nam-hoa-ky-100261214105915978.htm",
   "source_id": "vtv",
@@ -211,6 +843,29 @@
   "perspectives": null
  },
  {
+  "id": "13e61cdfe21d1f33",
+  "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-14T08:21:12+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Bruselas pospone la votación sobre la prórroga de sanciones contra líderes venezolanos a petición de España",
+  "title_vi": "Brussels hoãn bỏ phiếu gia hạn trừng phạt lãnh đạo Venezuela theo đề nghị của Tây Ban Nha",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Liên minh châu Âu hoãn cuộc bỏ phiếu về việc gia hạn trừng phạt các lãnh đạo Venezuela theo đề nghị của Tây Ban Nha. Đảng Nhân dân Tây Ban Nha buộc phải hoãn quyết định, trong đó có việc dỡ bỏ trừng phạt với bà Delcy Rodríguez. Nếu không đạt thỏa thuận trước đó, các biện pháp trừng phạt sẽ hết hiệu lực vào ngày 10 tháng 1.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "Liên minh châu Âu",
+   "trừng phạt",
+   "Tây Ban Nha",
+   "Delcy Rodríguez"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0398dd32f0a8965b",
   "url": "https://thanhnien.vn/nghien-cuu-cong-cu-ai-moi-ho-tro-phat-hien-ung-thu-than-qua-anh-chup-ct-185261214142143173.htm",
   "source_id": "thanhnien",
@@ -299,7 +954,18 @@
    "SJC"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-vang-giam-sau-vai-ngay-dung-im-chenh-the-gioi-19-trieu-luong-185261214124012227.htm",
+    "title_orig": "Giá vàng giảm sau vài ngày đứng im, chênh thế giới 19 triệu/lượng"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-vang-trong-nuoc-quoc-te-cung-giam-20261214153503016.htm",
+    "title_orig": "Giá vàng trong nước, quốc tế cùng giảm"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -347,6 +1013,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj?oc=5",
     "title_orig": "Iran claims a drone attack on a Kuwaiti air base used by the US military"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+    "title_orig": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’"
    }
   ],
   "focus": false,
@@ -807,6 +1478,28 @@
   "perspectives": null
  },
  {
+  "id": "76b920fa422db1e2",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2pyWG40WFlSODFkX01kM1J5VFFoUlA1SFozMjhoTXQxMVpuMGpaUUdFVjZ6WXVtOTYtYW1iZ09VZXNkeGhwejNHSUk4M2xFQzhfSTFhZEJqQ2x1aV9sRnVNczdCNlNkTUxpQU50V1M5aktXalc2dlpUY1dDYTl1ZUJoR3RrY2g0dEtFS0NrS2ZOZE5JeVNHZ1BOMWJCdzVjWFhZYlZSdDhYMEVtZmZmdHFLZ0YxZ05YVUZBSXF5aEhzcVRWWXpxU2FKdkI?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T07:13:43+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
+  "title_vi": "Người biểu tình ủng hộ Hezbollah chặn đường gần Ngân hàng Trung ương Lebanon",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, những người biểu tình ủng hộ Hezbollah chặn các tuyến đường gần Ngân hàng Trung ương Lebanon khi các cuộc tập hợp mở rộng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "Hezbollah",
+   "biểu tình",
+   "Ngân hàng Trung ương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "90f731eb02348ba8",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5",
   "source_id": "reuters-energy",
@@ -1039,6 +1732,28 @@
   "perspectives": null
  },
  {
+  "id": "3643f81adf3ae8a3",
+  "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T06:38:01+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+  "title_vi": "Nigeria là quốc gia có xung đột chết chóc thứ hai thế giới sau Ukraine",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo cáo của tổ chức theo dõi xung đột Acled cho biết Nigeria là nước có xung đột vũ trang chết chóc thứ hai thế giới năm 2026, sau Ukraine. Hơn 15.400 người thiệt mạng trong giai đoạn đến ngày 30 tháng 11, trung bình 42 người mỗi ngày. Bạo lực làm dấy lên lo ngại trước cuộc bầu cử tổng thống tháng 1 năm 2027, khi Tổng thống Bola Tinubu tranh cử nhiệm kỳ hai. Acled ghi nhận hơn 30 vụ tấn công nhằm vào ứng viên, người ủng hộ và các buổi vận động.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "Acled",
+   "xung đột",
+   "bầu cử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "6e75efc23696e318",
   "url": "https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss",
   "source_id": "spiegel",
@@ -1054,6 +1769,28 @@
    "trí tuệ nhân tạo",
    "điện",
    "trung tâm dữ liệu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3ebfdaafe63c831e",
+  "url": "https://en.yna.co.kr/view/AEN20261214006500320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T06:33:46+00:00",
+  "fetched_at": "2026-12-14T09:27:27.532451+00:00",
+  "title_orig": "Seoul stocks rebound on tech gains, falling oil prices",
+  "title_vi": "Chứng khoán Seoul hồi phục nhờ cổ phiếu công nghệ và giá dầu giảm",
+  "summary_vi": "Ngày 14 tháng 12, chỉ số KOSPI của Hàn Quốc tăng 66,92 điểm, tương đương 1,32%, lên 5.131,24 điểm. Phiên trước đó chỉ số này giảm 5,36% vì lo ngại về đầu tư AI và khả năng Mỹ thắt chặt tiền tệ. Đồng won tăng giá so với USD. Yonhap cho biết giá dầu giảm nhờ kỳ vọng căng thẳng Trung Đông hạ nhiệt sau khi ông Gadi Eisenkot nhậm chức thủ tướng Israel.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Seoul",
+   "giá dầu",
+   "Hàn Quốc"
   ],
   "importance": 4,
   "related": [],
@@ -1765,7 +2502,13 @@
    "Gaza"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6075965/trump-to-meet-israels-prime-minister-gadi-eisenkot",
+    "title_orig": "Trump to meet Israel's Prime Minister Gadi Eisenkot"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2787,6 +3530,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us",
     "title_orig": "Kuwait condemns ‘dangerous escalation’ after Iranian drones target base used by US"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVmQ5SkNKVnJ6X3o4UkJXamlrR2Z3akJPc0VKZUlQTFBpRWF1NDNZOVoyNW5XSi1nUWhEcm5oaUg5UkRycTh2blZqZ0duaENmcE5SZzFLUlltZk5oWGNKa2hldFhLOFNQaWJta2dWQV9IcWRnLVdSblFPb1Jfa3EyNl9WYTF4SWtqZHVSV0wzamRySWx6bHoyUG4tWENUekV5d2RJRG12TDV6U3JjYlow?oc=5",
+    "title_orig": "Iran claims drone attack on air base in Kuwait used by the U.S. military, and other Mideast news"
    }
   ],
   "focus": true,
