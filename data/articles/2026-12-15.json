@@ -1,5 +1,286 @@
 [
  {
+  "id": "2eab2bccc70c779e",
+  "url": "https://tuoitre.vn/gia-vang-the-gioi-giam-manh-toi-14-12-10026121423514906.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T18:27:26.947231+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Giá vàng thế giới giảm mạnh tối 14-12",
+  "title_vi": "Giá vàng thế giới giảm mạnh tối 14-12",
+  "summary_vi": "Lúc 23 giờ 45 ngày 14 tháng 12, giá vàng thế giới giảm tới 66 USD một ounce, xuống 3.667 USD. So với mức cao nhất ngày 10 tháng 12 là 3.842 USD, giá đã giảm 175 USD. Bài cho biết nguyên nhân là Cục Dự trữ Liên bang Mỹ tăng lãi suất 0,25%, lạm phát Mỹ dai dẳng và đồng USD tăng giá. Trong nước, cuối ngày 14 tháng 12, vàng miếng SJC bán ra 135,5 triệu đồng một lượng, cao hơn giá thế giới quy đổi khoảng 19,8 triệu đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "SJC"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "486760755a3bce41",
+  "url": "https://asia.nikkei.com/business/china-tech/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap2",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T18:27:26.947231+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
+  "title_vi": "HarmonyOS của Huawei vượt 100 triệu thiết bị nhờ thu hẹp khoảng cách ứng dụng",
+  "summary_vi": "Theo tin Nikkei Asia đăng ngày 15 tháng 12, hệ điều hành HarmonyOS của Huawei đã vượt mốc 100 triệu thiết bị. Hãng đạt được điều này nhờ nỗ lực xử lý khoảng cách về ứng dụng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Huawei",
+   "HarmonyOS",
+   "ứng dụng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b586519858c3c97a",
+  "url": "https://tass.com/politics/2234949",
+  "source_id": "tass",
+  "published_at": "2026-12-14T18:22:41+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Putin notes successful US chairmanship at G20",
+  "title_vi": "Ông Putin đánh giá nhiệm kỳ chủ tịch G20 của Mỹ thành công",
+  "summary_vi": "Ngày 14 tháng 12, phát biểu qua video tại thượng đỉnh G20, Tổng thống Nga Vladimir Putin cho rằng nhiệm kỳ chủ tịch G20 năm 2026 của Mỹ là nỗ lực lớn, mang tính xây dựng và thành công. Ông nói G20 là diễn đàn kinh tế hàng đầu thế giới và nhiều quyết định quan trọng đã được thông qua trong năm nay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "G20",
+   "Mỹ",
+   "hợp tác kinh tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a29a57d584a3d4db",
+  "url": "https://tass.com/world/2234983",
+  "source_id": "tass",
+  "published_at": "2026-12-14T18:17:11+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "China’s President urges G20 to give up trade restrictions",
+  "title_vi": "Chủ tịch Trung Quốc kêu gọi G20 từ bỏ hạn chế thương mại",
+  "summary_vi": "Ngày 14 tháng 12, tại hội nghị thượng đỉnh G20 ở Miami, Chủ tịch Trung Quốc Tập Cận Bình nói Trung Quốc kêu gọi giải quyết mất cân bằng thương mại toàn cầu bằng mở rộng hợp tác, không phải bằng hạn chế. Ông nhấn mạnh thương mại tự do có giá trị quyết định với nền kinh tế toàn cầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tập Cận Bình",
+   "G20",
+   "thương mại tự do"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00533f5ceb4ece25",
+  "url": "https://tass.com/politics/2234951",
+  "source_id": "tass",
+  "published_at": "2026-12-14T18:15:04+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Putin urges to prevent speculative bubbles amid AI development",
+  "title_vi": "Ông Putin kêu gọi ngăn bong bóng đầu cơ trong phát triển AI",
+  "summary_vi": "Ngày 14 tháng 12, phát biểu tại thượng đỉnh G20, Tổng thống Nga Vladimir Putin nói vốn đầu tư toàn cầu vào trí tuệ nhân tạo năm nay khoảng 2,75 nghìn tỷ USD và năm tới có thể vượt 4 nghìn tỷ USD. Ông cho rằng cần ngăn chặn bong bóng đầu cơ tài chính trong bối cảnh đó.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Putin",
+   "G20",
+   "trí tuệ nhân tạo",
+   "bong bóng đầu cơ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "15fbc0bf21825432",
+  "url": "https://oilprice.com/Energy/Energy-General/Has-the-US-Really-Stopped-Iranian-Oil-Or-Is-It-Just-Repeating-2018.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T18:00:00+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Has the U.S. Really Stopped Iranian Oil, Or Is It Just Repeating 2018?",
+  "title_vi": "Mỹ đã thực sự chặn được dầu Iran hay chỉ lặp lại năm 2018?",
+  "summary_vi": "Theo bài đăng ngày 15 tháng 12 (giờ Việt Nam) của OilPrice.com, ngày 8 tháng 12 Bộ trưởng Tài chính Mỹ Scott Bessent nói Iran lần đầu tiên không có dầu nào trên biển. Ngày 12 tháng 12, ông nói lệnh phong tỏa đã cắt xuất khẩu dầu của Iran sang Trung Quốc. Tác giả cho rằng những phát biểu này rất giống năm 2018, khi Mỹ nói sẽ đưa xuất khẩu dầu Iran về không. Bài dẫn số liệu hải quan Trung Quốc các năm 2019 và 2020 để cho thấy Bắc Kinh vẫn nhập dầu Iran.",
+  "category": "kinh-te",
+  "keywords": [
+   "Iran",
+   "dầu mỏ",
+   "Scott Bessent",
+   "Trung Quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a09caab1ca60002b",
+  "url": "https://tass.com/economy/2234955",
+  "source_id": "tass",
+  "published_at": "2026-12-14T17:55:06+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "US refinery utilization rises to 96.75% in November — OPEC report",
+  "title_vi": "Công suất lọc dầu của Mỹ tăng lên 96,75% trong tháng 11",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo cáo tháng 12 của Tổ chức các nước xuất khẩu dầu mỏ OPEC cho biết công suất lọc dầu của Mỹ tăng lên trung bình 96,75% trong tháng 11, từ mức 93,55% của tháng 10. Trong tháng 10, lượng dầu được chế biến đạt 17,43 triệu thùng mỗi ngày, tăng 550.000 thùng. OPEC dự báo sản lượng lọc dầu toàn cầu quý 4 năm 2026 đạt 80,89 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC",
+   "lọc dầu",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aed18305a76ac74d",
+  "url": "https://www.scmp.com/news/world/americas/article/3378059/surging-guerrilla-violence-leaves-19-dead-colombia",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T17:54:12+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Surging guerrilla violence leaves 19 dead in Colombia",
+  "title_vi": "Bạo lực du kích bùng phát khiến 19 người chết ở Colombia",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), ít nhất 19 người thiệt mạng ở Colombia trong cuối tuần qua khi các nhóm du kích trả đũa chiến dịch trấn áp của Tổng thống cánh hữu Abelardo de la Espriella. Ngày 14 tháng 12, một chiếc máy bay không người lái phát nổ làm sáu binh sĩ thiệt mạng ở Norte de Santander, giáp Venezuela. Bài mô tả đây là làn sóng bạo lực tồi tệ nhất trong một thập kỷ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "du kích",
+   "Abelardo de la Espriella"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "068076bc29c3b496",
+  "url": "https://en.yna.co.kr/view/AEN20261215000352315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T17:52:53+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "(2nd LD) Lee stresses need for investment, innovation to overcome low growth at G20 summit",
+  "title_vi": "Tổng thống Hàn Quốc kêu gọi đầu tư và đổi mới để vượt tăng trưởng thấp tại G20",
+  "summary_vi": "Ngày 14 tháng 12, tại phiên đầu tiên của hội nghị thượng đỉnh G20 ở Miami, Tổng thống Hàn Quốc Lee Jae Myung cam kết cùng các nước G20 vượt qua tình trạng tăng trưởng thấp mang tính cơ cấu. Ông đề xuất đầu tư mạnh cho tương lai và đổi mới công nghệ, trong đó có trí tuệ nhân tạo. Hàn Quốc sẽ đầu tư vào ba dự án lớn gồm trung tâm sản xuất bán dẫn, trung tâm dữ liệu AI và công nghệ AI vật lý. Ông cũng đề xuất loại bỏ các quy định bất hợp lý. Hàn Quốc sẽ giữ ghế chủ tịch G20 năm 2028.",
+  "category": "kinh-te",
+  "keywords": [
+   "Lee Jae Myung",
+   "G20",
+   "Hàn Quốc",
+   "Miami"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9c9349ea0bb481a4",
+  "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-14T17:49:03+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+  "title_vi": "Microsoft điều tra sự cố mới ảnh hưởng các dịch vụ Microsoft 365, gồm Teams",
+  "summary_vi": "Ngày 14 tháng 12, Microsoft cho biết đang điều tra sự cố mới làm gián đoạn nhiều dịch vụ Microsoft 365, trong đó có Teams, SharePoint Online, OneDrive for Business và Office bản web. Phần lớn báo cáo đến từ châu Âu. Microsoft xác nhận có vấn đề ở lớp định tuyến mạng Azure Front Door tại Tây Âu và đang chuyển hướng yêu cầu sang hạ tầng khác để khôi phục một phần. Sự cố xảy ra sau khi Microsoft vừa khắc phục sự cố dịch vụ đám mây Azure cuối tuần, và chưa nói hai sự cố có liên quan hay không.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Microsoft 365",
+   "Teams",
+   "Azure",
+   "sự cố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c6a0dc5057d3d91c",
+  "url": "https://www.spiegel.de/ausland/g20-gipfel-in-miami-kanzler-friedrich-merz-kritisiert-fehlende-verhandlungsbereitschaft-von-wladimir-putin-a-0a3d4127-6761-4ba7-bab6-9cf9511095b4#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-14T17:44:00+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "G20-Gipfel in Miami: Kanzler Friedrich Merz kritisiert fehlende Verhandlungsbereitschaft von Wladimir Putin",
+  "title_vi": "Thượng đỉnh G20 tại Miami: Thủ tướng Merz chỉ trích ông Putin thiếu thiện chí đàm phán",
+  "summary_vi": "Ngày 14 tháng 12, tại hội nghị thượng đỉnh G20 ở Miami, Thủ tướng Đức Friedrich Merz chỉ trích Tổng thống Nga Vladimir Putin thiếu thiện chí đàm phán. Theo Der Spiegel, ông Putin phát biểu qua video, chính thức là về việc cắt giảm thủ tục hành chính, nhưng đã dùng dịp này để tấn công châu Âu. Ông Merz đáp lại bằng lời lẽ rõ ràng.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Merz",
+   "Putin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "28f313bc318a6ed8",
+  "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T17:39:50+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "UK’s Metropolitan Police arrest senior officers amid corruption probe",
+  "title_vi": "Cảnh sát Luân Đôn bắt giữ các sĩ quan cấp cao trong cuộc điều tra tham nhũng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Cảnh sát Thủ đô Luân Đôn (Anh) đã bắt giữ một số sĩ quan cấp cao trong cuộc điều tra tham nhũng. Truyền thông Anh đưa tin những người bị bắt có một sĩ quan cấp cao thuộc đơn vị chống tham nhũng của lực lượng này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cảnh sát Luân Đôn",
+   "Anh",
+   "tham nhũng",
+   "bắt giữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6517e48bd5fcf2af",
+  "url": "https://www.lemonde.fr/international/article/2026/12/14/a-bruxelles-les-europeens-veulent-maintenir-une-certaine-pression-sur-israel_6821613_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-14T17:37:36+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "A Bruxelles, les Européens veulent maintenir une certaine pression sur Israël",
+  "title_vi": "Châu Âu muốn duy trì sức ép lên Israel",
+  "summary_vi": "Ngày 14 tháng 12, các ngoại trưởng châu Âu họp tại Brussels, kêu gọi Israel cho viện trợ nhân đạo vào Gaza với quy mô lớn và chấm dứt bạo lực của người định cư ở Bờ Tây. Theo Le Monde, họ chưa rút lại các đe dọa trừng phạt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Liên minh châu Âu",
+   "Bờ Tây"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "41d2ac1e5ab31fb4",
   "url": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
   "source_id": "nikkei",
@@ -18,6 +299,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "393ff506a251c19e",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T17:23:45+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Trump says he is working on oil deal with China",
+  "title_vi": "Ông Trump nói đang thúc đẩy thỏa thuận dầu mỏ với Trung Quốc",
+  "summary_vi": "Theo tin của Reuters đăng ngày 15 tháng 12 (giờ Việt Nam), Tổng thống Mỹ Donald Trump cho biết ông đang thúc đẩy một thỏa thuận về dầu mỏ với Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Trung Quốc",
+   "dầu mỏ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -111,6 +413,27 @@
   "perspectives": null
  },
  {
+  "id": "15e855ac93e7ebbc",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T17:15:12+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+  "title_vi": "Ông Trump tại G20: đã “giải quyết tám cuộc chiến”, muốn “xong chuyện Iran”",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), tại hội nghị thượng đỉnh G20, Tổng thống Mỹ Donald Trump nói với các nhà lãnh đạo rằng ông đã giải quyết tám cuộc chiến. Ông cũng cho biết muốn giải quyết xong vấn đề Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "G20",
+   "Iran"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "649882076b715349",
   "url": "https://en.yna.co.kr/view/AEN20261215000351315",
   "source_id": "yonhap",
@@ -126,6 +449,49 @@
    "Hàn Quốc",
    "Miami",
    "tăng trưởng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ab709e9f9e79a0a7",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T17:11:03+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout",
+  "title_vi": "Thị trường chao đảo, nhà đầu tư lấp lửng về Nvidia, tương lai đầu tư AI bất định",
+  "summary_vi": "Theo tin Reuters đăng ngày 15 tháng 12, thị trường đang biến động mạnh và nhà đầu tư còn lấp lửng về Nvidia. Điều này khiến triển vọng mở rộng hạ tầng trí tuệ nhân tạo trở nên bất định.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nvidia",
+   "trí tuệ nhân tạo",
+   "thị trường",
+   "nhà đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c4118aa630cfd45a",
+  "url": "https://elpais.com/economia/2026-12-14/el-bce-avala-el-nombramiento-de-hernandez-de-cos-para-presidirlo.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-14T17:06:54+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "El BCE avala el nombramiento de Hernández de Cos para presidirlo",
+  "title_vi": "Ngân hàng Trung ương châu Âu chấp thuận việc bổ nhiệm ông Hernández de Cos làm chủ tịch",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Ngân hàng Trung ương châu Âu không phản đối việc bổ nhiệm ông Hernández de Cos vào vị trí chủ tịch. Cơ quan quản lý tiền tệ này không có ý kiến phản đối các lựa chọn của lãnh đạo Liên minh châu Âu nhằm đổi mới ban lãnh đạo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương châu Âu",
+   "Hernández de Cos",
+   "bổ nhiệm"
   ],
   "importance": 5,
   "related": [],
@@ -312,6 +678,27 @@
   "perspectives": null
  },
  {
+  "id": "d3d25ccaa0bdbcbc",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T16:31:26+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
+  "title_vi": "Ấn Độ và Mỹ có thể ký thỏa thuận thương mại vào chiều 14 tháng 12",
+  "summary_vi": "Theo tin Reuters dẫn hãng tin ANI, đăng ngày 14 tháng 12, Ấn Độ và Mỹ có khả năng ký thỏa thuận thương mại vào chiều thứ Hai, ngày 14 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "Mỹ",
+   "thỏa thuận thương mại"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "83fa6d46e34af1df",
   "url": "https://tass.com/economy/2234823",
   "source_id": "tass",
@@ -354,6 +741,50 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2f9f878d5f2af481",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTUFzSmllczV4QUs5ak1NOU9ieDFHWlBJdEJSZ2xseXo5U01jaGQxYWREOFJ4cTFaNk5SaW8xSXdKNndHQkwxSGRVTUdaVUhHUTF6S2g1WUVzVlY3TFJ5ci1idWh5NkN5WlBhcTRzYVFZQ0RYSWE0eUhzOTBfQ1NHS1FjN08zYTR1bnpMYVBfQ0pyR2x0MHZtYk1tQlVNUUlnYVdTc2gwRFkzbVkxRjkzLXgwSTBjeTl6aFpLZmFwQ0JDOTQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T14:09:59+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "France seeks UN vote this week on reduced Lebanon peacekeeper role, diplomats say",
+  "title_vi": "Pháp muốn Liên Hợp Quốc bỏ phiếu trong tuần này về việc thu hẹp vai trò lực lượng gìn giữ hòa bình ở Lebanon",
+  "summary_vi": "Theo tin Reuters đăng ngày 14 tháng 12, các nhà ngoại giao cho biết Pháp muốn Liên Hợp Quốc bỏ phiếu trong tuần này về việc giảm vai trò của lực lượng gìn giữ hòa bình tại Lebanon.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Liên Hợp Quốc",
+   "Lebanon",
+   "gìn giữ hòa bình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "549bd8e209b6e569",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR05sVkJMUV9NelRLUV9kc0p4cmZGUUs4OHFQaTRHemg1TUxiUnBTdnktSnR4ZC16NnIzeGNNQi1OczhfSUlVd2c2OWltd01ReHo5ZWt4S1liX3hoVGJoczByQnYxeHF6azItLVpZQThoU2VyTmd5cEo4Tk1TLUpfMjRDeVBkZnNoNkJvWTg4aUliczA1YkExMThleG5IaHZmcVNsSjZn?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T14:00:13+00:00",
+  "fetched_at": "2026-12-14T18:27:26.947231+00:00",
+  "title_orig": "Russia summons EU envoy over plans to pass frozen assets to Ukraine",
+  "title_vi": "Nga triệu đại diện Liên minh châu Âu về kế hoạch chuyển tài sản bị đóng băng cho Ukraine",
+  "summary_vi": "Ngày 14 tháng 12, Nga triệu tập đại diện Liên minh châu Âu để phản ứng về kế hoạch chuyển tài sản bị đóng băng của Nga cho Ukraine, theo Reuters.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Liên minh châu Âu",
+   "tài sản đóng băng",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  }
 ]
