@@ -1,5 +1,478 @@
 [
  {
+  "id": "c9381be61395ccfc",
+  "url": "https://vtv.vn/my-hoan-tat-cong-tac-chuan-bi-cho-hoi-nghi-thuong-dinh-g20-10026121320435606.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T00:27:35.475164+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Mỹ hoàn tất công tác chuẩn bị cho Hội nghị Thượng đỉnh G20",
+  "title_vi": "Mỹ hoàn tất chuẩn bị cho Hội nghị Thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Mỹ đang hoàn tất công tác chuẩn bị và siết chặt an ninh cho Hội nghị Thượng đỉnh G20 diễn ra trong hai ngày 14 và 15 tháng 12 tại Miami, bang Florida. Chính quyền địa phương tăng lực lượng an ninh và phong tỏa nhiều tuyến đường quanh khu nghỉ dưỡng Trump National Doral, với Cơ quan Mật vụ Mỹ giữ vai trò chủ trì. Là nước chủ nhà hội nghị lần thứ 21, Mỹ đề ra ba ưu tiên: giảm gánh nặng quy định để kích thích tăng trưởng, xây dựng chuỗi cung ứng năng lượng an toàn, và dẫn đầu về trí tuệ nhân tạo cùng các công nghệ mới nổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Trump National Doral",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6fa3561d48f5dd2",
+  "url": "https://vtv.vn/thu-tuong-bi-lan-thu-2-xin-tu-chuc-vi-be-tac-ngan-sach-100261213195525412.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T00:27:35.475164+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Thủ tướng Bỉ lần thứ 2 xin từ chức vì bế tắc ngân sách",
+  "title_vi": "Thủ tướng Bỉ lần thứ hai xin từ chức vì bế tắc ngân sách",
+  "summary_vi": "Chiều 12 tháng 12 (giờ địa phương), Nhà vua Bỉ Philippe chấp thuận đơn từ chức của Thủ tướng Bart De Wever và chính phủ. Nội các sẽ tiếp tục điều hành với tư cách chính phủ tạm quyền. Đây là lần thứ hai trong hơn một tháng ông De Wever xin từ chức, do đàm phán với lãnh đạo năm đảng trong liên minh cầm quyền về ngân sách không đạt đồng thuận. Ủy ban châu Âu dự báo nợ công của Bỉ đạt 111,2% GDP vào cuối năm 2026.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bỉ",
+   "Bart De Wever",
+   "ngân sách",
+   "khủng hoảng chính trị"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fb65cfe11eadf7e9",
+  "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-rises-for-7th-quarter-in-row",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T00:27:34.488186+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Japan manufacturers' business confidence rises for 7th quarter in row",
+  "title_vi": "Niềm tin doanh nghiệp sản xuất Nhật Bản tăng quý thứ bảy liên tiếp",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, niềm tin của các doanh nghiệp sản xuất Nhật Bản tăng quý thứ bảy liên tiếp. Báo Asahi Shimbun cho biết chỉ số DI của doanh nghiệp lớn ngành sản xuất trong khảo sát Tankan của Ngân hàng Nhật Bản đạt mức cao nhất trong 35 năm rưỡi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "Tankan",
+   "doanh nghiệp sản xuất"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDC4SXCVDCULFA00MM.html?ref=rss",
+    "title_orig": "日銀短観、大企業・製造業DIが35年半ぶり高水準 7期連続で改善"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c9d62c2b8723395",
+  "url": "https://thanhnien.vn/nhin-lai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-185261213234801.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T00:27:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Nhìn lại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "title_vi": "Nhìn lại Triển lãm Quốc phòng quốc tế Việt Nam 2026",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Triển lãm Quốc phòng quốc tế Việt Nam lần thứ ba, năm 2026, đã khép lại sau bốn ngày. Sự kiện thu hút gần 700.000 lượt khách, tăng gấp đôi so với triển lãm năm 2024.",
+  "category": "thoi-su",
+  "keywords": [
+   "Triển lãm Quốc phòng quốc tế Việt Nam",
+   "quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "56a6f59dd25c8c47",
+  "url": "https://en.yna.co.kr/view/AEN20261214001551320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T00:22:57+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "(LEAD) Seoul stocks open higher on Wall Street gains, falling oil prices",
+  "title_vi": "Chứng khoán Seoul mở cửa tăng nhờ Phố Wall và giá dầu giảm",
+  "summary_vi": "Sáng 14 tháng 12, chứng khoán Seoul mở cửa tăng sau phiên giảm mạnh trước đó. Chỉ số KOSPI lúc 9 giờ 15 tăng 106,97 điểm, tương đương 2,11%, lên 5.171,29 điểm. Phiên thứ Sáu trước đó, chỉ số này giảm 5,36% vì lo ngại về đầu tư vào trí tuệ nhân tạo và việc Mỹ tiếp tục thắt chặt tiền tệ. Giá dầu thế giới xuống mức thấp nhất bốn tháng nhờ kỳ vọng căng thẳng Trung Đông hạ nhiệt sau khi tân Thủ tướng Israel Gadi Eisenkot nhậm chức. Cổ phiếu hàng không tăng mạnh, đồng won giao dịch ở mức 1.326,8 won đổi một USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "chứng khoán Seoul",
+   "giá dầu",
+   "Samsung Electronics"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9786bd26a5d2265f",
+  "url": "https://thanhnien.vn/giao-hoang-leo-xiv-sap-lan-dau-bo-nhiem-hong-y-185261214070702888.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T00:13:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Giáo hoàng Leo XIV sắp lần đầu bổ nhiệm hồng y",
+  "title_vi": "Giáo hoàng Leo XIV lần đầu bổ nhiệm hồng y",
+  "summary_vi": "Ngày 13 tháng 12, Giáo hoàng Leo XIV thông báo sẽ bổ nhiệm bảy tân hồng y, đợt đầu tiên trong nhiệm kỳ của ông. Lễ bổ nhiệm diễn ra ngày 22 tháng 2 năm 2027, ngày đầu tiên của công nghị hồng y sắp tới. Cả bảy vị đều đủ điều kiện bỏ phiếu bầu giáo hoàng, nâng tổng số hồng y cử tri lên 122, cao hơn mức thông thường là 120. Trong danh sách có các tổng giám mục Paris, Saurimo, Westminster, Zagreb, New York và Addis Ababa, cùng ông Filippo Iannone ở Vatican.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo XIV",
+   "hồng y",
+   "Vatican"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0Z1WVoyZjVDclBwMTZrZG5nN0k0RXFiYWFJOGtrc2lLVzZMbzBRdGdrLVpySkp3QXZjdThMRGMtbktRY0h1eTgxYU5uQ2k4T29VUlB0cE50dHBUOWk2RE1qcmMydXVYT0VraFRLUHpGVXZpaTN2RGtCQ0xhdmlEa1NUTVJEREhoNTJj?oc=5",
+    "title_orig": "Pope Leo announces first batch of cardinals"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "273796a84d63451c",
+  "url": "https://www.vietnamplus.vn/khanh-hoa-dam-bao-cac-dieu-kien-phuc-vu-apec-2027-post1154389.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T00:07:27+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Khánh Hòa đảm bảo các điều kiện phục vụ APEC 2027",
+  "title_vi": "Khánh Hòa chuẩn bị điều kiện phục vụ các hội nghị APEC 2027",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, tỉnh Khánh Hòa đang chuẩn bị phục vụ hai hội nghị trong Năm APEC 2027. Hội nghị quan chức cao cấp lần một (SOM1) dự kiến diễn ra từ ngày 22 tháng 2 đến 6 tháng 3 năm 2027 với khoảng 2.000 đại biểu. Hội nghị Thứ trưởng Tài chính và Phó Thống đốc Ngân hàng Trung ương APEC dự kiến từ ngày 27 tháng 2 đến 1 tháng 3, với khoảng 400 đại biểu. Tỉnh yêu cầu đẩy nhanh cải tạo hạ tầng giao thông trên các tuyến đường chính.",
+  "category": "thoi-su",
+  "keywords": [
+   "Khánh Hòa",
+   "APEC 2027",
+   "SOM1"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "14a8d104c2a607fd",
+  "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T00:05:46+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Fears of an AI bubble have waned, but not gone away, as 2027 nears",
+  "title_vi": "Lo ngại bong bóng AI dịu bớt nhưng chưa biến mất khi năm 2027 đến gần",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, cổ phiếu Mỹ hiện rẻ hơn đáng kể so với đầu năm 2026. Tuy vậy, theo tiêu chuẩn lịch sử, giá cổ phiếu vẫn ở mức cao. Lo ngại về bong bóng trí tuệ nhân tạo đã giảm nhưng chưa biến mất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "bong bóng AI",
+   "cổ phiếu Mỹ",
+   "Al Jazeera"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f02384740a4ce1ce",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T00:00:56+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "G20 risks first summit without joint declaration as China, developing nations defy the US",
+  "title_vi": "G20 có nguy cơ lần đầu không có tuyên bố chung vì bất đồng về thương mại",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Nhóm G20 có nguy cơ kết thúc hội nghị thượng đỉnh mà không có tuyên bố chung lần đầu tiên kể từ năm 2008. Trung Quốc, Brazil và một số nước đang phát triển phản đối ngôn từ về thương mại do Mỹ soạn, vốn làm nới lỏng các quy tắc cốt lõi của Tổ chức Thương mại Thế giới. Các nhà đàm phán vẫn đang thương lượng văn bản vào ngày 13 tháng 12, một ngày trước khi các nhà lãnh đạo họp tại khu nghỉ dưỡng Doral của Tổng thống Donald Trump. Brazil đã chính thức phản đối phần về năng lượng.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Trung Quốc",
+   "Brazil",
+   "WTO",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1aa1f9e75c14ddb2",
+  "url": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T00:00:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
+  "title_vi": "Châu Âu thiếu năng lượng, phải quay lại nhiên liệu hóa thạch",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Liên minh châu Âu chỉ còn chưa đầy ba tuần để mua khí đốt Nga trước khi lệnh cấm mua toàn bộ khí Nga có hiệu lực từ ngày 1 tháng 1. Khí tự nhiên hóa lỏng sẽ bị cấm trước, còn khí qua đường ống sẽ bị cắt muộn nhất vào tháng 9. Tính đến ngày 10 tháng 12, mức khí dự trữ của khối là 58,85%, thấp hơn đáng kể mức được coi là an toàn vào giữa tháng 12. Đức chỉ có 46% dự trữ, đang đốt than và dầu nhiên liệu vì gió yếu, và lượng phát thải đang tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "châu Âu",
+   "khí đốt Nga",
+   "Đức",
+   "dự trữ khí",
+   "năng lượng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "53c2e7b72fe5284b",
+  "url": "https://tass.com/defense/2234345",
+  "source_id": "tass",
+  "published_at": "2026-12-13T23:57:42+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Ukrainian forces attack DPR settlements 14 times over past day",
+  "title_vi": "Donetsk: cơ quan địa phương báo cáo 14 vụ tấn công của quân đội Ukraine trong một ngày",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, cơ quan ghi nhận tội ác chiến tranh của Ukraine thuộc chính quyền cái gọi là Cộng hòa Nhân dân Donetsk (DPR) do Nga bảo trợ cho biết quân đội Ukraine đã thực hiện 14 vụ tấn công vào các khu dân cư trong vòng một ngày qua. Ba dân thường bị thương. Các vụ tấn công làm hư hại hai nhà ở, thiết bị chuyên dụng, một xe tải và một xe con. Đây là thông tin do phía chính quyền DPR công bố, qua hãng thông tấn TASS của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donetsk",
+   "Ukraine",
+   "TASS",
+   "DPR"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "0c6c6ab5440f2b43",
+  "url": "https://thanhnien.vn/sua-quy-dinh-ve-phong-ve-chinh-dang-185261213212434706.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T23:54:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Sửa quy định về 'phòng vệ chính đáng'",
+  "title_vi": "Sửa quy định về phòng vệ chính đáng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Bộ luật Hình sự năm 2026 sửa đổi nhiều nội dung về phòng vệ chính đáng. Người chống trả phải có đủ điều kiện nhận thức rõ hành vi của mình là quá mức cần thiết thì mới bị coi là vượt giới hạn. Luật cũng bổ sung các trường hợp không bị coi là vượt giới hạn, như chống trả người dùng vũ khí quân dụng tấn công trái pháp luật, hoặc người đang dùng vũ lực giết người. Bộ luật có hiệu lực từ ngày 1 tháng 3 năm 2027, nhưng quy định có lợi này được áp dụng từ ngày 3 tháng 12 năm 2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ luật Hình sự 2026",
+   "phòng vệ chính đáng",
+   "luật sư Hoàng Hà"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "305ac68a65d63bc4",
+  "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1412-israel-mo-cuoc-dieu-tra-serbia-tang-cuong-an-ninh-185261214063716714.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-13T23:49:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Tin tức quốc tế ngày 14.12: Israel điều tra thất bại an ninh ngày 7.10.2023",
+  "title_vi": "Tin quốc tế 14/12: Israel điều tra thất bại an ninh ngày 7/10/2023",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Thủ tướng Israel Gadi Eisenkot cho biết chính phủ mới sẽ mở cuộc điều tra về thất bại an ninh dẫn tới cuộc tấn công của Hamas ngày 7 tháng 10 năm 2023. Ngày 13 tháng 12, Giáo hoàng Leo XIV công bố bảy tân hồng y, sẽ nhận mũ hồng y ngày 22 tháng 2 năm 2027. Serbia tăng cường an ninh tại cơ sở quân sự sau các vụ nổ ngày 12 tháng 12 ở nhà máy Prva Iskra làm 14 người chết và hơn 1.700 người bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Giáo hoàng Leo XIV",
+   "Serbia",
+   "Gadi Eisenkot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7c1b22125a49c12a",
+  "url": "https://dantri.com.vn/thoi-su/nhung-thay-doi-bo-may-chinh-quyen-tphcm-sau-ky-hop-hdnd-cuoi-nam-2026-20261213182503422.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T23:22:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Những thay đổi bộ máy chính quyền TPHCM sau kỳ họp HĐND cuối năm 2026",
+  "title_vi": "Những thay đổi bộ máy chính quyền TPHCM sau kỳ họp HĐND cuối năm 2026",
+  "summary_vi": "Tại kỳ họp thứ 8 diễn ra hai ngày 8 và 9 tháng 12, HĐND TPHCM thông qua nghị quyết giảm số Ủy viên UBND thành phố từ 18 xuống còn 3 người. UBND thành phố có không quá 15 cơ quan chuyên môn và 6 tổ chức hành chính khác. Thành phố cũng thông qua việc sáp nhập Sở Du lịch vào Sở Văn hóa và Thể thao, lập Sở Văn hóa, Thể thao và Du lịch từ ngày 1 tháng 1 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "TPHCM",
+   "HĐND",
+   "UBND",
+   "sáp nhập sở"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c023f6174780d85d",
+  "url": "https://en.yna.co.kr/view/AEN20261214001000315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-13T23:20:37+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Trump says he will meet Lee, highlights good relationship",
+  "title_vi": "Ông Trump nói sẽ gặp Tổng thống Hàn Quốc Lee Jae Myung",
+  "summary_vi": "Ngày 13 tháng 12 (giờ Mỹ), Tổng thống Mỹ Donald Trump nói sẽ gặp Tổng thống Hàn Quốc Lee Jae Myung và cho biết hai bên có quan hệ tốt, nhưng chưa nêu thời điểm hay hình thức. Ông Lee đã đến Mỹ để dự hội nghị thượng đỉnh G20 tại Miami. Seoul và Washington vừa nhất trí sớm nối lại đàm phán về các vấn đề an ninh, gồm tàu ngầm hạt nhân của Hàn Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Lee Jae Myung",
+   "G20",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c88d87abb6d142b4",
+  "url": "https://dantri.com.vn/kinh-doanh/vang-sjc-ve-136-trieu-dongluong-thi-truong-cho-nhip-tang-sau-cu-ban-thao-20261213231623116.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T23:20:33+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Vàng SJC về 136 triệu đồng/lượng, thị trường chờ nhịp tăng sau cú bán tháo",
+  "title_vi": "Vàng SJC lùi về 136 triệu đồng/lượng sau tuần biến động mạnh",
+  "summary_vi": "Kết thúc tuần giao dịch từ ngày 7 đến 12 tháng 12, vàng miếng SJC niêm yết 132 triệu đồng/lượng mua vào và 136 triệu đồng/lượng bán ra, giảm 2 triệu đồng mỗi chiều so với đầu tuần. Giá vàng thế giới dao động hơn 210 USD một ounce, giảm sâu sau khi Fed nâng lãi suất thêm 0,25 điểm phần trăm lên 4 đến 4,25%. Khảo sát của Kitco cho thấy tâm lý lạc quan chiếm ưu thế về giá vàng tuần tới.",
+  "category": "tai-chinh",
+  "keywords": [
+   "vàng SJC",
+   "Fed",
+   "giá vàng thế giới",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "89a19849debb887f",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-hoi-nghi-thuong-dinh-cong-nghe-toan-cau-post1154385.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T23:15:40+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm phát biểu tại Hội nghị Thượng đỉnh Công nghệ toàn cầu",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm phát biểu tại Hội nghị Thượng đỉnh Công nghệ toàn cầu",
+  "summary_vi": "Rạng sáng 14 tháng 12, giờ Hà Nội, tại thành phố Miami, bang Florida, Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu tại Hội nghị Thượng đỉnh Công nghệ toàn cầu 2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Miami",
+   "Hội nghị Thượng đỉnh Công nghệ toàn cầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b534a6dd48d260a",
+  "url": "https://dantri.com.vn/thoi-su/truoc-142027-phai-giam-it-nhat-20-so-truong-dai-hoc-cong-lap-20261213215107479.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-13T23:12:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Trước 1/4/2027 phải giảm ít nhất 20% số trường đại học công lập",
+  "title_vi": "Phải giảm ít nhất 20% số trường đại học công lập trước ngày 1/4/2027",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Văn phòng Chính phủ ban hành thông báo kết luận của Phó Thủ tướng Phạm Thị Thanh Trà tại phiên họp thứ ba của Ban Chỉ đạo rà soát vị trí việc làm và quản lý biên chế. Bộ Giáo dục và Đào tạo được yêu cầu xây dựng phương án sắp xếp các trường đại học công lập, giảm tối thiểu 20% đầu mối và hoàn thành trước ngày 1 tháng 4 năm 2027. Các bộ, ngành cũng phải hoàn thành xác nhận dữ liệu nhân lực trước ngày 15 tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "đại học công lập",
+   "Bộ Giáo dục",
+   "Phạm Thị Thanh Trà",
+   "biên chế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "165e220f8c94ccc3",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-chung-kien-le-trao-cac-van-kien-hop-tac-va-hop-dong-thuong-mai-viet-nam-hoa-ky-post1154384.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T23:11:26+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước chứng kiến Lễ trao các văn kiện hợp tác và hợp đồng thương mại Việt Nam-Hoa Kỳ",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước chứng kiến trao văn kiện hợp tác và hợp đồng thương mại Việt Nam – Hoa Kỳ",
+  "summary_vi": "Rạng sáng 14 tháng 12, giờ Hà Nội, tại thành phố Miami, bang Florida, Tổng Bí thư, Chủ tịch nước Tô Lâm chứng kiến lễ trao các văn kiện hợp tác và hợp đồng thương mại Việt Nam – Hoa Kỳ. Ông đang có chuyến tham dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Hoa Kỳ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Miami",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "hợp đồng thương mại"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be8d9d74b9f6efb4",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSFdLejh0SW9YeDBidldPcTE5MzkxUjlZM053MnQ2LWxxT244RWE4N2NiRWllZXAyNDNtcmllVWExTGhsTGFMWU5TSDYtRFN5Uk5QZy1ESFFLT2FOZFpPcml2VFM4ZllzQm5SMExNYmNhdml4cE9hS2NxQkFnMkZpeWNBNTN3VE1ON2lYR2dqR1VpZW05Yk9sckFyLUNoY3hzWC00bkNUdnJBZzg?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-13T23:00:00+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Bắc Ninh yêu cầu bảo đảm nguồn cung xăng dầu dịp Tết Nguyên đán 2027",
+  "title_vi": "Bắc Ninh yêu cầu bảo đảm nguồn cung xăng dầu dịp Tết Nguyên đán 2027",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, tỉnh Bắc Ninh yêu cầu bảo đảm nguồn cung xăng dầu dịp Tết Nguyên đán 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bắc Ninh",
+   "xăng dầu",
+   "Tết Nguyên đán 2027"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "b450667f7c5bb4ba",
+  "url": "https://www.vietnamplus.vn/trung-quoc-dong-dat-manh-58-lam-rung-chuyen-tinh-cam-tuc-post1154382.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-13T22:46:40+00:00",
+  "fetched_at": "2026-12-14T00:27:34.488186+00:00",
+  "title_orig": "Trung Quốc: Động đất mạnh 5,8 làm rung chuyển tỉnh Cam Túc",
+  "title_vi": "Động đất mạnh 5,8 độ làm rung chuyển tỉnh Cam Túc, Trung Quốc",
+  "summary_vi": "Lúc 5 giờ 13 phút ngày 14 tháng 12 (4 giờ 13 phút giờ Hà Nội), động đất độ lớn 5,8 xảy ra tại huyện Hội Ninh, thành phố Bạch Ngân, tỉnh Cam Túc, Trung Quốc, theo Trung tâm Mạng lưới Động đất Trung Quốc. Chấn tiêu ở độ sâu 10 km. Chưa có thông tin về thiệt hại. Reuters dẫn trung tâm GFZ của Đức cho biết độ lớn là 5,6.",
+  "category": "the-gioi",
+  "keywords": [
+   "động đất",
+   "Cam Túc",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+    "title_orig": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "7a3fd0c36cc72713",
   "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-lanh-dao-cac-cong-ty-tap-doan-tai-my-185261214012325979.htm",
   "source_id": "thanhnien",
@@ -356,6 +829,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/serbia-dieu-tra-vu-no-nha-may-tham-khoc-18526121320462537.htm",
     "title_orig": "Serbia điều tra vụ nổ nhà máy thảm khốc"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/noi-lo-hoa-chat-doc-hai-sau-vu-no-nha-may-tai-serbia-100261213202231564.htm",
+    "title_orig": "Nỗi lo hóa chất độc hại sau vụ nổ nhà máy tại Serbia"
    }
   ],
   "focus": false,
@@ -490,7 +968,13 @@
    "cộng đồng Do Thái"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
+    "title_orig": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -758,6 +1242,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
     "title_orig": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
+    "title_orig": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week"
    }
   ],
   "focus": false,

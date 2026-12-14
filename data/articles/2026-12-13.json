@@ -163,7 +163,13 @@
    "Abelardo de la Espriella"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
+    "title_orig": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2892,6 +2898,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
     "title_orig": "Trump sets a ‘back to basics’ approach for G20 summit"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234341",
+    "title_orig": "G20 summit with participation of 34 countries opens in Miami"
    }
   ],
   "focus": true,
