@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-14T01:27:29.343155+00:00",
+ "updated_at": "2026-12-14T02:27:24.596786+00:00",
  "run": {
-  "fetched": 410,
-  "new": 101,
-  "ranked": 101,
-  "selected": 24,
-  "summarized": 24,
+  "fetched": 425,
+  "new": 102,
+  "ranked": 102,
+  "selected": 26,
+  "summarized": 26,
   "provider": "claude_cli",
-  "source_errors": 1,
-  "merged_into_existing": 9,
+  "source_errors": 0,
+  "merged_into_existing": 4,
   "podcasts": [],
-  "duration_s": 117.8
+  "duration_s": 81.8
  },
  "source_status": {
   "vnexpress": {
@@ -86,8 +86,8 @@
    "error": null
   },
   "tass": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "techcrunch": {
    "count": 15,
