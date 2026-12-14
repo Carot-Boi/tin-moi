@@ -1,5 +1,336 @@
 [
  {
+  "id": "4c33012d472187c8",
+  "url": "https://tuoitre.vn/viet-nam-va-my-chinh-thuc-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-cong-bang-va-can-bang-10026121422320676.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T22:27:26.398579+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Việt Nam và Mỹ chính thức kết thúc đàm phán Hiệp định thương mại đối ứng, công bằng và cân bằng",
+  "title_vi": "Việt Nam và Mỹ kết thúc đàm phán Hiệp định thương mại đối ứng, công bằng và cân bằng",
+  "summary_vi": "Chiều 14 tháng 12 (giờ Mỹ), tức rạng sáng 15 tháng 12 theo giờ Việt Nam, Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump đã ký Tuyên bố chung về việc kết thúc đàm phán nội dung Hiệp định thương mại đối ứng, công bằng và cân bằng. Việc này khép lại hơn một năm rưỡi đàm phán giữa hai bên. Hai nhà lãnh đạo nhất trí triển khai các thủ tục trong nước cần thiết để chuẩn bị ký kết và thực thi hiệp định. Ông Trump cho biết có các thỏa thuận để doanh nghiệp Việt Nam mua hơn 2,6 tỷ USD nông sản Mỹ và mua máy bay Boeing.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Mỹ",
+   "Tô Lâm",
+   "Donald Trump",
+   "hiệp định thương mại"
+  ],
+  "importance": 9,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/economy/trade/vietnam-strikes-us-trade-deal-with-boeing-orders-tariff-cuts",
+    "title_orig": "Vietnam strikes US trade deal with Boeing orders, tariff cuts"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
+    "title_orig": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods"
+   }
+  ],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": "Tuổi Trẻ đưa tin theo hướng chính thức, nhấn mạnh việc hai nhà lãnh đạo ký tuyên bố chung và phát biểu của ông Trump. Nikkei Asia (Nhật Bản) nêu bật việc Việt Nam đặt mua máy bay Boeing và cắt giảm thuế. AP News (Mỹ) cũng nhấn mạnh máy bay Boeing và việc xóa gần như toàn bộ thuế đối với hàng hóa Mỹ."
+ },
+ {
+  "id": "582c66d744a91a47",
+  "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T22:27:26.398579+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "South Korea's SK Hynix to build first-ever Japan chip fab",
+  "title_vi": "SK Hynix của Hàn Quốc sẽ xây nhà máy chip đầu tiên tại Nhật Bản",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, hãng SK Hynix của Hàn Quốc sẽ xây nhà máy sản xuất chip đầu tiên của mình tại Nhật Bản.",
+  "category": "cong-nghe",
+  "keywords": [
+   "SK Hynix",
+   "Nhật Bản",
+   "nhà máy chip",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3558d1266884fd85",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0RPV1VEYmZLeUZWZk5SQnRkeTlGa3ZxMC1QcWlnelByMGpudE5FWU5JeGhiOTNKX3l5UHZ5QmswaWV0dnphVzBES3BpRTdJTXQ0X2N5aDRVUGtOMXlsUFVCTkxJeV83dkJhU2xDMmoxWHJXM3VMa25LWTR1TU81MnJlT012Y1MyaHlTT1ZPMjNFSE5CRHBUSF9NV3pDVzJIQjFZTEJkZjBOMmxnY3c?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T22:11:45+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey",
+  "title_vi": "Thẩm phán Mỹ bác vụ truy tố mới nhất của Bộ Tư pháp đối với cựu Giám đốc FBI Comey",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một thẩm phán Mỹ đã bác vụ án làm lộ thông tin mật nhắm vào cựu Giám đốc FBI James Comey. Đây là vụ truy tố mới nhất của Bộ Tư pháp thời ông Trump đối với ông Comey.",
+  "category": "the-gioi",
+  "keywords": [
+   "James Comey",
+   "FBI",
+   "Bộ Tư pháp Mỹ",
+   "thẩm phán"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5",
+    "title_orig": "Judge dismisses classified leak case against ex-FBI Director James Comey"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVptZVRISml5a0VxM1g2a1ZRcmlhY1Q3N3FJVUFXenhGUzV2QV96ZlR2aUN0bVI5dGJZbmN3a2hDVDNWTzlNSWJfVTdfdEtCUVIxMUt5aS1TckVBM01feFBDVFpXaVY4dGRhbzdXcmc0M0lHM200VTVSRE54Q21pa29hS1JJSzlaQ1RmM2ZLX0U?oc=5",
+    "title_orig": "Judge throws out charges accusing former FBI director James Comey of leaking sensitive information"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Reuters mô tả đây là vụ truy tố mới nhất của Bộ Tư pháp thời ông Trump. AP News gọi là vụ án làm lộ thông tin mật. CNN nói thẩm phán hủy các cáo buộc làm lộ thông tin nhạy cảm. Các báo đưa tin về cơ bản tương đồng."
+ },
+ {
+  "id": "5ff2c59dcfec558f",
+  "url": "https://dantri.com.vn/kinh-doanh/pin-ai-tang-141-nganh-pin-toan-cau-xuat-hien-cuoc-dua-moi-20261214195041132.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T22:09:00+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Pin AI tăng 141%, ngành pin toàn cầu xuất hiện cuộc đua mới",
+  "title_vi": "Pin cho AI tăng 141%, ngành pin toàn cầu có cuộc đua mới",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, dẫn Bloomberg, bài toán công nghệ pin cho xe điện về cơ bản đã có lời giải. Trong một thập kỷ qua, mật độ năng lượng mỗi cell pin tăng tới 60%, giá thành giảm đến 75%. Động lực đổi mới nay chuyển sang trung tâm dữ liệu AI, máy bay không người lái và robot hình người. Một số hãng pin xe điện như Northvolt và Ascend Elements đã ngừng hoạt động hoặc nộp đơn phá sản.",
+  "category": "cong-nghe",
+  "keywords": [
+   "pin",
+   "trí tuệ nhân tạo",
+   "xe điện",
+   "trung tâm dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9509fe41d0ffcbea",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTVDTkhnaUI5R3B5Q2pnNG82aGZHMXpJQ3Y2NVBHMlc5emdSRUVROVdQdXNMZjl1M1hoWTlPS29qWXJvT29CdGhsd0VOMWp5SWFuYTF1R28zMHdfaXRYYUlDTTJtMXNkOU9ncFZ2MjlSamd3R19CRTJvbF80OTVBV2NyeTlTdnhfZmpGS3lFZDhhVDNtZW0tRW1OOGVWUU5xaVp4WlJGTQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T22:00:00+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 15/12: Giá dầu thế giới duy trì đà tăng nhẹ",
+  "title_vi": "Giá dầu thế giới duy trì đà tăng nhẹ",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá dầu thế giới duy trì đà tăng nhẹ. Bài chỉ có tiêu đề về giá xăng dầu ngày 15 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "xăng dầu",
+   "thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "b385b88ede53fcbd",
+  "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T22:00:00+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+  "title_vi": "Năm cổ phiếu năng lượng đáng chú ý khi giao dịch kỳ nghỉ thưa thớt và rủi ro vùng Vịnh còn đó",
+  "summary_vi": "Ngày 12 tháng 12, giá dầu Brent đóng cửa ở 84,77 USD một thùng, thấp nhất kể từ tháng 8. Đến sáng 15 tháng 12, Brent đã hồi lên khoảng 85,90 USD sau khi lực lượng Houthi nói đã tấn công cảng Jeddah và một trạm bơm trên đường ống Đông–Tây của Ả Rập Xê Út. Hải quân Iran tuyên bố năm tàu chở dầu trúng thủy lôi gần eo biển Hormuz, còn Bộ Chỉ huy Trung tâm Mỹ bác bỏ. Bài điểm năm cổ phiếu năng lượng gồm ConocoPhillips và Cheniere Energy.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu Brent",
+   "cổ phiếu năng lượng",
+   "Hormuz",
+   "Iran"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "89986f356db9ed74",
+  "url": "https://thanhnien.vn/israel-truoc-phep-thu-thay-doi-18526121419122322.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T22:00:00+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Israel trước phép thử thay đổi",
+  "title_vi": "Israel trước phép thử thay đổi",
+  "summary_vi": "Chính phủ mới của Israel do Thủ tướng Gadi Eisenkot, nhậm chức ngày 10 tháng 12, phát đi tín hiệu điều chỉnh chính sách về Gaza và khôi phục quan hệ quốc tế. Ngày 13 tháng 12, Ngoại trưởng Yair Lapid thừa nhận tình hình nhân đạo ở Gaza là \"thảm kịch\". Chính phủ cam kết thúc đẩy kế hoạch hòa bình 20 điểm của ông Trump. Tuy vậy, theo CNN, ít nhất 21 người thiệt mạng ở Gaza trong 48 giờ đầu chính phủ mới nắm quyền.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Eisenkot",
+   "Lapid"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7b20c8fa65c98859",
+  "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+  "source_id": "theverge",
+  "published_at": "2026-12-14T22:00:00+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Kodiak launches daily driverless freight runs in Texas",
+  "title_vi": "Kodiak chạy xe tải không người lái hằng ngày tại Texas",
+  "summary_vi": "Ngày 5 tháng 12, công ty Kodiak AI thực hiện chuyến đầu tiên không có tài xế an toàn trên xe đầu kéo đường dài, chạy cho Ikea giữa Dallas và Houston ở bang Texas, Mỹ. Trước đó là bốn năm chạy thử có giám sát, với 800.000 dặm và gần 1.400 chuyến hàng. Ban đầu có năm xe không người lái, mỗi xe chạy một chuyến mỗi đêm. Giám đốc điều hành Don Burnette cho biết công ty muốn mở rộng sang hoạt động 24/7 vào năm 2027.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Kodiak AI",
+   "xe tải tự lái",
+   "Texas",
+   "Ikea"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0ceaf71254415505",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/david-alstons-sister-remembers-him-as-a-hero-after-deadly-mosque-shooting?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T21:58:15+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "David Alston’s sister remembers him as a hero after deadly mosque shooting",
+  "title_vi": "Chị gái David Alston nhớ em là người hùng sau vụ xả súng nhà thờ Hồi giáo",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, chị gái của David Alston nhớ về em trai như một người hùng. David Alston, 21 tuổi, là nạn nhân trong vụ xả súng tại một nhà thờ Hồi giáo ở Milwaukee. Chị nói: \"Cậu ấy là người hùng của tôi, là em trai bé bỏng của tôi.\"",
+  "category": "the-gioi",
+  "keywords": [
+   "David Alston",
+   "Milwaukee",
+   "xả súng",
+   "nhà thờ Hồi giáo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8b8137f7d273fdb4",
+  "url": "https://en.yna.co.kr/view/AEN20261215000700315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T21:42:45+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "N. Korea says S. Korea-U.S. NCG meeting provided 'impetus' to advance nuclear activities",
+  "title_vi": "Triều Tiên nói cuộc họp NCG Hàn–Mỹ thúc đẩy đẩy nhanh hoạt động hạt nhân",
+  "summary_vi": "Ngày 15 tháng 12, truyền thông nhà nước Triều Tiên đăng phát biểu của ông Kim Jong-sik, phó vụ trưởng thứ nhất Ban Chấp hành Trung ương đảng Lao động. Ông nói các nội dung được Nhóm Tham vấn Hạt nhân Hàn–Mỹ thảo luận đã tạo thêm động lực để đẩy nhanh hoạt động hạt nhân của Triều Tiên. Ông cho biết lãnh đạo Kim Jong-un đã thăm một căn cứ vũ khí hạt nhân lớn và đề ra các mục tiêu hạt nhân theo từng năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Hàn Quốc",
+   "Mỹ",
+   "hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c192af761202dc32",
+  "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-14T21:34:00+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+  "title_vi": "Brazil: Thủ lĩnh bản địa Raoni Metuktire qua đời",
+  "summary_vi": "Ngày 15 tháng 12 (theo giờ Brazil là ngày 14 tháng 12), viện mang tên ông thông báo thủ lĩnh Raoni Metuktire của người Kayapo đã qua đời, ước tính thọ 94 tuổi. Ông được chăm sóc giảm nhẹ sau khi chẩn đoán ung thư và nhập viện vì các biến chứng nguy hiểm trong cuối tuần. Ông là người bền bỉ bảo vệ rừng Amazon và chống nạn khai thác gỗ, khai thác mỏ trái phép. Tổng thống Luiz Inacio Lula da Silva ca ngợi ông là một người khổng lồ và tuyên bố ba ngày quốc tang.",
+  "category": "the-gioi",
+  "keywords": [
+   "Raoni Metuktire",
+   "Brazil",
+   "Amazon",
+   "Lula",
+   "người Kayapo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2a6db78d6355247a",
+  "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T21:30:34+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+  "title_vi": "Thẩm phán Lebanon hành động trong vụ nổ cảng Beirut: ai có thể phải chịu trách nhiệm?",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, vị thẩm phán đang chịu nhiều sức ép ở Lebanon đã ban hành nhiều lệnh triệu tập trong vụ án vụ nổ cảng Beirut. Vụ nổ gây thiệt hại nặng nề và xảy ra cách đây sáu năm. Vụ án này được mô tả là rất nhạy cảm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "cảng Beirut",
+   "vụ nổ",
+   "thẩm phán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bf8dce5c4b07aa9b",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3377770/how-cold-war-guardrails-can-help-us-and-china-contain-ai-risks",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T21:30:05+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "How Cold War guardrails can help the US and China contain AI risks",
+  "title_vi": "Những rào chắn thời Chiến tranh Lạnh có thể giúp Mỹ và Trung Quốc kiềm chế rủi ro AI",
+  "summary_vi": "Theo bài đăng ngày 15 tháng 12, trí tuệ nhân tạo đang phát triển rất nhanh. Bài viết đặt câu hỏi liệu Trung Quốc và Mỹ, hai nước dẫn đầu về AI tiên tiến, có thể hợp tác trước khi quá muộn. Theo bài, câu trả lời phụ thuộc vào sự đồng thuận chính trị để cùng tồn tại hơn là vào năng lực công nghệ. Bài so sánh cuộc cạnh tranh AI với cuộc chạy đua vũ khí hạt nhân đầu Chiến tranh Lạnh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI",
+   "Mỹ",
+   "Trung Quốc",
+   "Chiến tranh Lạnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "544edf2a914dc734",
+  "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T21:27:46+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+  "title_vi": "Đại diện đối ngoại EU Kallas sang Israel hội đàm với chính phủ mới",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Đại diện cấp cao về đối ngoại của Liên minh châu Âu Kaja Kallas sẽ tới Israel để hội đàm với chính phủ mới về khả năng điều chỉnh quan hệ. Bà gọi những tín hiệu đầu tiên của chính phủ mới về Gaza và Bờ Tây bị chiếm đóng là tích cực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kallas",
+   "EU",
+   "Israel",
+   "Gaza"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c3299f68511c7456",
   "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-neu-3-de-xuat-tai-hoi-nghi-thuong-dinh-g20-10026121501010705.htm",
   "source_id": "tuoitre",
@@ -41,6 +372,28 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "067b3b07da982781",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T21:13:34+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+  "title_vi": "Oracle dự báo doanh thu quý III vượt kỳ vọng nhờ nhu cầu điện toán đám mây AI",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, hãng Oracle dự báo doanh thu quý III cao hơn ước tính của giới phân tích. Nguyên nhân là nhu cầu về điện toán đám mây phục vụ trí tuệ nhân tạo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Oracle",
+   "doanh thu",
+   "đám mây",
+   "AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -266,7 +619,13 @@
    "Mỹ"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
+    "title_orig": "Iran issues orders aimed at breaking the US naval blockade, top security official says"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
@@ -312,6 +671,49 @@
    "trí tuệ nhân tạo"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7e6fc10b49166525",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3F6Ymc3MC1UOUNkY0RqZkhxZ2VCcGRBbU1fQVhBRGUxcVY1dmFIblp3NjBiX0RwNmRCZ3ljVFptMko5OXNOWkw0VGJZRmlWeWlKRnFmVXlNUWZmNF9XeWM5dzVOZVl6Y1NXX2pXOHVtYjQxN1VobEt0RnRJSXVPRDZlWV80dTVfSU9tNGt1OW5EOE03clY0LWZTREFqdHlVSWtHMXhBZ01lTFV3ckR4ZDFyUkdRTk0w?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T20:37:41+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace",
+  "title_vi": "Hồng y hàng đầu của Vatican điện đàm với Tổng thống Iran, kêu gọi đối thoại vì hòa bình",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một hồng y hàng đầu của Vatican đã điện đàm với Tổng thống Iran và kêu gọi đối thoại vì hòa bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vatican",
+   "Iran",
+   "hòa bình"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "5b3f58472cb58582",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWg0UGhMN2RHTVFfbGlYVDlXTkhRaFRYTUMwYUNyUnJYdzFNQTJpQm1JRFhxSkk2Q3F6bHR2dW1jX1F0MFdQalpYbTBwYmZlNExQQmFDZV9NemRaN2t0bVlrUmQ4eU1aU0hkSWdMN1NIaGM5bkVIUHBHTnBlNDktVDkzOEZMZnB4SGhzejl0ZDFYYkVXZlVRUkViY3phMm1Wd05CMFZRVlBBWjdn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T20:37:09+00:00",
+  "fetched_at": "2026-12-14T22:27:26.398579+00:00",
+  "title_orig": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida",
+  "title_vi": "Vàng, golf và màn chất vấn ông Putin: những điểm nhấn từ hội nghị thượng đỉnh G20 của ông Trump ở Florida",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Reuters điểm lại những nét chính của hội nghị thượng đỉnh G20 do Tổng thống Mỹ Donald Trump tổ chức tại Florida, với các chủ đề như vàng, golf và việc ông Putin bị chất vấn.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Donald Trump",
+   "Florida",
+   "Putin"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -1133,6 +1535,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
     "title_orig": "Putin vuelve al G-20 para defender ante los líderes mundiales en Doral que la guerra en Ucrania “no es una invasión ilegal”"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOEVCMUtaa0RCREZRcjhtU05XNGxoOUZpZGk1bkNrWmdOVW9HNkNDLTdLbmpzcnhNZEZXUkZNODl1bGpQVE9YeFJEWTRZZUtnR2NxdnZDYmJWcWJ3RHdJczYxMlFFNzNmeEsyOC1BZUQzY0h3MGo2cF9URzZhYlQzLWpIaVFQSmo5WTU5dTk0NXdBSXM?oc=5",
+    "title_orig": "Putin to G20: The War on Ukraine is Justified"
    }
   ],
   "focus": false,
@@ -1825,7 +2232,13 @@
    "thỏa thuận thương mại"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit?traffic_source=rss",
+    "title_orig": "US and India announce trade deal at G20 summit"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

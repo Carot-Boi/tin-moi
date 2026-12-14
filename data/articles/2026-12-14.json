@@ -137,7 +137,13 @@
    "Riyadh"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+    "title_orig": "How do the Houthis keep attacking Saudi Arabia?"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -735,6 +741,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/internacional/2026-12-14/ausencias-medias-presencias-y-una-omnipresencia-de-la-cumbre-del-g-20-en-miami.html",
     "title_orig": "Ausencias, medias presencias y una omnipresencia de la cumbre del G-20 en Miami"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDG6SJRVDGUHBI033M.html?ref=rss",
+    "title_orig": "プーチン氏、定例のG20首脳会議に復帰 侵攻後初、オンラインで"
    }
   ],
   "focus": false,
@@ -3864,6 +3875,11 @@
     "source_id": "oilprice",
     "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
     "title_orig": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDG6HNRVDGUHBI039M.html?ref=rss",
+    "title_orig": "スーパーの冷蔵庫へのサイバー攻撃、イランの部隊にEUが制裁措置"
    }
   ],
   "focus": false,
