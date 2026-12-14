@@ -1,5 +1,606 @@
 [
  {
+  "id": "429e0de25a4cba15",
+  "url": "https://vtv.vn/israel-phat-tin-hieu-thay-doi-chinh-sach-voi-palestine-100261214133946732.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T12:27:46.814769+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Israel phát tín hiệu thay đổi chính sách với Palestine",
+  "title_vi": "Ngoại trưởng Israel phát tín hiệu thay đổi chính sách với Palestine",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, trong bài phát biểu chính sách đối ngoại quan trọng đầu tiên kể từ khi nhậm chức, Ngoại trưởng Israel Yair Lapid nói quan hệ với người Palestine không phải là trò chơi có tổng bằng không. Ông đề xuất lộ trình tiến triển thận trọng theo từng bước, nhưng loại trừ việc thành lập Nhà nước Palestine trong những năm tới vì lý do an ninh và thiếu ủng hộ của đa số người dân Israel. Ông thừa nhận tình cảnh tại Dải Gaza là thảm kịch nhân đạo và cam kết cải thiện điều kiện sống ở Bờ Tây, đồng thời triển khai kế hoạch của Tổng thống Mỹ Donald Trump nhằm chấm dứt chiến tranh ở Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Palestine",
+   "Yair Lapid",
+   "Dải Gaza"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d1b0d33b840c4e1a",
+  "url": "https://vtv.vn/mat-trai-dang-lo-ngai-cua-tri-tue-nhan-tao-100261214065002622.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T12:27:46.814769+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Mặt trái đáng lo ngại của trí tuệ nhân tạo",
+  "title_vi": "Mặt trái đáng lo ngại của trí tuệ nhân tạo",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các vụ lừa đảo bằng deepfake và nguy cơ AI tự hành động đang gióng lên hồi chuông cảnh báo về an toàn công nghệ. Một người phụ nữ mất 350 triệu đồng trong 15 phút vì bị giả giọng con gái. Ông Vũ Ngọc Sơn, Hiệp hội An ninh mạng quốc gia, cho rằng AI có thể phát hiện lỗ hổng, gợi ý cách tấn công và tự động hóa quá trình này, nên cần kiểm soát thường xuyên, bài bản. Luật Trí tuệ nhân tạo của Việt Nam có hiệu lực từ ngày 1 tháng 3 năm nay.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "deepfake",
+   "lừa đảo",
+   "an ninh mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98acd1b0a257a697",
+  "url": "https://tuoitre.vn/thu-tuong-yeu-cau-phan-luong-giao-thong-hop-ly-tuyet-doi-khong-de-toi-pham-long-hanh-dip-tet-2027-100261214171438746.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T12:27:46.019619+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Thủ tướng yêu cầu phân luồng giao thông hợp lý, tuyệt đối không để tội phạm lộng hành dịp Tết 2027",
+  "title_vi": "Thủ tướng yêu cầu phân luồng giao thông hợp lý, không để tội phạm lộng hành dịp Tết 2027",
+  "summary_vi": "Ngày 14 tháng 12, Phó Thủ tướng Thường trực Phạm Gia Túc ký công điện của Thủ tướng về tăng cường bảo đảm an ninh, trật tự dịp Tết Dương lịch và Tết Nguyên đán 2027. Công điện yêu cầu Bộ Công an trấn áp quyết liệt tội phạm, nhất là đánh bạc, trộm cắp, cướp giật, ma túy và đua xe trái phép. Công điện cũng yêu cầu tăng cường phòng cháy chữa cháy, ngăn pháo nổ trái phép và phân luồng giao thông từ sớm, từ xa tại các khu đông người.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thủ tướng",
+   "Tết 2027",
+   "an ninh trật tự",
+   "phòng cháy chữa cháy"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tang-cuong-bao-dam-an-ninh-trat-tu-dip-tet-duong-lich-va-tet-nguyen-dan-100261214190413659.htm",
+    "title_orig": "Tăng cường bảo đảm an ninh, trật tự dịp Tết Dương lịch và Tết Nguyên đán"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e4a35b6761ef708",
+  "url": "https://tuoitre.vn/quoc-hoi-nhat-ban-thong-qua-du-luat-con-cung-cua-thu-tuong-takaichi-100261214164045842.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T12:27:46.019619+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Quốc hội Nhật Bản thông qua dự luật 'con cưng' của Thủ tướng Takaichi",
+  "title_vi": "Quốc hội Nhật Bản thông qua dự luật giảm thuế thực phẩm của Thủ tướng Takaichi",
+  "summary_vi": "Ngày 14 tháng 12, Thượng viện Nhật Bản thông qua dự luật giảm thuế tiêu dùng với thực phẩm và đồ uống không cồn, lần đầu cắt giảm sắc thuế này kể từ năm 1989. Dự luật được thông qua sít sao với 126 phiếu thuận, 117 phiếu chống. Từ tháng 4 năm 2027, thuế với thực phẩm mang về giảm từ 8% xuống 1% trong 2 năm. Theo Reuters, chính sách làm ngân sách hụt thu khoảng 4.000 tỷ yen mỗi năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Takaichi Sanae",
+   "thuế tiêu dùng",
+   "Thượng viện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7e8b321894fabe02",
+  "url": "https://tuoitre.vn/hai-cuu-vien-truong-va-bon-bao-ve-mo-cong-cho-ba-trum-mai-anh-cung-khang-cao-vu-vien-phap-y-tam-than-100261214165551787.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T12:27:46.019619+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Hai cựu viện trưởng và bốn bảo vệ mở cổng cho ‘bà trùm’ Mai Anh cùng kháng cáo vụ Viện Pháp y tâm thần",
+  "title_vi": "Hai cựu viện trưởng và bốn bảo vệ cùng kháng cáo trong vụ Viện Pháp y tâm thần",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tòa phúc thẩm Tòa án nhân dân tối cao tại Hà Nội sẽ xét xử phúc thẩm vụ án tại Viện Pháp y tâm thần Trung ương vào ngày 16 tháng 12. Phiên tòa xét đơn kháng cáo của cựu viện trưởng Trần Văn Trường cùng 37 bị cáo khác. Trước đó, ngày 7 tháng 10, Tòa án nhân dân TP Hà Nội đã tuyên án 65 bị cáo. Ông Trường bị tuyên 20 năm tù, ông Ngô Văn Vinh 7 năm 6 tháng tù. Bốn bảo vệ nhận từ 400.000 đến 570.000 đồng cũng kháng cáo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Viện Pháp y tâm thần",
+   "Mai Anh",
+   "Trần Văn Trường",
+   "phúc thẩm"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/bi-tuyen-3-nam-tu-trong-vu-nhan-400000-dong-cua-trum-ma-tuy-cuu-bao-ve-khang-cao-185261214180357523.htm",
+    "title_orig": "Bị tuyên 3 năm tù trong vụ nhận 400.000 đồng của 'trùm ma túy', cựu bảo vệ kháng cáo"
+   }
+  ],
+  "focus": false,
+  "story": "Vụ án Viện Pháp y tâm thần",
+  "perspectives": null
+ },
+ {
+  "id": "dfb00bd4818294a0",
+  "url": "https://tuoitre.vn/viettel-thang-lon-voi-hai-giai-thuong-ve-tang-truong-va-dong-gop-xa-hoi-tai-wca-2026-100261214165325246.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T12:27:46.019619+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Viettel thắng lớn với hai giải thưởng về tăng trưởng và đóng góp xã hội tại WCA 2026",
+  "title_vi": "Viettel giành hai giải thưởng tại World Communication Awards 2026",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, tại lễ trao giải ở London, Anh, Lumitel, thương hiệu của Viettel tại Burundi, lần thứ hai liên tiếp thắng hạng mục \"Nhà mạng tốt nhất tại thị trường tăng trưởng\" của World Communication Awards 2026. Chương trình Internet Trường học của Viettel đoạt giải Bạc hạng mục \"Đóng góp xã hội\". Lumitel có hơn 4 triệu khách hàng, góp phần nâng tỷ lệ dùng Internet tại Burundi lên 31% và doanh thu tăng 41%.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Viettel",
+   "Lumitel",
+   "Burundi",
+   "World Communication Awards"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3f90820edf6d313c",
+  "url": "https://www.scmp.com/week-asia/politics/article/3378036/will-singapores-lawrence-wong-get-time-trump-g20-talk-tariffs",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T12:26:52+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Will Singapore’s Lawrence Wong get time with Trump at G20 to talk tariffs?",
+  "title_vi": "Thủ tướng Singapore Lawrence Wong có gặp được ông Trump tại G20 để bàn thuế quan?",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Thủ tướng Singapore Lawrence Wong dự kiến tìm cơ hội gặp Tổng thống Mỹ Donald Trump tại hội nghị G20 ở Miami để giải quyết bất đồng thương mại về thuế quan Mỹ đề xuất. Các nhà phân tích cho rằng Singapore sẽ phải cạnh tranh thời gian với các cường quốc khác. Ông Wong, đồng thời là bộ trưởng tài chính, ở Mỹ đến thứ Tư.",
+  "category": "kinh-te",
+  "keywords": [
+   "Singapore",
+   "Lawrence Wong",
+   "Donald Trump",
+   "G20",
+   "thuế quan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "765684706422d77f",
+  "url": "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-14T12:25:00+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Nigeria records over 15,000 conflict deaths, only Ukraine more",
+  "title_vi": "Nigeria ghi nhận hơn 15.000 ca tử vong do xung đột, chỉ đứng sau Ukraine",
+  "summary_vi": "Ngày 14 tháng 12, tổ chức theo dõi xung đột ACLED cho biết Nigeria ghi nhận hơn 15.400 ca tử vong liên quan xung đột trong 12 tháng đến hết tháng 11. Chỉ Ukraine có số ca cao hơn. Có 7.637 vụ bạo lực, tăng 10,6% so với cùng kỳ trước. ACLED cho rằng nguyên nhân là phiến quân Hồi giáo mở rộng, các băng nhóm vũ trang tấn công và xung đột giữa các cộng đồng. An ninh là vấn đề trung tâm của cuộc bầu cử ngày 16 tháng 1, khi Tổng thống Bola Tinubu tìm kiếm nhiệm kỳ thứ hai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "ACLED",
+   "Bola Tinubu",
+   "xung đột"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/africa/article/3378029/nigeria-becomes-deadliest-conflict-hit-country-after-ukraine",
+    "title_orig": "Nigeria becomes deadliest conflict-hit country after Ukraine"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9a4925b8fb8d5345",
+  "url": "https://tass.com/world/2234617",
+  "source_id": "tass",
+  "published_at": "2026-12-14T12:24:32+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Middle East needs security pact involving all region's nations, Iran included — diplomat",
+  "title_vi": "Ngoại trưởng Iraq: Trung Đông cần hiệp ước an ninh có cả Iran",
+  "summary_vi": "Ngày 14 tháng 12, Ngoại trưởng Iraq Fuad Hussein nói với Al Jazeera rằng chỉ một hiệp ước gồm các nước vùng Vịnh, Iraq và Iran mới bảo đảm được an ninh khu vực. Ông cho biết Iraq đã đề xuất tổ chức cuộc họp của các nước này tại Baghdad để bàn về an ninh khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Iran",
+   "Fuad Hussein",
+   "an ninh Trung Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "66e63bd52e6a68e1",
+  "url": "https://tass.com/politics/2234621",
+  "source_id": "tass",
+  "published_at": "2026-12-14T12:23:56+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Russian forces strike Ukrainian army’s UAV launch sites over past day — top brass",
+  "title_vi": "Nga tuyên bố tập kích các bãi phóng UAV của quân đội Ukraine",
+  "summary_vi": "Ngày 14 tháng 12, Bộ Quốc phòng Nga cho biết trong 24 giờ qua, lực lượng Nga đã tấn công các cơ sở hạ tầng giao thông, năng lượng, nơi cất giữ và phóng máy bay không người lái cùng các khu vực triển khai tạm thời của Ukraine tại 152 địa điểm. Theo số liệu của phía Nga, quân đội Ukraine mất khoảng 1.015 binh sĩ trên toàn tuyến. Đây là thông tin do Bộ Quốc phòng Nga đưa ra, nguồn tin TASS.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Bộ Quốc phòng Nga",
+   "UAV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "1aeef02bd2b55072",
+  "url": "https://www.vietnamplus.vn/uy-ban-thuong-vu-quoc-hoi-hop-phien-thu-9-xem-xet-nhieu-noi-dung-quan-trong-post1154582.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T12:14:50+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Ủy ban Thường vụ Quốc hội họp phiên thứ 9, xem xét nhiều nội dung quan trọng",
+  "title_vi": "Ủy ban Thường vụ Quốc hội họp phiên thứ 9",
+  "summary_vi": "Ngày 14 tháng 12, Văn phòng Quốc hội cho biết Phiên họp thứ 9 của Ủy ban Thường vụ Quốc hội dự kiến diễn ra chiều 15 tháng 12 năm 2026. Phiên họp xem xét chương trình công tác năm 2027, hoạt động đối ngoại, công tác dân nguyện. Ủy ban cũng tổng kết Kỳ họp thứ 2 và cho ý kiến bước đầu về việc chuẩn bị Kỳ họp thứ 3 Quốc hội khóa XVI.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ủy ban Thường vụ Quốc hội",
+   "Trần Thanh Mẫn",
+   "Quốc hội khóa XVI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c398f402d76fd565",
+  "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T12:14:48+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Australia remembers Bondi attack, promises to curb antisemitism",
+  "title_vi": "Australia tưởng niệm vụ tấn công Bondi, cam kết hạn chế chủ nghĩa bài Do Thái",
+  "summary_vi": "Ngày 14 tháng 12, người dân Australia dành một phút mặc niệm tại bãi biển Bondi ở Sydney, tưởng nhớ nạn nhân vụ tấn công nhắm vào người Do Thái nghiêm trọng nhất nước này. Các tay súng nổ súng tại lễ hội Hanukkah lúc 6 giờ 42 chiều một năm trước, làm 15 người chết, gồm một bé gái 10 tuổi và những người sống sót sau thảm sát Holocaust. Bộ trưởng Nội vụ nói ông day dứt vì chính phủ không ngăn được vụ nổ súng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Australia",
+   "Bondi",
+   "tưởng niệm",
+   "bài Do Thái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e4b2b6b86752f746",
+  "url": "https://www.vietnamplus.vn/nhu-cau-lng-cua-chau-a-giam-chau-au-huong-loi-post1154581.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T12:12:09+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Nhu cầu LNG của châu Á giảm, châu Âu hưởng lợi",
+  "title_vi": "Nhu cầu LNG của châu Á giảm, châu Âu hưởng lợi",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, nhu cầu khí tự nhiên hóa lỏng (LNG) của châu Á đang suy giảm do giá cao, nhiên liệu thay thế rẻ hơn và thời tiết mùa Đông ôn hòa. Lượng LNG cập cảng Đông Bắc Á giảm khoảng 11% so với một năm trước, thấp nhất cùng kỳ kể từ năm 2017. Lượng hàng về Trung Quốc giảm gần 20%. Nhờ vậy châu Âu tiếp cận được nhiều lô hàng hơn, dù vẫn đối mặt nguy cơ thiếu khí đốt.",
+  "category": "kinh-te",
+  "keywords": [
+   "LNG",
+   "châu Á",
+   "châu Âu",
+   "Trung Quốc",
+   "eo biển Hormuz"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7288cd4edb9391bf",
+  "url": "https://tass.com/economy/2234609",
+  "source_id": "tass",
+  "published_at": "2026-12-14T12:01:14+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "RDIF to establish fund for reconstruction of regions affected by conflict in Ukraine",
+  "title_vi": "Quỹ RDIF của Nga dự định lập quỹ tái thiết khu vực chịu ảnh hưởng xung đột ở Ukraine",
+  "summary_vi": "Ngày 14 tháng 12, Đặc phái viên Tổng thống Nga kiêm Giám đốc Quỹ Đầu tư trực tiếp Nga Kirill Dmitriev cho biết trên mạng X rằng sau xung đột sẽ lập quỹ khôi phục khu vực chịu ảnh hưởng. Ông nói tiêu đề bài của Politico là không chính xác và gây hiểu nhầm. Theo Politico, ông Dmitriev nói tại Miami, trước cuộc họp G20, rằng quỹ này sẽ lập cùng các đối tác Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kirill Dmitriev",
+   "RDIF",
+   "tái thiết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "6fae484ea9336832",
+  "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T11:58:35+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+  "title_vi": "Thẩm phán Lebanon triệu tập cựu thủ tướng và hàng chục người trong vụ nổ cảng Beirut",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, thẩm phán Tarek Bitar của Lebanon đã ra lệnh triệu tập cựu thủ tướng Hassan Diab cùng nhiều người khác liên quan vụ nổ cảng Beirut.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "Beirut",
+   "Tarek Bitar",
+   "Hassan Diab"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2f8f3c78c450bc51",
+  "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T11:48:32+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Hospital struck in Taiz as fighting intensifies across Yemen",
+  "title_vi": "Bệnh viện ở Taiz bị tấn công khi giao tranh leo thang khắp Yemen",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giao tranh leo thang trên khắp Yemen và một bệnh viện ở Taiz bị tấn công. Giới chức địa phương đổ lỗi cho các cuộc tấn công của lực lượng Houthi gây thương vong dân thường, trong đó có vụ nhắm vào trung tâm chân tay giả của bệnh viện đa khoa al-Thawra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yemen",
+   "Taiz",
+   "Houthi",
+   "bệnh viện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d6827309cbeb1ab3",
+  "url": "https://thanhnien.vn/danh-thue-dat-bo-hoang-de-han-che-dau-co-gam-giu-185261214180855777.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T11:46:00+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Đánh thuế đất bỏ hoang để hạn chế đầu cơ, găm giữ",
+  "title_vi": "Đánh thuế đất bỏ hoang để hạn chế đầu cơ, găm giữ",
+  "summary_vi": "Chiều 14 tháng 12, tại hội thảo ở TP.HCM, các chuyên gia bàn về quy định đánh thuế đất bỏ hoang của Luật Đất đai có hiệu lực từ ngày 1 tháng 7 năm 2027. Luật thống nhất mốc không sử dụng đất liên tục 24 tháng để xem xét xử lý. Mức thuế 0,2% được cho là còn thấp, và việc xác định đất bỏ hoang là khâu khó, cần ứng dụng công nghệ vệ tinh, viễn thám.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Đất đai",
+   "thuế đất bỏ hoang",
+   "đầu cơ",
+   "bất động sản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c07454f18da5172b",
+  "url": "https://www.vietnamplus.vn/cong-cu-ai-moi-bi-tin-tac-loi-dung-de-mo-rong-quy-mo-tan-cong-mang-post1154576.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T11:41:35+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Công cụ AI mới bị tin tặc lợi dụng để mở rộng quy mô tấn công mạng",
+  "title_vi": "Công cụ AI mới bị tin tặc lợi dụng để mở rộng quy mô tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các chuyên gia cho biết ARTEX, công cụ kiểm thử xâm nhập tự động dùng trí tuệ nhân tạo, bị tội phạm mạng khai thác từ tháng 8 năm 2026. Theo FBI, công cụ này được dùng nhắm vào các lĩnh vực tài chính, chính phủ, công nghệ, quốc phòng và hạ tầng trọng yếu. Một nhóm tin tặc tên VAPOR PANDA dùng nó trong chiến dịch nhắm hơn 200 tổ chức tại 14 quốc gia. Từ 5 tháng 8 đến 1 tháng 12, Trellix ghi nhận gần 2.000 dấu hiệu liên quan tại 52 khách hàng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "ARTEX",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "FBI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "82699999a475eef6",
+  "url": "https://www.vietnamplus.vn/dien-chia-buon-vu-no-tai-thi-tran-baric-cua-cong-hoa-serbia-post1154575.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T11:41:19+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Điện chia buồn vụ nổ tại thị trấn Baric của Cộng hòa Serbia",
+  "title_vi": "Thủ tướng gửi điện chia buồn vụ nổ tại thị trấn Baric, Serbia",
+  "summary_vi": "Ngày 14 tháng 12, Thủ tướng Lê Minh Hưng gửi điện chia buồn tới Thủ tướng Serbia Đuro Macut về vụ nổ tại thị trấn Baric ngày 12 tháng 12 năm 2026, khiến nhiều người thiệt mạng và bị thương. Chính phủ Serbia quyết định quốc tang từ ngày 13 đến 15 tháng 12. Montenegro cùng nhiều nước châu Âu bày tỏ đoàn kết và đề nghị hỗ trợ y tế, cứu hộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Baric",
+   "vụ nổ",
+   "Lê Minh Hưng",
+   "điện chia buồn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2cf7a1dd2beba650",
+  "url": "https://thanhnien.vn/236970-doanh-nghiep-co-the-bi-khoa-tai-khoan-khai-bao-hai-quan-185261214175424063.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T11:35:00+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "236.970 doanh nghiệp có thể bị khóa tài khoản khai báo hải quan",
+  "title_vi": "236.970 doanh nghiệp có thể bị khóa tài khoản khai báo hải quan",
+  "summary_vi": "Ngày 14 tháng 12, đại diện Cục Hải quan (Bộ Tài chính) cho biết đến 14 giờ cùng ngày mới có 54.011 doanh nghiệp, chiếm 18,56%, làm sạch dữ liệu trên Hệ thống đăng ký và quản lý người sử dụng. Còn 236.970 doanh nghiệp, chiếm 81,44%, chưa hoàn tất. Từ ngày 1 tháng 1 năm 2027, tài khoản khai báo hải quan của doanh nghiệp chưa làm sạch dữ liệu sẽ bị khóa và chỉ được mở lại sau khi hoàn thành. Cục Hải quan đã hướng dẫn tra cứu nhanh tình trạng qua tài khoản Zalo OA của Ban Công nghệ thông tin và Thống kê hải quan.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục Hải quan",
+   "làm sạch dữ liệu",
+   "khai báo hải quan",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "921f1b29e9285115",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Eyes-45-Billion-Expansion-in-Bid-to-Become-a-Global-LNG-Giant.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T11:30:00+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "ExxonMobil Eyes $45 Billion Expansion in Bid to Become a Global LNG Giant",
+  "title_vi": "ExxonMobil nhắm tới mở rộng 45 tỷ USD để thành ông lớn LNG toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, ExxonMobil dự kiến trong vài tuần tới quyết định đầu tư cuối cùng cho các dự án LNG trị giá 45 tỷ USD tại Mozambique và Papua New Guinea. Dự án Rovuma LNG ở Mozambique có vốn 30 tỷ USD, còn Papua LNG dự kiến tốn 14,5 tỷ USD. Ông Peter Clarke, phó chủ tịch cấp cao mảng LNG của Exxon, cho Financial Times biết hãng cũng cân nhắc đầu tư vào các cơ sở LNG của Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "ExxonMobil",
+   "LNG",
+   "Mozambique",
+   "Papua New Guinea"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a951f341db08568a",
+  "url": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle",
+  "source_id": "france24",
+  "published_at": "2026-12-14T11:25:06+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "French PM faces new confidence votes in budget battle",
+  "title_vi": "Thủ tướng Pháp đối mặt thêm các cuộc bỏ phiếu bất tín nhiệm vì ngân sách",
+  "summary_vi": "Ngày 14 tháng 12, Thủ tướng Pháp Sébastien Lecornu đối mặt bốn cuộc bỏ phiếu bất tín nhiệm mới tại Quốc hội. Ông đang cố thông qua ngân sách năm 2027 trước cuối năm, trong bối cảnh quốc hội không có đảng nào chiếm đa số. Hãng thông tấn TASS của Nga đưa tin quốc hội Pháp đã bác thêm một nghị quyết bất tín nhiệm chính phủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sébastien Lecornu",
+   "ngân sách",
+   "bất tín nhiệm"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2234613",
+    "title_orig": "French parliament votes down another resolution on no-confidence in government"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dda3f93677160a47",
+  "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-14/que-son-los-nuevos-coches-veef-y-por-que-podrian-frenar-la-llegada-de-vehiculos-electricos.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-14T11:15:31+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Qué son los nuevos coches VEEF y por qué podrían frenar la llegada de vehículos eléctricos",
+  "title_vi": "Xe VEEF là gì và vì sao có thể cản đà xe điện",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Nghị viện châu Âu đang thảo luận việc tạo ra một loại xe mới chỉ chạy bằng nhiên liệu tái tạo, gọi là VEEF. Những người chỉ trích cho rằng điều này mở đường để duy trì nhiên liệu hóa thạch.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nghị viện châu Âu",
+   "xe VEEF",
+   "xe điện",
+   "nhiên liệu tái tạo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "928bbbf2a1e792c1",
+  "url": "https://en.yna.co.kr/view/AEN20261214009451320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T11:12:01+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "(LEAD) Industry minister to meet Lutnick for trade talks",
+  "title_vi": "Bộ trưởng Công nghiệp Hàn Quốc sẽ gặp Bộ trưởng Thương mại Mỹ Lutnick",
+  "summary_vi": "Ngày 14 tháng 12, Bộ Thương mại, Công nghiệp và Tài nguyên Hàn Quốc cho biết Bộ trưởng Kim Jung-kwan sẽ thăm Washington từ thứ Ba đến thứ Năm trong tuần này, gặp Bộ trưởng Thương mại Mỹ Howard Lutnick. Hai bên sẽ bàn các bước tiếp theo của cam kết đầu tư 350 tỷ USD của Hàn Quốc vào Mỹ, cùng vấn đề thuế quan và hỗ trợ ngành đóng tàu Mỹ. Mỹ đã đề nghị đợt rót vốn thứ hai 7,6 tỷ USD cho dự án nhà máy điện khí ở Texas, hạn thanh toán là ngày 22 tháng 12. Seoul cho biết sẽ quyết định trong tháng này. Sau đó ông Kim sẽ thăm Nhật Bản vào thứ Sáu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "Kim Jung-kwan",
+   "Howard Lutnick",
+   "đầu tư 350 tỷ USD"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "1d57f6b3d757c689",
+  "url": "https://dantri.com.vn/kinh-doanh/evn-dam-phan-nhap-them-dien-tu-trung-quoc-20261214170831182.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T11:00:28+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "EVN đàm phán nhập thêm điện từ Trung Quốc",
+  "title_vi": "EVN đàm phán nhập thêm điện từ Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, theo đề án điều chỉnh Quy hoạch điện 8, năm 2027 Tập đoàn Điện lực Việt Nam dự kiến nhập khoảng 840 MW điện từ Trung Quốc, sản lượng khoảng 3,87 tỷ kWh. EVN đang đàm phán nhập bổ sung khoảng 3.600 MW đến năm 2030. Phương án 3.000 MW qua trạm Back-to-Back vướng mắc về ranh giới đầu tư nên nhiều khả năng lùi sau năm 2030. Với Lào, tổng công suất nhập khẩu đã được phê duyệt và đang trình chủ trương là 9.925 MW.",
+  "category": "thoi-su",
+  "keywords": [
+   "EVN",
+   "điện nhập khẩu",
+   "Trung Quốc",
+   "Lào",
+   "Quy hoạch điện 8"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eb1c696c1bbda9f1",
+  "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T10:55:44+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+  "title_vi": "Quốc vương Morocco chào mừng thủ tướng Israel đầu tiên gốc Morocco",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Quốc vương Morocco Mohammed VI gửi thông điệp chào mừng ông Gadi Eisenkot được bổ nhiệm làm thủ tướng Israel. Gia đình ông Eisenkot có nguồn gốc Do Thái gốc Morocco. Nhà vua hy vọng ông sẽ chấm dứt các chính sách cứng rắn của người tiền nhiệm, vốn theo nhà vua đã làm \"hoen ố hình ảnh Israel\". Ông cũng mong chính phủ mới dừng các biện pháp thay đổi cơ cấu dân cư ở Đông Jerusalem và Bờ Tây. Việc bổ nhiệm gây phản ứng trái chiều ở Morocco, nơi các đảng đối lập và nhóm ủng hộ Palestine kêu gọi cắt quan hệ với Israel.",
+  "category": "the-gioi",
+  "keywords": [
+   "Morocco",
+   "Israel",
+   "Gadi Eisenkot",
+   "Mohammed VI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "35e3a16765d3c570",
   "url": "https://tuoitre.vn/green-sm-tam-dung-giao-do-an-sat-tet-tai-xe-hut-mot-nguon-thu-100261214160003481.htm",
   "source_id": "tuoitre",
@@ -426,11 +1027,44 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlFiSlZ0eW00bzhGMThzRkRfU1ZZRzhsNzlNTno3NC1TV0dOZ3FjTzI0U3BGREhVR1F3VWRnSW80UDYtOUZESUxrNmJOamIwMVY2VXYta3pWS2U4WkNhZlE0eXdWNGwtV3IwSnJ0LUpPZ2VjQlh3WmpDamp2X1BnRUdnWU9yTjNkM1E0S2VLbUdPUQ?oc=5",
     "title_orig": "Israel’s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss",
+    "title_orig": "Israeli cabinet approves state inquiry into October 7 attack failures"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
+    "title_orig": "Eisenkot announces Israel inquiry into Oct 7 security failures"
    }
   ],
   "focus": false,
   "story": null,
   "perspectives": "BBC nhấn mạnh đây là lần đầu Israel điều tra những thất bại của chính quyền dẫn đến vụ tấn công. CNN nêu rõ bối cảnh ba năm ông Netanyahu từ chối lập ủy ban. Le Monde gọi là ủy ban điều tra độc lập, còn El País và Der Spiegel đưa tin ngắn gọn về việc thành lập ủy ban."
+ },
+ {
+  "id": "bbd04a14557fcd2d",
+  "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T09:52:15+00:00",
+  "fetched_at": "2026-12-14T12:27:46.019619+00:00",
+  "title_orig": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+  "title_vi": "Meta khắc phục sự cố khiến Instagram, Facebook và WhatsApp ngừng hoạt động",
+  "summary_vi": "Sáng 14 tháng 12, Instagram, Facebook và WhatsApp của Meta bị gián đoạn trong nhiều giờ, chủ yếu từ khoảng 4 giờ đến 8 giờ GMT. Trang theo dõi Downdetector nhận hơn 30.000 báo cáo lỗi, trong đó có từ Mỹ và Ấn Độ. Meta cho biết đã xử lý sự cố nhanh nhất có thể và xin lỗi người dùng, nhưng chưa nêu nguyên nhân. Một số doanh nghiệp cho biết hoạt động kinh doanh bị ảnh hưởng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "WhatsApp",
+   "Instagram",
+   "Facebook",
+   "sự cố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "c270e66faa4c69bf",
@@ -1080,6 +1714,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
     "title_orig": "UK accuses Russia of cyberattack on energy sector"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html",
+    "title_orig": "Le Royaume-Uni accuse la Russie d’une cyberattaque inédite contre son secteur énergétique, menée en juin"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/grossbritannien-wirft-russland-cyberangriff-auf-energiesektor-vor-a-6051365a-0cc3-44ca-9f32-491550624c09#ref=rss",
+    "title_orig": "Großbritannien wirft Russland Cyberangriff auf Energiesektor vor"
    }
   ],
   "focus": false,
@@ -3795,6 +4439,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/nguoi-dan-xep-hang-hien-mau-sau-vu-no-o-serbia-100261214125144895.htm",
     "title_orig": "Người dân xếp hàng hiến máu sau vụ nổ ở Serbia"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/tv-shows/press-review/20261214-suspicions-of-russian-sabotage-what-caused-the-deadly-serbian-factory-blast",
+    "title_orig": "Suspicions of Russian sabotage: What caused the deadly Serbian factory blast?"
    }
   ],
   "focus": false,

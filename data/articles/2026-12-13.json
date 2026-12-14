@@ -742,6 +742,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
     "title_orig": "Trump gathers world leaders in south Florida for G20 summit"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+    "title_orig": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook"
    }
   ],
   "focus": false,
@@ -2061,7 +2066,13 @@
    "Miami"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2234591",
+    "title_orig": "West rejects Zelensky like 'bitter radish' — Russian senator"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -2279,6 +2290,11 @@
     "source_id": "oilprice",
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
     "title_orig": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+    "title_orig": "Iran says oil tankers hit naval mines in Strait of Hormuz"
    }
   ],
   "focus": true,
