@@ -1,5 +1,325 @@
 [
  {
+  "id": "dacb6311c2bbd471",
+  "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-14T19:20:57+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+  "title_vi": "ClickHouse huy động 500 triệu USD, định giá 25 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, startup ClickHouse, chuyên cung cấp cơ sở dữ liệu cho các tác tử AI, đã huy động 500 triệu USD ở vòng Series E, định giá 25 tỷ USD. Vòng này do bộ phận Growth Equity của Goldman Sachs Alternatives dẫn dắt. Hồi tháng 1, công ty huy động 400 triệu USD ở vòng Series D với mức định giá 15 tỷ USD. ClickHouse cho biết tính đến tháng 12 họ có hơn 5.000 khách hàng, gồm Cisco, Meta, Tesla và Visa.",
+  "category": "cong-nghe",
+  "keywords": [
+   "ClickHouse",
+   "Goldman Sachs",
+   "huy động vốn",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a612dfc15fb5aea3",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T19:14:43+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Will the West’s ‘reset’ with Israel mean any change?",
+  "title_vi": "Phương Tây \"đặt lại\" quan hệ với Israel liệu có thay đổi gì?",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Al Jazeera đặt câu hỏi liệu việc \"đặt lại\" quan hệ với Israel có mang lại thay đổi nào không. Các cường quốc phương Tây đã hoan nghênh chính phủ mới của Israel như một cơ hội điều chỉnh quan hệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "phương Tây",
+   "chính phủ mới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6672cd2dc0b690d4",
+  "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-14T19:13:47+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+  "title_vi": "Antares Nuclear huy động thêm 465 triệu USD, nhắm tới lò phản ứng nhỏ cho quân đội Mỹ",
+  "summary_vi": "Ngày 14 tháng 12, công ty khởi nghiệp điện hạt nhân Antares Nuclear của Mỹ công bố vòng gọi vốn Series D trị giá 465 triệu USD, định giá công ty 4 tỷ USD, do quỹ Paradigm dẫn dắt. Trước đó, công ty đã huy động 470 triệu USD ở vòng Series C hồi tháng 7. Antares dự kiến xây các lò phản ứng mô-đun nhỏ công suất từ 100 kilô-oát đến 1 mê-ga-oát. Lò thương mại đầu tiên sẽ được triển khai tại một cơ sở quân sự vào năm 2028.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Antares Nuclear",
+   "điện hạt nhân",
+   "lò phản ứng nhỏ",
+   "trung tâm dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aade57fc43ac8973",
+  "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+  "source_id": "npr",
+  "published_at": "2026-12-14T19:04:49+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+  "title_vi": "Thủ lĩnh bản địa Raoni của Brazil, biểu tượng bảo vệ rừng Amazon, qua đời ở tuổi 94",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, thủ lĩnh bản địa Raoni Metuktire của Brazil đã qua đời, ước tính thọ 94 tuổi. Ông thuộc cộng đồng Kayapó, nhiều thập kỷ đấu tranh bảo vệ rừng Amazon và quyền của người bản địa. Ông trở nên nổi tiếng thế giới nhờ bộ phim tài liệu năm 1978 và chiến dịch cùng nhạc sĩ Sting từ năm 1989.",
+  "category": "the-gioi",
+  "keywords": [
+   "Raoni",
+   "Amazon",
+   "Brazil",
+   "người bản địa"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94",
+    "title_orig": "🔴Brazilian Indigenous leader Raoni, Amazon rainforest defender, dies at 94"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+    "title_orig": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "NPR, France 24 và Le Monde đều đưa tin ông Raoni qua đời ở tuổi 94 và nhấn mạnh vai trò biểu tượng bảo vệ rừng Amazon cùng quyền của người bản địa. Các báo đưa tin tương đồng."
+ },
+ {
+  "id": "c289d11cf9a06cd1",
+  "url": "https://tass.com/politics/2234943",
+  "source_id": "tass",
+  "published_at": "2026-12-14T19:03:39+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Ukraine conflict concerns Donbass peoples' right to self-determination — Putin",
+  "title_vi": "Ông Putin: Xung đột Ukraine liên quan quyền tự quyết của người dân Donbass",
+  "summary_vi": "Ngày 14 tháng 12, trong thông điệp video gửi hội nghị thượng đỉnh G20, Tổng thống Nga Vladimir Putin nói xung đột Ukraine không phải chuyện quân Nga xâm nhập Ukraine. Theo ông, đó là việc tôn trọng quyền hợp pháp của người dân Donbass được tự quyết theo luật quốc tế. Ông nhắc rằng quyền tự quyết của các dân tộc được ghi tại Điều 1 Hiến chương Liên Hợp Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Donbass",
+   "Ukraine",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "e3dbddc3335747ab",
+  "url": "https://oilprice.com/Metals/Commodities/Dr-Copper-Is-Flashing-a-Global-Recession-Warning.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-14T19:00:00+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Dr. Copper Is Flashing a Global Recession Warning",
+  "title_vi": "Giá đồng giảm mạnh có thể là cảnh báo suy thoái toàn cầu",
+  "summary_vi": "Theo bài đăng ngày 15 tháng 12, giá đồng đã giảm 22,5% so với mức cao kỷ lục. Tác giả cho rằng nguyên nhân là nhu cầu giảm chứ không phải nguồn cung tăng, và đây có thể là dấu hiệu kinh tế chậm lại, thậm chí suy thoái. Bài cũng dẫn số liệu việc làm gần đây của Mỹ cho thấy kinh tế giảm tốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá đồng",
+   "suy thoái",
+   "kinh tế toàn cầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a88f38f77d6d1d53",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "source_id": "theverge",
+  "published_at": "2026-12-14T19:00:00+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+  "title_vi": "OpenAI ra mắt Skydive, giúp ChatGPT điều khiển máy tính nhanh hơn",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, OpenAI nâng cấp ứng dụng ChatGPT trên macOS với giao diện mới tên Skydive, chạy bằng mô hình GPT-6.1 Terra. Công cụ này có thể bấm qua các ứng dụng, chỉnh sửa tệp và làm việc trên trình duyệt với tốc độ gấp 17 lần khả năng trước đó. Trong bài thử OSWorld 2.1, Skydive hoàn thành một tác vụ trong khoảng 2 phút, so với 11 phút của cách cũ. OpenAI cho biết hình ảnh, video và âm thanh Skydive ghi nhận không được lưu trữ, và công cụ sẽ hỏi phép trước một số hành động như gửi tin nhắn hay xóa vĩnh viễn tệp.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "ChatGPT",
+   "Skydive",
+   "GPT-6.1 Terra"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "478d2654a79a0f07",
+  "url": "https://tass.com/politics/2234991",
+  "source_id": "tass",
+  "published_at": "2026-12-14T18:57:04+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Russian diplomat warns Europe against talking about nuclear standoff with Russia",
+  "title_vi": "Đại sứ Nga cảnh báo châu Âu về bàn luận đối đầu hạt nhân",
+  "summary_vi": "Ngày 14 tháng 12, tại phiên họp Hội đồng Bảo an Liên Hợp Quốc về Ukraine, Đại sứ Nga tại Liên Hợp Quốc Vasily Nebenzya cho rằng việc châu Âu bàn về khả năng đối đầu hạt nhân với Nga là vô trách nhiệm. Ông cảnh báo cái giá của sự vô trách nhiệm đó có thể là thảm khốc đối với các dân tộc châu Âu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nebenzya",
+   "Nga",
+   "châu Âu",
+   "Hội đồng Bảo an"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8f1927977ffcb8e7",
+  "url": "https://tass.com/politics/2235001",
+  "source_id": "tass",
+  "published_at": "2026-12-14T18:52:53+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Russia ready to formalize security guarantees for itself, Ukraine, Europe — diplomat",
+  "title_vi": "Đại sứ Nga: Moscow sẵn sàng văn bản hóa đảm bảo an ninh cho Nga, Ukraine và châu Âu",
+  "summary_vi": "Ngày 14 tháng 12, tại phiên họp Hội đồng Bảo an Liên Hợp Quốc về Ukraine, Đại sứ Nga Vasily Nebenzya nói Moscow sẵn sàng ghi thành văn bản các đảm bảo an ninh cho Nga, Ukraine và châu Âu. Ông nói Nga không có lợi ích nào ở châu Âu ngoài việc thiết lập hợp tác thực chất, nếu châu Âu sẵn sàng. Ông cũng cho rằng các văn bản phương Tây ký hôm nay có thể bị vứt bỏ vào ngày mai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nebenzya",
+   "đảm bảo an ninh",
+   "Nga",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "0ac710b9d4be550a",
+  "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T18:51:56+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+  "title_vi": "Tổng thư ký OPEC: Tổ chức đủ sức ứng phó bất ổn từ xung đột ở Iran và Yemen",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Tổng thư ký Tổ chức các nước xuất khẩu dầu mỏ OPEC, ông Al Ghais, nói với Al Jazeera rằng OPEC có thể đối phó với bất ổn từ xung đột ở Iran và Yemen. Ông cũng bác bỏ dự báo cho rằng nhu cầu dầu sẽ giảm vào năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC",
+   "Al Ghais",
+   "Iran",
+   "Yemen",
+   "nhu cầu dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e652d099260c3458",
+  "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T18:51:45+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
+  "title_vi": "13 người thiệt mạng ở vùng Cauca của Colombia trong loạt vụ tấn công",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, 13 người thiệt mạng ở tỉnh Cauca, Colombia, trong một loạt vụ tấn công. Tổng thống Abelardo de la Espriella cáo buộc hai xe tải chở các nhóm người thực hiện vụ nổ súng rạng sáng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "Cauca",
+   "Abelardo de la Espriella",
+   "tấn công"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2b89322e003f101f",
+  "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-14T18:44:48+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "EU imposes new sanctions on Iran citing supermarket hacks",
+  "title_vi": "EU áp lệnh trừng phạt mới với Iran, viện dẫn các vụ tấn công mạng vào siêu thị",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Liên minh châu Âu áp đặt lệnh trừng phạt mới với Iran. Brussels trừng phạt đơn vị mạng tấn công Shahid Kaveh thuộc Lực lượng Vệ binh Cách mạng Hồi giáo, do các vụ tấn công gây cháy và làm lãng phí thực phẩm.",
+  "category": "the-gioi",
+  "keywords": [
+   "EU",
+   "Iran",
+   "trừng phạt",
+   "Shahid Kaveh",
+   "tấn công mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "922f0a0765ed66c5",
+  "url": "https://www.france24.com/en/g20-summit-russian-fm-absent-from-family-photo",
+  "source_id": "france24",
+  "published_at": "2026-12-14T18:39:13+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "G20 Summit: Russian FM absent from family photo",
+  "title_vi": "Thượng đỉnh G20: Ngoại trưởng Nga vắng mặt trong ảnh chung",
+  "summary_vi": "Ngày 14 tháng 12 (giờ Mỹ), Tổng thống Donald Trump chủ trì các nhà lãnh đạo G20 tại câu lạc bộ golf của ông ở Miami. Ngoại trưởng Nga Sergei Lavrov vắng mặt trong bức ảnh chung của hội nghị, trong lúc căng thẳng về Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Lavrov",
+   "Trump",
+   "Miami",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8b53e145d1998d5e",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjNqWDlCVHdNYXFMclFiUlBHMmZXTHBZWTVBb1VBQmU4dC1kelF2QVZiV0ttX1ZJR29GSXBteEpHbzNJX3JmNkpHRVk0QjMyUEM0cWF1VHZGbzJOSWcwc3RSY0pXejhKTVFzWDdDa3FtbzBKdk1KdDRXZGFQR2dQR1RfY1NtZS1QSWptUy1VNnJBM3BrbklyY2NVVkN4dlRnLXRkT3FJaGhfRTRq?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T18:27:44+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Peru declares nationwide dengue emergency as El Niño heat fuels outbreak",
+  "title_vi": "Peru ban bố tình trạng khẩn cấp toàn quốc vì dịch sốt xuất huyết",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Peru đã ban bố tình trạng khẩn cấp trên toàn quốc về dịch sốt xuất huyết. Tiêu đề bài báo của hãng tin Reuters cho biết nắng nóng do hiện tượng El Niño đang làm dịch bùng phát.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Peru",
+   "sốt xuất huyết",
+   "El Niño",
+   "tình trạng khẩn cấp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2eab2bccc70c779e",
   "url": "https://tuoitre.vn/gia-vang-the-gioi-giam-manh-toi-14-12-10026121423514906.htm",
   "source_id": "tuoitre",
@@ -64,6 +384,35 @@
   "perspectives": null
  },
  {
+  "id": "64b884e7edda97cf",
+  "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T18:17:42+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+  "title_vi": "Putin nói với G20 rằng chiến sự Ukraine không phải xâm lược; Thủ tướng Anh kêu gọi chấm dứt giết chóc",
+  "summary_vi": "Ngày 14 tháng 12 (giờ Mỹ), phát biểu qua video tại hội nghị thượng đỉnh G20 do Tổng thống Donald Trump chủ trì ở khu golf Trump National Doral, Miami, ông Putin phủ nhận việc Nga xâm lược Ukraine và chỉ trích các lệnh trừng phạt của phương Tây. Ông nói Nga sẵn sàng làm việc để giải quyết xung đột. Ngay trước đó, Thủ tướng Anh Andy Burnham lên án cuộc xâm lược bất hợp pháp. Bài viết cho biết Nga vừa xác nhận sẽ tuân thủ lệnh ngừng bắn dịp Giáng sinh ở Ukraine. Hội nghị kéo dài hai ngày, có sự tham dự của các ông Tập Cận Bình, Macron và Lula.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "G20",
+   "Ukraine",
+   "Andy Burnham",
+   "Trump"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-giorgia-meloni-appelle-vladimir-poutine-a-venir-enfin-a-la-table-des-negociations_6821338_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Giorgia Meloni appelle Vladimir Poutine à « venir enfin à la table des négociations »"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "a29a57d584a3d4db",
   "url": "https://tass.com/world/2234983",
   "source_id": "tass",
@@ -79,7 +428,13 @@
    "thương mại tự do"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378062/xi-jinping-warns-g20-against-protectionism-china-faces-scrutiny-over-trade-surplus",
+    "title_orig": "Xi Jinping warns G20 against protectionism as China faces scrutiny over trade surplus"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -187,6 +542,28 @@
    "Miami"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5983ce47d49a9b2",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb3hWUFN4MTRBS1l1N1ZHdWpMUmJMeG5uNk5SbW04RVZKLXJGZjhhOWR2X3NNM0VScnNadXQxREVOU1gzZ2t5Ym1PLUhMeHB0S19YNVpzck1ReUZoU3ZkNG93OGt0NUpSOTMwNUlNemIzbmlQUTJ4ZHc0WEJlZWxxMjRpbUJjR2RiVDZ2NjVSRGpHNjVsRDdTQkhuNjRXdHk0d0x1c0hDZWxlXzhsaHhOYVVBOWZQS055YkVrbTZicFJYOVJHN1FMQlU2RQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T17:49:43+00:00",
+  "fetched_at": "2026-12-14T19:27:27.286980+00:00",
+  "title_orig": "Fed's Cook not under DOJ investigation, White House economic adviser says",
+  "title_vi": "Cố vấn kinh tế Nhà Trắng: Thống đốc Fed Cook không bị Bộ Tư pháp điều tra",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một cố vấn kinh tế của Nhà Trắng cho biết bà Cook, thành viên Hội đồng Thống đốc Cục Dự trữ Liên bang Mỹ, không bị Bộ Tư pháp điều tra.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "Lisa Cook",
+   "Bộ Tư pháp Mỹ",
+   "Nhà Trắng"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -318,7 +695,13 @@
    "dầu mỏ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Wants-China-to-Refine-American-Oil.html",
+    "title_orig": "Trump Wants China to Refine American Oil"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
