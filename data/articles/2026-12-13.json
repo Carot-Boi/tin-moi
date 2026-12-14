@@ -1572,6 +1572,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
     "title_orig": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-g20-de-miami-donald-trump-s-apprete-a-accueillir-les-chefs-d-etat-et-de-gouvernement-en-floride_6821562_3210.html",
+    "title_orig": "EN DIRECT, G20 de Miami : Donald Trump s’apprête à accueillir les chefs d’Etat et de gouvernement en Floride"
    }
   ],
   "focus": false,
@@ -1650,6 +1655,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5",
     "title_orig": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+    "title_orig": "Trump's Florida G20 summit begins Monday with some notable absences"
    }
   ],
   "focus": false,
