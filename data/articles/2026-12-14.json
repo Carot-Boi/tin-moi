@@ -1,5 +1,520 @@
 [
  {
+  "id": "f8539456dca72401",
+  "url": "https://vtv.vn/bangkok-khuyen-cao-lam-viec-hoc-tap-tai-nha-100261213204719563.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T01:27:30.748110+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Bangkok khuyến cáo làm việc, học tập tại nhà",
+  "title_vi": "Bangkok khuyến cáo làm việc, học tập tại nhà",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, chính quyền Bangkok, Thái Lan khuyến cáo làm việc và học tập tại nhà trong hai ngày 14 và 15 tháng 12 để hạn chế ô nhiễm bụi mịn PM2.5. Dự báo từ ngày 14 đến 16 tháng 12, không khí tù đọng và gió yếu sẽ làm bụi mịn khó khuếch tán, nguy cơ tích tụ ở mức có hại có thể tăng đáng kể vào ngày 16 tháng 12. Chính quyền tăng kiểm soát khí thải phương tiện, giám sát công trường và phối hợp với các tỉnh lân cận hạn chế đốt phụ phẩm nông nghiệp. Cơ quan y tế khuyến cáo người dân đeo khẩu trang và hạn chế hoạt động ngoài trời.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bangkok",
+   "Thái Lan",
+   "bụi mịn PM2.5",
+   "ô nhiễm không khí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "05f962757c63b398",
+  "url": "https://vtv.vn/trung-quoc-va-campuchia-phoi-hop-dieu-tra-cac-khu-phuc-hop-lua-dao-10026121221501139.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-14T01:27:30.748110+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Trung Quốc và Campuchia phối hợp điều tra các khu phức hợp lừa đảo",
+  "title_vi": "Trung Quốc và Campuchia phối hợp kiểm tra các khu phức hợp lừa đảo",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, cảnh sát Trung Quốc và Campuchia vừa phối hợp kiểm tra 13 khu phức hợp từng bị phong tỏa vì nghi liên quan lừa đảo trực tuyến tại Campuchia. Theo Bộ Công an Trung Quốc, đoàn công tác kiểm tra thực địa tại các tỉnh Sihanoukville, Kandal và Svay Rieng với sự chấp thuận của Chính phủ Campuchia. Phía Trung Quốc cho biết từ đầu năm 2026, cảnh sát Campuchia đã triệt phá hơn 380 hoạt động lừa đảo viễn thông và bắt nhiều nghi phạm. Một số nghi phạm đã được bàn giao cho Trung Quốc để điều tra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Campuchia",
+   "lừa đảo trực tuyến",
+   "Sihanoukville"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "79502874ebbcfd33",
+  "url": "https://tuoitre.vn/tin-tuc-the-gioi-14-12-hom-nay-dien-ra-hoi-nghi-g20-ukraine-co-mua-dong-chien-su-cung-nhat-100261214050139636.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T01:27:29.343155+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Tin tức thế giới 14-12: Hôm nay diễn ra hội nghị G20; Ukraine có mùa đông chiến sự 'cứng nhất'",
+  "title_vi": "Tin thế giới 14-12: Khai mạc G20 tại Mỹ; Ukraine bước vào mùa đông chiến sự khắc nghiệt",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Hội nghị thượng đỉnh G20 diễn ra ngày 14 và 15 tháng 12 tại Florida, Mỹ, do Tổng thống Donald Trump chủ trì. Căng thẳng thương mại và xung đột Nga – Ukraine được dự đoán là các vấn đề trọng tâm. Ngày 13 tháng 12, Reuters dẫn phân tích cho rằng Ukraine vào mùa đông với vị thế vững nhất nhiều năm, song lưới điện dễ bị tổn thương trước không kích của Nga. Cùng ngày, cựu Thủ tướng Canada Paul Martin qua đời ở tuổi 88, và Hamas bác bỏ phát biểu của tân Ngoại trưởng Israel Yair Lapid về Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Ukraine",
+   "Hamas",
+   "Paul Martin",
+   "Cam Túc"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+    "title_orig": "14 dead, rescuers mobilised after 5.8-magnitude earthquake in northwest China"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "5e1f199aab1beb44",
+  "url": "https://tuoitre.vn/thoi-tiet-hom-nay-14-12-bac-bo-them-khong-khi-lanh-nam-bo-van-nong-buc-100261213155258789.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T01:27:29.343155+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Thời tiết hôm nay 14-12: Bắc Bộ thêm không khí lạnh, Nam Bộ vẫn nóng bức",
+  "title_vi": "Ngày 14-12: Bắc Bộ có thêm không khí lạnh, Nam Bộ vẫn nóng bức",
+  "summary_vi": "Ngày 14 tháng 12, Trung tâm Dự báo khí tượng thủy văn quốc gia cho biết không khí lạnh tăng cường tràn về Bắc Bộ, gây mưa rải rác và trời rét. Hà Nội có mưa, nhiệt độ thấp nhất 18 đến 20 độ C, cao nhất 21 đến 23 độ C. Từ đêm nay, Thanh Hóa và Nghệ An trời lạnh, có mưa rào và dông, nguy cơ lốc, sét, mưa đá. Trên biển, gió đông bắc mạnh dần lên cấp 6, giật cấp 7 đến 8. Nam Bộ vẫn nắng nóng, TP Hồ Chí Minh cao nhất 34 đến 36 độ C.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "không khí lạnh",
+   "Bắc Bộ",
+   "Nam Bộ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/du-bao-thoi-tiet-2-ngay-ret-manh-o-mien-bac-185261214075754063.htm",
+    "title_orig": "Dự báo thời tiết 2 ngày rét mạnh ở miền Bắc"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "101b3b71de1595c1",
+  "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991",
+  "source_id": "nikkei",
+  "published_at": "2026-12-14T01:27:29.343155+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Japan manufacturers' business confidence hits highest level since 1991",
+  "title_vi": "Niềm tin kinh doanh của các nhà sản xuất Nhật Bản cao nhất kể từ năm 1991",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Nikkei Asia cho biết niềm tin kinh doanh của các nhà sản xuất Nhật Bản đạt mức cao nhất kể từ năm 1991. Kyodo News dẫn số liệu của Ngân hàng Trung ương Nhật Bản cho thấy chỉ số của các nhà sản xuất lớn tháng 12 tăng lên 27 từ mức 24.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "niềm tin kinh doanh",
+   "BOJ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LbFdMTXlYVTZEcW80Z282dVZXbUVpMVhKWXptS21iR05MUi1ReDhLWEhvNWJqMWhoRlJDb09obDRvc2hWN0RVcFVoSXhGai01TVNWMi1iN25tdw?oc=5",
+    "title_orig": "Japan big manufacturers' confidence improves to 27 in Dec. from 24: BOJ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f5fd8473af0e04d4",
+  "url": "https://tuoitre.vn/man-united-thua-doi-chot-bang-ngoai-hang-anh-100261214061637005.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T01:27:29.343155+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Man United thua đội chót bảng Ngoại hạng Anh",
+  "title_vi": "Man United thua đội chót bảng Ngoại hạng Anh",
+  "summary_vi": "Rạng sáng 14 tháng 12, ở vòng 15 Ngoại hạng Anh, Man United thua 1-2 trước Crystal Palace, đội đứng cuối bảng. Mateta ghi hai bàn cho Crystal Palace ở phút 35 và 59, Mbeumo rút ngắn tỷ số ở phút 81. Hai đội cùng 11 điểm, Man United vẫn xếp trên nhờ hiệu số bàn thắng tốt hơn.",
+  "category": "the-thao",
+  "keywords": [
+   "Man United",
+   "Crystal Palace",
+   "Ngoại hạng Anh",
+   "Pochettino"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3f8e6c09828c6137",
+  "url": "https://tuoitre.vn/tin-tuc-sang-13-12-tu-1-7-2027-thong-bao-tren-vneid-co-gia-tri-phap-ly-nhu-thong-bao-bang-van-ban-giay-100261213210700984.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T01:27:29.343155+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Tin tức sáng 14-12: Từ 1-7-2027, thông báo trên VNeID có giá trị pháp lý như thông báo bằng văn bản giấy",
+  "title_vi": "Từ 1-7-2027, thông báo trên VNeID có giá trị pháp lý như văn bản giấy",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Luật Định danh và xác thực điện tử 2026 do Quốc hội thông qua có hiệu lực từ ngày 1 tháng 7 năm 2027, riêng việc cấp chứng thư chữ ký số công cộng sớm hơn, từ ngày 1 tháng 3 năm 2027. Theo luật, thông báo trên ứng dụng VNeID có giá trị pháp lý như thông báo bằng văn bản giấy. Ngoài ra, Văn phòng Chính phủ yêu cầu hoàn thành sắp xếp cơ sở giáo dục nghề nghiệp trước ngày 31 tháng 12 năm 2026 và cơ sở giáo dục đại học công lập trước ngày 1 tháng 4 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "VNeID",
+   "Luật Định danh",
+   "Quốc hội",
+   "đơn vị sự nghiệp công lập"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e73a90f842e2a855",
+  "url": "https://thanhnien.vn/tong-thong-putin-thong-bao-nga-dua-sieu-ten-lua-sarmat-vao-truc-chien-185261214081151285.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T01:26:00+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Tổng thống Putin thông báo Nga đưa siêu tên lửa Sarmat vào trực chiến",
+  "title_vi": "Tổng thống Putin: Nga đã đưa tên lửa Sarmat vào trực chiến",
+  "summary_vi": "Trong cuộc phỏng vấn ngày 13 tháng 12, Tổng thống Nga Vladimir Putin cho biết hệ thống tên lửa đạn đạo liên lục địa RS-28 Sarmat đã được đưa vào hoạt động từ vài tháng trước, nhưng không nêu mốc thời gian cụ thể. Ông nói Nga sẽ tiếp tục hoàn thiện hệ thống và phóng thử. Theo ông, tên lửa có thể bay qua cả Bắc Cực lẫn Nam Cực và được trang bị công nghệ xuyên thủng mọi hệ thống phòng thủ tên lửa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Sarmat",
+   "tên lửa",
+   "Nga"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "edc91646eb29f710",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNkZVN2YtbXhCV28tX1dBTXNoTFkwQTJOTUlCcHgtS0RtdGZhWTVYM1BiT25NelIxXzZuVW1kdnQybkNCYVVyWE5reGRuQV9vOTFwVmk1bGJ5M2dLVlF1Ym51X2ZaUDdNWFNQWnAxcDNxalZQc3FmdWdHZnp0dTRWQ29MZDdvdnpwUk9ySEdNMA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-14T01:25:28+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 14.12.2026: Dầu thế giới giảm ngày đầu tuần",
+  "title_vi": "Giá xăng dầu ngày 14 tháng 12 năm 2026: dầu thế giới giảm vào ngày đầu tuần",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu thế giới giảm vào ngày đầu tuần. Dữ liệu được cung cấp chỉ có tiêu đề, không có thêm chi tiết về mức giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "4a05429047568ec8",
+  "url": "https://www.vietnamplus.vn/hon-1-ty-nguoi-tren-the-gioi-hung-chiu-thang-11-nong-ky-luc-post1154395.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T01:19:32+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Hơn 1 tỷ người trên thế giới hứng chịu tháng 11 nóng kỷ lục",
+  "title_vi": "Hơn 1 tỷ người chịu tháng 11 nóng kỷ lục",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, hơn 1 tỷ người trên thế giới trải qua tháng 11 năm 2026 nóng nhất từng ghi nhận, dưới tác động của El Niño mạnh. Có 62 quốc gia ghi nhận mức nhiệt tháng 11 cao nhất lịch sử. Lần đầu tiên nhiệt độ trung bình toàn cầu vượt mức tiền công nghiệp hơn 2 độ C. Châu Phi chịu ảnh hưởng nặng nhất với khoảng 500 triệu người, và Chương trình Lương thực Thế giới cảnh báo thêm 49 triệu người có thể thiếu đói vào cuối năm 2027.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Niño",
+   "nắng nóng kỷ lục",
+   "châu Phi",
+   "biến đổi khí hậu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc6dfc51bdbc4eab",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T01:14:27+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal",
+  "title_vi": "Baker Hughes đồng ý bán mảng thiết bị dưới biển cho Expro với giá 3,5 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, hãng Baker Hughes đồng ý bán đơn vị kinh doanh thiết bị dưới biển cho Expro trong thương vụ trị giá 3,5 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Baker Hughes",
+   "Expro",
+   "thâu tóm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c6ece48ceda29544",
+  "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
+  "source_id": "france24",
+  "published_at": "2026-12-14T01:14:10+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "EU leaders press Xi for ‘tangible and lasting’ trade results ahead of G20 summit",
+  "title_vi": "Lãnh đạo EU thúc ông Tập sớm có kết quả thương mại cụ thể trước thềm G20",
+  "summary_vi": "Ngày 13 tháng 12, Chủ tịch Ủy ban châu Âu Ursula von der Leyen và Chủ tịch Hội đồng châu Âu Antonio Costa gặp Chủ tịch Trung Quốc Tập Cận Bình trước thềm G20 ở Miami. Hai nhà lãnh đạo EU kêu gọi có kết quả cụ thể và bền vững về tiếp cận thị trường, sân chơi bình đẳng và chuỗi cung ứng. Họ cũng đề nghị Trung Quốc ủng hộ con đường hòa bình đáng tin cậy cho Ukraine. Cuộc gặp diễn ra khi thỏa thuận ngừng căng thẳng thương mại EU – Trung Quốc còn mong manh.",
+  "category": "the-gioi",
+  "keywords": [
+   "EU",
+   "Trung Quốc",
+   "Tập Cận Bình",
+   "G20",
+   "thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e8956ff5a8148ae1",
+  "url": "https://en.yna.co.kr/view/AEN20261214001400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T01:11:30+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Defense minister to visit U.S. this week for talks with Hegseth, U.S. Pacific commander",
+  "title_vi": "Bộ trưởng Quốc phòng Hàn Quốc thăm Mỹ, hội đàm với Bộ trưởng Hegseth",
+  "summary_vi": "Ngày 14 tháng 12, Bộ trưởng Quốc phòng Hàn Quốc Kang Shin-chul lên đường sang Washington và Hawaii, theo thông báo của Bộ Quốc phòng Hàn Quốc. Trong chuyến đi năm ngày, ông sẽ hội đàm với Bộ trưởng Quốc phòng Mỹ Pete Hegseth vào ngày 15 tháng 12 theo giờ địa phương, rồi gặp Tư lệnh Bộ Chỉ huy Thái Bình Dương của Mỹ, Đô đốc Samuel Paparo, tại Hawaii. Đây là chuyến thăm Mỹ đầu tiên của ông Kang kể từ khi nhậm chức hồi tháng 9. Hàn Quốc đang muốn đạt tiến triển lớn trong việc thu hồi quyền chỉ huy tác chiến thời chiến từ Mỹ, trong khi hai bên được cho là còn khác biệt về lộ trình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Kang Shin-chul",
+   "Pete Hegseth",
+   "quyền chỉ huy tác chiến"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4f2149520ef934e8",
+  "url": "https://en.yna.co.kr/view/AEN20261214002651315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T01:10:01+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "(LEAD) Lee says both Trump, N. Korea's Kim feel need for talks",
+  "title_vi": "Tổng thống Hàn Quốc: ông Trump và ông Kim Jong-un đều thấy cần gặp nhau",
+  "summary_vi": "Ngày 13 tháng 12, tại Miami, Tổng thống Hàn Quốc Lee Jae Myung nói trong cuộc phỏng vấn với CNBC rằng cả Tổng thống Mỹ Donald Trump và nhà lãnh đạo Triều Tiên Kim Jong-un đều cảm thấy cần gặp nhau, dù khó xác định thời điểm. Ông cho rằng ngăn Triều Tiên phát triển thêm chương trình hạt nhân và tên lửa là điều đáng đàm phán. Ông cũng nói cổ phiếu Hàn Quốc đang bị định giá thấp và cam kết giải quyết hiện tượng chiết khấu Hàn Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Trump",
+   "Kim Jong-un",
+   "Triều Tiên",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "844611e26d8af19e",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T01:05:38+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Data of 5 million Zurich Insurance customers in Hong Kong being sold on dark web",
+  "title_vi": "Dữ liệu 5 triệu khách hàng Zurich Insurance tại Hong Kong bị rao bán trên dark web",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, dữ liệu cá nhân của 5 triệu khách hàng Zurich Insurance tại Hong Kong, gồm ít nhất chín loại thông tin, bị rao bán trên dark web với giá tối đa 600 đô la Mỹ. Một chuyên gia an ninh mạng phát hiện vụ việc, trong lúc các cuộc tấn công tự động dùng trí tuệ nhân tạo gia tăng tại thành phố. Các bộ dữ liệu của Zurich Insurance được định giá từ 300 đến 600 đô la Mỹ. Trước đó đã có các vụ rao bán tương tự liên quan Đại học Đô thị Hong Kong và Hội Kế toán viên công chứng Hong Kong.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Zurich Insurance",
+   "Hong Kong",
+   "dark web",
+   "an ninh mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "76de86b3afaec329",
+  "url": "https://www.scmp.com/news/asia/australasia/article/3377925/australias-albanese-calls-human-control-ai-amid-major-cyberattacks",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T00:59:35+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Australia’s Albanese calls for human control of AI amid major cyberattacks",
+  "title_vi": "Thủ tướng Úc Albanese kêu gọi con người kiểm soát AI giữa làn sóng tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Thủ tướng Úc Anthony Albanese cho biết ông nhấn mạnh việc duy trì sự kiểm soát của con người đối với trí tuệ nhân tạo khi gặp các lãnh đạo ngành AI, trong lúc nhiều công ty lớn của Úc bị tấn công mạng. Ông gặp Sam Altman của OpenAI, Dario Amodei của Anthropic và Sundar Pichai của Alphabet bên lề thượng đỉnh G20. Ông đề xuất các công ty AI hợp tác chặt hơn với cơ quan tình báo và an ninh mạng của Úc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Albanese",
+   "AI",
+   "tấn công mạng",
+   "Úc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
+    "title_orig": "Australian prime minister urges human control of AI amid wave of cyberattacks"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a7affcf96c66e401",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T00:55:45+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Doubt abounds in Asia's once-hot AI trade as governments step in",
+  "title_vi": "Nghi ngại bao trùm làn sóng đầu tư AI từng nóng ở châu Á khi chính phủ can thiệp",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Reuters đưa tin về sự hoài nghi đang gia tăng đối với làn sóng đầu tư vào trí tuệ nhân tạo từng rất sôi động ở châu Á, trong lúc các chính phủ vào cuộc.",
+  "category": "tai-chinh",
+  "keywords": [
+   "AI",
+   "châu Á",
+   "đầu tư",
+   "Reuters"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "53c91969c7000199",
+  "url": "https://www.vietnamplus.vn/hon-20-binh-sy-colombia-thuong-vong-trong-vu-tan-cong-bang-uav-post1154393.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T00:54:16+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Hơn 20 binh sỹ Colombia thương vong trong vụ tấn công bằng UAV",
+  "title_vi": "Hơn 20 binh sỹ Colombia thương vong trong vụ tấn công bằng UAV",
+  "summary_vi": "Ngày 13 tháng 12, một thiết bị bay không người lái mang chất nổ tấn công quân đội tại huyện Ábrego, khu vực Catatumbo, Đông Bắc Colombia, khiến ít nhất 6 binh sỹ thiệt mạng và 15 người bị thương. Sư đoàn 2 Lục quân cho biết các binh sỹ đang tuần tra bảo đảm an ninh cho người dân. Tổng thống Abelardo de la Espriella tuyên bố sẽ xử lý nghiêm các đối tượng liên quan và công bố mức thưởng 4 tỷ peso, khoảng 1,1 triệu USD, cho thông tin giúp bắt giữ Robinson Navarro Flórez, người đứng đầu một nhóm vũ trang ở Catatumbo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "UAV",
+   "Catatumbo",
+   "Abelardo de la Espriella"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8420bb84d853871e",
+  "url": "https://dantri.com.vn/the-gioi/hoi-nghi-g20-nang-cao-vi-the-viet-nam-tang-cuong-hop-tac-viet-my-20261209180919003.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T00:53:43+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Hội nghị G20: Nâng cao vị thế Việt Nam, tăng cường hợp tác Việt - Mỹ",
+  "title_vi": "Hội nghị G20: Nâng cao vị thế Việt Nam, tăng cường hợp tác Việt - Mỹ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đoàn cấp cao Việt Nam dự thượng đỉnh G20 và làm việc song phương tại Mỹ từ ngày 12 đến 15 tháng 12, theo lời mời của Tổng thống Donald Trump. Tiến sĩ Anmol Mukhia, Đại học Nam Á của Ấn Độ, nhận định chuyến đi củng cố vị thế quốc tế của Việt Nam và làm sâu sắc quan hệ Việt - Mỹ. Ông cho biết Mỹ tập trung vào cắt giảm quy định, chuỗi cung ứng năng lượng và công nghệ mới nổi như trí tuệ nhân tạo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "G20",
+   "Việt Nam",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c8fcd73a2bbb6a2c",
+  "url": "https://dantri.com.vn/kinh-doanh/gia-dau-roi-ve-day-4-thang-cac-nuoc-vung-vinh-dua-giam-gia-giu-khach-20261214072341437.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T00:38:20+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Giá dầu rơi về đáy 4 tháng, các nước vùng Vịnh đua giảm giá giữ khách",
+  "title_vi": "Giá dầu về đáy 4 tháng, các nước vùng Vịnh giảm giá để giữ khách",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, giá dầu Brent dao động quanh 84,96 USD một thùng, còn dầu WTI của Mỹ ở mức 77,26 USD một thùng, lần đầu thủng mốc 80 USD trong 4 tháng. Nguồn cung từ vùng Vịnh đã phục hồi gần mức bình thường. Công ty dầu khí quốc gia Abu Dhabi hạ phụ phí cho hàng giao tháng 1, sau khi Saudi Arabia giảm giá bán chính thức. Cơ quan Năng lượng Quốc tế cảnh báo năm 2027 có thể xảy ra đợt thặng dư lớn thứ hai trong lịch sử.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "vùng Vịnh",
+   "IEA",
+   "OPEC"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a52226ef3a0b52b5",
+  "url": "https://www.vietnamplus.vn/tham-hut-thuong-mai-my-trung-giam-mot-nua-so-voi-muc-dinh-diem-post1154392.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T00:34:52+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Thâm hụt thương mại Mỹ-Trung giảm một nửa so với mức đỉnh điểm",
+  "title_vi": "Thâm hụt thương mại Mỹ – Trung giảm một nửa so với mức đỉnh",
+  "summary_vi": "Ngày 13 tháng 12, Đại diện Thương mại Mỹ Jamieson Greer cho biết thâm hụt thương mại của Mỹ với Trung Quốc đã giảm từ mức đỉnh 400 tỷ USD xuống còn 200 tỷ USD. Ông không nêu rõ thời điểm đạt đỉnh. Theo báo chí, Tổng thống Donald Trump sẽ chủ trì tiệc tối với Chủ tịch Tập Cận Bình ngày 15 tháng 12, khi hội nghị G20 ở Miami kết thúc. Ông Trump cho biết Trung Quốc đã tăng đáng kể lượng mua nông sản Mỹ, trong đó có đậu tương.",
+  "category": "kinh-te",
+  "keywords": [
+   "thâm hụt thương mại",
+   "Mỹ",
+   "Trung Quốc",
+   "Jamieson Greer",
+   "G20"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "f3c7c4761f32c719",
+  "url": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-14T00:28:52+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "貝安德稱若普京透過影片參加G20峰會 他將提出公開譴責",
+  "title_vi": "Thủ tướng Anh Andy Burnham: sẽ ở lại và lên án ông Putin nếu ông dự G20 qua video",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Thủ tướng Anh Andy Burnham nói trên đường tới Miami dự thượng đỉnh G20 rằng ông sẽ không rời phòng họp nếu Tổng thống Nga Vladimir Putin tham dự từ xa, mà sẽ công khai lên án cuộc xâm lược Ukraine của Nga. Phát ngôn viên Điện Kremlin Dmitry Peskov xác nhận ông Putin sẽ dự trực tuyến; đề xuất này do Tổng thống Mỹ Donald Trump đưa ra trong cuộc điện đàm ngày 11 tháng 12. Ông Burnham cho biết nước Anh sẽ nhận chức chủ tịch G20 và tổ chức thượng đỉnh tại Manchester vào tháng 11 năm 2027, nơi ông Putin sẽ không được mời. Tổng thống Ukraine Zelensky không được mời tới Miami.",
+  "category": "the-gioi",
+  "keywords": [
+   "Andy Burnham",
+   "Putin",
+   "G20",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-andy-burnham-will-wladimir-putin-zur-rede-stellen-donald-trump-hofft-auf-respekt-a-f6610d43-a45f-4a86-96e1-ed1f78b57176#ref=rss",
+    "title_orig": "G20-Gipfel in den USA: Andy Burnham will Wladimir Putin zur Rede stellen, Donald Trump hofft auf »Respekt«"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "c9381be61395ccfc",
   "url": "https://vtv.vn/my-hoan-tat-cong-tac-chuan-bi-cho-hoi-nghi-thuong-dinh-g20-10026121320435606.htm",
   "source_id": "vtv",
@@ -182,6 +697,28 @@
   "perspectives": null
  },
  {
+  "id": "799e03a095589c3b",
+  "url": "https://en.yna.co.kr/view/AEN20261214001500320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T00:02:36+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Seoul stocks open higher on Wall Street gains, falling oil prices",
+  "title_vi": "Chứng khoán Seoul mở cửa tăng nhờ Phố Wall và giá dầu giảm",
+  "summary_vi": "Ngày 14 tháng 12, chỉ số KOSPI của Hàn Quốc mở cửa tăng 98,84 điểm, tương đương 1,95%, lên 5.163,16 điểm, sau khi giảm 5,36% ở phiên thứ Sáu. Cổ phiếu công nghệ Mỹ phục hồi, còn giá dầu giảm do kỳ vọng căng thẳng Trung Đông hạ nhiệt. Giá dầu toàn cầu đã xuống mức thấp nhất 4 tháng sau khi tân Thủ tướng Israel Gadi Eisenkot tuyên thệ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "chứng khoán Seoul",
+   "Phố Wall",
+   "giá dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f02384740a4ce1ce",
   "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
   "source_id": "scmp",
@@ -315,6 +852,27 @@
   "perspectives": null
  },
  {
+  "id": "6cbadaaa423b0d47",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaHA3MlB1R0haN1kxS0swamV4NVYtWldRd2pHalRqY3VHOVdNbnR3cG5fSndFSmF4RkRPQnNDbWFQcGNmQlZHTnBhRWxRSEk0VUljamw5M3ZHRThNc3FacTBSaHVFUEI4VUZIb3Biem0yZVFxNEZuU0wwSHQzZzlac3E1ODlkT2RSaHNYRVJWcTc1LU9teFowVjZhS1h1T2JyYTVweVkySFVLZTlOdmpWMmRkYktlYWtaZXAybGtrQ1h1VmdXNFFmVVdfbU4zM3cySlpnMDZRaWpLdXFKS3MzSGc5QzBjbGp0SkdrYXNB?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-13T23:22:00+00:00",
+  "fetched_at": "2026-12-14T01:27:29.343155+00:00",
+  "title_orig": "Israelis clash with police in protest over new Eisenkot government",
+  "title_vi": "Người Israel xô xát với cảnh sát trong cuộc biểu tình phản đối chính phủ mới của ông Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, CNN đưa tin người dân Israel xô xát với cảnh sát trong cuộc biểu tình phản đối chính phủ mới do ông Eisenkot lãnh đạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Eisenkot",
+   "biểu tình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c023f6174780d85d",
   "url": "https://en.yna.co.kr/view/AEN20261214001000315",
   "source_id": "yonhap",
@@ -374,7 +932,18 @@
    "Hội nghị Thượng đỉnh Công nghệ toàn cầu"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-moi-doi-tac-my-dong-sang-tao-cong-nghe-voi-viet-nam-100261214061720114.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm mời đối tác Mỹ 'đồng sáng tạo' công nghệ với Việt Nam"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-phat-bieu-tai-dien-dan-cong-nghe-toan-cau-185261214070631657.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm phát biểu tại Diễn đàn Công nghệ toàn cầu"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -495,6 +1064,16 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-cac-cong-ty-tap-doan-tai-hoa-ky-post1154381.vnp",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp các công ty, tập đoàn tại Hoa Kỳ"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-mot-so-lanh-dao-tap-doan-my-100261213235002691.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp một số lãnh đạo tập đoàn Mỹ"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tang-cuong-hop-tac-giua-viet-nam-va-cac-tap-doan-hang-dau-cua-hoa-ky-100261214064113587.htm",
+    "title_orig": "Tăng cường hợp tác giữa Việt Nam và các tập đoàn hàng đầu của Hoa Kỳ"
    }
   ],
   "focus": false,
@@ -834,6 +1413,16 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/noi-lo-hoa-chat-doc-hai-sau-vu-no-nha-may-tai-serbia-100261213202231564.htm",
     "title_orig": "Nỗi lo hóa chất độc hại sau vụ nổ nhà máy tại Serbia"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nhan-chung-ke-khoanh-khac-nha-may-no-nhu-bom-nguyen-tu-o-serbia-20261214071105557.htm",
+    "title_orig": "Nhân chứng kể khoảnh khắc nhà máy \"nổ như bom nguyên tử\" ở Serbia"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/satellite-images-show-devastation-of-serbia-blast?traffic_source=rss",
+    "title_orig": "Satellite images show devastation of Serbia blast"
    }
   ],
   "focus": false,
@@ -925,7 +1514,13 @@
    "Tây Ban Nha"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tan-ngoai-truong-israel-cam-ket-thay-doi-manh-me-chinh-sach-doi-ngoai-185261214073234938.htm",
+    "title_orig": "Tân Ngoại trưởng Israel cam kết thay đổi mạnh mẽ chính sách đối ngoại"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -973,6 +1568,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
     "title_orig": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/14/australia-remembers-bondi-beach-mass-shooting-a-year-after-tragedy?traffic_source=rss",
+    "title_orig": "Australia remembers Bondi Beach mass shooting a year after tragedy"
    }
   ],
   "focus": false,
