@@ -120,7 +120,13 @@
    "Miami"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -726,7 +732,13 @@
    "Tập Cận Bình"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
+    "title_orig": "Trump gathers world leaders in south Florida for G20 summit"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

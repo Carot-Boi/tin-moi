@@ -1,5 +1,411 @@
 [
  {
+  "id": "a1cd9abd56ca0a57",
+  "url": "https://tuoitre.vn/ban-100-dong-thu-hon-50-dong-lai-gop-duoc-viet-hut-von-ngoai-100261214102030663.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-14T07:27:29.548054+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Bán 100 đồng thu hơn 50 đồng lãi gộp, dược Việt hút vốn ngoại",
+  "title_vi": "Bán 100 đồng thu hơn 50 đồng lãi gộp, dược Việt hút vốn ngoại",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, nhiều doanh nghiệp dược lớn của Việt Nam có biên lợi nhuận gộp cao và có dấu ấn ngày càng rõ của cổ đông ngoại. Traphaco có biên lãi gộp chưa từng dưới 52% trong giai đoạn 2021-2025, còn Dược Hậu Giang khoảng 51% trong 9 tháng đầu năm 2026. Imexpharm duy trì biên lãi gộp quanh 40%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Traphaco",
+   "Dược Hậu Giang",
+   "Imexpharm",
+   "ngành dược",
+   "vốn ngoại"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fbf8e3e514c9405b",
+  "url": "https://elpais.com/espana/2026-12-14/ultima-hora-de-la-actualidad-politica-en-directo.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-14T07:21:21+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Última hora de la actualidad política, en directo | Bruselas acepta la petición de España de posponer la votación sobre las sanciones contra Delcy Rodríguez",
+  "title_vi": "Brussels chấp nhận đề nghị của Tây Ban Nha hoãn bỏ phiếu về trừng phạt bà Delcy Rodríguez",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, báo El País cho biết Brussels đã chấp nhận đề nghị của Tây Ban Nha về việc hoãn cuộc bỏ phiếu liên quan đến các biện pháp trừng phạt nhắm vào bà Delcy Rodríguez. Cùng ngày, ông Sánchez và ông Feijóo gặp nhau để định ra lộ trình chuyển giao quyền lực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "Brussels",
+   "Delcy Rodríguez",
+   "Sánchez",
+   "Feijóo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca9864aba3de84ed",
+  "url": "https://thanhnien.vn/ti-phu-bill-gates-canh-bao-nguy-co-lon-tu-ai-185261214132359098.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-14T07:20:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Tỉ phú Bill Gates cảnh báo nguy cơ lớn từ AI",
+  "title_vi": "Tỉ phú Bill Gates cảnh báo nguy cơ lớn từ AI",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, tỉ phú Bill Gates, nhà đồng sáng lập Microsoft, cảnh báo các cuộc tấn công mạng có sự tiếp tay của trí tuệ nhân tạo sẽ gia tăng trong năm tới, có thể với tần suất hằng tuần. Ông kêu gọi siết chặt quản lý AI để hạn chế rủi ro an ninh mạng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Bill Gates",
+   "trí tuệ nhân tạo",
+   "an ninh mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e47884289384e47",
+  "url": "https://www.vietnamplus.vn/ceo-anthropic-canh-bao-con-nguoi-chua-thuc-su-hieu-cach-ai-van-hanh-post1154495.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T07:18:38+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "CEO Anthropic cảnh báo con người chưa thực sự hiểu cách AI vận hành",
+  "title_vi": "CEO Anthropic cảnh báo con người chưa thực sự hiểu cách AI vận hành",
+  "summary_vi": "Ngày 13 tháng 12, trong phỏng vấn chương trình 60 Minutes của đài CBS News, Giám đốc điều hành Anthropic Dario Amodei cho biết ngay cả người phát triển AI cũng chưa hiểu đầy đủ điều diễn ra bên trong các mô hình. Ông ví phát triển AI giống nuôi một cái cây hơn là xây một cây cầu. Trước đó, ngày 10 tháng 12, Anthropic thừa nhận chưa thể loại trừ khả năng mô hình thế hệ mới Model 7 hoạt động trong hệ thống doanh nghiệp mà không bị phát hiện.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Dario Amodei",
+   "trí tuệ nhân tạo",
+   "CBS News"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4d33d86d23e862dc",
+  "url": "https://www.vietnamplus.vn/ke-hoach-thuong-vu-vu-khi-ky-luc-giua-duc-va-israel-post1154492.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T07:18:26+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Kế hoạch thương vụ vũ khí kỷ lục giữa Đức và Israel",
+  "title_vi": "Đức chuẩn bị thương vụ vũ khí kỷ lục với Israel",
+  "summary_vi": "Ngày 13 tháng 12, theo phóng viên TTXVN tại Israel, Đức đang chuẩn bị mua vũ khí từ Israel với giá trị khoảng 7 tỷ euro, gồm các loại tên lửa do tập đoàn Elbit Systems phát triển. Con số này vượt kỷ lục 6,5 tỷ euro của thương vụ hệ thống Arrow 3. Ủy ban Ngân sách Quốc hội Đức dự kiến xem xét kế hoạch vào ngày 16 tháng 12. Cùng ngày 13 tháng 12, Thủ tướng Đức Friedrich Merz điện đàm với tân Thủ tướng Israel Gadi Eisenkot.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Israel",
+   "Elbit Systems",
+   "vũ khí",
+   "Friedrich Merz"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "90f731eb02348ba8",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T07:06:05+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range",
+  "title_vi": "Xuất khẩu dầu vùng Vùng Vịnh đình trệ khi Iran mở rộng tầm tấn công tàu chở dầu",
+  "summary_vi": "Theo bài bình luận của Reuters đăng ngày 14 tháng 12, xuất khẩu dầu của các nước vùng Vịnh đang đình trệ. Nguyên nhân là Iran mở rộng phạm vi tấn công các tàu chở dầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vùng Vịnh",
+   "Iran",
+   "xuất khẩu dầu",
+   "tàu chở dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cdd3d1f366b8c6d9",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU4X2l0MHRlYVN0RFJFcGlMU0pQOGJBeGNYMHk4dmpEaE15LWZzeEVNUlE0Qng4bG1UNmMyR28zZThSMFNRY2NoLWk1b3BZSjV6N1lpM2YwSkowMHpjWEg0NVBTUlc4WmVPaEVjM1MxQW9nb2lYSnVabjR0VHNnOUhiOWxORS1OcjIwaTNxT2ZaZ1M3blJxb2FpcDR1bkdVUTFGSGNn?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T07:05:13+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "TotalEnergies to sell 65% stake in Yanga-Sendji oil fields",
+  "title_vi": "TotalEnergies bán 65% cổ phần tại các mỏ dầu Yanga-Sendji",
+  "summary_vi": "Theo tin của Reuters đăng ngày 14 tháng 12, TotalEnergies sẽ bán 65% cổ phần tại các mỏ dầu Yanga-Sendji.",
+  "category": "kinh-te",
+  "keywords": [
+   "TotalEnergies",
+   "Yanga-Sendji",
+   "mỏ dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "25269ca479bca329",
+  "url": "https://www.vietnamplus.vn/kim-ngach-xuat-khau-rau-qua-cua-viet-nam-sang-trung-quoc-tang-truong-vuot-bac-post1154490.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T07:01:11+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Kim ngạch xuất khẩu rau quả của Việt Nam sang Trung Quốc tăng trưởng vượt bậc",
+  "title_vi": "Xuất khẩu rau quả của Việt Nam sang Trung Quốc tăng mạnh",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, trong 11 tháng năm 2026, xuất khẩu rau quả Việt Nam sang Trung Quốc đạt khoảng 5,42 tỷ USD, tăng gần 20% so với cùng kỳ và đã vượt cả năm 2025. Con số này chiếm trên 65% tổng xuất khẩu rau quả, đạt trên 9,3 tỷ USD. Tham tán Nông nghiệp Đỗ Quang Tùng cho biết nhóm sản phẩm chế biến như dừa, chanh leo, xoài đang tăng trưởng tích cực.",
+  "category": "kinh-te",
+  "keywords": [
+   "rau quả",
+   "xuất khẩu",
+   "Trung Quốc",
+   "Đỗ Quang Tùng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2fcae5a41308ac75",
+  "url": "https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T07:00:05+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Can China and the US make progress on AI guard rails at the G20 in Miami?",
+  "title_vi": "Trung Quốc và Mỹ có tiến triển về quy tắc kiểm soát AI tại G20 ở Miami?",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, lãnh đạo nhóm G20 tập trung tại Miami cho hội nghị thượng đỉnh, nơi các cường quốc thử xử lý bất đồng về thương mại và công nghệ. Bài viết xem xét liệu quản lý trí tuệ nhân tạo có nằm trong chương trình nghị sự, sau làn sóng tấn công mạng có sự hỗ trợ của AI.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Trung Quốc",
+   "Mỹ",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9eabd36266f5c45b",
+  "url": "https://dantri.com.vn/the-gioi/chi-dao-cua-tong-thong-putin-voi-phai-doan-nga-du-g20-tai-my-20261214133516144.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T06:54:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Chỉ đạo của Tổng thống Putin với phái đoàn Nga dự G20 tại Mỹ",
+  "title_vi": "Chỉ đạo của Tổng thống Putin với phái đoàn Nga dự G20 tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, ông Kirill Dmitriev, đặc phái viên của Tổng thống Nga về hợp tác đầu tư và kinh tế với nước ngoài, cho biết Tổng thống Putin đã chỉ đạo phái đoàn Nga tham dự nhiều sự kiện tại hội nghị thượng đỉnh G20 ở bang Florida, Mỹ, trong hai ngày 14 và 15 tháng 12. Ông Dmitriev cho biết đã gặp đại diện chính quyền Mỹ bên lề hội nghị để tiếp tục khôi phục quan hệ Nga – Mỹ, kể cả về kinh tế. Ngoại trưởng Sergey Lavrov sẽ dự hội nghị và được trao đầy đủ thẩm quyền cần thiết. Người phát ngôn Điện Kremlin Dmitry Peskov nói trọng tâm hội nghị là kinh tế toàn cầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "G20",
+   "Dmitriev",
+   "Lavrov"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5492d29f0eefbce1",
+  "url": "https://www.vietnamplus.vn/ecuador-ban-bo-tinh-trang-khan-cap-quoc-gia-trong-90-ngay-do-hien-tuong-el-nino-post1154487.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-14T06:47:46+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Ecuador ban bố tình trạng khẩn cấp quốc gia trong 90 ngày do hiện tượng El Niño",
+  "title_vi": "Ecuador ban bố tình trạng khẩn cấp quốc gia 90 ngày do El Niño",
+  "summary_vi": "Ngày 13 tháng 12, Ecuador ban bố tình trạng khẩn cấp quốc gia 90 ngày để ứng phó mưa lớn và lũ lụt liên quan đến El Niño. Quyết định cho phép Tổng thống Daniel Noboa huy động khoảng 980 triệu USD thông qua các khoản vay. Từ tháng 8 đến nay, El Niño khiến 63 người chết tại nước này, lũ lụt phá hủy 281 ngôi nhà, 89 km đường và 17 cây cầu. Ngành giáo dục kết thúc năm học sớm vào ngày 8 tháng 1 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "El Niño",
+   "tình trạng khẩn cấp",
+   "lũ lụt"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/panorama/ecuador-ruft-dreimonatigen-notstand-wegen-el-nino-aus-a-138ea77b-7f74-4b04-8b21-0e3be11d4562#ref=rss",
+    "title_orig": "Ecuador ruft dreimonatigen Notstand wegen El Niño aus"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "38a2ff482f7140f3",
+  "url": "https://en.yna.co.kr/view/AEN20261214006551320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T06:44:34+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "(LEAD) Seoul stocks rebound on tech gains, falling oil prices",
+  "title_vi": "Chứng khoán Seoul phục hồi nhờ cổ phiếu công nghệ và giá dầu giảm",
+  "summary_vi": "Ngày 14 tháng 12, chỉ số KOSPI của Hàn Quốc tăng 66,92 điểm, tương đương 1,32%, lên 5.131,24 điểm sau phiên giảm mạnh 5,36% trước đó. Cổ phiếu công nghệ tăng và giá dầu giảm do kỳ vọng căng thẳng Trung Đông hạ nhiệt. Cổ phiếu pin và hàng không cũng tăng mạnh. Đồng won tăng nhẹ so với đô la Mỹ, đứng ở mức 1.322,3 won đổi một đô la.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "chứng khoán Seoul",
+   "giá dầu",
+   "đồng won"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2a2cee294ae911f1",
+  "url": "https://en.yna.co.kr/view/AEN20261214007600320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-14T06:44:18+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Facebook, Instagram, AI agent Muse experience service disruption",
+  "title_vi": "Facebook, Instagram và trợ lý AI Muse của Meta gặp sự cố gián đoạn",
+  "summary_vi": "Ngày 14 tháng 12, Facebook, Instagram và trợ lý trí tuệ nhân tạo Muse của Meta bị gián đoạn dịch vụ tại Hàn Quốc, theo Yonhap. Người dùng không thể truy cập các nền tảng này, theo ghi nhận của trang theo dõi sự cố Downdetector. Meta chưa công bố nguyên nhân.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Facebook",
+   "Instagram",
+   "Muse",
+   "sự cố"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3377964/global-meta-outage-hits-whatsapp-facebook-and-muse-disrupting-users-hong-kong",
+    "title_orig": "Global Meta outage hits WhatsApp, Facebook and Muse, disrupting users in Hong Kong"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html",
+    "title_orig": "Instagram, WhatsApp y Facebook sufren una caída que afecta a miles de usuarios"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss",
+    "title_orig": "Instagram, WhatsApp, Facebook: Nutzer melden zahlreiche Störungen bei Meta-Diensten"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWhHTDZUTVVxbVhCTzlwX2x6Y19LaVhmemdfRjgxRThaNDM0ajBtQ1R5cDBpZEM5Q21KcEhtOVV1OFYxaWpiX1p5eGxfWkwtcWNZWGJONUVWdUtpSXhGaFBDNDlXWllQR1FyOGVlTXhXLUxjekdqNnN3RDVCcVFGTjRUVllZN21CWjFId1ZMaVU?oc=5",
+    "title_orig": "WhatsApp, Instagram and other Meta products reporting widespread outages, says internet watchdog"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Yonhap đưa tin về sự cố tại Hàn Quốc với Facebook, Instagram và Muse. South China Morning Post nói về sự cố toàn cầu ảnh hưởng người dùng ở Hong Kong, còn CNN dẫn cơ quan giám sát internet nói sự cố lan rộng. El País và Der Spiegel nhấn mạnh việc nhiều người dùng báo lỗi ở Instagram, WhatsApp, Facebook. Các báo đưa tin khá tương đồng, khác nhau chủ yếu ở phạm vi địa phương được nêu."
+ },
+ {
+  "id": "cee12c5f56422b3a",
+  "url": "https://dantri.com.vn/lao-dong-viec-lam/ra-soat-tien-luong-o-doanh-nghiep-de-chuan-bi-dong-bhxh-theo-muc-moi-20261214085710597.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-14T06:40:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Rà soát tiền lương ở doanh nghiệp để chuẩn bị đóng BHXH theo mức mới",
+  "title_vi": "Rà soát tiền lương ở doanh nghiệp để chuẩn bị đóng BHXH theo mức mới",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Bảo hiểm xã hội Thành phố Hồ Chí Minh thông báo về mức đóng bảo hiểm xã hội bắt buộc từ ngày 1 tháng 1 năm 2027, khi mức lương tối thiểu vùng được điều chỉnh theo Nghị định 399 năm 2026. Các đơn vị sử dụng lao động được yêu cầu rà soát hợp đồng lao động, thỏa ước lao động tập thể và các quy chế để điều chỉnh mức lương cho phù hợp. Đơn vị cần nộp hồ sơ điều chỉnh mức lương thấp nhất chậm nhất ngày 25 tháng 1 năm 2027. Quá hạn mà chưa nộp, cơ quan bảo hiểm xã hội sẽ tạm điều chỉnh mức đóng thấp nhất bằng mức lương tối thiểu theo nghị định này.",
+  "category": "thoi-su",
+  "keywords": [
+   "bảo hiểm xã hội",
+   "TPHCM",
+   "lương tối thiểu vùng",
+   "Nghị định 399/2026"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6e75efc23696e318",
+  "url": "https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-14T06:34:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Ifo-Chef Fuest fordert Ausbau des Stromangebots",
+  "title_vi": "Chủ tịch Ifo Fuest kêu gọi mở rộng nguồn cung điện",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, ông Fuest, người đứng đầu Viện Ifo của Đức, kêu gọi mở rộng mạnh các nhà máy điện. Theo ông, các ứng dụng trí tuệ nhân tạo cần trung tâm dữ liệu lớn tiêu thụ nhiều điện, và châu Âu cần điện nếu không muốn tụt hậu trong lĩnh vực này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ifo",
+   "Fuest",
+   "trí tuệ nhân tạo",
+   "điện",
+   "trung tâm dữ liệu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "daab44c251eb9de3",
+  "url": "https://www.scmp.com/economy/china-economy/article/3377965/rare-move-china-takes-german-firm-export-control-list-following-xi-merz-meeting",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T06:31:50+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "In rare move, China takes German firm off export control list following Xi-Merz meeting",
+  "title_vi": "Trung Quốc hiếm hoi gỡ một công ty Đức khỏi danh sách kiểm soát xuất khẩu sau cuộc gặp Tập Cận Bình – Merz",
+  "summary_vi": "Ngày 14 tháng 12, Bộ Thương mại Trung Quốc cho biết đã gỡ công ty Sindlhauser Materials của Đức khỏi danh sách kiểm soát xuất khẩu. Công ty này bị đưa vào danh sách ngày 24 tháng 7 cùng 13 đơn vị khác của Liên minh châu Âu. Bộ cho biết công ty đã chủ động khắc phục hậu quả và thực hiện các cam kết cần thiết. Động thái diễn ra sau cuộc gặp giữa Chủ tịch Tập Cận Bình và Thủ tướng Đức Friedrich Merz.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Đức",
+   "Sindlhauser Materials",
+   "kiểm soát xuất khẩu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "04dee737fe8da1ac",
+  "url": "https://www.scmp.com/plus/tech/big-tech/article/3377953/china-powers-ahead-next-generation-solar-panels",
+  "source_id": "scmp",
+  "published_at": "2026-12-14T06:29:43+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "China powers ahead on next-generation solar panels",
+  "title_vi": "Trung Quốc dẫn đầu về tấm pin mặt trời thế hệ mới",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, một nhóm nghiên cứu do Trung Quốc dẫn đầu hồi mùa hè công bố đã vượt rào cản lớn cuối cùng để thương mại hóa loại pin mặt trời thay thế đầy hứa hẹn. Hiệu suất lý thuyết cao nhất của pin silicon là 29,4%. Mức cao nhất đạt được là 28,29% của công ty Longi Green Energy Technology, còn sản phẩm thương mại thường khoảng 22%.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "pin mặt trời",
+   "Trung Quốc",
+   "Longi",
+   "năng lượng mặt trời"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c821ca42d7cb55a7",
   "url": "https://vtv.vn/cham-soc-suc-khoe-nhan-dan-la-uu-tien-hang-dau-100261214130700954.htm",
   "source_id": "vtv",
@@ -104,6 +510,29 @@
    "sáp nhập"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "62be99782d1dbc4e",
+  "url": "https://www.dw.com/en/india-news-modi-arrives-in-miami-for-g20/live-80214839?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-14T06:27:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "India news: Modi arrives in Miami for G20",
+  "title_vi": "Thủ tướng Ấn Độ Modi đến Miami dự G20, gặp lãnh đạo Đức, Anh và các giám đốc công nghệ",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Thủ tướng Ấn Độ Narendra Modi đã đến Miami, Mỹ, vào tối 13 tháng 12 theo giờ địa phương để dự hội nghị thượng đỉnh G20 lần thứ 21 do Tổng thống Donald Trump chủ trì. Ông đã gặp Thủ tướng Đức Friedrich Merz và Thủ tướng Anh Andy Burnham bên lề hội nghị. Ông Modi và ông Merz bàn về lộ trình hợp tác chiến lược trong thập kỷ tới, cũng như hiệp định thương mại tự do Ấn Độ – Liên minh châu Âu. Ông Modi cũng gặp Giám đốc điều hành Apple Tim Cook và Giám đốc điều hành Google Sundar Pichai để bàn về sản xuất, việc làm cho giới trẻ và đầu tư trí tuệ nhân tạo tại Ấn Độ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Modi",
+   "G20",
+   "Miami",
+   "Ấn Độ",
+   "Merz"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -323,6 +752,27 @@
    "đường sắt",
    "metro",
    "Bộ Xây dựng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d7480cc3bb7a4b2e",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WTERCZlVWSnFsMHlPVnYtaTVUZnhlaXd3TlFaaGtYcDR5Wmg1Y0lBRXZUSTJiLUVGYlUtQU9XOW1UalRYMDVHamRuSlpvdTNJYlllNVFpcW5tME1DY2dKam5PdF82VGdzanhBSDMwRmNJQ2M4aExRVTNpZHdrSVU?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T05:43:24+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
+  "title_vi": "Morning Bid: Nhiều ngân hàng trung ương và Nvidia cùng chi phối thị trường",
+  "summary_vi": "Theo bản tin Reuters đăng ngày 14 tháng 12, mục Morning Bid có tiêu đề nói về việc một loạt ngân hàng trung ương cùng với hãng chip Nvidia đang là tâm điểm của thị trường. Dữ liệu cung cấp chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân hàng trung ương",
+   "Nvidia",
+   "Reuters"
   ],
   "importance": 5,
   "related": [],
@@ -590,6 +1040,29 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "f0268fd0442f01df",
+  "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T05:17:58+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Trump to host new Israeli PM in Florida next week",
+  "title_vi": "Ông Trump sẽ đón tân Thủ tướng Israel Gadi Eisenkot tại Florida vào tuần tới",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, BBC cho biết Tổng thống Mỹ Donald Trump dự kiến đón tân Thủ tướng Israel Gadi Eisenkot tại Florida trong tuần tới. Đây là cuộc gặp đầu tiên kể từ khi ông Eisenkot giành đủ ủng hộ tại quốc hội Israel để lập chính phủ, thay ông Benjamin Netanyahu. Truyền thông Mỹ cho biết hai bên sẽ gặp tại khu nghỉ dưỡng Mar-a-Lago. Ông Eisenkot cam kết củng cố quan hệ đặc biệt với Mỹ và theo đuổi kế hoạch hòa bình cho Gaza do Mỹ dẫn dắt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Gadi Eisenkot",
+   "Israel",
+   "Florida",
+   "Gaza"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -908,6 +1381,28 @@
   "perspectives": null
  },
  {
+  "id": "f05dcdda34809bcf",
+  "url": "https://vnexpress.net/hai-tinh-kien-nghi-khong-tron-thi-sinh-thi-tot-nghiep-5155792.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T04:32:47+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Hai tỉnh kiến nghị không trộn thí sinh thi tốt nghiệp",
+  "title_vi": "Hai tỉnh kiến nghị không trộn thí sinh thi tốt nghiệp",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Đồng Nai và Tây Ninh kiến nghị bỏ đề xuất trộn thí sinh từ ít nhất hai trường tại một điểm thi tốt nghiệp THPT. Bộ Giáo dục và Đào tạo giữ nguyên đề xuất để đảm bảo kỳ thi an toàn, nghiêm túc. Bộ tiếp thu góp ý về tiêu chí trường hợp bất khả kháng và giao cấp tỉnh quyết định. Dự thảo được công bố cuối tháng 11, sau hàng loạt vụ gian lận trong kỳ thi năm nay.",
+  "category": "thoi-su",
+  "keywords": [
+   "thi tốt nghiệp THPT",
+   "Bộ Giáo dục và Đào tạo",
+   "Đồng Nai",
+   "Tây Ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "894d6eea0181865f",
   "url": "https://elpais.com/opinion/2026-12-14/solo-puede-quedar-una-ia.html",
   "source_id": "elpais",
@@ -946,6 +1441,28 @@
    "dân chủ"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c7d4688d6fce462a",
+  "url": "https://vnexpress.net/vnvc-hop-tac-moderna-ve-tiep-can-cong-nghe-san-xuat-vaccine-mrna-5155878.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T04:30:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "VNVC hợp tác Moderna về tiếp cận công nghệ sản xuất vaccine mRNA",
+  "title_vi": "VNVC hợp tác Moderna về tiếp cận công nghệ sản xuất vaccine mRNA",
+  "summary_vi": "Ngày 13 tháng 12, Tập đoàn Moderna và Công ty Vaccine VNVC ký bản ghi nhớ hợp tác, dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước Tô Lâm. Hai bên hướng tới thương mại hóa vaccine, sản xuất và chuyển giao công nghệ mRNA, cùng nghiên cứu lâm sàng. Hợp tác cũng mở cơ hội cho các nhà khoa học Việt Nam tham gia nghiên cứu, phát triển công nghệ y sinh.",
+  "category": "suc-khoe",
+  "keywords": [
+   "VNVC",
+   "Moderna",
+   "vaccine mRNA",
+   "Tô Lâm"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1119,6 +1636,28 @@
    "y tế 2026"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2ff1c9b3009abb4d",
+  "url": "https://vnexpress.net/trieu-tien-doa-tan-cong-can-cu-ten-lua-tam-xa-nhat-ban-5155809.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T04:20:34+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "Triều Tiên dọa tấn công căn cứ tên lửa tầm xa Nhật Bản",
+  "title_vi": "Triều Tiên dọa tấn công căn cứ tên lửa tầm xa của Nhật Bản",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, Triều Tiên chỉ trích Nhật Bản triển khai tên lửa tầm xa tại căn cứ Kamifurano, tỉnh Hokkaido, từ ngày 11 tháng 12. Ông Kim Jong Sik, quan chức cấp cao Triều Tiên, tuyên bố sẽ xác định các địa điểm đặt vũ khí tầm xa của Nhật Bản là mục tiêu quân sự trọng yếu. Nga và Trung Quốc cũng lên tiếng chỉ trích. Bộ Quốc phòng Nhật Bản khẳng định năng lực quốc phòng chỉ ở mức tối thiểu cần thiết và không nhằm đe dọa nước nào.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Nhật Bản",
+   "Hokkaido",
+   "tên lửa tầm xa"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -1505,6 +2044,16 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2234401",
     "title_orig": "IRGC reports strike on communications center at US base in Kuwait"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+    "title_orig": "Live: Iran has targeted US drone communication centre in Kuwait, Guards say"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us",
+    "title_orig": "Kuwait condemns ‘dangerous escalation’ after Iranian drones target base used by US"
    }
   ],
   "focus": true,
@@ -2669,6 +3218,29 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "d702c0d68f9a247c",
+  "url": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-14T01:51:00+00:00",
+  "fetched_at": "2026-12-14T07:27:29.548054+00:00",
+  "title_orig": "G20: World leaders double down on diplomacy before summit begins",
+  "title_vi": "G20: Các nhà lãnh đạo tăng cường ngoại giao trước thềm hội nghị thượng đỉnh",
+  "summary_vi": "Theo tin đăng ngày 14 tháng 12, các nhà lãnh đạo thế giới đã đến Miami dự hội nghị thượng đỉnh G20 kéo dài hai ngày do Tổng thống Mỹ Donald Trump chủ trì. Ông Trump dự kiến ăn tối riêng với Chủ tịch Trung Quốc Tập Cận Bình vào thứ Ba. Lãnh đạo Liên minh châu Âu kêu gọi Trung Quốc ủng hộ hòa bình cho Ukraine. Trung Quốc đã gỡ một công ty Đức khỏi danh sách kiểm soát xuất khẩu sau cuộc gặp giữa ông Tập và Thủ tướng Đức Friedrich Merz. Tổng thống Nga Putin không tham dự trực tiếp mà dự kiến dự trực tuyến.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Trump",
+   "Tập Cận Bình",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
