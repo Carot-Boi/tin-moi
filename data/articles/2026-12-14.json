@@ -71,6 +71,26 @@
     "source_id": "elpais",
     "url": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
     "title_orig": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hoi-nghi-thuong-dinh-g20-thuc-day-thuong-mai-an-ninh-nang-luong-va-doi-moi-ai-post1154626.vnp",
+    "title_orig": "Hội nghị Thượng đỉnh G20 thúc đẩy thương mại, an ninh năng lượng và đổi mới AI"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Trump opens G20 summit, urges peace deals in Iran, Ukraine"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/donald-trumps-g20-gipfel-das-sagt-der-kanzler-livestream-a-76718060-63a0-45f9-8434-b7811abc2bb3#ref=rss",
+    "title_orig": "Donald Trumps G20-Gipfel: Das sagt der Kanzler – Livestream"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDG5FM1VDGUHBI02FM.html?ref=rss",
+    "title_orig": "トランプ氏のリゾートでG20サミット開幕 「主役」として権勢誇示"
    }
   ],
   "focus": false,
@@ -3839,6 +3859,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/grossbritannien-wirft-russland-cyberangriff-auf-energiesektor-vor-a-6051365a-0cc3-44ca-9f32-491550624c09#ref=rss",
     "title_orig": "Großbritannien wirft Russland Cyberangriff auf Energiesektor vor"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
+    "title_orig": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June"
    }
   ],
   "focus": false,
