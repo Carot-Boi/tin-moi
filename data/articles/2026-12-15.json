@@ -727,6 +727,21 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
     "title_orig": "Russia and Ukraine undertake major prisoner swap in Belarus"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NZHdESldiOGpNSlJ2SmdJVlJGeENhenktYnQ4LW9oNmFnNm1QbG1rY1R4UGhGMExqTmpxSkRLWEg4OTNjV2hYMUszUG5NYS0xSWlVWXp1eGhzQW9JeVVfT2dDdTJqb0kwVnBaRk4tSXI0RXJ4SHNYOFFOTQ?oc=5",
+    "title_orig": "Russia and Ukraine begin the biggest prisoner swap of the war"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+    "title_orig": "Russia and Ukraine conduct largest prisoner swap of war"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté"
    }
   ],
   "focus": false,
@@ -2652,6 +2667,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
     "title_orig": "Rescuers in India race to reach dozens trapped underground after mine blast"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+    "title_orig": "Toxic gas stalls rescue of 50 miners trapped in India coal mine"
    }
   ],
   "focus": false,
@@ -3150,6 +3170,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/trung-quoc-khan-truong-cuu-tro-nguoi-dan-vung-dong-dat-truoc-dot-ret-sau-post1154820.vnp",
     "title_orig": "Trung Quốc khẩn trương cứu trợ người dân vùng động đất trước đợt rét sâu"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83WUhRLUdTb2dyUEh6NjFJOXFHS3phRUZ3U21xMGtIZldCMm41WUJadWlaT29oYVVhczZLZ2tsWTdWeW5TZi1JVVFkVTVTQUpMRFp4SlQ2RjBCdw?oc=5",
+    "title_orig": "People displaced by deadly earthquake in northwest China face freezing temperatures"
    }
   ],
   "focus": false,
