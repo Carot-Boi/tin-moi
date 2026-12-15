@@ -1,5 +1,549 @@
 [
  {
+  "id": "b3dc9495fddab014",
+  "url": "https://vtv.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-phien-thao-luan-toan-the-g20-100261215065551926.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T01:27:28.895557+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Phiên thảo luận toàn thể G20",
+  "title_vi": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại phiên thảo luận toàn thể G20",
+  "summary_vi": "Ngày 14 tháng 12, tại Miami, Hoa Kỳ, Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đoàn Việt Nam dự ngày đầu Hội nghị thượng đỉnh G20 và phát biểu tại phiên thảo luận toàn thể về tăng trưởng và giảm quy định. Ông nêu ba thách thức toàn cầu và đề xuất ba định hướng chiến lược: tạo môi trường quốc tế thuận lợi, đổi mới mô hình phát triển, và khai thác vị thế của G20 để tháo gỡ điểm nghẽn về nguồn lực, nhân lực, hạ tầng công nghệ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "G20",
+   "Miami",
+   "tăng trưởng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2ced6aa5d5cd9729",
+  "url": "https://tuoitre.vn/tin-tuc-sang-15-12-chu-tich-vietourist-holdings-muon-chi-ca-tram-ti-mua-co-phieu-gia-gap-hon-4-lan-thi-gia-100261213195315918.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T01:27:27.598943+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Tin tức sáng 15-12: Chủ tịch Vietourist Holdings muốn chi cả trăm tỉ mua cổ phiếu, giá gấp hơn 4 lần thị giá",
+  "title_vi": "Tin sáng 15-12: Chủ tịch Vietourist Holdings muốn mua cổ phiếu giá gấp hơn 4 lần thị giá",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Ủy ban Thường vụ Quốc hội khai mạc phiên họp thứ 9 vào chiều cùng ngày, xem xét chương trình công tác năm 2027 và chương trình đối ngoại. Báo cáo của SGI Capital cho biết khối ngoại đã bán ròng hơn 14 tỷ USD trên thị trường chứng khoán Việt Nam trong giai đoạn 2024–2026. Ngoài ra, ông Trần Văn Tuấn, Chủ tịch Vietourist Holdings, đăng ký mua 10 triệu cổ phiếu phát hành riêng lẻ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ủy ban Thường vụ Quốc hội",
+   "khối ngoại",
+   "SGI Capital",
+   "Vietourist Holdings"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b84573cf1e538eae",
+  "url": "https://tuoitre.vn/hien-tuong-el-nino-peru-ban-bo-tinh-trang-khan-cap-toan-quoc-ve-sot-xuat-huyet-100261215052701605.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T01:27:27.598943+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Hiện tượng El Nino: Peru ban bố tình trạng khẩn cấp toàn quốc về sốt xuất huyết",
+  "title_vi": "Peru ban bố tình trạng khẩn cấp toàn quốc về sốt xuất huyết do El Nino",
+  "summary_vi": "Ngày 13 tháng 12, Chính phủ Peru ban bố tình trạng khẩn cấp y tế toàn quốc trong 90 ngày và phân bổ hơn 300 triệu sol. Đến ngày 11 tháng 12, nước này ghi nhận 159.624 ca sốt xuất huyết và 252 ca tử vong từ đầu năm, vượt cả hai năm trước. Quan chức y tế cho biết nhiệt độ cao do El Nino khiến ca bệnh tăng vọt. Peru đặt mua thêm 1,4 triệu liều vắc xin, sớm nhất tháng 3 năm 2027 mới nhận được.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Peru",
+   "sốt xuất huyết",
+   "El Nino",
+   "khẩn cấp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7db29f54daeaa038",
+  "url": "https://thanhnien.vn/bo-xep-luong-theo-ngach-bac-cong-chuc-huong-luong-the-nao-185261215080407048.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T01:26:00+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Bỏ xếp lương theo ngạch bậc, công chức hưởng lương thế nào?",
+  "title_vi": "Đề xuất bỏ xếp lương theo ngạch bậc, chuyển sang lương theo vị trí việc làm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Bộ Nội vụ đề xuất thay bảng lương theo ngạch công chức bằng bảng lương theo vị trí việc làm, gắn với mức độ phức tạp của công việc. Đề xuất nằm trong dự thảo Nghị quyết của Chính phủ, dự kiến áp dụng từ ngày 1 tháng 1 đến hết ngày 31 tháng 12 năm 2027. Bảng lương các ngạch A3, A2, A1, A0, B, C sẽ được thay thế. Bộ Nội vụ nêu yêu cầu bảo đảm quyền lợi hợp pháp của cán bộ, công chức và tránh xáo trộn hệ thống.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Nội vụ",
+   "tiền lương",
+   "công chức",
+   "vị trí việc làm"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/noi-vu/ket-qua-danh-gia-co-the-dung-de-xep-lai-viec-xet-lai-luong-voi-cong-chuc-20261214223338607.htm",
+    "title_orig": "Kết quả đánh giá có thể dùng để xếp lại việc, xét lại lương với công chức"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b64ff94ca2c7a002",
+  "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T01:22:07+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
+  "title_vi": "Tòa án Mỹ bác vụ truy tố cựu giám đốc FBI James Comey",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một thẩm phán do Tổng thống Donald Trump bổ nhiệm đã bác vụ truy tố cựu giám đốc Cục Điều tra Liên bang Mỹ (FBI) James Comey. Vị thẩm phán cho rằng các công tố viên đã không thể khiến đại bồi thẩm đoàn buộc tội ông Comey trước khi hết thời hạn mười năm. Thẩm phán cũng nhận định cơ quan hành pháp không thể \"trừng phạt tùy ý\".",
+  "category": "the-gioi",
+  "keywords": [
+   "James Comey",
+   "FBI",
+   "Donald Trump",
+   "Mỹ",
+   "tòa án"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7d6be25c8bf033f1",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWU4zZ0k0ak4tLWZRWHpoTVRUd1R1Wm11ejU4V1ljSXZnbGExYVBlME5YN3lFSUNKaHRRbk5mMEVmbTZEZkZEM2FnV0dDSDVRY0hFVVVDa3N0dFFCclFTTWo2aHdPbnBpLWZPTXNPc2tua3BoSktsSC0tcXVwTzNpVmN3dnVTTW8yQXl2ZkxISGQzWnc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T01:19:59+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Top 10 ô tô xăng, dầu bán chạy nhất đón chào \"tân binh\"",
+  "title_vi": "Top 10 ô tô xăng, dầu bán chạy nhất đón chào \"tân binh\"",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một bài báo điểm danh top 10 ô tô chạy xăng, dầu bán chạy nhất, với sự xuất hiện của một \"tân binh\".",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô",
+   "xe xăng",
+   "xe dầu",
+   "bán chạy"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c495492d17e405c1",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oZVhlSXZobEpfaVdyMXhQNFQ2aVJrWHc5YloyQUZEbUJkOTR0SWJqdHc0TzRCYVVwMFhtMDd5SFR4YWlXYzZ6THQ3SzFQaDBnR2V4Y3MyTzJUZWZPUmk2Q0V6ZG1tRWNUdjRKU2VQQVhtRXBKdVBxajdhMA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T01:13:33+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "CPI tháng 11-2026 giảm mạnh do giá xăng dầu giảm",
+  "title_vi": "CPI tháng 11-2026 giảm mạnh do giá xăng dầu giảm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, chỉ số giá tiêu dùng tháng 11 năm 2026 giảm mạnh do giá xăng dầu giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "CPI",
+   "giá xăng dầu",
+   "tháng 11"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "638a887fc7bee5a9",
+  "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-15T01:06:42+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+  "title_vi": "Oracle cho biết đã bán lại ngay số GPU mà Microsoft bỏ hợp đồng",
+  "summary_vi": "Ngày 14 tháng 12 (giờ Mỹ), trong cuộc họp công bố kết quả kinh doanh quý, Oracle xác nhận Microsoft đã chấm dứt một hợp đồng lớn thuê dịch vụ đám mây của Oracle. Đồng giám đốc điều hành Clay Magouyrk cho biết Oracle đã bán lại cụm GPU với giá cao hơn 12% so với mức Microsoft trả, và cụm này đến tay khách hàng mới trong 6,5 giờ. Oracle cũng cho biết đã ký thêm các hợp đồng trị giá 42 tỷ USD trong quý, gồm cả với Google và Meta. Nikkei Asia đưa tin doanh thu của Oracle tăng 38%.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Oracle",
+   "Microsoft",
+   "GPU",
+   "điện toán đám mây"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38",
+    "title_orig": "Oracle replaces China-linked cloud deals as revenue surges 38%"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6ebfd5c06f085a07",
+  "url": "https://en.yna.co.kr/view/AEN20261215000354315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-15T01:05:54+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "(4th LD) Lee stresses need for investment, innovation to overcome low growth at G20 summit",
+  "title_vi": "Tổng thống Hàn Quốc kêu gọi đầu tư và đổi mới để vượt qua tăng trưởng thấp tại thượng đỉnh G20",
+  "summary_vi": "Ngày 14 tháng 12 (giờ địa phương), tại phiên đầu tiên của hội nghị thượng đỉnh Nhóm 20 nền kinh tế lớn (G20) ở Miami, Mỹ, Tổng thống Hàn Quốc Lee Jae Myung cam kết cùng các nước thành viên vượt qua tình trạng tăng trưởng thấp mang tính cơ cấu. Ông đề xuất đầu tư vào tương lai, thúc đẩy đổi mới công nghệ như trí tuệ nhân tạo và loại bỏ các quy định bất hợp lý. Hàn Quốc sẽ đầu tư mạnh vào ba dự án lớn gồm trung tâm sản xuất bán dẫn, trung tâm dữ liệu trí tuệ nhân tạo và công nghệ trí tuệ nhân tạo vật lý. Hàn Quốc sẽ giữ cương vị chủ tịch G20 năm 2028. Hội nghị kéo dài đến hết ngày 15 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "G20",
+   "Hàn Quốc",
+   "Miami",
+   "tăng trưởng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "99204f4f5f692ee2",
+  "url": "https://www.vietnamplus.vn/nhin-lai-the-gioi-nam-2026-xung-dot-nga-ukraine-trong-vung-xam-bat-dinh-post1154648.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T01:01:22+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Nhìn lại thế giới năm 2026: Xung đột Nga-Ukraine trong \"vùng xám\" bất định",
+  "title_vi": "Nhìn lại năm 2026: Xung đột Nga – Ukraine trong \"vùng xám\" bất định",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giữa tháng 12 năm 2026 Nga công bố ít nhất ba đợt ngừng bắn, mỗi đợt 48 giờ, dịp Giáng sinh và Năm mới. Bài viết nhận định xung đột năm 2026 đan xen giữa tập kích tầm xa, ngừng bắn và đàm phán, chưa có bước ngoặt quyết định. IMF dự báo GDP Ukraine giảm 0,8% năm 2026 và giảm 1% năm 2027, với nhu cầu tài chính 2026–2029 khoảng 165 tỷ USD.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "IMF"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "32ffb49e6246d4bf",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3FaMXVrVktLVlZZbGVRTTVfakZHVFBRSlEyOVdUVktnQmVnNWg1LXItZXJmbTJvVVVhLWIyd3FCUEZYRWc0VDc3U09YYm93LTZ6Q0Fha1ZyMnJGR2FSb2loWldCM1RZQ2EyZk56ZnVWcGYtT3hZM3hncDg3RTlIVmozQ0tyQ0ZOZjJ4VlRiUklZdzFpQlN6VTcwVmZ6UWdBRUN4d1Q4T1JzSDNQX0VsdTJiMA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T01:00:25+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 15/12/2026: Nhích tăng nhẹ giữa căng thẳng Trung Đông",
+  "title_vi": "Giá xăng dầu ngày 15/12/2026 nhích tăng nhẹ giữa căng thẳng Trung Đông",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá xăng dầu thế giới nhích tăng nhẹ giữa căng thẳng tại Trung Đông.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Trung Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "8663df2cf733ecd0",
+  "url": "https://www.scmp.com/news/china/politics/article/3378031/taiwan-investigates-47-rooftop-navigation-units-flagging-potential-pla-use",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T01:00:06+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Taiwan investigates 47 rooftop navigation units, flagging potential PLA use",
+  "title_vi": "Đài Loan điều tra 47 trạm định vị trên mái nhà, lo ngại quân đội Trung Quốc có thể sử dụng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, các quan chức an ninh Đài Loan cảnh báo về hàng chục trạm gốc định vị vệ tinh được lắp trên đảo, có thể giúp tăng độ chính xác cho các đòn tấn công bằng tên lửa và máy bay không người lái của Trung Quốc đại lục. Một nhà cung cấp dịch vụ định vị chính xác ở nước ngoài đã đề nghị người dân Đài Loan 500 USD mỗi năm và dịch vụ định vị miễn phí để lắp thiết bị trên mái nhà. Đã có tổng cộng 47 trạm được lắp đặt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đài Loan",
+   "định vị vệ tinh",
+   "Trung Quốc",
+   "an ninh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "74a80eeb95a7ff68",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-15T01:00:00+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
+  "title_vi": "Nhu cầu dầu của Trung Quốc đã đạt đỉnh nhưng nhập khẩu dầu thô chưa giảm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Sinopec, nhà lọc dầu lớn nhất Trung Quốc, cho biết nhu cầu dầu nước này đã đạt đỉnh năm 2025. Khủng hoảng Trung Đông năm nay thúc đẩy người dùng chuyển sang xe điện, làm giảm tiêu thụ xăng và dầu diesel. Tuy vậy, nhu cầu dầu được dự báo đi ngang nhiều năm trước khi giảm chậm, nhờ nhu cầu hóa dầu vẫn tăng. Trước chiến tranh với Iran, Trung Quốc đã tích trữ ước tính tới 1,4 tỷ thùng dầu thô.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "Sinopec",
+   "nhu cầu dầu",
+   "xe điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57ea2b1e54a96397",
+  "url": "https://thanhnien.vn/vi-sao-mitsubishi-corporation-dau-tu-vao-masan-consumer-185261214180254453.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T01:00:00+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Vì sao Mitsubishi Corporation đầu tư vào Masan Consumer?",
+  "title_vi": "Vì sao Mitsubishi Corporation đầu tư vào Masan Consumer?",
+  "summary_vi": "Ngày 11 tháng 12 năm 2026, Tập đoàn Masan công bố thiết lập quan hệ đối tác chiến lược với Mitsubishi Corporation của Nhật Bản. Bước đầu, Mitsubishi trở thành cổ đông của Masan Consumer thông qua mua cổ phần từ cổ đông hiện hữu, còn tỷ lệ sở hữu của Masan tại công ty này không đổi. Theo ước tính của Ban điều hành, doanh thu thuần 10 tháng đầu năm 2026 của Masan Consumer đạt 27.249 tỷ đồng, tăng 13% so với cùng kỳ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Masan Consumer",
+   "Mitsubishi Corporation",
+   "Masan",
+   "cổ đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1732c4ccc440907b",
+  "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+  "source_id": "france24",
+  "published_at": "2026-12-15T00:55:58+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "European leaders confront Putin over Ukraine war at G20 summit",
+  "title_vi": "Các lãnh đạo châu Âu chất vấn Tổng thống Putin về chiến sự Ukraine tại G20",
+  "summary_vi": "Ngày 14 tháng 12 (giờ Mỹ), tại thượng đỉnh G20 ở Miami, các lãnh đạo châu Âu kêu gọi Tổng thống Nga Vladimir Putin chấm dứt chiến sự ở Ukraine, sau khi ông phát biểu qua video bảo vệ cuộc xâm lược. Ông Putin phủ nhận đây là xâm lược và chỉ trích các lệnh trừng phạt phương Tây. Lãnh đạo Anh, Pháp, Đức đều lên án và kêu gọi ngừng chiến. Tổng thống Mỹ Donald Trump phản bác chỉ trích, cho rằng Kyiv cũng phải đồng ý một thỏa thuận.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Putin",
+   "Ukraine",
+   "Macron",
+   "Trump"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "eee0c5834c9dfdd7",
+  "url": "https://www.vietnamplus.vn/hoi-nghi-thuong-dinh-g20-lanh-dao-keu-goi-tang-cuong-kiem-soat-ai-post1154645.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T00:55:14+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Hội nghị Thượng đỉnh G20: Lãnh đạo kêu gọi tăng cường kiểm soát AI",
+  "title_vi": "G20: Nhiều lãnh đạo kêu gọi tăng cường kiểm soát trí tuệ nhân tạo",
+  "summary_vi": "Ngày 14 tháng 12, tại Hội nghị thượng đỉnh G20 ở Miami, Mỹ, nhiều nhà lãnh đạo kêu gọi xây dựng quy định quốc tế để kiểm soát sự phát triển nhanh của trí tuệ nhân tạo. Thủ tướng Anh Andy Burnham cảnh báo nguy cơ sự cố nghiêm trọng liên quan đến AI và cho biết Anh sẽ ưu tiên vấn đề này khi làm Chủ tịch G20 năm 2027. Tổng thống Pháp Macron nhấn mạnh cần tiêu chuẩn quốc tế, còn Thủ tướng Singapore Lawrence Wong ủng hộ tăng giám sát nhưng không nên quá nhiều quy định cản trở đổi mới. Hội nghị diễn ra trong hai ngày 14 và 15 tháng 12.",
+  "category": "cong-nghe",
+  "keywords": [
+   "G20",
+   "trí tuệ nhân tạo",
+   "Miami",
+   "Andy Burnham"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/society/2235045",
+    "title_orig": "UK prime minister warns 'dangerous' AI incident could be weeks away"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ec48b76a8c7690b5",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-uzbekistan-post1154646.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T00:47:07+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Uzbekistan",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Uzbekistan",
+  "summary_vi": "Sáng 15 tháng 12, giờ Hà Nội, trong chương trình dự Hội nghị thượng đỉnh G20 và làm việc song phương tại Hoa Kỳ, Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Uzbekistan Shavkat Mirziyoyev.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Uzbekistan",
+   "G20",
+   "Mirziyoyev"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a6ab4b6a60a51511",
+  "url": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T00:41:35+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+  "title_vi": "Bà Delcy Rodriguez công bố đợt ân xá tổng thống \"lớn nhất\" ở Venezuela",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, bà Delcy Rodriguez công bố đợt ân xá tổng thống \"lớn nhất\" của Venezuela. Chính phủ lâm thời của bà đang chịu sức ép từ Mỹ và các nhóm đối lập về việc thả tù nhân chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "Delcy Rodriguez",
+   "ân xá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4482a2c4d4c2087e",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMERZa1BrZXNaaElPRFNxb3UxYmhERURPWjFfS0ZUbS0wS1VrRnR0V3V6TU1yZWY4YnpPdDdLYUtHUWV5NHV6ZUNSSm9ZZldMeUQwQlRoWS1ZdGhmLTBzeXZTbG4zX1JFZ0hzbWxXb1hXREFCZVdkbEtHWTlPaVdJU2Jxc0t2NGR5RWRCdnFfX09mWC1lc1hBdFZnWEphRmEwcF9RODlzYmR6dDhjc2F0Y1ByMWNJd0dGQm00T1ZvRDRxRWhiODNWUFlINA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T00:34:00+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 14/12: Gần như đi ngang bất chấp các cuộc tấn công mới tại Trung Đông",
+  "title_vi": "Giá xăng dầu ngày 14/12 gần như đi ngang bất chấp các cuộc tấn công mới tại Trung Đông",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá xăng dầu phiên ngày 14 tháng 12 gần như đi ngang, bất chấp các cuộc tấn công mới tại Trung Đông.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Trung Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "25e17583eb37ef0c",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T00:33:48+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Houthis claim dozens killed in Saudi-led strike on prison",
+  "title_vi": "Houthi tuyên bố hàng chục người chết trong cuộc không kích của liên quân do Saudi Arabia dẫn đầu vào nhà tù",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, truyền thông do lực lượng Houthi điều hành đăng đoạn phim mà họ nói là cuộc không kích của liên quân do Saudi Arabia dẫn đầu vào một nhà tù ở Saada, Yemen. Houthi tuyên bố hàng chục người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Yemen",
+   "Saada",
+   "Saudi Arabia"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a100272ff8eadabd",
+  "url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+  "source_id": "france24",
+  "published_at": "2026-12-15T00:30:51+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+  "title_vi": "Triều Tiên điều chỉnh chính sách hạt nhân, viện dẫn mối đe dọa từ Hàn Quốc và Nhật Bản",
+  "summary_vi": "Ngày 15 tháng 12, Triều Tiên cho biết sẽ điều chỉnh tư thế phòng thủ hạt nhân để đáp lại hợp tác quân sự ngày càng chặt giữa Mỹ, Hàn Quốc và Nhật Bản. Ông Kim Jong Sik, quan chức cấp cao của đảng Lao động cầm quyền, nói vấn đề này sẽ được đưa vào nghị sự hội nghị toàn thể cuối năm. Trước đó, ông Kim Jong Un thăm một căn cứ vũ khí hạt nhân để bàn việc đẩy nhanh chương trình hạt nhân. Pyongyang cũng đã tuyên bố coi các bệ phóng tên lửa tầm xa của Nhật Bản là mục tiêu quân sự trọng yếu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "hạt nhân",
+   "Nhật Bản",
+   "Hàn Quốc",
+   "Kim Jong Un"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+    "title_orig": "North Korea sets nuclear programme goals, defying calls to denuclearise"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3378075/north-korea-blames-us-south-korea-japan-nuclear-posture-reset",
+    "title_orig": "North Korea blames US, South Korea, Japan for nuclear posture reset"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html",
+    "title_orig": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hUWJGcjZwWmlLa3VsU0F4SkliUVN6dmtjb2Mxdmd5blNFSER2V2ZESmVBcUtvR0pVazBPbXBjS2Y2d0ZmN0VRZUNvT2FGNHhSS1JFVi03LUtyZw?oc=5",
+    "title_orig": "North Korea suggests \"revised\" nuke policy after Japan missile deployment"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "France 24, Al Jazeera và South China Morning Post nhấn mạnh việc Triều Tiên tăng tốc chương trình hạt nhân và đổ lỗi cho Mỹ, Hàn Quốc, Nhật Bản. Le Monde nói về việc đẩy nhanh chương trình trước các mối đe dọa từ đối thủ. Kyodo của Nhật gắn tuyên bố này với việc Nhật triển khai tên lửa."
+ },
+ {
+  "id": "56bd40ef25b1631e",
+  "url": "https://www.vietnamplus.vn/gia-dau-the-gioi-dao-dong-gan-muc-thap-nhat-4-thang-post1154644.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T00:28:50+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Giá dầu thế giới dao động gần mức thấp nhất 4 tháng",
+  "title_vi": "Giá dầu thế giới dao động gần mức thấp nhất 4 tháng",
+  "summary_vi": "Trong phiên giao dịch ngày 14 tháng 12, giá dầu chỉ nhích nhẹ dù có các cuộc tấn công mới tại Trung Đông và Saudi Arabia cắt giảm mạnh sản lượng. Dầu Brent tăng 1 xu Mỹ, lên 84,78 USD một thùng. Dầu WTI của Mỹ tăng 32 xu, tương đương 0,4%, lên 77,52 USD một thùng. Ngày 11 tháng 12, cả hai loại đều xuống mức thấp nhất kể từ tháng 8 năm 2026. Theo báo cáo của OPEC công bố ngày 14 tháng 12, Saudi Arabia đã cắt giảm sản lượng hơn 10% trong tháng 11.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "WTI",
+   "Saudi Arabia",
+   "eo biển Hormuz"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "72b23e472e9bf4a0",
+  "url": "https://en.yna.co.kr/view/AEN20261215002200320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-15T00:28:18+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Hanwha Ocean, KEPCO E&C to jointly develop floating nuclear power plant",
+  "title_vi": "Hanwha Ocean và KEPCO E&C hợp tác phát triển nhà máy điện hạt nhân nổi",
+  "summary_vi": "Ngày 15 tháng 12, Hanwha Ocean của Hàn Quốc cho biết sẽ hợp tác với KEPCO E&C phát triển nhà máy điện hạt nhân nổi dùng lò phản ứng mô-đun nhỏ, theo thỏa thuận ký ngày 14 tháng 12. Hanwha Ocean thiết kế phần nền tảng nổi, KEPCO E&C thiết kế lò phản ứng BANDI. Hai bên đặt mục tiêu được chấp thuận nguyên tắc năm 2027 và hoàn thành thiết kế cơ bản năm 2028.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hanwha Ocean",
+   "KEPCO E&C",
+   "điện hạt nhân nổi",
+   "Hàn Quốc"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "7c460d110996bbc5",
   "url": "https://en.yna.co.kr/view/AEN20261215002100320",
   "source_id": "yonhap",
@@ -100,6 +644,27 @@
    "Việt Nam",
    "Eyal Buvilski",
    "Israel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6e60644c312b9735",
+  "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-15T00:03:13+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Will the Nvidia scandal help rival chip makers?",
+  "title_vi": "Bê bối của Nvidia có giúp các đối thủ sản xuất chip?",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, BBC đánh giá liệu các đối thủ có giành thêm thị phần từ Nvidia hay không khi CEO Jensen Huang vướng bê bối. Hồi đầu tháng 11, ông Huang thừa nhận có quan hệ ngoài hôn nhân, trong đó có một người bị nghi là gián điệp Trung Quốc. Nvidia chiếm hơn 76% thị trường chip AI, theo Yole Group, và đang bị nhiều cơ quan liên bang điều tra.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "chip AI"
   ],
   "importance": 5,
   "related": [],
@@ -369,6 +934,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "92e909831a66c7ec",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-14T23:27:13+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "In rare move, Australia's central bank sells 36 metric tons of gold reserves",
+  "title_vi": "Ngân hàng trung ương Australia bán 36 tấn vàng dự trữ",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, ngân hàng trung ương Australia đã bán 36 tấn vàng dự trữ trong một động thái hiếm có.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Australia",
+   "ngân hàng trung ương",
+   "vàng",
+   "dự trữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -1028,6 +1615,28 @@
   "perspectives": null
  },
  {
+  "id": "95fcbd870549f899",
+  "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-14T21:38:18+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Diplomacy and Trump branding collide at G20 summit",
+  "title_vi": "Ngoại giao và thương hiệu Trump đan xen tại thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Thượng đỉnh G20 thường niên diễn ra tại khu nghỉ dưỡng golf Trump National Doral Miami của Tổng thống Mỹ Donald Trump ở miền nam bang Florida. Tên và hình ảnh ông Trump xuất hiện khắp nơi. Nhà Trắng khẳng định sự kiện được tổ chức theo giá thành, không mang lại lợi nhuận cho ông Trump hay Tập đoàn Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Donald Trump",
+   "Miami",
+   "Florida"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0adf14c787255e45",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5",
   "source_id": "reuters-energy",
@@ -1165,6 +1774,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-phien-thao-luan-toan-the-g20-post1154630.vnp",
     "title_orig": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Phiên thảo luận toàn thể G20"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-de-xuat-3-dinh-huong-chien-luoc-tai-hoi-nghi-thuong-dinh-g20-10026121506272774.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất 3 định hướng chiến lược tại Hội nghị Thượng đỉnh G20"
    }
   ],
   "focus": false,
@@ -1653,6 +2267,28 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c697b989be492c73",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2FoVk1WOEVDeC1lVFZPT2VwOXhuZ3lQN1h2YXNHTDZ3SVNtVUxrM0NjVnQ0OUFfWXJ1RkhOUG9QcmtmUmU5UUdseHkzbUZRNVdSeng0WUZva0VvUDEzX1RTTXBXSEhrN3k2c0hXY2JvcjVMRGtkZk5LQUc1Q21VSVMzbmF0b3VLbXNnUGFWdHFCbHU1N21SLU9FWDVqd3B2X1lGdUk3S0FfZGZfMDVjUW5wbHhOZmdmOG5aMGFkYm1sRmxOeWlXUg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-14T20:18:54+00:00",
+  "fetched_at": "2026-12-15T01:27:27.598943+00:00",
+  "title_orig": "Tanker carrying Russian diesel, redirected from US, to discharge in Brazil, port data shows",
+  "title_vi": "Tàu chở dầu diesel Nga bị chuyển hướng khỏi Mỹ sẽ dỡ hàng tại Brazil",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, dữ liệu cảng cho biết một tàu chở dầu diesel của Nga, bị chuyển hướng khỏi Mỹ, sẽ dỡ hàng tại Brazil.",
+  "category": "kinh-te",
+  "keywords": [
+   "dầu diesel",
+   "Nga",
+   "Brazil",
+   "Mỹ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
