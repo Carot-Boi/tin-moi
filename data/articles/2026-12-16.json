@@ -1,5 +1,289 @@
 [
  {
+  "id": "93adbef5c559f34e",
+  "url": "https://tass.com/world/2235661",
+  "source_id": "tass",
+  "published_at": "2026-12-15T18:22:44+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Driver of truck with fuel for ZNPP survives Ukrainian attack",
+  "title_vi": "Tài xế xe chở nhiên liệu cho nhà máy điện hạt nhân Zaporozhye sống sót sau vụ tấn công",
+  "summary_vi": "Ngày 15 tháng 12, phát ngôn viên nhà máy điện hạt nhân Zaporozhye Yevgenia Yashina cho biết tài xế chiếc xe bồn bị phá hủy may mắn còn sống. Theo Giám đốc Tập đoàn năng lượng nguyên tử Nga Rosatom Alexey Likhachev, khoảng 15 giờ giờ Moskva, quân đội Ukraine đã tấn công đoàn xe chở nhiên liệu tới nhà máy. Nhiên liệu dành cho các máy phát diesel dự phòng, dùng khi mất điện lưới bên ngoài. Đây là thông tin từ phía Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporozhye",
+   "Rosatom",
+   "Ukraine",
+   "nhà máy điện hạt nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "1933d103b5fffacc",
+  "url": "https://tass.com/world/2235645",
+  "source_id": "tass",
+  "published_at": "2026-12-15T18:12:33+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "IRGC reports seizure of third US drone boat in Strait of Hormuz",
+  "title_vi": "Lực lượng Vệ binh Cách mạng Iran thông báo bắt giữ tàu không người lái thứ ba của Mỹ ở eo biển Hormuz",
+  "summary_vi": "Ngày 15 tháng 12, Hải quân Lực lượng Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết đã bắt giữ chiếc tàu mặt nước không người lái thứ ba của Mỹ ở eo biển Hormuz. Theo IRGC, trước đó trong ngày, chiếc tàu tự hành lớp Corsair số hiệu 307 bị bắn trúng, còn thân tàu, radar và camera bị thu giữ. IRGC nói Hải quân Mỹ dùng tàu này để hộ tống các tàu đi qua tuyến phía nam không được Tehran cho phép. IRGC cũng kêu gọi chủ tàu đừng tin lời hứa của Washington và khẳng định eo biển hoàn toàn nằm dưới sự kiểm soát của họ. Ngày 5 tháng 12, IRGC từng thông báo bắt giữ một tàu Corsair do hãng Saronic sản xuất.",
+  "category": "the-gioi",
+  "keywords": [
+   "IRGC",
+   "Iran",
+   "eo biển Hormuz",
+   "Mỹ",
+   "tàu không người lái"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "797e8d8a06621d09",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+  "source_id": "theverge",
+  "published_at": "2026-12-15T18:12:17+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Google’s Lyria 4 lays out a song’s structure before generating it",
+  "title_vi": "Google ra mắt Lyria 4, lập cấu trúc bài hát trước khi tạo nhạc",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Google giới thiệu Lyria 4, phiên bản mới nhất của công cụ trí tuệ nhân tạo tạo nhạc. Công cụ này lập dàn ý bài hát trước, gồm các phần như mở đầu, cao trào, điệp khúc, cùng nhịp độ, nhạc cụ, phong cách và lời. Các phần có mốc thời gian nên người dùng có thể sửa từng phần mà không phải tạo lại cả bài. Lyria 4 tạo được bài dài từ 45 giây đến 5 phút, và cho phép dùng bản thu âm của người dùng làm tham chiếu. Công cụ cũng dịch lời bài hát sang nhiều ngôn ngữ như tiếng Anh, Tây Ban Nha, Pháp, Ý, Bồ Đào Nha và Nhật. Mô hình được triển khai trên Google Flow Music, Gemini API, Google AI Studio và ứng dụng Gemini cho thuê bao Google AI Ultra.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Lyria 4",
+   "trí tuệ nhân tạo",
+   "âm nhạc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8428bf74de8a3d1f",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T18:03:05+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "MetLife reveals data breach as cyber hacks jump at life insurers",
+  "title_vi": "MetLife công bố vụ rò rỉ dữ liệu khi các vụ tấn công mạng nhằm vào hãng bảo hiểm nhân thọ gia tăng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng bảo hiểm MetLife công bố một vụ rò rỉ dữ liệu, trong lúc các vụ tấn công mạng nhằm vào các công ty bảo hiểm nhân thọ tăng mạnh.",
+  "category": "tai-chinh",
+  "keywords": [
+   "MetLife",
+   "rò rỉ dữ liệu",
+   "bảo hiểm nhân thọ",
+   "tấn công mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "570e33143a1aef79",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T18:01:49+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "India's top court asks for Air India crash report to be submitted privately",
+  "title_vi": "Tòa án tối cao Ấn Độ yêu cầu nộp báo cáo vụ rơi máy bay Air India ở chế độ kín",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, tòa án tối cao Ấn Độ yêu cầu báo cáo về vụ rơi máy bay của hãng Air India được nộp một cách riêng tư. Dữ liệu được cung cấp chỉ có tiêu đề nên chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Air India",
+   "tòa án tối cao",
+   "tai nạn máy bay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2d3e01895640495c",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-15T18:00:00+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
+  "title_vi": "Thời tiết ôn hòa và khí LNG của Mỹ kéo giá khí đốt châu Âu giảm mạnh",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá khí đốt tự nhiên châu Âu giảm xuống dưới 70 euro mỗi megawatt giờ, lần đầu tiên trong mùa đông này. Hợp đồng kỳ hạn tháng gần nhất của Hà Lan giảm hơn 6%, thấp nhất kể từ cuối tháng 9, sau đỉnh 100 euro hồi cuối tháng 10. Nguyên nhân gồm lượng khí hóa lỏng LNG xuất khẩu từ Mỹ tăng mạnh, thời tiết ôn hòa và nhu cầu châu Á yếu. Tuy vậy, kho dự trữ vẫn rất mỏng: kho ngầm của Đức chỉ đầy 45,17%, thấp hơn nhiều mức trung bình 10 năm khoảng 75%.",
+  "category": "kinh-te",
+  "keywords": [
+   "khí đốt",
+   "châu Âu",
+   "LNG",
+   "Mỹ",
+   "Đức"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "263f74ffd0d0b860",
+  "url": "https://tass.com/politics/2235629",
+  "source_id": "tass",
+  "published_at": "2026-12-15T17:40:22+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Lavrov urges to protect power infrastructure from sanctions, terror attacks",
+  "title_vi": "Ngoại trưởng Nga Lavrov kêu gọi bảo vệ hạ tầng năng lượng khỏi trừng phạt và tấn công khủng bố",
+  "summary_vi": "Ngày 15 tháng 12, phát biểu tại phiên \"Năng lượng dồi dào\" của hội nghị thượng đỉnh G20 ở Miami, bang Florida, Ngoại trưởng Nga Sergey Lavrov nói toàn bộ hạ tầng năng lượng cần được bảo vệ đáng tin cậy khỏi trừng phạt, khủng bố và các hành vi trái luật. Ông nhắc tới vụ phá hoại các đường ống khí Nord Stream trong vùng lãnh hải của Đức. Ông cũng cho rằng các lệnh trừng phạt trong lĩnh vực này thường gây hại trước hết cho chính các nước áp dụng chúng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lavrov",
+   "G20",
+   "Miami",
+   "Nord Stream",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7e085b6862e4970a",
+  "url": "https://www.lemonde.fr/international/article/2026/12/15/le-nouveau-gouvernement-d-israel-promet-d-agir-contre-les-violences-des-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-kaja-kallas-attend-des-actes_6821834_3211.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T17:38:51+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Kaja Kallas, en visite en Israël, demande que les Palestiniens « voient la différence sur le terrain » après le départ du gouvernement Nétanyahou",
+  "title_vi": "Bà Kaja Kallas thăm Israel, đề nghị người Palestine \"thấy sự khác biệt trên thực địa\"",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, bà Kaja Kallas đang thăm Israel và đề nghị người Palestine phải thấy sự khác biệt trên thực địa sau khi chính phủ của ông Netanyahu ra đi. Ngoại trưởng Israel Yair Lapid hứa chấm dứt bạo lực của người định cư nhằm vào người Palestine ở Bờ Tây bị chiếm đóng. Ông nói những người từng chỉ trích điều này là \"có lý\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Kaja Kallas",
+   "Israel",
+   "Yair Lapid",
+   "Bờ Tây",
+   "Palestine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "346374c4095ec3ae",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNTJYcUU4bzFfWHF4RmxLRTdpMV9JTzdpTnBPam9wRlVISVRSZ2M4LWhjcGJzZjh6SmJwZTFKVU5HcW5MS3JYMFdfNVIzV21XdnpHUkNfd3BkWk9xZUNrZTBOelBpN2pyTlpKRkRxcTd0QXpmNDdVdk55TEN6b3FXdFJEdjBFUW9Zd3draGxxbnNGWWxiSkIwWFFfRnRRSG5YVktmTURzSnJHVnlqTzB4N3ZYcw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T17:36:27+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Grail's Galleri becomes first multi-cancer blood test to win US approval",
+  "title_vi": "Xét nghiệm máu Galleri của Grail là xét nghiệm đa ung thư đầu tiên được Mỹ phê duyệt",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, xét nghiệm máu Galleri của hãng Grail trở thành xét nghiệm máu phát hiện nhiều loại ung thư đầu tiên được Mỹ phê duyệt. Theo CNN, Cục Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) cấp phép đầu tiên cho xét nghiệm đa ung thư dành cho người từ 50 tuổi trở lên.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Grail",
+   "Galleri",
+   "FDA",
+   "xét nghiệm ung thư",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XcFJmcWxnSXR0MVhBb2loaXVIeVNuQXZFdFJlaEo1M2ltVGxoVGZjXzk1VWxtQ2pqaDd3bVNQY0UwcmhReUZhdXdfY2V1MUNXQkMwM3lrR3lqZGxOaTZ5a3duTlJtQkljNy1GOGwxR1Jjeml3?oc=5",
+    "title_orig": "FDA grants first approval to multicancer test for people 50 and older"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6183d2dd7a707d25",
+  "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-15T17:32:27+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "UN decries Haiti raids that killed nearly 300 people",
+  "title_vi": "Liên Hợp Quốc lên án các cuộc truy quét ở Haiti khiến gần 300 người thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Liên Hợp Quốc bày tỏ quan ngại sâu sắc về việc gần 300 người thiệt mạng trong chiến dịch an ninh chống các băng nhóm tội phạm ở Haiti. Văn phòng nhân quyền của Liên Hợp Quốc ghi nhận 297 người chết và 150 người bị thương từ ngày 2 đến 10 tháng 12 tại Carrefour, khu vực quanh thủ đô Port-au-Prince, và cảnh báo số thực tế có thể cao hơn nhiều. Cao ủy Nhân quyền Volker Türk lên án các băng nhóm nhưng đề nghị điều tra nhanh cách thức tiến hành chiến dịch của cảnh sát Haiti, các nhà thầu tư nhân và binh sĩ El Salvador. Tổng thống El Salvador Nayib Bukele đã triển khai khoảng 2.500 binh sĩ tới Haiti để giải cứu bốn kỹ thuật viên hàng không bị băng nhóm bắt giữ hồi tháng 10.",
+  "category": "the-gioi",
+  "keywords": [
+   "Haiti",
+   "Liên Hợp Quốc",
+   "Volker Türk",
+   "El Salvador",
+   "băng nhóm"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
+    "title_orig": "Haiti’s population 'held hostage' by gangs, despite armed intervention"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "84e41ff2b977ac68",
+  "url": "https://www.spiegel.de/politik/g20-gipfel-friedrich-merz-findet-klare-worte-zu-russlands-angriffskrieg-a-0be0e8af-125b-4feb-bb73-740f2978a657#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-15T17:31:00+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "G20-Gipfel: Friedrich Merz findet klare Worte zu Russlands Angriffskrieg",
+  "title_vi": "Thượng đỉnh G20: Thủ tướng Merz có lời lẽ rõ ràng về cuộc chiến của Nga",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, tại thượng đỉnh G20 ở bang Florida, Mỹ, Thủ tướng Đức Friedrich Merz đã có những phát biểu chỉ trích Nga và nhận được sự ghi nhận từ quốc tế. Tạp chí Der Spiegel đặt câu hỏi ông Merz có thể mang gì về nước từ hội nghị này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Friedrich Merz",
+   "G20",
+   "Nga",
+   "Đức",
+   "Florida"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "459ba0c045dfaaac",
+  "url": "https://tass.com/world/2235619",
+  "source_id": "tass",
+  "published_at": "2026-12-15T17:28:12+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Trump believes Ukrainian reconciliation to require some concessions",
+  "title_vi": "Ông Trump: Giải quyết xung đột ở Ukraine cần một số nhượng bộ",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), Tổng thống Mỹ Donald Trump nói rằng việc giải quyết xung đột ở Ukraine sẽ đòi hỏi một số nhượng bộ. Ông cho rằng thỏa thuận này \"không phức tạp\". Ông phát biểu tại lễ ký tuyên bố về hòa bình ở Nam Kavkaz và Trung Á, bên lề thượng đỉnh G20 tại Doral, gần Miami, bang Florida. Lễ ký còn đề cập tuyến vận tải nối Azerbaijan với Nakhichevan, có tên Tuyến đường Trump vì Hòa bình và Thịnh vượng Quốc tế, với sự tham dự của lãnh đạo Azerbaijan, Armenia, Kazakhstan, Thổ Nhĩ Kỳ và Uzbekistan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Ukraine",
+   "G20",
+   "Nam Kavkaz",
+   "Miami"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "ce57c0a0aa3873ed",
   "url": "https://vtv.vn/mua-tuyet-va-gia-ret-dien-rong-bao-trum-nhieu-noi-tai-trung-quoc-100261215201142268.htm",
   "source_id": "vtv",
@@ -130,6 +414,52 @@
    "Liên minh châu Âu",
    "Elon Musk",
    "lái xe hỗ trợ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "18c689ab8519e91b",
+  "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T17:25:50+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "France proposes social media ban for children",
+  "title_vi": "Pháp đề xuất cấm trẻ em dùng mạng xã hội",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Pháp đề xuất cấm trẻ em sử dụng mạng xã hội. Tổng thống Macron hoan nghênh quyết định của Ủy ban châu Âu cho phép Paris tiến hành các hạn chế đối với trẻ dưới 15 tuổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Macron",
+   "mạng xã hội",
+   "Ủy ban châu Âu",
+   "trẻ em"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "207ff0692ce69436",
+  "url": "https://en.yna.co.kr/view/AEN20261216000200315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-15T17:25:49+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "N. Korea accounts for 83 pct of global crypto theft by value in 2026: report",
+  "title_vi": "Triều Tiên chiếm 83% giá trị tiền mã hóa bị đánh cắp toàn cầu năm 2026",
+  "summary_vi": "Ngày 15 tháng 12, theo báo cáo của công ty phân tích blockchain TRM Labs, các hoạt động tấn công mạng của Triều Tiên chiếm 83% tổng giá trị tiền mã hóa bị đánh cắp bằng hình thức hack trên thế giới từ đầu năm 2026. Số tiền Triều Tiên đánh cắp đạt kỷ lục 7,41 tỷ USD, tăng 307% so với 1,82 tỷ USD năm trước, chủ yếu do vụ trộm 6,36 tỷ USD từ sàn Binance hồi tháng 10. Gần 3 tỷ USD trong số đó đã được thu hồi tính đến tháng 11. Nếu loại trừ vụ Binance, Triều Tiên vẫn đánh cắp khoảng 1,05 tỷ USD, chiếm 40% tổng thiệt hại còn lại. Theo giới chức Mỹ, Triều Tiên dùng các hoạt động mạng bất hợp pháp để né tránh trừng phạt và tạo nguồn thu cho chương trình vũ khí.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Triều Tiên",
+   "tiền mã hóa",
+   "TRM Labs",
+   "Binance",
+   "tấn công mạng"
   ],
   "importance": 6,
   "related": [],
@@ -320,6 +650,29 @@
   "perspectives": null
  },
  {
+  "id": "7664c544d9bacab7",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T17:03:12+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Trump says he will talk to China's Xi about potential guardrails for AI",
+  "title_vi": "Ông Trump nói sẽ trao đổi với ông Tập Cận Bình về các rào chắn cho trí tuệ nhân tạo",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Tổng thống Mỹ Donald Trump cho biết ông sẽ nói chuyện với Chủ tịch Trung Quốc Tập Cận Bình về những rào chắn có thể áp dụng cho trí tuệ nhân tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Tập Cận Bình",
+   "trí tuệ nhân tạo",
+   "Mỹ",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "db85c42b2fab6045",
   "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc",
@@ -454,6 +807,28 @@
   "perspectives": null
  },
  {
+  "id": "d159eaf8dea2db29",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-15T16:47:25+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Drone hits tanker near Iraq's Basra oil port, officials say",
+  "title_vi": "Máy bay không người lái tấn công tàu chở dầu gần cảng dầu Basra của Iraq",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một máy bay không người lái đã tấn công một tàu chở dầu gần cảng dầu Basra của Iraq, theo các quan chức được Reuters dẫn lại. Nguồn cung cấp chỉ có tiêu đề nên chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Basra",
+   "tàu chở dầu",
+   "máy bay không người lái"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5b1159578fe2777f",
   "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
   "source_id": "aljazeera",
@@ -549,6 +924,27 @@
   "perspectives": null
  },
  {
+  "id": "d5ae0481c35d57c2",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZJVTQ4UUd3X3ZLSUFsV3VIRDZodFdkSWlUdzljbVROQ09VQm96cUJmQzFPZFp0alB1TUxZR1ROckpYRGNYTElpUVNJRVZneE11UW41am5ONnJtUVl2S2sxS3huNGdaUlE1N3c5cXFzaG1VYzg3MXQzSGd6bkdKY3FLX2tZa0pNckhzMlMyUFlMWDZzX2U2bGZWWmFJdkU?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T16:22:00+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Điều hành giá xăng dầu theo thị trường, có điều tiết của Nhà nước",
+  "title_vi": "Điều hành giá xăng dầu theo thị trường, có điều tiết của Nhà nước",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, có bài viết về việc điều hành giá xăng dầu theo cơ chế thị trường, có sự điều tiết của Nhà nước. Nguồn cung cấp chỉ có tiêu đề.",
+  "category": "thoi-su",
+  "keywords": [
+   "giá xăng dầu",
+   "điều hành giá",
+   "thị trường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "2cd106eb014f8362",
   "url": "https://dantri.com.vn/dt360/9-phut-de-be-khoa-mot-vi-bitcoin-noi-lo-that-den-dau-20261205231744472.htm",
   "source_id": "dantri",
@@ -566,6 +962,27 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d22400b1a3eae4f1",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdzd0xBT2h3UW01YmZXeTdydi1MMHdyYVQxOUZZYW8tcDBPbWZXSmZKRVM3Tk5vYjRXalNxZTFqZk1nZkxBWGJpeVQwLVB4YWIyTEtJNF9Od2VRLXRfZDVnUDhrTFR6aTBidjB6ZGRIaHBJekNzM1Mzb290djR4Um1DcE9BVUFQX0lOdm16WXp0SmhtQm82TmFGdmtMWF9tUkE?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-15T16:01:24+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "BP flags up to $4 billion in share buybacks, likely from end-2027",
+  "title_vi": "BP cho biết có thể mua lại tới 4 tỷ USD cổ phiếu, nhiều khả năng từ cuối năm 2027",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, hãng dầu khí BP cho biết có thể mua lại cổ phiếu với quy mô tới 4 tỷ USD. Theo tiêu đề, việc này nhiều khả năng bắt đầu từ cuối năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "BP",
+   "mua lại cổ phiếu",
+   "dầu khí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -627,6 +1044,27 @@
    "xăng dầu",
    "thị trường",
    "minh bạch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "b3332559da407f28",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1RQRkUyeHdsaW9uMUZUem03NHF1bkRkVnlnV1B4dllpWVNsV0k4UjhsdVpaTDNBUnJub1VWMW1DeDBNQ2o5bWRKaGVZRDVXakFnbmh4TXBzTHBUVzBHZmdUYWU4MkFpUnBkaE5oQzZmSFZzNkhYZGlQR0FvRE5Kel92ejNJemVJQXU0RlJVTVFzckJaX1lqcl9vZ0FibnlWcjFqdE9OMkU?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T13:50:00+00:00",
+  "fetched_at": "2026-12-15T18:27:27.695958+00:00",
+  "title_orig": "Phát triển thị trường xăng, dầu minh bạch, ổn định và có trách nhiệm",
+  "title_vi": "Phát triển thị trường xăng, dầu minh bạch, ổn định và có trách nhiệm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, có bài viết về việc phát triển thị trường xăng dầu theo hướng minh bạch, ổn định và có trách nhiệm. Nguồn cung cấp chỉ có tiêu đề.",
+  "category": "thoi-su",
+  "keywords": [
+   "thị trường xăng dầu",
+   "minh bạch",
+   "ổn định"
   ],
   "importance": 5,
   "related": [],
