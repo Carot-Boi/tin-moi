@@ -1,5 +1,565 @@
 [
  {
+  "id": "05c1de055ab38f1f",
+  "url": "https://vtv.vn/ho-tro-lai-suat-uu-dai-cho-nguoi-mua-nha-o-xa-hoi-100261215062151346.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T09:27:24.462945+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Hỗ trợ lãi suất ưu đãi cho người mua nhà ở xã hội",
+  "title_vi": "Hỗ trợ lãi suất ưu đãi cho người mua nhà ở xã hội",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, cả nước có 947 dự án nhà ở xã hội đang triển khai, đạt 91% chỉ tiêu của đề án 1 triệu căn hộ. Người mua nhà ở xã hội có hai gói vay ưu đãi: từ Ngân hàng Chính sách xã hội với lãi suất 5,4% một năm và từ các ngân hàng thương mại với lãi suất 6,5% một năm. Doanh nghiệp phản ánh việc tiếp cận vốn vay ưu đãi ở một số thời điểm còn khó vì chi phí huy động vốn tăng. Sang năm 2027, dòng vốn được kỳ vọng thông thoáng hơn nhờ gói tái cấp vốn mới của Ngân hàng Nhà nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "nhà ở xã hội",
+   "lãi suất",
+   "Ngân hàng Chính sách xã hội",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fdae0bc794667740",
+  "url": "https://tuoitre.vn/vi-sao-nguon-cung-ten-lua-cho-ukraine-bi-tri-hoan-khien-tong-thong-zelensky-bat-binh-10026121512342149.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T09:27:23.343150+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Vì sao nguồn cung tên lửa cho Ukraine bị trì hoãn khiến Tổng thống Zelensky bất bình?",
+  "title_vi": "Vì sao nguồn cung tên lửa cho Ukraine bị trì hoãn khiến Tổng thống Zelensky bất bình?",
+  "summary_vi": "Ngày 15 tháng 12, theo Reuters, Tổng thống Ukraine Volodymyr Zelensky cho biết việc cung cấp tên lửa đánh chặn cho hệ thống phòng không NASAMS bị trì hoãn ít nhất đến đầu năm 2027, với lý do là vấn đề phần mềm ở Mỹ. Ukraine cũng gặp khó khăn với tên lửa Patriot: họ chờ từ tháng 8 để Bộ trưởng Chiến tranh Mỹ Pete Hegseth phê duyệt bán 40 tên lửa PAC-3, và 20 tên lửa PAC-2 cũng đang chờ duyệt. Ngày 14 tháng 12, Nga và Ukraine xác nhận ba đợt ngừng bắn 48 giờ dịp Giáng sinh và năm mới: 24 đến 26 tháng 12, 31 tháng 12 đến 2 tháng 1 năm 2027, và 6 đến 8 tháng 1 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Zelensky",
+   "NASAMS",
+   "Patriot",
+   "ngừng bắn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d85045d387819257",
+  "url": "https://tuoitre.vn/pg-thuc-day-san-xuat-ben-vung-qua-du-an-lo-hoi-sinh-khoi-moi-100261215131023642.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T09:27:23.343150+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "P&G thúc đẩy sản xuất bền vững qua dự án lò hơi sinh khối mới",
+  "title_vi": "P&G triển khai lò hơi sinh khối dùng vỏ trấu tại nhà máy Bình Dương",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Công ty Procter & Gamble công bố dự án lò hơi sinh khối mới tại Nhà máy P&G Bình Dương, Thành phố Hồ Chí Minh, dùng vỏ trấu làm nhiên liệu tạo hơi. Giải pháp giúp giảm phụ thuộc vào dầu diesel và giảm phát thải khí nhà kính. Dự án dự kiến hoàn tất xây dựng, lắp đặt và đi vào vận hành trong năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "P&G",
+   "Bình Dương",
+   "lò hơi sinh khối",
+   "vỏ trấu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ed4275423f21f7bf",
+  "url": "https://tuoitre.vn/cong-bo-quy-hoach-da-nang-trao-quyet-dinh-bien-ban-hop-tac-20-du-an-tong-von-hon-15-ti-usd-10026121513510653.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T09:27:23.343150+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Công bố quy hoạch Đà Nẵng: Trao quyết định, biên bản hợp tác 20 dự án tổng vốn hơn 15 tỉ USD",
+  "title_vi": "Đà Nẵng công bố quy hoạch chung, trao quyết định và biên bản hợp tác cho 20 dự án hơn 15 tỉ USD",
+  "summary_vi": "Ngày 15 tháng 12, Ủy ban nhân dân Thành phố Đà Nẵng công bố Quy hoạch chung đến năm 2050, tầm nhìn đến năm 2075 và xúc tiến đầu tư năm 2026, với sự tham dự của Thủ tướng Lê Minh Hưng. Thành phố trao quyết định và giấy chứng nhận đầu tư cho 13 dự án, tổng vốn 136.083 tỉ đồng, khoảng 5,23 tỉ USD. Thành phố cũng ký biên bản ghi nhớ hợp tác với chủ đầu tư 7 dự án, tổng vốn dự kiến 264.824 tỉ đồng, khoảng 10,18 tỉ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đà Nẵng",
+   "quy hoạch",
+   "đầu tư",
+   "Lê Minh Hưng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d0146079ce46e313",
+  "url": "https://tuoitre.vn/chu-tich-quoc-hoi-cang-yeu-quy-hoa-binh-cang-phai-co-y-chi-ban-linh-thuc-luc-bao-ve-hoa-binh-100261215125501898.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T09:27:23.343150+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Chủ tịch Quốc hội: Càng yêu quý hòa bình càng phải có ý chí, bản lĩnh, thực lực bảo vệ hòa bình",
+  "title_vi": "Chủ tịch Quốc hội: Càng yêu hòa bình càng phải có ý chí, bản lĩnh, thực lực bảo vệ hòa bình",
+  "summary_vi": "Sáng 15 tháng 12, Quân ủy Trung ương và Bộ Quốc phòng tổ chức hội nghị gặp mặt cán bộ lão thành cách mạng, người có công, nhân chứng lịch sử nhân kỷ niệm 80 năm Ngày toàn quốc kháng chiến. Chủ tịch Quốc hội Trần Thanh Mẫn dự và phát biểu. Ông nhấn mạnh càng yêu quý hòa bình càng phải có ý chí, bản lĩnh và thực lực để bảo vệ hòa bình. Hội nghị có 250 đại biểu tham dự.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Toàn quốc kháng chiến",
+   "Quân ủy Trung ương",
+   "hòa bình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7085814fb4cf1c3e",
+  "url": "https://tass.com/politics/2235203",
+  "source_id": "tass",
+  "published_at": "2026-12-15T09:22:42+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Russian envoy says Trump's Zelensky comment shows he's beginning to see the light",
+  "title_vi": "Đặc phái viên Nga: phát biểu của ông Trump về ông Zelensky cho thấy ông bắt đầu nhận ra thực tế",
+  "summary_vi": "Ngày 15 tháng 12, ông Kirill Dmitriev, đặc phái viên của tổng thống Nga về đầu tư và hợp tác kinh tế, kiêm người đứng đầu Quỹ Đầu tư trực tiếp Nga, nhận định phát biểu của ông Trump về ông Zelensky là sự nhận thức thực tế. Trước đó, báo Washington Post đưa tin ông Trump coi ông Zelensky là trở ngại chính cho việc giải quyết xung đột Ukraine tại hội nghị G20 ở Florida, và cho rằng các yêu cầu của ông quá cực đoan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kirill Dmitriev",
+   "Trump",
+   "Zelensky",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "7bd02eae0475e33b",
+  "url": "https://thanhnien.vn/cong-an-tphcm-boc-go-2-duong-day-ma-tuy-khoi-to-65-bi-can-185261215160924941.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T09:20:00+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Công an TP.HCM bóc gỡ 2 đường dây ma túy, khởi tố 65 bị can",
+  "title_vi": "Công an TP.HCM triệt phá 2 đường dây ma túy, khởi tố 65 bị can",
+  "summary_vi": "Ngày 15 tháng 12, Phòng Cảnh sát điều tra tội phạm về ma túy Công an Thành phố Hồ Chí Minh thông tin đã triệt phá 2 đường dây ma túy hoạt động tại Thành phố Hồ Chí Minh và Đồng Nai, khởi tố 65 bị can. Vụ thứ nhất bắt nguồn từ tin báo của một tài xế xe công nghệ, có 29 bị can. Vụ thứ hai có 36 bị can. Công an thu giữ ketamine, ma túy đá, thuốc lắc và tinh dầu thuốc lá điện tử chứa Etomidate.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công an TP.HCM",
+   "ma túy",
+   "khởi tố",
+   "Đồng Nai"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f46e981c23ec6d41",
+  "url": "https://www.vietnamplus.vn/hoi-nghi-trien-khai-nhiem-vu-cua-dang-bo-cac-co-quan-dang-trung-uong-post1154758.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T09:16:41+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Hội nghị triển khai nhiệm vụ của Đảng bộ các cơ quan Đảng Trung ương",
+  "title_vi": "Hội nghị tổng kết năm 2026 của Đảng bộ các cơ quan Đảng Trung ương",
+  "summary_vi": "Sáng 15 tháng 12, tại Trụ sở Văn phòng Trung ương Đảng đã diễn ra Hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027 của Đảng bộ các cơ quan Đảng Trung ương. Hội nghị do đồng chí Trần Cẩm Tú, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư, Bí thư Đảng ủy các cơ quan Đảng Trung ương chủ trì.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "Đảng bộ các cơ quan Đảng Trung ương",
+   "Hội nghị tổng kết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c942090d17f75c2e",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6078591/explosions-in-explosives-factory-in-serbia-kill-14-displace-thousands",
+  "source_id": "npr",
+  "published_at": "2026-12-15T09:11:17+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Explosions in explosives factory in Serbia kill 14, displace thousands",
+  "title_vi": "Nổ nhà máy thuốc nổ ở Serbia làm 14 người chết, hàng nghìn người phải sơ tán",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một loạt vụ nổ tại nhà máy thuốc nổ bên ngoài thủ đô Belgrade của Serbia đã làm ít nhất 14 người chết. Hàng nghìn người phải rời bỏ nơi ở.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Belgrade",
+   "nổ nhà máy"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f8e5da4682bf07c1",
+  "url": "https://www.dw.com/en/saxony-anhalt-afd-government-to-set-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-15T09:11:00+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Saxony-Anhalt: AfD government to set out governing agenda",
+  "title_vi": "Saxony-Anhalt: Thủ hiến thuộc đảng AfD trình bày chương trình hành động của chính quyền",
+  "summary_vi": "Ngày 15 tháng 12, ông Ulrich Siegmund, thủ hiến bang Saxony-Anhalt của Đức thuộc đảng cực hữu AfD (Lựa chọn cho nước Đức), trình bày chương trình hành động của chính quyền trước quốc hội bang ở Magdeburg. Ông được bầu tuần trước và là người đầu tiên của một đảng cực hữu đứng đầu một bang của Đức kể từ sau Thế chiến thứ hai. Trọng tâm là hạn chế di cư, gồm chiến dịch trục xuất lớn. Chưa rõ chương trình có thực hiện được bao nhiêu, vì chính quyền thiểu số cần sự ủng hộ của các đảng khác. Một vùng của Pháp đã đình chỉ quan hệ đối tác với bang này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Saxony-Anhalt",
+   "AfD",
+   "Ulrich Siegmund",
+   "Đức"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8f7b8ee40edf0243",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6078261/former-u-s-ambassador-michael-mcfaul-on-russias-inclusion-at-the-g20-summit",
+  "source_id": "npr",
+  "published_at": "2026-12-15T09:09:28+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Former U.S. ambassador Michael McFaul on Russia's inclusion at the G20 summit",
+  "title_vi": "Cựu đại sứ Mỹ Michael McFaul bàn về việc Nga tham dự hội nghị thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, đài NPR của Mỹ phỏng vấn ông Michael McFaul, cựu đại sứ Mỹ tại Nga, về việc Nga có mặt tại hội nghị thượng đỉnh G20. Cuộc trò chuyện bàn về việc điều này có làm thay đổi thế của Moskva trong các cuộc đàm phán hòa bình hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Michael McFaul",
+   "G20",
+   "Nga",
+   "NPR"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "86bc4c913a8ce548",
+  "url": "https://thanhnien.vn/de-xuat-cap-bach-tuyen-metro-hon-78-ti-usd-xuyen-qua-21-phuong-xa-tai-tphcm-185261215160325245.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T09:09:00+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Đề xuất cấp bách tuyến metro hơn 7,8 tỉ USD xuyên qua 21 phường, xã tại TP.HCM",
+  "title_vi": "Đề xuất tuyến metro số 4 hơn 7,8 tỉ USD đi qua 21 phường, xã ở TP.HCM",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Tập đoàn Sovico đã hoàn thiện và trình hồ sơ nghiên cứu khả thi cùng thiết kế tổng thể tuyến đường sắt đô thị số 4 (Đông Thạnh – Hiệp Phước) của Thành phố Hồ Chí Minh. Tuyến chính dài khoảng 45 km, gồm 24,3 km trên cao và 20,7 km đi ngầm, có 31 nhà ga và 2 depot. Tuyến đi qua 21 phường, xã và kết nối với nhiều tuyến metro khác.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 4",
+   "TP.HCM",
+   "Sovico",
+   "đường sắt đô thị"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "64290dcd09c48751",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6078190/leaders-gear-up-for-second-day-at-g20-summit",
+  "source_id": "npr",
+  "published_at": "2026-12-15T09:08:54+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Leaders gear up for second day at G20 summit",
+  "title_vi": "Các nhà lãnh đạo bước vào ngày thứ hai hội nghị G20",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Tổng thống Mỹ Donald Trump sẽ gặp riêng nhà lãnh đạo Trung Quốc Tập Cận Bình vào thứ Ba, tức ngày 16 tháng 12. Hội nghị G20 không được kỳ vọng có đột phá. Tuy nhiên, Mỹ đã ký các thỏa thuận thương mại với Ấn Độ và Việt Nam.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Donald Trump",
+   "Tập Cận Bình",
+   "thỏa thuận thương mại",
+   "Việt Nam"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "3295dc1c18b5d532",
+  "url": "https://dantri.com.vn/kinh-doanh/australia-ban-gan-mot-nua-du-tru-vang-sau-30-nam-thu-ve-47-ty-usd-20261215154031688.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-15T09:05:36+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Australia bán gần một nửa dự trữ vàng sau 30 năm, thu về 4,7 tỷ USD",
+  "title_vi": "Australia bán 36 tấn vàng dự trữ, thu về 4,7 tỷ USD",
+  "summary_vi": "Ngày 15 tháng 12, Ngân hàng Dự trữ Australia thông báo đã bán 36 tấn trong tổng số 80 tấn vàng dự trữ, thu về 7,2 tỷ đô la Úc, khoảng 4,7 tỷ USD. Đây là lần bán đầu tiên kể từ năm 1997, nhằm tái cơ cấu dự trữ ngoại hối sang tài sản thanh khoản cao hơn và ít biến động hơn. Động thái này ngược với xu hướng mua vàng của nhiều ngân hàng trung ương khác trong năm nay.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Australia",
+   "vàng",
+   "ngân hàng trung ương",
+   "dự trữ ngoại hối"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fe6526569775631c",
+  "url": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-15T09:02:03+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "英中關係：從北京到蘇格蘭王室行宮，英國是否正開啟對華關係新篇章？",
+  "title_vi": "Quan hệ Anh – Trung: Anh có mở ra chương mới với Bắc Kinh?",
+  "summary_vi": "Theo bài đăng ngày 15 tháng 12 của BBC tiếng Trung, tại hội nghị G20 ở Miami, Thủ tướng Anh Andy Burnham lần đầu gặp Chủ tịch Trung Quốc Tập Cận Bình, cho thấy Anh muốn quan hệ ổn định và dễ đoán hơn với Trung Quốc. Có thông tin Vua Charles III sẽ mời Thủ tướng Trung Quốc Lý Cường đến lâu đài Balmoral khi ông thăm Anh vào tháng 1. Thương mại hai nước vượt 100 tỷ bảng Anh, nhưng vẫn còn bất đồng về nhân quyền, Hong Kong, Đài Loan cùng lo ngại về an ninh quốc gia. BBC nhận định đây chưa phải bước ngoặt, và chuyến thăm của ông Lý Cường vào tháng 1 sẽ là phép thử đầu tiên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Trung Quốc",
+   "Andy Burnham",
+   "Tập Cận Bình",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a4e578ec2f56934e",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOUJCU0RycU9DTkY5Q1hhdUpKbURGTXpUTk11cVJUNHdOX2tic3V1eklxS2RoSFJ5TzZlVnM0OENnOGs1SVlBTmdjb1E3UHVCNTR5LVA5UWFISTdPaEFtaWVwdGxQMUlkZUppX2ZhM1VoU0FPbll0dWFfaV9OOXNscGt5V2lHWFdoN3FhUGItSjJaTkZOMlk4aHFhOXZfTUF4NHl4em1JRWJ4Nm9XdmZtOEJPSlhqZUVfMjRKcXc4WQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T08:59:46+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Volkswagen set for tense talks with workers over German cuts",
+  "title_vi": "Volkswagen chuẩn bị đàm phán căng thẳng với công nhân về cắt giảm tại Đức",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, hãng Reuters đưa tin Volkswagen sắp bước vào các cuộc đàm phán căng thẳng với người lao động về kế hoạch cắt giảm tại Đức.",
+  "category": "kinh-te",
+  "keywords": [
+   "Volkswagen",
+   "Đức",
+   "cắt giảm",
+   "công nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "999da460559995c4",
+  "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+  "source_id": "france24",
+  "published_at": "2026-12-15T08:57:31+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
+  "title_vi": "Hội nghị G20 tại Florida bước vào ngày cuối, tập trung vào AI và cuộc gặp Trump – Tập",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), hội nghị thượng đỉnh G20 tại Florida bước vào ngày cuối. Các nhà lãnh đạo sẽ bàn về rủi ro từ sự phát triển nhanh của trí tuệ nhân tạo. Tổng thống Mỹ Donald Trump dự kiến dùng bữa riêng với Chủ tịch Trung Quốc Tập Cận Bình. Ngày 14 tháng 12, Mỹ và Ấn Độ ký thỏa thuận thương mại, nhưng mức thuế cuối cùng với hàng Ấn Độ chưa rõ. Ông Trump kêu gọi các nhà lãnh đạo \"tôn trọng\" Tổng thống Nga Putin, người phát biểu từ xa qua video.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Trump",
+   "Tập Cận Bình",
+   "Mỹ",
+   "Ấn Độ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "f0696cc1404a6116",
+  "url": "https://dantri.com.vn/cong-nghe/gia-bitcoin-tiep-tuc-lao-doc-xuong-duoi-44000-usd-20261215155310409.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-15T08:54:42+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Giá Bitcoin tiếp tục lao dốc, xuống dưới 44.000 USD",
+  "title_vi": "Giá Bitcoin giảm xuống dưới 44.000 USD, thấp nhất khoảng hai năm",
+  "summary_vi": "Ngày 15 tháng 12, theo CoinMarketCap, giá Bitcoin giảm xuống 43.650 USD vào buổi trưa, rồi phục hồi nhẹ lên 44.000 USD vào buổi chiều. Đây là mức thấp nhất trong khoảng hai năm qua. Thị trường chịu sức ép từ lo ngại về trí tuệ nhân tạo, điện toán lượng tử và việc Cục Dự trữ Liên bang Mỹ tiếp tục tăng lãi suất. Chỉ số sợ hãi và tham lam xuống 5 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Bitcoin",
+   "tiền số",
+   "Fed",
+   "CoinMarketCap"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3a12da2aa8332ad2",
+  "url": "https://www.spiegel.de/ausland/g20-gipfel-tuerkei-gibt-offenbar-russische-raketenabwehr-s-400-fuer-kauf-von-f-35-kampfjets-aus-den-usa-ab-a-5f45aaa4-8e9b-4e98-9a8e-62e746e0c5c6#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-15T08:54:00+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "G20-Gipfel: Türkei gibt offenbar russische Raketenabwehr S-400 für Kauf von F-35-Kampfjets aus den USA ab",
+  "title_vi": "G20: Thổ Nhĩ Kỳ dường như đã chuyển giao hệ thống phòng thủ S-400 của Nga để mua tiêm kích F-35 của Mỹ",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, báo Der Spiegel của Đức cho biết ông Trump nói Thổ Nhĩ Kỳ đã giao lại hệ thống phòng thủ tên lửa S-400 của Nga. Tổng thống Erdoğan từ lâu muốn mua tiêm kích F-35 của Mỹ, nhưng hệ thống S-400 là rào cản. Chưa rõ hệ thống này được chuyển đến đâu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thổ Nhĩ Kỳ",
+   "S-400",
+   "F-35",
+   "Erdoğan",
+   "Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8070f3697800684f",
+  "url": "https://www.vietnamplus.vn/chi-thi-ve-tang-bao-dam-an-toan-giao-thong-chong-un-tac-trong-tinh-hinh-moi-post1154750.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T08:52:59+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Chỉ thị về tăng bảo đảm an toàn giao thông, chống ùn tắc trong tình hình mới",
+  "title_vi": "Thủ tướng ban hành chỉ thị tăng cường an toàn giao thông, chống ùn tắc",
+  "summary_vi": "Ngày 15 tháng 12, Phó Thủ tướng Thường trực Phạm Gia Túc ký Chỉ thị số 42 của Thủ tướng Chính phủ về tăng cường bảo đảm trật tự, an toàn giao thông và chống ùn tắc trong tình hình mới. Chỉ thị yêu cầu chuyển từ tư duy giải quyết sự vụ sang chủ động phòng ngừa từ sớm, từ xa. Công tác này được gắn với trách nhiệm của người đứng đầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "an toàn giao thông",
+   "chống ùn tắc",
+   "Chỉ thị 42",
+   "Phạm Gia Túc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "438340c2d9b125ce",
+  "url": "https://dantri.com.vn/cong-nghe/danh-gia-nhanh-ios-273-bat-ngo-voi-kha-nang-hieu-tieng-viet-cua-siri-ai-20261215144408926.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-15T08:50:40+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Đánh giá nhanh iOS 27.3: Bất ngờ với khả năng hiểu tiếng Việt của Siri AI",
+  "title_vi": "Đánh giá nhanh iOS 27.3: Siri AI hiểu tiếng Việt tốt hơn kỳ vọng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 năm 2026, bản cập nhật iOS 27.3 đã đưa tiếng Việt lên Siri AI, trợ lý ảo của Apple, dù vẫn trong giai đoạn thử nghiệm. Phóng viên báo Dân trí cho biết Siri hiểu ngôn ngữ tự nhiên tốt hơn, không cần câu lệnh theo khuôn mẫu. Siri có thể xử lý nhiều yêu cầu cùng lúc, tìm dữ liệu cá nhân như ghi chú, tin nhắn, email và phối hợp giữa các ứng dụng. Siri còn được tích hợp vào ứng dụng Camera để hỏi về sự vật trong khung hình. Bài viết nêu vẫn còn một số hạn chế và nhận định mang tính cá nhân.",
+  "category": "cong-nghe",
+  "keywords": [
+   "iOS 27.3",
+   "Siri AI",
+   "Apple",
+   "tiếng Việt",
+   "iPhone"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "357407ad78f80f06",
+  "url": "https://thanhnien.vn/canh-sat-triet-pha-gan-30000-vu-thu-hon-4-tan-ma-tuy-trong-nam-2026-185261215135957061.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T08:47:00+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Cảnh sát triệt phá gần 30.000 vụ, thu hơn 4 tấn ma túy trong năm 2026",
+  "title_vi": "Cảnh sát triệt phá gần 30.000 vụ, thu hơn 4 tấn ma túy trong năm 2026",
+  "summary_vi": "Chiều 15 tháng 12, tại hội nghị tổng kết công tác năm 2026, Cục Cảnh sát điều tra tội phạm về ma túy thuộc Bộ Công an cho biết kết quả đấu tranh trong năm. Toàn quốc đã khám phá 29.877 vụ, bắt 63.723 đối tượng và thu hơn 4,4 tấn ma túy các loại. Lực lượng này cũng triệt xóa gần 600 điểm tổ chức, chứa chấp sử dụng trái phép chất ma túy. Riêng Cục chủ trì, phối hợp đấu tranh 54 vụ, bắt 1.715 đối tượng.",
+  "category": "thoi-su",
+  "keywords": [
+   "ma túy",
+   "Bộ Công an",
+   "C04",
+   "tội phạm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3e9aed6772289a01",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378142/g20-summit-day-1-highlights-xi-takachi-handshake-jensen-huang-skips-dinner-and-more",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T08:45:06+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "G20 summit day 1 highlights: Xi-Takachi handshake, Jensen Huang skips dinner, and more",
+  "title_vi": "G20 ngày đầu: Bắt tay Tập Cận Bình – Takaichi, ông Jensen Huang bỏ tiệc tối",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, báo South China Morning Post điểm lại ngày khai mạc hội nghị thượng đỉnh G20 năm 2026 tại Miami. Thủ tướng Nhật Bản Sanae Takaichi chủ động bắt tay Chủ tịch Trung Quốc Tập Cận Bình bên lề hội nghị, dù hai nước còn căng thẳng. Báo cũng cho biết ông Trump dành sự đón tiếp đặc biệt cho ông Tập.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Tập Cận Bình",
+   "Sanae Takaichi",
+   "Miami"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4380292af4c7ad8d",
+  "url": "https://thanhnien.vn/nong-chua-tang-phi-3-cao-toc-tu-112027-185261215153419707.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T08:43:00+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Nóng: Chưa tăng phí 3 cao tốc từ 1.1.2027",
+  "title_vi": "Lùi thời điểm tăng phí 3 tuyến cao tốc",
+  "summary_vi": "Ngày 15 tháng 12, Cục Đường bộ Việt Nam cho biết đã đàm phán với các nhà đầu tư để lùi thời điểm tăng phí ba tuyến cao tốc. Cao tốc Pháp Vân – Cầu Giẽ không tăng phí trong năm 2027. Cao tốc Hà Nội – Hải Phòng tăng từ 0 giờ ngày 1 tháng 4 năm 2027, thay vì ngày 29 tháng 12 năm 2026. Cao tốc Cam Lâm – Vĩnh Hảo tăng từ ngày 1 tháng 6 năm 2027, thay vì ngày 1 tháng 1 năm 2027. Với hai tuyến Diễn Châu – Bãi Vọt và Nha Trang – Cam Lâm, Cục vẫn đang đàm phán thời điểm điều chỉnh.",
+  "category": "thoi-su",
+  "keywords": [
+   "phí cao tốc",
+   "Cục Đường bộ Việt Nam",
+   "Hà Nội – Hải Phòng",
+   "Pháp Vân – Cầu Giẽ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/lui-thoi-gian-dieu-chinh-tang-muc-phi-duong-bo-doi-voi-3-tuyen-cao-toc-post1154744.vnp",
+    "title_orig": "Lùi thời gian điều chỉnh tăng mức phí đường bộ đối với 3 tuyến cao tốc"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa65baed7b4c0d56",
+  "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T08:34:38+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+  "title_vi": "Tàu chở khí hóa lỏng của Qatar bị \"vật thể không xác định\" tấn công ở eo biển Hormuz",
+  "summary_vi": "Ngày 15 tháng 12, Công ty Vận tải khí Qatar (Nakilat) cho biết một tàu chở khí tự nhiên hóa lỏng của hãng bị một vật thể không xác định tấn công ở eo biển Hormuz. Theo Nakilat, không thuyền viên nào bị thương trong vụ tấn công hôm thứ Hai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Qatar",
+   "Nakilat",
+   "eo biển Hormuz",
+   "tàu chở LNG"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "a9d54114ff422cab",
   "url": "https://www.vietnamplus.vn/nga-tam-thoi-cam-cac-doanh-nghiep-thuong-mai-xuat-khau-lpg-post1154745.vnp",
   "source_id": "vietnamplus",
@@ -283,6 +843,28 @@
   "perspectives": null
  },
  {
+  "id": "25bc040ec0bc4260",
+  "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T08:20:16+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Sudan’s army bombs RSF military headquarters in Nyala",
+  "title_vi": "Quân đội Sudan ném bom trụ sở quân sự của RSF ở Nyala",
+  "summary_vi": "Tối 15 tháng 12, theo mô tả của Al Jazeera, quân đội Sudan ném bom trụ sở quân sự của Lực lượng Hỗ trợ nhanh (RSF) ở Nyala. Một nguồn tin cấp cao trong quân đội cho biết ít nhất 150 thành viên RSF thiệt mạng trong cuộc tấn công muộn tối thứ Hai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "RSF",
+   "Nyala",
+   "quân đội Sudan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "6681200bcb9375fd",
   "url": "https://www.vietnamplus.vn/ha-noi-dat-muc-tieu-hoan-thanh-5-cau-qua-song-hong-truoc-apec-2027-post1154740.vnp",
   "source_id": "vietnamplus",
@@ -416,6 +998,27 @@
   "perspectives": null
  },
  {
+  "id": "f92f9c3857ac605c",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmdnTzZTN21mZkxDTFU0a19sQmdKbm85bW5oR3NjajdtbmRUeDNXWG12MUZrUDFtNmtXLXZtU2NXX21JVzhxOTFnbGd1a3ZkVEJjRjVQZmtUV0Qtbk8wWEpwekZuSTQxYkdhT1NSaTNPMkdjQVpnZ2tjVE0zLXN6aEJYc3VlZDNJT2tnc3hma3VhM1VYbDRycmZIa3dnZzV4MVE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T07:59:18+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 15/12: Thế giới tăng, trong nước sắp điều chỉnh",
+  "title_vi": "Giá xăng dầu 15/12: Thế giới tăng, trong nước sắp điều chỉnh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá xăng dầu thế giới tăng, còn giá xăng dầu trong nước sắp được điều chỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "điều chỉnh giá",
+   "thị trường thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "fe6af9c165c01132",
   "url": "https://www.vietnamplus.vn/khai-mac-phien-hop-thu-9-cua-uy-ban-thuong-vu-quoc-hoi-post1154734.vnp",
   "source_id": "vietnamplus",
@@ -522,6 +1125,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9fcc6e25f5e6d240",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaWNFWlI2MmRGQXIydlNNSU42dTVhRlRob2czSXRIU0FyZ3B5YXlNYkZsOUJhRWhZMW1NcGh1RjJnbHVqNFJVcHRVOUZJOWQ1anBIXzhZX0djZFkzLWcwTXIxeW52bVRPeTFsQ2ZEci1lVHZ4THZhN0poNzJhT1lURk1RaGY0dm5fa2ZjSGIyaGUzY2hhT1lTZGlENnRLb19QQXpuUDd3YUM5RWF3X1NWUl9uNmFVWW8tT1BpemJ2RXBVd2NmbTlwWE1aclI2Qjk4Q3lXOC1HREw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T07:43:10+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Giá xăng dầu hôm nay chiều 15/12: Cập nhật bảng giá MIPEC, xăng E10 cao nhất vượt 19.000 đồng/lít",
+  "title_vi": "Giá xăng dầu chiều 15/12: Bảng giá MIPEC, xăng E10 cao nhất vượt 19.000 đồng/lít",
+  "summary_vi": "Theo tin đăng chiều ngày 15 tháng 12, bài cập nhật bảng giá xăng dầu của MIPEC. Theo tiêu đề, xăng E10 có giá cao nhất vượt 19.000 đồng một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "MIPEC",
+   "xăng E10"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -698,6 +1322,50 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c9058acfaaa69960",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T07:28:39+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+  "title_vi": "Ông Trump và ông Tập là tâm điểm tại G20 khi thỏa thuận đình chiến thương mại sắp hết hạn",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình là tâm điểm chú ý tại hội nghị thượng đỉnh G20. Thỏa thuận đình chiến thương mại giữa hai nước sắp hết hạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Donald Trump",
+   "Tập Cận Bình",
+   "đình chiến thương mại"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "c8e1221833bd5257",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONmlSazV5WElTR3RCeHBRdzZnNXJZakFBTkRqUTBGYlBsNUtqVG1wcHllWFhlei1ZX3hMb1JEY3REWlVRbm5YZmYwOER3UGU5SmR4RWg1NC1GS3NtT05HSG1uZzZ2NE9GNy05N1NNUmZiQ1NNZ1pIeTFVem1ydHYxUDhBZHRVODRBOXdrYXlqQk1KYU9TUVJYeDR1SVd3MXZnODVEVkhvSTZUNmZoZjFRZzZuRUQyTFJaM2IzZ3dyWm9aZFdCcXUxQnVnTHBKbTdLNEp5bExCcThSbms1dG0zOHI1X1F0QmNOd2lYRWU5Z0toUlRrcmc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T07:28:37+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "Giá xăng dầu chiều nay 15/12: E5 RON 92 cách đáy chưa đến 100 đồng, E10 RON 95 sắp rẻ kỷ lục? Giá lăn bánh VinFast VF 9",
+  "title_vi": "Giá xăng dầu chiều 15/12: E5 RON 92 cách đáy chưa đến 100 đồng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá xăng E5 RON 92 chỉ cách mức đáy chưa đến 100 đồng. Bài cũng đặt câu hỏi liệu xăng E10 RON 95 sắp rẻ kỷ lục, kèm giá lăn bánh xe VinFast VF 9.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5 RON 92",
+   "xăng E10",
+   "VinFast VF 9"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -1123,6 +1791,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
     "title_orig": "India says US trade deal will benefit textiles, drugs, farm exports"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/15/au-g20-l-inde-et-les-etats-unis-affirment-etre-parvenus-a-un-accord-commercial-aux-contours-flous_6821806_3234.html",
+    "title_orig": "Au G20, l’Inde et les Etats-Unis affirment être parvenus à un « accord commercial » aux contours flous"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDH2P7QVDHUHBI016M.html?ref=rss",
+    "title_orig": "関税で対立の米国とインド、関係改善へ歩み寄り 貿易協定で大筋合意"
    }
   ],
   "focus": false,
@@ -1214,6 +1892,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "73b46af833f6a331",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUkpPWDdPcXU3M1B0bUllTy00VHF6U251bHdhYzNEZDdFQTl6RE1LNTJoTzZZMzZoRlBEWjgzS001Tklnbno4bThwdkdhd3l6QnNSQmdWbmIxN1libzdZZGdpZDBOdF9pZVN3b2VTbEpoYVJLYXk5blF2VG1NWURIUTJRSW9SRVNncTYzT3FWV2d4NHZEZFpuanJGVHVTU29OMVNYVGNfbUdLcXVNeklKQ2JsbEdFM3RmVGRBN1ZlZFNlSWtTSnVlRFNR?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-15T06:35:50+00:00",
+  "fetched_at": "2026-12-15T09:27:23.343150+00:00",
+  "title_orig": "China plans major coal-to-chemicals expansion even as current output slows, report says",
+  "title_vi": "Trung Quốc có kế hoạch mở rộng mạnh sản xuất hóa chất từ than dù sản lượng hiện tại chậm lại",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một báo cáo cho biết Trung Quốc có kế hoạch mở rộng lớn ngành sản xuất hóa chất từ than. Điều này diễn ra dù sản lượng hiện tại đang chậm lại.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "hóa chất từ than",
+   "than"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
