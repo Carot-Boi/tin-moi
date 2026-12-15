@@ -1,5 +1,630 @@
 [
  {
+  "id": "ffc0c14edcf1126b",
+  "url": "https://vtv.vn/gia-dau-brent-tang-len-8483-usd-thung-10026121515444185.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T13:27:29.497314+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Giá dầu Brent tăng lên 84,83 USD/thùng",
+  "title_vi": "Giá dầu Brent tăng nhẹ lên 84,83 USD/thùng",
+  "summary_vi": "Ngày 15 tháng 12, tính đến 14 giờ 48 phút giờ Việt Nam, giá dầu Brent kỳ hạn tăng 5 xu, tức 0,1%, lên 84,83 USD một thùng. Dầu WTI của Mỹ tăng 23 xu, lên 77,49 USD một thùng. Kỳ vọng dư cung toàn cầu lấn át tác động từ việc Saudi Arabia giảm hơn 10% sản lượng trong tháng 11 và các mối đe dọa với vận tải biển ở Trung Đông. Ngân hàng Goldman Sachs cho rằng nếu có thêm đối đầu mới, giá Brent có thể lên tới 140 USD một thùng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu Brent",
+   "Saudi Arabia",
+   "OPEC",
+   "Trung Đông"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca48253be14fcb32",
+  "url": "https://vtv.vn/ba-van-de-ve-thue-ho-kinh-doanh-can-luu-y-khi-buoc-sang-nam-2027-100261215140532579.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T13:27:29.497314+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Ba vấn đề về thuế hộ kinh doanh cần lưu ý khi bước sang năm 2027",
+  "title_vi": "Ba vấn đề về thuế hộ kinh doanh cần lưu ý khi bước sang năm 2027",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, từ kỳ tính thuế năm 2027, ngưỡng doanh thu được lựa chọn phương pháp tính thuế thu nhập cá nhân nâng từ 3 tỷ lên 10 tỷ đồng, theo Luật số 33/2026/QH16 do Quốc hội thông qua ngày 20 tháng 11 năm 2026. Hộ kinh doanh doanh thu trên 1 tỷ đến 10 tỷ đồng được chọn tính thuế theo doanh thu hoặc theo thu nhập tính thuế. Hộ có doanh thu từ 1 tỷ đồng trở xuống không phải nộp thuế nhưng phải thông báo doanh thu năm 2026 chậm nhất ngày 31 tháng 1 năm 2027. Chậm hoặc không thông báo có thể bị xử phạt hành chính.",
+  "category": "thoi-su",
+  "keywords": [
+   "thuế hộ kinh doanh",
+   "thuế thu nhập cá nhân",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "33806ead66525ad4",
+  "url": "https://vtv.vn/xuat-khau-thuy-san-thiet-lap-moc-moi-124-ty-usd-100261215161523874.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T13:27:29.497314+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Xuất khẩu thủy sản thiết lập mốc mới 12,4 tỷ USD",
+  "title_vi": "Xuất khẩu thủy sản lập mốc mới 12,4 tỷ USD",
+  "summary_vi": "Sáng 15 tháng 12, tại Hội nghị tổng kết ngành Thủy sản, Bộ Nông nghiệp và Môi trường công bố kim ngạch xuất khẩu thủy sản ước đạt 12,4 tỷ USD, tăng 9,9% so với năm trước. Sản lượng khai thác chỉ tăng hơn 1%. Tôm, cá tra, cá ngừ vẫn là các mặt hàng chủ lực. Tăng trưởng ở Trung Quốc và ASEAN bù cho sự chững lại của một số thị trường truyền thống. Mục tiêu xuất khẩu năm 2027 là 13 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "thủy sản",
+   "xuất khẩu",
+   "12,4 tỷ USD",
+   "Bộ Nông nghiệp và Môi trường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c8f7465ef05da0be",
+  "url": "https://vtv.vn/vn-index-giang-co-khoi-ngoai-mua-rong-tro-lai-100261215173733049.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T13:27:29.497314+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "VN-Index giằng co, khối ngoại mua ròng trở lại",
+  "title_vi": "VN-Index giằng co, khối ngoại mua ròng trở lại",
+  "summary_vi": "Phiên giao dịch ngày 15 tháng 12, VN-Index giảm 2,84 điểm, tương đương 0,17%, xuống 1.659,18 điểm do áp lực từ cổ phiếu vốn hóa lớn, trong đó VIC lấy đi 6,32 điểm. Thanh khoản đạt 16.302,22 tỷ đồng, tăng 27,93% so với phiên trước. Khối ngoại mua ròng 123 tỷ đồng trên HoSE sau ba phiên bán ròng liên tiếp.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "khối ngoại",
+   "HoSE"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "59b3d508d18d7564",
+  "url": "https://tuoitre.vn/thong-tin-ve-du-kien-ky-hop-thu-3-cua-quoc-hoi-100261215191520271.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T13:27:28.220821+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Thông tin về dự kiến kỳ họp thứ 3 của Quốc hội",
+  "title_vi": "Dự kiến kỳ họp thứ 3 Quốc hội khai mạc ngày 20/5/2027",
+  "summary_vi": "Chiều 15 tháng 12, Ủy ban Thường vụ Quốc hội tổng kết kỳ họp thứ 2 và cho ý kiến bước đầu về kỳ họp thứ 3. Kỳ họp thứ 2 kéo dài 27 ngày làm việc, thông qua 38 luật và 18 nghị quyết. Kỳ họp thứ 3 dự kiến khai mạc ngày 20 tháng 5 năm 2027, họp tập trung khoảng 15 ngày, trong đó có 2 ngày chất vấn và trả lời chất vấn. Quốc hội dự kiến xem xét 14 dự án luật và 6 nhóm nội dung về kinh tế - xã hội, tài chính, ngân sách.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quốc hội",
+   "kỳ họp thứ 3",
+   "Trần Thanh Mẫn",
+   "Lê Quang Mạnh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c356cb012e064fa7",
+  "url": "https://tuoitre.vn/doanh-nghiep-xuat-khau-mung-vi-tranh-duoc-kich-ban-bat-loi-tap-trung-dam-phan-giu-chan-khach-my-100261215155602782.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T13:27:28.220821+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Doanh nghiệp xuất khẩu: Mừng vì tránh được kịch bản bất lợi, tập trung đàm phán giữ chân khách Mỹ",
+  "title_vi": "Doanh nghiệp xuất khẩu mừng vì tránh kịch bản bất lợi sau đàm phán thương mại Việt – Mỹ",
+  "summary_vi": "Rạng sáng 15 tháng 12 (giờ Việt Nam), Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump ký Tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng, công bằng và cân bằng. Đại diện Tập đoàn Dệt may Việt Nam cho biết nếu mức thuế về 20%, thay vì tối đa 35% như phía Mỹ từng đề xuất, ngành sẽ tránh được kịch bản bất lợi nhất. Mỹ là thị trường xuất khẩu lớn nhất của ngành dệt may, với kim ngạch 17,3 tỷ USD trong 11 tháng. Doanh nghiệp muốn sớm ký hiệp định và giữ chân khách hàng Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định thương mại Việt – Mỹ",
+   "dệt may",
+   "Vinatex",
+   "thuế quan"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "b313456e6f1a445c",
+  "url": "https://tuoitre.vn/pho-tong-thanh-tra-chinh-phu-noi-day-dut-khi-mot-so-thuoc-den-tay-nguoi-benh-doi-gia-gan-75-100261215184248002.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T13:27:28.220821+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Phó tổng Thanh tra Chính phủ nói 'day dứt' khi một số thuốc đến tay người bệnh 'đội giá' gần 75%",
+  "title_vi": "Thanh tra Chính phủ: một số thuốc đến tay người bệnh cao hơn giá nhập khẩu gần 75%",
+  "summary_vi": "Chiều 15 tháng 12, Thanh tra Chính phủ công bố hai kết luận thanh tra về quản lý, kinh doanh dược và thiết bị y tế. Trong lĩnh vực dược, tổng số tiền vi phạm khoảng 143,8 tỷ đồng, gần 400 loại thuốc có giá kê khai không chính xác hoặc cao hơn chi phí thực tế. Qua xác minh ngẫu nhiên 70 thuốc nhập khẩu, giá bán đến người bệnh cao hơn giá nhập khẩu bình quân 74,5%, trong đó 13 thuốc cao hơn 100%. Phó Tổng Thanh tra Nguyễn Văn Cường đề nghị Bộ Y tế sớm có phương án giảm giá thuốc.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "giá thuốc",
+   "Nguyễn Văn Cường",
+   "Bộ Y tế"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7664615c7a93008f",
+  "url": "https://tuoitre.vn/phai-doan-cap-thanh-pho-cua-trung-quoc-co-chuyen-tham-hiem-hoi-toi-dai-loan-100261215184320281.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T13:27:28.220821+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Phái đoàn cấp thành phố của Trung Quốc có chuyến thăm hiếm hoi tới Đài Loan",
+  "title_vi": "Phái đoàn Thượng Hải thăm Đài Loan dự diễn đàn hai thành phố",
+  "summary_vi": "Ngày 15 tháng 12, theo Hãng tin AFP, phái đoàn Trung Quốc đại lục do Phó thị trưởng Thượng Hải Lư Sơn dẫn đầu đã đến Đài Loan, bắt đầu chuyến thăm hai ngày dự Diễn đàn hai thành phố Thượng Hải - Đài Bắc. Hai bên dự kiến ký thỏa thuận hợp tác về thời trang và giao thông vận tải ngày 16 tháng 12. Đài Loan từ chối cho hai quan chức Văn phòng Sự vụ Đài Loan thành phố Thượng Hải tham dự, điều chưa từng có trong 16 năm của diễn đàn. Bắc Kinh cáo buộc Đảng Dân chủ Tiến bộ dựng rào cản, còn Hội đồng Các vấn đề đại lục của Đài Loan bác bỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đài Loan",
+   "Thượng Hải",
+   "Đài Bắc",
+   "Lư Sơn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1391bcba915b01cd",
+  "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-betriebsratschefin-cavallo-attackiert-vorstand-und-fordert-personelle-konsequenzen-a-7cae3baf-4661-4b51-b910-c0647608ccef#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-15T13:23:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Volkswagen: VW-Betriebsratschefin Cavallo attackiert Vorstand und fordert personelle Konsequenzen",
+  "title_vi": "Chủ tịch hội đồng nhân viên Volkswagen chỉ trích ban điều hành, đòi có trách nhiệm cá nhân",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, tại một cuộc tập hợp ở Zwickau, bà Daniela Cavallo, người đứng đầu hội đồng nhân viên Volkswagen, đã công kích ban lãnh đạo hãng. Bà cho rằng ban điều hành đang đặt lại các cam kết và làm mất lòng tin. Phát biểu được đưa ra ngay trước vòng đàm phán tiền lương thứ hai.",
+  "category": "kinh-te",
+  "keywords": [
+   "Volkswagen",
+   "Daniela Cavallo",
+   "Zwickau",
+   "đàm phán tiền lương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bce60c8f42a83eed",
+  "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-15T13:22:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "India-EU trade deal: The real test begins for Indian firms",
+  "title_vi": "Thỏa thuận thương mại Ấn Độ – EU: Doanh nghiệp Ấn Độ đối mặt phép thử thực sự",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Thủ tướng Ấn Độ Narendra Modi dự kiến ký hiệp định thương mại tự do với Liên minh châu Âu tại Brussels vào ngày 16 tháng 12. Ông sẽ gặp Chủ tịch Hội đồng châu Âu Antonio Costa và Chủ tịch Ủy ban châu Âu Ursula von der Leyen. Hiệp định dự kiến giảm thuế cho 99% hàng xuất khẩu của Ấn Độ sang EU và hơn 97% hàng của châu Âu vào Ấn Độ. Câu hỏi đặt ra là doanh nghiệp Ấn Độ có tận dụng được cơ hội này hay không. Các ngành sử dụng nhiều lao động như dệt may, da giày, đá quý, thủ công mỹ nghệ được kỳ vọng hưởng lợi, trong khi nông dân trồng táo ở Kashmir lo ngại.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "EU",
+   "hiệp định thương mại tự do",
+   "Narendra Modi"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "394b582285c0dc9b",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2JKdjJfamcxYXdwSkFuZnE2ZGVTMDVvRHVJeUdJQldsc0p0a19BcTdoSTZ3ZnVncFhidjRkSkIzVGtRek5KUHM2b0tSZG1UN3c1akI0QXpUbW8zOEhxdnFiSEZtUEdyUm51N2ZnaXlTU05UMmpZTHFrLU4wdUJKaGVCSXB2bDdhSEdhNy1CYjVtUFV3SnJDUndrWXpweDlUMUJ2STFpQmdzNlVTSkM2TmNB?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T13:21:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Phát triển thị trường xăng, dầu minh bạch, ổn định và có trách nhiệm",
+  "title_vi": "Phát triển thị trường xăng dầu minh bạch, ổn định và có trách nhiệm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, có bài viết về việc phát triển thị trường xăng dầu minh bạch, ổn định và có trách nhiệm. Nguồn tin chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "thị trường xăng dầu",
+   "minh bạch"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "0687fddf1052b54c",
+  "url": "https://thanhnien.vn/luc-luong-than-iran-hau-thuan-quyet-khong-tu-bo-thanh-tri-tai-iraq-185261215195314175.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T13:21:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Lực lượng 'thân' Iran hậu thuẫn quyết không từ bỏ thành trì tại Iraq",
+  "title_vi": "Lực lượng thân Iran quyết không rời thành trì tại Iraq",
+  "summary_vi": "Theo hãng tin AFP ngày 15 tháng 12, lực lượng Kataeb Hezbollah, có quan hệ thân thiết với Iran, tuyên bố tiếp tục ở lại khu vực Jurf al-Sakher ở miền trung Iraq. Thời hạn chính phủ Iraq đặt ra để nhóm này bàn giao quyền kiểm soát đã kết thúc vào ngày 15 tháng 12. Iraq chịu áp lực từ Mỹ trong việc kiềm chế ảnh hưởng của Iran và giải giáp các nhóm được Iran hậu thuẫn. Một nguồn tin cho biết Thủ tướng Ali al-Zaidi quyết định tái cấu trúc nhóm này để các thành viên vào lực lượng vũ trang nhà nước. Một nguồn khác nói chính phủ có thể dùng vũ lực nếu thất bại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Kataeb Hezbollah",
+   "Iran",
+   "Jurf al-Sakher"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0504b93f23e61588",
+  "url": "https://www.vietnamplus.vn/viet-nam-va-hungary-huong-toi-kim-ngach-thuong-mai-2-ty-usd-nam-2026-post1154806.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T13:20:59+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Việt Nam và Hungary hướng tới kim ngạch thương mại 2 tỷ USD năm 2026",
+  "title_vi": "Việt Nam và Hungary hướng tới kim ngạch thương mại 2 tỷ USD năm 2026",
+  "summary_vi": "Ngày 14 tháng 12, tại Budapest, Hội Doanh nghiệp Việt Nam tại Hungary phối hợp với Hiệp hội Doanh nghiệp Quân đội Việt Nam tổ chức hội nghị xúc tiến thương mại và đầu tư. Theo Đại sứ Bùi Lê Thái, kim ngạch thương mại song phương 10 tháng năm 2026 đạt trên 1,7 tỷ USD và dự kiến đạt 2 tỷ USD cả năm. Đại sứ cho rằng Hungary có thể là cầu nối vào thị trường châu Âu, còn Việt Nam là cửa ngõ vào Đông Nam Á.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Hungary",
+   "thương mại",
+   "Budapest"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "32eb6b389a92e7ed",
+  "url": "https://tass.com/economy/2235395",
+  "source_id": "tass",
+  "published_at": "2026-12-15T13:19:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "OPEC+ helped oil producers with investments — Lukoil founder",
+  "title_vi": "Người sáng lập Lukoil: OPEC+ giúp các nhà sản xuất dầu tăng đầu tư",
+  "summary_vi": "Ngày 15 tháng 12, hãng tin TASS đưa tin ông Vagit Alekperov, người sáng lập tập đoàn dầu khí Lukoil của Nga, cho biết thỏa thuận OPEC+ đã giúp các nhà sản xuất dầu Nga tăng đầu tư. Ông nói cần một giai đoạn đàm phán mới trong khuôn khổ này. Theo ông, chất lượng trữ lượng đang suy giảm, các mỏ mới phức tạp hơn và cần thêm vốn.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC+",
+   "Lukoil",
+   "Vagit Alekperov",
+   "dầu mỏ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "22c197b8a435cc8b",
+  "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T13:13:14+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky à Paris, mercredi, pour une réunion sur la défense antiaérienne",
+  "title_vi": "Tổng thống Zelensky sẽ đến Paris dự cuộc họp về phòng không",
+  "summary_vi": "Ngày 15 tháng 12, Điện Élysée thông báo Tổng thống Ukraine Volodymyr Zelensky sẽ đến Paris vào thứ Tư, tức ngày 17 tháng 12. Ông sẽ dự cuộc họp về hợp tác công nghiệp quốc phòng trong lĩnh vực phòng không giữa châu Âu và Kyiv. Mục đích là đối phó các đợt tập kích bằng tên lửa và máy bay không người lái của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Paris",
+   "phòng không",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "66537d46cb9c131a",
+  "url": "https://www.vietnamplus.vn/cum-mua-khong-chi-la-cam-xoang-post1154798.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T13:11:45+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Cúm mùa không chỉ là cảm \"xoàng\"",
+  "title_vi": "Cúm mùa không chỉ là cảm \"xoàng\"",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, đa số ca mắc cúm diễn biến nhẹ nhưng vẫn có tỷ lệ nhất định diễn biến nặng, gây viêm phổi, suy hô hấp, viêm cơ tim và thậm chí tử vong, kể cả ở người trẻ khỏe mạnh. Bài viết cho biết việc tự ý dùng kháng sinh hoặc thuốc chứa corticoid làm suy giảm miễn dịch và tăng nguy cơ bội nhiễm.",
+  "category": "suc-khoe",
+  "keywords": [
+   "cúm mùa",
+   "viêm phổi",
+   "phòng bệnh"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9135476fdc126c6f",
+  "url": "https://www.vietnamplus.vn/quan-khu-9-quyet-tam-bao-ve-tuyet-doi-an-toan-tuan-le-cap-cao-apec-2027-post1154801.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T13:10:29+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Quân khu 9 quyết tâm bảo vệ tuyệt đối an toàn Tuần lễ Cấp cao APEC 2027",
+  "title_vi": "Quân khu 9 quyết tâm bảo vệ tuyệt đối an toàn Tuần lễ Cấp cao APEC 2027",
+  "summary_vi": "Chiều 15 tháng 12, tại Cần Thơ, Đảng ủy Quân khu 9 tổ chức hội nghị ra nghị quyết lãnh đạo nhiệm vụ quân sự, quốc phòng năm 2027. Nhiệm vụ trọng tâm là bảo vệ tuyệt đối an toàn Tuần lễ Cấp cao APEC 2027 tại Phú Quốc, giữ vững chủ quyền, an ninh và nâng cao khả năng sẵn sàng chiến đấu. Trung tướng Hồ Văn Thái yêu cầu duy trì nghiêm chế độ trực sẵn sàng chiến đấu và phối hợp chặt chẽ với các lực lượng chức năng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quân khu 9",
+   "APEC 2027",
+   "Phú Quốc",
+   "Cần Thơ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9576061f644b449",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQVE1ZnEwcnlxWmgtTHVGRTUxODNmWHBETk10VlJFSWlBSlpCTWYtRUtSQ1VtbXlVNlViQmpTbl9rWXNQaDlPWDNJY3NnM0FfUHBfWWRnY3l3LWtBM3FtenQ5RmY2WkdvVDV6blNqR2I2SjJDbnhKcTdlTTZyMTE5cEZGa0JzTjhtSmtCRW9GVDN6dw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T13:06:03+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Cập nhật giá xăng dầu ngày 15.12: Đồng loạt giảm",
+  "title_vi": "Giá xăng dầu ngày 15/12 đồng loạt giảm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá xăng dầu trong nước đồng loạt giảm. Nguồn tin chỉ có tiêu đề, không có chi tiết về mức giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giảm giá"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "896ffdda4b0dd90f",
+  "url": "https://thanhnien.vn/3-luat-su-cong-dau-tien-tai-tphcm-la-ai-185261215191106557.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T13:02:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "3 luật sư công đầu tiên tại TP.HCM là ai?",
+  "title_vi": "Ba luật sư công đầu tiên tại TP.HCM",
+  "summary_vi": "Ngày 15 tháng 12, Sở Tư pháp TP.HCM tổ chức lễ trao chứng chỉ hành nghề luật sư theo Nghị quyết số 24 năm 2026 của Quốc hội về thí điểm chế định luật sư công. Ba người được cấp chứng chỉ là ông Võ Phan Lê Nguyễn, Chủ tịch UBND xã Nhà Bè, cùng bà Vũ Thị Hồng Yến và bà Đinh Thị Thanh Nga của Trường đại học Sài Gòn. Theo Sở Tư pháp, thành phố ghi nhận 1.048 vụ việc có tính chất pháp lý phức tạp.",
+  "category": "thoi-su",
+  "keywords": [
+   "luật sư công",
+   "TP.HCM",
+   "Sở Tư pháp",
+   "Nhà Bè"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "55405bf2b9c5b646",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T13:00:10+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+  "title_vi": "Nghiên cứu sinh Trung Quốc tuyên bố \"giải quyết hoàn toàn\" bài toán then chốt của AI vật lý",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, nghiên cứu sinh Sun Junhan của Đại học Chiết Giang tuyên bố đã \"giải quyết hoàn toàn\" vấn đề phát triển kiến trúc AI thay thế, dựa trên khung JEPA. Tuyên bố gây phấn khích lẫn hoài nghi trên thế giới, và đã nhận phản hồi từ Yann LeCun, người tạo ra khung này và là chủ nhân giải Turing.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Sun Junhan",
+   "JEPA",
+   "Yann LeCun",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f87f8cdea65819ed",
+  "url": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-15T12:56:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Israel looks to reset EU relations, vows crackdown on settler violence",
+  "title_vi": "Israel muốn làm mới quan hệ với EU, cam kết xử lý bạo lực của người định cư",
+  "summary_vi": "Ngày 15 tháng 12, chính phủ mới của Israel cho biết muốn làm mới quan hệ ngoại giao với Liên minh châu Âu. Bà Kaja Kallas, Đại diện cấp cao về chính sách đối ngoại của EU, là nhân vật nước ngoài đầu tiên thăm Israel kể từ khi ông Gadi Eisenkot thay ông Benjamin Netanyahu làm thủ tướng tuần trước. Ngoại trưởng Yair Lapid gọi bạo lực của người định cư ở Bờ Tây là nỗi \"xấu hổ\" và hứa xử lý. Bà Kallas hoan nghênh nhưng nói vẫn còn những chính sách \"đáng lo ngại\" về quyền của người Palestine, đồng thời đề nghị Israel cho phép thêm viện trợ vào Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "EU",
+   "Kaja Kallas",
+   "Yair Lapid",
+   "Bờ Tây"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTU5UXJoRGtJRTktdkpEclJOTUdtXzJuVk5TRDNVQVJlOEdBcGhLSy1CZXBTUGJKWDNsazh0cGhqejBVcXN4OGZiN0l2OGRaeVJsTXd0aGdETVlkSnBSRnBWb3h2NUZzOVkwR1NEZFp6a0dFN3pwejNBZ3EyZlphWjZPZXBXUWhBU2ROMXB0XzRqNW55TUVDYkZVek1RV2dxaENNN2tLZ1RpSDNRQ0lBZkF4QzVsZTlGUVhub3VB?oc=5",
+    "title_orig": "EU foreign policy chief visits Israel, sees a chance to improve relations"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "53f4623f4c29fadb",
+  "url": "https://www.scmp.com/news/world/europe/article/3378203/pope-leo-decries-dangers-ai-warfare-outer-space-militarisation",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T12:55:46+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Pope Leo decries dangers of AI warfare, outer space militarisation",
+  "title_vi": "Giáo hoàng Leo cảnh báo nguy cơ chiến tranh dùng AI và quân sự hóa vũ trụ",
+  "summary_vi": "Ngày 15 tháng 12, Giáo hoàng Leo cảnh báo về rủi ro của việc dùng trí tuệ nhân tạo trong quân sự, nhất là với vũ khí hạt nhân, và kêu gọi không quân sự hóa không gian vũ trụ. Trong thông điệp Vatican công bố trước Ngày Hòa bình Thế giới 1 tháng 1, ông nói công cụ AI xác định mục tiêu có thể đẩy nhanh quyết định, nhưng làm giảm thời gian để con người đánh giá cẩn trọng và có trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo",
+   "AI",
+   "quân sự",
+   "Vatican"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fc4c0f9c1ddd9bb6",
+  "url": "https://www.vietnamplus.vn/dua-vaccine-phe-cau-vao-chuong-trinh-tiem-chung-mo-rong-post1154793.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T12:45:44+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Đưa vaccine phế cầu vào chương trình tiêm chủng mở rộng",
+  "title_vi": "Đưa vaccine phế cầu vào chương trình tiêm chủng mở rộng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, từ tháng 12 năm 2026, vaccine phế cầu được đưa vào Chương trình Tiêm chủng mở rộng tại 10 tỉnh, thành phố. Địa bàn ưu tiên là vùng miền núi khó khăn và vùng đồng bào dân tộc thiểu số. Tại Trạm Y tế phường Âu Lâu, tỉnh Lào Cai, vaccine đã được đưa vào các buổi tiêm. Vaccine giúp trẻ phòng các bệnh như viêm phổi, viêm màng não do phế cầu.",
+  "category": "suc-khoe",
+  "keywords": [
+   "vaccine phế cầu",
+   "tiêm chủng mở rộng",
+   "Bộ Y tế",
+   "Lào Cai"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d6f9f6325f7d092e",
+  "url": "https://thanhnien.vn/thanh-tra-chinh-phu-chuyen-bo-cong-an-2-hanh-vi-lien-quan-cong-ty-viet-my-185261215190817953.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T12:43:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Thanh tra Chính phủ chuyển Bộ Công an 2 hành vi liên quan Công ty Việt Mỹ",
+  "title_vi": "Thanh tra Chính phủ chuyển Bộ Công an hai hành vi liên quan Công ty Việt Mỹ",
+  "summary_vi": "Ngày 15 tháng 12, Thanh tra Chính phủ ban hành thông báo kết luận thanh tra về quản lý, kinh doanh thiết bị y tế và kiến nghị Bộ Công an tiếp nhận hồ sơ hai hành vi có dấu hiệu vi phạm hình sự. Hành vi thứ nhất là dấu hiệu làm giả tài liệu trong thẩm định giá, với 6 chứng thư và 6 báo cáo thẩm định, xác định giá trị 13 thiết bị y tế hơn 828 tỷ đồng. Hành vi thứ hai là dấu hiệu vi phạm quy định về đấu thầu tại 8 gói thầu, đều do Công ty Việt Mỹ, doanh nghiệp duy nhất dự thầu, trúng thầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "Công ty Việt Mỹ",
+   "thiết bị y tế",
+   "Bộ Công an"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chuyen-co-quan-dieu-tra-dau-hieu-vi-pham-hinh-su-o-nhieu-goi-thau-thiet-bi-y-te-post1154796.vnp",
+    "title_orig": "Chuyển cơ quan điều tra dấu hiệu vi phạm hình sự ở nhiều gói thầu thiết bị y tế"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a947c7efb9550ed3",
+  "url": "https://www.lemonde.fr/international/article/2026/12/15/en-haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-contre-les-gangs-selon-les-nations-unies_6821835_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T12:36:19+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "En Haïti, près de 300 morts en neuf jours dans une opération contre les gangs, selon l’ONU",
+  "title_vi": "Haiti: gần 300 người chết trong chín ngày chiến dịch chống băng đảng, theo Liên Hợp Quốc",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Cao ủy Liên Hợp Quốc về nhân quyền cho biết gần 300 người đã chết trong chín ngày trong một chiến dịch chống các băng đảng ở Haiti. Ông yêu cầu mở điều tra về các sự việc tại Carrefour, thành phố ven biển nửa triệu dân do các nhóm vũ trang kiểm soát gần ba năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Haiti",
+   "Liên Hợp Quốc",
+   "băng đảng",
+   "Carrefour"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7f14d93131776333",
+  "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+  "source_id": "npr",
+  "published_at": "2026-12-15T12:31:01+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+  "title_vi": "Hội nghị G20 khai mạc với nhiều vắng mặt; thiếu niên bị truy tố như người lớn trong vụ sát hại Liang",
+  "summary_vi": "Theo bản tin đăng ngày 15 tháng 12, các nhà lãnh đạo chuẩn bị cho ngày thứ hai của Hội nghị thượng đỉnh G20 tại Miami sau bất đồng về cuộc chiến ở Ukraine trong ngày đầu. Thái tử Ả Rập Xê Út Mohammed bin Salman vắng mặt, còn Tổng thống Trump không cho Tổng thống Nam Phi Cyril Ramaphosa tham dự sau tranh cãi về chính trị chủng tộc. Ông Zelenskyy không được mời. Ngoài ra, một thẩm phán liên bang bác vụ án hình sự với cựu Giám đốc FBI James Comey, và một thiếu niên 17 tuổi bị truy tố tội giết người cấp độ hai trong vụ tấn công khiến Liang Jiecai tử vong.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Trump",
+   "Ramaphosa",
+   "James Comey"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2610337ab39ecfb5",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-15T12:30:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "China Builds Oil Stocks Again as Refining Rates Slide",
+  "title_vi": "Trung Quốc tăng dự trữ dầu trở lại khi công suất lọc dầu giảm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Trung Quốc có thể đã đưa hơn 2 triệu thùng dầu thô mỗi ngày vào kho dự trữ trong tháng 11. Nhập khẩu dầu thô đạt 50,3 triệu tấn, tương đương 12,24 triệu thùng mỗi ngày, cao nhất kể từ tháng 2. Trong khi đó, lượng dầu đưa vào lọc đạt bình quân 14,35 triệu thùng mỗi ngày, giảm 3,1% so với cùng kỳ năm trước. Sản lượng dầu trong nước tăng 1,3% lên 4,35 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "dự trữ dầu",
+   "lọc dầu",
+   "nhập khẩu dầu thô"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "252c9a0892faf089",
+  "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
+  "source_id": "france24",
+  "published_at": "2026-12-15T12:26:31+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Germany's first far-right premier since Nazi era to set up 'remigration' office",
+  "title_vi": "Thủ hiến cực hữu đầu tiên của Đức kể từ thời Quốc xã lập văn phòng 'hồi hương'",
+  "summary_vi": "Ngày 15 tháng 12, tại Magdeburg, ông Ulrich Siegmund, lãnh đạo đảng Lựa chọn vì nước Đức (AfD) và là thủ hiến mới bang Saxony-Anhalt, phát biểu lần đầu trước quốc hội bang. Ông cho biết chính quyền sẽ lập ngay văn phòng điều phối về \"hồi hương\" để giám sát việc trục xuất hàng loạt người nhập cư bất hợp pháp và người xin tị nạn bị từ chối. Ông cũng hứa yêu cầu người xin tị nạn phải làm việc trong 100 ngày đầu cầm quyền. Ông Siegmund được quốc hội bang bầu tuần trước sau thắng lợi của AfD trong cuộc bầu cử hồi tháng 9.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "AfD",
+   "Ulrich Siegmund",
+   "Saxony-Anhalt",
+   "nhập cư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "28e1d33218a14315",
   "url": "https://thanhnien.vn/tphcm-tim-loi-giai-de-tro-thanh-trung-tam-logistics-quoc-te-185261215190949211.htm",
   "source_id": "thanhnien",
@@ -40,6 +665,27 @@
   "importance": 7,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "889ef3f4705f214b",
+  "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-15T12:22:59+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
+  "title_vi": "Nghị viện châu Âu ủng hộ ông Hernández de Cos làm chủ tịch Ngân hàng Trung ương châu Âu",
+  "summary_vi": "Ngày 15 tháng 12, Nghị viện châu Âu bỏ phiếu ủng hộ việc bổ nhiệm ông Hernández de Cos vào vị trí chủ tịch Ngân hàng Trung ương châu Âu. Kết quả có 477 phiếu thuận, 89 phiếu chống và 37 phiếu trắng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nghị viện châu Âu",
+   "Hernández de Cos",
+   "Ngân hàng Trung ương châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -104,6 +750,28 @@
    "Boris Johnson",
    "Ukraine",
    "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "bf479f786a42ba35",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1BucHhqV0RXVGhiZERPN0tiWkJxWFFTVXk2NGx2N0lQVXY3aTMxNUZzZ2hpZEdkbHVKazJQaV9scTNfNXBYZ3dEMjZzcmZHcm1veWVPV2o3RURuOEt6SmpIOGJYVS1XOUVyd1Rjenp4V1VXNk9RNl96d09MZzRnb09jSi0yUzR2NGt6dnZUZ3AzSm1CREhrYktGWGlwVFNwRHRISElqTkFCeE1qT1kxV1ZuczFFLXprRE1POGxFZzhjdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T12:16:54+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Kremlin says European G20 criticism of Putin reflects refusal to narrow positions on Ukraine",
+  "title_vi": "Điện Kremlin: Chỉ trích của các nước châu Âu tại G20 cho thấy họ không muốn thu hẹp lập trường về Ukraine",
+  "summary_vi": "Theo tin của Reuters đăng ngày 15 tháng 12, Điện Kremlin cho rằng việc các nước châu Âu chỉ trích Tổng thống Putin tại G20 phản ánh việc họ không sẵn sàng thu hẹp khác biệt lập trường về Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kremlin",
+   "G20",
+   "Putin",
+   "Ukraine"
   ],
   "importance": 6,
   "related": [],
@@ -706,7 +1374,13 @@
    "cứu hộ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/an-do-chay-dua-voi-thoi-gian-giai-cuu-57-tho-mo-mac-ket-duoi-long-dat-post1154802.vnp",
+    "title_orig": "Ấn Độ chạy đua với thời gian giải cứu 57 thợ mỏ mắc kẹt dưới lòng đất"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -752,6 +1426,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "263668a343de930e",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQXQyM2dyazNxXzJiVk9lTS1hV3MxV3lrS1RVZ0dKOWJjMW5kekJjanZoOHdCaWk3NFgwQm50SkNuNS1ZY3Z0VTUyTUNPVTZwNV9PZ3ZBTHQyV0RpTS1uQXNJR1RfcGRLaVloRDJSemNYWmhsMXRtZzE0dUZUNEhzQnhjMllyd09rSnpFMWJwYm5IM2ZrOXVLZndpZE5RZjBPNGk3NFBrWGNZYzBnVVFjSVpObnprdWJX?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-15T11:05:00+00:00",
+  "fetched_at": "2026-12-15T13:27:28.220821+00:00",
+  "title_orig": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+  "title_vi": "Saudi Arabia đánh chặn tên lửa và máy bay không người lái của Houthi nhằm vào Riyadh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Saudi Arabia đã đánh chặn một tên lửa và các máy bay không người lái của lực lượng Houthi bay về hướng thủ đô Riyadh. Nguồn tin chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Saudi Arabia",
+   "Houthi",
+   "Riyadh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -3373,6 +4068,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2235353",
     "title_orig": "Ukrainian POWs have Trump to thank for bringing them home, not Zelensky — spokesperson"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Russia and Ukraine set to hold biggest prisoner swap of the war"
    }
   ],
   "focus": false,
