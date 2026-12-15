@@ -742,6 +742,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-le-plus-important-echange-de-prisonniers-entre-moscou-et-kiev-depuis-le-debut-de-la-guerre-en-2022-a-debute_6821338_3210.html",
     "title_orig": "EN DIRECT, guerre en Ukraine : le plus important échange de prisonniers entre Moscou et Kiev depuis le début de la guerre en 2022 a débuté"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap"
    }
   ],
   "focus": false,
@@ -1946,7 +1951,13 @@
    "ô tô"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/economia/2026-12-15/la-eurocamara-defiende-la-venta-de-coches-de-combustion-en-la-ue-despues-de-2035.html",
+    "title_orig": "La Eurocámara defiende la venta de coches de combustión en la UE después de 2035"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null

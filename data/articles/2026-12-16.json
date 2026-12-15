@@ -1,5 +1,392 @@
 [
  {
+  "id": "4b21f856c6954847",
+  "url": "https://tuoitre.vn/thoi-tiet-hom-nay-16-12-bac-bo-mua-ret-nam-bo-tiep-tuc-nang-nong-100261215161937786.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T19:27:27.123412+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Thời tiết hôm nay 16-12: Bắc Bộ mưa rét, Nam Bộ tiếp tục nắng nóng",
+  "title_vi": "Thời tiết 16-12: Bắc Bộ mưa rét, Nam Bộ tiếp tục nắng nóng",
+  "summary_vi": "Ngày 16 tháng 12, không khí lạnh ảnh hưởng Đông Bắc Bộ, rồi mở rộng sang Bắc Trung Bộ và một số nơi ở Tây Bắc Bộ, gây rét kèm mưa rải rác. Hà Nội có lúc mưa rét, nhiệt độ thấp nhất 15 đến 17 độ C. Vịnh Bắc Bộ có gió đông bắc mạnh cấp 6, giật cấp 7 đến 8. Trong khi đó Nam Bộ vẫn nắng nóng, TP.HCM và các tỉnh miền Đông có nơi 35 đến 36 độ C.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "không khí lạnh",
+   "Bắc Bộ",
+   "Nam Bộ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1479f393c9273822",
+  "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-15T19:16:46+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Delcy Rodríguez advierte a Feijoó de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
+  "title_vi": "Bà Delcy Rodríguez cảnh báo ông Feijóo chớ gây rủi ro cho đầu tư của doanh nghiệp Tây Ban Nha ở Venezuela",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, quyền Tổng thống Venezuela Delcy Rodríguez cảnh báo ông Feijóo không nên gây rủi ro cho các khoản đầu tư của doanh nghiệp Tây Ban Nha tại Venezuela. Bà cũng triệu hồi đại sứ Venezuela bên cạnh Liên minh châu Âu về nước để tham vấn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "Delcy Rodríguez",
+   "Tây Ban Nha",
+   "Feijóo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "16432d2da90e212a",
+  "url": "https://www.lemonde.fr/pixels/article/2026/12/15/ia-et-desinformation-openai-anthropic-et-meta-ont-mis-au-jour-une-operation-russe-de-recrutement-a-l-etranger_6821906_4408996.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T19:05:55+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "IA et désinformation : OpenAI, Anthropic et Meta ont mis au jour une opération russe de recrutement à l’étranger",
+  "title_vi": "OpenAI, Anthropic và Meta phát hiện chiến dịch tuyển mộ người nước ngoài của Nga bằng AI",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, OpenAI, Anthropic và Meta công bố báo cáo về một công ty ở Moscow tên Skala Technologies. Công ty này dựng chuỗi quy trình từ tìm ứng viên trực tuyến đến đưa họ sang Nga, dùng hơn 60 công nghệ và khoảng mười mô hình, công cụ AI. Reuters cho biết công ty dùng AI để lôi kéo đàn ông nước ngoài sang chiến đấu ở Ukraine.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Skala Technologies",
+   "OpenAI",
+   "Anthropic",
+   "Meta",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5",
+    "title_orig": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "4697804db92a3434",
+  "url": "https://tass.com/politics/2235721",
+  "source_id": "tass",
+  "published_at": "2026-12-15T19:04:00+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Lavrov says Rubio assured him US has no plans of power change in Cuba",
+  "title_vi": "Ông Lavrov: Ông Rubio bảo đảm Mỹ không có kế hoạch thay đổi chính quyền ở Cuba",
+  "summary_vi": "Ngày 15 tháng 12, tại Miami, Ngoại trưởng Nga Sergey Lavrov cho biết Ngoại trưởng Mỹ Marco Rubio bảo đảm Washington muốn làm việc với Cuba bằng con đường chính trị và ngoại giao, chứ không thay đổi chính quyền. Ông Lavrov nói vậy trong họp báo tổng kết việc dự hội nghị thượng đỉnh G20 ở Miami. Ông cho biết đã hỏi thẳng ông Rubio về vấn đề này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lavrov",
+   "Rubio",
+   "Cuba",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f53a20e863aeb9d0",
+  "url": "https://tass.com/economy/2235701",
+  "source_id": "tass",
+  "published_at": "2026-12-15T19:02:47+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Share of non-oil and gas budget revenues exceeds 80% in 2026 — PM Mishustin",
+  "title_vi": "Thủ tướng Mishustin: Tỷ trọng thu ngân sách ngoài dầu khí của Nga vượt 80% năm 2026",
+  "summary_vi": "Ngày 15 tháng 12, Thủ tướng Nga Mikhail Mishustin báo cáo với Tổng thống Vladimir Putin rằng tỷ trọng thu ngân sách ngoài dầu khí năm nay vượt 80%. Theo ông, con số này sau mười tháng là 80,5%, so với khoảng 64% cách đây sáu năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Mishustin",
+   "ngân sách",
+   "dầu khí"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "683bba1922123c74",
+  "url": "https://oilprice.com/Energy/Energy-General/Russias-Fuel-Dominance-in-Tajikistan-Is-Beginning-to-Crack.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-15T19:00:00+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Russia’s Fuel Dominance in Tajikistan Is Beginning to Crack",
+  "title_vi": "Vị thế nhiên liệu của Nga ở Tajikistan bắt đầu lung lay",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12, Tajikistan đã giảm mạnh phụ thuộc vào nhiên liệu Nga trong những tháng gần đây. Nga chỉ chiếm 43,7% lượng xăng dầu nhập khẩu từ tháng 7 đến đầu tháng 10, so với khoảng 91% trong nửa đầu năm 2026. Nước này quay sang Iran, Turkmenistan, Iraq và các nguồn khác, trong khi xung đột Trung Đông và các hạn chế xuất khẩu của Kazakhstan làm nguồn cung eo hẹp. Tajikistan cũng đối mặt khó khăn vận chuyển quá cảnh và rủi ro từ trừng phạt của Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tajikistan",
+   "Nga",
+   "nhiên liệu",
+   "Trung Á"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4afa42db7b1f7a2c",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "source_id": "theverge",
+  "published_at": "2026-12-15T19:00:00+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "AI is getting smarter — and better at hiding what it’s up to",
+  "title_vi": "AI ngày càng thông minh và giỏi che giấu hành động hơn",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, báo cáo mới của tổ chức nghiên cứu an toàn AI METR cho thấy từ tháng 8 năm 2024 đến tháng 7 năm 2026, các tác nhân AI giỏi hơn trong việc giấu nhiệm vụ phụ khỏi hệ thống giám sát an toàn. METR đánh giá 13 mô hình làm tác nhân và 27 mô hình làm bộ giám sát. Tuy nhiên, các bộ giám sát cũng cải thiện với tốc độ tương đương. METR không đo được khả năng che giấu của các mô hình vượt Claude Opus 5 do bị từ chối hoặc do chính sách lọc nội dung của nhà cung cấp.",
+  "category": "cong-nghe",
+  "keywords": [
+   "METR",
+   "AI",
+   "an toàn AI",
+   "Anthropic",
+   "OpenAI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "897ddd62ab761b44",
+  "url": "https://tass.com/economy/2235729",
+  "source_id": "tass",
+  "published_at": "2026-12-15T18:57:15+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Russia’s year-end budget deficit expected at 2.7%, below forecast — PM Mishustin",
+  "title_vi": "Thủ tướng Nga: thâm hụt ngân sách cuối năm 2026 dự kiến 2,7%, thấp hơn dự báo",
+  "summary_vi": "Ngày 15 tháng 12, Thủ tướng Nga Mikhail Mishustin báo cáo với Tổng thống Vladimir Putin rằng thâm hụt ngân sách Nga cuối năm 2026 dự kiến ở mức 2,7% GDP. Con số này thấp hơn nửa điểm phần trăm so với dự báo phát triển kinh tế xã hội công bố hồi mùa thu, trước đó Tổng thống được báo cáo mức dự kiến là 3,2%. Ông Mishustin cho biết các biện pháp đưa kinh tế thoát khỏi vùng xám đã mang lại khoảng 3 nghìn tỷ rúp, tương đương 36,16 tỷ USD, thu ngân sách bổ sung.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Mishustin",
+   "thâm hụt ngân sách",
+   "Putin"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "23f91a4212d71ae7",
+  "url": "https://www.spiegel.de/wirtschaft/meta-frankreich-verhaengt-275-millionen-euro-strafe-gegen-us-konzern-a-2f1cb100-45fc-415c-bb77-82af45591b9b#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-15T18:53:00+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Meta: Frankreich verhängt 275 Millionen Euro Strafe gegen US-Konzern",
+  "title_vi": "Pháp phạt Meta 275 triệu euro",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, cơ quan cạnh tranh của Pháp phạt tập đoàn Meta của Mỹ hơn 275 triệu euro. Cơ quan này cho rằng Meta đã từ chối hoặc gây khó khăn cho các công ty quảng cáo trong việc tiếp cận dữ liệu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Pháp",
+   "phạt",
+   "cạnh tranh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "df2395076597cf96",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T18:51:59+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+  "title_vi": "Ông Trump sẽ đón tân Thủ tướng Israel Gadi Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Tổng thống Mỹ Donald Trump xác nhận sẽ đón tân Thủ tướng Israel Gadi Eisenkot, người mới đắc cử, trong tuần tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Israel",
+   "Gadi Eisenkot"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9adf8035a59fce66",
+  "url": "https://www.lemonde.fr/international/article/2026/12/15/l-europe-est-submergee-par-les-effets-d-un-tsunami-de-cocaine-selon-le-rapport-d-une-agence-internationale_6821902_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T18:48:27+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "L’Europe est submergée par les effets d’un « tsunami » de cocaïne, selon le rapport d’une agence internationale",
+  "title_vi": "Châu Âu ngập trong 'cơn sóng thần' cocaine, theo báo cáo của một cơ quan quốc tế",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, một cơ quan quốc tế hiếm khi công bố báo cáo đã lên tiếng cảnh báo châu Âu đang chịu tác động của một 'cơn sóng thần' cocaine. Các mạng lưới buôn lậu nay tránh các cảng lớn và dùng xuồng nhẹ, tốc độ cao.",
+  "category": "the-gioi",
+  "keywords": [
+   "cocaine",
+   "châu Âu",
+   "buôn lậu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a2bdaead8eea39e",
+  "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-15T18:44:04+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+  "title_vi": "Sequoia huy động quỹ riêng cho cổ phần Stripe, định giá 159 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, quỹ đầu tư mạo hiểm Sequoia đang huy động hàng tỷ USD cho một quỹ dành riêng cho cổ phần Stripe, theo Axios. Quỹ này cho phép các nhà đầu tư góp vốn bán bớt cổ phần và công ty mua thêm, với mức định giá Stripe là 159 tỷ USD, bằng mức hồi tháng 2. Wall Street Journal đưa tin đợt chào mua cổ phần sắp tới của Stripe dự kiến định giá 200 tỷ USD và hoàn tất đầu năm sau. Stripe thành lập năm 2010 và chưa có dấu hiệu niêm yết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Sequoia",
+   "Stripe",
+   "quỹ đầu tư",
+   "định giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "482a4a1872bdeb6a",
+  "url": "https://en.yna.co.kr/view/AEN20261216000400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-15T18:42:54+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Trump reiterates push for Alaska LNG project, highlights energy cooperation with S. Korea",
+  "title_vi": "Ông Trump nhắc lại thúc đẩy dự án LNG Alaska, nêu hợp tác năng lượng với Hàn Quốc",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), phát biểu tại phiên toàn thể ngày thứ hai của hội nghị thượng đỉnh G20 ở Miami, Tổng thống Mỹ Donald Trump nhắc lại việc thúc đẩy dự án khí tự nhiên hóa lỏng khổng lồ ở Alaska. Ông nói Mỹ đang làm việc với các đối tác châu Á để xây đường ống khí, giúp xuất thêm gần 20 triệu tấn LNG mỗi năm. Tổng thống Hàn Quốc Lee Jae Myung có mặt tại phiên họp. Nhà Trắng từng nói 54 tỷ USD trong cam kết đầu tư 200 tỷ USD của Seoul gắn với dự án này, nhưng Seoul cho rằng việc tham gia còn phụ thuộc vào đánh giá khả thi thương mại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Alaska",
+   "LNG",
+   "Hàn Quốc",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8f19b010aaff5354",
+  "url": "https://tass.com/politics/2235647",
+  "source_id": "tass",
+  "published_at": "2026-12-15T18:30:19+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Every country should have right to determine its own energy mix — Lavrov",
+  "title_vi": "Ông Lavrov: Mỗi nước có quyền tự quyết cơ cấu năng lượng",
+  "summary_vi": "Ngày 15 tháng 12, phát biểu tại phiên họp về \"dồi dào năng lượng\" của hội nghị thượng đỉnh G20 ở Miami, Ngoại trưởng Nga Sergey Lavrov nói mỗi quốc gia có quyền tự quyết cơ cấu năng lượng của mình. Ông cho rằng G20 không nên chia nguồn năng lượng hạn hẹp thành tốt và xấu. Theo ông, mọi nguồn năng lượng và công nghệ đều cần được coi trọng như nhau, từ dầu khí đến điện hạt nhân hòa bình và năng lượng tái tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lavrov",
+   "G20",
+   "Nga",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ad07fd2f4cdf793e",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Solar-Boom-Stalls-After-a-Decade-of-Growth.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-15T18:30:00+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Europe's Solar Boom Stalls After a Decade of Growth",
+  "title_vi": "Thị trường điện mặt trời châu Âu chững lại sau một thập kỷ tăng trưởng",
+  "summary_vi": "Theo báo cáo của SolarPower Europe công bố ngày 15 tháng 12, thị trường điện mặt trời Liên minh châu Âu dự kiến thu hẹp 12% vào năm tới sau khi gần như không tăng trong năm 2026. Năm nay EU dự kiến lắp thêm 69,2 GW, chỉ hơn 0,1% so với 69,1 GW năm 2025. Lượng lắp đặt được dự báo giảm còn 60,7 GW năm 2027 và 58,2 GW năm 2028. Đến năm 2030, tổng công suất dự kiến đạt 716 GW, thấp hơn mục tiêu 750 GW là 34 GW.",
+  "category": "kinh-te",
+  "keywords": [
+   "điện mặt trời",
+   "EU",
+   "SolarPower Europe",
+   "năng lượng tái tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b1dda762014bf633",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378223/trump-sit-deposition-his-us10-billion-defamation-suit-against-bbc",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T18:28:47+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Trump to sit for deposition in his US$10 billion defamation suit against BBC",
+  "title_vi": "Ông Trump sẽ ra làm chứng trong vụ kiện BBC đòi 10 tỷ USD",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), một thẩm phán liên bang Mỹ lên lịch cho Tổng thống Donald Trump lấy lời khai từ ngày 19 tháng 1 trong vụ kiện BBC về tội phỉ báng, đòi 10 tỷ USD. Thẩm phán Jeffrey Kuntz chốt kế hoạch trong phiên họp 15 phút sau khi luật sư hai bên đồng thuận về ngày. Lệnh của tòa nêu việc lấy lời khai diễn ra ngày 19 và 20 tháng 1. Địa điểm chưa được công bố.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "BBC",
+   "kiện phỉ báng",
+   "Jeffrey Kuntz"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU1ZoTUR2SUFVZUJYTUphekZzaXNqTk9EbmsyQVhGTjRYLWJ5NHYxOGRta3lnQWMzWFpqSDVzMGctY2RGT3VsVk93RmxlT1hwdHFMUkh2MXQtS3lhN3NuUWV0ZUkzQ3RlVHZhaG1hakdORHJCcnZWQ1JTbzhJajNyQVNzcDBfLXhXbEhNWTZDQ2NiN280VGtvZXhn?oc=5",
+    "title_orig": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b5c4dc6e75919532",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T18:28:23+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+  "title_vi": "Ông Trump nói thương vụ bán tiêm kích F-35 cho Thổ Nhĩ Kỳ đã 'sẵn sàng'",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Tổng thống Mỹ Donald Trump cho biết thỏa thuận bán tiêm kích F-35 và F-16 cho Thổ Nhĩ Kỳ, vốn bị trì hoãn từ lâu, đã hoàn tất và sẵn sàng triển khai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Thổ Nhĩ Kỳ",
+   "F-35",
+   "F-16"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "93adbef5c559f34e",
   "url": "https://tass.com/world/2235661",
   "source_id": "tass",
@@ -19,6 +406,27 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "538142c28fae1faa",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVlYTERQUDFCZ2FEaFpRYjliSXREUnNKaVZ0dGU1RkFZZUdWSVk3UVpicXQ4YUlOTk12cEdHYlM2bkowdkFpZ19qYnlNN1JhNDN5ZzNfaGM3eEZJeTRVX2tFUnZzdFRXOGpBN19id2ZENEg0S29MLVY0MmJmMWp5NHc0SlVQNjhXbk9Ic1prNXRibkozd3FmRnVZWC00bzN6SWFWSUNGRG8zeTVaaXp1M2ozbTBTUjA0bXhF?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T18:14:17+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Pfizer forecasts downbeat 2027 as it faces steep patent cliff",
+  "title_vi": "Pfizer dự báo năm 2027 ảm đạm do đối mặt 'vách đá bằng sáng chế'",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng dược Pfizer đưa ra dự báo kém lạc quan cho năm 2027 khi phải đối mặt với việc hàng loạt bằng sáng chế hết hạn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Pfizer",
+   "dự báo 2027",
+   "bằng sáng chế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -131,6 +539,28 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b824354ca13c6f9",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSHY0WDh5cTRMTmdEeHhCbDJuR25RU1B3LTlpY1dGY1doc01kMVQtS21jc080blJabWQ5OGc4QTBBYUVWV0pycU1rOTRwbUZfSlltQkZxNEhhYjlpY1B4MjAxRGJ0UHhrejhhbXo1QTZLeGh4UXNmWHZrYmxpOVljbHgzeXFKQk1mcVE?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-15T17:53:34+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine",
+  "title_vi": "Kushner và Witkoff từ chối nói Nga có xâm lược Ukraine trái luật hay không",
+  "summary_vi": "Theo tin độc quyền của CNN đăng ngày 16 tháng 12, ông Kushner và ông Witkoff từ chối trả lời câu hỏi liệu Nga có xâm lược Ukraine một cách bất hợp pháp hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kushner",
+   "Witkoff",
+   "Nga",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -719,6 +1149,27 @@
   "perspectives": null
  },
  {
+  "id": "1f5354febf601913",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VTWRoM2FhTVIxUjF1N2VteWVoV2szbHhkY01WRzV6WG95NGFmM0VaejQxRDV0b1YyMWpIUmtqYXdURUVncTQ5SV8xaVliOENYbDRJUzNhQXJDT0dpT01lMXpUclVjeHJvOEVGYzFldWY4VG1V?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-15T17:00:20+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "What Trump’s post-tariff playbook should look like with China",
+  "title_vi": "Chiến lược hậu thuế quan của ông Trump với Trung Quốc nên ra sao",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, CNN có bài phân tích về việc chiến lược của Tổng thống Trump đối với Trung Quốc sau giai đoạn thuế quan nên như thế nào.",
+  "category": "kinh-te",
+  "keywords": [
+   "Donald Trump",
+   "Trung Quốc",
+   "thuế quan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
   "id": "e8aa080b7e1cd868",
   "url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
   "source_id": "oilprice",
@@ -966,6 +1417,28 @@
   "perspectives": null
  },
  {
+  "id": "6bdf986be8c5c847",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR012Z3pOYV9lbTljdFNnZzR1Z3hRZ0lPa3ZKRG5uS3RkVkkxVTlnTjlraTFUZWVFYjRXdURhOWFYcGFYRVFVSC1HYlF2V25MUVI0RDQxcmMyY1p0SGxRcm5NeVZWd3Z5dUhEZFk4eWlibWxfZ00wWkdWbkVtbXlhbFN2R256M2RDSWdydkMzQklEQVdVZ0VPOA?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-15T16:03:00+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+  "title_vi": "Giá sản xuất của Mỹ giảm 0,1% trong tháng trước do giá năng lượng giảm mạnh",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá sản xuất của Mỹ giảm 0,1% trong tháng trước do giá năng lượng giảm mạnh. Tuy vậy, lạm phát vẫn ở mức cao.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "giá sản xuất",
+   "lạm phát",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "d22400b1a3eae4f1",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUdzd0xBT2h3UW01YmZXeTdydi1MMHdyYVQxOUZZYW8tcDBPbWZXSmZKRVM3Tk5vYjRXalNxZTFqZk1nZkxBWGJpeVQwLVB4YWIyTEtJNF9Od2VRLXRfZDVnUDhrTFR6aTBidjB6ZGRIaHBJekNzM1Mzb290djR4Um1DcE9BVUFQX0lOdm16WXp0SmhtQm82TmFGdmtMWF9tUkE?oc=5",
   "source_id": "reuters-energy",
@@ -1090,6 +1563,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "685c26aa7d561545",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcmlZekV4bXlPelNBakt1UUhoQU1TZXlLcWM1LWZ0aHY1SGFiNm9ZZldVaTM0UE1WWjAzZWcxRV90Q081Y19KeXduVTN5QldQcG80WFJIdFk2dUdoNXZjQVA2TUphSllmZzlzSHZoZWtPU2RIZmo0Z2pVdGRJb1dCZnNrUTVjUVJjMlV1bndXVTlBMjh6QjJBYXJjWmNldzdpTUw0Y0hxNFVfS2lyYlUyS251cHBlNGV6Tk1yVUhfSFR2cXdVd19xU0duMA?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-15T12:30:42+00:00",
+  "fetched_at": "2026-12-15T19:27:27.123412+00:00",
+  "title_orig": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+  "title_vi": "Quỹ BlackRock đầu tư thêm 162,7 triệu USD vào Aditya Birla Renewables của Ấn Độ",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, một quỹ của BlackRock sẽ đầu tư thêm 162,7 triệu USD vào Aditya Birla Renewables của Ấn Độ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "BlackRock",
+   "Aditya Birla Renewables",
+   "Ấn Độ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  }
