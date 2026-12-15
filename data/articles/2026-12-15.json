@@ -217,6 +217,21 @@
     "source_id": "tass",
     "url": "https://tass.com/politics/2235457",
     "title_orig": "Russia, Ukraine to hold prisoner exchange during two days — ombudswoman"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nga-ukraine-tien-hanh-dot-trao-doi-tu-binh-lon-nhat-tu-truoc-den-nay-100261215193900451.htm",
+    "title_orig": "Nga - Ukraine tiến hành đợt trao đổi tù binh lớn nhất từ trước đến nay"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+    "title_orig": "Russia and Ukraine begin largest prisoner swap of war"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378217/russia-and-ukraine-undertake-major-prisoner-swap-belarus",
+    "title_orig": "Russia and Ukraine undertake major prisoner swap in Belarus"
    }
   ],
   "focus": false,
@@ -2564,7 +2579,13 @@
    "giá rét"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trung-quoc-khan-truong-cuu-tro-nguoi-dan-vung-dong-dat-truoc-dot-ret-sau-post1154820.vnp",
+    "title_orig": "Trung Quốc khẩn trương cứu trợ người dân vùng động đất trước đợt rét sâu"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -3881,6 +3902,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
     "title_orig": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+    "title_orig": "Xi and Trump take centre stage on final day of G20 Miami summit"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/ckj05lzpq8yjo/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓"
    }
   ],
   "focus": false,
@@ -6164,6 +6195,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
     "title_orig": "Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources"
+   },
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "title_orig": "Nvidia reportedly pauses AI chip shipments to China"
    }
   ],
   "focus": false,
