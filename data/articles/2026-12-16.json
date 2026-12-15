@@ -1,5 +1,447 @@
 [
  {
+  "id": "bf2bc6da6e3ab94b",
+  "url": "https://www.france24.com/en/tv-shows/business/20261215-tesla-s-self-driving-system-wins-eu-wide-approval",
+  "source_id": "france24",
+  "published_at": "2026-12-15T22:18:38+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Tesla's self-driving system wins EU-wide approval",
+  "title_vi": "Hệ thống lái tự động của Tesla được EU chấp thuận",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, đa số đủ điều kiện các nước thành viên Liên minh châu Âu đã bỏ phiếu chấp thuận hệ thống lái tự động của Tesla, mở đường cho hãng mở rộng triển khai ở châu Âu. Tesla đã đổi tên phần mềm từ \"Full Self-Driving\" thành \"Assisted Driving\" để tránh khiến tài xế chủ quan. Cùng bản tin, di chúc của tỷ phú Warren Buffett cho thấy ông dành hàng triệu USD cho nhân viên lâu năm, bạn bè và người thân, còn phần lớn tài sản để lại cho từ thiện.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla",
+   "Liên minh châu Âu",
+   "lái tự động",
+   "Warren Buffett"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5258de3b54e252ea",
+  "url": "https://thanhnien.vn/my-bat-den-xanh-cho-may-bay-dan-dung-sieu-thanh-185261215202236698.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T22:18:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Mỹ bật đèn xanh cho máy bay dân dụng siêu thanh",
+  "title_vi": "Mỹ bật đèn xanh cho máy bay dân dụng siêu thanh",
+  "summary_vi": "Rạng sáng 16 tháng 12 (giờ Việt Nam), Hạ viện Mỹ nhất trí thông qua Đạo luật Hiện đại hóa hàng không siêu thanh bằng biểu quyết miệng, sau khi Thượng viện cũng thông qua vài ngày trước đó. Mỹ cấm máy bay thương mại siêu thanh bay trên đất liền từ tháng 4 năm 1973 do lo ngại tiếng nổ siêu thanh. Luật mới chuyển từ cấm sang đặt giới hạn tiếng ồn, yêu cầu Cơ quan Hàng không liên bang xây dựng tiêu chuẩn chứng nhận dựa trên tiếng ồn trong vòng 2 năm kể từ khi luật có hiệu lực.",
+  "category": "cong-nghe",
+  "keywords": [
+   "máy bay siêu thanh",
+   "Hạ viện Mỹ",
+   "FAA",
+   "tiếng ồn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7458c7cd16a9365d",
+  "url": "https://thanhnien.vn/toan-canh-cuoc-chien-chong-ma-tuy-nam-2026-kham-pha-gan-30000-vu-triet-xoa-gan-600-tu-diem-18526121600411403.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T22:10:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Toàn cảnh cuộc chiến chống ma túy năm 2026: Khám phá gần 30.000 vụ, triệt xóa gần 600 tụ điểm",
+  "title_vi": "Toàn cảnh cuộc chiến chống ma túy năm 2026: khám phá gần 30.000 vụ, triệt xóa gần 600 tụ điểm",
+  "summary_vi": "Chiều 15 tháng 12, tại hội nghị tổng kết của Cục Cảnh sát điều tra tội phạm về ma túy, Bộ Công an, đơn vị này cho biết năm 2026 lực lượng toàn quốc đã khám phá 29.877 vụ và bắt giữ 63.723 đối tượng. Lực lượng chức năng thu giữ hơn 4,4 tấn ma túy tổng hợp cùng nhiều loại ma túy và tiền chất khác. Gần 600 điểm tổ chức, chứa chấp sử dụng trái phép chất ma túy bị triệt xóa.",
+  "category": "thoi-su",
+  "keywords": [
+   "ma túy",
+   "Bộ Công an",
+   "C04",
+   "tội phạm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f9133378ea8808c3",
+  "url": "https://thanhnien.vn/tin-tuc-quoc-te-sang-1612-han-quoc-cho-toan-dan-dung-ai-mien-phi-18526121523081217.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T22:08:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Tin tức quốc tế sáng 16.12: Hàn Quốc cho toàn dân dùng AI miễn phí",
+  "title_vi": "Tin quốc tế sáng 16.12: Hàn Quốc cho toàn dân dùng AI miễn phí",
+  "summary_vi": "Ngày 15 tháng 12, Hàn Quốc triển khai chương trình \"AI cho mọi người\", do chính phủ hỗ trợ và cung cấp miễn phí cho toàn dân. Ba liên danh do SK Telecom, KT và Kakao dẫn đầu cung cấp các dịch vụ A.Dot All, Ieum Cube và Toktok Baksa. Người dùng có thể truy cập qua ứng dụng, web, điện thoại, tin nhắn hoặc truyền hình. Bản tin cũng nhắc việc Liên minh châu Âu muốn có quy định hạn chế dùng AI trong một số vấn đề tác động quyết định đến người lao động.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hàn Quốc",
+   "AI",
+   "SK Telecom",
+   "KT",
+   "Kakao"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7e283f7c8ca5ef06",
+  "url": "https://www.scmp.com/news/china/article/3378229/brazils-lula-floats-china-visit-business-leaders-after-xi-talks-miami",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T22:07:34+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Brazil’s Lula floats China visit with business leaders after Xi talks in Miami",
+  "title_vi": "Tổng thống Brazil Lula nhắc khả năng thăm Trung Quốc cùng doanh nghiệp sau cuộc gặp ông Tập",
+  "summary_vi": "Ngày 15 tháng 12, bên lề Hội nghị thượng đỉnh G20 tại khu golf của Tổng thống Mỹ Donald Trump ở Doral, gần Miami, Tổng thống Brazil Luiz Inacio Lula da Silva gặp Chủ tịch Trung Quốc Tập Cận Bình. Sau đó ông Lula cho biết có thể biến chuyến dự thượng đỉnh BRICS năm tới tại Trung Quốc thành chuyến thăm song phương cùng các doanh nghiệp hai nước. Ông xác nhận sẽ dự thượng đỉnh này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lula",
+   "Tập Cận Bình",
+   "BRICS",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6390cfabc0e5f2c8",
+  "url": "https://tass.com/society/2235841",
+  "source_id": "tass",
+  "published_at": "2026-12-15T22:07:01+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Aircraft carrying Russian service members returned from captivity lands in Moscow Region",
+  "title_vi": "Máy bay chở binh sĩ Nga được trao trả hạ cánh tại vùng Moskva",
+  "summary_vi": "Ngày 15 tháng 12, theo Bộ Quốc phòng Nga, 500 binh sĩ Nga được trao trả từ lãnh thổ do phía Ukraine kiểm soát. Đổi lại, Nga trao 500 tù binh Ukraine. Rạng sáng 16 tháng 12, theo phóng viên hãng tin TASS, các máy bay Il-76MD chở binh sĩ đã hạ cánh tại vùng Moskva. Bộ Quốc phòng Nga cho biết Các Tiểu vương quốc Ả Rập Thống nhất và Mỹ hỗ trợ trung gian nhân đạo cho việc này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "trao đổi tù binh",
+   "UAE",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "361dde2ed0d59973",
+  "url": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-15T22:06:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Germany: Success of AfD puts democracy to the test",
+  "title_vi": "Đức: Thành công của AfD thử thách nền dân chủ",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, ông Ulrich Siegmund của đảng Lựa chọn vì nước Đức (AfD) được bầu làm thủ hiến bang Saxony-Anhalt hồi tuần trước, trở thành chính trị gia cực hữu đầu tiên đứng đầu chính quyền một bang của Đức kể từ sau Thế chiến thứ hai. AfD giành gần 44% phiếu tại bang này hồi tháng 9. Cơ quan tình báo nội địa Đức xếp một số nhánh của đảng vào diện đe dọa dân chủ, nhưng đảng bác bỏ. Cộng đồng người nhập cư bày tỏ lo ngại, còn người ủng hộ AfD nêu các vấn đề như di cư, chiến sự Ukraine và chi phí năng lượng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "AfD",
+   "Saxony-Anhalt",
+   "Ulrich Siegmund"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "903165c11ce0ef61",
+  "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T22:03:24+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+  "title_vi": "Nhân viên di trú Mỹ bắn Alex Pretti bị truy tố tội giết người cấp độ hai",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Jesus Ochoa, 44 tuổi, nhân viên di trú Mỹ, bị truy tố tội giết người cấp độ hai. Ông bị cáo buộc bắn tám phát vào Alex Pretti, một y tá đang theo dõi hoạt động của các nhân viên di trú.",
+  "category": "the-gioi",
+  "keywords": [
+   "Alex Pretti",
+   "Jesus Ochoa",
+   "di trú Mỹ",
+   "giết người"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4a69a7612ef62839",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T22:00:42+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Residents return to wrecked homes after deadly Serbia factory blast",
+  "title_vi": "Cư dân Serbia trở về nhà hư hại sau vụ nổ nhà máy",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, cư dân thị trấn Baric của Serbia trở về những ngôi nhà bị phá hỏng sau vụ nổ nhà máy làm ít nhất 14 người chết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Baric",
+   "nổ nhà máy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f884a6d05e97d808",
+  "url": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T22:00:15+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+  "title_vi": "Cuộc đua AI Mỹ – Trung nóng lên: Bắc Kinh có chấp nhận vị trí thứ hai?",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, nhiều người ở Thung lũng Silicon và Washington xem đích thắng của cuộc đua AI Mỹ – Trung là ai đạt trí tuệ nhân tạo tổng quát trước. Một số nhà phân tích cho rằng Bắc Kinh chơi một cuộc chơi khác. Thay vì chạy đua tốn kém để làm các mô hình tiên tiến nhất, Trung Quốc ưu tiên nhanh chóng triển khai các hệ thống AI giá rẻ, mở trọng số.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI",
+   "Trung Quốc",
+   "Mỹ",
+   "AGI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4d4d6184a5b4196",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1c5UUswNldnQ0xBcEdTT1l2VXVIZlVNWHlOZ1RuYnlqXzFtMUVzS1RRWFY5NFFPVTFaUjZqcW5MemxFTzNTcVBSUEUwV3cyaTBtTm9nUUo2c0ZPTGp5cGh4bWU5M3dvV29JSjNsTWhnZUZlVjhpeXRlODBiYmdLaXAwSzlrVXJhSDctbXhWdFZjZWlGdkhMTnp3S3BRbnNBRERjUW5CT0l2Rnc1TFdON3RwWk8?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T22:00:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 16/12: Giá dầu giảm nhẹ do lo ngại nguồn cung dư thừa",
+  "title_vi": "Giá dầu thế giới giảm nhẹ do lo ngại nguồn cung dư thừa",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá dầu thế giới giảm nhẹ do lo ngại nguồn cung dư thừa. Đây là bản tin giá xăng dầu cập nhật ngày 16 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "xăng dầu",
+   "nguồn cung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "fa509258a7108317",
+  "url": "http://www.asahi.com/articles/ASVDH35N8VDHULFA020M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-15T22:00:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "非常時は外国船を日本籍に 「チャーターイン制度」導入へ法改正検討",
+  "title_vi": "Nhật Bản xem xét sửa luật để đưa tàu nước ngoài mang quốc tịch Nhật khi khẩn cấp",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Nhật Bản xem xét sửa luật để đưa vào chế độ thuê tàu, cho phép tàu nước ngoài mang quốc tịch Nhật trong tình huống khẩn cấp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "tàu nước ngoài",
+   "sửa luật"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0e250351e66fdcd",
+  "url": "https://thanhnien.vn/no-luc-thuc-day-hoa-binh-cho-xung-dot-ukraine-185261215210648459.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T22:00:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Nỗ lực thúc đẩy hòa bình cho xung đột Ukraine",
+  "title_vi": "Nỗ lực thúc đẩy hòa bình cho xung đột Ukraine",
+  "summary_vi": "Ngày 15 tháng 12, Nga và Ukraine mỗi bên trao đổi 501 tù binh tại cửa khẩu Novaya Guta giữa Belarus và Ukraine, hoạt động kéo dài hai ngày 15 và 16 tháng 12. Bộ Quốc phòng Nga cho biết sẽ ngừng bắn ba đợt: từ ngày 24 đến 26 tháng 12, từ ngày 31 tháng 12 năm 2026 đến 2 tháng 1 năm 2027, và từ ngày 6 đến 8 tháng 1 năm 2027. Tổng thống Ukraine Volodymyr Zelensky xác nhận thỏa thuận, còn Tổng thống Mỹ Donald Trump cho biết Mỹ sẽ tiếp tục nỗ lực hướng tới hòa bình. Tổng thống Nga Vladimir Putin nói vấn đề then chốt là quyền tự quyết của người dân Donbass.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "trao đổi tù binh",
+   "Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "f4a76250008892e7",
+  "url": "http://www.asahi.com/articles/ASVDH3GQTVDHULFA012M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-15T22:00:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "高市政権の「責任ある積極財政」 高成長頼みの思惑にはらむ危うさ",
+  "title_vi": "Chính sách tài khóa \"chủ động có trách nhiệm\" của chính quyền Thủ tướng Takaichi và rủi ro khi trông cậy vào tăng trưởng cao",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, báo Asahi Shimbun của Nhật Bản có bài phân tích về chính sách tài khóa \"chủ động có trách nhiệm\" của chính quyền bà Takaichi. Theo tiêu đề, bài chỉ ra những rủi ro tiềm ẩn khi chính sách này dựa vào kỳ vọng tăng trưởng cao.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "Takaichi",
+   "chính sách tài khóa",
+   "tăng trưởng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea03eca1a40f4c64",
+  "url": "https://tass.com/politics/2235839",
+  "source_id": "tass",
+  "published_at": "2026-12-15T21:58:33+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Lavrov says he discussed Cuba with Rubio on G20 summit sidelines",
+  "title_vi": "Ông Lavrov nói đã thảo luận về Cuba với ông Rubio bên lề thượng đỉnh G20",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Ngoại trưởng Nga Sergey Lavrov cho biết ngày 15 tháng 12 ông đã trao đổi thẳng thắn về Cuba với Ngoại trưởng Mỹ Marco Rubio bên lề thượng đỉnh G20 tại Miami. Ông Lavrov nói đã nêu việc Nga viện trợ nhân đạo dầu diesel cho Cuba và nhắc văn kiện được ông Putin, ông Trump và ông Tập Cận Bình thông qua tại Thâm Quyến, kêu gọi mọi nước được tiếp cận tự do nguồn năng lượng. TASS nêu rằng Mỹ cấm vận Cuba từ đầu những năm 1960 và siết chặt hơn từ đầu năm nay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lavrov",
+   "Rubio",
+   "Cuba",
+   "G20",
+   "Miami"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "838976c249a33929",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-15T21:58:31+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "US Crude Oil Inventories Drop Despite Expected Build",
+  "title_vi": "Tồn kho dầu thô Mỹ giảm bất ngờ",
+  "summary_vi": "Theo Viện Dầu mỏ Mỹ, trong tuần kết thúc ngày 11 tháng 12, tồn kho dầu thô Mỹ giảm 1,432 triệu thùng, trong khi giới phân tích dự báo tăng 500.000 thùng. Kho dự trữ chiến lược giảm thêm 4 triệu thùng, còn 263,1 triệu thùng. Chiều 15 tháng 12 (giờ Mỹ), dầu Brent giảm 1,96% xuống 83,12 USD một thùng, dầu WTI giảm 1,42% xuống 77,10 USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "tồn kho dầu thô",
+   "Mỹ",
+   "API",
+   "giá dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b0089d30921a2dd7",
+  "url": "https://en.yna.co.kr/view/AEN20261216000952315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-15T21:49:19+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "(2nd LD) Lee calls for China's 'constructive' role for peace on Korean Peninsula in meeting with Xi",
+  "title_vi": "Tổng thống Lee kêu gọi Trung Quốc đóng vai trò xây dựng vì hòa bình bán đảo Triều Tiên",
+  "summary_vi": "Ngày 15 tháng 12, bên lề Hội nghị thượng đỉnh G20 ở Miami, Tổng thống Hàn Quốc Lee Jae Myung hội đàm với Chủ tịch Trung Quốc Tập Cận Bình. Ông Lee nhấn mạnh vai trò xây dựng của Trung Quốc đối với hòa bình trên bán đảo Triều Tiên. Ông Tập cam kết nỗ lực thiện chí thúc đẩy hòa bình và ổn định khu vực, đồng thời sẵn sàng nâng quan hệ song phương lên tầm cao mới. Cuộc gặp diễn ra khoảng hai tuần sau khi ông Tập hội đàm với nhà lãnh đạo Triều Tiên Kim Jong-un tại Bắc Kinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Tập Cận Bình",
+   "Hàn Quốc",
+   "Trung Quốc",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9a44930583e208fb",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T21:36:53+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Who’s in control of the Strait of Hormuz?",
+  "title_vi": "Ai đang kiểm soát eo biển Hormuz?",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, cả Iran và Mỹ đều tuyên bố mình đang kiểm soát eo biển Hormuz, tuyến đường thủy có tính chiến lược. Bài của Al Jazeera đặt câu hỏi thực tế ai nắm quyền kiểm soát tuyến đường này.",
+  "category": "the-gioi",
+  "keywords": [
+   "eo biển Hormuz",
+   "Iran",
+   "Mỹ"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "8d5a4eacb119b2ec",
+  "url": "https://tass.com/politics/2235833",
+  "source_id": "tass",
+  "published_at": "2026-12-15T21:33:01+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "US refrains from including 'Ukrainized' provisions in G20 final declaration — Lavrov",
+  "title_vi": "Ông Lavrov: Mỹ không đưa nội dung \"Ukraine hóa\" vào tuyên bố chung G20",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Ngoại trưởng Nga Sergey Lavrov nói tại họp báo tổng kết thượng đỉnh G20 ở Miami rằng Mỹ đã bác bỏ việc đưa các nội dung chính trị hóa và \"Ukraine hóa\" vào tuyên bố chung. Ông cho biết phía châu Âu đã cố đưa những nội dung này vào. Ông Lavrov nói tinh thần đối thoại ở Miami cho thấy vẫn có cơ hội tiếp tục dùng G20 trong tương lai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lavrov",
+   "G20",
+   "Miami",
+   "Mỹ",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2c1cf366139789f4",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-15T21:27:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+  "title_vi": "Mỹ phê duyệt xét nghiệm máu tầm soát ung thư ở người khỏe mạnh",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng tin AP cho biết Cục Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) vừa phê duyệt một xét nghiệm máu có thể tìm dấu hiệu ung thư ở người khỏe mạnh. Bài đặt câu hỏi liệu người dân có nên làm xét nghiệm này hay không.",
+  "category": "suc-khoe",
+  "keywords": [
+   "FDA",
+   "xét nghiệm máu",
+   "ung thư",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "00c36cc534abe231",
   "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
   "source_id": "france24",
@@ -44,6 +486,28 @@
    "liên minh"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "41466da8dacc45de",
+  "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T21:24:55+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+  "title_vi": "Chiến sự Sudan có thể lan rộng sang vùng Sừng châu Phi?",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Sudan cáo buộc Ethiopia hậu thuẫn việc Lực lượng Hỗ trợ nhanh RSF tập trung quân dọc biên giới. Ai Cập cảnh báo an ninh của chính nước này đang bị đe dọa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "RSF",
+   "Ai Cập"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -112,6 +576,27 @@
    "G20"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6ca52b66713869be",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YQ25pbTVWUFNjZ29oZXZpRFBzSTJUbnFwZENKWGw3NC1MTkxub19DRHBkZUQ1R3cyVktldlRyeTBUUjhudUN6cEV5MkFxbEdVWm9EcmltXzVSV2FfREF6ZTRPaHk?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-15T21:19:50+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "The Dow just wiped out its 2026 gains",
+  "title_vi": "Chỉ số Dow Jones xóa sạch mức tăng của năm 2026",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, chỉ số Dow Jones của Mỹ đã xóa sạch toàn bộ mức tăng trong năm 2026.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Dow Jones",
+   "chứng khoán Mỹ",
+   "2026"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -252,6 +737,28 @@
   "perspectives": null
  },
  {
+  "id": "b9ebaf86b152cfb5",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXJiRjVBRE1HY3pNSDF4UEpMcHViR2YxeU1PQ1h0VHNMTWZOOUwtTThkVkNpOGV1ZUFtSVo1WjFUdk80eWhrQTZKdHBMMC0yclN0NllKeDdfYlpCSjJPRWFISm9ZMDZhMmdWc2NRWjVKVWdqcWRQTlVUY296cXcta1NaR2w1akRFNGJVRDcydUNZQVBxajcycTFGWmxaM3cydnRmLXd4YVAwMlZnVzY3YlFaYUVVVWJMWno4?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T20:36:10+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "EXCLUSIVE: Russia had no successful offensives on Ukraine's front in 2026, Zelenskiy says",
+  "title_vi": "Ông Zelensky: Nga không có cuộc tấn công thành công nào trên mặt trận Ukraine năm 2026",
+  "summary_vi": "Theo tin độc quyền của Reuters đăng ngày 16 tháng 12, Tổng thống Ukraine Volodymyr Zelensky cho biết Nga không có cuộc tấn công thành công nào trên mặt trận của Ukraine trong năm 2026.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Ukraine",
+   "Nga",
+   "mặt trận"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "3fdb25e3299d6aae",
   "url": "https://en.yna.co.kr/view/AEN20261216000700315",
   "source_id": "yonhap",
@@ -361,6 +868,27 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e75e9065307b67d2",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DVUktdmtpQ21CM1htYnhiZ0pTWG9qQkZKSzBJTF9ia2lIUS1zVTZkUkdTcUFUeU9Nb2lHUGhtc1k0enpkZW5FaTdzTUszcWtNYW9j?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T20:05:53+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Phát triển thị trường xăng, dầu minh bạch, ổn định và có trách nhiệm",
+  "title_vi": "Phát triển thị trường xăng, dầu minh bạch, ổn định và có trách nhiệm",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, bài viết đề cập việc phát triển thị trường xăng dầu theo hướng minh bạch, ổn định và có trách nhiệm.",
+  "category": "thoi-su",
+  "keywords": [
+   "thị trường xăng dầu",
+   "minh bạch",
+   "ổn định"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -824,6 +1352,27 @@
    "OpenAI"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "420c3a750d8561fb",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T18:59:18+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Iraq PM orders disbandment of three Kataib Hezbollah-linked brigades",
+  "title_vi": "Thủ tướng Iraq ra lệnh giải thể ba lữ đoàn liên quan Kataib Hezbollah",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Thủ tướng Iraq ra lệnh giải thể ba lữ đoàn có liên hệ với lực lượng Kataib Hezbollah.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Kataib Hezbollah",
+   "giải thể"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1735,7 +2284,13 @@
    "Canada Brazil Mexico"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+    "title_orig": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -2455,6 +3010,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "7577e021e58e2e6d",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUVZmNFlkeDFJS01CRXdHYzVrRlA0QVpVRGNPblp1XzFzcjZSelJBNTFnUEtMYzBmcjltSXNVVWI3YXlzRlZXeHVnN2lTYzhqdkh4cmtVcHlLUUxJODUwRmZBVmhnRlpIM25YMzNnV0g5MjdNQjF3OWFNbHpaMWcyckwzOXJGRlQwc1Nj?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-15T13:24:00+00:00",
+  "fetched_at": "2026-12-15T22:27:25.761630+00:00",
+  "title_orig": "Two aircraft collide on JFK tarmac",
+  "title_vi": "Hai máy bay va chạm trên đường băng sân bay JFK",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12 (giờ Việt Nam), CNN đưa tin hai máy bay đã va chạm với nhau trên đường băng sân bay quốc tế JFK ở New York.",
+  "category": "the-gioi",
+  "keywords": [
+   "JFK",
+   "New York",
+   "máy bay",
+   "va chạm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
