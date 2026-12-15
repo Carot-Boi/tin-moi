@@ -1,5 +1,376 @@
 [
  {
+  "id": "08b5da26e93fa069",
+  "url": "https://vtv.vn/chien-luoc-nao-cho-doanh-nghiep-viet-trong-cuoc-choi-thuong-mai-dien-tu-xuyen-bien-gioi-800-ty-usd-100261214163620831.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T04:27:34.393941+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Chiến lược nào cho doanh nghiệp Việt trong \"cuộc chơi\" thương mại điện tử xuyên biên giới 800 tỷ USD?",
+  "title_vi": "Chiến lược nào cho doanh nghiệp Việt trong thương mại điện tử xuyên biên giới",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, thương mại điện tử xuyên biên giới toàn cầu năm 2025 đạt khoảng 800 tỷ USD, dự báo tăng 25 đến 30 phần trăm mỗi năm đến năm 2030. Tại Việt Nam, bán lẻ trực tuyến năm 2025 đạt khoảng 31 tỷ USD, còn xuất nhập khẩu qua thương mại điện tử khoảng 4,45 tỷ USD. Doanh nghiệp còn phải giải quyết các bài toán về cạnh tranh, logistics và tiêu chuẩn hàng hóa.",
+  "category": "kinh-te",
+  "keywords": [
+   "thương mại điện tử",
+   "xuyên biên giới",
+   "doanh nghiệp Việt",
+   "Bộ Công Thương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e5e060a871d610dc",
+  "url": "https://vtv.vn/meta-khoi-phuc-cac-nen-tang-sau-su-co-dien-rong-100261215062821834.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T04:27:34.393941+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Meta khôi phục các nền tảng sau sự cố diện rộng",
+  "title_vi": "Meta khôi phục các nền tảng sau sự cố diện rộng",
+  "summary_vi": "Ngày 14 tháng 12, hàng loạt nền tảng của tập đoàn công nghệ Meta, gồm Facebook, Instagram và WhatsApp, gặp sự cố trên diện rộng, ảnh hưởng đến liên lạc và kinh doanh của nhiều người dùng. Theo trang theo dõi sự cố Downdetector, số lượt báo lỗi trên riêng Instagram tại Mỹ có thời điểm vượt 32.900. Meta xác nhận một số công cụ tiếp thị trên WhatsApp Business và hệ thống quản lý quảng cáo trên Facebook bị ảnh hưởng nghiêm trọng. Đến chiều cùng ngày theo giờ Việt Nam, phần lớn dịch vụ đã hoạt động trở lại, nhưng Meta chưa công bố nguyên nhân.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Facebook",
+   "Instagram",
+   "WhatsApp",
+   "sự cố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "327d0783c458cf7a",
+  "url": "https://vtv.vn/viet-nam-tiep-tuc-hut-manh-von-fdi-100261215094806922.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T04:27:34.393941+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Việt Nam tiếp tục hút mạnh vốn FDI",
+  "title_vi": "Việt Nam tiếp tục hút mạnh vốn FDI",
+  "summary_vi": "Theo thông tin công bố ngày 14 tháng 12, Tập đoàn AEON của Nhật Bản dự kiến đầu tư thêm khoảng 2 tỷ USD vào Việt Nam đến năm 2030, sau khi đã đầu tư lũy kế khoảng 2 tỷ USD kể từ năm 2008. AEON dự kiến dành khoảng 60% vốn đầu tư tại khu vực ASEAN cho Việt Nam, tập trung vào mô hình kinh doanh, chuỗi cung ứng và chuyển đổi số. Năm 2027, tập đoàn dự kiến khai trương hai trung tâm mua sắm tại Phủ Lý, Ninh Bình và Mỹ Tho, Đồng Tháp, cùng các cơ sở tại khu Tây Hồ Tây, Hà Nội. Tính đến ngày 30 tháng 11, tổng vốn đầu tư nước ngoài đăng ký vào Việt Nam đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ năm trước.",
+  "category": "kinh-te",
+  "keywords": [
+   "FDI",
+   "AEON",
+   "Việt Nam",
+   "bán lẻ",
+   "vốn đầu tư nước ngoài"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6f18f08c9ea6ff1",
+  "url": "https://asia.nikkei.com/economy/china-s-economy-falters-as-consumption-and-investment-weaken",
+  "source_id": "nikkei",
+  "published_at": "2026-12-15T04:27:33.405364+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "China's economy falters as consumption and investment weaken",
+  "title_vi": "Kinh tế Trung Quốc chững lại khi tiêu dùng và đầu tư suy yếu",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, báo Nikkei Asia cho biết kinh tế Trung Quốc chững lại do tiêu dùng và đầu tư suy yếu. Hãng tin Reuters cũng đưa tin kinh tế nước này đang chậm lại về cuối năm khi rủi ro thương mại gia tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "kinh tế",
+   "tiêu dùng",
+   "đầu tư"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5",
+    "title_orig": "China's economy limps towards year-end as trade risks mount"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50bd6adabdd79eea",
+  "url": "https://tuoitre.vn/cong-bo-di-chuc-ti-phu-warren-buffett-de-lai-tai-san-cho-ai-vi-sao-nu-phong-vien-cnbc-xuc-dong-100261215085213791.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-15T04:27:33.405364+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Công bố di chúc, tỉ phú Warren Buffett để lại tài sản cho ai, vì sao nữ phóng viên CNBC xúc động?",
+  "title_vi": "Công bố di chúc của tỉ phú Warren Buffett",
+  "summary_vi": "Ngày 15 tháng 12, Hãng tin AP công bố di chúc của tỉ phú Warren Buffett, người vừa qua đời hồi đầu tháng này. Di chúc được nộp lên tòa án địa phương ngày 11 tháng 12. Vợ ông nhận 100 triệu USD, mỗi người con nhận 20 triệu USD. Mỗi nhân viên đủ điều kiện tại trụ sở Berkshire Hathaway nhận ít nhất 100.000 USD. Cổ phiếu Berkshire trị giá hơn 153 tỉ USD sẽ được các con quyên góp từ thiện trong tám năm tới.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Warren Buffett",
+   "di chúc",
+   "Berkshire Hathaway",
+   "từ thiện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "881d668f28259b5b",
+  "url": "https://thanhnien.vn/toc-do-internet-viet-nam-top-7-the-gioi-nhanh-hon-trung-quoc-thai-lan-185261215111711051.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T04:26:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Tốc độ internet Việt Nam top 7 thế giới, nhanh hơn Trung Quốc, Thái Lan...",
+  "title_vi": "Tốc độ internet Việt Nam xếp thứ 7 thế giới",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Ookla xếp Việt Nam thứ 7 thế giới về tốc độ internet băng thông rộng cố định, với tốc độ tải xuống trung vị 320,28 Mbps vào tháng 10 năm 2026. Về internet di động, Việt Nam đứng thứ 11 trong 100 quốc gia và vùng lãnh thổ, đạt 196,17 Mbps. Trong Đông Nam Á, Singapore đứng đầu về băng thông rộng cố định.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Ookla",
+   "internet",
+   "Việt Nam",
+   "tốc độ mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "013a2d2213edc3a6",
+  "url": "https://thanhnien.vn/tham-muu-truong-khong-quan-my-lai-tiem-kich-chi-huy-uav-ban-muc-tieu-185261215104351503.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T04:23:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Tham mưu trưởng không quân Mỹ lái tiêm kích chỉ huy UAV bắn mục tiêu",
+  "title_vi": "Tham mưu trưởng Không quân Mỹ lái F-15EX chỉ huy UAV bắn mục tiêu thật",
+  "summary_vi": "Ngày 11 tháng 12, Không quân Mỹ thông báo hoàn tất đợt thử nghiệm Emerald Flag tại bang Florida. Tiêm kích F-15EX chở Tham mưu trưởng Ken Wilsbach đã chỉ huy máy bay không người lái YFQ-44 Fury phóng tên lửa AIM-120 trúng mục tiêu thật trên không. Đây là lần đầu loại UAV hộ tống này bắn đạn thật vào mục tiêu thực tế. Không quân Mỹ đặt mục tiêu có 500 máy bay chiến đấu bán tự hành vào năm 2032.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Không quân Mỹ",
+   "F-15EX",
+   "UAV",
+   "YFQ-44 Fury"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f0346694a5a2d331",
+  "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-15T04:16:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Venezuela grants amnesty to more than 1,000 detainees",
+  "title_vi": "Venezuela ân xá hơn 1.000 người bị giam giữ",
+  "summary_vi": "Ngày 14 tháng 12 (giờ địa phương), quyền Tổng thống Venezuela Delcy Rodriguez ân xá hơn 1.000 người, phần lớn bị truy tố vì các hành vi bạo lực và gây bất ổn chính trị. Bà cho biết khoảng 300 người trong số này đang bị giam. Bà Rodriguez lên nắm quyền sau khi Mỹ bắt ông Nicolas Maduro và chịu sức ép từ Mỹ phải thả người bị giam vì lý do chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "Delcy Rodriguez",
+   "ân xá",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9cfe54e076a7c60c",
+  "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-15T04:15:13+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+  "title_vi": "Ông Trump: Muốn chấm dứt chiến sự Ukraine cần cả hai bên, sau phát biểu của ông Putin tại G20",
+  "summary_vi": "Ngày 14 tháng 12 (giờ Mỹ), bên lề hội nghị thượng đỉnh G20 tại Miami, Tổng thống Mỹ Donald Trump nói muốn chấm dứt chiến sự ở Ukraine thì cần cả hai bên, và Tổng thống Zelensky cũng phải nỗ lực. Tổng thống Nga Vladimir Putin phát biểu qua video, phủ nhận việc Nga xâm lược Ukraine, ngay sau khi Thủ tướng Anh Andy Burnham nói ông Putin là người duy nhất có thể chấm dứt giết chóc. Tổng thống Ukraine Volodymyr Zelensky, người không được mời dự, nói chỉ có sức ép từ thế giới, trước hết từ Mỹ, mới chấm dứt được xung đột. Ngày 15 tháng 12 là ngày cuối của các cuộc làm việc tại Miami trước khi Anh nhận cương vị chủ tịch G20 năm tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Putin",
+   "Zelensky",
+   "G20",
+   "Ukraine"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "c79625b02aac8d84",
+  "url": "https://thanhnien.vn/quan-doi-israel-lan-dau-oanh-tac-hezbollah-duoi-thoi-tan-thu-tuong-185261215103739294.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T04:08:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Quân đội Israel lần đầu oanh tạc Hezbollah dưới thời tân thủ tướng",
+  "title_vi": "Israel không kích Hezbollah lần đầu dưới thời tân Thủ tướng Gadi Eisenkot",
+  "summary_vi": "Ngày 14 tháng 12, quân đội Israel cho biết đã tấn công cơ sở hạ tầng ngầm được cho là của Hezbollah tại vùng Bekaa, miền đông Lebanon, gồm nơi cất giữ vũ khí và địa điểm sản xuất tên lửa. Đây là lần đầu dưới thời Thủ tướng Gadi Eisenkot, vài ngày sau khi ông nhậm chức. Theo Reuters, Israel không cảnh báo sơ tán trước và chưa có báo cáo thương vong. Israel nói vẫn cam kết tuân thủ thỏa thuận ngừng bắn có hiệu lực từ tháng 6.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Hezbollah",
+   "Lebanon",
+   "Gadi Eisenkot"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7241cb5d1fa853c8",
+  "url": "https://tass.com/world/2235067",
+  "source_id": "tass",
+  "published_at": "2026-12-15T04:02:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Trump portrays Zelensky as main obstacle to peace in Ukraine at G20 — media",
+  "title_vi": "Ông Trump coi ông Zelensky là trở ngại chính cho hòa bình tại G20",
+  "summary_vi": "Ngày 15 tháng 12, TASS dẫn tin Washington Post cho biết tại hội nghị G20 ở Doral, bang Florida, Tổng thống Mỹ Donald Trump nói ông Zelensky quá cực đoan trong các yêu cầu. Ông Trump nói thêm rằng ông Zelensky cũng cần nỗ lực chấm dứt xung đột. Hội nghị diễn ra ngày 14 và 15 tháng 12, phía Nga do Ngoại trưởng Sergey Lavrov dẫn đầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Zelensky",
+   "G20",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b1c1196afabe5ee2",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZEpWSGhHdmNGdEd0XzRKMlhpNkhneFVIZXh3R2U0Ym16MFJ1dFFDUE50NEszamdyVERMWTRjcHVhVlFBYl9rQmJIWXB0bzJTY3dRTV9TVXR5REllRXJfbVpYZVBmM09NbUJqMkpsZkFmb0hHNzRNOEgycy02NHpERy15elA1NXgydXBzbXFGTXhqUXpZem5pX1VwcWc5emlSdzR6ZllQMkZNNXlURERiUUZ0c0xiRkl6cWpfdkQ1WVg1Qkt0bXRxOEM5d0JuTnVXZ1U2ZF80Wk1DWHc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T04:01:25+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Giá xăng dầu trưa hôm nay 15/12: Điều chỉnh trái chiều, có 2 mặt hàng chênh lệch hơn 2.000 đồng/lít",
+  "title_vi": "Giá xăng dầu trưa 15/12: Điều chỉnh trái chiều, 2 mặt hàng chênh lệch hơn 2.000 đồng/lít",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, giá xăng dầu trong nước được điều chỉnh trái chiều, trong đó có hai mặt hàng chênh lệch hơn 2.000 đồng mỗi lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "điều chỉnh giá"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "f6a92c82cbcb78b1",
+  "url": "https://thanhnien.vn/campuchia-thu-hoi-giay-phep-dinh-chi-hang-chuc-casino-18526121510245326.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T03:51:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Campuchia thu hồi giấy phép, đình chỉ hàng chục casino",
+  "title_vi": "Campuchia thu hồi giấy phép, đình chỉ hàng chục casino",
+  "summary_vi": "Ngày 15 tháng 12, báo Khmer Times đưa tin Ủy ban Quản lý cờ bạc thương mại Campuchia đã thu hồi giấy phép của 22 sòng bạc và đình chỉ 27 sòng bạc khác do vi phạm nghiêm trọng mà không khắc phục. Sihanoukville có 24 sòng bạc bị ảnh hưởng. Ủy ban chưa nêu vi phạm cụ thể hay thời hạn đình chỉ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Campuchia",
+   "casino",
+   "Sihanoukville",
+   "CGMC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9dccc754f2e330d",
+  "url": "https://www.vietnamplus.vn/apec-2027-co-hoi-quang-ba-nang-tam-vi-the-dat-nuoc-tren-truong-quoc-te-post1154680.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T03:50:57+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "APEC 2027: Cơ hội quảng bá, nâng tầm vị thế đất nước trên trường quốc tế",
+  "title_vi": "APEC 2027: Cơ hội quảng bá hình ảnh Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Việt Nam vừa tiếp nhận vai trò chủ nhà APEC 2027, lần thứ ba sau các năm 2006 và 2017. Phó Thủ tướng Phạm Thị Thanh Trà yêu cầu công nghiệp văn hóa năm 2027 tăng trưởng từ 12% trở lên. Công tác ngoại giao văn hóa phục vụ sự kiện đang được triển khai đồng bộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "APEC 2027",
+   "Việt Nam",
+   "văn hóa",
+   "Phạm Thị Thanh Trà"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "823d0f7e4d238012",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-lanh-dao-cac-nuoc-tai-hoi-nghi-thuong-dinh-g20-post1154675.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T03:30:18+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo các nước tại Hội nghị Thượng đỉnh G20",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo nhiều nước bên lề G20",
+  "summary_vi": "Ngày 14 tháng 12 (giờ địa phương), bên lề hội nghị thượng đỉnh G20 tại Miami, Mỹ, Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Indonesia, Tổng thống Kazakhstan, Tổng thống Kenya, Thủ tướng Italy và Hoàng Thái tử UAE. Tổng thống Indonesia Prabowo Subianto khẳng định sớm thăm Việt Nam, Tổng thống Kazakhstan Tokayev sẽ thăm Việt Nam trong năm 2027. Tổng thống Kenya mời ông Tô Lâm thăm cấp Nhà nước. Các bên nhất trí thúc đẩy hợp tác trên nhiều lĩnh vực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "G20",
+   "Miami",
+   "ngoại giao"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-gap-lanh-dao-cac-nuoc-tham-du-g20-20261215102758820.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo các nước tham dự G20"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa60d23249b2a78b",
+  "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T03:29:24+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
+  "title_vi": "Chứng khoán Hong Kong gần mức thấp nhất 3 tuần do lo ngại đầu tư AI và kinh tế Trung Quốc chậm",
+  "summary_vi": "Ngày 15 tháng 12, chứng khoán Hong Kong giảm, chỉ số Hang Seng mất 1,2% xuống 22.064,08 điểm vào lúc 11 giờ 26 giờ địa phương, gần mức chưa từng thấy từ ngày 25 tháng 11. Chỉ số Hang Seng Tech giảm 1,4%. Nguyên nhân là lo ngại về độ bền của hạ tầng trí tuệ nhân tạo và số liệu cho thấy kinh tế Trung Quốc vẫn chậm. Chỉ số CSI 300 ở đại lục giảm 0,3%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Hang Seng",
+   "chứng khoán Hong Kong",
+   "AI",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+    "title_orig": "Asia stocks near 3-week low as Oracle offers little relief to AI worries"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2d851c315bec6cae",
   "url": "https://tuoitre.vn/toa-dung-rap-khu-dat-1000m-xet-xu-ba-chu-nhat-nam-vu-lua-gan-5000-ti-cong-khai-ten-43000-bi-hai-100261215075713344.htm",
   "source_id": "tuoitre",
@@ -181,6 +552,28 @@
   "perspectives": null
  },
  {
+  "id": "0ee676b501f9d571",
+  "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T02:58:24+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "OpenAI launches AI interface for controlling computer by voice",
+  "title_vi": "OpenAI ra mắt giao diện AI điều khiển máy tính bằng giọng nói",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, OpenAI, công ty tạo ra ChatGPT, ra mắt giao diện AI tên Skydive để điều khiển máy tính bằng giọng nói. Công ty cho biết công cụ này hoạt động nhanh hơn hơn 10 lần so với khả năng sử dụng máy tính hiện có của họ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "Skydive",
+   "ChatGPT",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9ef8ef3e190ca30c",
   "url": "https://thanhnien.vn/gian-khoan-robot-duc-nui-lam-ham-dai-nhat-cao-toc-quy-nhon-pleiku-185261215085934714.htm",
   "source_id": "thanhnien",
@@ -241,6 +634,28 @@
    "Trung Quốc"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "896422b4735510dc",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3pJLWhDX21QRk5KWVplblA2bGpEdzJRODRMa05NQU1qRGJSR3hBNkV3ZzNoRjN0N3NIUEszbnVkYzE5elR4MWplejVGS0huSjJxcUNfN00tRHNuRERWMTh5QXRDR0IyUU8taDVyb2E5YUw5QzktY2lMeW9lZXJseHBCOTBIZC1zdmVMMWtUY2pmR081?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T02:37:22+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "China's new home prices fall again in November despite big-city gains",
+  "title_vi": "Giá nhà mới ở Trung Quốc tiếp tục giảm trong tháng 11 dù các thành phố lớn tăng",
+  "summary_vi": "Theo tin của Reuters đăng ngày 15 tháng 12, giá nhà mới ở Trung Quốc tiếp tục giảm trong tháng 11. Một số thành phố lớn vẫn ghi nhận mức tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "giá nhà",
+   "bất động sản",
+   "Reuters"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -561,6 +976,28 @@
   "perspectives": null
  },
  {
+  "id": "788d8ea249017ca1",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNHkxRXdPdDVZOUpQZjlEVFk3SlB6NHNxMVh2emI1b0w2UFZEdWFSVHdZSVJ5aGZJZlh1MS1OQmgzUFJkLTZBOUlMaTVQTHNFdFJiYm5ldlVyTmhBOUhkMnRnMEg5TlhpY3NST0E5QzFiY2U1MjVVVFlYaldfdFE3eVZlMEktWTBDYzc3S2l6ZGZ0Z2xk?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-15T02:22:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Hà Nội siết kiểm tra kinh doanh xăng dầu, LPG dịp Tết 2027",
+  "title_vi": "Hà Nội siết kiểm tra kinh doanh xăng dầu, LPG dịp Tết 2027",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Hà Nội tăng cường kiểm tra hoạt động kinh doanh xăng dầu và khí hóa lỏng LPG dịp Tết 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "xăng dầu",
+   "LPG",
+   "Tết 2027"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "74af5faa065e52cc",
   "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc",
@@ -795,6 +1232,28 @@
   "perspectives": null
  },
  {
+  "id": "10c480ecfe25b988",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdldvVlo0WDlINFNmZWc1bzhXSmlNUndCNW9DNFEwTC1mU2phd2wtMkR4cE9Ba2JRYUZZWE43UmdCMGRDSGw0dmx1TEJCY1pfaUNrTThjVGpydDBHVGplemtqSmVITXNLTm0yMnp2anM3SVp5U19YTzBKdmpQa2tSc0R0TEtzWFNRa25fTFJnOFZkaXdabGpXQ2Y1ODRNa2VnMlJIWm85aXlBaFgtb2hiejgxNmpQSFdpQm9UUXE1YUp3Y21BRTBnRkF0NDk1UQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T01:36:06+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
+  "title_vi": "Macquarie Technology ký hợp đồng thuê trung tâm dữ liệu 709,5 triệu USD với Anthropic, cổ phiếu tăng vọt",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Macquarie Technology đã ký hợp đồng cho Anthropic thuê một trung tâm dữ liệu trị giá 709,5 triệu USD. Cổ phiếu của công ty tăng mạnh sau thông tin này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Macquarie Technology",
+   "Anthropic",
+   "trung tâm dữ liệu",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c61f2a0a068fdddb",
   "url": "https://thanhnien.vn/gia-usd-hom-nay-15122026-dong-loat-lao-doc-cung-euro-bang-anh-185261215075811668.htm",
   "source_id": "thanhnien",
@@ -877,7 +1336,13 @@
    "tăng trưởng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/phat-bieu-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-phien-thao-luan-toan-the-cua-hoi-nghi-thuong-dinh-g20-post1154682.vnp",
+    "title_orig": "Phát biểu của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Phiên thảo luận toàn thể của Hội nghị Thượng đỉnh G20"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -948,6 +1413,40 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/noi-vu/ket-qua-danh-gia-co-the-dung-de-xep-lai-viec-xet-lai-luong-voi-cong-chuc-20261214223338607.htm",
     "title_orig": "Kết quả đánh giá có thể dùng để xếp lại việc, xét lại lương với công chức"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/lam-viec-tot-se-duoc-tra-luong-tuong-xung-100261208114612628.htm",
+    "title_orig": "Làm việc tốt sẽ được trả lương tương xứng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7b7934e1785f9843",
+  "url": "https://vnexpress.net/ong-trump-tuyen-bo-tho-nhi-ky-da-tu-bo-s-400-de-mua-f-35-5156179.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-15T01:24:57+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Ông Trump tuyên bố Thổ Nhĩ Kỳ 'đã từ bỏ S-400 để mua F-35'",
+  "title_vi": "Ông Trump nói Thổ Nhĩ Kỳ đã từ bỏ S-400 để mua F-35",
+  "summary_vi": "Ngày 14 tháng 12, bên lề hội nghị G20 tại Florida, Tổng thống Mỹ Donald Trump nói Thổ Nhĩ Kỳ đã đồng ý từ bỏ tổ hợp phòng không S-400 của Nga để mở đường mua tiêm kích F-35. Ông không nói S-400 sẽ được chuyển cho nước nào. Văn phòng Tổng thống Thổ Nhĩ Kỳ cho biết ông Erdogan hài lòng với tiến độ đối thoại về việc quay lại chương trình F-35. Giới chức Nga chưa bình luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Thổ Nhĩ Kỳ",
+   "S-400",
+   "F-35",
+   "Erdogan"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/tong-thong-trump-noi-tho-nhi-ky-dong-y-tu-bo-s-400-nga-de-mua-f-35-my-20261215100736024.htm",
+    "title_orig": "Tổng thống Trump nói Thổ Nhĩ Kỳ đồng ý “từ bỏ S-400 Nga để mua F-35 Mỹ”"
    }
   ],
   "focus": false,
@@ -1117,6 +1616,29 @@
   "perspectives": null
  },
  {
+  "id": "576233fd86fba1b7",
+  "url": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-15T01:05:01+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+  "title_vi": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+  "summary_vi": "Theo dữ liệu do hãng tin Reuters thu thập và xác thực ngày 14 tháng 12, gần 80 cơ quan chính phủ Mỹ, trong đó có NASA và Bộ Năng lượng, bị tấn công mạng quy mô lớn có hỗ trợ của AI. Chiến dịch khai thác lỗ hổng mới công bố ngày 8 tháng 12 trên phần mềm máy chủ web IIS của Microsoft. Vụ việc bị phát hiện khi hai tin tặc vô tình để lộ dữ liệu máy chủ tấn công. Tại NASA, tin tặc đã lấy thông tin đăng nhập và các tệp hộp thư. Bộ Năng lượng cho biết đang đánh giá mức độ ảnh hưởng, còn NASA từ chối bình luận.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "AI",
+   "NASA",
+   "Microsoft",
+   "Reuters"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "99204f4f5f692ee2",
   "url": "https://www.vietnamplus.vn/nhin-lai-the-gioi-nam-2026-xung-dot-nga-ukraine-trong-vung-xam-bat-dinh-post1154648.vnp",
   "source_id": "vietnamplus",
@@ -1219,6 +1741,28 @@
    "cổ đông"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c577f83857b58d52",
+  "url": "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-15T01:00:00+00:00",
+  "fetched_at": "2026-12-15T04:27:33.405364+00:00",
+  "title_orig": "Phó chủ tịch Apple chia sẻ lý do Siri AI có tiếng Việt sau hai tháng",
+  "title_vi": "Phó chủ tịch Apple nói về lý do Siri AI có tiếng Việt sau hai tháng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Siri AI chính thức hỗ trợ tiếng Việt trên các mẫu iPhone tương thích iOS 27.3. Phó chủ tịch cấp cao Apple Greg Joswiak nói với VnExpress rằng nhờ kiến trúc mới và sự ưu tiên thị trường Việt Nam, tiếng Việt có mặt chỉ sau 8 tuần, trong khi Siri thông thường mất 14 năm. Đây là ngôn ngữ thứ 7 của Siri AI. Siri AI hỗ trợ giọng Bắc, giọng Nam, nam và nữ, hiểu cả câu lệnh trộn tiếng Anh và tiếng Việt.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Apple",
+   "Siri AI",
+   "tiếng Việt",
+   "Greg Joswiak"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1621,7 +2165,13 @@
    "Hiệp định thương mại Việt – Mỹ"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-100261215084349464.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Pháp Emmanuel Macron"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -2251,6 +2801,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOUxaazUyN2lKRTJyS21aN1d0c2F4S0pGNnJ4bGVHLW5hSXhXekxHNTZoNVNGY3k0OGxnZmNSOEQ1ZjFmMkZKSGhGZ2hqQmwtT3dBSHJtUkliR2VTNkl3TVlqaUd5QnphZDFGeVlPdWpEZ1FXWDNOcS1IVlRxSzhnb2JjazFScG5pWThuUjJCVHhzY0hVd25yNg?oc=5",
     "title_orig": "Trump, Vietnamese president Lam sign trade agreement"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-mo-rong-khong-gian-hop-tac-viet-nam-hoa-ky-10026121510310494.htm",
+    "title_orig": "Ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng: Mở rộng không gian hợp tác Việt Nam - Hoa Kỳ"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "US signs trade deals with Vietnam and India at G20"
    }
   ],
   "focus": false,
