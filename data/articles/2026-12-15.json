@@ -1,5 +1,488 @@
 [
  {
+  "id": "3aa3cc113f7dbf12",
+  "url": "https://vtv.vn/viet-nam-hoa-ky-thuc-day-ky-ket-nghi-dinh-thu-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-100261215143708588.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-15T08:27:40.111349+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Việt Nam - Hoa Kỳ thúc đẩy ký kết Nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần",
+  "title_vi": "Việt Nam - Hoa Kỳ thúc đẩy ký Nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần",
+  "summary_vi": "Sáng 14 tháng 12 năm 2026 (giờ địa phương), tại Miami, Hoa Kỳ, Bộ trưởng Bộ Tài chính Ngô Văn Tuấn chủ trì tọa đàm doanh nghiệp Việt Nam - Hoa Kỳ bên lề Hội nghị thượng đỉnh G20. Nhiều doanh nghiệp Hoa Kỳ mong hai chính phủ đẩy nhanh việc ký Nghị định thư sửa đổi và hoàn tất thủ tục phê duyệt để hiệp định sớm có hiệu lực. Hiệp định được hai nước ký ngày 7 tháng 7 năm 2015 nhưng đến nay chưa có hiệu lực. Vấn đề này được các tập đoàn Hoa Kỳ, trong đó có Apple, quan tâm khi cân nhắc đầu tư tại Việt Nam.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định thuế",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "Ngô Văn Tuấn",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bc5a94de629bcd96",
+  "url": "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
+  "source_id": "nikkei",
+  "published_at": "2026-12-15T08:27:39.249671+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Why higher rates are not luring Japanese money home",
+  "title_vi": "Vì sao lãi suất cao hơn không kéo được tiền Nhật trở về nước",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, báo Nikkei Asia đặt câu hỏi vì sao lãi suất cao hơn không thu hút được dòng vốn của Nhật Bản quay về nước.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "lãi suất",
+   "dòng vốn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a54d97daca94f56a",
+  "url": "https://tass.com/economy/2235167",
+  "source_id": "tass",
+  "published_at": "2026-12-15T08:23:52+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "South Korean LNG imports from Russia record high in November 2026",
+  "title_vi": "Hàn Quốc nhập khí LNG từ Nga cao nhất trong 5 năm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Hàn Quốc nhập 396.000 tấn khí hóa lỏng từ Nga trong tháng 11, mức cao nhất kể từ tháng 11 năm 2021, theo phân tích của TASS từ dữ liệu hải quan. Tổng lượng LNG nhập khẩu tháng 11 là 3,2 triệu tấn, trị giá 2,95 tỷ USD, giảm 4% so với cùng kỳ. Úc và Mỹ là hai nhà cung cấp lớn nhất. Trong 11 tháng đầu năm 2026, nhập khẩu LNG của Hàn Quốc giảm 4% còn 40 triệu tấn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "LNG",
+   "Nga",
+   "nhập khẩu khí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f08ed7b4f093c1cf",
+  "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-phai-co-y-chi-ban-linh-va-thuc-luc-de-bao-ve-hoa-binh-post1154742.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T08:22:30+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn: Phải có ý chí, bản lĩnh và thực lực để bảo vệ hòa bình",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn: Phải có ý chí, bản lĩnh và thực lực để bảo vệ hòa bình",
+  "summary_vi": "Sáng 15 tháng 12, tại Hà Nội, Chủ tịch Quốc hội Trần Thanh Mẫn dự và phát biểu tại buổi gặp mặt cán bộ lão thành cách mạng, người có công và nhân chứng lịch sử nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến. Ông bày tỏ lòng biết ơn Chủ tịch Hồ Chí Minh, các anh hùng liệt sỹ và các thế hệ đã cống hiến cho đất nước. Ngày Toàn quốc kháng chiến là ngày 19 tháng 12 năm 1946.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Toàn quốc kháng chiến",
+   "Quốc hội",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a4d9fd335625672e",
+  "url": "https://www.vietnamplus.vn/tich-hop-trien-khai-cac-tien-ich-y-te-theo-doi-suc-khoe-tren-ung-dung-vneid-post1154736.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T08:20:42+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Tích hợp, triển khai các tiện ích y tế, theo dõi sức khỏe trên ứng dụng VNeID",
+  "title_vi": "Tích hợp tiện ích y tế, theo dõi sức khỏe trên ứng dụng VNeID",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, ngành Y tế đang triển khai Sổ sức khỏe điện tử trên ứng dụng VNeID, coi dữ liệu y tế là tài nguyên chiến lược. Theo Bộ Y tế, đến ngày 8 tháng 12 năm 2026, cổng dữ liệu sức khỏe đã ghi nhận 45.678.865 hồ sơ. Bộ triển khai Chiến dịch 100 ngày tạo lập, cập nhật sổ và cấp tài khoản quản trị cho 34 Sở Y tế. Dữ liệu chuẩn hóa, liên thông giúp nâng cao chẩn đoán, điều trị và hạn chế xét nghiệm trùng lặp.",
+  "category": "suc-khoe",
+  "keywords": [
+   "VNeID",
+   "Bộ Y tế",
+   "Sổ sức khỏe điện tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6681200bcb9375fd",
+  "url": "https://www.vietnamplus.vn/ha-noi-dat-muc-tieu-hoan-thanh-5-cau-qua-song-hong-truoc-apec-2027-post1154740.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T08:15:47+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Hà Nội đặt mục tiêu hoàn thành 5 cầu qua sông Hồng trước APEC 2027",
+  "title_vi": "Hà Nội đặt mục tiêu hoàn thành 5 cầu qua sông Hồng trước APEC 2027",
+  "summary_vi": "Sáng 15 tháng 12, tại hội nghị tổng kết của Ban Quản lý dự án đầu tư xây dựng công trình giao thông Hà Nội, thành phố đặt mục tiêu hoàn thành 5 trong 7 cầu qua sông Hồng trước Hội nghị APEC 2027. Hai cầu còn lại sẽ thông xe kỹ thuật và hoàn thành trong năm 2027. Cả 7 công trình đã xong cọc khoan nhồi các trụ cầu chính. Năm 2026, Ban được giao hơn 18.139 tỷ đồng vốn, giải ngân đến ngày 11 tháng 12 đạt hơn 15.103 tỷ đồng, bằng 83,24% kế hoạch.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "cầu sông Hồng",
+   "APEC 2027",
+   "Vành đai 4"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8e821ec4c27a7811",
+  "url": "https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+  "source_id": "scmp",
+  "published_at": "2026-12-15T08:09:24+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia",
+  "title_vi": "Hygon ra mắt chip AI mới và thiết kế siêu nút khi Mỹ siết hạn chế, Trung Quốc tìm cách thay Nvidia",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, công ty thiết kế chip Hygon Information Technology của Trung Quốc đã giới thiệu bộ xử lý trí tuệ nhân tạo mới mang tên DCU-4G. Chip đi kèm kiến trúc cụm tính toán thế hệ mới, được thiết kế để huấn luyện và vận hành các mô hình ngôn ngữ lớn, cũng như xử lý tác vụ phức tạp có nhiều tác tử AI. Động thái này góp phần thúc đẩy nỗ lực của Trung Quốc thu hẹp khoảng cách với các hãng chip hàng đầu và thay thế phần cứng Nvidia bị Mỹ hạn chế.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hygon",
+   "chip AI",
+   "Nvidia",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4cf8418d34ec538",
+  "url": "https://www.vietnamplus.vn/ngan-hang-chuyen-tu-canh-tranh-quy-mo-tin-dung-sang-hieu-qua-phan-bo-von-post1154733.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-15T08:08:43+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Ngân hàng chuyển từ cạnh tranh quy mô tín dụng sang hiệu quả phân bổ vốn",
+  "title_vi": "Ngân hàng chuyển từ cạnh tranh quy mô tín dụng sang hiệu quả phân bổ vốn",
+  "summary_vi": "Ngày 15 tháng 12, tại tọa đàm do Thời báo Ngân hàng tổ chức, các nhà quản lý và chuyên gia thảo luận về hiện đại hóa ngành ngân hàng. Họ cho rằng cần chuyển từ cho vay dựa vào tài sản bảo đảm sang dựa trên dữ liệu, dòng tiền và phương án kinh doanh. Theo Phó Giáo sư Phạm Thị Hoàng Anh, đến cuối tháng 11 năm 2026, tín dụng toàn hệ thống đạt 21,2 triệu tỷ đồng, tăng khoảng 14,4%. Ngân hàng cần chuyển từ cạnh tranh bằng quy mô tín dụng sang hiệu quả phân bổ vốn.",
+  "category": "kinh-te",
+  "keywords": [
+   "ngân hàng",
+   "tín dụng",
+   "Đào Minh Tú",
+   "hiện đại hóa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "24cc0d39098d798b",
+  "url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T08:00:12+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+  "title_vi": "Vai trò khu vực của Hezbollah thay đổi ra sao khi biểu tình nổ ra ở Beirut",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, các nhà phân tích cho rằng Hezbollah vẫn hoạt động ở Yemen và Syria. Tuy nhiên, quan hệ khu vực của lực lượng này đã thay đổi theo diễn biến mới. Tin đưa trong bối cảnh biểu tình diễn ra tại Beirut.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hezbollah",
+   "Beirut",
+   "Yemen",
+   "Syria"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "964129841be45c8e",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/15/en-allemagne-le-modele-de-l-industrie-automobile-remis-en-cause-apres-les-annonces-de-dizaines-de-milliers-de-suppressions-de-postes_6821797_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-15T08:00:02+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "En Allemagne, le modèle de l’industrie automobile remis en cause, après les annonces de dizaines de milliers de suppressions de postes",
+  "title_vi": "Ngành ô tô Đức bị đặt dấu hỏi sau loạt thông báo cắt giảm hàng chục nghìn việc làm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, ngành ô tô Đức đang trải qua biến động mang tính cơ cấu sau các thông báo cắt giảm hàng chục nghìn việc làm. Không chỉ các hãng xe lớn giảm nhân sự, các nhà cung ứng linh kiện và thầu phụ cũng chịu thiệt hại. Tờ Le Monde cho rằng biến động này kéo theo hệ quả nặng nề về chính trị và xã hội.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đức",
+   "ngành ô tô",
+   "cắt giảm việc làm",
+   "nhà cung ứng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b22adef4339567c0",
+  "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-15T07:53:41+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Hope and anguish as Indian miners remain trapped since Sunday",
+  "title_vi": "Hơn 50 thợ mỏ mắc kẹt sau vụ nổ mỏ than ở Tây Bengal, Ấn Độ",
+  "summary_vi": "Chiều tối 14 tháng 12, một vụ nổ xảy ra tại mỏ than Chinakuri-III ở huyện Paschim Bardhaman, bang Tây Bengal, Ấn Độ, khiến hơn 50 thợ mỏ mắc kẹt dưới lòng đất. Ngày 15 tháng 12, Thủ hiến bang Suvendhu Adhikari cho biết một thợ mỏ đã tử vong và 58 người còn mắc kẹt. Lực lượng cứu hộ gặp khó vì tầm nhìn kém và nồng độ khí độc cao. Cảnh sát đã lập án với đơn vị vận hành mỏ về tội sơ suất và bắt giữ hai quản lý của công ty. Số thương vong chính xác vẫn chưa rõ ràng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Tây Bengal",
+   "mỏ than",
+   "nổ mỏ",
+   "cứu hộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c1256bfcbeb339ed",
+  "url": "https://thanhnien.vn/du-an-dien-gio-hon-2700-ti-o-ca-mau-du-kien-phat-dien-giua-nam-2027-185261215122445087.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T07:53:00+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Dự án điện gió hơn 2.700 tỉ ở Cà Mau dự kiến phát điện giữa năm 2027",
+  "title_vi": "Cà Mau chấp thuận dự án điện gió hơn 2.700 tỉ đồng, dự kiến phát điện giữa năm 2027",
+  "summary_vi": "Ngày 15 tháng 12, Văn phòng UBND tỉnh Cà Mau cho biết Chủ tịch tỉnh đã chấp thuận Công ty cổ phần đầu tư thủy điện Sông Lam làm nhà đầu tư Nhà máy điện gió Ngọc Hiển - Tân Ân 1, tổng vốn hơn 2.714 tỉ đồng. Dự án dự kiến khởi công trong tháng 12 năm 2026 và vận hành thương mại vào tháng 6 năm 2027. Tỉnh cũng chấp thuận Công ty Eco Green làm nhà đầu tư dự án Ngọc Hiển - Tam Giang Tây, vốn 3.932 tỉ đồng. Ngoài ra, ngày 9 tháng 12, tỉnh chấp thuận chủ trương dự án Ngọc Hiển - Đất Mũi, vốn 2.546 tỉ đồng, công suất 67 MW.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cà Mau",
+   "điện gió",
+   "Sông Lam",
+   "Ngọc Hiển"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a469ec0b4c33164c",
+  "url": "https://thanhnien.vn/tong-quan-tuyen-metro-di-ngam-vuot-song-sau-nhat-tphcm-ky-luc-chua-tung-co-185261215142654816.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-15T07:52:00+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Tuyến metro đi ngầm vượt sông sâu nhất TP.HCM, kỷ lục chưa từng có",
+  "title_vi": "Tuyến metro Bến Thành - Thủ Thiêm sẽ vượt sông Sài Gòn ở độ sâu kỷ lục 41m",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, tuyến metro Bến Thành - Thủ Thiêm, thuộc tuyến metro số 2 ở TP.HCM, sẽ đi ngầm vượt sông Sài Gòn ở độ sâu 41m. Tuyến dài khoảng 6 km, có 6 nhà ga, khởi công ngày 28 tháng 4, tổng mức đầu tư hơn 36.700 tỉ đồng và dự kiến hoàn thành năm 2030. Đây là lần đầu tiên Việt Nam áp dụng công nghệ khoan hầm cân bằng áp lực dung dịch cho đoạn vượt sông. Ga Hàm Nghi sâu tới 33m, là ga ngầm sâu nhất mạng đường sắt đô thị TP.HCM.",
+  "category": "kinh-te",
+  "keywords": [
+   "metro",
+   "TP.HCM",
+   "Thủ Thiêm",
+   "khoan hầm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea63aaa52a20421a",
+  "url": "https://elpais.com/internacional/2026-12-15/tres-heridos-al-colisionar-dos-aeronaves-en-una-pista-del-aeropuerto-jfk-de-nueva-york.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-15T07:48:14+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Tres heridos al colisionar dos aeronaves en una pista del aeropuerto JFK de Nueva York",
+  "title_vi": "Hai máy bay va chạm trên đường băng sân bay JFK ở New York, ba người bị thương",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, hai máy bay đã va chạm trên một đường băng của sân bay JFK ở New York, khiến ba người bị thương. Theo CNN, hơn 140 nhân viên cứu hộ đang làm việc tại hiện trường.",
+  "category": "the-gioi",
+  "keywords": [
+   "JFK",
+   "New York",
+   "va chạm máy bay"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86d18265163e3110",
+  "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-15T07:42:28+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "'Some of them I do not like', Trump on G20 leaders",
+  "title_vi": "Ông Trump nói không ưa một số lãnh đạo G20 tại tiệc ở Mar-a-Lago",
+  "summary_vi": "Tối 14 tháng 12 (giờ Mỹ), Tổng thống Mỹ Donald Trump tổ chức tiệc tối G20 tại khu nghỉ dưỡng Mar-a-Lago ở Florida với các lãnh đạo thế giới và giới điều hành công nghệ. Trong bài phát biểu, ông nói nhìn chung họ là những người tuyệt vời nhưng có một số người ông không ưa. Ông không nêu tên ai. Dự tiệc có Elon Musk, Giám đốc OpenAI Sam Altman và Giám đốc Palantir Alex Karp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "G20",
+   "Mar-a-Lago",
+   "Elon Musk"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e33f58c2b64ca289",
+  "url": "https://tass.com/economy/2235139",
+  "source_id": "tass",
+  "published_at": "2026-12-15T07:39:31+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Russia expects growth of pipeline infrastructure significance — Novak",
+  "title_vi": "Phó Thủ tướng Nga Novak: vai trò của hạ tầng đường ống sẽ tăng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Phó Thủ tướng Nga Alexander Novak nói với tạp chí Expert rằng tầm quan trọng của hạ tầng đường ống, công suất dự phòng và các hành lang vận tải không phụ thuộc vào những điểm nghẽn dễ tổn thương sẽ tăng lên. Ông khẳng định Nga vẫn là nhà cung cấp đáng tin cậy với các tuyến xuất khẩu đa dạng, gồm đường ống sang Trung Quốc và Thổ Nhĩ Kỳ, các cảng và Tuyến đường biển phương Bắc. Ông cho biết Nga sẽ tiếp tục phát triển hạ tầng này và mở rộng nguồn cung sang phương Đông.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Novak",
+   "đường ống",
+   "xuất khẩu năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "449f5c713e62a1a6",
+  "url": "https://dantri.com.vn/thoi-su/den-nam-2030-cac-bo-nganh-cua-viet-nam-giam-toi-thieu-5-bien-che-20261215142922076.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-15T07:35:08+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Đến năm 2030, các bộ ngành của Việt Nam giảm tối thiểu 5% biên chế",
+  "title_vi": "Đến năm 2030, các bộ ngành giảm tối thiểu 5% biên chế",
+  "summary_vi": "Sáng 15 tháng 12, Bộ Tư pháp Việt Nam và Tham chính viện Pháp phối hợp tổ chức hội thảo về cải cách thủ tục hành chính. Cục trưởng Cục Hợp tác quốc tế Nguyễn Hữu Huyên cho biết đến năm 2030, các bộ ngành phải giảm tối thiểu 5% biên chế theo lộ trình. Chính phủ cũng đề ra mục tiêu giảm 50% thời gian xử lý hồ sơ và giảm 30% thủ tục hành chính. Ông nhấn mạnh việc ứng dụng công nghệ để giảm chi phí và đi lại cho xã hội.",
+  "category": "thoi-su",
+  "keywords": [
+   "biên chế",
+   "Bộ Tư pháp",
+   "thủ tục hành chính",
+   "Tham chính viện Pháp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0cc1edd024f4770d",
+  "url": "https://en.yna.co.kr/view/AEN20261215006452320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-15T07:34:25+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "(2nd LD) Seoul shares fall over 2 pct. amid AI, rate woes",
+  "title_vi": "Chứng khoán Seoul giảm hơn 2% vì lo ngại AI và lãi suất",
+  "summary_vi": "Ngày 15 tháng 12, chỉ số KOSPI của Hàn Quốc giảm 121,20 điểm, tương đương 2,36%, xuống 5.010,04 điểm. Nhà đầu tư lo ngại về đầu tư vào trí tuệ nhân tạo và khả năng Cục Dự trữ Liên bang Mỹ tiếp tục tăng lãi suất. Khối ngoại bán ròng 2,8 nghìn tỷ won. Cổ phiếu Samsung Electronics giảm 2,17% và SK hynix giảm 3,02%. Đồng won mất giá, ở mức 1.344,4 won đổi một USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Hàn Quốc",
+   "chứng khoán",
+   "Samsung",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b29526d9b071c745",
+  "url": "https://dantri.com.vn/the-gioi/cach-nga-va-ukraine-tien-hanh-cuoc-trao-doi-tu-binh-quy-mo-lon-nhat-20261215142807201.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-15T07:33:53+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Cách Nga và Ukraine tiến hành cuộc trao đổi tù binh quy mô lớn nhất",
+  "title_vi": "Nga và Ukraine chuẩn bị trao đổi tù binh quy mô lớn nhất tại Belarus",
+  "summary_vi": "Ngày 15 tháng 12, hãng thông tấn nhà nước Belarus Belta đưa tin Nga và Ukraine sẽ trao đổi tù binh lớn nhất từ trước đến nay tại Belarus trong hai ngày 15 và 16 tháng 12, dưới sự bảo trợ của Tổng thống Alexander Lukashenko. Thỏa thuận dự kiến đưa 3.404 người từ hai phía trở về nhà. Máy bay chở phái đoàn Nga do bà Yana Lantratova, Ủy viên Nhân quyền Nga, dẫn đầu đã hạ cánh xuống sân bay Gomel. Nga và Ukraine chưa lên tiếng về thông tin này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Belarus",
+   "trao đổi tù binh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "a902a5213b4ee72c",
+  "url": "https://tass.com/economy/2235135",
+  "source_id": "tass",
+  "published_at": "2026-12-15T07:31:39+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Gas withdrawal rate from European underground storage slows sharply amid mild weather",
+  "title_vi": "Châu Âu rút khí từ kho ngầm chậm hẳn lại nhờ thời tiết ấm",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, tốc độ rút khí từ các kho chứa ngầm ở châu Âu giảm mạnh vào giữa tháng 12 do thời tiết ấm hơn và lượng LNG nhập khẩu kỷ lục, theo tính toán của TASS dựa trên dữ liệu của Gas Infrastructure Europe. Tính đến ngày 13 tháng 12, kho chứa đầy 57,46%, thấp nhất cùng kỳ kể từ năm 2011. Từ ngày 28 tháng 10, châu Âu đã rút hơn 21 tỷ mét khối khí. Ủy ban châu Âu bị nêu là đã vội tuyên bố quy định bắt buộc về dự trữ khí đã lỗi thời.",
+  "category": "kinh-te",
+  "keywords": [
+   "châu Âu",
+   "khí đốt",
+   "kho chứa ngầm",
+   "LNG"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "413c8e4f527e8ad4",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-15T07:29:30+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Venezuelan political prisoners freed after mass pardon",
+  "title_vi": "Venezuela trả tự do cho tù nhân chính trị sau đợt ân xá hàng loạt",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, chính phủ Venezuela đã trả tự do cho hàng trăm người bị giam vì lý do chính trị. Nhiều cuộc đoàn tụ xúc động đã diễn ra tại nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "tù nhân chính trị",
+   "ân xá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cd7af9ee10853210",
+  "url": "http://www.asahi.com/articles/ASVDH2DYBVDHULFA008M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-15T07:28:44+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "円下落、一時1ドル162円台 約4カ月ぶり 米利上げ観測強まる",
+  "title_vi": "Đồng yên giảm, có lúc xuống mức 162 yên đổi 1 USD, thấp nhất khoảng 4 tháng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, đồng yên giảm giá, có thời điểm xuống mức 162 yên đổi một USD, mức thấp nhất trong khoảng bốn tháng. Nguyên nhân được nêu là dự đoán Mỹ tăng lãi suất ngày càng mạnh.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng yên",
+   "USD",
+   "lãi suất",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9f0cf1498b112261",
   "url": "https://vtv.vn/tong-thu-ky-lien-hop-quoc-khong-gia-han-nhiem-ky-100261215113410882.htm",
   "source_id": "vtv",
@@ -71,6 +554,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
     "title_orig": "What Vietnam’s US trade deal leaves unresolved after G20 signing"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-thue-my-ap-voi-hang-viet-se-thap-hon-nhieu-muc-cong-bo-20261215140705053.htm",
+    "title_orig": "Thủ tướng: Thuế Mỹ áp với hàng Việt sẽ thấp hơn nhiều mức công bố"
    }
   ],
   "focus": false,
@@ -357,7 +845,13 @@
    "thỏa thuận thương mại"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/my-an-do-ky-thoa-thuan-thuong-mai-song-phuong-100261215115754898.htm",
+    "title_orig": "Mỹ - Ấn Độ ký thỏa thuận thương mại song phương"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -1873,6 +2367,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-lanh-dao-cac-nuoc-du-hoi-nghi-thuong-dinh-g20-185261215130524198.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo các nước dự Hội nghị thượng đỉnh G20"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-lanh-dao-cac-nuoc-tai-hoi-nghi-thuong-dinh-g20-100261215114123414.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp lãnh đạo các nước tại Hội nghị Thượng đỉnh G20"
    }
   ],
   "focus": false,
@@ -3584,6 +4083,11 @@
     "source_id": "yonhap",
     "url": "https://en.yna.co.kr/view/AEN20261215000752315",
     "title_orig": "(2nd LD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2235165",
+    "title_orig": "North Korea moves to strengthen its nuclear capabilities"
    }
   ],
   "focus": false,
@@ -3836,6 +4340,50 @@
   "perspectives": null
  },
  {
+  "id": "39f220baec777781",
+  "url": "https://vnexpress.net/nha-dau-tu-mon-moi-cho-chung-khoan-cat-chuoi-giam-am-i-5156149.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Nhà đầu tư mòn mỏi chờ chứng khoán cắt chuỗi giảm âm ỉ",
+  "title_vi": "Nhà đầu tư mòn mỏi chờ chứng khoán cắt chuỗi giảm âm ỉ",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, VN-Index hai tháng qua tăng 1 đến 2 phiên rồi lại giảm nhiều phiên liên tiếp, lùi từ trên 1.740 điểm cuối tháng 10 về quanh 1.660 điểm. Nhiều nhà đầu tư như anh Minh Trí ở TP HCM chịu lỗ nặng và mệt mỏi. Ông Nguyễn Thế Minh của Chứng khoán An Bình nêu nguyên nhân gồm khối ngoại bán ròng 4 năm liên tiếp. Theo chuyên gia, bức tranh thị trường chỉ có thể sáng hơn từ đầu năm sau.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "nhà đầu tư",
+   "khối ngoại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7886f23f8d89fc55",
+  "url": "https://vnexpress.net/kaliningrad-vung-lanh-tho-nga-lot-thom-giua-nato-5156002.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-15T00:00:00+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Kaliningrad - vùng lãnh thổ Nga lọt thỏm giữa NATO",
+  "title_vi": "Kaliningrad - vùng lãnh thổ Nga nằm giữa các nước NATO",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, Kaliningrad là lãnh thổ hải ngoại có ý nghĩa chiến lược của Nga, nằm giữa các nước NATO. Trong buổi họp báo ngày 10 tháng 12, Tổng thống Vladimir Putin cảnh báo Nga sẽ tăng cường hiện diện quân sự để bảo vệ vùng này. Dữ liệu hàng không cho thấy ít nhất 14 vận tải cơ Il-76 của Nga bay tới Kaliningrad trong các ngày 9 đến 11 tháng 12. Tổng thống Ukraine Volodymyr Zelensky nói Moskva có kế hoạch triển khai hơn 40.000 binh sĩ, so với khoảng 3.000 hiện nay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kaliningrad",
+   "Nga",
+   "NATO",
+   "Putin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2518bbea07d4d13e",
   "url": "https://thanhnien.vn/pho-tong-giam-doc-bat-dong-san-nhat-nam-chi-dao-vo-tieu-huy-chung-cu-185261214214451987.htm",
   "source_id": "thanhnien",
@@ -4009,6 +4557,29 @@
   "related": [],
   "focus": false,
   "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "740cdbb8683183d7",
+  "url": "https://vnexpress.net/oto-trung-quoc-doi-mat-lan-song-dung-rao-can-tai-my-va-chau-au-5156131.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T23:32:00+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Ôtô Trung Quốc đối mặt làn sóng dựng rào cản tại Mỹ và châu Âu",
+  "title_vi": "Ôtô Trung Quốc đối mặt làn sóng dựng rào cản tại Mỹ và châu Âu",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, ngày 9 tháng 12, Hạ viện Mỹ thông qua dự luật Connected Vehicle Security Act 2026 nhằm chặn xe và công nghệ ôtô liên quan đến Trung Quốc, có thể đến ít nhất năm 2042. Đến ngày 14 tháng 12, dự luật chưa qua Thượng viện vì Thượng nghị sĩ Rand Paul ngăn thủ tục thông qua nhanh. Ngày 12 tháng 12, Bộ Thương mại Trung Quốc triệu tập đại diện General Motors và một số hãng xe Mỹ. Tại châu Âu, EU áp hạn ngạch tạm thời 200 ngày với một số dòng xe hybrid từ ngày 1 tháng 12 năm 2026, còn Anh cân nhắc tăng thuế nhập khẩu lên 45%.",
+  "category": "kinh-te",
+  "keywords": [
+   "ôtô Trung Quốc",
+   "Mỹ",
+   "EU",
+   "thuế nhập khẩu",
+   "xe kết nối"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -4307,6 +4878,35 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d09b2f34dec6f23e",
+  "url": "https://vnexpress.net/tu-loi-hua-dau-tu-vao-nhat-nam-khong-bao-gio-mat-den-vu-lua-5-000-ty-dong-5155890.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-14T23:00:00+00:00",
+  "fetched_at": "2026-12-15T08:27:39.249671+00:00",
+  "title_orig": "Từ lời hứa 'đầu tư vào Nhật Nam không bao giờ mất' đến vụ lừa 5.000 tỷ đồng",
+  "title_vi": "Từ lời hứa 'đầu tư vào Nhật Nam không bao giờ mất' đến vụ lừa 5.000 tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 15 tháng 12, ngày 16 tháng 12, bà Vũ Thị Thúy, 43 tuổi, Chủ tịch Công ty Nhật Nam, dự kiến bị Tòa án nhân dân Hà Nội xét xử trong phiên tòa kéo dài 10 ngày về tội Lừa đảo chiếm đoạt tài sản và Rửa tiền. Mười lãnh đạo công ty khác bị cáo buộc đồng phạm. Theo cáo trạng, công ty hứa lãi suất 7 đến 8% mỗi tháng, huy động hơn 9.000 tỷ đồng và chiếm đoạt 5.000 tỷ đồng. VietnamPlus cho biết hơn 1.400 bị hại xác nhận sẽ tham gia phiên tòa.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "lừa đảo",
+   "Hà Nội",
+   "xét xử"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/vu-cong-ty-nhat-nam-hon-1400-bi-hai-xac-nhan-se-tham-gia-phien-toa-post1154735.vnp",
+    "title_orig": "Vụ Công ty Nhật Nam: Hơn 1.400 bị hại xác nhận sẽ tham gia phiên tòa"
+   }
+  ],
+  "focus": false,
+  "story": "Vụ án Nhật Nam",
   "perspectives": null
  },
  {
@@ -5579,6 +6179,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
     "title_orig": "Russia-Ukraine war dominates discussions at G20 summit"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDH2D06VDHUHBI00XM.html?ref=rss",
+    "title_orig": "G20、異例のフルオープン 欧州各国がウクライナめぐりロシア批判"
    }
   ],
   "focus": false,
