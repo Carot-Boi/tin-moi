@@ -9433,7 +9433,13 @@
    "eo biển Hormuz"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1VoRmRDc29fY1BzZkFBa2w1QWQtMDBaNW9HMm41Slp2akZMQlJxWnpUeHhONHc4Z1pmSnJrWGFZSGtyMUMtNERxR3ZYaUloWldkNmtMQWp2U0lqSW94SU5RamE4UlREUjR6RU9oNG1KZ2FZTHhtLUpEeHJFaFdvTEY4WFd3dFZoQnRneUJkYXIyMko1M1BuTmh1Zw?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 16/12: Dầu thế giới giảm sâu"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
