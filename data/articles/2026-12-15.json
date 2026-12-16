@@ -39,7 +39,13 @@
    "Apple"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/viet-nam-hoa-ky-thuc-day-ky-ket-nghi-dinh-thu-sua-doi-hiep-dinh-tranh-danh-thue-hai-lan-post1154892.vnp",
+    "title_orig": "Việt Nam-Hoa Kỳ thúc đẩy ký kết nghị định thư sửa đổi Hiệp định tránh đánh thuế hai lần"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1253,6 +1259,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/13-loai-thuoc-nhap-khau-co-gia-ban-cao-hon-gia-nhap-tren-100-100261215200851578.htm",
     "title_orig": "13 loại thuốc nhập khẩu có giá bán cao hơn giá nhập trên 100%"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/quan-ly-kiem-tra-thiet-bi-y-te-da-bi-loi-long-nhu-the-nao-20261216093650557.htm",
+    "title_orig": "Quản lý, kiểm tra thiết bị y tế đã bị lơi lỏng như thế nào?"
    }
   ],
   "focus": false,
@@ -2694,6 +2705,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
     "title_orig": "Toxic gas stalls rescue of 50 miners trapped in India coal mine"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5",
+    "title_orig": "India coal mine blast death toll rises to 8; army joins rescue effort"
    }
   ],
   "focus": false,
@@ -4541,6 +4557,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDJ03NQVDJUHBI01NM.html?ref=rss",
     "title_orig": "米中首脳会談、演出した「安定」の内実は アメリカ総局長が要点解説"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2235883",
+    "title_orig": "US, Chinese leaders’ meeting lasted over 2.5 hours — White House"
    }
   ],
   "focus": false,
