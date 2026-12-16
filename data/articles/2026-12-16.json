@@ -1,5 +1,457 @@
 [
  {
+  "id": "443feb4773a0d348",
+  "url": "https://thanhnien.vn/nhung-nganh-nghe-trong-tam-ngam-cua-ai-va-nhung-nghe-se-thoat-hiem-185261216162936131.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T10:22:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Những ngành nghề trong tầm ngắm của AI, và những nghề sẽ thoát hiểm",
+  "title_vi": "Những ngành nghề trong tầm ngắm của AI và những nghề khó bị thay thế",
+  "summary_vi": "Theo hãng tin AFP ngày 16 tháng 12, trí tuệ nhân tạo đang thay đổi sâu sắc nhiều ngành nghề. Tổ chức Lao động Quốc tế ước tính đến 24% lực lượng lao động toàn cầu chịu tác động trực tiếp từ AI tạo sinh, khoảng 834 triệu việc làm. Tuy vậy, chỉ 3,3% việc làm toàn cầu có nguy cơ bị tự động hóa hoàn toàn, và tỷ lệ này là 6,2% ở các nước giàu. Các chuyên gia cảnh báo kế toán, thư ký, chuyên viên phân tích nằm trong nhóm nguy cơ cao.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI",
+   "việc làm",
+   "ILO",
+   "Anthropic"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "23357de6daef9ce7",
+  "url": "https://thanhnien.vn/chay-khu-tro-choi-18-tang-dia-nguc-o-khu-du-lich-dai-nam-185261216170220871.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T10:22:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Cháy khu trò chơi 18 tầng địa ngục ở khu du lịch Đại Nam",
+  "title_vi": "Cháy khu trò chơi 18 tầng địa ngục ở khu du lịch Đại Nam",
+  "summary_vi": "Khoảng 14 giờ 25 phút ngày 16 tháng 12, cháy xảy ra tại khu trò chơi 18 tầng địa ngục trong khu du lịch Đại Nam, phường Phú An, TP.HCM. Lực lượng chữa cháy mất gần 1 giờ để dập tắt hoàn toàn đám cháy. Vụ cháy không gây thiệt hại về người, diện tích cháy khoảng 1.000 mét vuông. Cơ quan chức năng đang điều tra nguyên nhân và thống kê thiệt hại tài sản.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đại Nam",
+   "cháy",
+   "TP.HCM",
+   "Phú An"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/chay-trong-khu-du-lich-dai-nam-o-tphcm-cot-khoi-den-kit-20261216164840108.htm",
+    "title_orig": "Cháy trong Khu du lịch Đại Nam ở TPHCM, cột khói đen kịt"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "336fc80add0b20bd",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-16T10:20:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+  "title_vi": "Goldman Sachs dự báo bùng nổ đầu tư năng lượng sau khủng hoảng Hormuz",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Goldman Sachs dự báo đầu tư năng lượng toàn cầu sẽ tăng mạnh sau gián đoạn tại eo biển Hormuz. Công suất các đường ống vòng qua Hormuz sẽ tăng gần 4 triệu thùng mỗi ngày vào cuối năm 2028, đạt 80% lượng xuất khẩu của vùng Vịnh trước chiến tranh Iran. Ngân hàng cũng dự báo nguồn cung khí hóa lỏng LNG tăng 60% vào năm 2031. Cuộc chiến bắt đầu từ cuối tháng 2, khi Iran đóng eo biển Hormuz.",
+  "category": "kinh-te",
+  "keywords": [
+   "Goldman Sachs",
+   "Hormuz",
+   "đầu tư năng lượng",
+   "LNG"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHNEZFNZVnJyZ1hDNzItZnN1VFFPM09OTGE1SjJPZ1RMeU8zalBucEI1WUdUeFFGUzFqTmNmM0Nuc2EwM00zeHV4Nk5rWm1aNjcyZDdWeHZIengzU1h0b2VER0FYcmdFcDdCaU1rNUhWWXMzWE1zT0VTR3p5M1hsV0NKV2k1b20zSURpQnlkWDh4akEta2pfMF9KZjlncXl2T3NrYU9WTlVyV2FxSDJlN19rek5qOVpfQlktNW9B?oc=5",
+    "title_orig": "Goldman Sachs expects Hormuz disruption to spur global energy investment"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "93402585f8768819",
+  "url": "https://thanhnien.vn/5-si-quan-cong-an-duoc-biet-phai-den-thanh-tra-chinh-phu-185261216164819452.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T10:16:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "5 sĩ quan công an được biệt phái đến Thanh tra Chính phủ",
+  "title_vi": "5 sĩ quan công an được biệt phái đến Thanh tra Chính phủ",
+  "summary_vi": "Ngày 16 tháng 12, Thanh tra Chính phủ công bố các quyết định tiếp nhận 5 sĩ quan Công an nhân dân biệt phái, gồm 4 sĩ quan cấp tá và 1 cấp úy. Các sĩ quan được phân công làm việc tại Vụ Pháp chế, Cục IV và Cục XIV. Trước đó, Thanh tra Chính phủ đã tiếp nhận 16 sĩ quan biệt phái.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "biệt phái",
+   "công an"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86c7ca24e2103e1b",
+  "url": "https://tass.com/world/2236071",
+  "source_id": "tass",
+  "published_at": "2026-12-16T10:11:49+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Iran hints at possible preemptive strikes against US vessels in near future",
+  "title_vi": "Iran úp mở khả năng tấn công phủ đầu tàu Mỹ",
+  "summary_vi": "Ngày 16 tháng 12, tướng Ahmad Reza Pourdastan, người đứng đầu Trung tâm Nghiên cứu Chiến lược của Quân đội Iran, nói Iran có thể sớm tiến hành tấn công phủ đầu vào tàu hải quân Mỹ nếu Mỹ tiếp tục phong tỏa trên biển. Ông cho biết các lực lượng vũ trang Iran theo đuổi chiến lược thống nhất nhằm phá vỡ phong tỏa, bước đầu là không tàu nào được qua eo biển Hormuz nếu không có phép. Ngày 14 tháng 12, ông Mohsen Rezaei, Thư ký Hội đồng An ninh Quốc gia Tối cao Iran, thông báo Tehran đã bắt đầu các biện pháp phá phong tỏa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Hormuz",
+   "phong tỏa"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "a3525dfb3aa0778f",
+  "url": "https://thanhnien.vn/kenya-bung-phat-dich-benh-chet-nguoi-do-an-thit-ha-ma-185261216162246698.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T10:10:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Kenya bùng phát dịch bệnh chết người do ăn thịt hà mã",
+  "title_vi": "Kenya bùng phát bệnh than do ăn thịt hà mã nhiễm bệnh",
+  "summary_vi": "Theo hãng tin AP ngày 16 tháng 12, giới chức y tế vùng Kilifi, Kenya ghi nhận dịch bệnh than sau khi người dân ăn thịt hà mã chết dọc sông Sabaki từ ngày 1 tháng 12. Có 5 người tử vong, gồm một bé gái 12 tuổi, và 23 người nhập viện. Thêm 156 người có triệu chứng nghi mắc bệnh, còn hơn 1.000 người được cho là đã ăn thịt nhiễm bệnh. Chính quyền đang xem xét chiến dịch tiêm phòng bệnh than cho gia súc.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Kenya",
+   "bệnh than",
+   "hà mã",
+   "Kilifi"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5caf661abd115b44",
+  "url": "http://www.asahi.com/articles/ASVDJ2TB7VDJUHBI01WM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-16T10:07:47+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "危機感募らせる欧州、抑止しあう米中 識者が見るG20と米中会談",
+  "title_vi": "Châu Âu lo ngại, Mỹ và Trung Quốc kiềm chế lẫn nhau: chuyên gia nhận định về G20 và cuộc gặp Mỹ – Trung",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, báo Asahi Shimbun đăng bài các chuyên gia bình luận về hội nghị G20 và cuộc gặp Mỹ – Trung. Tiêu đề cho biết châu Âu ngày càng lo ngại, còn Mỹ và Trung Quốc kiềm chế lẫn nhau.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Mỹ",
+   "Trung Quốc",
+   "châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "af969546224f579a",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVEkzUkZrSFB1WkJLcTRhNEVZVV96R29vLTFOZ0N1VWR1S2FMOU1URXZaQ1pQMi13NjhwVHlrWDFseWJ3YWdqeHhfbndYUkhwUC1nOVdSSDhNSUFFU21Pc0hlN01GMml1WHRRc2NWdjZlTDNHdjBlekNkZHBTVG9sN0oxRzVKU2FwM0Q1a0NVeGFlR1hYaDVMTjdyNGtSV3V6ekRjMkdKejMyZ09KVHliZ1JweVlmdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T10:03:21+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Giá xăng dầu trong nước ngày 16/12: Dự báo có thể giảm tại kỳ điều hành chiều mai",
+  "title_vi": "Giá xăng dầu trong nước ngày 16/12: Dự báo có thể giảm tại kỳ điều hành chiều 17/12",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá xăng dầu trong nước được dự báo có thể giảm tại kỳ điều hành vào chiều ngày 17 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "kỳ điều hành",
+   "trong nước"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "d6baa1866d444ab2",
+  "url": "https://tass.com/pressreview/2235939",
+  "source_id": "tass",
+  "published_at": "2026-12-16T10:00:01+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Press review: Russia, Ukraine launch major POW swap as EU right-wing rise widens divisions",
+  "title_vi": "Điểm báo Nga: Nga và Ukraine trao đổi tù binh quy mô lớn, châu Âu bất đồng sau G20",
+  "summary_vi": "Ngày 16 tháng 12, TASS điểm báo Nga cho biết Nga và Ukraine bắt đầu cuộc trao đổi tù binh lớn nhất kể từ khi xung đột nổ ra. Báo Nga cho rằng châu Âu không đưa được vấn đề Ukraine thành trọng tâm tại thượng đỉnh G20 ở Miami. Ngoại trưởng Sergey Lavrov gọi việc đại diện EU từ chối đến Moscow là thiếu lịch sự. Các báo cũng nói sự trỗi dậy của các đảng cánh hữu châu Âu có thể làm sâu thêm chia rẽ trong EU trước các cuộc bầu cử then chốt năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "trao đổi tù binh",
+   "G20",
+   "Lavrov"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "6fdf537f1422b7a2",
+  "url": "https://www.scmp.com/week-asia/economics/article/3378332/global-south-voice-fades-g20-summit-us-focus-energy-trade",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T09:59:43+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Global South voice fades at G20 summit with US focus on energy, trade",
+  "title_vi": "Tiếng nói Nam bán cầu mờ nhạt tại thượng đỉnh G20 khi Mỹ tập trung vào năng lượng, thương mại",
+  "summary_vi": "Ngày 15 tháng 12 (giờ địa phương), hội nghị thượng đỉnh G20 khép lại tại Miami. Theo South China Morning Post, Nhà Trắng không mời người đứng đầu Liên Hợp Quốc, Quỹ Tiền tệ Quốc tế và Ngân hàng Thế giới, đồng thời thay các ưu tiên về khí hậu và nợ bằng nới lỏng quy định và an ninh năng lượng. Giới quan sát cho đây là cơ hội bị bỏ lỡ của các nước Nam bán cầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Miami",
+   "Nam bán cầu",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a2370b2299462806",
+  "url": "https://tass.com/world/2236061",
+  "source_id": "tass",
+  "published_at": "2026-12-16T09:56:31+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "US negotiators thank Putin for efforts to exchange prisoners",
+  "title_vi": "Đặc phái viên Mỹ cảm ơn ông Putin về nỗ lực trao đổi tù binh",
+  "summary_vi": "Ngày 16 tháng 12, hai đặc phái viên Mỹ Steve Witkoff và Jared Kushner cảm ơn Tổng thống Nga Vladimir Putin cùng phía Nga vì nỗ lực trao đổi tù binh với Ukraine. Họ phát biểu với báo giới khi đến thành phố Gomel, đông nam Belarus. Hai ông cũng cảm ơn các trợ lý Tổng thống Yury Ushakov, Vladimir Medinsky và ông Kirill Dmitriev, người đứng đầu Quỹ Đầu tư trực tiếp Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Witkoff",
+   "Kushner",
+   "Putin",
+   "trao đổi tù binh",
+   "Belarus"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8d4522e32136c7f6",
+  "url": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-16T09:54:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Pakistan: 10 dead in Balochistan militant attack, army says",
+  "title_vi": "Pakistan: 10 người chết trong vụ tấn công của phiến quân ở Balochistan",
+  "summary_vi": "Ngày 16 tháng 12, quân đội Pakistan cho biết phiến quân ly khai đã giết ít nhất 10 dân thường và một binh sĩ tại huyện Gwadar, tỉnh Balochistan. Sáu kẻ tấn công, trong đó có một phụ nữ, bị tiêu diệt. Phiến quân tấn công trại cảnh sát biển, ba ngân hàng và một đơn vị cảnh sát. Quân đội Pakistan cáo buộc Ấn Độ đứng sau vụ tấn công.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "Balochistan",
+   "Gwadar",
+   "Ấn Độ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "18a3c28a90b1bea3",
+  "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T09:48:44+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+  "title_vi": "Anh cáo buộc Nga tấn công mạng vào lĩnh vực năng lượng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Thủ tướng Anh Andy Burnham hứa sẽ có phản ứng \"mạnh mẽ\" trước một vụ tấn công mạng nhằm vào lĩnh vực năng lượng, mà Anh cho là do Nga thực hiện. Al Jazeera đặt câu hỏi liệu các vụ tấn công kiểu này có đang gia tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Nga",
+   "tấn công mạng",
+   "năng lượng",
+   "Andy Burnham"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2a7e3e585288e086",
+  "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T09:44:09+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Japan’s yen continues slide, nearing low that triggered intervention",
+  "title_vi": "Đồng yen Nhật tiếp tục mất giá, gần mức thấp từng buộc can thiệp",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, đồng yen Nhật giảm xuống dưới 162 yen đổi một USD. Mức này gần đáy 40 năm từng dẫn đến phản ứng chung của Mỹ và Nhật Bản.",
+  "category": "tai-chinh",
+  "keywords": [
+   "yen",
+   "Nhật Bản",
+   "USD",
+   "tỷ giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5bf8e756fbfdcfdd",
+  "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T09:43:27+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Why have sanctions failed to make Iran and Russia back down?",
+  "title_vi": "Vì sao trừng phạt chưa khiến Iran và Nga lùi bước?",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Al Jazeera cho rằng việc Iran và Nga thích nghi với các lệnh trừng phạt cho thấy giới hạn của đòn bẩy kinh tế Mỹ trong một trật tự toàn cầu đang thay đổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "trừng phạt",
+   "Iran",
+   "Nga",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "03bfe6290b063064",
+  "url": "https://dantri.com.vn/kinh-doanh/petrovietnam-ung-pho-bien-dong-gia-dau-doanh-thu-vuot-1-trieu-ty-dong-20261216134040383.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T09:42:11+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Petrovietnam ứng phó biến động giá dầu, doanh thu vượt 1 triệu tỷ đồng",
+  "title_vi": "Petrovietnam ứng phó biến động giá dầu, doanh thu vượt 1 triệu tỷ đồng",
+  "summary_vi": "Chiều 16 tháng 12, tại Diễn đàn ESG Việt Nam 2026 do báo Dân trí tổ chức, ông Phạm Tuấn Anh, Thành viên Hội đồng thành viên Petrovietnam, chia sẻ các giải pháp ứng phó biến động thị trường. Ông cho biết xung đột Trung Đông làm tăng nguy cơ đứt gãy nguồn nguyên liệu cho các nhà máy lọc dầu. Nhà máy Dung Quất và Nghi Sơn chiếm khoảng 70% sản lượng xăng dầu trong nước, trong đó Nghi Sơn thiết kế dùng dầu thô Kuwait nên chịu rủi ro lớn khi nguồn này đình trệ. Petrovietnam triển khai bốn nhóm giải pháp, gồm quản trị rủi ro, hoàn thiện cơ chế chính sách, tăng sản lượng và điều hành linh hoạt.",
+  "category": "kinh-te",
+  "keywords": [
+   "Petrovietnam",
+   "Nghi Sơn",
+   "dầu thô",
+   "giá dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4203a09c27819185",
+  "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tiep-chu-nhiem-uy-ban-khi-hau-nang-luong-moi-truong-va-lao-dong-quoc-hoi-han-quoc-post1154981.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T09:34:19+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Chủ tịch Quốc hội tiếp Chủ nhiệm Ủy ban Khí hậu, Năng lượng, Môi trường và Lao động Quốc hội Hàn Quốc",
+  "title_vi": "Chủ tịch Quốc hội tiếp Chủ nhiệm Ủy ban Khí hậu, Năng lượng, Môi trường và Lao động Quốc hội Hàn Quốc",
+  "summary_vi": "Chiều 16 tháng 12, tại Nhà Quốc hội, Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Chủ nhiệm Ủy ban Khí hậu, Năng lượng, Môi trường và Lao động Quốc hội Hàn Quốc Kim Jung Ho.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Hàn Quốc",
+   "Quốc hội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b258b1197fa52a5",
+  "url": "https://www.vietnamplus.vn/dong-nai-xay-dung-kich-ban-tang-truong-grdp-tren-12-nam-2027-post1154979.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T09:33:28+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Đồng Nai xây dựng kịch bản tăng trưởng GRDP trên 12% năm 2027",
+  "title_vi": "Đồng Nai xây dựng kịch bản tăng trưởng GRDP trên 12% năm 2027",
+  "summary_vi": "Ngày 15 tháng 12, Ủy ban Nhân dân thành phố Đồng Nai ban hành quyết định về kịch bản tăng trưởng năm 2027, phấn đấu GRDP tăng trên 12%, cao hơn mục tiêu 11% Trung ương giao. GRDP năm 2026 của Đồng Nai đạt 778.393 tỷ đồng, tăng 11,13%, cao nhất từ trước đến nay. Thu ngân sách năm 2026 đạt 150.731 tỷ đồng, kim ngạch xuất khẩu đạt 38,5 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đồng Nai",
+   "GRDP",
+   "tăng trưởng 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b88b9055f80ebc47",
+  "url": "https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief",
+  "source_id": "france24",
+  "published_at": "2026-12-16T09:33:20+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Succession crisis? G20 leaders at odds over next UN chief",
+  "title_vi": "Lãnh đạo G20 bất đồng về người kế nhiệm Tổng thư ký Liên Hợp Quốc",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Liên Hợp Quốc đối mặt với việc phải chọn người thay Tổng thư ký Antonio Guterres, người sắp mãn nhiệm, với hạn chót là ngày 31 tháng 12. Hội nghị thượng đỉnh G20 tại bang Florida do Tổng thống Mỹ Donald Trump chủ trì được một số người xem là cơ hội cuối để thương lượng. Theo thỏa thuận ngầm, đến lượt Mỹ Latin giữ chức vụ này, nhưng triển vọng đó bị đình trệ. Bà Lana Nusseibeh của Các Tiểu vương quốc Ả Rập Thống nhất gia nhập muộn và gặp phản ứng, trong đó chỉ có Anh dọa phủ quyết trong số năm thành viên thường trực Hội đồng Bảo an.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Tổng thư ký",
+   "G20",
+   "Lana Nusseibeh",
+   "Guterres"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c9cb7b850c923ffe",
+  "url": "https://www.vietnamplus.vn/chuyen-doi-so-nam-2027-phai-chuyen-manh-tu-co-he-thong-sang-dung-thuc-chat-post1154977.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T09:33:12+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Chuyển đổi số năm 2027 phải chuyển mạnh từ 'có hệ thống' sang 'dùng thực chất'",
+  "title_vi": "Chuyển đổi số năm 2027 phải chuyển mạnh từ 'có hệ thống' sang 'dùng thực chất'",
+  "summary_vi": "Sáng 16 tháng 12, Ban Chỉ đạo Chuyển đổi số trong các cơ quan Đảng tổ chức hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027. Thường trực Ban Bí thư Trần Cẩm Tú đề nghị năm 2027 chuyển từ \"có hệ thống\" sang \"dùng thực chất\", từ \"đếm số lượng\" sang \"đo hiệu quả\". Ông nhấn mạnh lấy cải cách hành chính dẫn dắt, dữ liệu làm nền tảng, đồng thời siết chặt kỷ luật thực thi và trách nhiệm người đứng đầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Chuyển đổi số",
+   "Trần Cẩm Tú",
+   "Ban Bí thư",
+   "cơ quan Đảng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "d08a0732de88d0dd",
   "url": "https://vtv.vn/thi-sinh-can-luu-y-nhung-thay-doi-gi-trong-tuyen-sinh-dai-hoc-2027-100261216132234008.htm",
   "source_id": "vtv",
@@ -171,6 +623,27 @@
   "perspectives": null
  },
  {
+  "id": "dd787cc2b6804ec7",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-16T09:20:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "World stocks fall after losses in major technology stocks deepen on Wall St",
+  "title_vi": "Chứng khoán thế giới giảm khi cổ phiếu công nghệ lớn trên Phố Wall mất điểm sâu hơn",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, chứng khoán thế giới giảm sau khi đà giảm của các cổ phiếu công nghệ lớn trên Phố Wall sâu thêm. Nguồn tin chỉ có tiêu đề.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "Phố Wall",
+   "cổ phiếu công nghệ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "fe987fcad103de7f",
   "url": "https://thanhnien.vn/nhieu-phuong-xa-o-dak-lak-xin-loi-dan-vi-hon-11000-ho-so-dat-dai-tre-han-185261216142847516.htm",
   "source_id": "thanhnien",
@@ -318,6 +791,27 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "739678d3a6ef46db",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T08:59:43+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "US envoys arrive in Belarus for second day of major prisoner swap",
+  "title_vi": "Đặc phái viên Mỹ đến Belarus trong ngày thứ hai của vụ trao đổi tù nhân lớn",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, các đặc phái viên Mỹ đã đến Belarus trong ngày thứ hai của một cuộc trao đổi tù nhân quy mô lớn. Nguồn tin chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Belarus",
+   "Mỹ",
+   "trao đổi tù nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -544,6 +1038,27 @@
   "related": [],
   "focus": false,
   "story": "Vụ án Viện Pháp y tâm thần",
+  "perspectives": null
+ },
+ {
+  "id": "b838fc7f645b2ec7",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEpMa0lhU3VINUZOVkFGb0gyRTYtN21wN1VURVJkOHVZVi1kV2FhZzdKRTZDdG9CRkg0NzFZVHJRc0c4UUI3LUg2clJ1OVVzYmw3Vmc1T3NHMVNFanl5RHZTSGxteEJGamJoRTRKZ2l0al9CZmtJTFZ1blpDNG5ZakdBdm13RFlkemRUUXRlZUUySnNqb2ZzUEJpRGJ1ellWMDM5LVp6SlZ5TC1vVHREbDJyWkZsTHJyR2ZVWm03RmQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T08:27:49+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
+  "title_vi": "Chứng khoán châu Âu giảm do cổ phiếu quốc phòng, chờ quyết định lãi suất của ECB",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, chứng khoán châu Âu đi xuống do cổ phiếu ngành quốc phòng kéo giảm. Giới đầu tư chờ quyết định lãi suất của Ngân hàng Trung ương châu Âu và các dữ liệu quan trọng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Âu",
+   "ECB",
+   "cổ phiếu quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -862,6 +1377,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-my-donald-trump-185261216154943023.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Mỹ Donald Trump"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-donald-trump-20261216165422819.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Donald Trump"
    }
   ],
   "focus": false,
@@ -1283,6 +1803,28 @@
   "perspectives": null
  },
  {
+  "id": "614f1894339edb1c",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T07:16:48+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+  "title_vi": "STMicroelectronics ký thỏa thuận hàng tỷ USD với Amazon về chip laser cho trung tâm dữ liệu AI",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng chip STMicroelectronics đạt thỏa thuận trị giá hàng tỷ USD với Amazon. Thỏa thuận liên quan đến chip laser cho các trung tâm dữ liệu trí tuệ nhân tạo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "STMicroelectronics",
+   "Amazon",
+   "chip laser",
+   "trung tâm dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "cd76f99144eccf14",
   "url": "https://thanhnien.vn/5-dieu-dang-chu-y-trong-huong-dan-moi-ve-phong-ngua-benh-tim-mach-185261216111835268.htm",
   "source_id": "thanhnien",
@@ -1411,6 +1953,28 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7d72175fb9ad8eaa",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVE0tS2Y2OXJkWnJGUWRjaW1mclkzeWlSdXZvRTYxNDdzeWdHNlllNEU3a24waDgyQWZRUWxfVl8zNUF2WlZ2cEs3WllHWkFnd3lFZ3pQeTRuSk5DY2RCUGFmQTQ1ZUpzMnNGSTRkVkxUVk9PczVoZkZCLVpJbDM0Mi01V2UzcUZvWDFQNmJ5MEstOHVESktPeWRoNHlKWGhscnM0blRhazlRcXM5WllMbC1XREdIQXdEY2hrVlZUNA?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-16T06:48:43+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "War-driven LNG squeeze drives up Asian coal power even as China uses less",
+  "title_vi": "Thiếu LNG do chiến sự đẩy nhiệt điện than châu Á tăng, dù Trung Quốc dùng ít hơn",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Reuters cho biết tình trạng thiếu khí hóa lỏng LNG do chiến sự đang làm tăng sản lượng điện than ở châu Á, dù Trung Quốc dùng ít hơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "LNG",
+   "điện than",
+   "châu Á",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1714,6 +2278,28 @@
   "perspectives": null
  },
  {
+  "id": "e729ef70756c6658",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1RtbjBXZzd5V3ZzRnVVbDNWLTNadUh1REROckNZYjdiZkdNSXk4V3ZYdk8yUzVTbHM5a2F5VDFab0FhQTB0MjRYTUdhWFNFTE4zWUQxd2YxSjltQW9sWW9SSUwwLU4yV2s2dWFLajRvS3R3MG5lVmptYUdmVzJNbWJCQ2poOGtFVFNodDZYLVczcm5uY1VTdWwyMXNVYlhGa3NxZVk3cHpFdzVNcFhDSEszdFRqY3NGQUNOYlB3?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-16T06:09:16+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "UK's Burnham highlights risks to financial system to underline cyber threat",
+  "title_vi": "Thủ tướng Anh Burnham nêu rủi ro với hệ thống tài chính để nhấn mạnh mối đe dọa mạng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Thủ tướng Anh Andy Burnham nêu các rủi ro đối với hệ thống tài chính nhằm nhấn mạnh mối đe dọa từ tấn công mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Burnham",
+   "an ninh mạng",
+   "hệ thống tài chính",
+   "Anh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3684116ce44c1a84",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
   "source_id": "reuters",
@@ -1781,6 +2367,28 @@
   "perspectives": null
  },
  {
+  "id": "4dd2207baed8be54",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNODFLREhOU2c0WjNsNm9ZdXRKQ1pVZXVoVDktOHhzdkwzWUFfQlNhM28taENuamxtRlJqM2VjdENyLWo0UWVsMjJ4dzFpU1lUeURTeWcwYVJ2MFNJS0tqc0F2ZllRTzJDaG1CcW5PYlRpRk8xMlIyaWZGc01POXFhMkZvTjRMeFNFeC1uQXVsQThKSUhYSjdEM2tFOTdGb2NEcEFOcDZFQnUtdkpTNzhn?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-16T05:51:59+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "HSBC to write down $8.5 billion in equity from change in BoCom accounting",
+  "title_vi": "HSBC ghi giảm 8,5 tỷ USD vốn chủ sở hữu do thay đổi hạch toán với BoCom",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, ngân hàng HSBC sẽ ghi giảm 8,5 tỷ USD vốn chủ sở hữu. Nguyên nhân là thay đổi cách hạch toán liên quan đến Ngân hàng Giao thông Trung Quốc (BoCom).",
+  "category": "tai-chinh",
+  "keywords": [
+   "HSBC",
+   "BoCom",
+   "vốn chủ sở hữu",
+   "ngân hàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f30d9f1d64d5c3e9",
   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
   "source_id": "oilprice",
@@ -1820,6 +2428,28 @@
    "toán học"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a633b906dead62b7",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXkzajAzVG5oWGxTSzJNMkRQTUhCanB0UXNKQWJuOFpNWW1YR3dNbGxKczhSU1kyOWh3WUJJVW9zc1FiOTJxeXZTcVp4NWx2eWJYbGxXQWFOckJSYlB6OXhSZHppMmFHazBGRTVsU1JTNDFCMDJ0SG5VUmIweXJQNEVxU2IteHFRbzA0?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-16T05:30:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Children are dying of hunger in Sudan as war, drought and cuts to aid inflict toll",
+  "title_vi": "Trẻ em chết đói ở Sudan do chiến tranh, hạn hán và cắt giảm viện trợ",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng tin AP đưa tin trẻ em đang chết vì đói ở Sudan. Nguyên nhân được nêu gồm chiến tranh, hạn hán và việc cắt giảm viện trợ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "nạn đói",
+   "trẻ em",
+   "viện trợ"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -2627,6 +3257,28 @@
   "perspectives": null
  },
  {
+  "id": "5c6a298d7f9a3826",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tVDJBZHlPejNrTjVydGtCNEdiUGFuUkdDNXdMdmZhMjNIeUhsbDhMOUdSR1lfZzQyMmlWX2QxSHZBZjZNU0tVcURkSlUzXzg2eFpyM1loWUhtQQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-16T04:18:00+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "BREAKING NEWS: Xi says China, U.S. should retain constructive ties of strategic stability",
+  "title_vi": "Ông Tập Cận Bình: Trung Quốc và Mỹ nên giữ quan hệ mang tính xây dựng, ổn định chiến lược",
+  "summary_vi": "Theo tin nóng đăng ngày 16 tháng 12, ông Tập Cận Bình nói Trung Quốc và Mỹ nên duy trì quan hệ mang tính xây dựng trên cơ sở ổn định chiến lược. Nguồn tin chỉ có tiêu đề, chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "Trung Quốc",
+   "Mỹ",
+   "quan hệ Mỹ - Trung"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "6298d0302d42e330",
   "url": "https://tuoitre.vn/co-bien-che-sao-van-thieu-giao-vien-100261216092303142.htm",
   "source_id": "tuoitre",
@@ -3303,6 +3955,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e85c4589267c87ee",
+  "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-16T02:42:29+00:00",
+  "fetched_at": "2026-12-16T10:27:23.054793+00:00",
+  "title_orig": "Why Trump's G20 press conference remarks matter for Ukraine",
+  "title_vi": "Phát biểu của ông Trump tại họp báo G20 có ý nghĩa gì với Ukraine",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Tổng thống Mỹ Donald Trump họp báo khi ngày cuối cùng của hội nghị thượng đỉnh G20 tại Florida khép lại. Ông được hỏi về cuộc chiến Nga – Ukraine, quan hệ với Tổng thống Nga Vladimir Putin và tiến trình hòa giải nhằm chấm dứt xung đột. Phóng viên Tom Bateman của BBC phân tích những phát biểu này và ý nghĩa của chúng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "G20",
+   "Ukraine",
+   "Putin"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -4875,6 +5549,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDH7WKMVDHUHBI00BM.html?ref=rss",
     "title_orig": "米マイアミで今年4回目の米中首脳会談始まる 関税、AIなど議論か"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
+    "title_orig": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit"
    }
   ],
   "focus": false,
