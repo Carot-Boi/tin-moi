@@ -1,5 +1,552 @@
 [
  {
+  "id": "d08a0732de88d0dd",
+  "url": "https://vtv.vn/thi-sinh-can-luu-y-nhung-thay-doi-gi-trong-tuyen-sinh-dai-hoc-2027-100261216132234008.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-16T09:27:25.775967+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Thí sinh cần lưu ý những thay đổi gì trong tuyển sinh đại học 2027?",
+  "title_vi": "Những thay đổi thí sinh cần lưu ý trong tuyển sinh đại học 2027",
+  "summary_vi": "Sáng 16 tháng 12 năm 2026, Bộ Giáo dục và Đào tạo tổ chức hội nghị triển khai tuyển sinh năm 2027 tại thành phố Bắc Ninh. Mỗi chương trình đào tạo được dùng tối đa 3 phương thức tuyển sinh, điểm cộng tối đa là 0,5 điểm và từ năm 2028 các trường sẽ không dùng điểm cộng. Bộ yêu cầu siết chất lượng đầu vào các ngành Y, Luật và Ngoại ngữ, đồng thời tăng thanh tra các trường tư thục. Các trường phải công bố phương án tuyển sinh chậm nhất trước ngày 31 tháng 12 năm 2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh đại học 2027",
+   "Bộ Giáo dục và Đào tạo",
+   "điểm cộng",
+   "ngành Y"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "24b41fe6ab9a258c",
+  "url": "https://tuoitre.vn/khong-ly-giai-duoc-5000-ti-da-tieu-het-vao-dau-ba-chu-bat-dong-san-nhat-nam-khai-bi-tram-cam-100261216153442825.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T09:27:24.082157+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Không lý giải được 5.000 tỉ đã tiêu hết vào đâu, bà chủ bất động sản Nhật Nam khai 'bị trầm cảm'",
+  "title_vi": "Bà chủ Nhật Nam không lý giải được 5.000 tỉ đồng đã tiêu vào đâu, khai bị trầm cảm",
+  "summary_vi": "Chiều 16 tháng 12, tại phiên xét xử ở Tòa án nhân dân TP Hà Nội, bị cáo Vũ Thị Thúy, 43 tuổi, Chủ tịch kiêm Tổng giám đốc Công ty Nhật Nam, bị chủ tọa nhiều lần hỏi gần 5.000 tỉ đồng đã đầu tư và chi tiêu vào đâu. Bà Thúy khai có đầu tư nhà hàng, khách sạn, karaoke và bất động sản, nhưng không nhớ số vốn cụ thể. Bị cáo nói mình bị trầm cảm, lúc nhớ lúc quên. Hàng trăm bị hại theo dõi phiên tòa qua màn hình lớn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "xét xử",
+   "Hà Nội"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/ba-chu-cong-ty-nhat-nam-lien-tuc-noi-khong-nho-gi-khai-do-bi-tram-cam-20261216144918007.htm",
+    "title_orig": "Bà chủ Công ty Nhật Nam liên tục nói \"không nhớ gì\", khai do bị trầm cảm"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vu-cong-ty-nhat-nam-chu-tich-vu-thi-thuy-khai-mac-benh-tram-cam-luc-nho-luc-quen-100261216152120261.htm",
+    "title_orig": "Vụ Công ty Nhật Nam: Chủ tịch Vũ Thị Thúy khai mắc bệnh trầm cảm, \"lúc nhớ, lúc quên\""
+   }
+  ],
+  "focus": false,
+  "story": "Vụ án Nhật Nam",
+  "perspectives": null
+ },
+ {
+  "id": "2f5e1a561c401b30",
+  "url": "https://tuoitre.vn/chay-ben-trong-khu-du-lich-dai-nam-luc-luong-chuc-nang-khan-truong-dap-lua-100261216153719953.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T09:27:24.082157+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Cháy bên trong Khu du lịch Đại Nam, lực lượng chức năng khẩn trương dập lửa",
+  "title_vi": "Cháy tại khu trò chơi trong Khu du lịch Đại Nam, không có thương vong",
+  "summary_vi": "Chiều 16 tháng 12, khoảng 14 giờ 10, xảy ra cháy tại khu trò chơi trong Khu du lịch Đại Nam, phường Phú An, TP.HCM. Lực lượng chữa cháy đã khống chế và dập tắt hoàn toàn đám cháy. Vụ việc không gây thương vong. Cơ quan chức năng đang khám nghiệm hiện trường, thống kê thiệt hại và điều tra nguyên nhân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Khu du lịch Đại Nam",
+   "cháy",
+   "Phú An",
+   "TP.HCM"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "10a69793e1dc356f",
+  "url": "https://tuoitre.vn/chu-tich-kim-jong-un-khanh-thanh-loat-cong-trinh-gan-bien-gioi-trung-quoc-100261216152936372.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T09:27:24.082157+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Chủ tịch Kim Jong Un khánh thành loạt công trình gần biên giới Trung Quốc",
+  "title_vi": "Ông Kim Jong Un khánh thành loạt công trình tại Sinuiju gần biên giới Trung Quốc",
+  "summary_vi": "Ngày 15 tháng 12, nhà lãnh đạo Triều Tiên Kim Jong Un dự lễ khánh thành một nhà máy chế biến rau củ và khu phức hợp vui chơi, giải trí tại thành phố Sinuiju, theo Hãng thông tấn trung ương Triều Tiên đưa tin ngày 16 tháng 12. Buổi lễ diễn ra trên đảo Wihwa, khu vực từng chịu ảnh hưởng bởi lũ lụt. Đây là hoạt động mới nhất trong chuỗi chuyến thị sát trong nước của ông Kim. Triều Tiên sẽ tổ chức Hội nghị toàn thể Ban Chấp hành Trung ương Đảng Lao động vào cuối tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kim Jong Un",
+   "Triều Tiên",
+   "Sinuiju",
+   "KCNA"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fbd2e4576922a506",
+  "url": "https://tuoitre.vn/bao-hiem-bat-buoc-voi-xe-may-can-cong-khai-so-tien-thu-phi-va-boi-thuong-100261216144803561.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T09:27:24.082157+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Bảo hiểm bắt buộc với xe máy: Cần công khai số tiền thu phí và bồi thường",
+  "title_vi": "Bảo hiểm bắt buộc xe máy: Bạn đọc đề nghị công khai số tiền thu phí và bồi thường",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, nhiều bạn đọc phản hồi Tuổi Trẻ rằng thủ tục bồi thường bảo hiểm bắt buộc xe máy phức tạp, mất nhiều thời gian. Năm 2025, khoảng 17% trong 72 triệu xe máy có bảo hiểm bắt buộc. Một bạn đọc ước tính với mức phí 60.000 đồng mỗi xe mỗi năm, tổng thu khoảng 734,4 tỷ đồng. Bạn đọc đề nghị Bộ Tài chính công khai số thu và bồi thường, một số người đề xuất chuyển sang bảo hiểm tự nguyện.",
+  "category": "thoi-su",
+  "keywords": [
+   "bảo hiểm xe máy",
+   "Bộ Tài chính",
+   "bồi thường"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c191f1d9717cdb76",
+  "url": "https://www.vietnamplus.vn/chung-khoan-ngay-1612-vn-index-troi-sut-quanh-vung-1660-diem-post1154974.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T09:23:39+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Chứng khoán ngày 16/12: VN-Index trồi sụt quanh vùng 1.660 điểm",
+  "title_vi": "Chứng khoán ngày 16/12: VN-Index giảm nhẹ về 1.657,6 điểm",
+  "summary_vi": "Ngày 16 tháng 12, VN-Index giảm 1,58 điểm, tương đương 0,1%, xuống 1.657,6 điểm, còn HNX-Index tăng 4,48 điểm lên 230,83 điểm. Toàn thị trường có 418 mã tăng và 274 mã giảm, nhưng rổ VN30 có 19 mã giảm so với 8 mã tăng. Trên sàn HOSE, khối lượng khớp lệnh đạt hơn 403 triệu cổ phiếu, giá trị hơn 8.100 tỷ đồng. Khối ngoại bán ròng hơn 588,74 tỷ đồng trên HOSE.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "HOSE",
+   "khối ngoại"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/co-phieu-lon-bi-khoi-ngoai-xa-rong-vn-index-lui-nhe-ve-moc-1658-diem-20261216151608112.htm",
+    "title_orig": "Cổ phiếu lớn bị khối ngoại xả ròng, VN-Index lùi nhẹ về mốc 1.658 điểm"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "38ef13540ec9bcce",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Finds-New-Buyers-for-Diesel-Rejected-by-the-US.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-16T09:20:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Russia Finds New Buyers for Diesel Rejected by the U.S.",
+  "title_vi": "Nga tìm được người mua mới cho lô dầu diesel bị Mỹ từ chối",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Ngoại trưởng Nga Sergey Lavrov nói sau hội nghị G20 rằng phía Mỹ đã từ chối nhận các tàu chở dầu diesel của Nga. Ông cho biết chính quyền các bang ở bờ Đông, nơi lẽ ra nhận hàng, đã từ chối, và nay vấn đề phần nào được giải quyết vì đã có người mua khác. Thỏa thuận này do Tổng thống Trump công bố ngày 9 tháng 10. Theo bài báo, các quy định thời chính quyền Biden đặt điều kiện cho việc nhập dầu Nga, trong đó có thỏa thuận hòa bình Nga – Ukraine, nên lô hàng không đến được đích.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "dầu diesel",
+   "Lavrov",
+   "Mỹ",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "fe987fcad103de7f",
+  "url": "https://thanhnien.vn/nhieu-phuong-xa-o-dak-lak-xin-loi-dan-vi-hon-11000-ho-so-dat-dai-tre-han-185261216142847516.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T09:18:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Nhiều phường xã ở Đắk Lắk xin lỗi dân vì hơn 11.000 hồ sơ đất đai trễ hạn",
+  "title_vi": "Đắk Lắk: Hơn 11.000 hồ sơ đất đai trễ hạn, nhiều phường xã phải xin lỗi dân",
+  "summary_vi": "Ngày 16 tháng 12, UBND tỉnh Đắk Lắk yêu cầu các địa phương xử lý dứt điểm hồ sơ đất đai tồn đọng. Từ ngày 1 tháng 7 năm 2025 đến ngày 3 tháng 12 năm 2026, cấp xã tiếp nhận 112.462 hồ sơ, trong đó 11.175 hồ sơ đã giải quyết trễ hạn và 1.456 hồ sơ đang quá hạn. Có 4 hồ sơ chờ phúc đáp tới 92 ngày. Các xã, phường phải thông báo, xin lỗi và hẹn lại ngày trả kết quả cho người dân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "hồ sơ đất đai",
+   "trễ hạn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca79cdbe8d378d37",
+  "url": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+  "source_id": "npr",
+  "published_at": "2026-12-16T09:14:32+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+  "title_vi": "Nghị sĩ Ukraine nói về cuộc sống thời chiến khi xung đột sắp tròn năm năm",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, phóng viên Steve Inskeep của đài NPR phỏng vấn nghị sĩ Ukraine Oleksandr Merezkho về cuộc sống thời chiến ở Ukraine. Cuộc xung đột sắp bước sang năm thứ năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "NPR",
+   "Oleksandr Merezkho"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "eb1bfbdace06f5f3",
+  "url": "https://tass.com/economy/2236013",
+  "source_id": "tass",
+  "published_at": "2026-12-16T09:13:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Russia ready to resume dialogue with Argentina on nuclear energy — ambassador",
+  "title_vi": "Nga sẵn sàng nối lại đối thoại với Argentina về năng lượng hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Đại sứ Nga tại Argentina Dmitry Feoktistov nói với báo Izvestia rằng Moscow sẵn sàng nối lại hợp tác với Buenos Aires về năng lượng hạt nhân bất cứ lúc nào. Ông nhắc đến văn kiện chiến lược về hợp tác sử dụng hòa bình năng lượng hạt nhân và lộ trình hợp tác năm 2018. Ông cho biết Nga có thể đề xuất công nghệ tái chế nhiên liệu hạt nhân đã qua sử dụng, nhà máy điện hạt nhân nổi và đồng vị y tế. Hiện hai nước chưa có hợp đồng cụ thể nào.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Argentina",
+   "năng lượng hạt nhân",
+   "Feoktistov"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4762d061bcb2a718",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdUs5dGltQnpNT2drU1F3Q3REOXNXNEZhYU1yWXFFb2RVVXlpNEN5MmZjNjNDU0psMTlsenpIZE80S2lmOEM5Z1lJY19FVWFHdTlMeHFmZzdfX3RkaWU4WmlDVGtPamFpa3BneWp0WFdqWWVuMms0QzYzYVp5TVk2N2RzVnJXTGkxbTB5Wm1Ecmo?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T09:12:37+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ ngày 16.12 tại hệ thống MIPEC",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 16.12 tại hệ thống MIPEC",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, có bài đăng về giá xăng dầu bán lẻ ngày 16 tháng 12 tại hệ thống MIPEC. Dữ liệu cung cấp không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "MIPEC",
+   "bán lẻ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "6965b115b0b26e41",
+  "url": "http://www.asahi.com/articles/ASVDJ2T37VDJUHBI010M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-16T09:10:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "国際秩序の破壊者、トランプ氏の力に陰り 日本「次の世界」へ構想を",
+  "title_vi": "Asahi: Sức mạnh của ông Trump suy yếu, Nhật Bản cần định hình hướng đi cho \"thế giới tiếp theo\"",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12 năm 2026, báo Asahi Shimbun của Nhật Bản có bài với tiêu đề nói ông Trump, người bị coi là kẻ phá vỡ trật tự quốc tế, đang suy giảm sức mạnh. Tiêu đề cũng nêu Nhật Bản cần xây dựng định hướng cho \"thế giới tiếp theo\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Nhật Bản",
+   "trật tự quốc tế",
+   "Asahi Shimbun"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6886712699c5f26a",
+  "url": "https://elpais.com/sociedad/2026-12-16/ee-uu-aprueba-el-primer-test-de-sangre-para-la-deteccion-de-distintos-tipos-de-cancer.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-16T09:07:16+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "EE UU aprueba el primer test de sangre para la detección de distintos tipos de cáncer",
+  "title_vi": "Mỹ phê duyệt xét nghiệm máu đầu tiên phát hiện nhiều loại ung thư",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, cơ quan quản lý dược phẩm Mỹ cho phép bán xét nghiệm máu đầu tiên phát hiện nhiều loại ung thư. Xét nghiệm dành cho người trên 50 tuổi chưa có nghi ngờ mắc ung thư.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Mỹ",
+   "xét nghiệm máu",
+   "ung thư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "636f00bfb25e3fa8",
+  "url": "https://tass.com/politics/2236003",
+  "source_id": "tass",
+  "published_at": "2026-12-16T09:02:25+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "EU’s attempt to put Ukraine issue at forefront of G20 agenda fails — diplomat",
+  "title_vi": "Nga: Nỗ lực đưa vấn đề Ukraine lên hàng đầu nghị trình G20 của châu Âu thất bại",
+  "summary_vi": "Ngày 16 tháng 12 năm 2026, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova nói trên đài Sputnik rằng đại diện các nước EU muốn đưa vấn đề Ukraine lên hàng đầu nghị trình hội nghị thượng đỉnh G20 nhưng không thành. Theo bà, phía Mỹ làm chủ tịch đã bác đề xuất này. Bà cũng chỉ trích Thủ tướng Đức Friedrich Merz khi ông nhắc đến chủ nghĩa Quốc xã tại các phiên về kinh tế toàn cầu. Đây là phát biểu của phía Nga theo hãng TASS.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zakharova",
+   "G20",
+   "Ukraine",
+   "Merz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "7c6434c394d0acd1",
+  "url": "https://www.lemonde.fr/international/article/2026/12/16/un-watergate-grec-met-le-premier-ministre-conservateur-sous-pression-a-quelques-mois-des-elections_6822167_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-16T08:58:26+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Un « Watergate grec » met le premier ministre conservateur sous pression à quelques mois des élections",
+  "title_vi": "Vụ bê bối phần mềm gián điệp Predator gây sức ép lên Thủ tướng Hy Lạp",
+  "summary_vi": "Ngày 15 tháng 12, Thủ tướng Hy Lạp Kyriakos Mitsotakis phải phát biểu trước các nghị sĩ sau những tiết lộ mới về phần mềm gián điệp Predator. Chính phủ bảo thủ bị cáo buộc mua phần mềm này cuối năm 2019 và là bên duy nhất sử dụng ở Hy Lạp. Chính phủ luôn phủ nhận việc sử dụng. Le Monde cho biết vụ việc gây sức ép lên ông Mitsotakis trước thềm bầu cử vài tháng nữa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hy Lạp",
+   "Mitsotakis",
+   "Predator",
+   "phần mềm gián điệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "36ce2d48fb1804a3",
+  "url": "https://dantri.com.vn/cong-nghe/viettel-phat-trien-mo-hinh-ai-chu-quyen-tren-nvidia-nemotron-20261216154819061.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T08:55:28+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Viettel phát triển mô hình AI chủ quyền trên NVIDIA Nemotron",
+  "title_vi": "Viettel phát triển mô hình AI chủ quyền trên nền NVIDIA Nemotron",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12 năm 2026, Trung tâm Dịch vụ dữ liệu và Trí tuệ nhân tạo Viettel công bố mô hình ngôn ngữ lớn VAI-1.3, phát triển trên mô hình mở Nemotron 3 Super của NVIDIA. Mô hình được huấn luyện chuyên sâu với hơn 80 tỷ đơn vị ngôn ngữ tiếng Việt. Theo báo cáo của Viettel AI, VAI-1.3 dẫn đầu nhóm mô hình mở cùng quy mô tham số được so sánh, và bước đầu được đưa vào ứng dụng AI Pháp luật.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Viettel",
+   "VAI-1.3",
+   "NVIDIA",
+   "mô hình ngôn ngữ lớn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "87680247e6e46c03",
+  "url": "https://dantri.com.vn/kinh-doanh/xuat-nhap-khau-nghin-ty-usd-doanh-nghiep-viet-o-dau-khi-khoi-fdi-ap-dao-20261216152958122.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T08:53:13+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Xuất nhập khẩu nghìn tỷ USD: Doanh nghiệp Việt ở đâu khi khối FDI áp đảo?",
+  "title_vi": "Xuất nhập khẩu vượt 1.000 tỷ USD: doanh nghiệp Việt ở đâu khi khối FDI áp đảo?",
+  "summary_vi": "Ngày 16 tháng 12, tại Diễn đàn ESG Việt Nam 2026 do báo Dân trí tổ chức, ông Nguyễn Hoa Cương, Phó Viện trưởng Viện Nghiên cứu Chính sách và Chiến lược, nêu vấn đề về vị thế doanh nghiệp Việt. Theo số liệu 11 tháng, tổng kim ngạch xuất nhập khẩu vượt 1.000 tỷ USD, nhưng khối FDI chiếm 81,6% kim ngạch xuất khẩu, cao hơn mức 70 đến 75% của vài năm trước. Ông cho rằng doanh nghiệp cần chuyển sang mô hình dựa trên năng suất, khoa học công nghệ và đổi mới sáng tạo. Chuyên gia nêu 6 chìa khóa giúp doanh nghiệp giữ vị thế trong chuỗi giá trị toàn cầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất nhập khẩu",
+   "FDI",
+   "doanh nghiệp Việt",
+   "ESG"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "264f3c30178e5f0a",
+  "url": "https://en.yna.co.kr/view/AEN20261216010600315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T08:50:35+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "(URGENT) N. Korea fires multiple close-range ballistic missiles from North Phyongan area: JCS",
+  "title_vi": "Triều Tiên phóng nhiều tên lửa đạn đạo tầm ngắn",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Bộ Tham mưu Liên quân Hàn Quốc cho biết Triều Tiên đã phóng nhiều tên lửa đạn đạo tầm ngắn từ khu vực Bắc Phyongan. Báo VietnamPlus đưa tin Triều Tiên phóng vật thể chưa xác định.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "tên lửa đạn đạo",
+   "Hàn Quốc"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trieu-tien-bat-ngo-phong-vat-the-chua-xac-dinh-post1154967.vnp",
+    "title_orig": "Triều Tiên bất ngờ phóng vật thể chưa xác định"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9c7f8ee8da910a10",
+  "url": "https://thanhnien.vn/xem-xet-viec-to-chuc-mon-tich-hop-giam-12-yeu-cau-voi-mon-toan-185261216152109362.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T08:48:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Xem xét việc tổ chức môn tích hợp, giảm 12% yêu cầu với môn toán",
+  "title_vi": "Chương trình giáo dục phổ thông: Dự kiến giảm 12% yêu cầu cần đạt môn toán",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Vụ trưởng Vụ Giáo dục phổ thông Thái Văn Tài nêu 6 định hướng chỉnh sửa Chương trình giáo dục phổ thông. Theo rà soát, tổng số yêu cầu cần đạt dự kiến giảm từ 4.282 xuống 3.835, tương đương khoảng 10,4%. Môn toán giảm khoảng 12%, hoạt động trải nghiệm, hướng nghiệp giảm khoảng 36,1% và mỹ thuật giảm khoảng 26,2%. Ông Tài nhấn mạnh giảm tải không có nghĩa là hạ chuẩn đầu ra.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ GD-ĐT",
+   "chương trình phổ thông",
+   "môn toán",
+   "giảm tải"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1812cd319a595e4c",
+  "url": "https://tass.com/world/2235995",
+  "source_id": "tass",
+  "published_at": "2026-12-16T08:46:02+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "US could obtain Ukrainian rare-earth metals at any moment — Trump",
+  "title_vi": "Ông Trump: Mỹ có thể lấy đất hiếm của Ukraine bất cứ lúc nào",
+  "summary_vi": "Ngày 16 tháng 12 năm 2026, tại họp báo sau hội nghị thượng đỉnh G20 ở Doral, bang Florida, Tổng thống Mỹ Donald Trump nói Mỹ có thể lấy đất hiếm từ Ukraine bất cứ lúc nào theo thỏa thuận giữa hai nước. Ông cho rằng ông Biden đã viện trợ Ukraine 350 tỷ USD tiền mặt và thiết bị, và ông đã ký thỏa thuận để Mỹ nhận lại giá trị tương đương bằng đất hiếm. Theo TASS, thỏa thuận về tài nguyên khoáng sản được Ukraine công bố ngày 1 tháng 5 năm 2025 và Quốc hội Ukraine phê chuẩn ngày 8 tháng 5.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Ukraine",
+   "đất hiếm",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "09c302ca4f70db8e",
+  "url": "https://dantri.com.vn/kinh-doanh/tu-aeon-den-kokuyo-dong-von-ty-usd-nhat-ban-don-dap-do-vao-viet-nam-20261216114756171.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T08:37:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Từ AEON đến Kokuyo: Dòng vốn tỷ USD Nhật Bản dồn dập đổ vào Việt Nam",
+  "title_vi": "Vốn Nhật Bản đổ vào Việt Nam: từ AEON đến Kokuyo",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, các tập đoàn Nhật Bản có hơn 6.000 dự án tại Việt Nam với tổng vốn đăng ký trên 81 tỷ USD. Tập đoàn AEON công bố kế hoạch đầu tư thêm khoảng 2 tỷ USD đến năm 2030. Tập đoàn Kokuyo đăng ký chào mua công khai cổ phần Thiên Long để nâng tỷ lệ sở hữu lên trên 65%. Thiên Long đã họp đại hội đồng cổ đông bất thường, bầu bổ sung 5 thành viên Hội đồng quản trị người Nhật do Kokuyo đề cử.",
+  "category": "kinh-te",
+  "keywords": [
+   "AEON",
+   "Kokuyo",
+   "Thiên Long",
+   "vốn Nhật Bản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "87fe195f000a3b6c",
+  "url": "https://dantri.com.vn/giao-duc/siet-dao-tao-tang-diem-dau-vao-nganh-y-20261216150744092.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T08:35:47+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Siết đào tạo, tăng điểm đầu vào ngành Y",
+  "title_vi": "Siết đào tạo, tăng điểm đầu vào ngành Y",
+  "summary_vi": "Ngày 16 tháng 12 năm 2026, tại hội nghị triển khai tuyển sinh đại học 2027 ở Bắc Ninh, Thứ trưởng Bộ Giáo dục và Đào tạo Lê Quân cho biết quản lý đào tạo ngành Y sẽ siết chặt điều kiện bảo đảm chất lượng. Điểm đầu vào ngành Y phải tăng lên và chênh lệch điểm chuẩn giữa các cơ sở không được quá lớn. Bộ đang tính yêu cầu các trường có bệnh viện thực hành cơ hữu hoặc đồng cơ hữu, và tập trung thanh tra việc xác định chỉ tiêu.",
+  "category": "thoi-su",
+  "keywords": [
+   "ngành Y",
+   "Lê Quân",
+   "tuyển sinh 2027",
+   "Bộ Giáo dục và Đào tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c380910e1a30092b",
+  "url": "https://www.vietnamplus.vn/han-quoc-de-nghi-trung-quoc-thuc-day-hoa-binh-tren-ban-dao-trieu-tien-post1154954.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T08:33:30+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Hàn Quốc đề nghị Trung Quốc thúc đẩy hòa bình trên bán đảo Triều Tiên",
+  "title_vi": "Hàn Quốc đề nghị Trung Quốc thúc đẩy hòa bình trên bán đảo Triều Tiên",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), bên lề Hội nghị thượng đỉnh G20 ở Miami, Tổng thống Hàn Quốc Lee Jae Myung đề nghị Chủ tịch Trung Quốc Tập Cận Bình tiếp tục phát huy vai trò xây dựng cho hòa bình trên bán đảo Triều Tiên, theo Văn phòng Tổng thống Hàn Quốc ngày 16 tháng 12. Ông Tập cam kết Trung Quốc tiếp tục nỗ lực thúc đẩy hòa bình, ổn định khu vực. Hai nhà lãnh đạo nhất trí thúc đẩy hợp tác nhân dịp kỷ niệm 35 năm thiết lập quan hệ ngoại giao vào năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Trung Quốc",
+   "Lee Jae Myung",
+   "Tập Cận Bình",
+   "G20"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cddc44c1fa2d8aac",
+  "url": "https://thanhnien.vn/vu-vo-chong-ba-trum-chay-benh-an-tam-than-vi-sao-hoan-phien-phuc-tham-32-bi-cao-185261216144711615.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T08:32:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Vụ vợ chồng 'bà trùm' chạy bệnh án tâm thần: Vì sao hoãn phiên phúc thẩm 32 bị cáo?",
+  "title_vi": "Hoãn phiên phúc thẩm 32 bị cáo vụ chạy bệnh án tâm thần",
+  "summary_vi": "Sáng 16 tháng 12 năm 2026, Tòa phúc thẩm Tòa án nhân dân tối cao tại Hà Nội quyết định hoãn phiên tòa xét kháng cáo của 32 bị cáo trong vụ chạy bệnh án tâm thần tại Viện Pháp y tâm thần Trung ương. Vụ án được phát hiện từ vụ tổ chức sử dụng trái phép chất ma túy trên bãi biển Sầm Sơn, liên quan đến chồng của bà Nguyễn Thị Mai Anh. Sau đó, cựu Viện trưởng Trần Văn Trường bị cáo buộc nhận hối lộ hơn 8 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Viện Pháp y tâm thần",
+   "Mai Anh",
+   "Trần Văn Trường",
+   "phúc thẩm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Viện Pháp y tâm thần",
+  "perspectives": null
+ },
+ {
   "id": "9c689a881ef7c36b",
   "url": "https://vtv.vn/ba-tuyen-cao-toc-lon-dong-loat-lui-thoi-diem-tang-phi-10026121613485202.htm",
   "source_id": "vtv",
@@ -129,6 +676,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "73aac6a6b35e8a09",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T08:17:07+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+  "title_vi": "Tổng thống Argentina Milei bác quy định về AI tại G20, ủng hộ lập trường của ông Trump",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, tại hội nghị G20, Tổng thống Argentina Javier Milei bác việc quản lý trí tuệ nhân tạo và ủng hộ lập trường của Tổng thống Mỹ Donald Trump.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Milei",
+   "Argentina",
+   "G20",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -288,7 +857,13 @@
    "APEC 2027"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-my-donald-trump-185261216154943023.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp Tổng thống Mỹ Donald Trump"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -361,7 +936,13 @@
    "Tuyên bố Doral"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+    "title_orig": "Trump-hosted G20 summit wraps up"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -450,6 +1031,27 @@
    "AI"
   ],
   "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "098126f46be13d20",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T07:36:26+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Indonesia central bank hikes rates again to defend rupiah",
+  "title_vi": "Ngân hàng trung ương Indonesia lại tăng lãi suất để bảo vệ đồng rupiah",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, ngân hàng trung ương Indonesia tiếp tục tăng lãi suất nhằm bảo vệ đồng rupiah.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Indonesia",
+   "lãi suất",
+   "rupiah"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -929,6 +1531,28 @@
   "perspectives": null
  },
  {
+  "id": "a26c8fd24e898974",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T06:30:53+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+  "title_vi": "Meta ra mắt trợ lý AI Muse tại Ấn Độ, ít ngày sau khi chặn các trợ lý đối thủ khỏi WhatsApp",
+  "summary_vi": "Theo tin Reuters đăng ngày 16 tháng 12 năm 2026, Meta ra mắt trợ lý trí tuệ nhân tạo Muse tại Ấn Độ. Động thái diễn ra ít ngày sau khi Meta loại các trợ lý AI của đối thủ khỏi WhatsApp.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Muse",
+   "Ấn Độ",
+   "WhatsApp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "cda989ca1d910ba8",
   "url": "https://dantri.com.vn/noi-vu/de-xuat-huong-xay-dung-bang-luong-phu-cap-moi-cua-can-bo-cong-chuc-20261216111815444.htm",
   "source_id": "dantri",
@@ -1229,6 +1853,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/phap-luat/truy-to-2-cuu-chu-tich-va-4-cuu-pho-chu-tich-tinh-dong-nai-20261216111333346.htm",
     "title_orig": "Truy tố 2 cựu Chủ tịch và 4 cựu Phó Chủ tịch tỉnh Đồng Nai"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/truy-to-cuu-chu-tich-dong-nai-cung-13-bi-can-khac-post1154975.vnp",
+    "title_orig": "Truy tố cựu Chủ tịch Đồng Nai cùng 13 bị can khác"
    }
   ],
   "focus": false,
@@ -1411,6 +2040,21 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/wirtschaft/usa-und-china-vereinbaren-offenbar-chip-kooperation-nvidia-chef-jensen-huang-soll-weitere-affaeren-eingeraeumt-haben-a-62c172e4-9afe-4e13-89c1-fd9d6edf0df5#ref=rss",
     "title_orig": "USA und China vereinbaren offenbar Chip-Kooperation - Nvidia-Chef Jensen Huang soll weitere Affären eingeräumt haben"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/lanh-dao-my-trung-ban-gi-trong-bua-toi-sau-thuong-dinh-g20-20261216153546202.htm",
+    "title_orig": "Lãnh đạo Mỹ - Trung bàn gì trong bữa tối sau thượng đỉnh G20?"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
+    "title_orig": "Takeaways from Trump-Xi meeting at G20"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDJ2RZVVDJUHBI01JM.html?ref=rss",
+    "title_orig": "米中首脳4度目の会談、日本も議題に 半導体「より多く輸出したい」"
    }
   ],
   "focus": false,
@@ -1911,6 +2555,27 @@
    "cơ quan Đảng"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c86e6274991ef920",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHY3RTSURxanJTZUhxak9TMXdHRmxnTklibWpTcGhWLUd2ZXNaOVZobURuVkVHMTIwb3lNQzRVcGdUZkVLVUpNYUNXcVh5R2c3YnhQUlZtbUp5dw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-16T04:22:00+00:00",
+  "fetched_at": "2026-12-16T09:27:24.082157+00:00",
+  "title_orig": "BREAKING NEWS: China claims Trump does not support Taiwan leader's ideas or actions",
+  "title_vi": "Trung Quốc nói ông Trump không ủng hộ ý tưởng và hành động của nhà lãnh đạo Đài Loan",
+  "summary_vi": "Theo tin nhanh đăng ngày 16 tháng 12, Trung Quốc tuyên bố Tổng thống Mỹ Donald Trump không ủng hộ các ý tưởng hay hành động của nhà lãnh đạo Đài Loan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Trump",
+   "Đài Loan"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -3263,7 +3928,13 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort-a-0995f0ee-38a3-4e99-ba00-0e0b459a8a74#ref=rss",
+    "title_orig": "G20-Gipfel in den USA: Am Ende spricht Donald Trump doch ein Machtwort"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
