@@ -1,5 +1,595 @@
 [
  {
+  "id": "6e4bb81e7de0cbf1",
+  "url": "https://tuoitre.vn/truy-to-hai-cuu-chu-tich-dong-nai-trong-vu-ba-chu-free-land-chi-307-ti-dong-hoi-lo-nha-nuoc-thiet-hai-117-ti-100261216112706909.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T05:27:22.562081+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Truy tố hai cựu chủ tịch Đồng Nai trong vụ bà chủ Free Land chi 30,7 tỉ đồng hối lộ, Nhà nước thiệt hại 117 tỉ",
+  "title_vi": "Truy tố hai cựu chủ tịch Đồng Nai trong vụ Free Land, bị cáo buộc hối lộ 30,7 tỉ đồng",
+  "summary_vi": "Ngày 16 tháng 12, Viện Kiểm sát nhân dân tối cao ban hành cáo trạng truy tố 14 bị can trong vụ án liên quan dự án khu dân cư 125ha tại Đồng Nai và Công ty cổ phần Free Land. Hai cựu Chủ tịch UBND tỉnh Đồng Nai là Đinh Quốc Thái và Cao Tiến Dũng bị truy tố về tội vi phạm quy định quản lý, sử dụng tài sản nhà nước gây thất thoát, lãng phí. Bà Vũ Minh Lý, chủ Free Land, bị truy tố về ba tội, trong đó có đưa hối lộ. Vụ án sẽ được xét xử tại Tòa án nhân dân TP.HCM. Theo tiêu đề, Nhà nước thiệt hại 117 tỉ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "Free Land",
+   "Đinh Quốc Thái",
+   "Cao Tiến Dũng",
+   "truy tố"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/2-cuu-chu-tich-va-4-cuu-pho-chu-tich-tinh-dong-nai-bi-truy-to-185261216114358542.htm",
+    "title_orig": "2 cựu chủ tịch và 4 cựu phó chủ tịch tỉnh Đồng Nai bị truy tố"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/truy-to-2-cuu-chu-tich-va-4-cuu-pho-chu-tich-tinh-dong-nai-20261216111333346.htm",
+    "title_orig": "Truy tố 2 cựu Chủ tịch và 4 cựu Phó Chủ tịch tỉnh Đồng Nai"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4ee7e057fb782be7",
+  "url": "https://tuoitre.vn/bi-interpol-truy-na-do-mot-nguoi-phap-sa-luoi-khi-qua-cua-khau-quoc-te-lao-bao-10026121611234974.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T05:27:22.562081+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Bị Interpol truy nã đỏ, một người Pháp 'sa lưới' khi qua cửa khẩu quốc tế Lao Bảo",
+  "title_vi": "Bắt người Pháp bị Interpol truy nã đỏ tại cửa khẩu Lao Bảo",
+  "summary_vi": "Ngày 16 tháng 12, Bộ đội Biên phòng tỉnh Quảng Trị cho biết Đồn biên phòng Cửa khẩu quốc tế Lao Bảo đã bắt một người nước ngoài mang lệnh truy nã đỏ của Interpol khi làm thủ tục xuất cảnh. Chiều 14 tháng 12, lực lượng biên phòng phát hiện trường hợp này qua hệ thống dữ liệu; người này là Felmann Jordan Claude, 30 tuổi, quốc tịch Pháp. Đồn lập biên bản tạm hoãn xuất cảnh và bàn giao hồ sơ cho Công an tỉnh Quảng Trị xử lý.",
+  "category": "thoi-su",
+  "keywords": [
+   "Interpol",
+   "Lao Bảo",
+   "Quảng Trị",
+   "truy nã đỏ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/bat-giu-nghi-pham-bi-interpol-truy-na-do-tai-cua-khau-lao-bao-185261216121645508.htm",
+    "title_orig": "Bắt giữ nghi phạm bị Interpol truy nã đỏ tại Cửa khẩu Lao Bảo"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/quang-tri-bat-giu-doi-tuong-nguoi-nuoc-ngoai-co-lenh-truy-na-do-cua-interpol-post1154914.vnp",
+    "title_orig": "Quảng Trị: Bắt giữ đối tượng người nước ngoài có lệnh truy nã đỏ của Interpol"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "382f03928ef32bc1",
+  "url": "https://tuoitre.vn/vinh-long-phe-duyet-320-ti-dong-xay-ke-chong-sat-lo-nang-cap-de-kiem-soat-man-100261216104233454.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T05:27:22.562081+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Vĩnh Long phê duyệt 320 tỉ đồng xây kè chống sạt lở, nâng cấp đê kiểm soát mặn",
+  "title_vi": "Vĩnh Long phê duyệt 620 tỉ đồng làm kè chống sạt lở và nâng cấp đê",
+  "summary_vi": "Ngày 16 tháng 12, UBND tỉnh Vĩnh Long cho biết đã phê duyệt chủ trương đầu tư hai dự án ứng phó biến đổi khí hậu, tổng vốn 620 tỉ đồng. Dự án kè dài khoảng 3,2 km tại phường Trường Long Hòa có vốn 320 tỉ đồng từ ngân sách tỉnh, dự kiến làm giai đoạn 2027–2030. Dự án nâng cấp 13,8 km đê tại xã Phước Long và Tân Hào có vốn 300 tỉ đồng, trong đó trung ương hỗ trợ 250 tỉ đồng, thực hiện giai đoạn 2026–2029.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vĩnh Long",
+   "kè chống sạt lở",
+   "đê kiểm soát mặn",
+   "biến đổi khí hậu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "81971e6bc4915509",
+  "url": "https://tuoitre.vn/tuyen-sinh-dai-hoc-2026-nhap-hoc-bang-hoc-ba-giam-hon-10-100261216094703242.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T05:27:22.562081+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Tuyển sinh đại học 2026: Nhập học bằng học bạ giảm hơn 10%",
+  "title_vi": "Tuyển sinh đại học 2026: nhập học bằng học bạ giảm hơn 10%",
+  "summary_vi": "Ngày 16 tháng 12, tại Hội nghị triển khai công tác tuyển sinh năm 2027, Vụ trưởng Vụ Giáo dục đại học Nguyễn Tiến Thảo cho biết năm 2026 có hơn 688.000 người học nhập học. Tỉ trọng nhập học bằng học bạ là 29,9%, giảm hơn 10% so với năm 2025. Từ năm 2027, mỗi ngành chỉ được xét tối đa 3 phương thức, đến năm 2028 còn 2. Nhóm khoa học, kỹ thuật và công nghệ chiếm 33,6% người nhập học, cao nhất từ trước đến nay.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh đại học",
+   "học bạ",
+   "Bộ Giáo dục",
+   "Nguyễn Tiến Thảo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "71b1646331408b1e",
+  "url": "https://thanhnien.vn/luc-luong-than-iran-quyet-khong-tu-bo-can-cu-dia-tai-iraq-185261216121007018.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T05:24:00+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Lực lượng thân Iran quyết không từ bỏ căn cứ địa tại Iraq",
+  "title_vi": "Lực lượng thân Iran quyết không rời căn cứ tại Iraq",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, lực lượng Kataeb Hezbollah tuyên bố tiếp tục ở lại khu vực Jurf al-Sakher ở miền trung Iraq. Tuyên bố được đưa ra sau khi hết thời hạn chính phủ Iraq yêu cầu lực lượng này bàn giao trách nhiệm an ninh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kataeb Hezbollah",
+   "Iraq",
+   "Jurf al-Sakher",
+   "Iran"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4905969e0615c862",
+  "url": "https://thanhnien.vn/sieu-el-nino-anh-huong-luong-thuc-toan-cau-ra-sao-185261216114817304.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T05:21:00+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Siêu El Nino ảnh hưởng lương thực toàn cầu ra sao?",
+  "title_vi": "Siêu El Nino ảnh hưởng lương thực toàn cầu ra sao?",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hiện tượng siêu El Nino được dự báo kéo dài đến năm 2027. Hiện tượng này có thể gây hạn hán, lũ lụt và nắng nóng cực đoan, làm giảm sản lượng lương thực và đẩy giá thực phẩm tăng. Hàng triệu người có thể rơi vào tình trạng thiếu lương thực trầm trọng.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "lương thực",
+   "giá thực phẩm",
+   "biến đổi khí hậu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c4d1e413b049aac9",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378269/xi-trump-talk-chip-exports-and-taiwan-dinner-our-g20-takeaways",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T05:20:20+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Xi, Trump talk chip exports and Taiwan at dinner: our G20 takeaways",
+  "title_vi": "Ông Tập và ông Trump bàn về xuất khẩu chip và Đài Loan trong bữa tối bên lề G20",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), ngày cuối hội nghị thượng đỉnh G20 tại Miami, bang Florida, diễn ra bữa tối giữa Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình. Ông Trump nói các rào chắn an toàn cho trí tuệ nhân tạo là chủ đề quan trọng nhất. Bài báo cũng nhắc đến một văn kiện gọi là Tuyên bố Doral và các quy định về trí tuệ nhân tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Trump",
+   "Tập Cận Bình",
+   "Miami",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "46e1a2e345238cba",
+  "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T05:09:41+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+  "title_vi": "Thủ tướng Modi tới Brussels: nội dung nghị sự khi EU và Ấn Độ sắp ký thỏa thuận thương mại",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Thủ tướng Ấn Độ Narendra Modi tới Brussels khi Liên minh châu Âu và Ấn Độ sắp ký thỏa thuận thương mại. Đàm phán bắt đầu từ năm 2007 nhưng nhiều bất đồng từng khiến tiến trình bị đình hoãn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "EU",
+   "Modi",
+   "thỏa thuận thương mại"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/news-eu-freihandelsabkommen-mit-indien-spd-sucht-nach-doppelspitze-bundeswehr-soll-fruehwarnsatelliten-bekommen-a-be41c798-6b18-4d1a-909b-40fd6c214b7c#ref=rss",
+    "title_orig": "News: EU-Freihandelsabkommen mit Indien, SPD sucht nach Doppelspitze, Bundeswehr soll Frühwarnsatelliten bekommen"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0332a815ea0e30a2",
+  "url": "https://thanhnien.vn/khoi-cong-du-an-tuyen-duong-lon-nhat-ninh-binh-gan-14000-ti-dong-185261216115114859.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T05:07:00+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Khởi công dự án tuyến đường lớn nhất Ninh Bình gần 14.000 tỉ đồng",
+  "title_vi": "Khởi công tuyến đường 13.850 tỉ đồng nối Hoa Lư – Nam Định",
+  "summary_vi": "Sáng 16 tháng 12, UBND tỉnh Ninh Bình tổ chức lễ khởi công dự án tuyến đường trục động lực phát triển kinh tế – xã hội, nối Hoa Lư với Nam Định. Đây là dự án nhóm A trọng điểm, tổng mức đầu tư 13.850 tỉ đồng, lớn nhất tỉnh giai đoạn 2026–2030. Tuyến đường gồm 4 tuyến, dài khoảng 39 km, 4 làn xe, có 7 cây cầu. Tỉnh yêu cầu đẩy nhanh giải phóng mặt bằng tại 12 xã, phường có tuyến đi qua.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ninh Bình",
+   "Hoa Lư",
+   "Nam Định",
+   "khởi công",
+   "giao thông"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ninh-binh-khoi-cong-tuyen-duong-13850-ty-dong-mo-truc-ket-noi-hoa-lu-nam-dinh-post1154916.vnp",
+    "title_orig": "Ninh Bình khởi công tuyến đường 13.850 tỷ đồng mở trục kết nối Hoa Lư-Nam Định"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d68b49a79a84df25",
+  "url": "https://www.vietnamplus.vn/tang-luong-toi-thieu-vung-them-dong-luc-nhung-cung-di-kem-noi-lo-post1154917.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T05:05:28+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Tăng lương tối thiểu vùng: Thêm động lực nhưng cũng đi kèm nỗi lo",
+  "title_vi": "Tăng lương tối thiểu vùng: thêm động lực nhưng cũng đi kèm nỗi lo",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Nghị định 399/2026 ngày 2 tháng 11 năm 2026 điều chỉnh lương tối thiểu vùng tăng từ 310.000 đến 390.000 đồng mỗi tháng, bình quân khoảng 7,8%, áp dụng từ ngày 1 tháng 1 năm 2027. Một số doanh nghiệp ở Thành phố Hồ Chí Minh tăng cao hơn quy định, như Pouyuen Việt Nam tăng thêm 500.000 đồng mỗi người mỗi tháng cho gần 41.000 lao động. Bên cạnh niềm vui, vẫn còn những bài toán về chi phí sản xuất, năng suất và giá cả sinh hoạt.",
+  "category": "thoi-su",
+  "keywords": [
+   "lương tối thiểu vùng",
+   "Thành phố Hồ Chí Minh",
+   "doanh nghiệp",
+   "người lao động"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "68eebcfde4393b53",
+  "url": "https://www.vietnamplus.vn/han-quoc-my-quyet-tam-cung-co-lien-minh-thao-luan-ve-chuyen-giao-opcon-post1154911.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T05:00:14+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Hàn Quốc-Mỹ quyết tâm củng cố liên minh, thảo luận về chuyển giao OPCON",
+  "title_vi": "Hàn Quốc – Mỹ nhấn mạnh củng cố liên minh, thảo luận chuyển giao quyền chỉ huy thời chiến",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), Bộ trưởng Quốc phòng Hàn Quốc Kang Shin Chul hội đàm với Bộ trưởng Chiến tranh Mỹ Pete Hegseth tại Lầu Năm Góc. Hai bên nhấn mạnh cần tiếp tục củng cố và hiện đại hóa liên minh. Hàn Quốc đang thúc đẩy tiếp nhận quyền chỉ huy tác chiến thời chiến từ Mỹ. Chính quyền Tổng thống Lee Jae Myung muốn hoàn tất trước năm 2030, nhưng hai bên còn bất đồng về thời điểm và điều kiện đánh giá năng lực quân đội Hàn Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "Kang Shin Chul",
+   "Hegseth",
+   "OPCON"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dc8a6295a750e0e2",
+  "url": "https://en.yna.co.kr/view/AEN20261216006600315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T05:00:01+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "S. Korea mulls retaining up to 9 coal-fired plants despite phaseout plan",
+  "title_vi": "Hàn Quốc cân nhắc giữ lại tới 9 nhà máy nhiệt điện than dù có kế hoạch loại bỏ",
+  "summary_vi": "Ngày 16 tháng 12, Chính phủ Hàn Quốc công bố lộ trình loại bỏ điện than, theo đó xem xét giữ lại tối đa chín nhà máy làm nguồn điện dự phòng an ninh cho tình huống khẩn cấp như chiến tranh hoặc nhu cầu điện cao điểm. Hàn Quốc đặt mục tiêu đóng 60 nhà máy điện than đang hoạt động vào năm 2040. Chính phủ cũng cân nhắc chuyển bốn đến sáu nhà máy sang khí tự nhiên hóa lỏng để đáp ứng nhu cầu điện tăng, nhất là từ ngành bán dẫn. Lộ trình còn có ưu đãi cho các địa phương chịu ảnh hưởng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "điện than",
+   "năng lượng",
+   "LNG"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b78c9d3b1c1b4967",
+  "url": "https://thanhnien.vn/xe-ban-tai-vinfast-vf-wild-mo-ban-doanh-so-ford-ranger-toyota-hilux-tiep-tuc-giam-18526121308303241.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T04:58:00+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Xe bán tải VinFast VF Wild mở bán, doanh số Ford Ranger, Toyota Hilux tiếp tục giảm",
+  "title_vi": "VinFast VF Wild bắt đầu bán, doanh số Ford Ranger và Toyota Hilux tiếp tục giảm",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, trong tháng 11 năm 2026, tổng doanh số bốn mẫu bán tải gồm Ford Ranger, Mitsubishi Triton, Toyota Hilux và Isuzu D-Max đạt 1.451 xe. Con số này giảm 16,5% so với tháng 10 và giảm 51% so với tháng 11 năm 2025, theo Hiệp hội Các nhà sản xuất ô tô Việt Nam. Toyota Hilux bán 676 xe, vẫn hơn Ford Ranger với 591 xe. VinFast bắt đầu bàn giao VF Wild, giá 860 triệu đồng, từ giữa tháng 11 nhưng chưa công bố doanh số.",
+  "category": "kinh-te",
+  "keywords": [
+   "VinFast VF Wild",
+   "xe bán tải",
+   "Toyota Hilux",
+   "Ford Ranger"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "179344777e007b1a",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjZpb1c1MUlJblIyM3ZoTGVJOFUxRWR2SjhxVDVsVzhJS200ak9lcTg5d1FaQUxLU1pwN19zZjI3Sm1fTnNJRGhSQXNYeFp0dTF2Qjh6dmZqU3RucS1kR254WUEtb1JNTmZmTFlfb29rSGxzQ0s5c1ZHUHBKWDdUbUJ6cldLdmUtYm9xT1pzRTlkRVRaVlBlZjNGUHhHT3plWmUtMlRQYW1kMmE4QlNUSkZpdW1NTFVTWGc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T04:57:23+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Mitsubishi có 2 mẫu xe lọt top 5 ô tô xăng, dầu bán chạy nhất tháng 11, Xforce tăng doanh số 76%",
+  "title_vi": "Mitsubishi có 2 mẫu xe lọt top 5 ô tô xăng, dầu bán chạy nhất tháng 11, Xforce tăng doanh số 76%",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hai mẫu xe của Mitsubishi nằm trong nhóm 5 ô tô chạy xăng, dầu bán chạy nhất tháng 11. Trong đó, mẫu Xforce tăng doanh số 76%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mitsubishi",
+   "Xforce",
+   "doanh số ô tô",
+   "tháng 11"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "71f26d2d67d12e11",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXRsY19vNUI1Q1U1cnpnWUlfREVZT3BweWd2Yms5MmJ3dDdrWTZHTkNUekdYYnBMYzV6OVJWMlJRaUx6enZjWm12YXJYdWY0RXdBcmZXN2UtSG9NcElsM3lJaEJZM01RbG5lQ3gtVm4wZHFoSHhtMFpMU3BrN2dPTmdZWGNKS3VWRVlqZkpPS19hU1BHWHhlZV8tM2t3cjZrVW4xTXd4MEhTYm9jN05CcEEtaG80M083czlFVUJPTVhKLTh0ZlkzVThyOEN6cDN6QkdvWnYxUQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T04:49:31+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Giá xăng dầu trưa 16/12: Diesel giảm sâu nhất, xăng E5, E10 cực rẻ, iPhone 16 Plus vua màn giá rẻ",
+  "title_vi": "Giá xăng dầu trưa 16/12: Diesel giảm sâu nhất, xăng E5 và E10 giá thấp",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, bài điểm giá xăng dầu cho biết dầu diesel giảm sâu nhất, còn xăng E5 và E10 ở mức giá thấp. Tiêu đề cũng nhắc đến một mặt hàng điện thoại giá rẻ.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "diesel",
+   "xăng E5",
+   "xăng E10"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "0046151d6bf29e5c",
+  "url": "https://vnexpress.net/chung-sot-xuat-huyet-den-3-tai-xuat-o-mien-nam-sau-7-nam-5156749.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-16T04:48:54+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Chủng sốt xuất huyết DEN-3 tái xuất ở miền Nam sau 7 năm",
+  "title_vi": "Chủng sốt xuất huyết DEN-3 tái xuất ở miền Nam sau 7 năm",
+  "summary_vi": "Ngày 16 tháng 12, tại hội nghị phòng chống dịch bệnh khu vực phía Nam, Phó viện trưởng Viện Pasteur Thành phố Hồ Chí Minh Nguyễn Vũ Thượng cho biết đã ghi nhận khoảng 6 đến 7 ca nhiễm chủng DEN-3 qua giải trình tự gene. Chủng này vắng bóng 7 năm nên một bộ phận cộng đồng chưa có miễn dịch. Dịch ở miền Nam vẫn chưa hạ nhiệt dù đã giữa tháng 12, với 20 đến 30% xã, phường còn số ca vượt ngưỡng. Thời tiết bất thường là một trong những yếu tố khiến dịch kéo dài.",
+  "category": "suc-khoe",
+  "keywords": [
+   "sốt xuất huyết",
+   "DEN-3",
+   "miền Nam",
+   "Viện Pasteur"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f004f19d97f69d19",
+  "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-16T04:48:17+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+  "title_vi": "Đồng sáng lập Anthropic: kỷ nguyên con người không theo kịp AI đã đến",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, đồng sáng lập Anthropic Jack Clark nói tại một hội nghị ở London rằng \"điểm kỳ dị\" đã bắt đầu từ mùa hè năm nay. Ông dẫn chứng việc AI hỗ trợ giải các bài toán khó. Tháng trước, một nhà toán học tuyên bố dùng mô hình Claude giải giả thuyết Riemann. Một số chuyên gia như giáo sư Gina Neff ở Đại học Queen Mary London phản bác, cho rằng đó là khái niệm khoa học viễn tưởng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Jack Clark",
+   "điểm kỳ dị",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a2bc2160bcc9fc0e",
+  "url": "https://vnexpress.net/oto-khach-vuot-au-dau-dau-xe-dau-keo-trong-duong-ham-5156673.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-16T04:45:08+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Ôtô khách vượt ẩu, đấu đầu xe đầu kéo trong đường hầm",
+  "title_vi": "Xe khách vượt ẩu đâm xe đầu kéo trong hầm ở Chiết Giang, 2 người chết",
+  "summary_vi": "Ngày 14 tháng 12, tại hầm Hoàng Tỉnh Khanh, thành phố Giang Sơn, tỉnh Chiết Giang, Trung Quốc, một xe khách chở đoàn du lịch lấn làn vượt xe tải, va chạm với xe đầu kéo và xe tải. Ngày 15 tháng 12, chính quyền xác nhận tài xế 56 tuổi và một hành khách 68 tuổi tử vong, 6 hành khách bị thương. Công ty chủ xe từng nhiều lần bị cảnh sát giao thông Nam Kinh đưa vào danh sách đen vì không bảo đảm hành khách thắt dây an toàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Chiết Giang",
+   "tai nạn giao thông",
+   "đường hầm"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2d794886ffd80514",
+  "url": "https://en.yna.co.kr/view/AEN20261216006400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T04:34:25+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Lee, Burnham hold 1st summit, agree to swiftly bring upgraded FTA into force",
+  "title_vi": "Tổng thống Hàn Quốc và Thủ tướng Anh họp thượng đỉnh đầu tiên, nhất trí sớm thực thi FTA nâng cấp",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), bên lề Hội nghị thượng đỉnh G20 tại Miami, Tổng thống Hàn Quốc Lee Jae Myung gặp Thủ tướng Anh Andy Burnham, lần đầu kể từ khi ông Burnham nhậm chức hồi tháng 7. Hai nhà lãnh đạo nhất trí sớm cho Hiệp định thương mại tự do nâng cấp có hiệu lực và tìm kết quả hợp tác về trí tuệ nhân tạo. Hai bên kết thúc đàm phán hiệp định này năm 2025, Hàn Quốc đang làm thủ tục phê chuẩn. Họ cũng trao đổi về tình hình bán đảo Triều Tiên, Trung Đông và Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Andy Burnham",
+   "G20",
+   "FTA Hàn Quốc – Anh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "68b2dc3ff6ba24b6",
+  "url": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-16T04:32:29+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+  "title_vi": "Hệ thống lái hỗ trợ của Tesla được phép dùng trên toàn Liên minh châu Âu",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, các chính phủ Liên minh châu Âu đã phê duyệt cho hệ thống lái hỗ trợ của Tesla được triển khai trên toàn khối. Hệ thống này trước đó được 12 nước châu Âu cho phép, sau khi Hà Lan phê duyệt hồi tháng 4. Các tổ chức vận động về an toàn lo ngại tài xế có thể quá phụ thuộc vào công nghệ. Tesla cho rằng đây là bước tích cực hướng tới việc triển khai ở Anh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla",
+   "lái tự động",
+   "Liên minh châu Âu",
+   "Elon Musk"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "01d2d78c335f49d0",
+  "url": "https://www.vietnamplus.vn/thu-tham-hoi-cac-gia-dinh-bi-anh-huong-boi-dong-dat-tai-trung-quoc-post1154905.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T04:31:13+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Thư thăm hỏi các gia đình bị ảnh hưởng bởi động đất tại Trung Quốc",
+  "title_vi": "Chủ tịch Mặt trận Tổ quốc Việt Nam gửi thư thăm hỏi sau động đất ở Cam Túc",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, bà Bùi Thị Minh Hoài, Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam, gửi thư thăm hỏi ông Vương Hộ Ninh, Chủ tịch Chính hiệp toàn quốc Trung Quốc. Thư gửi tới các gia đình và người dân bị ảnh hưởng bởi trận động đất nghiêm trọng ngày 14 tháng 12 tại huyện Hội Ninh, thành phố Bạch Ngân, tỉnh Cam Túc. Thư bày tỏ chia buồn sâu sắc và tin tưởng người dân vùng bị ảnh hưởng sẽ sớm ổn định cuộc sống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cam Túc",
+   "động đất",
+   "Mặt trận Tổ quốc Việt Nam",
+   "Trung Quốc"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6f234daa3dbea9ae",
+  "url": "https://www.scmp.com/news/asia/article/3378258/japans-takaichi-secures-35-minutes-trump-g20-ahead-his-dinner-xi",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T04:30:32+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Japan’s Takaichi secures 35 minutes with Trump at G20 ahead of his dinner with Xi",
+  "title_vi": "Thủ tướng Nhật Takaichi gặp Tổng thống Trump 35 phút bên lề G20",
+  "summary_vi": "Chiều 15 tháng 12 (giờ Mỹ), Thủ tướng Nhật Bản Sanae Takaichi gặp Tổng thống Mỹ Donald Trump tại Miami bên lề G20. Theo các quan chức Nhật dẫn lại qua báo chí Nhật, cuộc gặp kéo dài 35 phút. Đây là cuộc gặp bà đã tìm kiếm từ khi tới Florida. Cuộc gặp diễn ra chỉ vài giờ trước khi ông Trump chủ trì bữa tối với Chủ tịch Trung Quốc Tập Cận Bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Takaichi",
+   "Trump",
+   "G20",
+   "Miami",
+   "Tập Cận Bình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8949525dcafd1445",
+  "url": "https://www.vietnamplus.vn/thuong-truc-ban-bi-thu-chu-tri-hoi-nghi-trien-khai-nhiem-vu-chuyen-doi-so-trong-cac-co-quan-dang-post1154906.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T04:27:39+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Thường trực Ban Bí thư chủ trì Hội nghị triển khai nhiệm vụ chuyển đổi số trong các cơ quan Đảng",
+  "title_vi": "Thường trực Ban Bí thư chủ trì hội nghị về chuyển đổi số trong các cơ quan Đảng",
+  "summary_vi": "Sáng 16 tháng 12, tại Trụ sở Văn phòng Trung ương Đảng, ông Trần Cẩm Tú, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư, Trưởng Ban Chỉ đạo Chuyển đổi số trong các cơ quan Đảng, chủ trì hội nghị. Hội nghị tổng kết nhiệm vụ năm 2026 và triển khai nhiệm vụ năm 2027 của Ban Chỉ đạo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "chuyển đổi số",
+   "Ban Bí thư",
+   "cơ quan Đảng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5260f22b385301c6",
+  "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T04:21:37+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+  "title_vi": "Các hãng công nghệ nói đã triệt phá chiến dịch tuyển mộ cho chiến sự của Nga ở Ukraine",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Anthropic, OpenAI và Meta cho biết một mạng lưới đã dùng dịch vụ của họ để tuyển mộ công dân nước ngoài cho quân đội Nga. Các công ty nói đã triệt phá chiến dịch này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "OpenAI",
+   "Meta",
+   "Nga",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "3192c6539a52c242",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zTklmaTVsczBnVEg3SU9wS1haSG9tT0ZaR0NILXFWcDhmbWZtUThXamw3QWpsSllmRmJ4Vk9CcWNVT3RMT01nam1UT2xST3RrLVRHZDZleVRSQQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-16T04:20:00+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "BREAKING NEWS: China, U.S. leaders discuss Japan, Korean Peninsula issues: Xinhua",
+  "title_vi": "Lãnh đạo Trung Quốc và Mỹ thảo luận về Nhật Bản và bán đảo Triều Tiên",
+  "summary_vi": "Theo tin nhanh của Kyodo đăng ngày 16 tháng 12, hãng Tân Hoa Xã cho biết lãnh đạo Trung Quốc và Mỹ đã thảo luận các vấn đề liên quan đến Nhật Bản và bán đảo Triều Tiên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Mỹ",
+   "Nhật Bản",
+   "bán đảo Triều Tiên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "6298d0302d42e330",
   "url": "https://tuoitre.vn/co-bien-che-sao-van-thieu-giao-vien-100261216092303142.htm",
   "source_id": "tuoitre",
@@ -44,6 +634,98 @@
   "perspectives": null
  },
  {
+  "id": "c09da4ff9754a8ee",
+  "url": "https://vnexpress.net/toa-hoan-xet-khang-cao-cua-vo-chong-cuu-vien-truong-phap-y-tam-than-trung-uong-5156727.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-16T04:14:35+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Tòa hoãn xét kháng cáo của vợ chồng cựu viện trưởng Pháp y tâm thần trung ương",
+  "title_vi": "Tòa hoãn xét kháng cáo vụ án tại Viện Pháp y tâm thần Trung ương",
+  "summary_vi": "Sáng 16 tháng 12, Tòa phúc thẩm Tòa án nhân dân Tối cao tại Hà Nội mở phiên xét kháng cáo của 32 người trong vụ nhận hối lộ, dung túng can phạm tại Viện Pháp y tâm thần Trung ương. Bị cáo Nguyễn Văn Ngọc rút kháng cáo nên bản án sơ thẩm với ông này có hiệu lực. Do 3 bị cáo và một số luật sư xin hoãn, hội đồng xét xử hoãn phiên tòa và sẽ thông báo thời gian mở lại. Ở cấp sơ thẩm, cựu viện trưởng Trần Văn Trường bị tuyên 20 năm tù, vợ là bà Đặng Thị Hòa 8 năm tù.",
+  "category": "thoi-su",
+  "keywords": [
+   "Viện Pháp y tâm thần",
+   "Trần Văn Trường",
+   "Mai Anh",
+   "phúc thẩm"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/vi-sao-hoan-phien-toa-phuc-tham-vo-chong-cuu-vien-truong-vien-phap-y-tam-than-trung-uong-10026121510085743.htm",
+    "title_orig": "Vì sao hoãn phiên tòa phúc thẩm vợ chồng cựu Viện trưởng Viện Pháp y tâm thần Trung ương?"
+   }
+  ],
+  "focus": false,
+  "story": "Vụ án Viện Pháp y tâm thần",
+  "perspectives": null
+ },
+ {
+  "id": "1380878fc5f6a642",
+  "url": "https://vnexpress.net/ong-putin-co-the-da-vach-thoi-han-dam-phan-voi-ukraine-5156648.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-16T04:13:58+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
+  "title_vi": "Ông Putin có thể đã vạch thời hạn đàm phán với Ukraine",
+  "summary_vi": "Ngày 15 tháng 12, hãng tin Bloomberg của Mỹ dẫn các nguồn tin cho biết Tổng thống Nga Vladimir Putin nói với cố vấn rằng ông tự tin quân đội Nga kiểm soát phần còn lại của vùng Donbass vào tháng 6 năm 2027. Khi đó, ông sẽ sẵn sàng đàm phán chấm dứt xung đột. Ông Putin thừa nhận quân đội Nga không đạt tiến triển như kỳ vọng trong năm qua. Giới blogger quân sự Nga và nhóm DeepState của Ukraine tỏ ra hoài nghi các tuyên bố lạc quan này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Ukraine",
+   "Donbass",
+   "Bloomberg"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "dddd4594a100379d",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T04:12:07+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Asian stocks struggle as worries over AI trade, US rate hikes weigh",
+  "title_vi": "Chứng khoán châu Á khó khăn vì lo ngại giao dịch AI và khả năng Mỹ tăng lãi suất",
+  "summary_vi": "Theo tin của Reuters đăng ngày 16 tháng 12, thị trường chứng khoán châu Á gặp khó khăn. Nguyên nhân là lo ngại về xu hướng đầu tư vào trí tuệ nhân tạo và khả năng Mỹ tăng lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Á",
+   "trí tuệ nhân tạo",
+   "lãi suất Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "03740682146c76a7",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWN4SFpROENCWDVSY1JXV2VWR1Q2NWFUM1RhV0ZsVGVNbWxMaWxkSTlEUV9Nbk5xMW1IWWl6Zlg2NjRhcWVJb2FxbDd0OU8zZWFzM0tzdWp4SC1hak5WblBOdmgxY0xwM1JhXzRLSGg5Ny1KcUE3dTdXbUNNbTJMOFpiSkw1MGpvU2g3Ug?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T04:07:00+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Giảm trung gian, nâng cao năng lực cung ứng xăng dầu",
+  "title_vi": "Giảm trung gian, nâng cao năng lực cung ứng xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, bài viết bàn về việc giảm khâu trung gian và nâng cao năng lực cung ứng xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "cung ứng",
+   "trung gian"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "cc47937bc13795c9",
   "url": "https://www.lemonde.fr/podcasts/article/2026/12/16/israel-avec-gadi-eisenkot-la-fin-de-l-ere-netanyahou_6822130_5463015.html",
   "source_id": "lemonde",
@@ -60,7 +742,18 @@
    "chính phủ mới"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/6-tuan-cuu-tu-lenh-israel-giai-the-co-bi-de-lat-ghe-ong-netanyahu-5156589.html",
+    "title_orig": "6 tuần cựu tư lệnh Israel giải thế cờ bí để lật ghế ông Netanyahu"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/week-asia/politics/article/3378251/israels-new-government-softens-tone-keeps-old-red-lines",
+    "title_orig": "Israel’s new government softens tone, keeps old red lines"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -112,6 +805,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e57756a4e8dd43d4",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkY2d2lpbkxCd0kxc1BiajJPQ3BLVDNuWTI5MXBFZnRPeUhoemhFMnBLU2tBdmNGS3R2SlgyX0k3eW5xNFpWdy1RbEFfZlVYcEs1a1pwOWs0TG9MOWp5eDVMUDgydGNhT2UyRUlGVUgyemJ3Y3lJUlpDY3Y4MXJpWnNuZ0g4QW5BWV9fNkZoYzE0SG02NXFfdnJUM0x4RHdoeEp3dnlQUWVWR3lFeEVWbHpHUEJhNS1XRWFpX1p5SHVhYXdrSHZqMTJWakw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T03:59:58+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 16/12: Giá dầu lao dốc chưa từng thấy trong 4 tháng, xăng mai giảm?",
+  "title_vi": "Giá xăng dầu 16/12: Giá dầu giảm mạnh nhất trong 4 tháng, khả năng xăng giảm giá ở kỳ tới",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá dầu thế giới giảm mạnh, mức giảm được nêu là chưa từng thấy trong 4 tháng. Tiêu đề bài đặt câu hỏi liệu giá xăng trong nước có giảm vào ngày 17 tháng 12 hay không.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới",
+   "điều hành giá"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -265,6 +979,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "36eaf5f675ec8c5e",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T03:32:02+00:00",
+  "fetched_at": "2026-12-16T05:27:22.562081+00:00",
+  "title_orig": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+  "title_vi": "TSMC chọn Texas xây khu phức hợp chip mới trị giá 22,6 tỷ USD",
+  "summary_vi": "Theo tin của Reuters đăng ngày 16 tháng 12, thống đốc bang Texas cho biết TSMC đã chọn bang này để xây khu phức hợp sản xuất chip mới trị giá 22,6 tỷ USD.",
+  "category": "cong-nghe",
+  "keywords": [
+   "TSMC",
+   "Texas",
+   "chip",
+   "bán dẫn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -600,6 +1336,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ?oc=5",
     "title_orig": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
+    "title_orig": "Au G20 de Miami, Donald Trump fait étalage de sa proximité avec Vladimir Poutine, au grand dam des Européens"
    }
   ],
   "focus": false,
@@ -1311,6 +2052,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/mo-ra-khong-gian-rong-lon-cho-hop-tac-viet-nam-my-185261215212057134.htm",
     "title_orig": "Mở ra không gian rộng lớn hợp tác Việt Nam - Mỹ"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hoi-dong-kinh-doanh-my-asean-hoan-nghenh-buoc-tien-trong-dam-phan-thuong-mai-viet-nam-my-post1154913.vnp",
+    "title_orig": "Hội đồng Kinh doanh Mỹ-ASEAN hoan nghênh bước tiến trong đàm phán thương mại Việt Nam-Mỹ"
    }
   ],
   "focus": false,
