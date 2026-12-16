@@ -5587,7 +5587,13 @@
    "đình chiến thương mại"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms",
+    "title_orig": "US-China trade tensions run high as tariff truce deadline looms"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
