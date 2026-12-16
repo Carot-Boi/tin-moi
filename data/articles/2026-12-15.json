@@ -16,7 +16,13 @@
    "thuế quan Mỹ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/xuat-khau-nong-lam-thuy-san-nam-2026-vuot-muc-tieu-dat-75-ty-usd-post1154934.vnp",
+    "title_orig": "Xuất khẩu nông, lâm, thủy sản năm 2026 vượt mục tiêu, đạt 75 tỷ USD"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1226,6 +1232,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/cong-dong-doanh-nghiep-ky-vong-but-pha-xuat-nhap-khau-viet-nam-hoa-ky-100261215232549463.htm",
     "title_orig": "Cộng đồng doanh nghiệp kỳ vọng bứt phá xuất nhập khẩu Việt Nam - Hoa Kỳ"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-viet-ky-vong-don-hang-dai-han-tu-hiep-dinh-art-voi-hoa-ky-20261216130032989.htm",
+    "title_orig": "Doanh nghiệp Việt kỳ vọng đơn hàng dài hạn từ Hiệp định ART với Hoa Kỳ"
    }
   ],
   "focus": false,
