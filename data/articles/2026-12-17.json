@@ -1,5 +1,298 @@
 [
  {
+  "id": "52bd15a3f966ae21",
+  "url": "https://tass.com/world/2236549",
+  "source_id": "tass",
+  "published_at": "2026-12-16T22:21:23+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Ceasefire discussed at four-lateral meeting at Novaya Guta — Belarusian MP",
+  "title_vi": "Cuộc họp bốn bên tại Novaya Guta đã bàn về lệnh ngừng bắn dịp lễ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, bà Irina Kostevich, nghị sĩ Belarus tham dự đàm phán, cho biết cuộc họp bốn bên giữa Belarus, Nga, Ukraine và Mỹ tại trạm kiểm soát Novaya Guta ở biên giới Belarus và Ukraine đã thảo luận về ngừng bắn dịp Giáng sinh và Năm mới. Cuộc họp diễn ra kín, không có ảnh. Ngày 16 tháng 12, hai bên Nga và Ukraine cũng trao đổi tù binh tại đây. Bộ Quốc phòng Nga đã thông báo ngày 14 tháng 12 về các đợt ngừng bắn dịp Giáng sinh phương Tây, Năm mới và Giáng sinh Chính thống giáo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Novaya Guta",
+   "Belarus",
+   "Nga",
+   "Ukraine",
+   "ngừng bắn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "21a727faa04c1a7e",
+  "url": "https://www.spiegel.de/ausland/israel-neuer-premier-eisenkot-laesst-siedlungsbau-im-westjordanland-zu-a-50ac1a9a-c75f-4018-a126-5f7152e942cd#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-16T22:20:00+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Israel: Neuer Premier Eisenkot lässt Siedlungsbau im Westjordanland zu",
+  "title_vi": "Tân Thủ tướng Israel Eisenkot cho phép xây khu định cư ở Bờ Tây",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, chỉ vài ngày sau khi nhậm chức, tân Thủ tướng Israel Gadi Eisenkot được cho là đã phê duyệt kế hoạch xây hơn 3.000 căn hộ mới cho người định cư ở Bờ Tây. Trước đó, ông hứa sẽ cứng rắn với những người định cư bạo lực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Bờ Tây",
+   "khu định cư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f62301759b49dc69",
+  "url": "https://thanhnien.vn/xay-cau-vuot-song-soai-rap-tuyen-metro-ben-thanh-can-gio-gap-kho-khan-gi-185261216192033267.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T22:15:00+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Xây cầu vượt sông Soài Rạp tuyến metro Bến Thành - Cần Giờ gặp khó khăn gì?",
+  "title_vi": "Xây cầu vượt sông Soài Rạp tuyến metro Bến Thành - Cần Giờ gặp khó khăn gì?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Sở Xây dựng TP.HCM có văn bản trả lời báo chí về tiến độ tuyến metro Bến Thành - Cần Giờ, mục tiêu vận hành trong tháng 12 năm 2029. Cầu vượt sông Soài Rạp dài khoảng 920 mét, nhịp chính 360 mét, đang gặp ba khó khăn. Đó là điều kiện thủy văn chịu ảnh hưởng mạnh của thủy triều, yêu cầu an toàn hàng hải vì cầu vượt luồng hàng hải trọng yếu, và mặt bằng phía Nhà Bè chưa được bàn giao đầy đủ. Sở Xây dựng cho biết đã phối hợp các sở, ngành để hướng dẫn nhà đầu tư làm thủ tục bàn giao mặt bằng.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro Bến Thành - Cần Giờ",
+   "sông Soài Rạp",
+   "TP.HCM",
+   "Vinspeed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d932b3ae1adaf2db",
+  "url": "https://thanhnien.vn/benh-than-o-nguoi-tre-vi-sao-co-cung-loi-song-nhung-nguoi-mac-benh-nguoi-khong-185261215192111984.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T22:11:00+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Bệnh thận ở người trẻ: Vì sao có cùng lối sống nhưng người mắc bệnh, người không?",
+  "title_vi": "Bệnh thận ở người trẻ: Vì sao cùng lối sống nhưng người mắc bệnh, người không?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, bác sĩ Bùi Thị Ngọc Yến của Bệnh viện Nhân dân Gia Định cho biết nhóm 20 đến 30 tuổi chiếm khoảng 10 đến 20% số ca nhập viện vì bệnh thận tại bệnh viện. Theo bác sĩ, thói quen xấu như mồi lửa, còn di truyền và bệnh nền là nhiên liệu, nên nguy cơ mỗi người khác nhau. Các bác sĩ khuyên tầm soát thận định kỳ hằng năm, người có nguy cơ cao cần kiểm tra ít nhất mỗi năm một lần.",
+  "category": "suc-khoe",
+  "keywords": [
+   "bệnh thận",
+   "người trẻ",
+   "tầm soát",
+   "di truyền"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0e555d8606ec1bbe",
+  "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-16T22:01:11+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Google launches Titanium, its first dedicated frontier cyber model",
+  "title_vi": "Google ra mắt Titanium, mô hình AI tiên phong chuyên về an ninh mạng",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Google công bố Titanium, mô hình AI tiên phong đầu tiên chuyên dụng cho an ninh mạng, hiện chỉ dành cho một số tổ chức đối tác. Google cho biết năm nhóm nghiên cứu dùng mô hình này đã phát hiện hơn 100 lỗ hổng chưa từng được biết đến trong 48 giờ, và mô hình vượt các đối thủ của OpenAI và Anthropic trên một số bài kiểm tra. Google cũng mở rộng chương trình đối tác Fairwind bằng cấp độ mới Fairwind Beacon, dành cho cơ quan chính phủ, nhóm kiểm thử tấn công và đơn vị vận hành hạ tầng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Titanium",
+   "an ninh mạng",
+   "AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c9b821766a6499c5",
+  "url": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T22:00:12+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+  "title_vi": "Học giả đại lục đề xuất Đài Loan sau thống nhất có thể giữ cách bầu cử hiện nay",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, một đề xuất năm điểm được công bố sau hội thảo tại Bắc Kinh vào ngày 16 tháng 12, do một đại học hàng đầu Trung Quốc đại lục tổ chức. Đề xuất cho rằng Đài Loan có thể giữ thực tiễn bầu cử và quyền tự do ngôn luận sau thống nhất. Báo South China Morning Post cho biết đây là nghiên cứu học thuật công khai hiếm có và chi tiết hơn về mô hình quản trị sau thống nhất, vẫn đang được thảo luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đài Loan",
+   "Trung Quốc",
+   "thống nhất",
+   "Bắc Kinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e18996a48f0c9f1",
+  "url": "https://www.lemonde.fr/international/article/2026/12/16/l-onu-face-a-une-crise-inedite-faute-de-successeur-designe-a-antonio-guterres_6822281_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-16T22:00:09+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "L’ONU face à une crise inédite, faute de successeur désigné à Antonio Guterres",
+  "title_vi": "Hội đồng Bảo an chưa chọn được người kế nhiệm Tổng thư ký Liên Hợp Quốc Guterres",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, các nước thành viên Hội đồng Bảo an Liên Hợp Quốc lần thứ 11 kể từ tháng 7 không thống nhất được tên người sẽ làm tổng thư ký tiếp theo. Nhiệm kỳ của Tổng thư ký Antonio Guterres kết thúc vào ngày 31 tháng 12. Le Monde gọi đây là cuộc khủng hoảng chưa từng có của Liên Hợp Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Hội đồng Bảo an",
+   "Antonio Guterres",
+   "Tổng thư ký"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSW0wTXRBZzNmNVJWMGZtbXBpb1pGYnJWamR2WHUzZVVRMGNpczZ0RU5aVUhFNzhSOXJjWVBPSER4cTY1MzRVTGMxdHB5QVVoRy1pSjNSUVVfc2VYMnJPb1g2d2FYRjd0YUNIcGRqbHpCeWhDV2V6M2t6RTIwRmdwb0F3NE5tOTRGbGtJVnM5T1N1TGdiSHRhYUJQRm5FSTRrTXpFVzFSN2VHYi1DRHRFSEFsUDJoVDFr?oc=5",
+    "title_orig": "UN Security Council fails to break deadlock over UN chief"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6901a9c49f3d1e8f",
+  "url": "https://thanhnien.vn/vi-sao-xe-thiet-giap-chong-uav-cua-viettel-son-mau-vang-cat-khac-la-185261215155050155.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T22:00:00+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Vì sao xe thiết giáp chống UAV của Viettel sơn màu vàng cát khác lạ?",
+  "title_vi": "Vì sao xe thiết giáp chống UAV của Viettel sơn màu vàng cát?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Viettel lần đầu giới thiệu tổ hợp phòng không tự hành chống UAV sơn màu vàng cát. Thuyết minh viên cho biết đây là màu ngụy trang cho môi trường sa mạc, vì mẫu này hướng tới xuất khẩu, đặc biệt thị trường Trung Đông. Bản trang bị trong nước sẽ sơn xanh rằn ri. Tổ hợp do Viettel hợp tác với Tập đoàn John Cockerill của Bỉ, có thể phát hiện UAV từ khoảng 20 km.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Viettel",
+   "UAV",
+   "John Cockerill",
+   "Triển lãm Quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "363127235997b15c",
+  "url": "http://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-16T22:00:00+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "国連トップが最後の会見 紛争、AI…「これほどの悪化、想定せず」",
+  "title_vi": "Tổng thư ký Liên Hợp Quốc họp báo cuối cùng, nói tình hình xấu đi hơn dự tính",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Asahi Shimbun đưa tin người đứng đầu Liên Hợp Quốc có cuộc họp báo cuối cùng. Ông đề cập các vấn đề như xung đột và trí tuệ nhân tạo, và nói không ngờ tình hình lại xấu đi đến mức này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Tổng thư ký",
+   "xung đột",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9bbf9464092ceb82",
+  "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T21:48:39+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Google agrees to $1bn settlement over AI use in schools",
+  "title_vi": "Google đồng ý khoản dàn xếp 1 tỷ USD về việc dùng AI trong trường học",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Google đồng ý một thỏa thuận dàn xếp trị giá 1 tỷ USD liên quan đến việc sử dụng trí tuệ nhân tạo trong trường học. Cơ quan quản lý của Mỹ đánh giá thỏa thuận là thắng lợi cho quyền kiểm soát của phụ huynh đối với cách trẻ em tiếp xúc với công nghệ mới.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "trí tuệ nhân tạo",
+   "trường học",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08c23a4e10747a13",
+  "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-16T21:47:27+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+  "title_vi": "EU chính thức bổ nhiệm ông Hernández de Cos làm chủ tịch Ngân hàng Trung ương châu Âu từ tháng 2",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Hội đồng châu Âu chính thức hóa việc bổ nhiệm ông Hernández de Cos, người Tây Ban Nha, làm chủ tịch Ngân hàng Trung ương châu Âu từ tháng 2. Ông sẽ thay bà Christine Lagarde.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Hernández de Cos",
+   "Ngân hàng Trung ương châu Âu",
+   "Christine Lagarde",
+   "EU"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9524138134ec7a4",
+  "url": "https://tass.com/politics/2236545",
+  "source_id": "tass",
+  "published_at": "2026-12-16T21:42:16+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Kremlin spokesman confirms that Moscow has communications channels with Europe",
+  "title_vi": "Điện Kremlin xác nhận Moscow có kênh liên lạc với châu Âu",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, người phát ngôn Điện Kremlin Dmitry Peskov nói Nga đã gửi lời mời thăm Moscow tới một số thủ đô hàng đầu châu Âu. Ông nói với báo Izvestia rằng Nga có những kênh liên lạc nhất định với châu Âu. Ông không nói rõ nước nào đã từ chối lời mời.",
+  "category": "the-gioi",
+  "keywords": [
+   "Peskov",
+   "Kremlin",
+   "châu Âu",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0453ca1adf07f7fc",
+  "url": "https://tass.com/politics/2236541",
+  "source_id": "tass",
+  "published_at": "2026-12-16T21:31:17+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Russia ready to continue talks on Ukraine in trilateral format — senior diplomat",
+  "title_vi": "Nga sẵn sàng tiếp tục đàm phán ba bên về Ukraine",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Thứ trưởng Ngoại giao Nga Mikhail Galuzin cho biết Moscow sẵn sàng tham gia vòng đàm phán ba bên tiếp theo khi điều kiện cần thiết được đáp ứng. Ông nói các cuộc gặp này đem lại kết quả thực tế về nhân đạo như trao đổi tù binh, hồi hương thi thể binh sĩ và đoàn tụ gia đình. Ông cho rằng còn quá sớm để bàn thời gian và địa điểm. Đàm phán ba bên Nga, Mỹ, Ukraine từng diễn ra tại Abu Dhabi hồi tháng 11.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Galuzin",
+   "đàm phán ba bên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "ed49dc7213404492",
   "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
   "source_id": "nikkei",
@@ -19,6 +312,27 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1505dc6a3b9b9781",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T21:20:29+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+  "title_vi": "SpaceX phát triển chip AI riêng cùng Broadcom, theo các nguồn tin",
+  "summary_vi": "Theo tin độc quyền của Reuters đăng ngày 17 tháng 12, SpaceX đang phát triển chip trí tuệ nhân tạo tự thiết kế cùng hãng Broadcom, theo các nguồn tin.",
+  "category": "cong-nghe",
+  "keywords": [
+   "SpaceX",
+   "Broadcom",
+   "chip AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -161,6 +475,29 @@
   "perspectives": null
  },
  {
+  "id": "cfaafca7ca9368d5",
+  "url": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+  "source_id": "france24",
+  "published_at": "2026-12-16T20:52:44+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+  "title_vi": "Cựu sĩ quan CIA: Cần có hậu quả thực sự với Nga trong cuộc chiến lai",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, ông Sean Wiswesser, cựu trưởng trạm CIA và là tác giả cuốn sách về tình báo Nga, trả lời kênh France 24 về cuộc chiến lai. Ông nói Nga có khả năng chịu những tổn thất rất lớn, trong khi NATO chủ yếu răn đe suông nên ông Putin được khuyến khích bởi nhiều thập kỷ không hành động. Ông nhấn mạnh cần có những hậu quả mà Nga không chịu nổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "NATO",
+   "CIA",
+   "chiến tranh lai",
+   "Putin"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2c6b93fc48f523cc",
   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
   "source_id": "aljazeera",
@@ -245,6 +582,29 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b77ea297b3f10ea6",
+  "url": "https://en.yna.co.kr/view/AEN20261217000400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T20:32:44+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "U.N. adopts N. Korean human rights resolution in 1st vote since 2015; U.S. abstains",
+  "title_vi": "Liên Hợp Quốc thông qua nghị quyết nhân quyền Triều Tiên bằng bỏ phiếu lần đầu sau 11 năm, Mỹ bỏ phiếu trắng",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Đại hội đồng Liên Hợp Quốc tại New York thông qua nghị quyết lên án các vi phạm nhân quyền có hệ thống và rộng khắp ở Triều Tiên, với 95 phiếu thuận, 13 phiếu chống và 63 phiếu trắng. Đây là lần đầu tiên sau 11 năm nghị quyết được đưa ra bỏ phiếu. Nghị quyết được đưa ra bỏ phiếu theo đề nghị của Mỹ, do Mỹ phản đối nội dung liên quan đến Toà án Hình sự Quốc tế. Hàn Quốc, Nhật Bản, Anh, Pháp, Đức bỏ phiếu thuận, còn Trung Quốc, Nga và Iran bỏ phiếu chống. Mỹ không đứng tên đồng bảo trợ năm nay, dù đã làm vậy mỗi năm từ 2005.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Triều Tiên",
+   "nhân quyền",
+   "Mỹ",
+   "Đại hội đồng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -693,6 +1053,27 @@
    "huy động vốn"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dbbe888180533efd",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZml4eG11aXpwdVRRYTRCUTZqQVluRUpVenc3SHJYaC1FVjNHNm1RMl9kRFBRRTlDeWU2VGo2VjJmTks1MU91N2RoeS1ueXlLRzRMQllUZjFJUWZ0aW5mWFA2WS1TcjZEYmVVYjlzZEZGRGYwSG9pejRhODZ6dVdrSFdyT3dWTC01UndaNFg2YVV6Mzc4NVRVOTRaRlFocVdkamNObkxqMA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T19:09:22+00:00",
+  "fetched_at": "2026-12-16T22:27:23.806971+00:00",
+  "title_orig": "Venezuela frees at least 225 prisoners, rights group says",
+  "title_vi": "Venezuela thả ít nhất 225 tù nhân, theo một tổ chức nhân quyền",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, một tổ chức nhân quyền cho biết Venezuela đã thả ít nhất 225 tù nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "tù nhân",
+   "nhân quyền"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,

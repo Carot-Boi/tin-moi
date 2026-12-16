@@ -7647,7 +7647,13 @@
    "Fed"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDFuR3dpT1Q1dW93bWQ5VWxRenFoa3ZuenZLbTg4UmNrYUhBM2xVWHAwYlo1UmZ2Qzc2Z01Ud25MMHBsbHI3TmRkd2ZNQkwza1lJeDl2eHhqcFltVkp5ZVJkQVRMNGJlZXItOVZianM0YUIxQ3NuclltOHRZZW9rNkx3UjVmdy15dEotM0VnbkRPR0xmT3dXbTQzSWdnc1lrcWdDWUZoekg4clc2c3RCeVAzUzVSYzF6Mi1r?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 17/12: Giá dầu phục hồi nhẹ nhưng vẫn thấp nhất trong 4 tháng"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
