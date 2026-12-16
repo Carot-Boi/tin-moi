@@ -740,6 +740,21 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
     "title_orig": "AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+    "title_orig": "US states seek moratorium on AI development without safeguards"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+    "title_orig": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2#ref=rss",
+    "title_orig": "USA: Bundesstaaten klagen gegen KI-Schwergewichte"
    }
   ],
   "focus": false,
@@ -6973,6 +6988,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-am-ende-spricht-donald-trump-doch-ein-machtwort-a-0995f0ee-38a3-4e99-ba00-0e0b459a8a74#ref=rss",
     "title_orig": "G20-Gipfel in den USA: Am Ende spricht Donald Trump doch ein Machtwort"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
+    "title_orig": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia"
    }
   ],
   "focus": false,
@@ -8836,7 +8856,13 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZnI5ckRQazBvd0c3VFExc3ZFcm8wU0VfMnpJMm12NURhYUFxQ29rcEhLVkdCaVNEOHpTMlNBTG5Kb0U3MnE0TEhlbWg5T1NyanZGR2FkMTFJeklqR1gwczFxOEdhMFdxT1BSRDVSQUpmM3k3bjBBMDhJTDAxSnlRSlBsSnhDMzVRMVhURzk2SGRjdVVJUWlzZHRCbEs?oc=5",
+    "title_orig": "‘It’s a positive’: Trump defends relationship with Putin after G20 summit"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
