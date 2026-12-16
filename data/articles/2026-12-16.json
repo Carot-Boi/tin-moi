@@ -1,5 +1,451 @@
 [
  {
+  "id": "c243e0faa3b5aa35",
+  "url": "https://vtv.vn/g20-truoc-bai-toan-an-toan-ai-100261215202148495.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-16T01:27:28.647760+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "G20 trước bài toán an toàn AI",
+  "title_vi": "G20 trước bài toán an toàn AI",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, tại Hội nghị Thượng đỉnh G20 ở Mỹ, nhiều nhà lãnh đạo kêu gọi tăng cường biện pháp bảo đảm an toàn AI. Thủ tướng Anh Andy Burnham cảnh báo có thể xảy ra sự cố nghiêm trọng nếu các nước không hành động kịp thời. Thủ tướng Australia Anthony Albanese nhấn mạnh con người phải kiểm soát AI. Anh đã đề xuất Hiệp định Manchester về nguyên tắc chung an toàn AI, trong khi Tổng thống Mỹ Donald Trump muốn để các nhà phát triển tự quản lý.",
+  "category": "cong-nghe",
+  "keywords": [
+   "G20",
+   "AI",
+   "Andy Burnham",
+   "Albanese",
+   "Hiệp định Manchester"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f438eb761504628d",
+  "url": "https://vtv.vn/bao-chi-quoc-te-viet-ve-buoc-tien-quan-trong-trong-quan-he-kinh-te-viet-nam-hoa-ky-100261215223139006.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-16T01:27:28.647760+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Báo chí quốc tế viết về bước tiến quan trọng trong quan hệ kinh tế Việt Nam - Hoa Kỳ",
+  "title_vi": "Báo chí quốc tế viết về bước tiến trong quan hệ kinh tế Việt Nam - Hoa Kỳ",
+  "summary_vi": "Ngày 15 tháng 12, nhiều hãng thông tấn và báo quốc tế đưa tin về việc Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Mỹ Donald Trump ký Tuyên bố chung về việc kết thúc đàm phán Hiệp định ART. Lễ ký diễn ra nhân dịp Hội nghị Thượng đỉnh G20 tại Miami, bang Florida. Truyền thông quốc tế coi đây là bước tiến quan trọng, mở ra triển vọng hợp tác kinh tế, thương mại và đầu tư. Ông Trump gọi đây là thỏa thuận thương mại theo tiêu chuẩn vàng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Hoa Kỳ",
+   "Hiệp định ART",
+   "Tô Lâm",
+   "Trump"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "f688179b06fdff86",
+  "url": "https://vtv.vn/thong-nhat-lui-thoi-diem-tang-gia-dich-vu-tai-3-tuyen-cao-toc-bot-100261215174901849.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-16T01:27:28.647760+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Thống nhất lùi thời điểm tăng giá dịch vụ tại 3 tuyến cao tốc BOT",
+  "title_vi": "Thống nhất lùi thời điểm tăng giá dịch vụ tại 3 tuyến cao tốc BOT",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Cục Đường bộ Việt Nam cho biết đã đàm phán với các nhà đầu tư và thống nhất lùi thời điểm tăng giá dịch vụ tại ba tuyến cao tốc. Tuyến Pháp Vân – Cầu Giẽ không tăng giá trong năm 2027, thay cho kế hoạch tăng từ ngày 1 tháng 1 năm 2027. Tuyến Hà Nội – Hải Phòng điều chỉnh giá từ ngày 1 tháng 4 năm 2027, thay vì ngày 29 tháng 12 năm 2026. Tuyến Cam Lâm – Vĩnh Hảo điều chỉnh từ ngày 1 tháng 6 năm 2027, thay vì ngày 1 tháng 1 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "cao tốc BOT",
+   "Cục Đường bộ Việt Nam",
+   "Hà Nội – Hải Phòng",
+   "giá vé"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2c685fdc67c3a4c1",
+  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-16122026-trong-nuoc-giam-dong-loat-185261216080939728.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T01:24:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 16.12.2026: Trong nước giảm đồng loạt?",
+  "title_vi": "Giá xăng dầu trong nước dự báo giảm đồng loạt ở kỳ điều hành ngày 17 tháng 12",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12, giá dầu thế giới tiếp tục giảm do lo ngại dư cung trong năm 2027 và nhu cầu suy yếu. Giá bán lẻ trong nước hiện áp dụng theo kỳ điều hành ngày 10 tháng 12: xăng E5 RON92 17.920 đồng một lít, xăng RON95-III 18.730 đồng, dầu diesel 23.800 đồng. Một số thương nhân đầu mối dự báo kỳ điều hành chiều 17 tháng 12 giá có thể giảm đồng loạt từ 600 đến 1.600 đồng một lít, chưa tính Quỹ bình ổn giá.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "điều hành giá",
+   "Bộ Công Thương"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUQxS1N2UExZalZSb2lHMWZUbTJsQW5nSG94Sy14bU5SYzQ3SDBRUmlHMFF5bU42WFdwNW5kMjBFMFFHVjJ0RFNVakprVlNRMHViOTJpZlRNVnluUzZYMFllZG5YblhTNzExeHU0TFZGNklfM2JmbktHS3V3Z0FRN2FoUXAweFN1RXRJcUxwdGtSLWhfV0RqeW9kSVpwYmU1c0thbm43VW5jamJlSk84QVJHTQ?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 16/12: Giá dầu giảm nhẹ do lo ngại nguồn cung dư thừa"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "d5f75920cb419a3f",
+  "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-friedrich-merz-nennt-wladimir-putins-auftritt-schwach-a-146f0716-6034-4ad0-800a-d0c5b00a41b1#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-16T01:21:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "G20-Gipfel in den USA: Friedrich Merz nennt Wladimir Putins Auftritt schwach",
+  "title_vi": "Thượng đỉnh G20 ở Mỹ: Thủ tướng Merz nhận xét sự xuất hiện của ông Putin là yếu ớt",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, sau hai ngày hội nghị thượng đỉnh G20 ở Miami, Thủ tướng Đức Friedrich Merz đánh giá kết quả. Ông nhận xét phần xuất hiện của Tổng thống Nga Vladimir Putin là yếu, đáp lại chỉ trích từ Moscow và nhìn nhận tuyên bố của G20 ở mức tương đối. Ông cũng nói về nhận xét đối với khu nghỉ dưỡng Mar-a-Lago của ông Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Friedrich Merz",
+   "G20",
+   "Putin",
+   "Miami"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "445d1bebc0a18a94",
+  "url": "https://www.vietnamplus.vn/ket-noi-nguon-von-cong-nghe-va-thi-truong-vi-su-thinh-vuong-chung-post1154858.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T01:08:17+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Kết nối nguồn vốn, công nghệ và thị trường vì sự thịnh vượng chung",
+  "title_vi": "Tọa đàm doanh nghiệp Việt Nam – Hoa Kỳ tại Miami về kết nối vốn, công nghệ và thị trường",
+  "summary_vi": "Ngày 15 tháng 12 giờ địa phương, tại Miami, Bộ trưởng Bộ Tài chính Ngô Văn Tuấn chủ trì Tọa đàm Doanh nghiệp Việt Nam – Hoa Kỳ, nhân chuyến công tác của Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị G20. Bộ trưởng cho biết 11 tháng năm 2026, thương mại hai chiều vượt 200 tỷ USD, Việt Nam thu hút 58,11 tỷ USD vốn FDI đăng ký, tăng 72,5%. Ông đề xuất hợp tác ở ba trụ cột: tài chính và đầu tư, công nghệ cao và đổi mới sáng tạo, hạ tầng, năng lượng và logistics.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ngô Văn Tuấn",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "G20",
+   "FDI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "66ffabd906bc0341",
+  "url": "https://en.yna.co.kr/view/AEN20261216002351315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T01:05:29+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
+  "title_vi": "Tổng thống Hàn Quốc Lee Jae Myung sẽ gặp thượng đỉnh Tổng thống Trump tại Miami vào thứ Sáu",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), Phủ Tổng thống Hàn Quốc cho biết Tổng thống Lee Jae Myung sẽ hội đàm với Tổng thống Mỹ Donald Trump tại Câu lạc bộ Mar-a-Lago ở Miami vào chiều thứ Sáu theo giờ Mỹ, theo lời mời của ông Trump. Ông Lee hiện dự thượng đỉnh G20 ở Miami và sẽ quay lại Mỹ sau chuyến thăm Peru. Hai bên dự kiến bàn về củng cố liên minh, hòa bình trên Bán đảo Triều Tiên, tàu ngầm hạt nhân, quyền làm giàu uranium và quyền chỉ huy tác chiến thời chiến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Trump",
+   "Hàn Quốc",
+   "Mar-a-Lago"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0653b48aa854ff07",
+  "url": "https://thanhnien.vn/4-quy-dinh-moi-co-loi-cho-nguoi-huong-luong-huu-tu-ngay-132027-185261215180623447.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T01:04:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "4 quy định mới có lợi cho người hưởng lương hưu từ ngày 1.3.2027",
+  "title_vi": "Bốn quy định mới có lợi cho người hưởng lương hưu từ ngày 1 tháng 3 năm 2027",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Luật Bảo hiểm xã hội sửa đổi năm 2026 có hiệu lực từ ngày 1 tháng 3 năm 2027. Luật bỏ giới hạn 12 tháng với văn bản ủy quyền nhận lương hưu và cho phép thay đổi nơi nhận khi chuyển nơi cư trú trong nước. Luật cũng quy định mức lương hưu thấp nhất bằng mức tham chiếu với một số nhóm đối tượng và bổ sung cách xử lý tháng lẻ khi tính trợ cấp một lần.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật BHXH",
+   "lương hưu",
+   "ủy quyền"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4483ad2f35ce8943",
+  "url": "https://thanhnien.vn/trung-quoc-khoe-chip-nho-2d-giup-pha-vo-the-thong-tri-cua-dram-185261216012728749.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T01:03:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Trung Quốc khoe chip nhớ 2D giúp phá vỡ thế thống trị của DRAM",
+  "title_vi": "Startup Trung Quốc giới thiệu chip nhớ 2D thách thức DRAM",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, startup Changying Ultra-Memory của Trung Quốc, thành lập tháng 7 năm 2026 bởi các nhà nghiên cứu Đại học Phục Đán, đang phát triển chip nhớ 2D. Công ty cho biết chip có tốc độ ở mức nano giây và tiết kiệm tới 99% năng lượng ghi so với DRAM. Startup huy động gần 100 triệu nhân dân tệ, trong đó có Lenovo Capital, và đặt mục tiêu sản xuất hàng loạt trong ba năm tới.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "chip nhớ",
+   "DRAM",
+   "Lenovo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "404ff52764b1502b",
+  "url": "https://www.vietnamplus.vn/ha-noi-tang-cuong-ket-noi-mo-rong-hop-tac-dau-tu-voi-doanh-nghiep-hoa-ky-post1154857.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T01:01:53+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Hà Nội tăng cường kết nối, mở rộng hợp tác đầu tư với doanh nghiệp Hoa Kỳ",
+  "title_vi": "Hà Nội tăng cường kết nối, mở rộng hợp tác đầu tư với doanh nghiệp Hoa Kỳ",
+  "summary_vi": "Trong chuyến công tác tại Miami, bang Florida, từ ngày 12 đến 15 tháng 12, Chủ tịch UBND thành phố Hà Nội Vũ Đại Thắng cùng đoàn đại biểu đã làm việc với nhiều tập đoàn hàng đầu Hoa Kỳ. Các buổi làm việc tập trung vào hợp tác đầu tư, công nghệ cao, trí tuệ nhân tạo, bán dẫn, chuyển đổi số và nhân lực. Tại buổi làm việc với Tập đoàn Moderna, ông đề nghị nghiên cứu triển khai hoạt động R&D công nghệ mRNA và phát triển năng lực sản xuất tại Việt Nam.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hà Nội",
+   "Vũ Đại Thắng",
+   "Moderna",
+   "doanh nghiệp Hoa Kỳ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0c2adb9319cfa826",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQczdQRG90VHYtNURlNF9XcERQcGRYM0oxNHNLcU1qR19McW5NY2FDRW9GU0lHc0dLS3BoYjRFVzZyVFJLQUJmYmhlT3JIMlBERTNDbXJFeG93SHFfVEZaLXgwUW9TVTR3aGFfUGtMOWJYMTRwV0VVYXhWNFRFVGJoVjhmellRalA2em9YVzBCaDRScklBdGd1eU5FaktlTzBGTnVCV0dtbmVCRFg1RTNfQzNvdGJJLUZHUFFrTEQ5Z3NZQWV2SFhBZktMYjVZYndLQ1BiQWN3MXBsdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T01:01:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Hàng loạt chuỗi trạm xăng lớn tại Mỹ bị kiện vì dùng AI để giữ cho giá xăng dầu cao giả tạo để 'thổi giá'",
+  "title_vi": "Nhiều chuỗi trạm xăng lớn ở Mỹ bị kiện vì bị cáo buộc dùng AI để giữ giá xăng dầu cao",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, nhiều chuỗi trạm xăng lớn tại Mỹ bị kiện. Họ bị cáo buộc dùng trí tuệ nhân tạo để giữ giá xăng dầu cao một cách giả tạo, tức là thổi giá.",
+  "category": "kinh-te",
+  "keywords": [
+   "trạm xăng",
+   "Mỹ",
+   "AI",
+   "giá xăng dầu",
+   "kiện tụng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a488b94605d4147",
+  "url": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-16T01:00:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+  "title_vi": "Giá LNG tăng vọt buộc Hàn Quốc xem lại kế hoạch bỏ than",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12, giá khí tự nhiên hóa lỏng tăng mạnh sau khi chiến tranh Mỹ – Iran nổ ra đang khiến Hàn Quốc khuyến khích nhà máy điện dùng nhiều than hơn. Nước này đã hoãn đóng cửa mọi tổ máy nhiệt điện than dự kiến ngừng hoạt động trong năm 2026, dù cam kết bỏ điện than vào năm 2040. Từ tháng 9 đến tháng 11, Hàn Quốc chi 9,6 tỷ USD nhập LNG, tăng 77% so với một năm trước, trong khi khối lượng chỉ tăng 2,6%. Mùa đông tới có thể gây thêm áp lực lên mục tiêu môi trường.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "LNG",
+   "than",
+   "eo biển Hormuz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "2de112ee2fae6274",
+  "url": "https://elpais.com/us/2026-12-16/cuba-indulta-a-709-presos-en-medio-de-las-presiones-de-estados-unidos.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-16T01:00:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Cuba indulta a 709 presos en medio de las presiones de Estados Unidos",
+  "title_vi": "Cuba ân xá 709 tù nhân giữa sức ép từ Mỹ",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, chính phủ Cuba công bố ân xá 709 tù nhân. Báo El País cho biết chính quyền không nói rõ trong số được ân xá có tù nhân chính trị hay không. Biện pháp được đưa ra giữa lúc Mỹ gây sức ép.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "ân xá",
+   "tù nhân",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "16638aade4101e40",
+  "url": "http://www.asahi.com/articles/ASVD93VTLVD9UTFK001M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-16T01:00:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "安保3文書、近く改定へ 防衛費、非核三原則をわかりやすく解説",
+  "title_vi": "Nhật Bản sắp sửa đổi ba văn kiện an ninh; giải thích về chi tiêu quốc phòng và ba nguyên tắc phi hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, báo Asahi Shimbun của Nhật Bản có bài giải thích về việc sắp sửa đổi ba văn kiện an ninh của nước này. Bài cũng giải thích dễ hiểu về chi tiêu quốc phòng và ba nguyên tắc phi hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "văn kiện an ninh",
+   "chi tiêu quốc phòng",
+   "phi hạt nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "10ceae85823f3a66",
+  "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
+  "source_id": "france24",
+  "published_at": "2026-12-16T00:54:53+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+  "title_vi": "Ông Trump bác bỏ quy tắc toàn cầu về AI, ủng hộ cách tiếp cận Mỹ – Trung",
+  "summary_vi": "Ngày 15 tháng 12, tại Hội nghị G20, Tổng thống Mỹ Donald Trump bác bỏ mọi nỗ lực lập cơ chế toàn cầu để quản lý trí tuệ nhân tạo. Ông nói Mỹ và Trung Quốc có thể cùng đặt ra một số rào chắn. Lập trường này trái với nhiều lãnh đạo G20 đang cảnh báo công nghệ phát triển nhanh hơn khả năng kiểm soát. Thủ tướng Anh Andy Burnham cho biết Anh sẽ coi việc xây dựng quy tắc toàn cầu về AI là ưu tiên khi giữ chức chủ tịch G20 năm tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "G20",
+   "trí tuệ nhân tạo",
+   "Tập Cận Bình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "19b2f2318a2107af",
+  "url": "https://en.yna.co.kr/view/AEN20261216003500320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T00:49:14+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Hanwha Ocean wins 1st midsized gas carrier order in 22 yrs",
+  "title_vi": "Hanwha Ocean nhận đơn đóng tàu chở khí cỡ vừa đầu tiên sau 22 năm",
+  "summary_vi": "Ngày 16 tháng 12, Hanwha Ocean của Hàn Quốc cho biết đã nhận đơn đặt hàng hai tàu chở khí 45.000 mét khối từ một khách hàng châu Á, lần đầu tiên kể từ năm 2004. Tàu sẽ được đóng tại Geoje và giao trong nửa đầu năm 2029. Công ty không công bố giá trị hợp đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hanwha Ocean",
+   "tàu chở khí",
+   "Hàn Quốc"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5c18369c2fd007c",
+  "url": "https://www.vietnamplus.vn/gia-vang-phuc-hoi-nho-luc-mua-bat-day-va-dong-usd-suy-giam-post1154856.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T00:36:55+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Giá vàng phục hồi nhờ lực mua bắt đáy và đồng USD suy giảm",
+  "title_vi": "Giá vàng phục hồi nhờ lực mua khi giá giảm và đồng USD yếu đi",
+  "summary_vi": "Trong phiên ngày 15 tháng 12 (giờ Mỹ), giá vàng giao ngay tăng 1,3%, lên 3.711,35 USD một ounce. Vàng kỳ hạn Mỹ giao tháng 2 năm 2027 cũng tăng 1,3%, lên 3.738,1 USD. Giá tăng nhờ lực mua khi giá giảm và đồng USD suy yếu, dù giới đầu tư vẫn tính đến khả năng Fed tăng lãi suất trong năm tới. Giá bạc tăng 2,6%, lên 43 USD một ounce.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "đồng USD",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "78e924b0648265ac",
+  "url": "https://www.vietnamplus.vn/gia-dau-giam-xuong-muc-thap-nhat-ke-tu-thang-82026-post1154855.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T00:36:45+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Giá dầu giảm xuống mức thấp nhất kể từ tháng 8/2026",
+  "title_vi": "Giá dầu giảm xuống mức thấp nhất bốn tháng",
+  "summary_vi": "Trong phiên giao dịch ngày 15 tháng 12, giá dầu thế giới giảm khoảng 2%, xuống mức thấp nhất 4 tháng. Dầu Brent giảm 1,61 USD, xuống 83,17 USD một thùng; dầu WTI của Mỹ giảm 1,44 USD, xuống 76,08 USD một thùng. Các nhà phân tích cho biết lo ngại về tăng trưởng kinh tế và nhu cầu năng lượng suy yếu lấn át nguy cơ đối với vận tải biển ở Trung Đông. Thị trường cũng lo lượng dầu tồn kho toàn cầu tăng trong năm tới do nguồn cung tăng nhanh hơn nhu cầu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "WTI",
+   "Fed"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1fc578b7bb9a9cf6",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T00:33:13+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Allstate investigates AI-driven cyberattacks, sees no material financial impact",
+  "title_vi": "Allstate điều tra các vụ tấn công mạng dùng AI, cho biết không ảnh hưởng tài chính đáng kể",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng bảo hiểm Allstate đang điều tra các vụ tấn công mạng có sử dụng trí tuệ nhân tạo. Theo Reuters, công ty cho biết không thấy tác động tài chính đáng kể.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Allstate",
+   "tấn công mạng",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9fb649f448b931b",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T00:28:28+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "UK's Sainsbury's says customer data exposed in cyberattack",
+  "title_vi": "Sainsbury's của Anh cho biết dữ liệu khách hàng bị lộ trong vụ tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, chuỗi siêu thị Sainsbury's của Anh cho biết dữ liệu khách hàng đã bị lộ trong một vụ tấn công mạng, theo Reuters.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Sainsbury's",
+   "Anh",
+   "tấn công mạng",
+   "dữ liệu khách hàng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "03b34d0a6645fa4d",
   "url": "https://vtv.vn/my-dien-tap-phong-khong-tai-han-quoc-100261215230811967.htm",
   "source_id": "vtv",
@@ -88,6 +534,51 @@
   "perspectives": null
  },
  {
+  "id": "8dae7922b72ff87c",
+  "url": "https://tass.com/world/2235865",
+  "source_id": "tass",
+  "published_at": "2026-12-16T00:26:01+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Brazil does not recognize Miami summit document as G20 leaders’ declaration",
+  "title_vi": "Brazil không công nhận văn kiện của Mỹ là tuyên bố của lãnh đạo G20",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, chính phủ Brazil tuyên bố không công nhận văn kiện do nước chủ tịch G20 là Mỹ công bố là tuyên bố của các nhà lãnh đạo nhóm. Brasilia cho rằng nước chủ tịch hiện nay đã loại khỏi thảo luận và văn kiện nhiều nội dung quan trọng, như biến đổi khí hậu, chuyển dịch năng lượng, năng lượng tái tạo và phát triển bền vững. Brazil cũng nói Mỹ không mời Nam Phi, một thành viên sáng lập của nhóm, tham gia công việc của G20 năm 2026.",
+  "category": "the-gioi",
+  "keywords": [
+   "Brazil",
+   "G20",
+   "Mỹ",
+   "Nam Phi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "96fad964c36602b3",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-my-ukraine-dua-ra-yeu-cau-khien-nga-khong-the-chap-nhan-20261216071857274.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T00:25:02+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Tổng thống Mỹ: Ukraine đưa ra yêu cầu khiến Nga không thể chấp nhận",
+  "title_vi": "Tổng thống Mỹ: Ukraine đưa ra yêu cầu khiến Nga không thể chấp nhận",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), tại cuộc họp báo sau hội nghị thượng đỉnh G20 ở Doral, Miami, Tổng thống Donald Trump nói về lập trường của Nga trước yêu cầu của Ukraine gia nhập NATO và lấy lại bán đảo Crimea. Ông cho rằng quan hệ làm việc với ông Putin là điều tích cực và nói mình muốn đạt được thỏa thuận. Ông nói tin ông Putin muốn thỏa thuận, còn không tin ông Zelensky muốn, nhưng cho rằng có thể mình sai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Putin",
+   "Zelensky",
+   "Ukraine",
+   "NATO"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "645a7ef5ec51cd0b",
   "url": "https://en.yna.co.kr/view/AEN20261216002851320",
   "source_id": "yonhap",
@@ -105,6 +596,57 @@
    "lạm phát"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "956a39a9c568adb8",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRTEFtclYwMGN3ZGdHTXM1dVAya0l5eVVwZV9XNm5OTG43c1FmbnZUSnNWT3p6VDJYZVpyR2ZFaGdaUWJVeFdOYzduOEtFQlF4WFk1bmM2UXhMUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-16T00:22:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "U.S. Pres. Trump, China's Xi discuss AI guardrails at 4th summit of 2026",
+  "title_vi": "Ông Trump và ông Tập thảo luận về biện pháp bảo đảm an toàn AI tại cuộc gặp thượng đỉnh thứ tư trong năm 2026",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Tổng thống Mỹ Donald Trump và Chủ tịch Trung Quốc Tập Cận Bình có cuộc gặp thượng đỉnh lần thứ tư trong năm 2026 tại Miami, Mỹ. Theo hãng tin Kyodo, hai nhà lãnh đạo thảo luận về các biện pháp bảo đảm an toàn trí tuệ nhân tạo. Báo Asahi Shimbun cho biết nội dung có thể gồm cả thuế quan và trí tuệ nhân tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Tập Cận Bình",
+   "Mỹ - Trung",
+   "AI",
+   "Miami"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDH7WKMVDHUHBI00BM.html?ref=rss",
+    "title_orig": "米マイアミで今年4回目の米中首脳会談始まる 関税、AIなど議論か"
+   }
+  ],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "28ef0111b4f65f0e",
+  "url": "https://dantri.com.vn/bat-dong-san/gia-nha-tai-cac-thanh-pho-hang-nhat-trung-quoc-dao-chieu-tang-tro-lai-20261215200420832.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T00:20:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Giá nhà tại các thành phố hạng nhất Trung Quốc đảo chiều tăng trở lại",
+  "title_vi": "Giá nhà tại các thành phố hạng nhất Trung Quốc tăng trở lại",
+  "summary_vi": "Theo số liệu tháng 11 công bố ngày 16 tháng 12, giá nhà mới tại bốn đô thị hạng nhất của Trung Quốc gồm Bắc Kinh, Thượng Hải, Quảng Châu và Thâm Quyến tăng 0,4% so với cùng kỳ, sau mức giảm 0,1% của tháng 10. Thượng Hải tăng 3,1%, còn Bắc Kinh giảm 2,3%. Giá nhà cũ tại các đô thị này tăng 0,5%. Tuy nhiên, ở thành phố hạng hai và hạng ba giá vẫn giảm, và theo tính toán của Reuters, giá nhà cả nước giảm 2,2% so với cùng kỳ năm trước.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "giá nhà",
+   "Thượng Hải",
+   "bất động sản"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -157,6 +699,71 @@
   "perspectives": null
  },
  {
+  "id": "b7aa83c6966d2a45",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T00:15:39+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+  "title_vi": "Những điểm nhấn của Hội nghị G20",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng tin Reuters tổng hợp các điểm chính của Hội nghị thượng đỉnh G20. Tiêu đề nêu Nga có lợi thế, ông Tập Cận Bình được đón tiếp nồng hậu và tiến triển về trí tuệ nhân tạo còn ít.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Nga",
+   "Tập Cận Bình",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e19072658f4db2da",
+  "url": "https://dantri.com.vn/suc-khoe/ngoi-o-viet-nam-bac-si-dieu-khien-robot-phau-thuat-tai-trung-quoc-20261215214033934.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T00:13:33+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Ngồi ở Việt Nam, bác sĩ điều khiển robot phẫu thuật tại Trung Quốc",
+  "title_vi": "Bác sĩ ngồi ở Việt Nam điều khiển robot phẫu thuật tại Trung Quốc",
+  "summary_vi": "Ngày 15 tháng 12, Bệnh viện Trung ương Huế cho biết đã phối hợp với Trung tâm Đào tạo Robot Cáp Nhĩ Tân, tỉnh Hắc Long Giang, Trung Quốc, thực nghiệm thành công phẫu thuật robot từ xa. Giám đốc bệnh viện Phạm Như Hiệp điều khiển robot từ Việt Nam, cắt túi mật trên động vật thực nghiệm ở khoảng cách 6.348 km. Trước đó, tháng 11 năm 2026, bệnh viện đã thực nghiệm phẫu thuật robot từ xa với Bệnh viện Đa khoa Vạn Hạnh ở Thành phố Hồ Chí Minh.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bệnh viện Trung ương Huế",
+   "phẫu thuật robot",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "41ac14bf10ee4a51",
+  "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T00:11:02+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "How is Sudan’s war testing regional alliances?",
+  "title_vi": "Chiến sự Sudan thử thách các liên minh khu vực ra sao?",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Al Jazeera đặt câu hỏi cuộc chiến ở Sudan đang thử thách các liên minh khu vực như thế nào. Căng thẳng gia tăng dọc biên giới Sudan với Ethiopia làm dấy lên câu hỏi về các lựa chọn quân sự của Cairo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "Ai Cập",
+   "biên giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "09899eb0e6733858",
   "url": "https://www.vietnamplus.vn/my-va-5-quoc-gia-ky-tuyen-bo-mo-rong-hanh-lang-thuong-mai-tripp-post1154852.vnp",
   "source_id": "vietnamplus",
@@ -174,6 +781,72 @@
    "Kazakhstan"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b66c1b6335477448",
+  "url": "https://en.yna.co.kr/view/AEN20261216002800320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T00:03:20+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Seoul shares open sharply lower amid renewed AI, inflation woes",
+  "title_vi": "Chứng khoán Seoul mở cửa giảm mạnh do lo ngại về AI và lạm phát",
+  "summary_vi": "Sáng 16 tháng 12, chỉ số KOSPI của Hàn Quốc mở cửa giảm 126,73 điểm, tức 2,53%, xuống 4.883,31 điểm. Thị trường chịu ảnh hưởng từ đà giảm trên Phố Wall khi lo ngại về chi tiêu cho AI và lạm phát. Chỉ số Dow Jones giảm 1,62%, S&P 500 giảm 1,3% và Nasdaq giảm 0,87%. Giá sản xuất lõi của Mỹ tháng 11 tăng 0,4%, cao hơn dự báo 0,2%, làm tăng lo ngại Cục Dự trữ Liên bang tăng lãi suất vào tháng sau.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Seoul",
+   "Phố Wall",
+   "lạm phát",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea0c81ed29b6cb69",
+  "url": "https://dantri.com.vn/cong-nghe/nhieu-dien-thoai-ra-mat-nam-2027-se-su-dung-linh-kien-cu-20261215220445959.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T00:02:21+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Nhiều điện thoại ra mắt năm 2027 sẽ sử dụng linh kiện cũ",
+  "title_vi": "Nhiều điện thoại ra mắt năm 2027 sẽ dùng chip nhớ tái sử dụng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, hãng nghiên cứu Counterpoint Research cho biết khoảng 20 triệu điện thoại thông minh dùng chip nhớ tái sử dụng được xuất xưởng trong năm 2026. Con số này dự kiến tăng lên hơn 50 triệu máy vào năm 2027. Loại chip này giúp tiết kiệm 40 đến 60% chi phí so với linh kiện mới, nhưng các thương hiệu lớn vẫn thận trọng vì lo ngại độ tin cậy và chất lượng không đồng đều.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Counterpoint Research",
+   "chip nhớ",
+   "smartphone",
+   "năm 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b517abee161caaff",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFlqa25FajZmRHprcEpCVmdWbGlWU2VLSGtXYjZVUklxQ0YyYzUzM01MSEFJd0hMdUQzU0lMcHhTOHVqdjlsbG9FUWR2b01FUXpKUjBpN0FrcVVLcTc1bm5yN2diTkJHdmtaUUlWbmZKYkNscTRReVZoOHZsQ1d5b2owYVhxNkhVRDYxNjNjdnFmd2FxUFp5YzkxSnpUQmpRNW9XVVdJa1RIWGlPalE?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-16T00:02:00+00:00",
+  "fetched_at": "2026-12-16T01:27:27.098556+00:00",
+  "title_orig": "Supreme Court rules against high school wrestler who didn’t want to compete against transgender athletes",
+  "title_vi": "Tòa án Tối cao Mỹ bác đơn của vận động viên đấu vật trung học không muốn thi đấu với vận động viên chuyển giới",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, báo CNN đưa tin Tòa án Tối cao Mỹ đã ra phán quyết bất lợi cho một vận động viên đấu vật trung học không muốn thi đấu với các vận động viên chuyển giới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tòa án Tối cao Mỹ",
+   "đấu vật",
+   "vận động viên chuyển giới"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -379,7 +1052,13 @@
    "Donald Trump"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/nang-tam-vi-the-viet-nam-mo-rong-khong-gian-phat-trien-cho-ky-nguyen-moi-20261216071143061.htm",
+    "title_orig": "Nâng tầm vị thế Việt Nam, mở rộng không gian phát triển cho kỷ nguyên mới"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -3375,7 +4054,13 @@
    "Hà Nội"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/khong-khi-lanh-tang-cuong-manh-hon-vung-nui-mien-bac-ret-dam-duoi-11-do-c-185261216072407625.htm",
+    "title_orig": "Không khí lạnh tăng cường mạnh hơn, vùng núi miền Bắc rét đậm dưới 11 độ C"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

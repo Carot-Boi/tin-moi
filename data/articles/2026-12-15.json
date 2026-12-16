@@ -1210,7 +1210,13 @@
    "thuế quan"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/cong-dong-doanh-nghiep-ky-vong-but-pha-xuat-nhap-khau-viet-nam-hoa-ky-100261215232549463.htm",
+    "title_orig": "Cộng đồng doanh nghiệp kỳ vọng bứt phá xuất nhập khẩu Việt Nam - Hoa Kỳ"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -11236,6 +11242,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
     "title_orig": "Iran issues orders aimed at breaking the US naval blockade, top security official says"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+    "title_orig": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out"
    }
   ],
   "focus": true,
