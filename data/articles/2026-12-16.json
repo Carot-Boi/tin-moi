@@ -1,5 +1,495 @@
 [
  {
+  "id": "61dc862b97933d09",
+  "url": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals",
+  "source_id": "nikkei",
+  "published_at": "2026-12-16T02:27:24.611279+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Modi in Brussels to ink EU trade pact after clinching US, Canada deals",
+  "title_vi": "Thủ tướng Modi tới Brussels ký thỏa thuận thương mại với EU sau các thỏa thuận với Mỹ và Canada",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Thủ tướng Ấn Độ Modi đến Brussels để ký thỏa thuận thương mại với Liên minh châu Âu. Trước đó Ấn Độ đã chốt các thỏa thuận với Mỹ và Canada.",
+  "category": "kinh-te",
+  "keywords": [
+   "Modi",
+   "Ấn Độ",
+   "EU",
+   "thỏa thuận thương mại"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "717e30904c086976",
+  "url": "https://tuoitre.vn/nganh-ban-dan-viet-nam-dung-de-doanh-nghiep-nho-ket-ngoai-cong-nha-may-100261212191903274.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T02:27:24.611279+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Ngành bán dẫn Việt Nam: Đừng để doanh nghiệp nhỏ kẹt ngoài cổng nhà máy",
+  "title_vi": "Ngành bán dẫn Việt Nam: Đừng để doanh nghiệp nhỏ kẹt ngoài cổng nhà máy",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12, doanh nghiệp nhỏ Việt Nam khó trở thành nhà cung ứng cho các nhà máy bán dẫn vì thiếu vốn cho khâu đo kiểm và chạy thử. Theo OECD, 94% khoản vay ngân hàng tại Việt Nam đòi hỏi tài sản bảo đảm, trong khi Malaysia là 33%. Bài viết cho rằng chính sách cần chia sẻ rủi ro ngay từ lần thử đầu tiên.",
+  "category": "cong-nghe",
+  "keywords": [
+   "bán dẫn",
+   "doanh nghiệp nhỏ",
+   "OECD",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "df827de2509189e5",
+  "url": "https://tuoitre.vn/bien-che-giai-doan-2027-2031-phai-duoc-xac-dinh-tu-yeu-cau-cong-viec-khong-phai-tu-so-nguoi-hien-co-100261213213055616.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T02:27:24.611279+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Biên chế giai đoạn 2027-2031: Phải được xác định từ yêu cầu công việc, không phải từ số người hiện có",
+  "title_vi": "Biên chế giai đoạn 2027-2031 phải xác định từ yêu cầu công việc, không từ số người hiện có",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12, Kết luận 139 của Bộ Chính trị yêu cầu hoàn thiện phương án biên chế giai đoạn 2027–2031 gắn với cơ cấu lại đội ngũ cán bộ. Các nơi đề xuất tăng biên chế hoặc giảm chưa đạt mức tối thiểu 5% phải rà soát, giải trình. Ban Tổ chức Trung ương được giao trình Bộ Chính trị phương án giao biên chế trước ngày 26 tháng 12. Tổng Bí thư, Chủ tịch nước Tô Lâm nhắc lại định hướng tinh giản khoảng 5 đến 10% biên chế, không chia đều tỉ lệ giảm cho từng đơn vị.",
+  "category": "thoi-su",
+  "keywords": [
+   "biên chế",
+   "Bộ Chính trị",
+   "Tô Lâm",
+   "Kết luận 139"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4e319411cd064c73",
+  "url": "https://tuoitre.vn/apple-hoan-vo-thoi-han-tinh-nang-ai-lang-nghe-hoi-thoai-tren-apple-watch-100261216080502261.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T02:27:24.611279+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại trên Apple Watch",
+  "title_vi": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại trên Apple Watch",
+  "summary_vi": "Theo Bloomberg, Apple đã hoãn vô thời hạn hai tính năng Siri Recap và Live Rewind trên Apple Watch, vốn dự kiến có trong bản cập nhật phát hành ngày 14 tháng 12. Hai công cụ này ghi nhận hội thoại xung quanh, tạo bản tóm tắt hoặc chuyển 15 giây gần nhất thành văn bản. Apple cho biết sẽ tiếp tục hoàn thiện sản phẩm và lắng nghe phản hồi. Nguồn tin của Bloomberg nói bản thử nghiệm hoạt động chưa hiệu quả bằng sản phẩm của Otter và Amazon.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Apple",
+   "Apple Watch",
+   "AI",
+   "quyền riêng tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f6d16432d657ae65",
+  "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-16T02:26:02+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+  "title_vi": "Mỹ: Một nhân viên cảnh sát biên giới bị truy tố về cái chết của Alex Pretti ở Minneapolis",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, một nhân viên tuần tra biên giới Mỹ bị truy tố về cái chết của Alex Pretti hồi tháng 1 tại Minneapolis. Ông Pretti, 37 tuổi, là y tá, đang biểu tình phản đối chiến dịch trấn áp người nhập cư của chính quyền Trump. Cái chết của ông và của một phụ nữ khác là Renee Good trước đó ít lâu đã gây phẫn nộ trong nước Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Alex Pretti",
+   "Minneapolis",
+   "Mỹ",
+   "nhập cư"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwVjhQdm02b2FzX3Z5Uko4N1c5cW04SFlaVkxfSWF6M28zNEstZWVoTmdxVlR1MjRhbEJmdG1KNEFNMURDenNXMTNseWhaQW4wckF4Zm5pRnI1WktzbGhpMUh6NFRCV19xQklPRllGN2h4UUhCcjdhLVFR?oc=5",
+    "title_orig": "Read the court filing: Border patrol agent charged in the death of Minneapolis protester Alex Pretti"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b518ebf93325267e",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T02:21:48+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+  "title_vi": "CEO Nvidia Jensen Huang thừa nhận thêm các mối quan hệ ngoài luồng với người nước ngoài tại phiên điều trần ở Mỹ",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), New York Times đưa tin, dẫn các nguồn tin, rằng CEO Nvidia Jensen Huang thừa nhận trong phiên điều trần kín trước Ủy ban Tình báo Hạ viện tuần trước đã quan hệ tình dục với một phụ nữ ở Đài Loan và ít nhất một phụ nữ nước ngoài khác. Các nguồn tin không nêu thời gian xảy ra các mối quan hệ này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Jensen Huang",
+   "Nvidia",
+   "Hạ viện Mỹ",
+   "New York Times"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5485775041203bfa",
+  "url": "https://www.vietnamplus.vn/ghi-nhan-hon-170000-ca-mac-sot-xuat-huyet-co-28-truong-hop-tu-vong-tu-dau-nam-post1154864.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T02:16:46+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Ghi nhận hơn 170.000 ca mắc sốt xuất huyết, có 28 trường hợp tử vong từ đầu năm",
+  "title_vi": "Hơn 170.000 ca sốt xuất huyết, 28 trường hợp tử vong từ đầu năm",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, từ đầu năm 2026 Việt Nam ghi nhận hơn 170.000 ca mắc sốt xuất huyết Dengue, trong đó có 28 ca tử vong. Một số địa phương có số ca tăng cao như Thành phố Hồ Chí Minh, Đồng Nai, Đắk Lắk, Gia Lai, Đà Nẵng. Bộ Y tế vừa ban hành Quyết định 3848 về hướng dẫn chẩn đoán, điều trị mới, thay thế quyết định năm 2023, mở rộng trọng tâm sang phòng ngừa chủ động gồm tiêm chủng và kiểm soát muỗi.",
+  "category": "suc-khoe",
+  "keywords": [
+   "sốt xuất huyết",
+   "Bộ Y tế",
+   "Dengue",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bf376d0d480c396f",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIWG9zaW1CbTYyYTg2emt6ZU5vTC1Jc29UYlUzd2JWajRKWDlKVTBmazlrV053bGNZY3BIQkNlSDJYeEVuT0QxQWJ0alRTWmJrVk9wQlF0am9lRFFnTXVaR0k0RzYyRzQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T02:04:40+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Đảm bảo nguồn cung xăng dầu - Báo và Phát thanh, truyền hình Tuyên Quang",
+  "title_vi": "Đảm bảo nguồn cung xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12 của Báo và Phát thanh, truyền hình Tuyên Quang, bài viết đề cập việc đảm bảo nguồn cung xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "nguồn cung",
+   "Tuyên Quang"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "ca1fc7863fabaf68",
+  "url": "https://thanhnien.vn/gia-vang-hom-nay-16122026-the-gioi-giam-khi-ngan-hang-ban-manh-185261216085341758.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T02:03:00+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Giá vàng hôm nay 16.12.2026: Thế giới giảm khi ngân hàng bán mạnh",
+  "title_vi": "Giá vàng thế giới giảm khi ngân hàng trung ương bán mạnh",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá vàng thế giới giảm 19 USD một ounce xuống 3.687 USD, không giữ được mức trên 3.700 USD. Ngân hàng Dự trữ Úc đã bán khoảng 36 tấn vàng từ tháng 9, lần bán đầu tiên trong gần 30 năm. Trong nước, vàng miếng SJC được niêm yết mua vào 131,5 triệu đồng, bán ra 135,5 triệu đồng một lượng, cao hơn thế giới 17,7 triệu đồng. Chỉ số giá sản xuất của Mỹ tháng 11 giảm 0,1% so với tháng trước.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "Ngân hàng Dự trữ Úc",
+   "Fed"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d1839cb7ecffc4e8",
+  "url": "https://thanhnien.vn/chuan-bi-ky-luong-cho-ky-hop-thu-ba-quoc-hoi-khoa-xvi-185261215210457648.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T02:00:00+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Chuẩn bị kỹ lưỡng cho kỳ họp thứ ba Quốc hội khóa XVI",
+  "title_vi": "Chuẩn bị kỹ lưỡng cho kỳ họp thứ ba Quốc hội khóa XVI",
+  "summary_vi": "Chiều 15 tháng 12, Ủy ban Thường vụ Quốc hội khai mạc phiên họp thứ 9, phiên họp thường kỳ cuối cùng của năm 2026, do Chủ tịch Quốc hội Trần Thanh Mẫn chủ trì. Ông yêu cầu các cơ quan nghiên cứu kỹ, chuẩn bị kỹ, không trình những nội dung chưa được chuẩn bị đầy đủ. Ủy ban Thường vụ Quốc hội cũng tổng kết kỳ họp thứ hai và cho ý kiến bước đầu về kỳ họp thứ ba. Kỳ họp thứ ba dự kiến khai mạc ngày 20 tháng 5 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quốc hội",
+   "Trần Thanh Mẫn",
+   "Ủy ban Thường vụ Quốc hội",
+   "kỳ họp thứ ba"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a0e94e2bd60c530f",
+  "url": "https://dantri.com.vn/kinh-doanh/ai-robot-va-pin-gia-dinh-la-gi-ma-dinh-hinh-lai-duong-dua-nang-luong-20261215114058693.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T01:58:27+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "AI, robot và pin gia đình là gì mà định hình lại đường đua năng lượng?",
+  "title_vi": "AI, robot và pin gia đình định hình lại đường đua năng lượng",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12, sự bùng nổ của trí tuệ nhân tạo và robot đẩy nhu cầu năng lượng lên rất cao. Pin gia đình và nhà máy điện ảo trở thành mắt xích quan trọng của lưới điện toàn cầu. Theo Cơ quan Năng lượng Quốc tế, chi tiêu vốn của 5 tập đoàn công nghệ lớn nhất đã vượt 400 tỷ USD năm 2025 và dự kiến tăng 75% vào năm 2026.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI",
+   "robot",
+   "pin lưu trữ",
+   "năng lượng",
+   "IEA"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "25e32c3d61dafefa",
+  "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T01:56:16+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+  "title_vi": "Phiến quân ly khai tấn công đường cao tốc ở Balochistan, Pakistan, 10 dân thường thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, các nhóm ly khai đã tấn công một tuyến đường cao tốc ở tỉnh Balochistan, Pakistan, làm 10 dân thường thiệt mạng. Vụ nổ súng xảy ra chưa đầy hai tuần sau khi phiến quân tấn công một dự án khai khoáng lớn tại tỉnh giàu khoáng sản này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "Balochistan",
+   "tấn công",
+   "ly khai"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1e842c4ca07482cd",
+  "url": "https://thanhnien.vn/ngoai-truong-lavrov-nga-my-tim-duoc-tieng-noi-chung-185261216083714909.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T01:56:00+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Ngoại trưởng Lavrov: Nga - Mỹ tìm được tiếng nói chung",
+  "title_vi": "Ngoại trưởng Lavrov: Nga và Mỹ đã tìm được tiếng nói chung",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), tại buổi họp báo kết thúc Hội nghị thượng đỉnh G20 ở Mỹ, Ngoại trưởng Nga Sergei Lavrov nói Moscow và Washington đã tìm được biện pháp đồng thuận trong các cuộc thảo luận về xung đột Ukraine. Ông cho biết phía Mỹ nói vẫn thúc đẩy nỗ lực hòa bình do hai đặc phái viên Steve Witkoff và Jared Kushner dẫn đầu. Hòa đàm ba bên đã nối lại tại Abu Dhabi hồi tháng trước, đạt thỏa thuận trao đổi tù binh lớn nhất từ đầu xung đột; giai đoạn đầu mỗi bên trao đổi 500 tù binh. Ông Lavrov thừa nhận lợi ích hai nước không hoàn toàn trùng khớp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lavrov",
+   "Nga",
+   "Mỹ",
+   "Ukraine",
+   "G20"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "53cc9223411a0f7f",
+  "url": "https://thanhnien.vn/gia-usd-hom-nay-16122026-tang-manh-khi-ty-gia-trung-tam-lap-dinh-moi-185261216065244432.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T01:52:00+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Giá USD hôm nay 16.12.2026: Tăng mạnh khi tỷ giá trung tâm lập đỉnh mới",
+  "title_vi": "Giá USD tăng mạnh khi tỷ giá trung tâm lập đỉnh mới",
+  "summary_vi": "Sáng 16 tháng 12, tỷ giá trung tâm do Ngân hàng Nhà nước công bố là 25.707 đồng một USD, tăng 6 đồng và cao nhất từ trước đến nay. Tại Vietcombank, giá USD tăng 40 đồng, mua chuyển khoản 25.840 đồng, bán ra 26.220 đồng. Trên thế giới, chỉ số USD-Index giảm nhẹ 0,1 điểm xuống 105,81 điểm sau báo cáo chỉ số giá sản xuất của Mỹ giảm 0,1% trong tháng 11.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ giá",
+   "USD",
+   "Vietcombank",
+   "Fed"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c55e02af35694d9c",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2RGSDMyRDFKaVdMUDFZVVl5eDdtTm1GN0Zvc1dLYjAxYm9XTUtCeC1tdlBnX2RZLVQ3emVtZHhfSzVuREMzU21UQ1pLT1NmeWRYd0YzN09FQUxfc2NvVEhSSmhEZXhRZGhNMUVHTl91TEZEUWRlcFl6cjRoRGlnMXlBSEFBWDFsWUlQeDNTNA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T01:46:00+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Giá vé xe khách hạ nhiệt theo giá xăng dầu",
+  "title_vi": "Giá vé xe khách hạ nhiệt theo giá xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá vé xe khách đang hạ nhiệt theo giá xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá vé xe khách",
+   "xăng dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "9ef915961599bc71",
+  "url": "https://dantri.com.vn/cong-nghe/trung-tam-du-lieu-ai-lon-nhat-the-gioi-xa-khi-thai-o-nhiem-den-muc-nao-20261215235137114.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T01:45:48+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Trung tâm dữ liệu AI lớn nhất thế giới xả khí thải ô nhiễm đến mức nào?",
+  "title_vi": "Trung tâm dữ liệu AI Colossus 2 của SpaceX phát thải NOx cao gấp 19 lần giấy phép",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, một nghiên cứu công bố trên tạp chí PNAS do các nhà khoa học Viện Công nghệ Massachusetts dẫn đầu đã dùng dữ liệu vệ tinh để phân tích khí thải từ nhà máy điện của trung tâm dữ liệu AI Colossus 2 của SpaceX tại Memphis, bang Tennessee. Lượng oxit nitơ ước tính trung bình 870 kg mỗi giờ, cao khoảng 19 lần mức dự kiến trong giấy phép. Vệ tinh bắt đầu phát hiện tín hiệu từ tháng 12 năm 2025, khi các tuabin khí tự nhiên lắp tạm thời đi vào hoạt động. Nhà khoa học Daniel Varon cho biết Mỹ có thể xây thêm các tuabin khí tại chỗ với tổng công suất tới 150 gigawatt trong vài năm tới.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "SpaceX",
+   "Colossus 2",
+   "khí thải NOx",
+   "MIT",
+   "trung tâm dữ liệu AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "46deda6c5ecad2e9",
+  "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-16T01:44:27+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "G20 exposes rifts between Trump and allies on Russia",
+  "title_vi": "Hội nghị G20 phơi bày bất đồng giữa ông Trump và các đồng minh về Nga",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, cuộc chiến Nga – Ukraine chi phối các cuộc thảo luận tại hội nghị thượng đỉnh G20. Tổng thống Mỹ Donald Trump mời ông Vladimir Putin tham gia hội nghị. Sau đó ông Trump nói cần có hai bên mới chấm dứt được xung đột, còn Thủ tướng Anh Andy Burnham nhấn mạnh chỉ có một bên xâm lược trong cuộc chiến này. Phóng viên Sarah Smith của BBC điểm lại những thời khắc chính và các bất đồng giữa Mỹ và đồng minh thân cận.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Donald Trump",
+   "Nga",
+   "Andy Burnham",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b10e20875df1f86b",
+  "url": "https://dantri.com.vn/giao-duc/tuyen-sinh-dai-hoc-2027-nhung-moc-thoi-gian-thi-sinh-can-luu-y-20261216081112095.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T01:39:12+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Tuyển sinh đại học 2027: Những mốc thời gian thí sinh cần lưu ý",
+  "title_vi": "Tuyển sinh đại học 2027: Những mốc thời gian thí sinh cần lưu ý",
+  "summary_vi": "Ngày 16 tháng 12, tại Bắc Ninh, Bộ Giáo dục và Đào tạo tổ chức hội nghị triển khai công tác tuyển sinh năm 2027 do Thứ trưởng Lê Quân chủ trì. Theo dự thảo hướng dẫn, thí sinh cần có tài khoản định danh điện tử VNeID mức độ 2 để đăng ký trên Cổng Dịch vụ công quốc gia. Hạn rà soát học bạ là trước 17 giờ ngày 6 tháng 6 năm 2027. Thực hành đăng ký nguyện vọng diễn ra từ ngày 17 đến 21 tháng 6 năm 2027. Thí sinh xét tuyển thẳng nộp hồ sơ trước 17 giờ ngày 20 tháng 6, và các trường thông báo kết quả trước 17 giờ ngày 30 tháng 6 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh 2027",
+   "Bộ Giáo dục và Đào tạo",
+   "VNeID",
+   "xét tuyển"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "af88227bc6575cc4",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3hiRkd4RkdPcDVJM2pfc3JfVjJTcDBVRjMyZTZCREdFWmJNYXcxaC15WFVXTW41NndJdFlPTklsUVJDOEVUeURjMW05UEJjbDcwRndZTjRsenFmZkItcExlX0FNcVR5SE1VLUNZdkFYR1ozTm5pZWs0Rk9fZDNXdFVOUElHQU9GcWxpNFFIZlM1dGhwNkF6SGlkSHdiRlFRZFE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T01:34:03+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Giá xăng dầu ngày 16/12: Dầu Brent, WTI cùng giảm, giá trong nước không thay đổi",
+  "title_vi": "Giá xăng dầu ngày 16/12: dầu Brent, WTI cùng giảm, giá trong nước không đổi",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, giá dầu Brent và WTI trên thị trường thế giới cùng giảm. Giá xăng dầu trong nước không thay đổi.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Brent",
+   "WTI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "1f193b0a81465aa5",
+  "url": "https://www.vietnamplus.vn/eu-xe-dien-la-tuong-lai-cua-nganh-cong-nghiep-oto-chau-au-post1154860.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T01:33:58+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "EU: Xe điện là tương lai của ngành công nghiệp ôtô châu Âu",
+  "title_vi": "EU: Xe điện là tương lai của ngành công nghiệp ôtô châu Âu",
+  "summary_vi": "Ngày 15 tháng 12, tại phiên tranh luận ở Nghị viện châu Âu ở Strasbourg, Ủy viên phụ trách khí hậu của Liên minh châu Âu Wopke Hoekstra khẳng định xe điện là tương lai của ngành ôtô châu Âu. Theo đề xuất của Ủy ban châu Âu, mục tiêu cắt giảm 100% khí thải CO2 của ôtô và xe tải nhẹ mới vào năm 2035 được điều chỉnh xuống 90%. Ông cho biết xe chạy hoàn toàn bằng điện chiếm khoảng 30% doanh số ôtô mới tại châu Âu trong tháng 10, giúp tiết kiệm hơn 5 tỷ euro mỗi năm chi phí nhập khẩu nhiên liệu hóa thạch. Nhu cầu mua xe mới vẫn thấp hơn khoảng 20% so với trước đại dịch COVID-19.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "xe điện",
+   "Wopke Hoekstra",
+   "ôtô châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bfe30865d0d56b22",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-tiet-lo-ly-do-hau-thuan-ceo-nvidia-phuc-chuc-20261216082854262.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T01:33:20+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Tổng thống Donald Trump tiết lộ lý do hậu thuẫn CEO Nvidia phục chức",
+  "title_vi": "Tổng thống Trump nói lý do ủng hộ phục chức cho CEO Nvidia Jensen Huang",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), tại cuộc họp báo bế mạc hội nghị thượng đỉnh G20 ở Miami, Tổng thống Mỹ Donald Trump nói ông ủng hộ việc phục chức cho CEO Nvidia Jensen Huang để bảo vệ thị trường chứng khoán và tránh suy thoái. Ông Huang từ chức ngày 12 tháng 11 và được phục chức sau 11 ngày. Thượng nghị sĩ Dân chủ Cory Booker đặt hạn chót ngày 16 tháng 12 để hội đồng quản trị Nvidia gửi quốc hội mốc thời gian chi tiết các cuộc thảo luận dẫn tới quyết định này, gồm các trao đổi với chính quyền ông Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Nvidia",
+   "Jensen Huang",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0bd3b8a6f85afc18",
+  "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T01:30:07+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Trump tariffs merely rerouted US dependence on China",
+  "title_vi": "Thuế quan của ông Trump chỉ chuyển hướng sự phụ thuộc của Mỹ vào Trung Quốc",
+  "summary_vi": "Theo bài đăng ngày 16 tháng 12 của South China Morning Post, thuế quan của Tổng thống Mỹ Donald Trump nhằm đưa nhà máy về nước và thu hẹp thâm hụt thương mại. Số liệu mới cho thấy tháng 10, nhập khẩu của Mỹ tăng 5,8% lên mức kỷ lục 451,6 tỷ USD, thâm hụt hàng hóa và dịch vụ tăng 15% lên 120,3 tỷ USD. Nhập khẩu hàng tư liệu sản xuất đạt kỷ lục 172,5 tỷ USD do nhu cầu hạ tầng trí tuệ nhân tạo tăng mạnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế quan",
+   "Trump",
+   "Trung Quốc",
+   "thâm hụt thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
   "id": "c243e0faa3b5aa35",
   "url": "https://vtv.vn/g20-truoc-bai-toan-an-toan-ai-100261215202148495.htm",
   "source_id": "vtv",
@@ -40,7 +530,13 @@
    "Trump"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/mo-ra-khong-gian-rong-lon-cho-hop-tac-viet-nam-my-185261215212057134.htm",
+    "title_orig": "Mở ra không gian rộng lớn hợp tác Việt Nam - Mỹ"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -399,6 +895,27 @@
   "importance": 7,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4eaefe05edf7f25",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNm9mZE9JdFJoVFl5XzBhTmxCZUhheWg5QnZHQTJ3ckdjMXBJa1gzQUlBbHZYalpqRUg2ZkpaNFl2VE5zNkZnc1piSTZFQ3lSOEtMVGNJbTNWb3VhT2dldXdHTWoxcDNvd21LZmEyTlNJTi1YaXhkc0tSXzZvam05SDFKaw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-16T00:36:00+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Venezuela says it’s granting the ‘largest pardon in history’ amid US pressure. Here’s what we know",
+  "title_vi": "Venezuela tuyên bố ân xá lớn nhất lịch sử trong bối cảnh Mỹ gây sức ép",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, CNN đưa tin Venezuela tuyên bố ban hành \"đợt ân xá lớn nhất lịch sử\" trong lúc chịu sức ép từ Mỹ. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Venezuela",
+   "ân xá",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -940,6 +1457,28 @@
   "perspectives": null
  },
  {
+  "id": "08ec4f152c82a1d6",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFpNVWh3UzRiZG5IcnJUX29jZDlqWnRTemowdXZ1cHNOTTRwbHR6RXpUUG1yaFZ0LVEwNHQzTURCRURvVzVBMllHWTFlRXFtMi1BVTdzbTI5N0NLcHNOY0VEMTR3NGU0SkhmV18wWFhVQ1NGNzlUOGhJcHQyY0Y3STUtUEpGa2YzcHBuTzRwWnZEXzFBM2lUaTEzZ1diOU10OUMwSGVoeHRyWmdHcjJfeWVUazhVUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T23:57:14+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "Grand jury rejects Trump DOJ move to charge Comey over alleged leak, source says",
+  "title_vi": "Đại bồi thẩm đoàn bác đề nghị truy tố ông Comey của Bộ Tư pháp thời ông Trump",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, Reuters dẫn một nguồn tin cho biết đại bồi thẩm đoàn đã bác đề nghị của Bộ Tư pháp dưới thời Tổng thống Trump về việc truy tố ông Comey liên quan cáo buộc làm lộ thông tin. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Comey",
+   "Bộ Tư pháp Mỹ",
+   "đại bồi thẩm đoàn",
+   "Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ad5ac508aabb5487",
   "url": "https://www.vietnamplus.vn/co-phieu-oracle-khoi-sac-khong-ngan-duoc-da-giam-cua-chung-khoan-my-post1154851.vnp",
   "source_id": "vietnamplus",
@@ -1006,6 +1545,21 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2235861",
     "title_orig": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+    "title_orig": "Trump criticises Zelenskyy, talks China AI in final G20 address"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-trump-attackiert-selenskyj-und-cnn-reporterin-a-6347f348-a35e-4c10-8255-d65184d3246f#ref=rss",
+    "title_orig": "G20-Gipfel in den USA: Trump attackiert Selenskyj und CNN-Reporterin"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-vladimir-poutine-veut-conclure-un-accord-mais-pas-volodymyr-zelensky-selon-donald-trump_6821338_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Vladimir Poutine « veut conclure un accord » mais pas Volodymyr Zelensky, selon Donald Trump"
    }
   ],
   "focus": false,
@@ -1288,6 +1842,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/phap-luat/xet-xu-ba-chu-bat-dong-san-nhat-nam-trong-vu-lua-dao-gan-5000-ty-dong-20261215225037824.htm",
     "title_orig": "Xét xử bà chủ bất động sản Nhật Nam trong vụ lừa đảo gần 5.000 tỷ đồng"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/trieu-tap-ca-si-khanh-phuong-den-phien-toa-xu-ba-chu-bat-dong-san-nhat-nam-185261216083020481.htm",
+    "title_orig": "Triệu tập ca sĩ Khánh Phương đến phiên tòa xử 'bà chủ' Bất động sản Nhật Nam"
    }
   ],
   "focus": false,
@@ -1427,6 +1986,26 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b287469ab0cda691",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-15T23:17:25+00:00",
+  "fetched_at": "2026-12-16T02:27:24.611279+00:00",
+  "title_orig": "G20 leaders chart different course from Trump on key issues",
+  "title_vi": "Các nhà lãnh đạo G20 vạch hướng đi khác ông Trump về nhiều vấn đề chính",
+  "summary_vi": "Theo tin đăng ngày 16 tháng 12, các nhà lãnh đạo G20 chọn hướng đi khác với Tổng thống Mỹ Donald Trump trên một số vấn đề then chốt.",
+  "category": "the-gioi",
+  "keywords": [
+   "G20",
+   "Donald Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -2551,7 +3130,13 @@
    "2026"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
+    "title_orig": "Stocks fall again on Wall Street as Big Tech remains unsteady"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

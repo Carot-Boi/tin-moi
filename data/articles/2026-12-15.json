@@ -3272,7 +3272,13 @@
    "trí tuệ nhân tạo"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends",
+    "title_orig": "With AI on the table, Trump and Xi sit down for private dinner as G20 ends"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
