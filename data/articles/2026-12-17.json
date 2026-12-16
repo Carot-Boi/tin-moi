@@ -1,5 +1,276 @@
 [
  {
+  "id": "b40f76b273c4dd9d",
+  "url": "https://tass.com/world/2236525",
+  "source_id": "tass",
+  "published_at": "2026-12-16T20:15:07+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "IRGC reports explosions, fires aboard four tankers in Strait of Hormuz",
+  "title_vi": "Vệ binh Cách mạng Iran báo cháy, nổ trên bốn tàu chở dầu ở eo biển Hormuz",
+  "summary_vi": "Ngày 16 tháng 12, Hải quân Vệ binh Cách mạng Hồi giáo Iran (IRGC) cho biết bốn tàu chở dầu bị nổ và bốc cháy ở eo biển Hormuz. Theo IRGC, hai tàu bị nổ khi chuyển dầu thô giữa các tàu ở phía đông eo biển, hai tàu còn lại va phải thủy lôi ở phía tây. IRGC cho biết hai trong số đó là siêu tàu chở dầu đang tìm cách chở dầu ra khỏi khu vực dưới sự bảo vệ của quân đội Mỹ. IRGC cũng thông báo giai đoạn giám sát mới đối với tàu bè qua eo biển và cảnh báo các vi phạm có thể bị truy cứu pháp lý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "IRGC",
+   "eo biển Hormuz",
+   "tàu chở dầu"
+  ],
+  "importance": 9,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
+    "title_orig": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "3c944e17c8ca568b",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T20:13:58+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Google to pay US$1 billion, let schools opt out of AI mode in US settlement",
+  "title_vi": "Google trả 1 tỷ USD và cho trường học tắt chế độ AI trong thỏa thuận với Mỹ",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), hồ sơ tòa án cho thấy Google thuộc Alphabet đồng ý trả 1 tỷ USD để dàn xếp các khiếu nại của Ủy ban Thương mại Liên bang Mỹ. Theo thỏa thuận, phụ huynh và trường học có thể dùng công cụ tìm kiếm mà không có chế độ AI. Google từng bị chỉ trích khi tắt công cụ AI mặc định trên tài khoản trường học nhưng không cho trường tắt giao diện chatbot AI trong tìm kiếm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Alphabet",
+   "FTC",
+   "chế độ AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "645bc4b778b42926",
+  "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T20:04:59+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+  "title_vi": "Giáo hoàng Leo bày tỏ lo ngại về Gaza và Bờ Tây trong cuộc điện đàm với Tổng thống Israel",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Giáo hoàng Leo đã điện đàm với Tổng thống Israel Herzog và bày tỏ lo ngại về Gaza và Bờ Tây. Giáo hoàng kêu gọi ông Herzog nối lại các nỗ lực đối thoại ngoại giao và hướng tới một nền hòa bình công bằng, lâu dài.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo",
+   "Israel",
+   "Herzog",
+   "Gaza"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "17025644f9b68e49",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-16T20:00:00+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+  "title_vi": "Giá dầu tăng mạnh khi máy bay không người lái tấn công tàu chở dầu ngoài khơi Iraq ngày thứ hai",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), giá dầu tăng hơn 3%, hồi phục từ mức thấp nhất bốn tháng. Dầu Brent tăng 4,18% lên 86,65 USD một thùng, dầu WTI tăng 3,60% lên 78,82 USD. Nguyên nhân là tồn kho dầu thô Mỹ giảm bất ngờ và máy bay không người lái tấn công tàu chở dầu gần cảng Basra của Iraq ngày thứ hai liên tiếp. Chưa có nhóm nào nhận trách nhiệm. Cơ quan Năng lượng Quốc tế dự báo năm tới nguồn cung vượt cầu 2,5 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Brent",
+   "Iraq",
+   "Basra"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4fd2d37de4e0cdff",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-16T20:00:00+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
+  "title_vi": "Oman mời gọi nhà đầu tư AI bằng điện giá rẻ nằm ngoài eo biển Hormuz",
+  "summary_vi": "Ngày 15 tháng 12, công ty Omantel công bố trung tâm dữ liệu trị giá 1,5 tỷ USD tại Salalah, công suất 150 megawatt. Dự án nâng tổng các dự án AI của Oman lên khoảng 1,65 gigawatt, trị giá hơn 5,8 tỷ USD. Giai đoạn đầu 50 megawatt dự kiến hoạt động trong nửa đầu năm 2028. Giám đốc điều hành Omantel nói chip Nvidia cần giấy phép xuất khẩu của Mỹ và ông tin sẽ được cấp. Salalah nằm bên Biển Ả Rập, ngoài eo biển Hormuz.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Oman",
+   "Omantel",
+   "trung tâm dữ liệu",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "888734428fadb10e",
+  "url": "http://www.asahi.com/articles/ASVDH44V8VDHUHBI00RM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-16T20:00:00+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "金正恩体制15年 核増強と経済再建に注力、父の権威継ぎ独裁固める",
+  "title_vi": "15 năm dưới thời Kim Jong Un: tăng cường hạt nhân, tái thiết kinh tế, củng cố độc tài",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Asahi Shimbun của Nhật Bản có bài nhìn lại 15 năm cầm quyền của ông Kim Jong Un ở Triều Tiên. Tiêu đề bài cho biết chính quyền ông tập trung tăng cường hạt nhân và tái thiết kinh tế, đồng thời kế thừa uy quyền của người cha để củng cố chế độ độc tài.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kim Jong Un",
+   "Triều Tiên",
+   "hạt nhân",
+   "Asahi Shimbun"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f0b417623e804aa6",
+  "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-16T19:59:09+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "La ONU camina hacia un liderazgo interino tras fracasar la undécima votación para sustituir a Guterres",
+  "title_vi": "Liên Hợp Quốc hướng tới lãnh đạo lâm thời sau vòng bỏ phiếu thứ 11 thất bại chọn người thay ông Guterres",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo El País của Tây Ban Nha cho biết vòng bỏ phiếu thứ 11 chọn người kế nhiệm Tổng thư ký Liên Hợp Quốc António Guterres đã thất bại. Bế tắc kéo dài vì Anh phủ quyết bà Nusseibeh của Các Tiểu vương quốc Ả Rập Thống nhất, người gây nhiều tranh cãi do vai trò của nước này ở Sudan. Đồng thời Mỹ và Nga chặn bà Grynspan của Costa Rica. Liên Hợp Quốc vì thế đang tiến tới việc có lãnh đạo lâm thời.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Guterres",
+   "Tổng thư ký",
+   "Nusseibeh",
+   "Grynspan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e048c0e33ec5d8e9",
+  "url": "https://tass.com/emergencies/2236523",
+  "source_id": "tass",
+  "published_at": "2026-12-16T19:59:07+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Zaporozhye nuclear plant tells IAEA about Ukrainian attack on training center",
+  "title_vi": "Nhà máy điện hạt nhân Zaporozhye báo IAEA về vụ tấn công trung tâm đào tạo",
+  "summary_vi": "Ngày 16 tháng 12, theo hãng tin TASS của Nga, nhà máy điện hạt nhân Zaporozhye đã thông báo cho các chuyên gia của Cơ quan Năng lượng nguyên tử quốc tế đang có mặt tại nhà máy về vụ tấn công bằng máy bay không người lái của Ukraine. Mục tiêu là mái tòa nhà trung tâm đào tạo, nơi có thiết bị mô phỏng thiết bị lò phản ứng độc nhất. Thông tin do Giám đốc truyền thông Yevgenia Yashina cung cấp cho TASS.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporozhye",
+   "IAEA",
+   "Ukraine",
+   "máy bay không người lái"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "f82f9e5cac77ea5d",
+  "url": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-16T19:33:33+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "La NASA y los Departamentos de Justicia y de Energía, víctimas de una oleada de ciberataques impulsados con IA",
+  "title_vi": "NASA, Bộ Tư pháp và Bộ Năng lượng Mỹ là nạn nhân của đợt tấn công mạng dùng AI",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo El País cho biết NASA cùng Bộ Tư pháp và Bộ Năng lượng Mỹ là nạn nhân của một làn sóng tấn công mạng có sử dụng trí tuệ nhân tạo. Đợt tấn công mới nhắm vào hơn 80 cơ quan chính phủ Mỹ, làm lộ dữ liệu cá nhân và thông tin đăng nhập.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "NASA",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9345f297783c2ad9",
+  "url": "https://www.spiegel.de/wirtschaft/soziales/hohe-gaspreise-muessen-aermere-haushalte-die-heizung-zurueckdrehen-a-ca37888d-3ad8-4fc2-b226-f5074d273122#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-16T19:30:00+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Hohe Gaspreise: Müssen ärmere Haushalte die Heizung zurückdrehen?",
+  "title_vi": "Giá khí đốt cao: hộ nghèo ở Đức có phải giảm sưởi ấm?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Der Spiegel cho biết nếu mùa đông lạnh, giá khí đốt ở Đức có thể đắt đến mức các hộ nghèo phải giảm mạnh mức tiêu thụ. Bộ Kinh tế Đức vừa thừa nhận điều này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "khí đốt",
+   "sưởi ấm",
+   "Bộ Kinh tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "425593ad837370ab",
+  "url": "https://en.yna.co.kr/view/AEN20261217000300315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T19:29:39+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Samsung Electronics plans nearly US$96 bln in additional U.S. chip investment in Texas",
+  "title_vi": "Samsung Electronics dự định đầu tư thêm gần 96 tỷ USD vào chip tại Texas",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Samsung Electronics cho biết dự định đầu tư thêm gần 96 tỷ USD vào hoạt động chip tại bang Texas, Mỹ. Tổng cam kết đầu tư tại Texas sẽ lên tới 133 tỷ USD, từ mức hơn 37 tỷ USD công bố trước đó. Khoảng 75 tỷ USD dùng xây ba nhà máy mới ở Taylor để sản xuất chip logic tiên tiến 2 nanomet. Bộ trưởng Thương mại Mỹ Howard Lutnick hoan nghênh khoản đầu tư này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Samsung",
+   "Texas",
+   "chip",
+   "Howard Lutnick"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "97ecb8dc21bc99ef",
+  "url": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
+  "source_id": "france24",
+  "published_at": "2026-12-16T19:28:22+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
+  "title_vi": "Đối phó chiến tranh lai ghép thế nào trước dịch thông tin và phá hoại từ Nga?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, chương trình của France 24 thảo luận cách đối phó chiến tranh lai ghép. Nội dung nhắc đến vụ phá hoại lưới điện Anh hồi tháng 6, nay Anh kết luận do Moscow thực hiện. Thủ tướng Andy Burnham hứa đáp trả mạnh mẽ. Chương trình cũng đề cập hội nghị G20, nơi chủ nhà Mỹ dùng luận điệu của Điện Kremlin về Ukraine, trong khi Nga bắn tên lửa đạn đạo vào một trạm xe buýt ở Kyiv làm bảy dân thường thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "chiến tranh lai ghép",
+   "Nga",
+   "Anh",
+   "dịch thông tin"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "63d79b9c528e2ad6",
   "url": "https://tuoitre.vn/gia-vang-the-gioi-giam-90-usd-ounce-do-dong-usd-tang-cao-100261217005422564.htm",
   "source_id": "tuoitre",
@@ -60,6 +331,27 @@
    "huy động vốn"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0fb6356cdc93394d",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T19:04:39+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+  "title_vi": "Ông Jeffries, người sắp làm Chủ tịch Hạ viện Mỹ, ủng hộ bắt buộc thử nghiệm an toàn AI",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, ông Jeffries, người sắp trở thành Chủ tịch Hạ viện Mỹ, ủng hộ việc bắt buộc thử nghiệm an toàn đối với trí tuệ nhân tạo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Jeffries",
+   "Hạ viện Mỹ",
+   "an toàn AI"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -309,6 +601,27 @@
    "truyền hình công"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00b2dc99584fd682",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T18:10:17+00:00",
+  "fetched_at": "2026-12-16T20:27:25.789638+00:00",
+  "title_orig": "Databricks' valuation soars to $236 billion as investors chase AI growth",
+  "title_vi": "Định giá Databricks tăng vọt lên 236 tỷ USD khi nhà đầu tư chạy theo tăng trưởng AI",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, định giá của công ty Databricks tăng lên 236 tỷ USD khi nhà đầu tư chạy theo tăng trưởng của trí tuệ nhân tạo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Databricks",
+   "định giá",
+   "AI"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
