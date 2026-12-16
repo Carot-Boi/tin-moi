@@ -1,5 +1,347 @@
 [
  {
+  "id": "dff882a731a5a226",
+  "url": "https://vtv.vn/eu-siet-trach-nhiem-ngan-hang-truoc-nan-lua-dao-chuyen-tien-100261216202123426.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-16T23:01:24.174365+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "EU siết trách nhiệm ngân hàng trước nạn lừa đảo chuyển tiền",
+  "title_vi": "EU siết trách nhiệm ngân hàng trước nạn lừa đảo chuyển tiền",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Nghị viện châu Âu đã thông qua bộ quy định mới tăng trách nhiệm của ngân hàng và tổ chức thanh toán trước nạn lừa đảo chuyển tiền. Ngân hàng phải xác thực khách hàng ở mức cao và cho phép đặt hạn mức chi tiêu, chặn giao dịch. Nếu kẻ gian tự thực hiện hoặc sửa đổi giao dịch, ngân hàng chịu trách nhiệm toàn bộ số tiền. Nếu kẻ gian mạo danh nhân viên ngân hàng, ngân hàng phải hoàn tiền khi khách đã trình báo cảnh sát và thông báo cho ngân hàng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "EU",
+   "Nghị viện châu Âu",
+   "ngân hàng",
+   "lừa đảo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a375142f47d6ca4",
+  "url": "https://tuoitre.vn/tin-tuc-sang-17-12-gia-nhieu-phan-khuc-bat-dong-san-giam-5-20-sot-xuat-huyet-o-phia-nam-chua-ha-nhiet-100261216223958199.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-16T23:01:22.723771+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Tin tức sáng 17-12: Giá nhiều phân khúc bất động sản giảm 5-20%; Sốt xuất huyết ở phía Nam chưa hạ nhiệt",
+  "title_vi": "Tin sáng 17-12: Giá nhiều phân khúc bất động sản giảm 5-20%; sốt xuất huyết phía Nam chưa hạ nhiệt",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ Xây dựng cho biết từ đầu năm 2026, giá chung cư thương mại, nhà riêng lẻ và đất nền ở một số địa phương giảm khoảng 5 đến 20%. Công an Thành phố Hồ Chí Minh báo cáo thành phố có hơn 12.000 vị trí hẻm sâu khó tiếp cận khi chữa cháy. Trong một năm qua thành phố xảy ra 425 vụ cháy. Sốt xuất huyết ở khu vực phía Nam vẫn chưa hạ nhiệt.",
+  "category": "thoi-su",
+  "keywords": [
+   "bất động sản",
+   "Bộ Xây dựng",
+   "TP.HCM",
+   "sốt xuất huyết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a85e63d1c04570b",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Oil Glut Forecasts Face a Major Wild Card in 2027",
+  "title_vi": "Dự báo dư cung dầu năm 2027 và một yếu tố khó lường",
+  "summary_vi": "Theo bài đăng ngày 17 tháng 12 của OilPrice.com, nhiều dự báo cho rằng thị trường dầu sẽ dư cung vào năm 2027 và giá có thể sụt mạnh. Một dự báo cực đoan dựa trên phân tích kỹ thuật cho rằng giá dầu Brent có thể xuống 23 USD một thùng. ING cho biết dòng dầu từ vùng Vịnh đã phục hồi khoảng 75 đến 80% so với trước chiến sự. Giá dầu nhập khẩu của Nhật Bản tháng 11 cao kỷ lục, tăng 82,1% so với cùng kỳ. ING cũng dự báo Iran và Mỹ còn có thể căng thẳng trở lại trong những tháng tới.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "dư cung",
+   "Brent",
+   "ING",
+   "vùng Vịnh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "65b45c9d2bf7a52f",
+  "url": "https://thanhnien.vn/cac-nuoc-tang-cuong-ung-pho-lan-song-tan-cong-mang-185261216212737393.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Các nước tăng cường ứng phó làn sóng tấn công mạng",
+  "title_vi": "Các nước tăng cường ứng phó làn sóng tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, nhiều nước đang siết ứng phó trước làn sóng tấn công mạng. Ngày 16 tháng 12, Thủ tướng Úc Anthony Albanese cho biết đang điều tra nghi án các nhóm tội phạm đứng sau các vụ tấn công nhằm vào nhiều công ty lớn. Woolworths cho biết vụ tấn công làm lộ cơ sở dữ liệu 14 triệu hồ sơ khách hàng và ảnh hưởng doanh thu ước tính 180 triệu đô la Úc. Bộ Nội vụ Czech cũng bị tấn công, còn Pháp thông qua dự luật tăng số đơn vị phải tuân thủ an ninh mạng từ 500 lên hơn 15.000.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "Úc",
+   "Woolworths",
+   "Czech",
+   "Pháp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cd78686ba25415f6",
+  "url": "https://thanhnien.vn/siet-quan-ly-kho-ngoai-quan-de-chan-buon-lau-185261216193926256.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Siết quản lý kho ngoại quan để chặn buôn lậu",
+  "title_vi": "Siết quản lý kho ngoại quan để chặn buôn lậu",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Nghị định số 439/2026 có hiệu lực từ ngày 1 tháng 2 năm 2027 yêu cầu kho ngoại quan và các địa điểm thuộc diện giám sát hải quan phải lắp camera hoạt động 24/24 giờ. Hệ thống camera phải kết nối trực tuyến với cơ quan hải quan và lưu hình ảnh tối thiểu 6 tháng. Quy định giúp tăng khả năng giám sát, phát hiện hàng ra khỏi kho sai hồ sơ hoặc dấu hiệu tráo đổi hàng hóa.",
+  "category": "kinh-te",
+  "keywords": [
+   "kho ngoại quan",
+   "hải quan",
+   "camera giám sát",
+   "buôn lậu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9c744f346a6874b2",
+  "url": "https://thanhnien.vn/can-tam-ngung-ap-dung-hoan-xuat-canh-voi-kieu-bao-185261216191538124.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T23:00:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Cần tạm ngưng áp dụng hoãn xuất cảnh với kiều bào",
+  "title_vi": "Cần tạm ngưng áp dụng hoãn xuất cảnh với kiều bào",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ Tài chính ban hành kế hoạch tăng cường hỗ trợ người nộp thuế và người Việt ở nước ngoài từ ngày 16 tháng 12 đến cao điểm Tết Nguyên đán 2027. Ngành thuế sẽ cảnh báo sớm qua eTax Mobile, tin nhắn SMS và VNeID, đồng thời kích hoạt cơ chế xử lý khẩn khi có trường hợp bị ảnh hưởng quyền xuất cảnh do sai lệch dữ liệu. Các chuyên gia cho rằng vẫn cần thêm cơ chế tháo gỡ vướng mắc từ chính quy định về tạm hoãn xuất cảnh.",
+  "category": "thoi-su",
+  "keywords": [
+   "hoãn xuất cảnh",
+   "Bộ Tài chính",
+   "thuế",
+   "kiều bào"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "63bf5ed2c8c9b6b1",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeGMtMW1WbGR4SGRhY3BtTkMxSjFxMmRyUk0zZmthTmJZM2RMZ0RQdHhvUGFNcjNWVDdrX05Kb3A0TFdTYVFDRFJWZGVvTWdHbEZ5QXRuaW5ON0lZRFdWaVYtdzlUUEdIQjlQNEFUMC1rM1dYTTA1YVFZUERjSTlhcEEtanpZU1Y3VWpGZ1lVZGY5c1N5OEhDU3YyRVgzUHg3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T22:55:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 17/12: Dầu thế giới tăng gần 3,6%",
+  "title_vi": "Giá xăng dầu ngày 17/12: Dầu thế giới tăng gần 3,6%",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, giá dầu thế giới tăng gần 3,6%. Nguồn tin chỉ cung cấp tiêu đề nên chưa có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "cf1a1536513d8afc",
+  "url": "https://thanhnien.vn/tuyen-sinh-dh-2027-lap-ke-ho-diem-san-xac-dinh-vai-tro-cua-chung-chi-ielts-185261216232519131.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T22:54:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Tuyển sinh ĐH 2027: Lấp kẽ hở điểm sàn, xác định vai trò của chứng chỉ IELTS",
+  "title_vi": "Tuyển sinh đại học 2027: Lấp kẽ hở điểm sàn, làm rõ vai trò chứng chỉ IELTS",
+  "summary_vi": "Ngày 16 tháng 12, tại hội nghị triển khai tuyển sinh đại học 2027, Bộ Giáo dục và Đào tạo công bố các điều chỉnh. Nhóm ngành sư phạm, luật và sức khỏe phải đạt điểm sàn của Bộ và đáp ứng chuẩn chương trình đào tạo. Phương thức nào dùng từ một môn thi tốt nghiệp trung học phổ thông cũng bị áp điểm sàn. Điểm cộng chứng chỉ ngoại ngữ quốc tế giảm từ tối đa 3 điểm xuống 0,5 điểm năm 2027 và sẽ bãi bỏ từ năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh đại học 2027",
+   "Bộ GD-ĐT",
+   "điểm sàn",
+   "IELTS"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4fce2e4ac5be509f",
+  "url": "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump",
+  "source_id": "npr",
+  "published_at": "2026-12-16T22:53:49+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Deadly attacks in Pakistan threaten U.S.-backed mining sector eyed by Trump",
+  "title_vi": "Các vụ tấn công ở Pakistan đe dọa lĩnh vực khai khoáng được Mỹ hậu thuẫn",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, một vụ tấn công của các lực lượng ly khai nhằm vào mỏ do Mỹ hậu thuẫn ở tây nam Pakistan làm dấy lên nghi vấn mới về an ninh của lĩnh vực này. Đây là lĩnh vực trước đó từng thu hút sự quan tâm của Tổng thống Mỹ Donald Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "khai khoáng",
+   "Mỹ",
+   "Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c58951d4cf2b362",
+  "url": "https://www.vietnamplus.vn/hoi-thao-quoc-te-huong-toi-55-nam-quan-he-viet-nam-an-do-post1155052.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T22:53:34+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Hội thảo quốc tế hướng tới 55 năm quan hệ Việt Nam-Ấn Độ",
+  "title_vi": "Hội thảo quốc tế hướng tới 55 năm quan hệ Việt Nam – Ấn Độ",
+  "summary_vi": "Ngày 16 tháng 12, Trung tâm nghiên cứu Việt Nam và Quỹ Ấn Độ phối hợp tổ chức hội thảo quốc tế tại New Delhi, hướng tới kỷ niệm 55 năm quan hệ ngoại giao hai nước. Hội thảo có sự tham dự của Đại sứ Việt Nam tại Ấn Độ Trịnh Minh Mạnh, ông Ram Madhav của đảng Nhân dân Ấn Độ cùng nhiều học giả. Các diễn giả thảo luận về củng cố quan hệ Đối tác Chiến lược Toàn diện Tăng cường giữa hai nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Việt Nam",
+   "Ấn Độ",
+   "hội thảo",
+   "quan hệ ngoại giao"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "92430d1f898b947a",
+  "url": "https://tass.com/world/2236555",
+  "source_id": "tass",
+  "published_at": "2026-12-16T22:49:31+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Houthis attack power plant in southwestern Saudi Arabia — Energy Ministry",
+  "title_vi": "Houthi tấn công nhà máy điện ở tây nam Saudi Arabia",
+  "summary_vi": "Ngày 17 tháng 12, Bộ Năng lượng Saudi Arabia cho biết một nhà máy điện ở tỉnh Jazan, phía tây nam nước này, bị lực lượng Houthi ở Yemen tấn công hôm 16 tháng 12. Không có ai bị thương. Vụ tấn công làm một số khách hàng mất điện, và phần lớn đã được cấp điện lại. Phần còn lại sẽ có điện trong vài giờ tới. Theo TASS, từ đầu năm nay phong trào Houthi đã tăng cường tấn công vào các căn cứ không quân và hạ tầng năng lượng của Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Saudi Arabia",
+   "Yemen",
+   "Jazan"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "74b12e8ec0c948ed",
+  "url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-16T22:42:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+  "title_vi": "Tòa phúc thẩm tối cao Pháp bác yêu cầu của bà Marine Le Pen trong vụ biển thủ",
+  "summary_vi": "Ngày 16 tháng 12, tòa phá án Pháp bác các khiếu nại hiến pháp của bà Marine Le Pen, lãnh đạo đảng cực hữu Tập hợp Quốc gia, trong vụ biển thủ tiền của Liên minh châu Âu. Quyết định này cho phép tòa xét kháng cáo của bà trước cuộc bầu cử tổng thống Pháp năm 2027. Tòa dự kiến xem xét vụ việc ngày 4 tháng 3 và ra phán quyết khoảng một tháng sau. Vòng một bầu cử diễn ra ngày 18 tháng 4. Bà Le Pen bị kết án năm 2025 và phải đeo vòng theo dõi ở cổ chân nếu bản án được giữ nguyên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marine Le Pen",
+   "Pháp",
+   "Tòa phá án",
+   "bầu cử tổng thống"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNW9IRWhkWlRIYUxwUzJqTHBYMXRFMlJUM2dmUnR0TmhvbmU3dmlSV3A2clVfRTVpVFdwNURrZEJPNElDY2lXekZaaUZDZlNabE9Nd3FkSEFGR096Rlkzc2NzOFUxemV0M0JWVEhJWTdqMXN6amVEc3c2amx1TENoX3VZVmJOaVdOeG5UZUExV3g3alZvMHVaS2FaWDlGcDJ4dTA3bkVwSjVNZw?oc=5",
+    "title_orig": "Top French court sets stage for Le Pen appeal ruling before election"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3fa9c8893d303045",
+  "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+  "source_id": "france24",
+  "published_at": "2026-12-16T22:37:13+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Google agrees to $1 billion children's privacy settlement over AI search",
+  "title_vi": "Google đồng ý nộp 1 tỷ USD để dàn xếp vụ kiện về quyền riêng tư trẻ em",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Ủy ban Thương mại Liên bang Mỹ cho biết Google đồng ý trả 1 tỷ USD và cho phép trường học tắt các tính năng trí tuệ nhân tạo trong công cụ tìm kiếm. Việc này nhằm giải quyết cáo buộc vi phạm quyền riêng tư của trẻ em. Ủy ban gọi đây là mức phạt kỷ lục với vi phạm quy tắc bảo vệ quyền riêng tư trẻ em trực tuyến. Google cho biết trong những tháng tới, trường học và phụ huynh trên toàn thế giới có thể chọn phiên bản tìm kiếm cho trẻ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "FTC",
+   "quyền riêng tư trẻ em",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c415266cbe7125e5",
+  "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-16T22:30:49+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Tesla kicks off regulatory push to bring robotaxi service to California",
+  "title_vi": "Tesla xin cấp phép chạy thử xe không người lái tại California",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Tesla đã nộp đơn xin giấy phép thử nghiệm xe không người lái lên Sở Phương tiện cơ giới California. Đây là bước thứ hai trong quy trình pháp lý dài để triển khai dịch vụ robotaxi thương mại tại bang. Sau đó, Tesla còn phải xin giấy phép triển khai và giấy phép gọi xe từ Ủy ban Tiện ích công cộng California. Hiện các xe Tesla ở San Francisco vẫn có người lái.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla",
+   "robotaxi",
+   "California",
+   "xe không người lái"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzYzR1NNeFUzdlhLeWc4dHZIVjZjQ0trQUdSMk1tb1NaQ1BJZU85dHlvVWN4Z2RtSmlxYTlQclUzMW84aXAzR2QyUXZBcko1UUNWNVItckstbXV6aGFSd2c5TTFSTldQRE1VTEZldmdBazJjLU1aWDBkMWgzZEZyWlhpSkY1R3AxNlNqb2RiQWlqMGRWY1FCQzBXekxEdExXeERxT281WlZia2w1MFZBUWFEZ1V3TUNqUktEcWpXY0RnQzR3cTZIdjBlNlZpcVgtZmFhOE9TLUlsTm1tR3c?oc=5",
+    "title_orig": "Tesla seeks driverless vehicle testing permit in California"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "95187bbf106096b3",
+  "url": "https://dantri.com.vn/o-to-xe-may/toyota-hilux-co-the-sap-co-phien-ban-hybrid-hoac-hybrid-sac-dien-20261216130002266.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T22:30:00+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Toyota Hilux có thể sắp có phiên bản hybrid hoặc hybrid sạc điện",
+  "title_vi": "Toyota Hilux có thể sắp có bản hybrid hoặc hybrid sạc điện",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Chủ tịch kiêm CEO Toyota Nam Phi Andrew Kirby cho biết hãng đang cân nhắc phát triển Hilux bản hybrid hoặc hybrid sạc điện. Ông nói hiện chưa có kế hoạch cụ thể nhưng đây là hướng phát triển tự nhiên. Trước đó, lãnh đạo Toyota Australia lo ngại hệ truyền động hybrid sạc điện làm ảnh hưởng tải trọng và khả năng kéo của xe bán tải.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Toyota Hilux",
+   "hybrid",
+   "xe bán tải",
+   "Toyota Nam Phi"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "52bd15a3f966ae21",
   "url": "https://tass.com/world/2236549",
   "source_id": "tass",
@@ -81,6 +423,28 @@
    "người trẻ",
    "tầm soát",
    "di truyền"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57eada3285a58b76",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc21vRlViWGxneEJ2clRKbkduaF9FQTZUVndONlc0QldObVQwZ3d0dlBNaW1VSGlaTld0XzFQSUZzdkFWdUdhcTFWa3ZPV2E1cllsallzczJ4V1N5WmM1YkJWRHhVc2ljcllJWVRObU5UbXlrUWw0cWo0RlIwTmN5QUkwVGd0eC1USHpaUjI3QlBhVkdmNDZsbmlLazlrOUpacUN1RnBQZVVER3JPUTZ4YU8xQUFibHlYTHc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-16T22:09:14+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
+  "title_vi": "Thượng nghị sĩ Warner sẽ điều tra các mối đe dọa phản gián liên quan đến ông Kushner và ông Witkoff",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Thượng nghị sĩ đảng Dân chủ Mark Warner cho biết sẽ điều tra các mối đe dọa phản gián liên quan đến ông Kushner và ông Witkoff. Nguồn tin chỉ có tiêu đề nên chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Warner",
+   "Kushner",
+   "Witkoff",
+   "phản gián"
   ],
   "importance": 5,
   "related": [],
@@ -243,7 +607,13 @@
    "EU"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2236553",
+    "title_orig": "Pablo Hernandez de Cos appointed European Central Bank President"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -263,6 +633,28 @@
    "Kremlin",
    "châu Âu",
    "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e6e8fa70d2f2270",
+  "url": "https://www.france24.com/en/uganda-arrests-former-army-chief-on-subversion-charges",
+  "source_id": "france24",
+  "published_at": "2026-12-16T21:33:18+00:00",
+  "fetched_at": "2026-12-16T23:01:22.723771+00:00",
+  "title_orig": "Uganda arrests former army chief on subversion charges",
+  "title_vi": "Uganda bắt giữ cựu tư lệnh quân đội với cáo buộc lật đổ",
+  "summary_vi": "Theo bản tin của France 24 đăng ngày 17 tháng 12, Uganda bắt giữ một cựu tư lệnh quân đội, nay là nhân vật đối lập, với cáo buộc lật đổ. Cùng bản tin, phiến quân nhóm FRN, trước đây là M23, đã tiến đến cách thị trấn Uvira ở Cộng hòa Dân chủ Congo vài km. Ở môn bóng đá, đội Mamelodi Sundowns của Nam Phi thua Paris Saint-Germain của Pháp 0-2 trong trận chung kết Cúp Liên lục địa FIFA.",
+  "category": "the-gioi",
+  "keywords": [
+   "Uganda",
+   "Congo",
+   "M23",
+   "Uvira"
   ],
   "importance": 5,
   "related": [],
@@ -718,7 +1110,13 @@
    "lãnh sự quán Mỹ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html",
+    "title_orig": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto"
+   }
+  ],
   "focus": false,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
@@ -1955,7 +2353,13 @@
    "TAND Hà Nội"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/hom-nay-toa-tuyen-an-shark-thuy-nan-nhan-cho-nghe-so-phan-nha-dat-dang-trong-ngan-hang-100261216233500396.htm",
+    "title_orig": "Hôm nay tòa tuyên án Shark Thủy, nạn nhân chờ nghe 'số phận' nhà đất đang trong ngân hàng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2342,6 +2746,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/16/l-union-europeenne-celebre-son-accord-du-siecle-avec-l-inde_6822252_3210.html",
     "title_orig": "L’Union européenne célèbre son « accord du siècle » avec l’Inde"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+    "title_orig": "EU, India sign 'mother of all trade deals'"
    }
   ],
   "focus": false,
