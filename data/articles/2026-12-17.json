@@ -1,5 +1,665 @@
 [
  {
+  "id": "4ba9d2217a2578ae",
+  "url": "https://vtv.vn/eu-de-xuat-cam-dung-ai-de-sa-thai-hoac-ky-luat-nhan-vien-100261216152053095.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T09:27:28.137717+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "EU đề xuất cấm dùng AI để sa thải hoặc kỷ luật nhân viên",
+  "title_vi": "EU đề xuất cấm dùng AI để sa thải hoặc kỷ luật nhân viên",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Ủy ban châu Âu đề xuất cấm doanh nghiệp dùng trí tuệ nhân tạo hoặc thuật toán để sa thải hay kỷ luật nhân viên. Người lao động có quyền yêu cầu giải thích quyết định do AI đưa ra và đề nghị con người xem xét lại. Đề xuất cũng luật hóa quyền ngắt kết nối ngoài giờ làm việc và cấm dùng AI dự đoán hành vi hoặc theo dõi dữ liệu não bộ. Đề xuất cần Nghị viện châu Âu và các nước thành viên thông qua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên minh châu Âu",
+   "AI",
+   "lao động",
+   "Ủy ban châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "737f65c286262f36",
+  "url": "https://vtv.vn/co-may-ai-chay-bang-no-100261217111710188.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T09:27:28.137717+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Cỗ máy AI chạy bằng nợ",
+  "title_vi": "Cỗ máy AI chạy bằng nợ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Cục Dự trữ Liên bang Mỹ cho biết trong 10 tháng của năm 2026, lượng nợ phát hành cho hạ tầng AI đã vượt 680 tỷ USD, gấp khoảng 5 lần cả năm 2023. Lợi suất trái phiếu của Oracle từ khoảng 5% đầu năm có lúc lên gần 9% đầu tháng này, hiện vẫn trên 8%. Công ty Nscale phải tạm dừng xây trung tâm dữ liệu cho Anthropic vì chưa thu xếp xong vốn. Trong khảo sát của Fed, 87% chuyên gia thị trường xem AI là rủi ro đáng chú ý với ổn định tài chính.",
+  "category": "tai-chinh",
+  "keywords": [
+   "AI",
+   "nợ",
+   "trái phiếu",
+   "Fed",
+   "Oracle"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "60eb2fcc1f19c035",
+  "url": "https://tuoitre.vn/loat-co-phieu-ngan-hang-nho-noi-song-giua-luc-vn-index-tiep-tuc-giam-diem-10026121715353326.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T09:27:27.179392+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Loạt cổ phiếu ngân hàng nhỏ 'nổi sóng' giữa lúc VN-Index tiếp tục giảm điểm",
+  "title_vi": "Cổ phiếu ngân hàng nhỏ tăng mạnh khi VN-Index giảm điểm",
+  "summary_vi": "Ngày 17 tháng 12, nhiều cổ phiếu ngân hàng vốn hóa nhỏ tăng mạnh, trong khi các mã lớn chịu áp lực bán. BVB tăng trần 6,67%, BAB tăng 9,62%, NVB tăng 8,82%. VN-Index giảm 8,97 điểm, tương đương 0,54%, xuống 1.648,63 điểm. HNX-Index tăng 2,41%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "cổ phiếu ngân hàng",
+   "BVB",
+   "NVB"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "459329d77a6b3ed4",
+  "url": "https://tuoitre.vn/pho-thu-tuong-pham-thi-thanh-tra-phat-trien-logistics-vung-bien-tao-du-dia-cho-tang-truong-hai-con-so-100261217143146975.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T09:27:27.179392+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Phó Thủ tướng Phạm Thị Thanh Trà: Phát triển logistics vùng biên, tạo dư địa cho tăng trưởng hai con số",
+  "title_vi": "Phó Thủ tướng Phạm Thị Thanh Trà: Phát triển logistics vùng biên tạo dư địa tăng trưởng hai con số",
+  "summary_vi": "Ngày 17 tháng 12, tại Diễn đàn Logistics Vùng biên lần thứ tám ở Lạng Sơn, Phó Thủ tướng Phạm Thị Thanh Trà cho rằng giảm chi phí, nâng sức cạnh tranh logistics sẽ tạo dư địa cho mục tiêu tăng trưởng hai con số. Bà cho biết kim ngạch xuất nhập khẩu năm 2026 qua cửa khẩu Lạng Sơn ước đạt 132 tỷ USD, tăng trên 40%. Bà đề nghị đẩy nhanh thí điểm cửa khẩu thông minh và số hóa quy trình hải quan, kiểm dịch.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Thị Thanh Trà",
+   "logistics",
+   "Lạng Sơn",
+   "cửa khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa441c6aee520b86",
+  "url": "https://tuoitre.vn/lien-hop-quoc-keu-goi-cong-dong-quoc-te-ho-tro-cuba-100261217152601329.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T09:27:27.179392+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Liên hợp quốc kêu gọi cộng đồng quốc tế hỗ trợ Cuba",
+  "title_vi": "Liên hợp quốc kêu gọi cộng đồng quốc tế hỗ trợ Cuba",
+  "summary_vi": "Ngày 17 tháng 12, Thông tấn xã Việt Nam đưa tin Liên hợp quốc kêu gọi cộng đồng quốc tế hỗ trợ Cuba, khi nhu cầu về y tế, nước sạch và lương thực tăng mạnh kể từ khi Mỹ siết chặt trừng phạt hồi tháng 1 năm 2026. Ông Pablo Ruiz Hiebra, Điều phối viên thường trú của Liên hợp quốc tại Cuba, phát biểu ngày 15 tháng 12 rằng GDP của Cuba đã giảm khoảng 15% trong giai đoạn 2018–2025. Tình trạng thiếu nhiên liệu dẫn tới khẩn cấp về năng lượng và mất điện kéo dài. Ngày 16 tháng 12, Thứ trưởng Ngoại giao Cuba cho biết Cuba và Mỹ hiện không đối thoại nhưng vẫn duy trì các kênh liên lạc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Liên hợp quốc",
+   "Mỹ",
+   "trừng phạt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8b394ccf61f69e66",
+  "url": "https://tuoitre.vn/tu-1-1-2027-luat-su-se-mac-ao-choang-den-deo-no-trang-tai-toa-100261217150714663.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T09:27:27.179392+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Từ 1-1-2027, luật sư sẽ mặc áo choàng đen, đeo nơ trắng tại tòa",
+  "title_vi": "Từ 1-1-2027, luật sư mặc áo choàng đen, đeo nơ trắng tại tòa",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Nghị quyết số 11 ban hành ngày 4 tháng 12 năm 2026 của Hội đồng Luật sư toàn quốc quy định trang phục mới cho luật sư tại phiên tòa gồm áo choàng đen, áo sơ mi trắng và nơ trắng. Từ ngày 1 tháng 1 năm 2027 đến hết ngày 31 tháng 12 năm 2027, luật sư được dùng song song mẫu mới và trang phục hiện hành. Từ ngày 1 tháng 1 năm 2028, mẫu mới áp dụng thống nhất toàn quốc.",
+  "category": "thoi-su",
+  "keywords": [
+   "luật sư",
+   "trang phục",
+   "Liên đoàn Luật sư Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0b896560a445a942",
+  "url": "https://asia.nikkei.com/economy/china-s-annual-growth-to-slow-to-2.4-in-2040-report",
+  "source_id": "nikkei",
+  "published_at": "2026-12-17T09:27:27.179392+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "China's annual growth to slow to 2.4% in 2040: report",
+  "title_vi": "Báo cáo: Tăng trưởng hằng năm của Trung Quốc sẽ chậm lại còn 2,4% vào năm 2040",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Nikkei Asia dẫn một báo cáo cho rằng tăng trưởng kinh tế hằng năm của Trung Quốc sẽ chậm lại còn 2,4% vào năm 2040.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "tăng trưởng",
+   "2040"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "60a7206341c19656",
+  "url": "https://asia.nikkei.com/techasia/tech-s-ai-roller-coaster-set-to-ride-into-27",
+  "source_id": "nikkei",
+  "published_at": "2026-12-17T09:27:27.179392+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Tech's AI roller coaster set to ride into '27",
+  "title_vi": "Chuyến tàu lượn AI của ngành công nghệ sẽ kéo sang năm 2027",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Nikkei Asia có bài nhận định đợt biến động của ngành công nghệ xoay quanh trí tuệ nhân tạo sẽ tiếp diễn sang năm 2027.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "công nghệ",
+   "2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "39fc22df80017cb0",
+  "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+  "source_id": "npr",
+  "published_at": "2026-12-17T09:21:11+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+  "title_vi": "Cuba đồng ý thả hơn 700 tù nhân giữa sức ép từ Mỹ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, đài NPR của Mỹ cho biết Cuba đồng ý thả hơn 700 tù nhân. Đây được mô tả là động thái ngoại giao của Havana khi sức ép từ Mỹ tăng lên và có đồn đoán về khả năng hành động quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "thả tù nhân",
+   "Havana"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cb2efd318c62b5f2",
+  "url": "https://thanhnien.vn/viet-nam-huong-toi-top-40-the-gioi-ve-nang-luc-du-lich-185261217153932383.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T09:20:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Việt Nam hướng tới top 40 thế giới về năng lực du lịch",
+  "title_vi": "Việt Nam hướng tới top 40 thế giới về năng lực du lịch",
+  "summary_vi": "Ngày 16 tháng 12, Thủ tướng Chính phủ ký Quyết định số 2462, phê duyệt Chương trình xúc tiến du lịch quốc gia giai đoạn 2026–2035, do Phó thủ tướng Phạm Thị Thanh Trà ký. Chương trình đặt mục tiêu đưa Việt Nam vào nhóm 40 quốc gia hàng đầu về năng lực phát triển du lịch theo xếp hạng của Diễn đàn Kinh tế thế giới vào năm 2035. Việt Nam phấn đấu tăng bình quân khoảng 10% mỗi năm lượng khách quốc tế từ các thị trường mục tiêu. Ngành ưu tiên khách có mức chi tiêu cao, lưu trú dài ngày từ châu Âu, Bắc Mỹ, châu Úc.",
+  "category": "thoi-su",
+  "keywords": [
+   "du lịch",
+   "xúc tiến du lịch",
+   "Phạm Thị Thanh Trà",
+   "Diễn đàn Kinh tế thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c7f45c1d47297413",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTjdNbUh1ODJRTjZNUFk1WnY1cWUtVGdTOUU4NzNaMFlHOTE3cE1MbDQ3MHNLTWJMVDRZS2FKMk9hMDVqN3BWR3VxajBvYVlEcEhDUi1iNFd4LVdCek51LVlMZ0ZqY1pwWm93M2JkSURPR2JsdVRPemEyRjFnbkVuYlFMSHdHajRvc0hXcVlMSDFQUQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T09:16:57+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Giá xăng dầu giảm đồng loạt, diesel hạ sâu hơn 1.600 đồng/lít",
+  "title_vi": "Giá xăng dầu giảm đồng loạt, diesel giảm sâu hơn 1.600 đồng mỗi lít",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, giá xăng dầu trong nước giảm đồng loạt ở kỳ điều hành mới. Dầu diesel giảm sâu, hơn 1.600 đồng mỗi lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "diesel",
+   "điều hành giá"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "74b19361d546b29b",
+  "url": "https://tass.com/economy/2236685",
+  "source_id": "tass",
+  "published_at": "2026-12-17T09:15:01+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Global coal trade to contract by 3% annually until 2031— IEA",
+  "title_vi": "IEA: Thương mại than toàn cầu giảm trung bình 3% mỗi năm đến 2031",
+  "summary_vi": "Ngày 17 tháng 12, hãng thông tấn TASS dẫn báo cáo của Cơ quan Năng lượng Quốc tế cho biết thương mại than toàn cầu sẽ tăng trong năm 2026 nhờ nguồn cung than luyện cốc, rồi giảm trung bình 3% mỗi năm đến năm 2031. Nhật Bản, Hàn Quốc và Liên minh châu Âu đang giảm dần lượng mua. Việt Nam và Bangladesh tăng mua nhưng không bù được mức thiếu hụt. Trung Quốc và Ấn Độ là hai nước còn lại có thể tác động đáng kể đến thương mại than.",
+  "category": "kinh-te",
+  "keywords": [
+   "than",
+   "IEA",
+   "Việt Nam",
+   "Trung Quốc",
+   "Ấn Độ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bbf5d73f046d2380",
+  "url": "https://thanhnien.vn/lam-thu-tuc-thue-hai-quan-se-khong-phai-cung-cap-lai-thong-tin-da-co-185261217142247753.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T09:15:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Làm thủ tục thuế, hải quan sẽ không phải cung cấp lại thông tin đã có",
+  "title_vi": "Làm thủ tục thuế, hải quan sẽ không phải cung cấp lại thông tin đã có",
+  "summary_vi": "Sáng 17 tháng 12, tại hội thảo về số hóa tài chính ở Hà Nội, ông Nguyễn Minh Ngọc, Phó cục trưởng Cục Công nghệ thông tin và chuyển đổi số, Bộ Tài chính, cho biết bộ đã hoàn thành tích hợp, vận hành các cơ sở dữ liệu về thuế, hải quan, kho bạc, chứng khoán. Bộ đã đồng bộ về Trung tâm Dữ liệu quốc gia hơn 2,2 tỷ bản ghi, công bố 10 cơ sở dữ liệu đủ điều kiện thay thế giấy tờ, và 100 thủ tục có thành phần hồ sơ được thay bằng dữ liệu. Năm 2027, bộ sẽ đẩy mạnh tái sử dụng dữ liệu để người dân, doanh nghiệp không phải cung cấp lại thông tin đã có.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Bộ Tài chính",
+   "chuyển đổi số",
+   "thuế",
+   "hải quan",
+   "dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eeca543198245d8b",
+  "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-17T09:14:43+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+  "title_vi": "Nam Phi chỉ trích Nigeria và Kenya im lặng về việc bị loại khỏi G20",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Ngoại trưởng Nam Phi Ronald Lamola chỉ trích Nigeria và Kenya không lên tiếng về việc Nam Phi bị loại khỏi hội nghị thượng đỉnh G20 do Mỹ đăng cai tại Miami. Tổng thống Mỹ Donald Trump không mời Nam Phi sau khi cáo buộc nước này không bảo vệ người da trắng thiểu số. Nigeria và Kenya được mời với tư cách khách, Tổng thống Bola Tinubu và William Ruto đã dự. Hồi tháng trước, ông Trump thông báo Quốc hội về việc loại Nam Phi và Rwanda khỏi chương trình thương mại Agoa từ ngày 1 tháng 1 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Phi",
+   "G20",
+   "Nigeria",
+   "Kenya",
+   "Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "33eb19e4e028f03e",
+  "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-17T09:14:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+  "title_vi": "Thượng viện Philippines kết tội, cách chức Phó Tổng thống Sara Duterte",
+  "summary_vi": "Ngày 17 tháng 12, Thượng viện Philippines bỏ phiếu kết tội luận tội Phó Tổng thống Sara Duterte, 48 tuổi, vì cáo buộc sở hữu khối tài sản không giải trình được. Bà bị cách chức và bị cấm vĩnh viễn giữ chức vụ công, nên không thể tranh cử tổng thống năm 2028. Bà Duterte vắng mặt và gọi phiên xét xử là sự trả thù chính trị. Không có quy định cho phép kháng cáo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sara Duterte",
+   "Philippines",
+   "luận tội",
+   "Thượng viện"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50RGY3YlZzOXM0c1ZQMXVpNW5iaHd6WmNGQTY0d1BIY2xaWEE2NU9pNUwxUzhidFRVY1lpaVZvcVRZQjA3SG5KYlFTaWR6MXVLNU9xd2psR3J5UQ?oc=5",
+    "title_orig": "BREAKING NEWS: Philippine vice president set to be convicted in impeachment trial"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d78696465357098a",
+  "url": "https://www.lemonde.fr/international/article/2026/12/17/donald-trump-a-concu-le-sommet-du-g20-a-miami-comme-un-produit-de-telerealite-en-faveur-de-son-engagement-prorusse_6822520_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-17T09:11:53+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Donald Trump a conçu le sommet du G20 à Miami comme un produit de téléréalité en faveur de son engagement prorusse",
+  "title_vi": "Le Monde: Ông Trump biến thượng đỉnh G20 ở Miami thành chương trình thực tế ủng hộ lập trường thân Nga",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Le Monde của Pháp nhận định ông Donald Trump thiết kế thượng đỉnh G20 ở Miami như một sản phẩm truyền hình thực tế phục vụ lập trường thân Nga. Báo cho rằng thất bại của đảng ông trong bầu cử giữa kỳ ngày 3 tháng 11 không làm thay đổi giọng điệu và hướng đi của Tổng thống Mỹ về xung đột Ukraine. Theo báo, Điện Kremlin được củng cố đường lối cứng rắn bởi một chính quyền Mỹ dễ dãi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "G20",
+   "Miami",
+   "Ukraine",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d507e80af4fd7878",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdWlKc3pZRXlCajRSM01qcUF6WGM3MzAyUVRQYXFkRDJzX09Pb0g0UDR6RWV5VGo5MW9DOUhjWmFaT3VDVnR3TEd2elRiVlB2cVRqdlM2Zm41aGRYVHB6YWk3Rk9FLXlhNHIySFdzbUFhd1pjSnZtU2EwS1o2TkVlalJjU1N4cF9tWC1HMFp0Xy15NG83Q3RHZ081c2RNaVZGV3JxUVRWZGc3dVFzVDRkV0JSSVhMSjhZUzdpMDdB?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T09:05:18+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Bộ Công Thương ban hành quyết định về áp dụng biện pháp sử dụng Quỹ bình ổn giá xăng dầu",
+  "title_vi": "Bộ Công Thương ban hành quyết định về việc sử dụng Quỹ bình ổn giá xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ Công Thương đã ban hành quyết định về việc áp dụng biện pháp sử dụng Quỹ bình ổn giá xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Công Thương",
+   "Quỹ bình ổn giá",
+   "xăng dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "16a2ee5feb8e835b",
+  "url": "https://thanhnien.vn/chu-tich-quoc-hoi-khong-de-thuc-tien-cho-the-che-the-che-cho-quoc-hoi-185261217152549414.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T09:04:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Chủ tịch Quốc hội: Không để thực tiễn chờ thể chế, thể chế chờ Quốc hội",
+  "title_vi": "Chủ tịch Quốc hội: Không để thực tiễn chờ thể chế, thể chế chờ Quốc hội",
+  "summary_vi": "Ngày 17 tháng 12, Chủ tịch Quốc hội Trần Thanh Mẫn chủ trì hội nghị tổng kết công tác năm 2026 và dự kiến nhiệm vụ năm 2027 của các cơ quan của Quốc hội và Văn phòng Quốc hội. Ông cho biết năm 2027 Quốc hội dự kiến tổ chức hai kỳ họp thường lệ và xem xét 21 dự án luật. Ông yêu cầu mỗi dự án luật trước khi đưa vào chương trình phải trả lời được ba câu hỏi: gỡ điểm nghẽn nào, người dân và doanh nghiệp được hưởng lợi gì, ai chịu trách nhiệm đưa luật vào cuộc sống. Ông cũng yêu cầu chuyển trọng tâm giám sát sang cảnh báo, phòng ngừa từ sớm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quốc hội",
+   "Trần Thanh Mẫn",
+   "thể chế",
+   "năm 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e6ec2f05777d78f5",
+  "url": "https://tass.com/world/2236667",
+  "source_id": "tass",
+  "published_at": "2026-12-17T09:00:17+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Zelensky’s verbal attacks on Trump may result in cuts to supplies to Kiev — news portal",
+  "title_vi": "Truyền thông Ukraine: phát ngôn của ông Zelensky về ông Trump có thể khiến viện trợ cho Kiev bị cắt giảm",
+  "summary_vi": "Ngày 17 tháng 12, hãng tin TASS của Nga dẫn trang tin Strana của Ukraine cho rằng các phát biểu của Tổng thống Ukraine Vladimir Zelensky nhằm vào Tổng thống Mỹ Donald Trump có thể dẫn tới việc cắt giảm viện trợ quân sự cho Kiev. Theo Strana, một số chính trị gia Ukraine cũng chỉ trích các phát biểu này và nhắc tới sự phụ thuộc của Ukraine vào viện trợ Mỹ, như nguy cơ chậm giao tên lửa, thêm trục trặc với Starlink và gián đoạn đột ngột việc chia sẻ tình báo. Trước đó, trả lời báo The Telegraph, ông Zelensky nói ông Trump và nhóm đàm phán, gồm Steve Witkoff và Jared Kushner, đang ủng hộ Nga. Ngoại trưởng Mỹ Marco Rubio gọi những chỉ trích của ông Zelensky là \"vô ơn\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Trump",
+   "Ukraine",
+   "viện trợ quân sự",
+   "Marco Rubio"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "35914c541f209c21",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/17/comment-sheikh-hasina-ex-dirigeante-honnie-menace-de-destabiliser-le-bangladesh_6822519_3232.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-17T09:00:06+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Comment Sheikh Hasina, ex-dirigeante honnie, menace de déstabiliser le Bangladesh",
+  "title_vi": "Bà Sheikh Hasina có nguy cơ gây bất ổn cho Bangladesh",
+  "summary_vi": "Theo bài đăng ngày 17 tháng 12, báo Le Monde của Pháp cho biết cựu thủ tướng Bangladesh Sheikh Hasina bị kết tội chống lại loài người và bị tuyên án tử hình vì ra lệnh cho lực lượng an ninh nổ súng vào người biểu tình. Bà bị lật đổ năm 2024. Chỉ riêng thông tin về khả năng bà trở về từ Ấn Độ đã khiến tình hình Bangladesh căng thẳng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sheikh Hasina",
+   "Bangladesh",
+   "Ấn Độ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7242b1df1bf1ec24",
+  "url": "http://www.asahi.com/articles/ASVDK1RMTVDKUHBI00KM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-17T09:00:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "米中の「特異な1年」、双方の期待の差は不安定化リスクに 米元高官",
+  "title_vi": "Một năm đặc biệt của quan hệ Mỹ – Trung: khác biệt kỳ vọng có thể gây bất ổn, theo cựu quan chức Mỹ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Asahi Shimbun của Nhật Bản đăng bài với nhận định của một cựu quan chức cấp cao Mỹ rằng sự khác biệt về kỳ vọng giữa hai bên trong một năm đặc biệt của quan hệ Mỹ – Trung có thể trở thành rủi ro gây bất ổn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "quan hệ Mỹ – Trung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "42ffae83e529693d",
+  "url": "https://www.scmp.com/news/china/military/article/3378458/us-bid-deny-beijing-element-surprise-taiwan-conflict-stalls-congress",
+  "source_id": "scmp",
+  "published_at": "2026-12-17T08:56:10+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "US bid to deny Beijing an element of surprise in Taiwan conflict stalls in Congress",
+  "title_vi": "Nỗ lực của Mỹ nhằm không để Bắc Kinh bất ngờ trong xung đột Đài Loan bị đình trệ tại Quốc hội",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, các nghị sĩ Mỹ muốn dự báo tốt hơn khả năng Bắc Kinh hành động quân sự nhằm vào Đài Loan, trong bối cảnh lo ngại quân đội Trung Quốc hiện đại hóa nhanh. Dự luật ủy quyền quốc phòng tài khóa 2027 kêu gọi xây dựng chiến lược cảnh báo tình báo riêng về Đài Loan. Tuy nhiên dự luật không bắt buộc lập lực lượng đặc nhiệm như Thượng viện Mỹ đề xuất.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đài Loan",
+   "Quốc hội Mỹ",
+   "NDAA",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3b2571188f34986",
+  "url": "https://www.vietnamplus.vn/doanh-nghiep-han-quoc-huong-toi-thi-truong-nang-luong-sach-viet-nam-post1155204.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T08:49:18+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Doanh nghiệp Hàn Quốc hướng tới thị trường năng lượng sạch Việt Nam",
+  "title_vi": "Doanh nghiệp Hàn Quốc hướng tới thị trường năng lượng sạch Việt Nam",
+  "summary_vi": "Ngày 17 tháng 12, theo phóng viên TTXVN tại Seoul, báo cáo mới của công ty kiểm toán và tư vấn KPMG Hàn Quốc đánh giá Việt Nam là thị trường tiềm năng cho doanh nghiệp Hàn Quốc về năng lượng sạch. Các lĩnh vực được nêu gồm điện gió ngoài khơi, thiết bị lưới điện và công nghệ tiết kiệm năng lượng. Báo cáo cho rằng hai nước có thể kết hợp thế mạnh đóng tàu, chế tạo kết cấu ngoài khơi của Việt Nam với công nghệ của Hàn Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "KPMG Hàn Quốc",
+   "năng lượng sạch",
+   "điện gió ngoài khơi",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4ec08cbfc38aca5e",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRzBFbUNRYjRFVW10S2ViNnlpV091ZGU3R01GbmU5N29NZVdJREdWUmtGcDF1cXQ4Y0U1RjVIZjNUVFAxQS1tUDhiVnMwTktmX0twWnBacXBHMmc0dzkyUnBMTHk1dW04YUtqMFREWnpxdTZxQk5XV0VjUVA5by1LOUtsZUtYSHN5TDVSbm9HRk1OUWw0bGkxeFVDdGluYW1WcGYwSjg5NzJaSy03aU5LekZnd193ZXJtU1dHZlFEdEhQSWt6eFByTnBBV2czcjdoSHpYQkZ5eHZiaTU1?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T08:49:01+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 17/12/2026: Còn 2 tuần đến Tết Dương lịch 2027, giá...",
+  "title_vi": "Giá xăng dầu ngày 17/12/2026: Còn 2 tuần đến Tết Dương lịch 2027",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, bài báo cập nhật giá xăng dầu ngày 17 tháng 12 năm 2026, khi còn hai tuần nữa là đến Tết Dương lịch 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Tết Dương lịch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "ea4d3f212e733b23",
+  "url": "http://www.asahi.com/articles/ASVDK2QNCVDKULFA01VM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-17T08:42:43+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "三菱ケミ、27年末までに石化事業を分社化 三井化学は28年4月に",
+  "title_vi": "Mitsubishi Chemical tách mảng hóa dầu trước cuối năm 2027, Mitsui Chemicals vào tháng 4 năm 2028",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Asahi Shimbun của Nhật cho biết Mitsubishi Chemical sẽ tách mảng hóa dầu thành công ty riêng trước cuối năm 2027. Mitsui Chemicals sẽ thực hiện vào tháng 4 năm 2028.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mitsubishi Chemical",
+   "Mitsui Chemicals",
+   "hóa dầu",
+   "Nhật Bản"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "89d32e0747995dc1",
+  "url": "https://dantri.com.vn/thoi-su/bo-xay-dung-neu-loi-ich-khi-lui-moc-khai-thac-san-bay-long-thanh-sang-2027-20261217150910851.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T08:42:28+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Bộ Xây dựng nêu lợi ích khi lùi mốc khai thác sân bay Long Thành sang 2027",
+  "title_vi": "Bộ Xây dựng nêu lợi ích khi lùi mốc khai thác sân bay Long Thành sang 2027",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ Xây dựng nhận định việc lùi mốc khai thác sân bay Long Thành sang tháng 10 năm 2027 giúp đồng bộ công trình, hạ tầng kết nối và phù hợp hơn với nhu cầu chuẩn bị của các hãng bay. Trước đó, Tổng công ty Cảng hàng không Việt Nam đề xuất khai thác từ ngày 24 tháng 12, nhưng sau đó đề xuất điều chỉnh tại báo cáo ngày 4 tháng 12 do một số hạng mục chưa hoàn thành. Theo lộ trình đề xuất, các chuyến bay nội địa khai thác từ tháng 10 năm 2027 với công suất thiết kế 25 triệu hành khách mỗi năm. Bộ cho rằng lộ trình này chưa đầy đủ thông tin về các mốc chuyển dịch và tỷ lệ phân bổ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Long Thành",
+   "Bộ Xây dựng",
+   "ACV",
+   "sân bay"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d5b6ffb878f35f9",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEt5QUNmbml5bWxuOHh2WnQzbGxDMThIVnRVaVNxSzVyX2lmY21sNXNhRHRsTjRpRHh2X3laSXVnT1RvNi1fbkxMOHZidllSZVNZZHptYUdjLU5RdUNvNl95cTFsNWlCQklJb2N1N0hqOEFqT3YwX2xETnNnU0QxQ1ZQS3YxcVRLcU5wOC1mRWQtR3hoaUh5QnlGTDdUOC0wYkVJOW1vOTI?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T08:31:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Quyết liệt ứng phó biến động xăng dầu, giá điện lần đầu giảm sau 20 năm",
+  "title_vi": "Quyết liệt ứng phó biến động xăng dầu, giá điện lần đầu giảm sau 20 năm",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, bài báo nêu việc quyết liệt ứng phó với biến động xăng dầu và giá điện lần đầu giảm sau 20 năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "giá điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "99ea723f12d9c7c9",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3378214/chinas-carmakers-are-fuelling-global-race-next-auto-champions",
+  "source_id": "scmp",
+  "published_at": "2026-12-17T08:30:09+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "China’s carmakers are fuelling global race for the next auto champions",
+  "title_vi": "Các hãng xe Trung Quốc thúc đẩy cuộc đua tìm nhà vô địch ô tô mới",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, các hãng xe Trung Quốc mười năm trước chủ yếu tập trung thị trường nội địa, nay đã đẩy mạnh xuất khẩu và trở thành lực lượng quan trọng của ngành ô tô toàn cầu. Riêng tại Anh, họ chiếm gần một phần năm số xe mới đăng ký từ đầu năm đến nay. Thành công này dựa trên sản phẩm chất lượng, giá cạnh tranh, phát triển nhanh và đặt cược sớm vào xe điện.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô Trung Quốc",
+   "xe điện",
+   "xuất khẩu",
+   "Anh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ece1e7d33086d71e",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T08:30:00+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "U.S. LNG Attracts Another Japanese Energy Giant",
+  "title_vi": "Hãng Idemitsu của Nhật quan tâm đến khí tự nhiên hóa lỏng của Mỹ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, hãng kinh doanh dầu Idemitsu của Nhật Bản muốn mở rộng hiện diện trong lĩnh vực khí tự nhiên hóa lỏng tại Mỹ, theo Bloomberg dẫn nguồn giấu tên. Công ty đang đàm phán sơ bộ với một số doanh nghiệp Mỹ. Nếu đạt thỏa thuận, việc này phù hợp với hiệp định thương mại Mỹ – Nhật, trong đó Nhật cam kết đầu tư 550 tỷ USD vào kinh tế Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Idemitsu",
+   "LNG",
+   "Nhật Bản",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fea521a5f72e2f2a",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-17T08:28:33+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "US House rejects $1.15 trillion defence bill for third time",
+  "title_vi": "Hạ viện Mỹ bác dự luật quốc phòng 1,15 nghìn tỷ USD lần thứ ba",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Hạ viện Mỹ đã bác dự luật quốc phòng trị giá 1,15 nghìn tỷ USD lần thứ ba. Tranh cãi về kinh phí cho cuộc chiến Mỹ – Iran có thể khiến dự luật không được thông qua lần đầu tiên sau 65 năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "dự luật quốc phòng",
+   "Iran"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "6f9ad83a831c22d0",
   "url": "https://vtv.vn/tu-dem-19-12-vung-nui-cao-bac-bo-co-noi-duoi-8-do-de-phong-bang-gia-100261217141840546.htm",
   "source_id": "vtv",
@@ -60,6 +720,27 @@
    "chứng khoán"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "157d077aa22fde0a",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T08:22:32+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain",
+  "title_vi": "Ông Burnham sắp công bố kế hoạch 10 năm nhằm định hình lại nước Anh",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, ông Burnham của Vương quốc Anh sắp công bố một kế hoạch toàn diện kéo dài 10 năm nhằm định hình lại nước Anh. Dữ liệu được cung cấp chỉ có tiêu đề, chưa nêu chi tiết nội dung kế hoạch.",
+  "category": "the-gioi",
+  "keywords": [
+   "Burnham",
+   "Anh",
+   "kế hoạch 10 năm"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -1019,6 +1700,29 @@
     "title_orig": "Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: U.S. experts"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2896680aa8f905c6",
+  "url": "https://en.yna.co.kr/view/AEN20261217006700320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-17T06:34:29+00:00",
+  "fetched_at": "2026-12-17T09:27:27.179392+00:00",
+  "title_orig": "Seoul stocks soar over 2 pct on renewed AI trade optimism",
+  "title_vi": "Chứng khoán Seoul tăng hơn 2% nhờ kỳ vọng mới về xu hướng AI",
+  "summary_vi": "Ngày 17 tháng 12, chỉ số chứng khoán KOSPI của Hàn Quốc đóng cửa tăng 113,97 điểm, tương đương 2,26%, lên 5.153,66 điểm. Đà tăng đến từ cổ phiếu chip, sau khi Wall Street tăng mạnh khi Apple cho biết sẽ cam kết 8,5 tỷ USD mua chip sản xuất tại Mỹ từ Micron. Theo các thông tin nước ngoài, Anthropic cũng đang đàm phán khoản tài chính 17 tỷ USD để mua chip Nvidia. Hội nghị thượng đỉnh Trump – Tập bên lề G20 cũng thúc đẩy tâm lý nhà đầu tư; đồng won tăng giá so với USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "chứng khoán Hàn Quốc",
+   "AI",
+   "chip",
+   "Micron"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2826,7 +3530,13 @@
    "Đồng bằng sông Cửu Long"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/khoa-hoc/el-nino-co-the-manh-ky-luc-chuyen-gia-viet-chi-ro-nguy-co-o-tung-vung-mien-20261217023715306.htm",
+    "title_orig": "El Nino có thể mạnh kỷ lục, chuyên gia Việt chỉ rõ nguy cơ ở từng vùng miền"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -5942,6 +6652,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/uno-generalsekretaer-antonio-guterres-bringt-uebergangsloesung-fuer-seine-nachfolge-ins-spiel-a-b3c51e9a-6b91-45d9-a109-2992386fd3be#ref=rss",
     "title_orig": "Uno-Generalsekretär Antonio Guterres bringt Übergangslösung für seine Nachfolge ins Spiel"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/17/nx-s1-6081512/u-n-secretary-general-guterres-warns-of-escalating-conflicts-in-farewell-speech",
+    "title_orig": "U.N. Secretary-General Guterres warns of escalating conflicts in farewell speech"
    }
   ],
   "focus": false,
@@ -8389,6 +9104,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
     "title_orig": "India and EU sign trade deal covering 2 billion people"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "title_orig": "India and EU sign 'mother of all deals' as Trump reshapes global trade"
    }
   ],
   "focus": false,
