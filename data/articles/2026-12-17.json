@@ -1,5 +1,371 @@
 [
  {
+  "id": "0d5bebe3bf72430f",
+  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/japan-poised-to-impose-new-higher-tax-on-evs-and-hybrids",
+  "source_id": "nikkei",
+  "published_at": "2026-12-17T16:27:24.305294+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Japan poised to impose new, higher tax on EVs and hybrids",
+  "title_vi": "Nhật Bản sắp áp thuế mới cao hơn với xe điện và xe hybrid",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Nikkei Asia cho biết Nhật Bản chuẩn bị áp loại thuế mới, cao hơn đối với xe điện và xe hybrid. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "thuế",
+   "xe điện",
+   "xe hybrid"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1af916a5ad33f060",
+  "url": "https://tuoitre.vn/tuyen-thu-ngoc-my-ghi-ban-chi-sau-1-phut-vao-san-giup-ninh-binh-thang-ha-tinh-10026121720365071.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T16:27:24.305294+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Tuyển thủ Ngọc Mỹ ghi bàn chỉ sau 1 phút vào sân giúp Ninh Bình thắng Hà Tĩnh",
+  "title_vi": "Ngọc Mỹ ghi bàn sau 1 phút vào sân, Ninh Bình thắng Hà Tĩnh",
+  "summary_vi": "Tối 17 tháng 12, ở vòng 12 V-League 2026-2027, Ninh Bình thắng Hà Tĩnh 1-0 trên sân khách. Bàn duy nhất do tuyển thủ Nguyễn Ngọc Mỹ ghi ở phút 27, ngay sau khi vào thay Quốc Việt bị chấn thương. Ninh Bình hiện có 22 điểm, đứng thứ 4, kém đội đầu bảng Thép Xanh Nam Định 5 điểm.",
+  "category": "the-thao",
+  "keywords": [
+   "V-League",
+   "Ninh Bình",
+   "Hà Tĩnh",
+   "Ngọc Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d31a88e0f7bfd6ee",
+  "url": "https://asia.nikkei.com/politics/defense/japan-shelves-nuclear-armed-us-vessel-exemptions-in-security-documents",
+  "source_id": "nikkei",
+  "published_at": "2026-12-17T16:27:24.305294+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Japan shelves nuclear-armed US vessel exemptions in security documents",
+  "title_vi": "Nhật Bản gác lại việc miễn trừ cho tàu Mỹ mang vũ khí hạt nhân trong các văn kiện an ninh",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Nikkei Asia đưa tin Nhật Bản gác lại nội dung về miễn trừ đối với các tàu Mỹ mang vũ khí hạt nhân trong các văn kiện an ninh. Dữ liệu được cung cấp chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Mỹ",
+   "vũ khí hạt nhân",
+   "an ninh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "742ded2397ae1b4f",
+  "url": "https://www.spiegel.de/international/world/cant-trust-musk-ukraine-seeks-to-build-satellite-network-of-its-own-a-95d93ff8-2666-4f45-a742-db6bf3818fb8#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-17T16:03:00+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Can't Trust Musk: Ukraine Seeks to Build Satellite Network of Its Own",
+  "title_vi": "Không tin Musk: Ukraine muốn xây mạng vệ tinh riêng",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Der Spiegel cho biết các hệ thống internet vệ tinh Starlink và Starshield gần đây tỏ ra không đáng tin cậy. Trong bối cảnh nghi ngờ ông Musk có thể hạn chế dịch vụ cho Kyiv, Ukraine quyết định xây dựng mạng vệ tinh của riêng mình.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Ukraine",
+   "Starlink",
+   "Musk",
+   "vệ tinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "0e67367ad49e4ac7",
+  "url": "https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-17T15:58:36+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis",
+  "title_vi": "Vụ xả súng Tumbler Ridge ở Canada: OpenAI kiện tụng để bác các vụ kiện tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Le Monde cho biết OpenAI đang theo đuổi cuộc chiến pháp lý để bác các vụ kiện nhằm vào công ty tại Mỹ. Vụ xả súng hồi tháng 2 ở bang British Columbia, Canada, làm tám người chết và 27 người bị thương. Sau mười tháng, gia đình các nạn nhân cáo buộc công ty không báo cảnh sát, dù hung thủ có những cuộc trò chuyện đáng lo ngại với ChatGPT.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "ChatGPT",
+   "Tumbler Ridge",
+   "Canada"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4a05a0fef99cec5a",
+  "url": "https://www.vietnamplus.vn/trung-quoc-bo-sung-20-quoc-gia-vao-chinh-sach-mien-thi-thuc-moi-post1155290.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T15:57:21+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Trung Quốc bổ sung 20 quốc gia vào chính sách miễn thị thực mới",
+  "title_vi": "Trung Quốc bổ sung 20 quốc gia vào chính sách miễn thị thực mới",
+  "summary_vi": "Ngày 17 tháng 12, Trung Quốc thông báo bổ sung 20 quốc gia, trong đó có Moldova và Lào, vào chương trình miễn thị thực dành riêng cho tỉnh Hải Nam. Chính sách có hiệu lực từ ngày 18 tháng 12, cho phép nhập cảnh Hải Nam và lưu trú tối đa 30 ngày không cần thị thực. Chính sách áp dụng với hộ chiếu phổ thông, mục đích du lịch, công tác, thăm thân hoặc điều trị y tế. Tổng số quốc gia thuộc diện này lên 81.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Hải Nam",
+   "miễn thị thực",
+   "Lào"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f426fbf45b9f44d8",
+  "url": "https://www.spiegel.de/ausland/russland-soll-jugendliche-fuer-giftmorde-an-ukrainischen-soldaten-anwerben-medienbericht-a-4d6696f3-6701-4fa5-961f-2f199f2120e6#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-17T15:54:00+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Russland soll Jugendliche für Giftmorde an ukrainischen Soldaten anwerben – Medienbericht",
+  "title_vi": "Nga bị cho là tuyển thanh thiếu niên đầu độc binh sĩ Ukraine",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Der Spiegel dẫn điều tra của BBC cho biết Nga lôi kéo các thiếu niên dễ tổn thương làm sát thủ thuê. Họ bị dụ bằng quà tặng, sự quan tâm và tình yêu giả tạo. Trong một số trường hợp, các điệp viên hướng dẫn họ qua cuộc gọi video.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "BBC",
+   "đầu độc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "a7f0de466ca78c39",
+  "url": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+  "source_id": "france24",
+  "published_at": "2026-12-17T15:53:04+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "US to indict Alice Huang, Chinese businesswoman in Nvidia scandal, commerce secretary says",
+  "title_vi": "Mỹ sắp truy tố nữ doanh nhân Alice Huang trong bê bối Nvidia",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Mỹ), Bộ trưởng Thương mại Mỹ Howard Lutnick nói với Ủy ban Ngân hàng Thượng viện rằng Bộ Tư pháp sẽ “rất sớm” truy tố Alice Huang, nữ doanh nhân Trung Quốc trong bê bối chip của Nvidia. Ông cho biết dự kiến cả cộng sự của bà là Kang Wei cũng bị truy tố. Bắc Kinh bác bỏ cáo buộc bà là gián điệp. Các thượng nghị sĩ đang xem xét việc chip trí tuệ nhân tạo của Nvidia vào Trung Quốc ra sao.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Alice Huang",
+   "Nvidia",
+   "Howard Lutnick",
+   "Thượng viện Mỹ"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+    "title_orig": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal"
+   }
+  ],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "02a4263cc6c89682",
+  "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+  "source_id": "france24",
+  "published_at": "2026-12-17T15:51:49+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+  "title_vi": "CHDC Congo: Người dân Uvira chịu xáo trộn ngày càng lớn khi giao tranh leo thang",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, kênh France 24 cho biết giao tranh ở miền đông Cộng hòa Dân chủ Congo đang làm xáo trộn đời sống. Tại South Kivu, một trong tám tỉnh chịu ảnh hưởng của dịch Ebola, các đợt đụng độ mới làm tình hình thêm khó khăn. Các tay súng nhóm FRN, trước đây là M23, đã tiến đến cách thị trấn Uvira vài km và gây gián đoạn nguồn cung hàng thiết yếu.",
+  "category": "the-gioi",
+  "keywords": [
+   "CHDC Congo",
+   "Uvira",
+   "South Kivu",
+   "M23"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f79bac5ab29fcb13",
+  "url": "https://dantri.com.vn/the-gioi/vi-sao-quan-chuc-eu-tham-israel-ngay-sau-khi-thu-tuong-eisenkot-nham-chuc-20261217224229145.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T15:49:18+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Vì sao quan chức EU thăm Israel ngay sau khi Thủ tướng Eisenkot nhậm chức?",
+  "title_vi": "Vì sao quan chức EU thăm Israel ngay sau khi Thủ tướng Eisenkot nhậm chức?",
+  "summary_vi": "Ngày 15 tháng 12, Đại diện cấp cao Liên minh châu Âu về chính sách đối ngoại Kaja Kallas thăm Jerusalem, vài ngày sau khi Thủ tướng Gadi Eisenkot tuyên thệ nhậm chức ngày 10 tháng 12. Bà gặp Ngoại trưởng Yair Lapid, hai bên mô tả đây là cơ hội đặt quan hệ trên nền tảng mới. Theo Dân trí, Brussels cân nhắc lợi ích chiến lược dài hạn và nhu cầu ổn định Trung Đông sau khi ông Netanyahu rời ghế.",
+  "category": "the-gioi",
+  "keywords": [
+   "EU",
+   "Israel",
+   "Kaja Kallas",
+   "Eisenkot"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e86bc5b365d9f533",
+  "url": "https://www.vietnamplus.vn/thong-bao-ket-luan-cua-bo-chinh-tri-ban-bi-thu-tai-cuoc-lam-viec-voi-ban-thuong-vu-thanh-uy-quang-ninh-post1155289.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T15:45:32+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Thông báo Kết luận của Bộ Chính trị, Ban Bí thư tại cuộc làm việc với Ban Thường vụ Thành ủy Quảng Ninh",
+  "title_vi": "Kết luận của Bộ Chính trị, Ban Bí thư với Ban Thường vụ Thành ủy Quảng Ninh",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Thường trực Ban Bí thư Trần Cẩm Tú ký Thông báo số 10-TB/TW ngày 12 tháng 12 năm 2026 về kết luận buổi làm việc ngày 4 tháng 12 của Bộ Chính trị, Ban Bí thư với Ban Thường vụ Thành ủy Quảng Ninh. Thông báo biểu dương Quảng Ninh có tốc độ tăng trưởng kinh tế cao nhất cả nước. Đồng thời chỉ ra mô hình tăng trưởng chưa chuyển dịch đủ mạnh sang dựa vào năng suất, khoa học công nghệ và đổi mới sáng tạo. Thông báo cũng nêu các định hướng cho thời gian tới.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Ninh",
+   "Bộ Chính trị",
+   "Ban Bí thư",
+   "Trần Cẩm Tú"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4f773d37890e6b50",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T15:45:01+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+  "title_vi": "Đặc phái viên Witkoff của ông Trump bị nói là trì hoãn việc xác định người Mỹ ở Nga bị giam giữ trái phép",
+  "summary_vi": "Theo tin độc quyền Reuters đăng ngày 17 tháng 12, đặc phái viên Witkoff của Tổng thống Trump bị các nguồn tin cho là đang trì hoãn việc xác định công dân Mỹ ở Nga là bị giam giữ trái phép. Dữ liệu được cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Witkoff",
+   "Nga",
+   "Mỹ",
+   "giam giữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44d7f2abc7dd59ac",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-17T15:43:36+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+  "title_vi": "Giai đoạn mới của Iran ở eo biển Hormuz có thể ra sao",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Al Jazeera đặt câu hỏi “giai đoạn mới” mà Iran nhắc đến ở eo biển Hormuz có thể như thế nào. Báo này cho rằng cụm từ này gợi ý một thay đổi mang tính chiến lược trong cách quản lý căng thẳng hàng hải ở vùng Vịnh giàu dầu mỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "vùng Vịnh",
+   "hàng hải"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "40116c4d62c1529a",
+  "url": "https://tass.com/defense/2237221",
+  "source_id": "tass",
+  "published_at": "2026-12-17T15:41:20+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Nuclear weapons remain primary defense against aggression toward Russia — Belousov",
+  "title_vi": "Bộ trưởng Quốc phòng Nga: Lực lượng hạt nhân chiến lược là yếu tố then chốt răn đe xâm lược",
+  "summary_vi": "Ngày 17 tháng 12, tại hội nghị tổng kết cuối năm của Bộ Quốc phòng Nga ở Moskva, Bộ trưởng Quốc phòng Andrey Belousov nói lực lượng hạt nhân chiến lược vẫn là yếu tố cốt lõi để răn đe xâm lược nhằm vào Nga. Ông cho biết Nga đặc biệt chú trọng duy trì mức sẵn sàng chiến đấu cao của lực lượng này. Theo ông, trong năm nay một tổ hợp tên lửa mang tên lửa đạn đạo liên lục địa hạng nặng Sarmat đã làm nhiệm vụ chiến đấu, đồng thời việc trang bị lại theo kế hoạch bằng tổ hợp tên lửa Yars hiện đại vẫn đang tiếp tục.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Belousov",
+   "hạt nhân chiến lược",
+   "Sarmat",
+   "Bộ Quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e7f8b2a216bbe0b",
+  "url": "https://www.vietnamplus.vn/dinh-bac-ghi-ban-sau-chan-thuong-cong-an-ha-noi-vuot-chuong-ngai-hai-phong-post1155286.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T15:36:29+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Đình Bắc ghi bàn sau chấn thương, Công an Hà Nội vượt 'chướng ngại' Hải Phòng",
+  "title_vi": "Đình Bắc ghi bàn, Công an Hà Nội thắng Hải Phòng ở V-League",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, đương kim vô địch V-League Công an Hà Nội đánh bại Hải Phòng trên sân nhà, với bàn ấn định tỷ số do Đình Bắc ghi sau chấn thương. Cùng ngày, Dân Trí cho biết Hà Nội FC và Ninh Bình cũng giành chiến thắng.",
+  "category": "the-thao",
+  "keywords": [
+   "V-League",
+   "Công an Hà Nội",
+   "Hải Phòng",
+   "Đình Bắc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-thao/dinh-bac-thang-hoa-cung-clb-cahn-ha-noi-fc-va-ninh-binh-chien-thang-20261217220728919.htm",
+    "title_orig": "Đình Bắc thăng hoa cùng CLB CAHN, Hà Nội FC và Ninh Bình chiến thắng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9eddbb2e0d8e9dfa",
+  "url": "https://tass.com/defense/2237207",
+  "source_id": "tass",
+  "published_at": "2026-12-17T15:30:45+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Russia, Belarus to hold large-scale Union Shield exercise in 2027 — Putin",
+  "title_vi": "Putin: Nga và Belarus sẽ tổ chức diễn tập lớn Lá chắn Liên minh năm 2027",
+  "summary_vi": "Ngày 17 tháng 12, tại hội nghị tổng kết cuối năm của Bộ Quốc phòng Nga, Tổng thống Vladimir Putin cho biết quân đội Nga và Belarus dự kiến tổ chức cuộc diễn tập quân sự chung quy mô lớn mang tên Lá chắn Liên minh vào năm tới. Theo ông, quân nhân hai nước sẽ có dịp nâng cao kỹ năng trong cuộc diễn tập chiến dịch chung Lá chắn Liên minh 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Belarus",
+   "Putin",
+   "diễn tập quân sự",
+   "Lá chắn Liên minh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f8b2ffd1aca3b197",
   "url": "https://tuoitre.vn/iran-cong-bo-gdp-giam-108-100261217210056698.htm",
   "source_id": "tuoitre",
@@ -232,11 +598,63 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQVlOMkRIWG9nZGx3cWx6RVlzRGM4bUZ4R3J6V1IwZXRudzJ0dUp0dDcwOVkwb2ozQl9EdXlNQnhZLUdGc1JFV1JPak9RZndfWGRZZm55LTNXRjZIQV9DWFFIV0hzSHpnUWsyOHRKTkh1eEVCRFBlaHlFY09jZm4taERPNHhrcWhJWDRyaFVB?oc=5",
     "title_orig": "Trump vetoes new Epstein files bill ahead of midnight deadline"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
+    "title_orig": "House moves quickly to override Trump’s veto of the Epstein transparency bill"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/us-congress-overrides-trump-veto-of-epstein-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "US Congress overrides Trump veto of Epstein bill"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
+    "title_orig": "US lawmakers override Epstein bill veto in rebuke to Trump"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-affirme-qu-il-opposera-son-veto-encore-et-encore-a-une-loi-visant-a-plus-de-transparence_6822250_3211.html",
+    "title_orig": "Affaire Epstein : Donald Trump affirme qu’il opposera son veto « encore et encore » à une loi visant à plus de transparence"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+    "title_orig": "La Cámara de Representantes de EE UU respalda anular el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/us-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss",
+    "title_orig": "US-Repräsentantenhaus überstimmt Trumps Epstein-Veto"
    }
   ],
   "focus": false,
   "story": null,
   "perspectives": "France 24 nhấn mạnh phản ứng lưỡng đảng và khả năng đối đầu với Quốc hội. Reuters nêu việc ông Trump thề phủ quyết nhiều lần dù Hiến pháp Mỹ không cho phép. CNN nhấn mạnh việc ông phủ quyết sát hạn nửa đêm."
+ },
+ {
+  "id": "d2dd9165156d2807",
+  "url": "https://dantri.com.vn/thoi-su/phan-dau-khoi-cong-duong-sat-toc-do-cao-bac-nam-vao-cuoi-nam-2027-20261217215728912.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T15:08:03+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Phấn đấu khởi công đường sắt tốc độ cao Bắc - Nam vào cuối năm 2027",
+  "title_vi": "Phấn đấu khởi công đường sắt tốc độ cao Bắc - Nam vào cuối năm 2027",
+  "summary_vi": "Ngày 17 tháng 12, tại cuộc họp về tiến độ dự án đường sắt tốc độ cao Bắc - Nam, Bộ trưởng Xây dựng Trần Hồng Minh yêu cầu đẩy nhanh chuẩn bị đầu tư với tinh thần “không còn đường lui”, hướng tới khởi công cuối năm 2027. Ông mong thời gian lập báo cáo nghiên cứu khả thi ngắn hơn hạn 30 tháng theo hợp đồng. Khung tiêu chuẩn khảo sát, thiết kế cần hoàn thành trước Tết Dương lịch 2027. Liên danh tư vấn cho biết khảo sát sơ bộ đã hoàn thành.",
+  "category": "thoi-su",
+  "keywords": [
+   "đường sắt tốc độ cao",
+   "Trần Hồng Minh",
+   "Bộ Xây dựng",
+   "Bắc - Nam"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "4063293c26ebb493",
@@ -255,6 +673,28 @@
    "quân đội"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b9fe4216748ed36",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T15:03:42+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Micron deepens US chipmaking push with $25 billion New York investment",
+  "title_vi": "Micron đầu tư 25 tỷ USD tại New York, đẩy mạnh sản xuất chip ở Mỹ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Reuters cho biết hãng Micron đầu tư 25 tỷ USD tại bang New York để đẩy mạnh sản xuất chip tại Mỹ. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Micron",
+   "New York",
+   "chip",
+   "25 tỷ USD"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -781,6 +1221,27 @@
   "importance": 3,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0cbd632267cec5ab",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUdiREhaa19wWEFiTnc0TDhPeFN3bFRLeE5udGM4aXJQQUtsRWZBa0dQc2J4LTR5YWxuVkx2bWdfOGlMWHJxSHdubmNENXBzSWMxWmpVOW40S3lPX29wNzlCam5oWmtBb0VMOWtLYS1NMzR4enhqb21uYV9uSVRuYjZBZl8wRE51b0hfdEZHNzJwbGtkUW5xVlFHQWVIcnhZOEloQWdRbm1PdjQzSk1hUVB4ai1ZUUxVN1hkbFJXcw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-17T14:16:39+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Nigeria's power grid collapses for second time in 24 hours, operator data shows",
+  "title_vi": "Lưới điện Nigeria sụp đổ lần thứ hai trong 24 giờ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, hãng Reuters cho biết dữ liệu của đơn vị vận hành cho thấy lưới điện quốc gia Nigeria đã sụp đổ lần thứ hai trong vòng 24 giờ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "lưới điện",
+   "mất điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -1511,6 +1972,27 @@
   "perspectives": null
  },
  {
+  "id": "e13ef14ddf702825",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc3RGdTFBS0ZmSENrelVoWHJ4YjhIN1h3dDFKTzZEY2RLWDdpN0JrRjRzVEVoZHpBcUVpUjgxSmVRdDI3aGJvVUNVbzJqTHZ2UVJwTEc1RnVRTjJJSUhEX29Tb2xXT1hQWmt2dm9ZMFdzSFlINDJmZTVnZU5RNy1YN2dyaUx2eDloX2NWTWxObHdLLW83VFZYV3F0OTVZZWUzVVNv?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-17T12:52:46+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "Iraqi forces seize 181 drones on outskirts of Baghdad",
+  "title_vi": "Lực lượng Iraq thu giữ 181 máy bay không người lái ở ngoại ô Baghdad",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Reuters cho biết lực lượng Iraq đã thu giữ 181 máy bay không người lái ở vùng ngoại ô thủ đô Baghdad. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Baghdad",
+   "máy bay không người lái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "6a7e82f71fc76bc3",
   "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-indonesia-tai-viet-nam-post1155265.vnp",
   "source_id": "vietnamplus",
@@ -1913,6 +2395,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5",
     "title_orig": "FTSE 100 extends gains after BoE holds rates at 4%"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html",
+    "title_orig": "Bank of England Holds at 4% but Says a February Hike Is Possible"
    }
   ],
   "focus": false,
@@ -2018,6 +2505,27 @@
   "perspectives": null
  },
  {
+  "id": "d278b159c1f2b74a",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-17T12:05:49+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?",
+  "title_vi": "Bình luận: Ngành dầu mỏ đã vượt qua nút thắt Hormuz?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Reuters có bài bình luận với câu hỏi liệu ngành dầu mỏ đã tìm được cách vượt qua nút thắt eo biển Hormuz hay chưa. Dữ liệu cung cấp chỉ có tiêu đề bài viết.",
+  "category": "kinh-te",
+  "keywords": [
+   "Reuters",
+   "eo biển Hormuz",
+   "ngành dầu mỏ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "8266fc986319bf1b",
   "url": "https://thanhnien.vn/tuyen-sinh-dh-2027-nhung-diem-moi-quan-trong-thi-sinh-can-luu-y-185261217113945503.htm",
   "source_id": "thanhnien",
@@ -2074,6 +2582,29 @@
    "Tô Lâm",
    "Văn phòng Chủ tịch nước",
    "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "25372915a903c4f7",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU093OEpudVFPQzRqZV9KY0NmUUxhT0kybzBDbTROMmpCNy1USjR1ZVF3ODN5WWFjZVgtUFgtazY1S2p1dXRDeGRfZFBtdFB4RVlKMEZCWThYbkdRQnNBclZMck1Bak5EbXR4bGN0VlExVUQxMGlQNWhCZEtqZU92djN6ZjJhSXdOc3N0aWgxRHpuRkVfYkE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-17T12:01:00+00:00",
+  "fetched_at": "2026-12-17T16:27:24.305294+00:00",
+  "title_orig": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+  "title_vi": "Quan chức Mỹ tìm thấy hóa chất vĩnh cửu từ bùn thải trong sữa và thịt bò nhưng hạ thấp rủi ro",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, hãng AP cho biết các quan chức Mỹ đã phát hiện hóa chất vĩnh cửu từ bùn thải trong sữa và thịt bò. Theo tiêu đề, họ đã xem nhẹ mức độ rủi ro.",
+  "category": "suc-khoe",
+  "keywords": [
+   "hóa chất vĩnh cửu",
+   "bùn thải",
+   "sữa",
+   "thịt bò",
+   "Mỹ"
   ],
   "importance": 5,
   "related": [],
@@ -4530,7 +5061,13 @@
    "Miami"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-US-to-Keep-Working-to-Extend-Trade-Truce.html",
+    "title_orig": "China-U.S. to Keep Working to Extend Trade Truce"
+   }
+  ],
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null
@@ -9883,6 +10420,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/rechtspopulistin-marin-le-pen-wuerde-auch-mit-fussfessel-wahlkampf-machen-a-032d1258-d06d-4427-961b-fe75dd8f7df6#ref=rss",
     "title_orig": "Rechtspopulistin Marin Le Pen würde auch mit Fußfessel Wahlkampf machen"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
+    "title_orig": "Top French court sets stage for Le Pen appeal ruling before election"
    }
   ],
   "focus": false,
@@ -10973,6 +11515,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804#ref=rss",
     "title_orig": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-dau-tang-manh-sau-loat-vu-tan-cong-tau-cho-dau-o-trung-dong-20261217221551042.htm",
+    "title_orig": "Giá dầu tăng mạnh sau loạt vụ tấn công tàu chở dầu ở Trung Đông"
    }
   ],
   "focus": true,
