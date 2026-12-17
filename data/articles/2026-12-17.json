@@ -1,5 +1,603 @@
 [
  {
+  "id": "8290424b93de2678",
+  "url": "https://vtv.vn/chuyen-san-tu-hnx-len-hose-doanh-nghiep-niem-yet-can-chuan-bi-gi-100261217113823976.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T05:27:52.769361+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Chuyển sàn từ HNX lên HOSE, doanh nghiệp niêm yết cần chuẩn bị gì?",
+  "title_vi": "Chuyển sàn từ HNX lên HOSE: doanh nghiệp niêm yết cần chuẩn bị gì?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, toàn bộ cổ phiếu trên Sở Giao dịch Chứng khoán Hà Nội sẽ chuyển sang Sở Giao dịch Chứng khoán Thành phố Hồ Chí Minh. Ngày 23 tháng 12 là phiên cuối tại Hà Nội, tạm ngừng giao dịch ngày 24 và 25 tháng 12, phiên đầu tại HOSE là ngày 28 tháng 12 năm 2026. Các doanh nghiệp cho biết phải làm quen biên độ mới từ 10% xuống 7% và nâng chất lượng công bố thông tin.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HNX",
+   "HOSE",
+   "cổ phiếu",
+   "niêm yết"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0217ee2207c6840a",
+  "url": "https://vtv.vn/ba-thap-ky-hon-32-ty-usd-von-fdi-vsip-va-hinh-mau-hop-tac-kinh-te-trong-asean-100261217100520505.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T05:27:52.769361+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Ba thập kỷ, hơn 32 tỷ USD vốn FDI: VSIP và hình mẫu hợp tác kinh tế trong ASEAN",
+  "title_vi": "Ba thập kỷ VSIP thu hút hơn 32 tỷ USD vốn FDI",
+  "summary_vi": "Tại lễ kỷ niệm 30 năm VSIP ngày 3 tháng 12 năm 2026 ở Thành phố Hồ Chí Minh, mạng lưới đã có 31 dự án tại 19 tỉnh, thành phố, thu hút hơn 1.000 doanh nghiệp. Các dự án thu hút hơn 32 tỷ USD vốn đầu tư nước ngoài và tạo hơn một triệu việc làm trực tiếp và gián tiếp. Thủ tướng Lê Minh Hưng và Thủ tướng Singapore Lawrence Wong thống nhất thúc đẩy VSIP có mặt tại 15 địa phương còn lại.",
+  "category": "kinh-te",
+  "keywords": [
+   "VSIP",
+   "FDI",
+   "Singapore",
+   "Becamex"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b534028dc01a8e8c",
+  "url": "https://tuoitre.vn/ket-luan-moi-nhat-cua-ban-bi-thu-ve-mo-hinh-tu-quan-o-thon-to-dan-pho-sau-sap-xep-10026121710074103.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T05:27:51.561090+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Kết luận mới nhất của Ban Bí thư về mô hình tự quản ở thôn, tổ dân phố sau sắp xếp",
+  "title_vi": "Ban Bí thư kết luận về mô hình tự quản ở thôn, tổ dân phố",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Thường trực Ban Bí thư Trần Cẩm Tú đã ký ban hành Kết luận 144 về phát huy vai trò tự quản của cộng đồng dân cư. Mỗi thôn, tổ dân phố có một mô hình tự quản chung, không hành chính hóa, không làm phát sinh tổ chức, bộ máy, biên chế hay chức danh. Mục tiêu đến năm 2030 là 100% thôn, tổ dân phố triển khai mô hình này, và đến năm 2035 tự quản cộng đồng trở thành phương thức thường xuyên để người dân thực hiện quyền làm chủ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ban Bí thư",
+   "Kết luận 144",
+   "tự quản",
+   "thôn, tổ dân phố"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/ban-bi-thu-ket-luan-ve-mo-hinh-tu-quan-o-cong-dong-dan-cu-185261217114019262.htm",
+    "title_orig": "Ban Bí thư kết luận về mô hình tự quản ở cộng đồng dân cư"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f2451b52fb46967b",
+  "url": "https://tuoitre.vn/hoc-sinh-tphcm-nghi-tet-nguyen-dan-2027-tong-cong-10-ngay-100261217105243066.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T05:27:51.561090+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Học sinh TP.HCM nghỉ Tết Nguyên đán 2027 tổng cộng 10 ngày",
+  "title_vi": "Học sinh TP.HCM nghỉ Tết Nguyên đán 2027 tổng cộng 10 ngày",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, UBND TP.HCM đã có văn bản về thời gian nghỉ Tết Nguyên đán Đinh Mùi 2027 của ngành giáo dục thành phố. Trẻ em, học sinh, học viên, viên chức và người lao động ở các cơ sở giáo dục mầm non, phổ thông và thường xuyên nghỉ từ ngày 1 tháng 2 năm 2027, tức 25 tháng Chạp, đến hết ngày 10 tháng 2 năm 2027, tức mùng 5 tháng Giêng. Các cơ sở giáo dục phải bảo đảm đủ 35 tuần thực học và giữ an ninh, an toàn trong dịp nghỉ Tết.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "nghỉ Tết",
+   "học sinh",
+   "Đinh Mùi 2027"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-cua-hoc-sinh-tphcm-keo-dai-10-ngay-185261217114726087.htm",
+    "title_orig": "Lịch nghỉ Tết Nguyên đán 2027 của học sinh TP.HCM kéo dài 10 ngày"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/hoc-sinh-tphcm-se-nghi-tet-10-ngay-tu-25-thang-chap-20261217113236799.htm",
+    "title_orig": "Học sinh TPHCM sẽ nghỉ Tết 10 ngày, từ 25 tháng Chạp"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "048b36943b17909c",
+  "url": "https://tuoitre.vn/de-xuat-hoc-bong-tai-nang-200-trieu-dong-nam-cho-hoc-vien-thac-si-va-nghien-cuu-sinh-100261217102447406.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-17T05:27:51.561090+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Đề xuất học bổng tài năng 200 triệu đồng/năm cho học viên thạc sĩ và nghiên cứu sinh",
+  "title_vi": "Đề xuất học bổng tài năng tối đa 200 triệu đồng mỗi năm cho thạc sĩ, nghiên cứu sinh",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ Giáo dục và Đào tạo đang lấy ý kiến dự thảo thông tư về các chương trình học bổng của Quỹ Học bổng quốc gia. Dự thảo đề xuất 5 nhóm học bổng, trong đó mức trần học bổng tài năng là 50 triệu đồng mỗi năm với học sinh phổ thông, 80 triệu với giáo dục nghề nghiệp, 120 triệu với sinh viên đại học và 200 triệu với học viên thạc sĩ, nghiên cứu sinh. Học bổng tạo cơ hội phát triển có mức trần từ 30 đến 60 triệu đồng mỗi người mỗi năm.",
+  "category": "thoi-su",
+  "keywords": [
+   "học bổng tài năng",
+   "Bộ Giáo dục và Đào tạo",
+   "Quỹ Học bổng quốc gia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bab950d6ba2c64f3",
+  "url": "https://thanhnien.vn/cong-an-tphcm-triet-pha-duong-day-mua-ban-trai-phep-hoa-don-hon-665-ti-dong-18526121712061339.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T05:22:00+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Công an TP.HCM triệt phá đường dây mua bán trái phép hóa đơn hơn 665 tỉ đồng",
+  "title_vi": "Công an TP.HCM triệt phá đường dây mua bán trái phép hóa đơn hơn 665 tỉ đồng",
+  "summary_vi": "Ngày 17 tháng 12, Công an TP.HCM cho biết đã khởi tố 6 bị can về tội mua bán trái phép hóa đơn. Nhóm này xuất 201 hóa đơn giá trị gia tăng khống, tổng giá trị hơn 665,6 tỉ đồng. Trong đó 92 hóa đơn được dùng để hợp thức hóa hồ sơ vay vốn, giúp các ngân hàng giải ngân hơn 370,9 tỉ đồng. Cơ quan điều tra tiếp tục mở rộng vụ án.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công an TP.HCM",
+   "hóa đơn khống",
+   "khởi tố",
+   "vay vốn ngân hàng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d4202056b028fd33",
+  "url": "https://www.france24.com/en/americas/20261217-venezuela-maduro-wife-seek-dismissal-us-charges-on-immunity-grounds",
+  "source_id": "france24",
+  "published_at": "2026-12-17T05:21:21+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Venezuela’s Maduro and wife seek dismissal of US charges on immunity grounds",
+  "title_vi": "Vợ chồng ông Maduro đề nghị tòa Mỹ bác cáo buộc vì quyền miễn trừ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, ông Nicolas Maduro và vợ là bà Cilia Flores sẽ đề nghị một thẩm phán Mỹ vào ngày 18 tháng 12 bác các cáo buộc buôn ma túy, vũ khí và tra tấn, với lập luận họ được miễn trừ chủ quyền. Luật sư nói Washington từng thừa nhận ông Maduro là nguyên thủ trên thực tế của Venezuela. Công tố viên nêu nhánh hành pháp Mỹ xác định họ không được hưởng quyền miễn trừ. Hai người bị giam ở Mỹ từ cuộc đột kích tháng 1, phủ nhận mọi cáo buộc và dự kiến ra xét xử ở New York vào tháng 6 năm sau.",
+  "category": "the-gioi",
+  "keywords": [
+   "Maduro",
+   "Cilia Flores",
+   "Venezuela",
+   "tòa Mỹ",
+   "miễn trừ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "173b696c59b59b86",
+  "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-17T05:07:15+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Trump vetoes Epstein files bill minutes before deadline",
+  "title_vi": "Tổng thống Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Tổng thống Mỹ Donald Trump đã phủ quyết dự luật buộc chính quyền công bố thêm hồ sơ liên quan đến tội phạm tình dục Jeffrey Epstein. Quyết định được đưa ra chỉ khoảng 20 phút trước thời điểm dự luật trở thành luật, lúc 0 giờ 01 phút ngày 17 tháng 12 theo giờ địa phương. Dự luật cho phép nạn nhân, nghị sĩ và công tố viên bang kiện Bộ Tư pháp về các tài liệu bị giữ lại hoặc che bớt. Dự luật được đa số hai đảng ủng hộ, với 419 phiếu thuận và 4 phiếu chống ở Hạ viện, nên Quốc hội vẫn có thể bác quyết định phủ quyết. Đảng Dân chủ sẽ nắm quyền kiểm soát cả hai viện từ ngày 3 tháng 1.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Jeffrey Epstein",
+   "Quốc hội Mỹ",
+   "phủ quyết"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+    "title_orig": "Trump vetoes Epstein Bill"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss",
+    "title_orig": "Trump legt Veto gegen Gesetz zu Freigabe weiterer Epstein-Akten ein"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
+    "title_orig": "Trump vetoes new bill requiring release of Epstein files"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5",
+    "title_orig": "Trump vetoes Jeffrey Epstein files bill, rejecting bipartisan demands for more transparency"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "BBC, Al Jazeera, Reuters và AP đều đưa tin Trump phủ quyết dự luật hồ sơ Epstein; tiêu đề của Al Jazeera, Reuters, AP và Der Spiegel (Đức) đều tập trung vào việc phủ quyết. AP nhấn mạnh việc ông bác bỏ yêu cầu minh bạch từ hai đảng, còn BBC nêu thêm chi tiết quyết định đưa ra sát giờ chót. Nhìn chung các báo đưa tin tương đồng."
+ },
+ {
+  "id": "fece4f4376b993c0",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVpNd0ZPV2w2MHlnNjh5X3V1QkpqcnV6eHprMlNHaWxQcXNNNU5kblo5UVFEcGc0ZmVWZXJhOUdRekR5QXk0bFA5dHQzTkRNRW9nSjVQNEJENjFiQVk0eGtKemVoTk5mZEdhNGhVZ0oxbnliUG5qajcxUnV1UVp1T2lmcDFBeHVjdUpENDd4RTVhRS0tUWpR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T05:01:00+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Vì sao giá vé xe khách chậm giảm theo giá xăng dầu?",
+  "title_vi": "Vì sao giá vé xe khách chậm giảm theo giá xăng dầu?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, một bài báo đặt câu hỏi vì sao giá vé xe khách giảm chậm so với giá xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá vé xe khách",
+   "giá xăng dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e175aa9fe3788111",
+  "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-17T05:00:22+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+  "title_vi": "Ô nhiễm phóng xạ nghiêm trọng quanh các mỏ cobalt ở Congo",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Le Monde cùng đối tác Lighthouse Reports có được các tài liệu mật từ các công ty kiểm toán của Congo. Tài liệu cho thấy hoạt động khai mỏ ở Cộng hòa Dân chủ Congo gây ô nhiễm phóng xạ lớn. Tại một địa điểm, mức ô nhiễm tương đương mức đo được hiện nay quanh nhà máy điện Chernobyl.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Congo",
+   "cobalt",
+   "phóng xạ",
+   "Le Monde"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "718f229f00eda2af",
+  "url": "https://www.vietnamplus.vn/gia-dien-theo-gio-can-lua-chon-mo-hinh-phu-hop-voi-viet-nam-post1155137.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T04:59:31+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Giá điện theo giờ: Cần lựa chọn mô hình phù hợp với Việt Nam",
+  "title_vi": "Giá điện theo giờ: Cần lựa chọn mô hình phù hợp với Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Quốc hội vừa thông qua Luật sửa đổi, bổ sung một số điều của Luật Điện lực, trong đó có quy định về lộ trình áp dụng giá điện theo giờ cho khách hàng sinh hoạt khi điều kiện kỹ thuật cho phép. Ông Nguyễn Anh Tuấn, Phó Chủ tịch, Tổng Thư ký Hiệp hội Năng lượng Việt Nam, cho rằng cần lộ trình thận trọng và tính đến tác động với từng nhóm khách hàng. Ông cho biết hầu hết các tổng công ty điện lực đã đáp ứng yêu cầu về công tơ đo điện từ xa.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá điện theo giờ",
+   "Luật Điện lực",
+   "Hiệp hội Năng lượng Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2eb07c48aa01ee10",
+  "url": "https://www.vietnamplus.vn/khong-khi-lanh-don-dap-tran-ve-mien-bac-troi-ret-buot-co-noi-duoi-11-do-c-post1155121.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T04:54:34+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Không khí lạnh dồn dập tràn về miền Bắc, trời rét buốt có nơi dưới 11 độ C",
+  "title_vi": "Không khí lạnh tràn về miền Bắc, vùng núi Đông Bắc Bộ rét dưới 11 độ C",
+  "summary_vi": "Ngày 17 tháng 12, không khí lạnh mở rộng đến Tây Bắc Bộ và Bắc Trung Bộ, gây mưa rải rác. Miền Bắc rét buốt, riêng vùng núi Đông Bắc Bộ có nơi dưới 11 độ C. Từ đêm 19 tháng 12, vùng núi cao Bắc Bộ và Thanh Hóa cần đề phòng băng giá và sương muối. Bản tin cũng nhắc tới vụ cháy tại khu du lịch Đại Nam làm một người tử vong và đợt trao đổi tù binh giữa Nga và Ukraine.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "miền Bắc",
+   "rét buốt",
+   "băng giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b85a1dd125e7ddce",
+  "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-1712-ukraine-so-tan-o-orekhov-de-cung-co-doi-hinh-20261217112652010.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T04:53:16+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Chiến sự Ukraine 17/12: Ukraine sơ tán ở Orekhov để củng cố đội hình",
+  "title_vi": "Chiến sự Ukraine 17/12: Ukraine sơ tán ở Orekhov để củng cố đội hình",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, lực lượng Ukraine được cho là bắt đầu sơ tán khỏi khu vực phía bắc huyện Orekhov, tỉnh Zaporizhia, nhằm củng cố đội hình. Theo kênh Military Summary, trong đêm 15 rạng sáng 16 tháng 12, Nga phóng 14 tên lửa đạn đạo vào nhà máy nhiệt điện CHP-2 ở Kiev, nhà máy Yuzhmash ở Dnipro và khu vực Pavlohrad, Ukraine không đánh chặn được quả nào. Ukraine đáp trả bằng 224 UAV và tên lửa hành trình Flamingo, trúng nhà máy thuốc súng ở Perm. Tổng thống Zelensky tới Paris tìm hệ thống phòng không Freya, nhưng Tổng thống Macron cho biết hệ thống này chỉ đánh chặn thực chiến vào giữa năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Zaporizhia",
+   "Orekhov",
+   "Kiev"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d93a86506654c72d",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGZiUTRfRmZhSXQwWjU0WWM4MW1UZjZNcjV2OUNDWHJnMGVSdXo0LXpUMnBpUUNMRDNsVjJsM0ZHR2JtRzRyUEpVWmxoeXhzLW1ydWUwN1o0elc4bmRJTERWa0I3SFJPbTRYT041eU52dUNOTXo1NmZLR0JwWlhXaTREMDQzUkFKVG9DMnRmZ21LSlBUeWlEMVotNnlkWGI3RDBYLU9LRm1vRGJEUUxoLUc3NGx4NzFlcTJuNXhEdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T04:52:39+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Tầng nấc trong chuỗi kinh doanh xăng dầu: Mỗi lít xăng dầu gánh bao nhiêu chi phí?",
+  "title_vi": "Mỗi lít xăng dầu gánh bao nhiêu chi phí qua các tầng nấc kinh doanh?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, một bài báo phân tích các tầng nấc trong chuỗi kinh doanh xăng dầu và mỗi lít xăng dầu phải gánh bao nhiêu chi phí.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "chi phí",
+   "chuỗi kinh doanh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "840c792a0fb71b1e",
+  "url": "https://tass.com/emergencies/2236597",
+  "source_id": "tass",
+  "published_at": "2026-12-17T04:49:34+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Five civilians injured in Ukraine’s drone attack in Ryazan",
+  "title_vi": "Năm dân thường bị thương trong vụ tấn công drone vào Ryazan",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, thống đốc vùng Ryazan của Nga Pavel Malkov cho biết đêm trước đó Ukraine tấn công bằng drone quy mô lớn. Năm người, trong đó có hai trẻ em, bị thương nhẹ và không phải nhập viện. Một số căn hộ bị hư hại và một cơ sở công nghiệp bốc cháy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ryazan",
+   "drone",
+   "Ukraine",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "dd7840ea743d9ca9",
+  "url": "https://thanhnien.vn/thue-ho-kinh-doanh-tren-san-don-ve-5-dia-phuong-kiem-toan-nha-nuoc-kien-nghi-phan-bo-lai-185261217112211991.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T04:49:00+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Thuế hộ kinh doanh trên sàn dồn về 5 địa phương, Kiểm toán Nhà nước kiến nghị phân bổ lại",
+  "title_vi": "Thuế hộ kinh doanh trên sàn dồn về 5 địa phương, Kiểm toán Nhà nước kiến nghị phân bổ lại",
+  "summary_vi": "Theo báo cáo kiểm toán quyết toán ngân sách năm 2025, từ ngày 1 tháng 7 đến 31 tháng 12 năm 2025, các sàn thương mại điện tử đã khấu trừ, nộp thay thuế cho cá nhân, hộ kinh doanh tổng cộng 2.817 tỷ đồng. Trong đó 1.740 tỷ đồng do các sàn trong nước nộp tại 5 địa phương nơi đặt trụ sở là Hà Nội, TP HCM, Lâm Đồng, Đà Nẵng và Bắc Ninh. Kiểm toán Nhà nước cho rằng cách nộp này chưa phù hợp, không phản ánh đúng nguồn thu giữa các địa phương, và kiến nghị rà soát, phân bổ lại về nơi người bán kinh doanh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Kiểm toán Nhà nước",
+   "thương mại điện tử",
+   "thuế hộ kinh doanh",
+   "ngân sách"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "731a0f5c912160f8",
+  "url": "https://elpais.com/economia/2026-12-17/el-gobierno-sopesa-prorrogar-solo-un-mes-el-escudo-contra-la-crisis-energetica.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-17T04:45:01+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "El Gobierno sopesa prorrogar solo un mes el escudo contra la crisis energética",
+  "title_vi": "Chính phủ Tây Ban Nha cân nhắc chỉ gia hạn một tháng gói biện pháp ứng phó khủng hoảng năng lượng",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Chính phủ Tây Ban Nha đang cân nhắc chỉ gia hạn một tháng gói biện pháp ứng phó khủng hoảng năng lượng. Các nhóm chuyển giao của đảng PSOE và đảng PP sẽ họp mà chưa có quyết định cuối cùng về việc kéo dài các hỗ trợ thuế cho doanh nghiệp vận tải.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "khủng hoảng năng lượng",
+   "PSOE",
+   "PP"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de9a34c58be471f9",
+  "url": "https://vnexpress.net/viet-nam-ghi-nhan-muc-sinh-thap-nhat-lich-su-5157144.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-17T04:43:35+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Việt Nam ghi nhận mức sinh thấp nhất lịch sử",
+  "title_vi": "Việt Nam ghi nhận mức sinh thấp nhất lịch sử",
+  "summary_vi": "Sáng 17 tháng 12, tại lễ mít tinh kỷ niệm 65 năm Ngày Dân số Việt Nam, đại diện Bộ Y tế cho biết tổng tỷ suất sinh năm 2026 giảm còn 1,9 con trên mỗi phụ nữ, thấp nhất từ trước đến nay. Mức này không đạt mục tiêu 1,96 và thấp hơn năm 2025 là 1,93 và năm 2024 là 1,91. Việt Nam đã có 5 năm liên tiếp mức sinh dưới ngưỡng thay thế 2,1. Mức sinh thấp kéo dài gây sức ép lên lao động, an sinh xã hội và phát triển kinh tế.",
+  "category": "thoi-su",
+  "keywords": [
+   "mức sinh",
+   "Bộ Y tế",
+   "dân số",
+   "già hóa"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "87c9f423313e4386",
+  "url": "https://tass.com/politics/2236595",
+  "source_id": "tass",
+  "published_at": "2026-12-17T04:43:08+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Europe refrains from seizing Russian assets out of fear of losing trust of other countries",
+  "title_vi": "Bộ trưởng Tài chính Nga: châu Âu ngại tịch thu tài sản Nga vì sợ mất niềm tin",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ trưởng Tài chính Nga Anton Siluanov nói châu Âu còn chần chừ tịch thu tài sản Nga bị đóng băng vì lo mất niềm tin của các nước giữ dự trữ bằng euro. Ông cho rằng người châu Âu đang giả lập euro như đồng tiền dự trữ. Ông nói thêm việc bàn chuyện làm ăn với họ là vô nghĩa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Siluanov",
+   "tài sản Nga",
+   "châu Âu",
+   "euro"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "2d2e05a0e8498362",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-dua-the-che-thanh-dong-luc-nguon-luc-va-loi-the-canh-tranh-quoc-gia-post1155138.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T04:41:57+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Đưa thể chế thành động lực, nguồn lực và lợi thế cạnh tranh quốc gia",
+  "title_vi": "Thủ tướng Lê Minh Hưng: Đưa thể chế thành động lực, nguồn lực và lợi thế cạnh tranh quốc gia",
+  "summary_vi": "Sáng 17 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự Hội nghị toàn quốc tổng kết công tác năm 2026 và triển khai công tác tư pháp năm 2027. Thủ tướng yêu cầu chuyển mạnh từ tư duy đối phó sang chủ động phòng ngừa trong xử lý tranh chấp đầu tư quốc tế, và tăng cơ chế cảnh báo sớm rủi ro pháp lý. Theo báo cáo, năm 2026 ngành tư pháp đã tham mưu trình Quốc hội thông qua nhiều dự án luật và triển khai tổng rà soát hệ thống văn bản quy phạm pháp luật.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Bộ Tư pháp",
+   "thể chế",
+   "tranh chấp đầu tư quốc tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "95d793418b7368f2",
+  "url": "https://vnexpress.net/trung-uy-ukraine-ke-khoanh-khac-lao-xe-qua-tu-dia-cuu-dong-doi-5157009.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-17T04:41:37+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội",
+  "title_vi": "Trung úy Ukraine kể chuyện lái xe qua bãi mìn cứu đồng đội",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, trung úy Vladyslav Polskyi, đại đội trưởng thuộc Trung đoàn Xung kích Độc lập số 475 Ukraine, kể lại việc cứu hai đồng đội bị thương ở tiền tuyến tỉnh Kharkov hồi giữa tháng 8. Hai người đang được sơ tán bằng xe robot tự hành thì bị drone Nga tấn công vào rạng sáng 15 tháng 8. Polskyi quyết định tự lái xe băng qua bãi mìn để cứu họ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Kharkov",
+   "Polskyi",
+   "drone"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "742332f4184fe4e3",
+  "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-giam-xuong-muc-thap-nhat-trong-hai-tuan-post1155136.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T04:41:26+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Giá vàng thế giới giảm xuống mức thấp nhất trong hai tuần",
+  "title_vi": "Giá vàng thế giới xuống mức thấp nhất trong hai tuần",
+  "summary_vi": "Trong phiên ngày 16 tháng 12 theo giờ Mỹ, giá vàng giao ngay giảm 1,8% xuống 3.638,45 USD một ounce, thấp nhất kể từ ngày 2 tháng 12. Đồng USD mạnh lên, lợi suất trái phiếu Mỹ tăng, và các nhà giao dịch dự báo 83% khả năng Fed tăng lãi suất vào tháng 1 năm 2027. Tại Việt Nam, sáng 17 tháng 12, vàng SJC niêm yết 131,5 đến 135,5 triệu đồng một lượng, đi ngang. Tỷ giá trung tâm tăng 10 đồng một USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "USD",
+   "vàng SJC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e7dae3738b34cd4",
+  "url": "https://vnexpress.net/chuong-trinh-lop-1-12-du-kien-giam-tai-10-5157088.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-17T04:40:25+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Chương trình lớp 1-12 dự kiến giảm tải 10%",
+  "title_vi": "Chương trình lớp 1-12 dự kiến giảm tải 10%",
+  "summary_vi": "Tối 16 tháng 12, giáo sư Lê Anh Vinh, Viện trưởng Viện Chiến lược và Chính sách giáo dục, trả lời VnExpress về đợt chỉnh sửa chương trình giáo dục phổ thông 2018. Theo đó, tổng số yêu cầu cần đạt của 12 môn và hoạt động giáo dục dự kiến giảm từ gần 4.300 xuống còn hơn 3.800, tương đương khoảng 10%. Những nội dung quá hàn lâm, trùng lặp hoặc trừu tượng sẽ được lược bỏ mà không tăng thời lượng học bắt buộc.",
+  "category": "thoi-su",
+  "keywords": [
+   "chương trình giáo dục phổ thông",
+   "giảm tải",
+   "Lê Anh Vinh",
+   "Bộ Giáo dục và Đào tạo"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/bo-gd-dt-ly-giai-ve-de-xuat-tach-mon-lich-su-dia-ly-thanh-hai-mon-doc-lap-post1155141.vnp",
+    "title_orig": "Bộ GD-ĐT lý giải về đề xuất tách môn Lịch sử - Địa lý thành hai môn độc lập"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d16321683abdad36",
+  "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-17T04:30:05+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Howard Lutnick, secrétaire au commerce de l’administration américaine, dans le cyclone de l’affaire Nvidia",
+  "title_vi": "Bộ trưởng Thương mại Mỹ Lutnick chịu sức ép vì vụ chip Nvidia",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Bộ trưởng Thương mại Mỹ Howard Lutnick, người thân cận với ông Donald Trump, dự kiến ra trước một ủy ban của quốc hội vào ngày 17 tháng 12. Ông phải giải trình về việc các hạn chế xuất khẩu chip tiên tiến đối với doanh nghiệp Mỹ bị lách. Der Spiegel đặt câu hỏi liệu việc ông Lutnick lấy lòng Jensen Huang có khiến ông mất chức hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Howard Lutnick",
+   "Nvidia",
+   "Jensen Huang",
+   "xuất khẩu chip"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/schmuggel-von-nvidia-chips-howard-lutnick-hat-jensen-huang-hofiert-kostet-ihm-das-seinen-job-a-e36ec950-ad5d-459e-9345-b044e639bfa6#ref=rss",
+    "title_orig": "Schmuggel von Nvidia-Chips: Howard Lutnick hat Jensen Huang hofiert - kostet ihm das seinen Job?"
+   }
+  ],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "9cd4738c73bf17d1",
+  "url": "https://dantri.com.vn/the-gioi/can-canh-luc-luong-hat-nhan-nga-dien-tap-20261217111933431.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T04:27:43+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Cận cảnh lực lượng hạt nhân Nga diễn tập",
+  "title_vi": "Nga diễn tập tên lửa hạt nhân RS-24 Yars ở Siberia",
+  "summary_vi": "Ngày 16 tháng 12, Bộ Quốc phòng Nga cho biết các tổ hợp tên lửa đạn đạo liên lục địa cơ động RS-24 Yars đã tham gia cuộc tập trận quy mô lớn trên những cung đường phủ tuyết ở Siberia. Các đơn vị thuộc Lực lượng Tên lửa Chiến lược tái triển khai khí tài, đào công sự, ngụy trang tên lửa và dùng máy bay không người lái trinh sát. Cùng ngày, một đơn vị tên lửa đặt trong giếng phóng tiếp nhận một tên lửa Yars mới. Trước đó, Tổng thống Putin tuyên bố Nga đã bước vào giai đoạn sản xuất hàng loạt tên lửa RS-28 Sarmat.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "RS-24 Yars",
+   "hạt nhân",
+   "tập trận",
+   "Sarmat"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "28ad9d1e0099f32f",
   "url": "https://vtv.vn/dam-phan-thuong-mai-viet-my-co-hoi-lon-doanh-nghiep-can-chuan-bi-gi-100261217055037261.htm",
   "source_id": "vtv",
@@ -42,6 +640,45 @@
   "focus": false,
   "story": null,
   "perspectives": null
+ },
+ {
+  "id": "c86fb039ecc9d300",
+  "url": "https://vnexpress.net/nhom-nguoi-nhap-cu-trom-200-trieu-usd-chip-nvidia-5157122.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-17T04:26:27+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "Nhóm người nhập cư trộm 200 triệu USD chip Nvidia",
+  "title_vi": "Bắt nhóm người Ấn Độ trộm xe chở chip Nvidia trị giá hơn 200 triệu USD ở California",
+  "summary_vi": "Ngày 15 tháng 12, Sở Cảnh sát Fontana, bang California thông báo cảnh sát thành phố Ontario đã chặn một xe đầu kéo chở chip Nvidia bị đánh cắp từ ngày 9 tháng 12. Lô chip có giá bán lẻ ước tính hơn 200 triệu USD đã được thu hồi và trả lại cho Nvidia. Hai nghi phạm là Amrinder Singh, 25 tuổi, và Partap Rana Banu, 36 tuổi, bị truy tố tội trộm cắp tài sản giá trị lớn và không nhận tội. Theo nguồn tin liên bang, cả hai là công dân Ấn Độ bị cáo buộc cư trú bất hợp pháp, và FBI đang điều tra khả năng liên quan an ninh quốc gia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nvidia",
+   "California",
+   "trộm chip",
+   "ICE",
+   "FBI"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+    "title_orig": "California police recover $200m in stolen Nvidia chips in freeway chase"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/panorama/nvidia-chips-im-wert-von-200-millionen-dollar-in-gestohlenem-lkw-sichergestellt-a-968f0bfd-47b5-46b9-98c9-fd21544b0a85#ref=rss",
+    "title_orig": "Nvidia-Chips im Wert von 200 Millionen Dollar in gestohlenem Lkw sichergestellt"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
+    "title_orig": "California police nab more than $200 million in stolen Nvidia chips"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "VnExpress đưa tin theo ABC News và Guardian, nhấn mạnh nhóm nghi phạm là người nhập cư. Al Jazeera và Reuters tập trung vào việc cảnh sát thu hồi chip sau cuộc rượt đuổi trên đường cao tốc. Der Spiegel nêu việc chip được thu giữ trong chiếc xe tải bị đánh cắp. Nhìn chung các báo đưa tin tương đồng về sự việc."
  },
  {
   "id": "5420c1be3b7423b0",
@@ -267,6 +904,34 @@
   ],
   "importance": 6,
   "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c7b51b302beb214",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFlqYTY4OTl1YmVJZkV3VGVHaEprWE1TNXVCUnFCOXd0YmlmOTRPZl91bGtldEZCV2YxZXNXQWRGeFk1QTVHSkZ1bll3bFdGSXEwU0Zjd3Izd0FxeWVPenZVNEFHVGEycUJYQVR4Tk0zX3BUZS1nY2hCaTVDZ0RLQ1RmcG16N2J3bTJzUXhTQQ?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-17T03:33:00+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "House approves short-term extension of divisive national security surveillance measure",
+  "title_vi": "Hạ viện Mỹ thông qua gia hạn ngắn hạn biện pháp giám sát an ninh quốc gia",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Hạ viện Mỹ đã thông qua việc gia hạn ngắn hạn một biện pháp giám sát an ninh quốc gia gây chia rẽ. Theo CNN, Chủ tịch Hạ viện Johnson đạt thỏa thuận phút chót với đảng Dân chủ về quyền theo dõi của cơ quan tình báo, trong lúc phe bảo thủ phản đối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "giám sát",
+   "Johnson",
+   "tình báo"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jeVZPekI3akVkLWdwYnVxQ0VoU3ZSNFUzYjd4ZXZCMGh6LXNKX3FOdWdHNkcxVnNpaGJwODJ1bm5yRTA2UGZpRGphcEtTMXhBRDEweFlxUkxGbzdEbERkcjg3ZjZQUQ?oc=5",
+    "title_orig": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -821,7 +1486,13 @@
    "USD-Index"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
+    "title_orig": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1120,6 +1791,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "5c68c966ab9e5729",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T01:37:52+00:00",
+  "fetched_at": "2026-12-17T05:27:51.561090+00:00",
+  "title_orig": "TSMC confirms new $22.6 billion factory in Texas",
+  "title_vi": "TSMC xác nhận xây nhà máy mới 22,6 tỷ USD ở Texas",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, hãng Reuters đưa tin TSMC xác nhận xây một nhà máy mới trị giá 22,6 tỷ USD tại bang Texas, Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "TSMC",
+   "Texas",
+   "nhà máy",
+   "chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -4067,6 +4760,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5",
     "title_orig": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/loat-tau-cho-dau-phat-no-boc-chay-o-eo-bien-hormuz-20261217111336507.htm",
+    "title_orig": "Loạt tàu chở dầu phát nổ, bốc cháy ở eo biển Hormuz"
    }
   ],
   "focus": true,
