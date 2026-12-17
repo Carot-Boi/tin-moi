@@ -1,5 +1,713 @@
 [
  {
+  "id": "9353aa3f1ef42bdc",
+  "url": "https://vtv.vn/opec-canh-bao-ap-luc-dau-tu-cua-nganh-dau-mo-100261216205313905.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T00:27:28.410652+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "OPEC cảnh báo áp lực đầu tư của ngành dầu mỏ",
+  "title_vi": "OPEC cảnh báo ngành dầu mỏ cần 17.700 tỷ USD vốn đầu tư đến năm 2050",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Tổ chức Các nước xuất khẩu dầu mỏ (OPEC) dự báo ngành dầu mỏ cần khoảng 17.700 tỷ USD vốn đầu tư trong giai đoạn 2026–2050, tương đương 700 tỷ USD mỗi năm. Trong khi đó, Cơ quan Năng lượng Quốc tế cho biết đầu tư cho nguồn cung dầu năm 2026 dự kiến dưới 500 tỷ USD, giảm năm thứ ba liên tiếp. OPEC dự báo nhu cầu dầu toàn cầu có thể đạt 124 triệu thùng mỗi ngày vào năm 2050. Phiên 16 tháng 12, giá dầu Brent tăng lên 83,83 USD/thùng, dầu WTI lên 76,55 USD/thùng sau khi chạm đáy 4 tháng.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC",
+   "đầu tư dầu mỏ",
+   "giá dầu",
+   "IEA"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e3a3446cdbfd603e",
+  "url": "https://vtv.vn/sua-doi-bo-sung-mot-so-quy-dinh-ve-uu-dai-thue-thu-nhap-doanh-nghiep-100261216201038055.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T00:27:28.410652+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Sửa đổi, bổ sung một số quy định về ưu đãi thuế thu nhập doanh nghiệp",
+  "title_vi": "Sửa đổi, bổ sung một số quy định về ưu đãi thuế thu nhập doanh nghiệp",
+  "summary_vi": "Ngày 14 tháng 12, Phó Thủ tướng Nguyễn Văn Thắng thay mặt Chính phủ ký Nghị định 441/2026/NĐ-CP, sửa đổi Nghị định 320/2025/NĐ-CP hướng dẫn Luật Thuế thu nhập doanh nghiệp. Nghị định sửa quy định về điều kiện được trừ các khoản chi khi xác định thu nhập chịu thuế. Đồng thời, nghị định không áp dụng yêu cầu thanh toán không dùng tiền mặt khi doanh nghiệp trả lương hoặc thanh toán cho cá nhân, hộ gia đình cư trú tại địa bàn kinh tế - xã hội khó khăn, đặc biệt khó khăn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nghị định 441/2026",
+   "thuế thu nhập doanh nghiệp",
+   "ưu đãi thuế",
+   "Chính phủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00216a6a30ca8fe0",
+  "url": "https://vtv.vn/nang-suat-lao-dong-nguoi-viet-cao-gap-doi-sau-15-nam-100261217060711051.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T00:27:28.410652+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Năng suất lao động người Việt cao gấp đôi sau 15 năm",
+  "title_vi": "Năng suất lao động người Việt cao gấp đôi sau 15 năm",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Cục Thống kê cho biết năng suất lao động của Việt Nam tăng từ hơn 50 triệu lên gần 103 triệu đồng mỗi năm trong giai đoạn 2010–2024. Nguyên nhân gắn với chuyển dịch cơ cấu sang ngành có giá trị gia tăng cao hơn. Tỷ trọng công nghiệp và xây dựng tăng từ 37% lên 40,8%, nông lâm thủy sản còn 13,1% năm 2024. GDP bình quân đầu người tăng từ 1.690 USD lên 4.700 USD mỗi năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "năng suất lao động",
+   "Cục Thống kê",
+   "GDP bình quân đầu người"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "77a043e0c9be99ad",
+  "url": "https://vtv.vn/tp-ho-chi-minh-du-kien-giai-ngan-von-dau-tu-cong-vuot-ke-hoach-100261216202611008.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T00:27:28.410652+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "TP Hồ Chí Minh dự kiến giải ngân vốn đầu tư công vượt kế hoạch",
+  "title_vi": "TP Hồ Chí Minh dự kiến giải ngân vốn đầu tư công vượt kế hoạch",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Sở Tài chính TP Hồ Chí Minh cho biết thành phố đã giải ngân khoảng 141.000 tỷ đồng, đạt 96,2%. Dự kiến cả năm đạt khoảng 100,9% kế hoạch. Năm sau, vốn đầu tư công dự kiến hơn 244.000 tỷ đồng, tăng gần 66%. Thành phố đặt mục tiêu tăng trưởng 10,4% và cần huy động 1,2 đến 1,4 triệu tỷ đồng vốn đầu tư toàn xã hội.",
+  "category": "kinh-te",
+  "keywords": [
+   "TP Hồ Chí Minh",
+   "đầu tư công",
+   "giải ngân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bb0524f83cd52b8e",
+  "url": "https://en.yna.co.kr/view/AEN20261217002600315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-17T00:23:53+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "New FM Lim to fly to U.S. to accompany Lee at summit with Trump",
+  "title_vi": "Tân Ngoại trưởng Hàn Quốc Lim Woong-soon sang Mỹ cùng Tổng thống Lee dự thượng đỉnh với ông Trump",
+  "summary_vi": "Ngày 17 tháng 12, tân Ngoại trưởng Hàn Quốc Lim Woong-soon lên đường sang Mỹ để cùng Tổng thống Lee Jae Myung dự thượng đỉnh với Tổng thống Donald Trump, chỉ vài giờ sau khi được bổ nhiệm chính thức. Cuộc gặp dự kiến vào chiều thứ Sáu theo giờ Mỹ tại câu lạc bộ Mar-a-Lago ở Florida. Ông Lee bổ nhiệm ông Lim mà không có báo cáo thẩm tra, do Quốc hội không kịp thông qua trong thời hạn. Hai nhà lãnh đạo dự kiến bàn về hợp tác kinh tế và an ninh, gồm tàu ngầm chạy bằng năng lượng hạt nhân, năng lượng hạt nhân và chuyển giao quyền chỉ huy tác chiến thời chiến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Lim Woong-soon",
+   "Lee Jae Myung",
+   "Trump",
+   "Mar-a-Lago"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "756e83da97b21a29",
+  "url": "https://tass.com/politics/2236563",
+  "source_id": "tass",
+  "published_at": "2026-12-17T00:22:17+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "RDIF CEO calls on Zelensky to focus on peace efforts instead of giving interviews",
+  "title_vi": "Ông Dmitriev kêu gọi Zelensky tập trung cho hòa bình thay vì trả lời phỏng vấn",
+  "summary_vi": "Ngày 17 tháng 12, Kirill Dmitriev, đặc phái viên của Tổng thống Nga về đầu tư và hợp tác kinh tế nước ngoài, kiêm Giám đốc Quỹ Đầu tư trực tiếp Nga, đăng trên mạng X. Ông nói ông Zelensky có thể thành công hơn trong tiến trình hòa bình nếu dành thời gian cho việc này thay vì phỏng vấn hằng ngày. Ông Dmitriev cũng cho rằng ông Zelensky đang leo thang các chỉ trích công khai nhằm vào Tổng thống Mỹ Donald Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kirill Dmitriev",
+   "Zelensky",
+   "Nga",
+   "Ukraine",
+   "hòa bình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "ca50847aa8062d2a",
+  "url": "https://en.yna.co.kr/view/AEN20261217002100315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-17T00:16:17+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Lee says S. Korea, Peru expanding cooperation into energy, science, defense industry",
+  "title_vi": "Tổng thống Hàn Quốc: Hợp tác với Peru mở rộng sang năng lượng, khoa học, công nghiệp quốc phòng",
+  "summary_vi": "Ngày 16 tháng 12 theo giờ địa phương, tại Lima, Tổng thống Hàn Quốc Lee Jae Myung nói hai nước đang mở rộng hợp tác sang năng lượng, khoa học và công nghiệp quốc phòng. Ông phát biểu khi gặp cộng đồng khoảng 1.000 người Hàn tại Peru, trong ngày đầu chuyến thăm chính thức hai ngày. Ông dự kiến hội đàm với Tổng thống Peru Keiko Fujimori vào ngày 17 tháng 12. Peru là nước duy nhất ở Trung và Nam Mỹ có quan hệ đối tác chiến lược toàn diện với Hàn Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Peru",
+   "Lee Jae Myung",
+   "Keiko Fujimori"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e7cc0f2b91a821dc",
+  "url": "https://tass.com/world/2236561",
+  "source_id": "tass",
+  "published_at": "2026-12-17T00:12:14+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "EU confirms postponing approval of additional funding program for Kiev to January",
+  "title_vi": "EU xác nhận hoãn đến tháng 1 việc thông qua gói tài trợ bổ sung cho Ukraine",
+  "summary_vi": "Ngày 17 tháng 12, Chủ tịch Hội đồng châu Âu Antonio Costa cho biết việc thông qua gói tài trợ bổ sung 70 tỷ euro cho Kiev năm 2027 bị hoãn đến tháng 1. Ông nói gói trừng phạt thứ 22 nhằm vào Nga sẽ được thông qua trước cuối năm. Các nhà lãnh đạo EU đã hủy hội nghị thượng đỉnh ngày 17 và 18 tháng 12 do chưa thống nhất ngân sách 2028–2034, và họp thu hẹp ngày 16 tháng 12. Gói tài trợ được gắn với việc thông qua ngân sách bảy năm theo sáng kiến của Thủ tướng Đức Friedrich Merz.",
+  "category": "the-gioi",
+  "keywords": [
+   "EU",
+   "Ukraine",
+   "Antonio Costa",
+   "ngân sách",
+   "trừng phạt Nga"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Ngân sách EU 2028–2034",
+  "perspectives": null
+ },
+ {
+  "id": "0ee1b4212620e213",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTluVFFrWWpoaHJMdGtvaUZINEp5SVB6Q19HWDdPMkJzc2lVUXRuUTJVVzJMdEpIMWpTbWxwX0hRM1pNUFUwWm93NTJobW9mM1dfbWQ5YXJtSkZJR1lqTFN2N1F4SGl3Nmt0OFJ0S2l5Q3hiZVpXNHlBLW9YWGJZUURtcFBvZ19KWHZCOUlwQjZUdjVyYldQZWZEdWR3VE5yTlhtbFNZVlNScFJHaGFZeA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T00:04:02+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 17/12: Dầu thế giới bật tăng trước kỳ điều hành",
+  "title_vi": "Giá xăng dầu ngày 17/12: Dầu thế giới tăng trước kỳ điều hành",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, giá dầu thế giới tăng trước kỳ điều hành giá xăng dầu trong nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu thế giới",
+   "kỳ điều hành"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "1dcb7e65ea0187d9",
+  "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-1712-phan-quyet-pho-tong-thong-philippines-lhq-kho-tim-lanh-dao-185261217063543125.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T00:04:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Tin tức quốc tế ngày 17.12: Phán quyết Phó tổng thống Philippines, LHQ khó tìm lãnh đạo",
+  "title_vi": "Tin quốc tế 17/12: Phán quyết với Phó tổng thống Philippines, Liên Hiệp Quốc chưa chọn được lãnh đạo",
+  "summary_vi": "Ngày 17 tháng 12, Thượng viện Philippines dự kiến đưa ra phán quyết trong phiên tòa luận tội Phó tổng thống Sara Duterte, sau 23 tuần. Bà bị cáo buộc tích lũy tài sản không rõ nguồn gốc và phủ nhận mọi sai phạm. Ngày 16 tháng 12, Hội đồng Bảo an Liên Hiệp Quốc chưa thống nhất được ứng viên trong vòng bỏ phiếu không chính thức thứ 11, khi Tổng thư ký Antonio Guterres sắp rời nhiệm sở. Cùng ngày, một nhà máy điện ở vùng Jazan của Ả Rập Xê Út bị tấn công, không có thương vong. Truyền thông Triều Tiên cho biết ông Kim Jong-un thị sát một nhà máy vũ khí.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sara Duterte",
+   "Philippines",
+   "Liên Hiệp Quốc",
+   "Ả Rập Xê Út"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte?traffic_source=rss",
+    "title_orig": "Philippine Senate set to vote on impeaching Vice President Sara Duterte"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/politics/philippine-senate-set-to-hand-sara-duterte-impeachment-verdict",
+    "title_orig": "Philippine Senate set to hand Sara Duterte impeachment verdict"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDJ7F37VDJUHBI009M.html?ref=rss",
+    "title_orig": "国連トップ依然決まらず、迫る時間切れに大国の壁「国連への攻撃だ」"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Thanh Niên tổng hợp nhiều tin quốc tế trong một bản tin. Al Jazeera và Nikkei Asia tập trung vào việc Thượng viện Philippines sắp bỏ phiếu về luận tội bà Sara Duterte. Asahi Shimbun nêu việc người đứng đầu Liên Hiệp Quốc chưa được chọn và sức ép thời gian từ các cường quốc."
+ },
+ {
+  "id": "5fea5a93a44210fa",
+  "url": "https://dantri.com.vn/kinh-doanh/chenh-lech-giua-gia-vang-the-gioi-va-trong-nuoc-len-gan-20-trieu-dongluong-20261216215531358.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T00:04:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
+  "title_vi": "Chênh lệch giữa giá vàng thế giới và trong nước lên gần 20 triệu đồng/lượng",
+  "summary_vi": "Sáng 17 tháng 12, vàng thế giới giao dịch quanh 3.662 USD một ounce, giảm 1,5% so với phiên trước, tương đương khoảng 115,9 triệu đồng một lượng. Chốt phiên 16 tháng 12, vàng miếng SJC niêm yết 131,5 đến 135,5 triệu đồng một lượng, đi ngang. Khoảng cách giữa giá trong nước và thế giới ở mức 19,6 triệu đồng một lượng. Chuyên gia nêu các yếu tố gây áp lực gồm lãi suất của Cục Dự trữ Liên bang Mỹ, lợi suất trái phiếu cao và lực bán từ thị trường chứng khoán.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "Fed",
+   "vàng thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7af62d00d12f0d7d",
+  "url": "https://en.yna.co.kr/view/AEN20261217001700320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-17T00:03:01+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Seoul stocks open sharply higher on revived hopes for AI trade",
+  "title_vi": "Chứng khoán Seoul mở cửa tăng mạnh nhờ kỳ vọng mới vào nhóm cổ phiếu AI",
+  "summary_vi": "Sáng 17 tháng 12, chỉ số KOSPI của Hàn Quốc mở cửa tăng 152,61 điểm, tương đương 3,03%, lên 5.192,3 điểm. Trước đó, các chỉ số chính của Mỹ đóng cửa tăng mạnh, với S&P 500 tăng 1,17% và Nasdaq tăng 1,48%, nhờ kỳ vọng Mỹ có thể cho xuất khẩu thêm chip sang Trung Quốc sau cuộc gặp giữa ông Trump và ông Tập Cận Bình. Apple cũng cho biết sẽ chi 8,5 tỷ USD mua chip nhớ của Micron.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "chứng khoán Seoul",
+   "chip",
+   "Apple",
+   "Micron"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "235834e48e5780c8",
+  "url": "https://dantri.com.vn/khoa-hoc/nguy-co-o-nhiem-nguon-nuoc-khong-khi-sau-vu-no-nha-may-o-serbia-20261214151744119.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T00:00:58+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Nguy cơ ô nhiễm nguồn nước, không khí sau vụ nổ nhà máy ở Serbia",
+  "title_vi": "Nguy cơ ô nhiễm nguồn nước, không khí sau vụ nổ nhà máy ở Serbia",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, các chuyên gia cảnh báo nguy cơ ô nhiễm không khí và rò rỉ hóa chất ra sông sau vụ nổ nhà máy Prva Iskra Namenska ở Baric, gần Belgrade, Serbia. Tính đến cuối ngày 13 tháng 12, vụ nổ làm 14 người chết và hơn 1.800 người bị thương. Nhà máy nằm gần sông Sava, gây lo ngại hóa chất phát tán ra nguồn nước. Cháy nổ có thể thải bụi mịn, carbon monoxide và các oxit nitơ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "vụ nổ",
+   "ô nhiễm",
+   "Belgrade"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "97874dfdf82973bd",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Six Weeks That Will Decide Namibia's Oil Future",
+  "title_vi": "Sáu tuần quyết định tương lai ngành dầu mỏ Namibia",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, hai câu trả lời đến cuối tháng 1 sẽ định hướng ngành dầu mỏ Namibia. TotalEnergies cho biết quyết định đầu tư cuối cùng cho dự án Venus phải có trước năm 2027 và hãng đang chờ điều khoản tài khóa từ chính phủ. Tại phía đông bắc, ReconAfrica dự kiến công bố kết quả thử nghiệm dòng chảy ngang trước cuối năm, còn giai đoạn thăm dò theo giấy phép kết thúc ngày 29 tháng 1.",
+  "category": "kinh-te",
+  "keywords": [
+   "Namibia",
+   "TotalEnergies",
+   "Venus",
+   "ReconAfrica"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ad2ede618b63bbda",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+  "title_vi": "Vì sao khoản đầu tư 4 tỷ USD của Trung Quốc vào mỏ khí lớn nhất thế giới chưa hiệu quả",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, công ty Kỹ thuật Dầu khí Ngoài khơi Trung Quốc (COOEC), thuộc CNOOC, đã khởi công hai giàn nén ngoài khơi cho chương trình khí hóa lỏng North Field của Qatar, trong gói trị giá 4 tỷ USD. Bài viết lưu ý Qatar là đồng minh lớn ngoài NATO của Mỹ và chia sẻ mỏ khí lớn nhất thế giới với Iran. COOEC cho biết dự án sẽ tăng cường hợp tác với ngành năng lượng Qatar.",
+  "category": "kinh-te",
+  "keywords": [
+   "Qatar",
+   "Trung Quốc",
+   "COOEC",
+   "North Field",
+   "LNG"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1ef0e4815ceef8e5",
+  "url": "https://thanhnien.vn/evnhcmc-day-manh-ung-dung-ai-du-lieu-gis-vao-quan-tri-van-hanh-1852612161716525.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "EVNHCMC đẩy mạnh ứng dụng AI, dữ liệu GIS vào quản trị vận hành",
+  "title_vi": "EVNHCMC đẩy mạnh ứng dụng AI, dữ liệu GIS vào quản trị vận hành",
+  "summary_vi": "Ngày 16 tháng 12 tại TP.HCM, Công ty Điện lực Bình Phú tổ chức lễ đón nhận Huân chương Lao động hạng Nhì và tổng kết năm 2026. Điện thương phẩm ước đạt 3.430,19 triệu kWh, tăng 6,33% so với cùng kỳ. Tổn thất điện năng giảm còn 2,81%. Chủ tịch Hội đồng thành viên EVNHCMC Phạm Quốc Bảo cho biết đơn vị sẽ đẩy mạnh ứng dụng trí tuệ nhân tạo và dữ liệu GIS vào quản trị vận hành.",
+  "category": "thoi-su",
+  "keywords": [
+   "EVNHCMC",
+   "Điện lực Bình Phú",
+   "AI",
+   "GIS"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa0e2419efe4cdc0",
+  "url": "http://www.asahi.com/articles/ASVDJ7L28VDJUHBI008M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-17T00:00:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "トランプ氏、AIの安全対策「習氏がやるなら自分も」 ロイター報道",
+  "title_vi": "Ông Trump: Nếu ông Tập làm biện pháp an toàn AI thì tôi cũng làm, theo Reuters",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo Asahi Shimbun dẫn Reuters đưa tin ông Trump nói về các biện pháp an toàn trí tuệ nhân tạo, rằng nếu ông Tập Cận Bình làm thì ông cũng sẽ làm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Tập Cận Bình",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e4b6548bee3ac827",
+  "url": "https://dantri.com.vn/cong-nghe/ai-doan-chinh-xac-ma-pin-dang-nhap-smartphone-tu-thao-tac-tay-nguoi-dung-20261217022433227.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T23:55:18+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "AI đoán chính xác mã PIN đăng nhập smartphone từ thao tác tay người dùng",
+  "title_vi": "AI đoán chính xác mã PIN smartphone từ thao tác tay người dùng",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, nhóm nghiên cứu DesignArena thử nghiệm mô hình GPT-6.3 Astra của OpenAI, ra mắt ngày 11 tháng 12. Với 5 video quay góc khuất cảnh nhập mã PIN, mô hình đoán đúng 4 video trong 10 lần thử. Gemini 4 Neon của Google chỉ đoán đúng một lần, còn Claude Opus 5.5 của Anthropic không đoán đúng mã nào. Các chuyên gia khuyên dùng sinh trắc học và che chắn khi nhập mã nơi công cộng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "GPT-6.3 Astra",
+   "OpenAI",
+   "DesignArena",
+   "mã PIN"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "71c692e241d83149",
+  "url": "https://dantri.com.vn/kinh-doanh/chuyen-gia-hien-ke-go-vuong-ma-so-thue-cu-de-kieu-bao-yen-tam-ve-don-tet-20261216120334114.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-16T23:55:10+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Chuyên gia hiến kế gỡ vướng mã số thuế cũ để kiều bào yên tâm về đón Tết",
+  "title_vi": "Chuyên gia hiến kế gỡ vướng mã số thuế cũ để kiều bào yên tâm về đón Tết",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, PGS.TS Trần Hoàng Ngân, đại biểu Quốc hội khóa XVI, đề xuất chủ động đóng mã số thuế tồn đọng trên 5 năm và rà soát quy định tạm hoãn xuất cảnh. Mục đích là để người Việt ở nước ngoài yên tâm về nước đón Tết Đinh Mùi 2027. Ông nói một thông báo liên quan mã số thuế cũ có thể làm đảo lộn kế hoạch của kiều bào. Ông đánh giá cao kết quả làm sạch 1 triệu mã số thuế của ngành thuế.",
+  "category": "thoi-su",
+  "keywords": [
+   "mã số thuế",
+   "kiều bào",
+   "tạm hoãn xuất cảnh",
+   "Trần Hoàng Ngân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e13358dda4d3a55",
+  "url": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-16T23:53:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+  "title_vi": "Google nộp phạt một tỷ USD vì tích hợp AI trong công cụ tìm kiếm cho trường học",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Google phải trả mức phạt kỷ lục tại Mỹ vì tích hợp các tính năng trí tuệ nhân tạo vào công cụ tìm kiếm dành cho trường học. Số tiền phạt là một tỷ USD. Theo chính phủ Mỹ, bản thân công nghệ AI không phải là vấn đề.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "trí tuệ nhân tạo",
+   "trường học",
+   "Mỹ",
+   "mức phạt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6032a1f5196031bf",
+  "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-16T23:52:44+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+  "title_vi": "Quân đội Mali giải cứu 18 con tin Trung Quốc bị bắt cóc tại các mỏ",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, lực lượng vũ trang Mali đã giải cứu 18 con tin là công dân Trung Quốc bị bắt cóc từ các mỏ. Chính quyền thủ đô Bamako cho biết những người này làm việc tại các mỏ trong nước và bị các nhóm phạm pháp nhắm đến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mali",
+   "Trung Quốc",
+   "con tin",
+   "Bamako"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5952a987e2a7102f",
+  "url": "https://tass.com/world/2236559",
+  "source_id": "tass",
+  "published_at": "2026-12-16T23:51:50+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "US seeks win-win solutions for both Russia, Ukraine — Kushner",
+  "title_vi": "Ông Kushner: Mỹ tìm giải pháp đôi bên cùng có lợi cho Nga và Ukraine",
+  "summary_vi": "Ngày 17 tháng 12, Đặc phái viên Tổng thống Mỹ Jared Kushner nói Mỹ tìm các giải pháp có lợi cho cả Nga và Ukraine, để mỗi bên được nhiều hơn những gì phải nhượng bộ. Ông cho biết đã cùng ông Steve Witkoff xác định nhiều cách để làm được điều này. Hai ông có mặt tại cuộc trao đổi tù binh ngày 16 tháng 12. Cuộc trao đổi diễn ra ở Belarus ngày 15 và 16 tháng 12, mỗi bên trao 1.002 tù binh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kushner",
+   "Nga",
+   "Ukraine",
+   "trao đổi tù binh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "630a52c2ad8fa376",
+  "url": "https://www.vietnamplus.vn/y-te-the-gioi-dat-nhieu-dau-moc-tich-cuc-trong-nam-2026-post1155056.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T23:49:40+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Y tế thế giới đạt nhiều dấu mốc tích cực trong năm 2026",
+  "title_vi": "Y tế thế giới đạt nhiều dấu mốc tích cực trong năm 2026",
+  "summary_vi": "Ngày 16 tháng 12, Tổ chức Y tế Thế giới cho biết thế giới đã có tiến bộ đáng kể về tuổi thọ, tiêm chủng và loại trừ dịch bệnh trong năm 2026. Tuổi thọ trung bình toàn cầu đạt 73,3 tuổi vào năm 2023, gần phục hồi hoàn toàn về mức trước đại dịch. Tuy nhiên, Tổng Giám đốc Tedros cảnh báo xung đột vẫn đe dọa y tế: có 1.630 vụ tấn công vào cơ sở y tế tại 22 quốc gia và vùng lãnh thổ, khiến gần 1.000 người chết. Tại Cộng hòa dân chủ Congo, nơi có dịch Ebola, đã ghi nhận 119 vụ tấn công vào cơ sở y tế từ tháng Năm.",
+  "category": "suc-khoe",
+  "keywords": [
+   "WHO",
+   "Tedros",
+   "tuổi thọ",
+   "tiêm chủng",
+   "Ebola"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "51c727f7e5348a80",
+  "url": "https://en.yna.co.kr/view/AEN20261217000351315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-16T23:42:24+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "(LEAD) Samsung Electronics plans nearly US$96 bln in additional U.S. chip investment in Texas",
+  "title_vi": "Samsung Electronics đầu tư thêm gần 96 tỷ USD vào chip tại Texas",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Samsung Electronics cho biết sẽ đầu tư thêm gần 96 tỷ USD vào hoạt động bán dẫn tại bang Texas, Mỹ, gồm xây ba nhà máy chip mới. Tổng cam kết đầu tư chip của hãng tại Texas lên tới 133 tỷ USD, so với mức trên 37 tỷ USD công bố trước đó. Khoảng 75 tỷ USD dùng xây ba nhà máy tại Taylor để sản xuất chip logic tiên tiến công nghệ 2 nanomet trở lên. Nhà máy đầu tiên tại Taylor đã hoạt động, dự kiến sản xuất hàng loạt năm 2027. Bộ trưởng Thương mại Mỹ Howard Lutnick hoan nghênh khoản đầu tư này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Samsung Electronics",
+   "Texas",
+   "chip bán dẫn",
+   "Howard Lutnick"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c9c142a42ed5638a",
+  "url": "https://elpais.com/internacional/2026-12-16/el-consejo-europeo-despliega-su-apoyo-total-a-ucrania-tras-el-desplante-de-trump-en-miami.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-16T23:36:11+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "El Consejo Europeo despliega su apoyo total a Ucrania tras el desplante de Trump en Miami",
+  "title_vi": "Hội đồng châu Âu bày tỏ ủng hộ toàn diện Ukraine sau việc Trump bỏ dở cuộc gặp ở Miami",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Hội đồng châu Âu thể hiện sự ủng hộ hoàn toàn với Ukraine sau việc ông Trump bỏ dở cuộc gặp ở Miami. Tổng thống Ukraine Volodymyr Zelensky sẽ đến Brussels dự một cuộc họp làm việc mới vào thứ Năm. Các nhà lãnh đạo cũng tiễn biệt thân tình ông Pedro Sánchez.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hội đồng châu Âu",
+   "Ukraine",
+   "Zelensky",
+   "Trump",
+   "Brussels"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "70fe992f87b9e7f5",
+  "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+  "source_id": "npr",
+  "published_at": "2026-12-16T23:35:16+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Cuba frees 700 prisoners as Trump turns up pressure",
+  "title_vi": "Cuba ân xá hơn 700 tù nhân giữa lúc Mỹ gia tăng sức ép",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Cuba đã ân xá hơn 700 tù nhân, trong đó có các đối tượng bị giam giữ vì lý do chính trị. Đây được mô tả là một động thái khoan hồng lớn của chính phủ Cuba, diễn ra khi Mỹ tăng sức ép chính trị và có các đe dọa quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "ân xá",
+   "Mỹ",
+   "Trump",
+   "tù nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4b54edc308f52d15",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+  "source_id": "scmp",
+  "published_at": "2026-12-16T23:32:43+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "US Senate passes Chinese car ban through at least 2042",
+  "title_vi": "Thượng viện Mỹ thông qua luật cấm xe Trung Quốc đến ít nhất năm 2042",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Thượng viện Mỹ nhất trí thông qua dự luật cấm xe hơi Trung Quốc tại Mỹ đến ít nhất năm 2042. Đây được mô tả là đạo luật về xe cộ quan trọng nhất trong nhiều thập niên. Ngưỡng sở hữu thiểu số của nhà đầu tư Trung Quốc làm phát sinh yêu cầu của luật đã được điều chỉnh. Hạ viện có thể bỏ phiếu sớm nhất cùng ngày, sau đó dự luật được chuyển tới Tổng thống Donald Trump để ký.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "xe Trung Quốc",
+   "Donald Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef88c710a2c9d0b0",
+  "url": "https://www.vietnamplus.vn/cuba-nhan-manh-thien-chi-doi-thoai-va-giai-quyet-bat-dong-voi-my-post1155055.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T23:31:58+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Cuba nhấn mạnh thiện chí đối thoại và giải quyết bất đồng với Mỹ",
+  "title_vi": "Cuba nhấn mạnh thiện chí đối thoại và giải quyết bất đồng với Mỹ",
+  "summary_vi": "Ngày 16 tháng 12, Thứ trưởng Ngoại giao Cuba Carlos Fernández de Cossío tuyên bố Cuba sẵn sàng đối thoại với Mỹ để giải quyết khác biệt, trên nguyên tắc không can thiệp công việc nội bộ và tôn trọng độc lập, quyền tự quyết. Ông phát biểu tại phiên khai mạc kỳ họp thứ 24 của chuỗi đối thoại về \"Cuba trong chính sách đối ngoại của Mỹ\" ở La Habana. Ông xác nhận vẫn có các kênh liên lạc song phương và \"cánh cửa vẫn đang mở\". Ông bác bỏ việc đàm phán kéo theo nhượng bộ chính trị và khẳng định Cuba không phải mối đe dọa với an ninh Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Fernández de Cossío",
+   "đối thoại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8f04ce2babe7b077",
+  "url": "https://www.vietnamplus.vn/tau-cho-dau-bi-tan-cong-ngoai-khoi-djibouti-4-thuy-thu-mat-tich-post1155054.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-16T23:22:14+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Tàu chở dầu bị tấn công ngoài khơi Djibouti, 4 thủy thủ mất tích",
+  "title_vi": "Tàu chở dầu bị tấn công và chìm ngoài khơi Djibouti, 4 thủy thủ mất tích",
+  "summary_vi": "Ngày 16 tháng 12, tàu chở dầu Lilac treo cờ Dominica bị tấn công và chìm ngoài khơi Djibouti, cách bờ khoảng 33 hải lý về phía Đông Bắc. Lực lượng chức năng đã cứu 19 trong tổng số 23 thủy thủ, một số người bị thương, còn 4 người mất tích. Lực lượng bảo vệ bờ biển Djibouti đang tìm kiếm. Tàu được cho là trúng một vật thể bay chưa xác định, do một công ty thuộc tập đoàn của Saudi Arabia điều hành. Công ty tư vấn an ninh hàng hải Marisks cho rằng lực lượng Houthi tại Yemen có thể đứng sau vụ việc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Djibouti",
+   "tàu chở dầu Lilac",
+   "Houthi",
+   "Biển Đỏ"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+    "title_orig": "Oil tanker sunk, four crew missing after attack off Djibouti"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca53b69ef3a21b59",
+  "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxON3VLR1EzNjJ5emR2N1FkOWdweDRZTFdrNUl6SG1tbG0yMXlYVUtTQ3lMVHJiam1kMUdVWTRYeHhZZmpUcExNajhtOGJOTWUxbnFaMHNPWFREODEtQmNtU1pIYlNaUm9CdGNrYUJHZGJyYXJjWE1UQWluSUtTTGNkXzkyMXhBVG1TTkpMVHRXdXhlRnN6ZkNRanFNcE5tX0xhRS1XdjR2eFVhVlpXM1UzdV9Jb1Buc2REQ3c5SWFuaXR4aENPMXdzQ2NJZTU3WFFPclp2c3lMejRaMENJSEpNbThWRmxuYkRMazlhaXZHUktCcnlKbm9NRmNBVGY1QzkyZnJ4Nm9lT2M0Zm1uVmt2ZlVpSGROTnVfSG42aENwYjdvMlE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-16T23:12:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 17/12/2026: Dầu diesel giảm thêm gần 1.000 đồng, xăng E5-E10 thấp hơn đỉnh đầu năm tới hơn 12.000 đồng mỗi lít",
+  "title_vi": "Giá xăng dầu ngày 17/12: Dầu diesel giảm thêm gần 1.000 đồng",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12 năm 2026, giá dầu diesel giảm thêm gần 1.000 đồng. Giá xăng E5 và E10 thấp hơn mức đỉnh đầu năm hơn 12.000 đồng mỗi lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu diesel",
+   "xăng E5",
+   "xăng E10"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e64708ef25d20625",
+  "url": "https://thanhnien.vn/ung-pho-bien-doi-khi-hau-la-mot-trong-nhung-uu-tien-hang-dau-185261216233058375.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-16T23:10:00+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Ứng phó biến đổi khí hậu là một trong những ưu tiên hàng đầu",
+  "title_vi": "Chủ tịch Quốc hội: Ứng phó biến đổi khí hậu là một trong những ưu tiên hàng đầu",
+  "summary_vi": "Chiều 16 tháng 12, tại Nhà Quốc hội, Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Chủ nhiệm Ủy ban Khí hậu, năng lượng, môi trường và lao động của Quốc hội Hàn Quốc Kim Jung Ho. Ông cho biết thương mại hai chiều Việt Nam – Hàn Quốc đạt 89,5 tỷ USD năm 2025 và 94,9 tỷ USD trong 9 tháng năm 2026. Ông nhấn mạnh Việt Nam coi ứng phó biến đổi khí hậu là ưu tiên hàng đầu, nhất là ở đồng bằng sông Cửu Long. Cùng ngày, ông cũng tiếp Đại sứ Pháp Didier Le Bret.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Hàn Quốc",
+   "biến đổi khí hậu",
+   "Quốc hội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "dff882a731a5a226",
   "url": "https://vtv.vn/eu-siet-trach-nhiem-ngan-hang-truoc-nan-lua-dao-chuyen-tien-100261216202123426.htm",
   "source_id": "vtv",
@@ -236,7 +944,13 @@
    "Jazan"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+    "title_orig": "Iran war live: Houthi attack on Saudi power plant causes limited outage"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -612,6 +1326,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2236553",
     "title_orig": "Pablo Hernandez de Cos appointed European Central Bank President"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+    "title_orig": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE"
    }
   ],
   "focus": false,
@@ -704,6 +1423,28 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f1c51a5cd00a0618",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-16T21:22:25+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
+  "title_vi": "NTSB: Máy bay phản lực tư nhân rơi ở Florida bị vỡ giữa không trung",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12 (giờ Việt Nam), Ủy ban An toàn Giao thông Vận tải Quốc gia Mỹ (NTSB) cho biết chiếc máy bay phản lực tư nhân lao xuống đất ở bang Florida đã bị vỡ ra giữa không trung.",
+  "category": "the-gioi",
+  "keywords": [
+   "Florida",
+   "NTSB",
+   "máy bay tư nhân",
+   "tai nạn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -949,7 +1690,13 @@
    "Trung Quốc"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/nvidia-new-yorker-staatsanwaltschaft-ermittelt-im-spionageskandal-a-45aa9eab-1d45-4600-b6a8-b2fbdd0c1c7b#ref=rss",
+    "title_orig": "Nvidia: New Yorker Staatsanwaltschaft ermittelt im Spionageskandal"
+   }
+  ],
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null
@@ -1115,6 +1862,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html",
     "title_orig": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+    "title_orig": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites"
    }
   ],
   "focus": false,
@@ -2013,6 +2765,27 @@
    }
   ],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8fbae5866b30620d",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNzVubndnYXY0T2hKTERnTmpyeXJSc3pSR3h0ampxUkpyS3hWSkZDSUpoMGJlbUR3WGJsa2w1M3F5M2ZLZGQ4QnJ2RlF1c1VPaEtYWGJqYWlVQjRsX3gwWEpiWk8xS0FQbzhlbnY5V3pfUFc4ZTdOa1BELTBnZWVIWldwX2QxYWZfTUlBWkItXzJmSVdBUlR2T01oYlhjdWdjNVJ4SWlBUEhmRnB5SEVGZFdISVJXNVZTUDlNb2pnem5jTUdPaWpF?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-16T17:38:40+00:00",
+  "fetched_at": "2026-12-17T00:27:27.334189+00:00",
+  "title_orig": "US oil producers grow cautious despite rising output, Dallas Fed survey shows",
+  "title_vi": "Các nhà sản xuất dầu Mỹ thận trọng dù sản lượng tăng, khảo sát Fed Dallas cho thấy",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, khảo sát của Ngân hàng Dự trữ Liên bang Dallas cho thấy các nhà sản xuất dầu Mỹ trở nên thận trọng hơn dù sản lượng đang tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Fed Dallas",
+   "dầu Mỹ",
+   "khảo sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
