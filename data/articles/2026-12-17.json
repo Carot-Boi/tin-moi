@@ -1,5 +1,336 @@
 [
  {
+  "id": "86b16241d8fc4fa4",
+  "url": "https://www.vietnamplus.vn/vu-shark-thuy-quay-lai-phan-xet-hoi-lam-ro-dong-tien-hon-15000-ty-dong-post1155244.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T10:26:41+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Vụ Shark Thủy: Quay lại phần xét hỏi, làm rõ dòng tiền hơn 15.000 tỷ đồng",
+  "title_vi": "Vụ Shark Thủy: Quay lại phần xét hỏi, làm rõ dòng tiền hơn 15.000 tỷ đồng",
+  "summary_vi": "Chiều 17 tháng 12, theo kế hoạch Hội đồng xét xử tuyên án bị cáo Nguyễn Ngọc Thủy và 28 đồng phạm trong vụ lừa đảo chiếm đoạt hơn 8.459 tỷ đồng của 10.123 bị hại. Trong lúc nghị án, Hội đồng thấy một số nội dung chưa rõ nên quay lại phần xét hỏi, tập trung vào dòng tiền, việc thế chấp bất động sản và trách nhiệm bồi thường. Tổng dư nợ thực tế các hợp đồng là 15.189 tỷ đồng, trong đó nợ gốc của bị hại là 8.459 tỷ đồng. Bị cáo Thủy khai chi trả lợi nhuận cho nhà đầu tư 8.597 tỷ đồng và hoa hồng môi giới 2.466 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Shark Thủy",
+   "Egroup",
+   "xét xử",
+   "lừa đảo"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vu-egroup-toa-chua-tuyen-an-tiep-tuc-lam-ro-dong-tien-hon-15000-ty-dong-100261217165529255.htm",
+    "title_orig": "Vụ Egroup: Tòa chưa tuyên án, tiếp tục làm rõ dòng tiền hơn 15.000 tỷ đồng"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/nu-ke-toan-truong-tiet-lo-chuyen-hau-truong-tang-von-cua-shark-thuy-20261217164146823.htm",
+    "title_orig": "Nữ kế toán trưởng tiết lộ chuyện hậu trường tăng vốn của Shark Thủy"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a81b11807b911f8e",
+  "url": "https://www.vietnamplus.vn/hiep-dinh-art-mo-ra-trien-vong-on-dinh-thuong-mai-nang-cao-chat-luong-xuat-khau-post1155242.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T10:23:38+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Hiệp định ART mở ra triển vọng ổn định thương mại, nâng cao chất lượng xuất khẩu",
+  "title_vi": "Hiệp định ART mở ra triển vọng ổn định thương mại, nâng cao chất lượng xuất khẩu",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Giáo sư Đỗ Xuân Hùng của Đại học Massey (New Zealand) nhận định việc Việt Nam và Mỹ cơ bản kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART) là bước tiến hướng tới môi trường thương mại, đầu tư ổn định hơn. Ông cho rằng hiệp định giúp giảm bất định nhưng không loại bỏ hoàn toàn, và Việt Nam cần nâng cao năng lực sản xuất, giá trị nội địa trong hàng xuất khẩu. Ông cũng lưu ý cần nghiên cứu kỹ văn bản chính thức về các điều khoản liên quan nước thứ ba.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định ART",
+   "Việt Nam",
+   "Mỹ",
+   "xuất khẩu",
+   "Đỗ Xuân Hùng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "c5824efdbec02846",
+  "url": "https://www.vietnamplus.vn/hiep-dinh-art-nganh-nao-huong-loi-tren-thi-truong-chung-khoan-post1155228.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T10:18:20+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Hiệp định ART: Ngành nào hưởng lợi trên thị trường chứng khoán?",
+  "title_vi": "Hiệp định ART: Ngành nào hưởng lợi trên thị trường chứng khoán?",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Việt Nam và Hoa Kỳ đã ký Tuyên bố chung, đánh dấu cơ bản hoàn tất đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng, gọi tắt là ART. Chuyên gia Công ty Chứng khoán SSI cho rằng kịch bản Mỹ duy trì thuế đối ứng 20% được củng cố, nhưng lộ trình thực thi có thể kéo dài. Phiên điều trần công khai của Đại diện Thương mại Mỹ dự kiến ngày 25 tháng 1 năm 2027. Maybank cho rằng rủi ro mức thuế bổ sung tối đa 35% đã giảm, còn tác động lên các nhóm ngành phân hóa khá rõ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định ART",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "thuế đối ứng",
+   "chứng khoán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "b4eef7a5bff3f75a",
+  "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-17T10:10:11+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+  "title_vi": "Bộ trưởng Thương mại Mỹ Lutnick ra điều trần về xuất khẩu chip AI",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, các nghị sĩ Mỹ đang xem xét vai trò của Bộ trưởng Thương mại Lutnick trong việc kiểm soát xuất khẩu chip của hãng Nvidia. Họ lo ngại về các rủi ro đối với an ninh quốc gia. Ông Lutnick ra điều trần về vấn đề này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lutnick",
+   "Nvidia",
+   "chip AI",
+   "kiểm soát xuất khẩu",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be4128adcf716dcc",
+  "url": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-17T10:10:00+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : la Russie accuse les pays européens de mener une « guerre hybride » contre Moscou",
+  "title_vi": "Nga cáo buộc các nước châu Âu tiến hành \"chiến tranh lai\" chống Moscow",
+  "summary_vi": "Ngày 17 tháng 12, phát ngôn viên Điện Kremlin Dmitri Peskov cho rằng \"môi trường thù địch\" quanh Kaliningrad, vùng đất của Nga nằm giữa Ba Lan và Litva, đòi hỏi Moscow có biện pháp an ninh phù hợp, theo hãng tin TASS. Le Monde đưa tin này trên trang tường thuật trực tiếp về chiến sự Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Kaliningrad",
+   "Peskov",
+   "châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "bb5f0a270c897c76",
+  "url": "https://thanhnien.vn/cong-an-tphcm-bat-giu-dat-ma-trum-duong-day-ma-tuy-lien-tinh-185261217165728111.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T10:08:00+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Công an TP.HCM bắt giữ Đạt 'Ma', trùm đường dây ma túy liên tỉnh",
+  "title_vi": "Công an TP.HCM bắt Đạt 'Ma', trùm đường dây ma túy liên tỉnh",
+  "summary_vi": "Ngày 17 tháng 12, Phòng Cảnh sát điều tra tội phạm về ma túy Công an TP.HCM công bố kết quả mở rộng chuyên án triệt phá đường dây ma túy do Lâm Quốc Đạt, tức Đạt 'Ma', 41 tuổi, cầm đầu. Công an khởi tố 27 bị can và thu giữ khoảng 7,6 kg ma túy, hai khẩu súng, 5 ô tô, 5 xe máy. Đạt bị bắt sau 9 giờ truy xét liên tục tại một biệt thự ở khu vực Tây Nam bộ. Cơ quan điều tra cũng làm rõ dấu hiệu rửa tiền, và đã chuyển hồ sơ sang Viện Kiểm sát nhân dân cùng cấp.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đạt Ma",
+   "Công an TP.HCM",
+   "ma túy",
+   "rửa tiền"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chuyen-an-dat-ma-triet-pha-duong-day-ma-tuy-lien-tinh-lam-ro-dau-hieu-rua-tien-truoc-tet-nguyen-dan-post1155231.vnp",
+    "title_orig": "Chuyên án Đạt \"Ma\": Triệt phá đường dây ma túy liên tỉnh, làm rõ dấu hiệu rửa tiền trước Tết Nguyên đán"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "319f3895a10b1753",
+  "url": "https://en.yna.co.kr/view/AEN20261217010100320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-17T10:06:02+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "SK Innovation to sell 50 pct stake in SK Incheon Petrochem to Vitol",
+  "title_vi": "SK Innovation bán 50% cổ phần SK Incheon Petrochem cho Vitol",
+  "summary_vi": "Ngày 17 tháng 12, SK Innovation của Hàn Quốc cho biết hội đồng quản trị đã quyết định bán 50% cổ phần công ty lọc dầu con SK Incheon Petrochem cho Vitol với giá 680 triệu USD. Thương vụ dự kiến hoàn tất trong nửa đầu năm sau, và SK Innovation có thể nhận thêm khoản thanh toán tùy kết quả kinh doanh. Chín tháng đầu năm nay, SK Incheon Petrochem lãi hoạt động khoảng 1,7 nghìn tỷ won, sau khi lỗ 148,7 tỷ won năm ngoái.",
+  "category": "kinh-te",
+  "keywords": [
+   "SK Innovation",
+   "Vitol",
+   "SK Incheon Petrochem",
+   "lọc dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9053511383dfbaf9",
+  "url": "http://www.asahi.com/articles/ASVDK36DKVDKIIPE00VM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-17T10:04:19+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "泊原発3号機の再稼働 北海道電力が最終の使用前検査を来年2月開始",
+  "title_vi": "Điện lực Hokkaido bắt đầu kiểm tra cuối trước khi tái khởi động tổ máy số 3 nhà máy điện hạt nhân Tomari vào tháng 2 tới",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Công ty Điện lực Hokkaido sẽ bắt đầu đợt kiểm tra sử dụng cuối cùng đối với tổ máy số 3 nhà máy điện hạt nhân Tomari vào tháng 2 năm 2027. Đây là bước trong quá trình tái khởi động tổ máy này.",
+  "category": "khac",
+  "keywords": [
+   "Tomari",
+   "Điện lực Hokkaido",
+   "điện hạt nhân",
+   "Nhật Bản"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "abff40aca43ee367",
+  "url": "https://www.vietnamplus.vn/khoi-to-16-bi-can-trong-vu-bat-giu-hanh-ha-be-gai-mo-rong-dieu-tra-nhieu-toi-danh-nghiem-trong-post1155227.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T10:02:37+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Khởi tố 16 bị can trong vụ bắt giữ, hành hạ bé gái: Mở rộng điều tra nhiều tội danh nghiêm trọng",
+  "title_vi": "Khởi tố 16 bị can vụ bắt giữ, hành hạ bé gái ở TP Hồ Chí Minh",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Công an Thành phố Hồ Chí Minh phát hiện một bé gái sinh năm 2013 có nhiều vết bỏng, vết bầm tím tại một căn nhà ở phường Bình Trị Đông và đưa đi cấp cứu. Điều tra xác định khoảng 18 giờ ngày 23 tháng 11 năm 2026, Lê Huệ Băng rủ nhiều người bắt giữ nạn nhân, đưa về nhà đánh đập, hành hạ. Cơ quan điều tra còn làm rõ các hành vi môi giới mại dâm, mua dâm người dưới 18 tuổi và các tội liên quan ma túy, và đã khởi tố 16 bị can.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP Hồ Chí Minh",
+   "bé gái",
+   "khởi tố",
+   "Lê Huệ Băng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aff345831a27cbc8",
+  "url": "https://tass.com/pressreview/2236625",
+  "source_id": "tass",
+  "published_at": "2026-12-17T10:00:00+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Press review: Oil market adjusts to Hormuz blockade as Israel's new PM seeks policy shift",
+  "title_vi": "Điểm báo Nga: Thị trường dầu thích ứng với phong tỏa eo biển Hormuz, tân thủ tướng Israel muốn đổi chính sách",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, báo chí Nga đưa tin Nga và Ukraine vừa thực hiện cuộc trao đổi tù binh lớn nhất từ trước đến nay. Ngày 16 tháng 12, giai đoạn hai diễn ra tại Belarus, mỗi bên trao 502 tù binh, có sự chứng kiến của các đại diện Mỹ là Steve Witkoff và Jared Kushner. Dự kiến thêm 700 người sẽ được trao đổi trước cuối năm. Báo chí cũng nêu thị trường dầu mỏ toàn cầu đang thích ứng với việc phong tỏa eo biển Hormuz, có thể dẫn tới dư cung vào năm sau, còn chính phủ mới của Israel muốn định hình lại chính sách đối ngoại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "trao đổi tù binh",
+   "Hormuz",
+   "Israel"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "b6b3bad6c7bc8151",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T09:45:00+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+  "title_vi": "Giá LNG tăng vọt đẩy nhu cầu than toàn cầu lên mức kỷ lục mới",
+  "summary_vi": "Ngày 17 tháng 12, Cơ quan Năng lượng Quốc tế (IEA) công bố báo cáo Than 2026. Theo đó nhu cầu than toàn cầu năm 2026 dự kiến đạt mức cao kỷ lục 8,9 tỷ tấn do giá khí hóa lỏng LNG cao trong phần lớn năm, khiến nhiều nước nhập khẩu khí tăng phát điện than. Nhu cầu của Trung Quốc đi ngang, Ấn Độ tăng 7%, còn Mỹ giảm 8%. IEA cho rằng nhu cầu than có thể giảm dần trong năm năm tới nhưng triển vọng còn nhiều bất định.",
+  "category": "kinh-te",
+  "keywords": [
+   "IEA",
+   "than",
+   "LNG",
+   "Ấn Độ",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "303633f182ba3865",
+  "url": "https://tass.com/world/2236711",
+  "source_id": "tass",
+  "published_at": "2026-12-17T09:39:42+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Iran’s blockade failed to create changes expected by initiators — Belarusian president",
+  "title_vi": "Tổng thống Belarus: Phong tỏa Iran không tạo ra thay đổi như phía khởi xướng mong đợi",
+  "summary_vi": "Ngày 17 tháng 12, tại Đại hội Nhân dân Belarus lần thứ 7, Tổng thống Alexander Lukashenko nói việc phong tỏa Iran không mang lại biến động trong xã hội Iran như những người khởi xướng kỳ vọng. Ông cho rằng người dân còn đoàn kết hơn quanh lãnh đạo và kịch bản tương tự cũng thất bại với Cuba. Về Venezuela, ông nói khủng hoảng quanh vụ bắt cóc Tổng thống Maduro vẫn tiếp diễn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lukashenko",
+   "Iran",
+   "phong tỏa",
+   "Cuba",
+   "Venezuela"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "e5083af82f23f167",
+  "url": "https://tass.com/politics/2236713",
+  "source_id": "tass",
+  "published_at": "2026-12-17T09:38:50+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Russian forces strike two bridges in Ukraine’s Zaporozhye, bulk carrier in Black Sea",
+  "title_vi": "Nga tuyên bố đánh hai cây cầu ở Zaporozhye và một tàu chở hàng ở Biển Đen",
+  "summary_vi": "Theo Bộ Quốc phòng Nga, sáng 17 tháng 12, lực lượng Nga dùng máy bay không người lái tấn công hai cây cầu ở thành phố Zaporozhye, Ukraine, mà Nga cho là dùng để vận chuyển vũ khí cho quân đội Ukraine. Bộ này cũng nói một tàu chở hàng khô chở vũ khí bị đánh trúng ở phía tây nam thành phố Odessa trên Biển Đen. Phía Ukraine cho biết lưới điện ở vùng Vinnitsa bị hư hại, và có một vụ nổ ở thành phố Rovno.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Zaporozhye",
+   "Biển Đen"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "758cd8ec5a2ea30b",
+  "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
+  "source_id": "scmp",
+  "published_at": "2026-12-17T09:30:07+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "Chinese investment in East Timor declines after offshore field runs out of gas: analysts",
+  "title_vi": "Đầu tư của Trung Quốc vào Đông Timor giảm sau khi mỏ khí ngoài khơi cạn kiệt",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, vốn đầu tư từ Trung Quốc vào Đông Timor năm ngoái đạt 22,2 triệu USD, giảm từ 37,6 triệu USD năm 2024 và 39,9 triệu USD năm 2023, theo ngân hàng trung ương nước này. Các nhà phân tích cho biết một số nhà đầu tư mất hứng thú sau khi mỏ khí Bayu-Undan cạn kiệt, nhưng Trung Quốc vẫn được kỳ vọng tiếp tục giúp nước này cải thiện hạ tầng cơ bản.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đông Timor",
+   "Trung Quốc",
+   "đầu tư",
+   "Bayu-Undan"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4ba9d2217a2578ae",
   "url": "https://vtv.vn/eu-de-xuat-cam-dung-ai-de-sa-thai-hoac-ky-luat-nhan-vien-100261216152053095.htm",
   "source_id": "vtv",
@@ -329,6 +660,36 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50RGY3YlZzOXM0c1ZQMXVpNW5iaHd6WmNGQTY0d1BIY2xaWEE2NU9pNUwxUzhidFRVY1lpaVZvcVRZQjA3SG5KYlFTaWR6MXVLNU9xd2psR3J5UQ?oc=5",
     "title_orig": "BREAKING NEWS: Philippine vice president set to be convicted in impeachment trial"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/pho-tong-thong-philippines-sara-duterte-bi-phe-truat-18526121716433553.htm",
+    "title_orig": "Phó tổng thống Philippines Sara Duterte bị phế truất"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/pho-tong-thong-philippines-bi-phe-truat-20261217161929530.htm",
+    "title_orig": "Phó Tổng thống Philippines bị phế truất"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2FJaVlEUUw4dVh6dXpUNGJKcVlhZnJveUo3V2NSNzdvZEk3Y2E3V3dVdDZ3bDNVMnRNYW91Si12MlZqNGo0VWZNNUlJOEYzemdPRXdLLTEya2s2WjJVUWNMVHZMaFF0d3pEZDlRTUVrXy1GNGhQOGZaamtxekV1VUVZb3dzQQ?oc=5",
+    "title_orig": "Philippine Vice President Sara Duterte is impeached and barred from running for president"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+    "title_orig": "Philippines votes to impeach Vice President Sara Duterte"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office",
+    "title_orig": "Philippine Senate convicts Sara Duterte, removes her from office"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDK324HVDKUHBI024M.html?ref=rss",
+    "title_orig": "フィリピン副大統領、弾劾裁判で有罪 父ドゥテルテ氏はICCで公判"
    }
   ],
   "focus": false,
@@ -357,6 +718,39 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
+ },
+ {
+  "id": "012603606eedda01",
+  "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-17T09:07:21+00:00",
+  "fetched_at": "2026-12-17T10:27:22.684650+00:00",
+  "title_orig": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
+  "title_vi": "Các bộ trưởng mới của Israel nói gì về Gaza và nhà nước Palestine",
+  "summary_vi": "Theo tin đăng ngày 17 tháng 12, Al Jazeera tổng hợp những phát ngôn của các bộ trưởng trong chính phủ mới của Israel, từ kêu gọi bỏ đói Gaza đến bác bỏ nhà nước Palestine. Cùng thời điểm, AP và CNN đưa tin chính phủ mới đang đảo ngược một số chính sách thời ông Netanyahu và muốn cải thiện hình ảnh quốc tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "chính phủ mới",
+   "Gaza",
+   "Palestine"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE?oc=5",
+    "title_orig": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdTFlQTVhRU5ubUVXTDg5U1BCUkpyZGpycHFVTWpiQTYwSVBKcWJtUjJ1dk1jaDREak9hajhKekV4OXVXc2NnYldhQUVDeG1vZWZscFhDTGJ6S0xLN3haVlVxMXJ3WjBOU0xjRDVKTHFXUm4xS0R3alpvM1RXR2xGTzduWVBvUENQTm1nTW92UElOTGI3YmJqSEVPcnk?oc=5",
+    "title_orig": "Following the Netanyahu era, Israel’s new government is hoping to reset its global image. Will it work?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Al Jazeera (Qatar) tập trung vào các phát ngôn gay gắt của từng bộ trưởng về Gaza và nhà nước Palestine. AP và CNN (Mỹ) nhấn mạnh việc chính phủ mới đảo ngược một số chính sách của ông Netanyahu và nỗ lực xóa bỏ sự cô lập, làm mới hình ảnh quốc tế; CNN đặt thêm câu hỏi liệu nỗ lực này có hiệu quả không."
  },
  {
   "id": "d507e80af4fd7878",
@@ -2800,6 +3194,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/giai-doan-gia-hoa-dan-so-voi-toc-do-nhanh-tao-ap-luc-len-an-sinh-xa-hoi-post1155167.vnp",
     "title_orig": "Giai đoạn già hóa dân số với tốc độ nhanh tạo áp lực lên an sinh xã hội"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tuoi-tho-cua-nguoi-viet-nam-tang-nhung-muc-sinh-thap-gia-hoa-nhanh-100261217145934553.htm",
+    "title_orig": "Tuổi thọ của người Việt Nam tăng nhưng mức sinh thấp, già hóa nhanh"
    }
   ],
   "focus": false,
@@ -7431,6 +7830,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5",
     "title_orig": "Rupee set to retreat on Fed-driven dollar rally, higher oil"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/unternehmen/iran-krieg-oelpreis-steigt-wieder-auf-fast-90-dollar-a-24f2f9ea-0463-4a33-9f62-56afaeb4a804#ref=rss",
+    "title_orig": "Iran-Krieg: Ölpreis steigt wieder auf fast 90 Dollar"
    }
   ],
   "focus": true,
