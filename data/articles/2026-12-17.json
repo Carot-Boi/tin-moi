@@ -175,6 +175,21 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
     "title_orig": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/bo-truong-thuong-mai-my-phan-ung-gay-gat-khi-dieu-tran-ve-be-boi-lien-quan-nvidia-10026121723123276.htm",
+    "title_orig": "Bộ trưởng Thương mại Mỹ phản ứng gay gắt khi điều trần về bê bối liên quan Nvidia"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/17/nvidia-au-congres-le-ministre-du-commerce-americain-howard-lutnick-se-defend-de-laxisme_6822592_3210.html",
+    "title_orig": "Nvidia : au Congrès, le ministre du commerce américain, Howard Lutnick, se défend de « laxisme »"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huangs-ex-geliebte-soll-offenbar-angeklagt-werden-a-1fe8bdc1-e3c6-412f-814f-78b69be240ce#ref=rss",
+    "title_orig": "Jensen Huangs Ex-Geliebte soll offenbar angeklagt werden"
    }
   ],
   "focus": false,
@@ -1715,6 +1730,16 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDK4Q1FVDKUHBI02SM.html?ref=rss",
     "title_orig": "欧州中銀が0.25%の追加利上げ 2会合ぶり、長引く燃料高を警戒"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5",
+    "title_orig": "European Central Bank raises rates by a quarter point to contain inflation from Iran war"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
+    "title_orig": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »"
    }
   ],
   "focus": false,
