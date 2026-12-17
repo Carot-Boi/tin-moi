@@ -1,5 +1,484 @@
 [
  {
+  "id": "49e460c09ed51ce6",
+  "url": "https://vtv.vn/nga-dua-ten-lua-dan-dao-lien-luc-dia-vao-gieng-phong-100261217182555613.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-17T23:27:31.901037+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Nga đưa tên lửa đạn đạo liên lục địa vào giếng phóng",
+  "title_vi": "Nga đưa tên lửa đạn đạo liên lục địa RS-24 Yars vào giếng phóng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ Quốc phòng Nga công bố hình ảnh đưa tên lửa đạn đạo liên lục địa RS-24 Yars vào giếng phóng ngầm. Đây là một trong những loại tên lửa chủ lực của lực lượng hạt nhân chiến lược trên bộ của Nga, có thể tấn công đồng thời nhiều mục tiêu. Theo Bộ Quốc phòng Nga, việc trang bị này nằm trong kế hoạch hiện đại hóa lực lượng tên lửa chiến lược nhằm tăng cường năng lực răn đe hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "RS-24 Yars",
+   "tên lửa liên lục địa",
+   "Bộ Quốc phòng Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "53641b2c5c212233",
+  "url": "https://www.vietnamplus.vn/nhin-lai-1-nam-giam-lai-suat-dong-hanh-cung-doanh-nghiep-post1155299.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T23:23:31+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Nhìn lại 1 năm giảm lãi suất, đồng hành cùng doanh nghiệp",
+  "title_vi": "Nhìn lại một năm giảm lãi suất, đồng hành cùng doanh nghiệp",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, năm 2026 ngành ngân hàng Việt Nam coi giảm chi phí vốn cho người dân và doanh nghiệp là nhiệm vụ trọng tâm. Từ chỉ đạo của tân Thống đốc Ngân hàng Nhà nước đến các giải pháp hỗ trợ thanh khoản, điều chỉnh cơ chế tín dụng, nhiều biện pháp đã được triển khai nhằm đưa mặt bằng lãi suất đi xuống. Bài viết điểm lại kết quả của những nỗ lực này.",
+  "category": "tai-chinh",
+  "keywords": [
+   "lãi suất",
+   "Ngân hàng Nhà nước",
+   "doanh nghiệp",
+   "tín dụng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f9a30dc71e7414e8",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkptRi1PTmllRzQ5eUhWa1lCQXhoT0FTUThuc21sMGtwUU94YTBlTjhCNHhlN2JYeFM5SFpKcHNEbkdRZnlKb041S3h1Z05WMFdQbFNMaHpHRGNBc09fQlZhbzlHTWVQUG1Tam5UcXZTWXRXYVY1MjMta1hOSGV3V3Z0cW9rNnpGaURjN2pXdGo3eEhxU1hzMHBCTlhmX2Vva2ZBZ2R5bGNOcTczRl9jUFVaczZtc01IR21kYkM1b18zUmdvbnQ0QjM0MA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T23:18:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 18/12: Dầu thế giới tăng hơn 4%, xăng trong nước giảm sâu",
+  "title_vi": "Giá xăng dầu ngày 18/12: dầu thế giới tăng hơn 4%, xăng trong nước giảm sâu",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, giá dầu thế giới tăng hơn 4%. Trong khi đó, giá xăng trong nước giảm sâu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu thế giới",
+   "xăng trong nước"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "a1bd96731a7d241d",
+  "url": "https://www.vietnamplus.vn/khong-khi-lanh-manh-tran-xuong-phia-nam-vung-nui-bac-bo-co-noi-duoi-6-do-c-post1155298.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T23:17:03+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Không khí lạnh mạnh tràn xuống phía Nam, vùng núi Bắc Bộ có nơi dưới 6 độ C",
+  "title_vi": "Không khí lạnh mạnh tràn xuống phía Nam, vùng núi Bắc Bộ có nơi dưới 6 độ C",
+  "summary_vi": "Theo Trung tâm Dự báo Khí tượng Thủy văn Quốc gia, sáng sớm 18 tháng 12, bộ phận không khí lạnh mạnh đang di chuyển xuống phía Nam. Từ ngày 19 tháng 12, Bắc Bộ rét đậm, rét hại, nhiệt độ thấp nhất phổ biến 8 đến 11 độ C, vùng núi có nơi dưới 6 độ C. Thanh Hóa, Nghệ An rét đậm từ đêm 19 tháng 12. Từ đêm 19 đến 21 tháng 12, khu vực từ Nghệ An đến Đà Nẵng có mưa, có nơi mưa to đến rất to. Trên biển gió Đông Bắc mạnh, sóng cao, biển động mạnh.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "rét đậm",
+   "Bắc Bộ",
+   "thời tiết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7c6e4d5deaa07c63",
+  "url": "https://thanhnien.vn/cac-nuoc-tang-cuong-bao-ve-tre-em-truoc-nguy-co-tu-mang-xa-hoi-va-ai-185261217154359774.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T23:12:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Tăng cường bảo vệ trẻ em trước mạng xã hội và AI",
+  "title_vi": "Tăng cường bảo vệ trẻ em trước mạng xã hội và AI",
+  "summary_vi": "Ngày 17 tháng 12, chính phủ Ý ban hành lệnh cấm trẻ em dưới 13 tuổi có tài khoản mạng xã hội. Trẻ 13 đến 14 tuổi chỉ được dùng qua tài khoản liên kết với cha mẹ, từ 15 tuổi được mở tài khoản độc lập. Pháp điều chỉnh dự luật cấm trẻ dưới 15 tuổi dùng mạng xã hội, dự kiến áp dụng từ ngày 1 tháng 4 năm 2027. Cùng ngày 17 tháng 12, Google đồng ý nộp phạt 1 tỷ USD cho Ủy ban Thương mại Liên bang Mỹ vì bật mặc định tính năng AI cho tài khoản trẻ dưới 13 tuổi khi chưa có sự đồng ý của phụ huynh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "mạng xã hội",
+   "trẻ em",
+   "Ý",
+   "Pháp",
+   "Google"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef5342ea739b95d0",
+  "url": "https://www.vietnamplus.vn/pho-cap-va-cap-mien-phi-chu-ky-so-ca-nhan-cho-toan-dan-post1155274.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T23:10:02+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Phổ cập và cấp miễn phí chữ ký số cá nhân cho toàn dân",
+  "title_vi": "Phổ cập và cấp miễn phí chữ ký số cá nhân cho toàn dân",
+  "summary_vi": "Ngày 16 tháng 12, Thủ tướng ban hành Quyết định 2461/QĐ-TTg phê duyệt Đề án cấp chữ ký số tập trung trên nền tảng định danh quốc gia VNeID giai đoạn 2026–2030, tầm nhìn đến 2035. Mục tiêu đến năm 2030, 100% công dân đủ điều kiện được cấp miễn phí chữ ký số. Toàn bộ dịch vụ công trực tuyến có yêu cầu ký xác nhận sẽ tích hợp ký số thay chữ ký tay. Đề án cũng đặt mục tiêu công nhận lẫn nhau về chữ ký số xuyên biên giới.",
+  "category": "thoi-su",
+  "keywords": [
+   "chữ ký số",
+   "VNeID",
+   "Thủ tướng",
+   "chuyển đổi số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c648068fd1209f25",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Britains-Five-Day-Gas-Buffer-Leaves-It-Exposed-to-a-Winter-Energy-Shock.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock",
+  "title_vi": "Kho khí đốt chỉ đủ năm ngày khiến Anh dễ tổn thương trước cú sốc năng lượng mùa đông",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Anh có lượng khí đốt dự trữ chỉ đủ dùng khoảng năm ngày theo mức tiêu thụ gần đây. Lượng dự trữ khoảng 12 terawatt giờ tính đến ngày 15 tháng 12. Lượng khí hóa lỏng nhập về cảng lớn nhất đã tăng lên mức cao nhất kể từ cuộc khủng hoảng năng lượng năm 2022, giúp giá khí đốt châu Âu xuống dưới 70 euro một megawatt giờ lần đầu từ tháng 9. Tuy nhiên, đợt lạnh hoặc nhu cầu châu Á tăng có thể khiến các chuyến hàng đổi hướng và Anh phải trả giá cao hơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Anh",
+   "khí đốt",
+   "LNG",
+   "năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7db05ce53b189f2c",
+  "url": "https://dantri.com.vn/kinh-doanh/14-ngan-hang-trung-uong-lon-tang-lai-suat-hon-30-lan-trong-nam-2026-20261217230025932.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "14 ngân hàng trung ương lớn tăng lãi suất hơn 30 lần trong năm 2026",
+  "title_vi": "14 ngân hàng trung ương lớn tăng lãi suất hơn 30 lần trong năm 2026",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, thống kê của BeInCrypto công bố ngày 14 tháng 12 cho thấy 14 trong 20 ngân hàng trung ương lớn đã tăng lãi suất năm 2026, với tổng cộng 32 lần điều chỉnh. Ngân hàng Trung ương châu Âu vừa tăng lãi suất lần thứ ba trong năm vào ngày 17 tháng 12. Australia tăng 5 lần, tổng 125 điểm cơ bản, đưa lãi suất lên 4,85%. Chỉ có Brazil, Nga, Thổ Nhĩ Kỳ và Mexico nới lỏng chính sách.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân hàng trung ương",
+   "lãi suất",
+   "ECB",
+   "lạm phát"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d9cc8f11f2458e5e",
+  "url": "https://thanhnien.vn/lai-suat-cho-vay-mua-nha-van-neo-cao-185261217213913272.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Lãi suất cho vay mua nhà vẫn neo cao",
+  "title_vi": "Lãi suất cho vay mua nhà vẫn neo cao",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, khảo sát đầu tháng 12 cho thấy lãi vay mua nhà tại các ngân hàng vẫn ở mức cao, khiến giao dịch bất động sản trầm lắng dù đang cao điểm cuối năm. TPBank tư vấn lãi cố định 11,9% một năm trong 12 tháng đầu. Vietcombank áp dụng 9% một năm trong 12 tháng đầu, còn BIDV có các gói từ 9% đến 10%. Nhiều khách vay bị đẩy lãi thả nổi lên 14,5 đến 15,5% một năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "lãi suất vay mua nhà",
+   "ngân hàng",
+   "bất động sản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ead5f745e2880758",
+  "url": "https://thanhnien.vn/nghich-ly-thieu-lao-dong-va-that-nghiep-cung-tang-185261217212448407.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Nghịch lý thiếu lao động và thất nghiệp cùng tăng",
+  "title_vi": "Nghịch lý thiếu lao động và thất nghiệp cùng tăng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, số liệu của Cục Thống kê cho thấy đến quý 3 năm 2026, cả nước có khoảng 1,6 triệu thanh niên từ 15 đến 24 tuổi không việc làm, không học tập, không đào tạo, chiếm 11,2% tổng số thanh niên. Con số này tăng thêm 195.100 người sau một quý. Trong khi đó nhiều ngành vẫn thiếu lao động, và tỷ lệ lao động có bằng cấp, chứng chỉ mới đạt 30,4%.",
+  "category": "thoi-su",
+  "keywords": [
+   "thanh niên",
+   "thất nghiệp",
+   "thiếu lao động",
+   "Cục Thống kê"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "956a3533914785aa",
+  "url": "https://dantri.com.vn/kinh-doanh/trung-quoc-gom-vang-25-thang-lien-tiep-kho-du-tru-vuon-len-thu-3-the-gioi-20261217223955022.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Trung Quốc gom vàng 25 tháng liên tiếp, kho dự trữ vươn lên thứ 3 thế giới",
+  "title_vi": "Trung Quốc mua vàng tháng thứ 25 liên tiếp, dự trữ có thể đứng thứ 3 thế giới",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Ngân hàng Nhân dân Trung Quốc mua thêm gần 20 tấn vàng trong tháng 11, tháng thứ 25 liên tiếp tăng dự trữ. Tổng lượng nắm giữ đạt khoảng 2.455 tấn, nhiều khả năng đưa Trung Quốc lên thứ 3 thế giới, sau Mỹ và Đức. Tuy vậy, vàng mới chiếm khoảng 8% tổng dự trữ của nước này, trong khi dự trữ ngoại hối khoảng 3.384 tỷ USD. Trong 9 tháng đầu năm 2026, các ngân hàng trung ương mua ròng 675 tấn vàng, nhưng Nga bán ra 72 tấn và Ngân hàng Dự trữ Úc bán khoảng 36 tấn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trung Quốc",
+   "dự trữ vàng",
+   "Ngân hàng Nhân dân Trung Quốc",
+   "Hội đồng Vàng Thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40a1edf296706785",
+  "url": "https://thanhnien.vn/giam-mon-hoc-lua-chon-o-cap-thpt-co-thu-hep-co-hoi-cua-hoc-sinh-185261217181418641.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Giảm môn học lựa chọn ở cấp THPT có thu hẹp cơ hội của học sinh?",
+  "title_vi": "Giảm môn học lựa chọn ở cấp THPT có thu hẹp cơ hội của học sinh?",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Ban Chỉnh sửa Chương trình giáo dục phổ thông 2018 giải thích đề xuất giảm số môn học lựa chọn ở THPT. Có hai phương án: học sinh chọn 3 hoặc 4 môn. GS Lê Anh Vinh cho biết việc rà soát không nhằm thu hẹp quyền lựa chọn mà để tổ chức lựa chọn thực chất, khả thi hơn. Ông nhấn mạnh đây là đề xuất chuyên môn, chưa phải quyết định cuối cùng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Chương trình giáo dục phổ thông 2018",
+   "THPT",
+   "môn học lựa chọn",
+   "Lê Anh Vinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d035ca0ec2816635",
+  "url": "https://dantri.com.vn/kinh-doanh/tong-thu-ky-vifores-nganh-go-dat-muc-tieu-xuat-khau-vuot-20-ty-usd-nam-2027-20261217170821416.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-17T23:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Tổng Thư ký VIFORES: Ngành gỗ đặt mục tiêu xuất khẩu vượt 20 tỷ USD năm 2027",
+  "title_vi": "Ngành gỗ đặt mục tiêu xuất khẩu vượt 20 tỷ USD năm 2027",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, ông Ngô Sỹ Hoài, Phó Chủ tịch kiêm Tổng Thư ký Hiệp hội Gỗ và Lâm sản Việt Nam, cho biết ngành gỗ hướng tới mốc xuất khẩu 20 tỷ USD vào năm 2027. Trong 11 tháng năm 2026, xuất khẩu gỗ và sản phẩm gỗ đạt 16,63 tỷ USD, tăng 7% so với cùng kỳ. Xuất khẩu sang Mỹ giảm 1,9%, nhưng sang Trung Quốc đạt 2,39 tỷ USD, tăng 32%, và sang Nhật Bản đạt 2,07 tỷ USD, tăng 5,8%. Hiệp hội kỳ vọng việc kết thúc đàm phán Hiệp định ART sẽ củng cố niềm tin kinh doanh.",
+  "category": "kinh-te",
+  "keywords": [
+   "ngành gỗ",
+   "xuất khẩu",
+   "VIFOREST",
+   "Hiệp định ART",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "a70f9e6512e3af91",
+  "url": "https://www.vietnamplus.vn/nam-2026-xuat-khau-nong-lam-thuy-san-dat-muc-cao-ky-luc-post1155296.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-17T22:59:46+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Năm 2026, xuất khẩu nông, lâm, thủy sản đạt mức cao kỷ lục",
+  "title_vi": "Năm 2026, xuất khẩu nông, lâm, thủy sản đạt mức cao kỷ lục",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, xuất khẩu nông, lâm, thủy sản của Việt Nam năm 2026 ước đạt 75 tỷ USD, vượt mục tiêu 74,2 tỷ USD. Lâm sản ước đạt 19,3 tỷ USD, thủy sản 12,4 tỷ USD, rau quả 10,1 tỷ USD, hạt điều 5,18 tỷ USD, gạo 4 tỷ USD và cao su 3,26 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất khẩu",
+   "nông sản",
+   "thủy sản",
+   "lâm sản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "914b9f61fafd37df",
+  "url": "https://tass.com/economy/2237445",
+  "source_id": "tass",
+  "published_at": "2026-12-17T22:52:08+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Bank of Russia to decide on key rate",
+  "title_vi": "Ngân hàng Trung ương Nga họp quyết định lãi suất chủ chốt",
+  "summary_vi": "Ngày 18 tháng 12, Hội đồng quản trị Ngân hàng Trung ương Nga họp phiên cuối năm để quyết định lãi suất chủ chốt. Cả 21 tổ chức được hãng tin TASS khảo sát đều dự báo lãi suất giữ ở mức 14% một năm, lần thứ ba liên tiếp. Các chuyên gia nêu lý do gồm giá cơ bản tăng nhanh, giá nhiên liệu tăng, kỳ vọng lạm phát của hộ gia đình cao và tín dụng doanh nghiệp phục hồi. Ở phiên họp ngày 23 tháng 10, ngân hàng giữ nguyên lãi suất và nâng dự báo lạm phát năm 2026 lên 7,1–7,6%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nga",
+   "lãi suất",
+   "lạm phát",
+   "TASS"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "75eef53bd9edfaf6",
+  "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says",
+  "source_id": "france24",
+  "published_at": "2026-12-17T22:46:56+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Members of Cuba’s government seek US help to leave country, official says",
+  "title_vi": "Một số thành viên chính quyền Cuba tìm sự giúp đỡ của Mỹ để rời nước",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Việt Nam), tin cho biết một quan chức Mỹ nói với AFP hôm thứ Năm 17 tháng 12 rằng một số thành viên chính quyền Cuba đã tiếp cận Washington để nhờ giúp đảm bảo lối thoát an toàn ra khỏi nước. Theo các báo Mỹ, chính quyền Tổng thống Donald Trump đang cân nhắc thúc ép giới lãnh đạo Cuba lưu vong hoặc hành động quân sự trước cuối năm. Ông Trump hạ thấp các tin về quyết định sắp tới nhưng nói Cuba đang \"gặp khó khăn nghiêm trọng\". Chủ tịch Cuba Miguel Diaz-Canel cảnh báo các đe dọa xâm lược là có thật và ngày càng tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Donald Trump",
+   "Diaz-Canel"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaGZmbTF0T19KbVltYnZjUkp3QUxDNURGN3QxTVVQQzNSOWdzeWFaQTRUNWJkdUNSYTVRb2FFMzlBeFZVRVdJdjBmcTdTUG5WSTBJNWplX1JJUmstb1VjY05rVmxUcFdMR3h2Z0RxR0xJWHNpdTRGUmJUMGEtU0NhTWpoRzI4UU1MenZsejBR?oc=5",
+    "title_orig": "High-level military planning is underway for a potential US operation in Cuba, sources say"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ec4db9c77afd07a5",
+  "url": "http://www.asahi.com/articles/ASVDK7G86VDKUHBI006M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-17T22:31:41+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "NYダウ1000ドル超上昇、エヌビディア11％高 AI関連に買い",
+  "title_vi": "Dow Jones tăng hơn 1.000 điểm, Nvidia tăng 11% nhờ lực mua cổ phiếu liên quan AI",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, chỉ số Dow Jones của Phố Wall tăng hơn 1.000 USD điểm, cổ phiếu Nvidia tăng 11% do lực mua vào nhóm cổ phiếu liên quan trí tuệ nhân tạo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Dow Jones",
+   "Nvidia",
+   "Phố Wall",
+   "AI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eff64a165832b79b",
+  "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-17T22:13:02+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+  "title_vi": "Cảnh sát khám xét trụ sở đảng cực hữu Vox của Tây Ban Nha trong cuộc điều tra gian lận ngân sách EU",
+  "summary_vi": "Ngày 17 tháng 12, cảnh sát Tây Ban Nha vào trụ sở đảng cực hữu Vox ở Madrid sau khi Viện Công tố châu Âu cho biết đang điều tra khả năng gian lận ngân sách Liên minh châu Âu, biển thủ công quỹ và giả mạo giấy tờ. Một ngày trước đó, công tố trưởng đã đề nghị dỡ quyền miễn trừ của nghị sĩ châu Âu Jorge Buxadé của Vox. Vox cho biết sẽ hợp tác đầy đủ nhưng bất ngờ vì cảnh sát được điều đến. Sự việc diễn ra khi Vox đang đàm phán lập liên minh cầm quyền với Đảng Nhân dân sau cuộc bầu cử tháng trước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vox",
+   "Tây Ban Nha",
+   "Viện Công tố châu Âu",
+   "Buxadé"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+    "title_orig": "Spanish police raid Vox headquarters in EU fraud investigation"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/espana/2026-12-17/buxade-tras-el-registro-de-vox-si-me-hubiesen-avisado-hubiese-entregado-la-documentacion-y-ya-esta.html",
+    "title_orig": "Buxadé, tras el registro de Vox: “Si me hubiesen avisado, hubiese entregado la documentación y ya está”"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "BBC (Anh) và France 24 (Pháp) đưa tin về việc cảnh sát khám xét trụ sở Vox trong cuộc điều tra gian lận của EU, BBC đặt sự việc trong bối cảnh Vox đang đàm phán liên minh và nhắc tới vụ tương tự với đảng của bà Marine Le Pen. El País (Tây Ban Nha) chọn đưa lời ông Buxadé nói rằng nếu được báo trước, đảng đã nộp tài liệu."
+ },
+ {
+  "id": "2287ba13a572fe50",
+  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/AI-Cuts-Fusion-Plasma-Analysis-From-Hours-to-Seconds.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T22:00:00+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
+  "title_vi": "AI rút ngắn phân tích plasma nhiệt hạch từ hàng giờ xuống vài giây",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, các nhà nghiên cứu của Phòng thí nghiệm Vật lý Plasma Princeton thuộc Bộ Năng lượng Mỹ, General Atomics và Đại học Princeton phát triển công cụ học máy để phân tích dữ liệu plasma. Công cụ xử lý dữ liệu từ các thí nghiệm tại cơ sở nhiệt hạch DIII-D. Thời gian phân tích mỗi lần phóng giảm từ vài giờ xuống vài giây, cho phép phân tích hàng loạt hàng nghìn lần phóng trong hơn 12 năm.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "nhiệt hạch",
+   "trí tuệ nhân tạo",
+   "plasma",
+   "Princeton"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "13b04df22e92ba1e",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYUp4QjVGODNNWkhmbExqYzBYMmZOVFhYcTJvZE9MZ09GVW13NVdyWGhTOXdScXhBMGhIdDRoV1c5WnlBRS1vVU9iN2Nobk1HckVud2xYNTBHUE0zUFhpVVQxV2ppTGJqVGUtREpLWnlMbk1zRnJ3d3JfcWdNR244Tkd6STBPRnNXSklDUGpWUlJLNjZZZEItbWJTVzFVdzdtX2tzQnNHVEJpQQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T21:55:12+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "EXCLUSIVE: ICE plans Christmas crackdown in Texas before Democrats take office",
+  "title_vi": "Reuters: Cơ quan ICE lên kế hoạch tăng cường truy quét ở Texas dịp Giáng sinh",
+  "summary_vi": "Theo tin độc quyền của Reuters đăng ngày 18 tháng 12, Cơ quan Thực thi Di trú và Hải quan Mỹ (ICE) lên kế hoạch chiến dịch truy quét dịp Giáng sinh tại Texas, trước khi các đảng viên Dân chủ nhậm chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "ICE",
+   "Texas",
+   "Reuters",
+   "di trú"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "742db168d6f3c763",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-17T21:38:33+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "US in early talks to send oil to China for refining, energy secretary says",
+  "title_vi": "Mỹ bước đầu thảo luận gửi dầu sang Trung Quốc để lọc, theo Bộ trưởng Năng lượng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ trưởng Năng lượng Mỹ cho biết Mỹ đang trong giai đoạn đầu thảo luận về việc gửi dầu sang Trung Quốc để lọc dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "dầu mỏ",
+   "lọc dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9807ba0f80ad0ec0",
   "url": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
   "source_id": "scmp",
@@ -337,6 +816,28 @@
   "perspectives": null
  },
  {
+  "id": "037af69a597340f3",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T20:28:56+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+  "title_vi": "Ông Trump nói 'cho đến nay thất vọng' với ông Warsh của Fed, cho rằng giảm lãi suất giúp trả nợ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters đưa tin Tổng thống Mỹ Donald Trump nói ông thất vọng cho đến nay với ông Warsh của Cục Dự trữ Liên bang Mỹ. Ông Trump cũng cho rằng việc cắt giảm lãi suất có thể giúp trả bớt nợ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Donald Trump",
+   "Warsh",
+   "Fed",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c66bfe60f30548a3",
   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
   "source_id": "aljazeera",
@@ -443,7 +944,13 @@
    "thiếu nhiên liệu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFBDZHBKLUtoZGZNX0N1aXZkZFNnemFQbW1pVGlFcVBBMUNTWXl4a1RVN3hsTUtPanRQZ1F2SzBwbi10ZmJ1TWs0U1R0QVhZRmNhYlZ5M1M3N2JWSDdtUkpMaGtaUDFUbTB2dDlxZ0hLQzNoT3h1MmptX2dpbzVvRDlEaF9tTTNmQmgzbFY3LWdGaFVjTkZCbEVKdkowa09mUG1iUGtVaGIyZGRzR1E?oc=5",
+    "title_orig": "EXCLUSIVE: Russian oil refining remains at post-Soviet lows, sources say"
+   }
+  ],
   "focus": true,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -637,6 +1144,11 @@
     "source_id": "theverge",
     "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
     "title_orig": "Congress found a guy they’re madder at than Jensen Huang"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+    "title_orig": "Lutnick grilled in US Senate over Nvidia scandal"
    }
   ],
   "focus": false,
@@ -980,6 +1492,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
     "title_orig": "US House votes to approve Chinese car ban, sends to Trump"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
+    "title_orig": "Le Congrès américain interdit l’importation de voitures chinoises"
    }
   ],
   "focus": false,
@@ -1255,6 +1772,28 @@
   "related": [],
   "focus": false,
   "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "4f2eaddd66072282",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-17T17:42:28+00:00",
+  "fetched_at": "2026-12-17T23:27:30.491441+00:00",
+  "title_orig": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+  "title_vi": "Ngân hàng Anh giữ lãi suất, ECB tăng lãi suất: khả năng chính sách tách khỏi Fed",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters cho biết việc Ngân hàng trung ương Anh tạm dừng thay đổi lãi suất và Ngân hàng Trung ương châu Âu tăng lãi suất mở ra khả năng chính sách tiền tệ của các nước này đi khác hướng với Cục Dự trữ Liên bang Mỹ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Anh",
+   "ECB",
+   "Fed",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
