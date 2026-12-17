@@ -1,5 +1,225 @@
 [
  {
+  "id": "34d4853a79e9c50f",
+  "url": "https://tass.com/defense/2237417",
+  "source_id": "tass",
+  "published_at": "2026-12-17T20:26:51+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "IN BRIEF: Russian defense chief on course of special op, Kiev’s losses, NATO threats",
+  "title_vi": "Bộ trưởng Quốc phòng Nga Belousov tổng kết chiến dịch quân sự và đe dọa từ NATO",
+  "summary_vi": "Ngày 17 tháng 12, tại phiên họp tổng kết của Bộ Quốc phòng Nga, Bộ trưởng Andrey Belousov cho biết năm 2026 quân đội Nga đã chiếm 8.352 km vuông lãnh thổ và hơn 300 khu dân cư, trong đó có 12 thành phố như Konstantinovka, Orekhov và Dobropolye. Ông nói Ukraine mất hơn 440.000 binh sĩ và hơn 260.000 thiết bị trong năm 2026. Ông cũng cho rằng Nga phải ngăn chặn việc phong tỏa vùng Kaliningrad và làm thất bại kế hoạch xâm nhập vũ trang của NATO. Đây là số liệu do phía Nga công bố, theo hãng tin TASS.",
+  "category": "the-gioi",
+  "keywords": [
+   "Belousov",
+   "Nga",
+   "Ukraine",
+   "NATO",
+   "Kaliningrad"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "5783eb4aec3300c7",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T20:00:00+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
+  "title_vi": "Các nhà máy lọc dầu Nga chạy khoảng một nửa công suất, thiếu nhiên liệu trầm trọng hơn",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, các nhà máy lọc dầu của Nga trong tháng 12 vẫn chỉ xử lý dầu thô ở mức khoảng một nửa công suất danh định. Có tới 10 trong 35 nhà máy lớn đã ngừng hoạt động sau các đợt tấn công bằng máy bay không người lái của Ukraine. Hai nguồn trong ngành nói với Reuters rằng sản lượng lọc trung bình nửa đầu tháng 12 là 3,3 triệu thùng mỗi ngày, gần như không đổi so với tháng 11. Tình trạng thiếu xăng dầu khiến các hãng như Rosneft, Gazprom Neft và Tatneft hạn chế bán lẻ, còn chính phủ Nga yêu cầu tiếp tục nhập khẩu sản phẩm lọc dầu. Cơ quan Năng lượng Quốc tế cho biết sản lượng dầu thô của Nga tháng 11 giảm khoảng 760.000 thùng mỗi ngày, xuống 8,06 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "lọc dầu",
+   "Ukraine",
+   "thiếu nhiên liệu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8b8d7dfcef69f97e",
+  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Frances-84-Billion-Nuclear-Bet-Comes-With-a-Catch.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-17T20:00:00+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "France’s €84 Billion Nuclear Bet Comes With a Catch",
+  "title_vi": "Chương trình điện hạt nhân 84 tỷ euro của Pháp và những khoản hỗ trợ đi kèm",
+  "summary_vi": "Theo bài đăng ngày 18 tháng 12, chương trình điện hạt nhân mới của Pháp đã có quyết định đầu tư, với giá điện khoảng 100 euro mỗi megawatt giờ. Ngày 10 tháng 12, hội đồng quản trị EDF cho phép quyết định đầu tư cuối cùng cho sáu lò phản ứng tại Penly, Gravelines và Bugey, chi phí xây dựng ước tính 72,8 tỷ euro theo giá năm 2020. Khoản vay công bù 60% chi phí, EDF không trả lãi khi xây dựng và chịu lãi cố định 3% khi vận hành. Mỗi lò có hợp đồng chênh lệch 40 năm. Cơ quan Kiểm toán Pháp ước tính chi phí khoảng 84 tỷ euro theo giá năm 2025. Quyết định còn cần Ủy ban châu Âu chấp thuận.",
+  "category": "kinh-te",
+  "keywords": [
+   "Pháp",
+   "điện hạt nhân",
+   "EDF",
+   "EPR2"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7553a9ad8ca77703",
+  "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-17T19:44:09+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Iran attacks most tankers in single day since start of war",
+  "title_vi": "Iran tấn công 8 tàu chở dầu trong một ngày, nhiều nhất kể từ khi chiến sự bắt đầu",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Iran đã tấn công tám tàu chở dầu trên khắp vùng Vịnh trong một ngày. Đây là số tàu bị tấn công trong một ngày nhiều nhất kể từ khi cuộc chiến bắt đầu. Sáu trong tám tàu này chở dầu thô.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "tàu chở dầu",
+   "vùng Vịnh"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "c3708cac575d5f3e",
+  "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-17T19:32:00+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Israel-Syria security deal in high demand, but details still unclear",
+  "title_vi": "Thỏa thuận an ninh Israel – Syria được quan tâm nhưng chi tiết chưa rõ",
+  "summary_vi": "Ngày 16 tháng 12, quân đội Israel pháo kích một trạm của Liên Hợp Quốc ở miền nam Syria, làm bốn lính gìn giữ hòa bình người Nepal thiệt mạng và 12 người bị thương. Quân đội Israel nói đã vô tình bắn trúng và sẽ điều tra, còn chính phủ mới của Israel bày tỏ sự hối tiếc sâu sắc. Theo DW, vụ việc làm nổi bật nhu cầu về thỏa thuận an ninh Israel – Syria, vốn đình trệ dưới thời ông Netanyahu vì Israel từ chối rút quân. Chính phủ mới do ông Gadi Eisenkot dẫn đầu có thể thay đổi điều này, nhưng các chuyên gia cho rằng còn quá sớm để nói về mốc thời gian.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Syria",
+   "Liên Hợp Quốc",
+   "Nepal"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1dd44f4e5e93cc1e",
+  "url": "https://www.spiegel.de/ausland/donald-trump-feuert-uno-vizebotschafterin-tammy-bruce-a-b4f53789-04bd-441c-9fe5-2c2711acf2f2#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-17T19:32:00+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Donald Trump feuert Uno-Vizebotschafterin Tammy Bruce",
+  "title_vi": "Ông Trump sa thải phó đại sứ Mỹ tại Liên Hợp Quốc Tammy Bruce",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tổng thống Mỹ Donald Trump đã sa thải phó đại sứ Mỹ tại Liên Hợp Quốc Tammy Bruce. Der Spiegel cho rằng nguyên nhân dường như là mâu thuẫn với người phát ngôn báo chí mới của ông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Tammy Bruce",
+   "Liên Hợp Quốc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn?oc=5",
+    "title_orig": "Trump fires deputy UN envoy after reports of friction at US mission"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d3d69f2222937e12",
+  "url": "https://en.yna.co.kr/view/AEN20261218000400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-17T19:31:35+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "U.N. chief says N. Korea spared when compared with Iran in nonproliferation, cites 'double standards'",
+  "title_vi": "Tổng thư ký Liên Hợp Quốc: Triều Tiên được châm chước hơn Iran về không phổ biến vũ khí hạt nhân",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Mỹ), Tổng thư ký Liên Hợp Quốc sắp mãn nhiệm Antonio Guterres nói trong họp báo cuối năm rằng Triều Tiên ở mức độ nào đó được châm chước so với Iran. Ông chỉ ra sự \"tiêu chuẩn kép\" của cộng đồng quốc tế trong vấn đề không phổ biến vũ khí hạt nhân. Ông cho rằng lẽ ra phải có sự can dự từ lâu và nói sẽ hoàn toàn không thể chấp nhận nếu Triều Tiên tiến hành bất kỳ thử nghiệm nào. Nhiệm kỳ của ông kết thúc vào cuối tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Guterres",
+   "Triều Tiên",
+   "Iran",
+   "Liên Hợp Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3da538362957ba67",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-17T19:31:34+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
+  "title_vi": "Nga nói lệnh ngừng bắn dịp lễ với Ukraine sẽ mở rộng sang Biển Đen",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Nga cho biết các lệnh ngừng bắn dịp lễ với Ukraine sẽ được mở rộng sang cả Biển Đen.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Biển Đen"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "e223a2c59c34ad6a",
+  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-17T19:29:17+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "title_vi": "Bộ trưởng Thương mại Mỹ Lutnick gạt trách nhiệm vụ buôn lậu chip Nvidia trong phiên điều trần gay gắt",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Mỹ), Bộ trưởng Thương mại Mỹ Howard Lutnick điều trần hơn ba giờ trước Ủy ban Ngân hàng Thượng viện và bác bỏ trách nhiệm về việc chip trí tuệ nhân tạo tiên tiến bị buôn lậu sang Trung Quốc. Ông bị một số nghị sĩ kêu gọi từ chức. Các thượng nghị sĩ chất vấn vì sao tháng trước Bộ mới đưa công ty Megaspeed của Singapore vào danh sách hạn chế xuất khẩu. Ông Lutnick thừa nhận chip bị buôn lậu có xảy ra nhưng nói đã làm việc để bịt các kẽ hở, và gọi các thông tin về việc ông trì hoãn kiểm soát xuất khẩu là tin giả. Ông cũng nói kỳ vọng bà Alice Huang, người bị cho là gián điệp Trung Quốc, sớm bị truy tố; Bộ trưởng Tư pháp Todd Blanche không cho thấy có cáo buộc nào sắp được đưa ra.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Lutnick",
+   "Nvidia",
+   "chip",
+   "Megaspeed",
+   "Jensen Huang"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "title_orig": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says",
+    "title_orig": "US eyes new chip-tracking rules within weeks, Lutnick says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
+    "title_orig": "Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’"
+   }
+  ],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": "BBC tập trung vào việc ông Lutnick bị kêu gọi từ chức và thái độ gay gắt trong phiên điều trần. TechCrunch nhấn mạnh việc ông nói sẽ yêu cầu ngành công nghệ vô hiệu hóa chip và GPU bị buôn lậu sang Trung Quốc. Nikkei Asia nêu việc Mỹ xem xét quy tắc theo dõi chip mới trong vài tuần. CNN thiên về phản ứng thị trường, khi cổ phiếu Mỹ tăng nhờ phiên điều trần không có bằng chứng quyết định."
+ },
+ {
   "id": "cac19b110408075a",
   "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
   "source_id": "aljazeera",
@@ -44,6 +264,28 @@
   "perspectives": null
  },
  {
+  "id": "c63c455f95714279",
+  "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-17T19:00:00+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+  "title_vi": "Trí tuệ nhân tạo làm đảo lộn toán học được chọn là bước tiến khoa học của năm",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, tạp chí Science chọn sự xuất hiện của trí tuệ nhân tạo trong toán học là bước tiến khoa học của năm. Tạp chí cũng nêu bật một loại thuốc điều trị ung thư tuyến tụy, các thiết bị cấy ghép não giúp khôi phục giọng nói và những chiếc đồng hồ hạt nhân đầu tiên.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Science",
+   "trí tuệ nhân tạo",
+   "toán học",
+   "ung thư tuyến tụy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9af4c793805ebba3",
   "url": "https://tass.com/world/2237401",
   "source_id": "tass",
@@ -64,6 +306,28 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "dc66454b4a81eb51",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T18:40:32+00:00",
+  "fetched_at": "2026-12-17T20:27:27.798851+00:00",
+  "title_orig": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
+  "title_vi": "Anthropic tài trợ tới 100 triệu USD cho các nhà khoa học kiểm chứng \"giả thuyết\" sinh học",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng trí tuệ nhân tạo Anthropic đề nghị tài trợ cho các nhà khoa học với tổng mức tới 100 triệu USD. Khoản tiền này dành để kiểm chứng các \"giả thuyết\" trong lĩnh vực sinh học. Nguồn cung cấp chỉ có tiêu đề nên chưa có thêm chi tiết.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Anthropic",
+   "tài trợ",
+   "sinh học",
+   "100 triệu USD"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
