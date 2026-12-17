@@ -1,5 +1,27 @@
 [
  {
+  "id": "9807ba0f80ad0ec0",
+  "url": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
+  "source_id": "scmp",
+  "published_at": "2026-12-17T21:30:09+00:00",
+  "fetched_at": "2026-12-17T21:58:57.719504+00:00",
+  "title_orig": "Is Asia heading for an AI-induced financial crisis in 2027?",
+  "title_vi": "Châu Á có đối mặt khủng hoảng tài chính do AI vào năm 2027?",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo South China Morning Post nêu việc các ngân hàng Phố Wall đang đưa ra triển vọng năm tới, trong đó một rủi ro lớn là cú sụp đổ tài chính do trí tuệ nhân tạo. Bank of America cho rằng làn sóng AI là con dao hai lưỡi. Ngân hàng này cảnh báo nếu niềm tin vào mô hình kinh doanh AI bị lung lay, thị trường chứng khoán Mỹ điều chỉnh mạnh có thể kéo theo kinh tế Mỹ và toàn cầu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "AI",
+   "Bank of America",
+   "khủng hoảng tài chính",
+   "châu Á"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3d3951c0418065a2",
   "url": "https://asia.nikkei.com/spotlight/policy-asia/china-widens-fight-against-auto-price-wars-as-margins-erode",
   "source_id": "nikkei",
@@ -17,6 +39,55 @@
   ],
   "importance": 5,
   "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae23893f1e4f02e6",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T21:21:49+00:00",
+  "fetched_at": "2026-12-17T21:58:57.719504+00:00",
+  "title_orig": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+  "title_vi": "Micron dự báo doanh thu quý II vượt kỳ vọng nhờ nhu cầu chip nhớ ổn định",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng Micron dự báo doanh thu quý hai cao hơn ước tính của giới phân tích. Theo tiêu đề của Reuters, nguyên nhân là nhu cầu chip nhớ vẫn ổn định.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Micron",
+   "chip nhớ",
+   "doanh thu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef68c3cb1cccb121",
+  "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-17T21:18:33+00:00",
+  "fetched_at": "2026-12-17T21:58:57.719504+00:00",
+  "title_orig": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+  "title_vi": "Điều tra dân số Mỹ: tỷ lệ nhập cư thấp nhất trong 72 năm",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, số liệu của Cục Điều tra dân số Mỹ cho thấy tỷ lệ nhập cư thấp nhất trong 72 năm, trong lúc chính quyền tăng cường trục xuất. Các nhà phân tích cảnh báo rủi ro dài hạn với lực lượng lao động và sự đa dạng của nước Mỹ. Báo Asahi Shimbun của Nhật đưa tin dân số Mỹ tăng chậm nhất từ trước tới nay, chịu ảnh hưởng từ chính sách nhập cư cứng rắn của chính quyền Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "nhập cư",
+   "điều tra dân số",
+   "trục xuất"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDK6KK0VDKUHBI02BM.html?ref=rss",
+    "title_orig": "米国の人口、伸び率が史上最低に トランプ政権の移民強硬策が影響"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -41,6 +112,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "524a7407c3b9d9e6",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWI0cUJnOFhlUmQyTmFLYW05Sk44eGdsMmJUcXVwcThkZVNFMVJZU19HZmhyVzZ6aVlTcmVlLW4tX0NJWTUyQ3Y2YldHQnh6aURDVFZQMGpuQk1ZZzdTb04yc0JEamQ1dlFoM0dQZFlDeDMyWk1qMEpndi1INFVqalZUMFAwU2tPTzNZYzkySjVnM2h1SG0zX0RuZEJTRHo4NVZhcDFRWjEwTFVScTg5UXF1N0lRcTBDMGlR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-17T21:06:03+00:00",
+  "fetched_at": "2026-12-17T21:58:57.719504+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 18/12: Xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "title_vi": "Giá xăng dầu ngày 18/12: xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo cập nhật giá xăng dầu trong nước, gồm xăng E10, xăng E5 và dầu diesel. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -177,6 +270,28 @@
   "perspectives": null
  },
  {
+  "id": "ac0cd2faf344e2b4",
+  "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-17T20:51:07+00:00",
+  "fetched_at": "2026-12-17T21:58:57.719504+00:00",
+  "title_orig": "At least 13 killed by mudslide in Peruvian Andes",
+  "title_vi": "Sạt lở đất ở vùng Andes của Peru làm ít nhất 13 người chết",
+  "summary_vi": "Đêm 16 tháng 12 (giờ địa phương), một vụ sạt lở bùn đất tại huyện Ascension, vùng Huancavelica, miền núi Andes của Peru đã làm ít nhất 13 người chết và 10 người bị thương, 4 người mất tích. Cơ quan phòng vệ dân sự cho biết 23 ngôi nhà bị phá hủy, 54 nhà hư hại và 68 người mất nhà cửa. Vụ việc xảy ra sau mưa lớn, trong bối cảnh Peru đang trong tình trạng khẩn cấp vì mưa lũ liên quan đến hiện tượng El Niño. Hơn 300 cảnh sát được triển khai tìm kiếm cứu nạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Peru",
+   "sạt lở đất",
+   "El Niño",
+   "Huancavelica"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4cf151b4448d22a6",
   "url": "https://tass.com/world/2237419",
   "source_id": "tass",
@@ -282,6 +397,28 @@
    "Bờ Tây",
    "người định cư",
    "Bộ trưởng Quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "965991232df23528",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjNidVRpWnlZV2RaVThzcmNjZHdsaFZveVJ4cDN5ME5vQ1p6aWh2bHcySTBQSjVFWklaX3RZMkdUZi16eEcxVUJweVBYdW1XYVIxLXhyd1VvYzFVWE5GOE1JZ1pXeGZGTmV0ZE5oSUt1ZzhwanluZ0J2dXV2c0pNNTBGamJUWXJyLU4zdXJZYlQ1Q3p1MlEzSE5melZ0ZHRJZWpmZjVfRzRQQkVaTTJWYlplR3ZvZw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T20:04:47+00:00",
+  "fetched_at": "2026-12-17T21:58:57.719504+00:00",
+  "title_orig": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
+  "title_vi": "Hội đồng Hòa bình của ông Trump ký thỏa thuận với Ai Cập đào tạo lực lượng cảnh sát mới cho Gaza",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Hội đồng Hòa bình do ông Trump lập đã ký thỏa thuận với Ai Cập để đào tạo lực lượng cảnh sát mới cho Gaza. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Ai Cập",
+   "Hội đồng Hòa bình",
+   "cảnh sát"
   ],
   "importance": 6,
   "related": [],
@@ -495,6 +632,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
     "title_orig": "Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways"
+   },
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "title_orig": "Congress found a guy they’re madder at than Jensen Huang"
    }
   ],
   "focus": false,
