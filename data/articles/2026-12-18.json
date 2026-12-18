@@ -1,5 +1,471 @@
 [
  {
+  "id": "80cf519e05dea5fe",
+  "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-18T11:19:00+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "German states approve commission to explore banning far-right AfD",
+  "title_vi": "Hội đồng Liên bang Đức thông qua lập ủy ban xem xét cấm đảng AfD",
+  "summary_vi": "Ngày 18 tháng 12, Hội đồng Liên bang Đức (Bundesrat) bỏ phiếu lập một nhóm công tác xem xét cơ sở pháp lý để cấm đảng cực hữu Giải pháp thay thế cho nước Đức (AfD). Ủy ban độc lập phải báo cáo trước tháng 11 năm 2027 về việc AfD có cố ý phá hoại trật tự dân chủ hay không. Nếu bằng chứng rõ ràng, Bundesrat có thể khởi động thủ tục tại Tòa án Hiến pháp. Quyết định được đưa ra một tuần sau khi AfD lần đầu lãnh đạo một bang là Sachsen-Anhalt; thủ hiến Ulrich Siegmund nói đây là nỗ lực \"loại bỏ đối thủ cạnh tranh không mong muốn\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "AfD",
+   "Bundesrat",
+   "cấm đảng"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-kommission-die-afd-verbot-pruefen-soll-a-87f1e547-f3d2-4961-abf1-e0048267dcbc#ref=rss",
+    "title_orig": "Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4143453144c07680",
+  "url": "https://www.vietnamplus.vn/thu-tuong-tiep-dieu-phoi-vien-thuong-tru-lien-hop-quoc-tai-viet-nam-post1155469.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T11:13:02+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Thủ tướng tiếp Điều phối viên thường trú Liên hợp quốc tại Việt Nam",
+  "title_vi": "Thủ tướng tiếp Điều phối viên thường trú Liên hợp quốc tại Việt Nam",
+  "summary_vi": "Chiều 18 tháng 12 năm 2026, tại Trụ sở Chính phủ, Thủ tướng Lê Minh Hưng tiếp bà Pauline Tamesis, Điều phối viên thường trú Liên hợp quốc tại Việt Nam. Bà đến chào từ biệt nhân dịp kết thúc nhiệm kỳ công tác.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Pauline Tamesis",
+   "Liên hợp quốc",
+   "Việt Nam"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fe5df4fddd899f0a",
+  "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+  "source_id": "france24",
+  "published_at": "2026-12-18T11:08:17+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+  "title_vi": "Điều tra vụ xả súng Bondi: người Australia gốc Do Thái vẫn đối mặt nguy cơ",
+  "summary_vi": "Ngày 18 tháng 12, một cuộc điều tra về vụ xả súng ở Bondi đã minh oan cho các cơ quan tình báo Australia. Kết luận nêu người Australia gốc Do Thái vẫn đối mặt mối đe dọa đáng kể và kéo dài trong bối cảnh bài Do Thái. Vụ tấn công hồi tháng 12 năm ngoái tại một lễ hội của người Do Thái trên bãi biển Bondi, Sydney, làm 15 người chết, gồm một bé gái 10 tuổi và các cụ già sống sót sau nạn diệt chủng Do Thái, cùng hàng chục người bị thương. Hai nghi phạm là cha và con trai.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bondi",
+   "Australia",
+   "Sydney",
+   "bài Do Thái"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fd31cd5c5b3756e4",
+  "url": "https://tass.com/economy/2237719",
+  "source_id": "tass",
+  "published_at": "2026-12-18T11:05:59+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Europe sets new all-time daily record for LNG imports",
+  "title_vi": "Châu Âu lập kỷ lục mới về nhập khẩu LNG trong một ngày",
+  "summary_vi": "Ngày 16 tháng 12, lượng khí tự nhiên hóa lỏng từ các cảng châu Âu đưa vào lưới khí đốt Liên minh châu Âu đạt khoảng 533 triệu mét khối, cao nhất từ trước đến nay. Đây là lần thứ hai trong ba ngày châu Âu phá kỷ lục, theo tính toán của TASS dựa trên số liệu của Gas Infrastructure Europe. Từ ngày 1 đến 16 tháng 12, các nước EU nhập 7,5 tỷ mét khối. Kho khí ngầm của châu Âu đầy 56,49%, thấp hơn trung bình 5 năm 19,27 điểm phần trăm và là mức thấp nhất cho thời điểm này kể từ năm 2011.",
+  "category": "kinh-te",
+  "keywords": [
+   "LNG",
+   "châu Âu",
+   "khí đốt",
+   "kho chứa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "24a62ae5d3f25ba0",
+  "url": "https://www.france24.com/en/video/20261218-right-wing-israelis-protest-against-eisenkot-s-new-government",
+  "source_id": "france24",
+  "published_at": "2026-12-18T11:03:22+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Right-wing Israelis protest against Eisenkot's new government",
+  "title_vi": "Người Israel cánh hữu biểu tình phản đối chính phủ mới của ông Eisenkot",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, cảnh sát Israel dùng vòi rồng và lựu đạn choáng để giải tán hàng trăm người biểu tình phản đối chính phủ mới của Thủ tướng Gadi Eisenkot và ủng hộ cựu lãnh đạo Benjamin Netanyahu. Ông Netanyahu kêu gọi biểu tình trên toàn quốc để lật đổ ông Eisenkot. Ông Eisenkot đã thay thế ông Netanyahu cách đó một tuần bằng liên minh rộng từ cánh tả đến cánh hữu và phải dựa vào phiếu của các nghị sĩ thuộc cộng đồng người Arab, chiếm 20 phần trăm dân số.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu",
+   "biểu tình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "96c32387ee93aa0a",
+  "url": "https://www.vietnamplus.vn/vu-cong-ty-nhat-nam-vien-kiem-sat-de-nghi-phat-tu-chung-than-5-bi-cao-post1155467.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T11:03:19+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Vụ Công ty Nhật Nam: Viện Kiểm sát đề nghị phạt tù chung thân 5 bị cáo",
+  "title_vi": "Vụ Công ty Nhật Nam: Viện Kiểm sát đề nghị phạt tù chung thân 5 bị cáo",
+  "summary_vi": "Chiều 18 tháng 12, sau 3 ngày xét xử sơ thẩm, phiên tòa vụ Công ty Nhật Nam chuyển sang phần tranh luận. Viện Kiểm sát đề nghị tù chung thân đối với 5 bị cáo, gồm Vũ Thị Thúy, Trần Thiện Tâm, Trịnh Văn Tôn, Nguyễn Văn Đức và Nguyễn Công Sơn. Bà Thúy bị đề nghị chung thân về tội lừa đảo chiếm đoạt tài sản và 14 đến 15 năm tù về tội rửa tiền. Viện Kiểm sát cũng đề nghị buộc các bị cáo liên đới bồi thường hơn 4.967 tỷ đồng, riêng bà Thúy hơn 3.133 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "Viện Kiểm sát",
+   "lừa đảo chiếm đoạt tài sản"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Nhật Nam",
+  "perspectives": null
+ },
+ {
+  "id": "eef17b3145f21b9a",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjZwNjdvZFFLVDBIZXREWnJFYnNZMnlrUHBlSDFwZURIVEFnUzhyYkFTNHlvcmN2eW5XNUxEb2JmdjRmQk1jMl9mUjRXdFdzUmdXamdKRTNDV21LQ3pmbUZ3dFp4U2VUcWIzeVZadExfM25IM01kMHNRT0FNTE90RnJ0enZlVVk4bFA1WXBZVWlpM2ItdFZrT2ZJTkZHTVJvUndj?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T11:00:25+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Cập nhật giá xăng dầu trong nước, thế giới hôm nay 18.12.2026",
+  "title_vi": "Cập nhật giá xăng dầu trong nước và thế giới ngày 18/12/2026",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo điện tử cập nhật giá xăng dầu trong nước và thế giới trong ngày. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "trong nước",
+   "thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "b494060ef054e285",
+  "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-18T11:00:22+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
+  "title_vi": "Ngân hàng Tây Ban Nha hạ dự báo lạm phát năm 2027 xuống 3,2%",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Ngân hàng trung ương Tây Ban Nha hạ nửa điểm phần trăm dự báo lạm phát năm 2027 xuống 3,2 phần trăm. Cơ quan này giữ nguyên dự báo GDP năm sau tăng 2,2 phần trăm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ngân hàng Tây Ban Nha",
+   "lạm phát",
+   "GDP",
+   "2027"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2f861567f3e444f5",
+  "url": "https://www.scmp.com/business/banking-finance/article/3378620/aiib-plans-record-us15-billion-borrowing-2027-demand-loans-grows",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T11:00:06+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "AIIB plans record US$15 billion borrowing in 2027 as demand for loans grows",
+  "title_vi": "AIIB dự kiến vay kỷ lục 15 tỷ USD năm 2027",
+  "summary_vi": "Ngày 18 tháng 12, Ngân hàng Đầu tư Cơ sở hạ tầng châu Á (AIIB), có trụ sở tại Bắc Kinh, cho biết dự kiến huy động khoảng 15 tỷ USD trong năm 2027. Con số này tăng khoảng 36 phần trăm so với mức kỷ lục 11 tỷ USD của năm nay. AIIB cho biết nhu cầu từ các bên vay tăng, trong khi ngân hàng mở rộng cho vay ứng phó khủng hoảng và phát hành nhiều loại tiền tệ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "AIIB",
+   "vay vốn",
+   "15 tỷ USD",
+   "Bắc Kinh"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "917a8d243bb9b234",
+  "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+  "source_id": "npr",
+  "published_at": "2026-12-18T11:00:00+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+  "title_vi": "Tổng thư ký Guterres chia tay Liên Hợp Quốc trong tâm trạng \"rất lo ngại\"",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tổng thư ký Liên Hợp Quốc António Guterres nói ông \"rất lo ngại về tình hình thế giới\" nhưng vẫn tin vào sức mạnh của chủ nghĩa đa phương, khi chuẩn bị rời nhiệm sở vào cuối tháng. Ông giữ cương vị này 10 năm, kể từ ngày 1 tháng 1 năm 2017. Chuyên gia Richard Gowan của International Crisis Group cho rằng ông nhận định đúng nhiều xu hướng nhưng khó tạo chuyển biến. Đại sứ Mỹ Dan Negrea chỉ trích Liên Hợp Quốc kém hiệu quả dưới thời ông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Guterres",
+   "Liên Hợp Quốc",
+   "Mỹ",
+   "chủ nghĩa đa phương"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b81dd274a26f9b3e",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T10:57:40+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Fourteen migrants, including children, drown off Italy's Lampedusa",
+  "title_vi": "14 người di cư, gồm cả trẻ em, chết đuối ngoài khơi đảo Lampedusa của Ý",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, 14 người di cư, trong đó có trẻ em, đã chết đuối ngoài khơi đảo Lampedusa của Ý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lampedusa",
+   "Ý",
+   "người di cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "64899ffa544bee67",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T10:56:28+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+  "title_vi": "Lực lượng Iraq kiểm soát thành trì cũ của Kataib Hezbollah",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Al Jazeera đưa tin lực lượng Iraq đã kiểm soát một thành trì trước đây của lực lượng Kataib Hezbollah. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Kataib Hezbollah"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "18df358c7d844fc9",
+  "url": "https://tass.com/politics/2237687",
+  "source_id": "tass",
+  "published_at": "2026-12-18T10:52:24+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Diplomat warns of catastrophic consequences of direct clash between Russia, NATO",
+  "title_vi": "Nga cảnh báo hậu quả thảm khốc nếu xảy ra đối đầu trực tiếp giữa Nga và NATO",
+  "summary_vi": "Ngày 18 tháng 12, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova nói tại họp báo rằng đối đầu quân sự trực tiếp giữa Nga và NATO sẽ gây hậu quả thảm khốc, trước hết cho những bên đang cố tạo ra tình huống đó. Bà chỉ trích phía Pháp, cho rằng Paris không tìm kiếm giải pháp bền vững cho cuộc khủng hoảng Ukraine, khi nhắc tới bản ghi cuộc điện đàm bị rò rỉ giữa Tổng thống Pháp Emmanuel Macron và Thủ tướng Anh Andy Burnham. Bà cho rằng các hành động thù địch và việc cung cấp thêm vũ khí cho chính quyền Kiev tạo thêm nguy cơ leo thang, và việc đánh giá thấp các rủi ro này là sai lầm lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zakharova",
+   "Nga",
+   "NATO",
+   "Pháp",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "390ed09611652873",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-chu-tri-hoi-nghi-lan-thu-ba-ban-chap-hanh-dang-bo-chinh-phu-post1155465.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T10:50:40+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng chủ trì Hội nghị lần thứ ba Ban Chấp hành Đảng bộ Chính phủ",
+  "title_vi": "Thủ tướng Lê Minh Hưng chủ trì Hội nghị lần thứ ba Ban Chấp hành Đảng bộ Chính phủ",
+  "summary_vi": "Chiều 18 tháng 12, tại trụ sở Chính phủ, Thủ tướng Lê Minh Hưng chủ trì Hội nghị lần thứ ba Ban Chấp hành Đảng bộ Chính phủ nhiệm kỳ 2025–2030. Hội nghị thảo luận các vấn đề tồn đọng và nhiệm vụ trong thời gian còn lại của năm 2026, nhất là mục tiêu tăng trưởng gắn với ổn định kinh tế vĩ mô. Hội nghị cũng đề xuất các nhiệm vụ cần triển khai từ đầu năm 2027 và thống nhất các báo cáo tổng kết, chương trình làm việc năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Đảng bộ Chính phủ",
+   "hội nghị",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a429f73859f0fc7f",
+  "url": "https://thanhnien.vn/ong-trump-noi-gi-ve-kha-nang-co-lien-danh-vance-rubio-tranh-cu-tong-thong-185261218164021121.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T10:47:00+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Ông Trump nói gì về khả năng có liên danh Vance - Rubio tranh cử tổng thống?",
+  "title_vi": "Ông Trump nói về khả năng liên danh Vance - Rubio tranh cử tổng thống",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tổng thống Mỹ Donald Trump cho rằng sẽ là điều tuyệt vời nếu Phó Tổng thống JD Vance và Ngoại trưởng Marco Rubio liên danh tranh cử vào năm 2028.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "JD Vance",
+   "Marco Rubio",
+   "bầu cử 2028"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "15513f0f3cd66b81",
+  "url": "https://tass.com/economy/2237657",
+  "source_id": "tass",
+  "published_at": "2026-12-18T10:44:16+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Bank of Russia holds key rate at 14% at final meeting of 2026",
+  "title_vi": "Ngân hàng Trung ương Nga giữ lãi suất chủ chốt ở mức 14%",
+  "summary_vi": "Ngày 18 tháng 12, Ngân hàng Trung ương Nga giữ nguyên lãi suất chủ chốt ở mức 14% một năm tại cuộc họp cuối cùng của năm 2026. Cơ quan này cho biết áp lực giá cả đang tăng, kỳ vọng lạm phát vẫn cao, còn lạm phát cơ bản ở mức 5 đến 7% quy theo năm. Ngân hàng sẽ cân nhắc nhu cầu tăng lãi suất tại các cuộc họp tới, tùy diễn biến lạm phát và kỳ vọng lạm phát.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nga",
+   "lãi suất",
+   "lạm phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "553aac7d58e6849f",
+  "url": "https://thanhnien.vn/bo-truong-bo-vh-tt-dl-lam-thi-phuong-thanh-giu-chuc-chu-tich-uy-ban-olympic-viet-nam-185261218172014422.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T10:40:00+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Bộ trưởng Bộ VH-TT-DL Lâm Thị Phương Thanh giữ chức Chủ tịch Ủy ban Olympic Việt Nam",
+  "title_vi": "Bộ trưởng Lâm Thị Phương Thanh giữ chức Chủ tịch Ủy ban Olympic Việt Nam",
+  "summary_vi": "Ngày 18 tháng 12, Đại hội Ủy ban Olympic Việt Nam nhiệm kỳ VII, giai đoạn 2026-2031, diễn ra nhân kỷ niệm 50 năm thành lập. Bộ trưởng Văn hóa, Thể thao và Du lịch Lâm Thị Phương Thanh được tín nhiệm giữ chức Chủ tịch. Phó Thủ tướng Lê Tiến Châu nêu 5 nhiệm vụ trọng tâm cho nhiệm kỳ mới, trong đó có phát triển thể thao cho mọi người và nâng cao chất lượng thể thao thành tích cao. Đại hội có 194 đại biểu chính thức.",
+  "category": "the-thao",
+  "keywords": [
+   "Ủy ban Olympic Việt Nam",
+   "Lâm Thị Phương Thanh",
+   "Lê Tiến Châu",
+   "đại hội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dbef764f853c313f",
+  "url": "https://www.vietnamplus.vn/nhin-lai-con-bao-tan-cong-mang-trong-nam-2026-post1155463.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T10:37:47+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Nhìn lại “cơn bão” tấn công mạng trong năm 2026",
+  "title_vi": "Nhìn lại “cơn bão” tấn công mạng năm 2026",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, năm 2026 ghi nhận sự gia tăng về quy mô và mức độ tinh vi của các cuộc tấn công mạng, trong đó trí tuệ nhân tạo tiếp sức cho tội phạm mạng. Theo Bitsight, thế giới có gần 4.000 vụ rò rỉ dữ liệu, tăng mạnh vào tháng 10 và 11. Nổi bật có vụ đánh cắp 6,3 tỷ USD tiền điện tử nhằm vào sàn Binance và vụ xâm nhập hệ thống đặt chỗ của Amadeus. Đầu tháng 12, nhiều tập đoàn như Standard Chartered, LG Energy Solution, Munich Re, Nestlé và Roche tiếp tục bị tấn công.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "Bitsight",
+   "Binance"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d14ee1d2d08d124e",
+  "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T10:35:35+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+  "title_vi": "Mỹ có thể duy trì phong tỏa ở eo biển Hormuz được bao lâu khi Iran phản kháng?",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Al Jazeera đặt câu hỏi Mỹ có thể giữ phong tỏa ở eo biển Hormuz trong bao lâu. Bài nêu việc các vụ tấn công tàu chở dầu tăng mạnh và một tàu sân bay Mỹ phải liên tục ở lại trên biển. Những yếu tố này làm dấy lên nghi vấn về khả năng duy trì của Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hormuz",
+   "Iran",
+   "Mỹ",
+   "phong tỏa",
+   "tàu sân bay"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "1d8a7f1bd9bcc7ae",
+  "url": "https://dantri.com.vn/thoi-tiet/mien-bac-ret-dam-ret-hai-dien-rong-co-the-xuat-hien-bang-gia-20261218172306587.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T10:35:33+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Miền Bắc rét đậm rét hại diện rộng, có thể xuất hiện băng giá",
+  "title_vi": "Miền Bắc rét đậm rét hại diện rộng, có thể xuất hiện băng giá",
+  "summary_vi": "Theo dự báo đưa ngày 18 tháng 12, từ ngày 19 đến 22 tháng 12, Bắc Bộ và Bắc Trung Bộ có rét đậm, rét hại diện rộng do không khí lạnh mạnh. Nhiệt độ thấp nhất ở Bắc Bộ phổ biến 8 đến 11 độ C, vùng núi có nơi dưới 6 độ C và có thể có băng giá, sương muối. Hà Nội rét đậm, thấp nhất 9 đến 11 độ C. Từ ngày 23 tháng 12, Bắc Bộ ấm dần.",
+  "category": "thoi-su",
+  "keywords": [
+   "rét đậm",
+   "rét hại",
+   "Bắc Bộ",
+   "băng giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ebd6637555ffcf73",
+  "url": "https://dantri.com.vn/bat-dong-san/dong-nai-mo-rong-khong-gian-phat-trien-voi-hai-do-thi-trong-diem-20261218173117264.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T10:34:41+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Đồng Nai mở rộng không gian phát triển với hai đô thị trọng điểm",
+  "title_vi": "Đồng Nai trao chủ trương đầu tư hai đô thị Long Thành Bay và Vịnh Thiên Nga",
+  "summary_vi": "Ngày 12 tháng 12, Thành phố Đồng Nai tổ chức lễ trao quyết định chấp thuận chủ trương đầu tư và chấp thuận nhà đầu tư cho hai dự án là Long Thành Bay tại xã An Phước và Vịnh Thiên Nga Long Thành tại phường Nhơn Trạch. Tổng vốn đầu tư là 476.256 tỷ đồng, tổng diện tích khoảng 1.250 ha, dân số dự kiến 239.000 người. Long Thành Bay rộng 919 ha, dự kiến 185.000 cư dân, gắn với Cảng hàng không quốc tế Long Thành. Vịnh Thiên Nga Long Thành rộng khoảng 331 ha, dự kiến 54.000 cư dân, hướng tới đô thị xanh ven sông.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đồng Nai",
+   "Long Thành Bay",
+   "Vịnh Thiên Nga",
+   "Nhơn Trạch",
+   "đô thị"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ed8959079e8db045",
   "url": "https://tuoitre.vn/vn-index-giam-phien-thu-tu-lien-tiep-mat-hon-16-diem-trong-tuan-100261218153112068.htm",
   "source_id": "tuoitre",
@@ -83,6 +549,49 @@
   "perspectives": null
  },
  {
+  "id": "5cbc5aba62cdf334",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWVVWNnd3ZFFuWWdjandlSjBNS0RsSVRUOXc3NmZFbnQzbTI1WEJfeVo2NVhPZjN5Sm12TnpJbHBFZEdiVWlPQzBwXzdIVGZ1cmFqdW1nMUJlQ1JFejNuUnVsMkZCVHQ4ZW00U2NoNG1BU0h3bjZfQXZFTEU5eC1HRlc0V19yN2lqREtnNFRnQnljQ0dqRm5v?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T10:24:21+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ ngày 18.12 tại hệ thống Petrolimex",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 18/12 tại hệ thống Petrolimex",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo điện tử đưa tin về giá xăng dầu bán lẻ tại hệ thống Petrolimex trong ngày. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "Petrolimex",
+   "giá xăng dầu",
+   "bán lẻ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "14ee0925e98879a6",
+  "url": "https://elpais.com/internacional/2026-12-18/rusia-extiende-sus-sabotajes-en-europa-con-mas-de-un-centenar-de-ataques-desde-que-comenzo-la-guerra-segun-un-informe.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-18T10:22:29+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Rusia extiende sus sabotajes en Europa con más de un centenar de ataques desde que comenzó la guerra, según un informe",
+  "title_vi": "Báo cáo: Nga gia tăng phá hoại ở châu Âu với hơn một trăm vụ tấn công kể từ khi xung đột bùng nổ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, một báo cáo của trung tâm nghiên cứu CSIS cho biết Nga đã mở rộng các hoạt động phá hoại ở châu Âu, với hơn một trăm vụ tấn công kể từ khi cuộc chiến bắt đầu. Các vụ việc gồm đốt phá, tấn công bằng máy bay không người lái và bom, tấn công mạng nhằm vào hạ tầng trọng yếu, thậm chí cả các vụ ám sát thường không được làm rõ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "châu Âu",
+   "CSIS",
+   "phá hoại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "f748627d02a70df8",
   "url": "https://thanhnien.vn/don-gan-64-trieu-luot-khach-du-lich-tphcm-lap-dau-an-tang-truong-185261218164929176.htm",
   "source_id": "thanhnien",
@@ -99,6 +608,28 @@
    "HIST 2026"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "364a0e9a6152f7b3",
+  "url": "https://dantri.com.vn/thoi-su/thu-tuong-chuan-bi-giai-phap-ung-pho-voi-cac-rui-ro-tiem-an-20261218170616474.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T10:12:47+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "Thủ tướng: \"Chuẩn bị giải pháp ứng phó với các rủi ro tiềm ẩn\"",
+  "title_vi": "Thủ tướng: Chuẩn bị giải pháp ứng phó với các rủi ro tiềm ẩn",
+  "summary_vi": "Chiều 18 tháng 12, tại hội nghị lần thứ ba Ban Chấp hành Đảng bộ Chính phủ, Thủ tướng Lê Minh Hưng yêu cầu chuẩn bị giải pháp ứng phó rủi ro tiềm ẩn, giữ vững ổn định kinh tế vĩ mô. Ông đề nghị triển khai Nghị quyết 01 năm 2027 của Chính phủ và huy động, phân bổ hiệu quả nguồn lực cho mục tiêu tăng trưởng 2 con số năm 2027. Thủ tướng cũng nhấn mạnh phát triển doanh nghiệp nội địa, logistics và triển khai Nghị quyết 57 về khoa học công nghệ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "kinh tế vĩ mô",
+   "tăng trưởng 2027",
+   "Nghị quyết 57"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -795,6 +1326,27 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "caf06e71b3077b22",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T09:08:51+00:00",
+  "fetched_at": "2026-12-18T11:27:41.692457+00:00",
+  "title_orig": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+  "title_vi": "Triều Tiên nói Nhật Bản chuẩn bị trở thành \"quốc gia chiến tranh\" với tàu ngầm hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Triều Tiên cho rằng Nhật Bản đang chuẩn bị trở thành một \"quốc gia chiến tranh\" với các tàu ngầm chạy bằng năng lượng hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Nhật Bản",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -1985,6 +2537,16 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
     "title_orig": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+    "title_orig": "Ukraine strikes key bridge that connects Russia with Crimea"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia"
    }
   ],
   "focus": false,
