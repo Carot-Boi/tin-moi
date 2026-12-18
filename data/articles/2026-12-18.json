@@ -1,5 +1,646 @@
 [
  {
+  "id": "19dcea94a47bdd78",
+  "url": "https://tuoitre.vn/tong-thong-belarus-canh-bao-nguy-co-xung-dot-quan-su-nga-nato-tai-baltic-100261218075307566.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T02:27:50.826990+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Tổng thống Belarus cảnh báo nguy cơ xung đột quân sự Nga - NATO tại Baltic",
+  "title_vi": "Tổng thống Belarus cảnh báo nguy cơ xung đột quân sự Nga – NATO tại vùng Baltic",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tổng thống Belarus Alexander Lukashenko cáo buộc Kiev và phương Tây muốn mở mặt trận thứ hai tại Kaliningrad. Ông cảnh báo chỉ một sự cố giữa Nga và một nước NATO cũng có thể gây leo thang nghiêm trọng. Ngày 17 tháng 12, Bộ trưởng Quốc phòng Nga Andrey Belousov nói NATO đang chuẩn bị cho một cuộc chiến với Nga vào khoảng đầu những năm 2030. NATO chưa bình luận về các tuyên bố này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Belarus",
+   "Lukashenko",
+   "NATO",
+   "Kaliningrad",
+   "Baltic"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8fbdd8a770ed6557",
+  "url": "https://asia.nikkei.com/business/energy/seoul-s-czech-nuclear-power-plans-advance-but-us-royalties-limit-eu-scope",
+  "source_id": "nikkei",
+  "published_at": "2026-12-18T02:27:50.826990+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope",
+  "title_vi": "Kế hoạch điện hạt nhân của Hàn Quốc tại Czech tiến triển nhưng tiền bản quyền Mỹ hạn chế phạm vi trong EU",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Nikkei Asia cho biết kế hoạch điện hạt nhân của Hàn Quốc tại Czech có tiến triển, nhưng tiền bản quyền phải trả cho Mỹ hạn chế phạm vi tại Liên minh châu Âu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Czech",
+   "điện hạt nhân",
+   "Mỹ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "af887ebb7020db2a",
+  "url": "https://tuoitre.vn/khoi-to-quach-ngoc-tuyen-hua-minh-dat-hieu-hien-le-nam-cung-nhieu-dien-vien-dong-phim-giang-ho-100261212002001803.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T02:27:50.826990+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Khởi tố Quách Ngọc Tuyên, Hứa Minh Đạt, Hiếu Hiền, Lê Nam cùng nhiều diễn viên đóng phim giang hồ",
+  "title_vi": "Khởi tố tám bị can liên quan phim ca nhạc \"Bạn và Bè\" cổ xúy bạo lực",
+  "summary_vi": "Ngày 18 tháng 12, Cơ quan Cảnh sát điều tra Công an TP.HCM khởi tố vụ án và bắt tạm giam tám bị can, trong đó có các diễn viên Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền và Lê Nam. Họ bị điều tra về tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông theo khoản 2 Điều 288 Bộ luật Hình sự. Phim ca nhạc \"Bạn và Bè\" được sản xuất khoảng đầu năm 2019, có khoảng 40 người tham gia và đăng trên YouTube. Phim dài 1 giờ 6 phút 49 giây, có 24 phân đoạn bạo lực như đánh nhau tập thể, phóng hỏa và bắn người.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quách Ngọc Tuyên",
+   "Hứa Minh Đạt",
+   "Hiếu Hiền",
+   "Bạn và Bè",
+   "Công an TP.HCM"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/quach-ngoc-tuyen-hua-minh-dat-hieu-hien-bi-bat-tam-giam-lien-quan-phim-ca-nhac-ban-va-be-185261218092216283.htm",
+    "title_orig": "Quách Ngọc Tuyên, Hứa Minh Đạt, Hiếu Hiền bị bắt tạm giam liên quan phim ca nhạc 'Bạn và Bè'"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/khoi-to-8-bi-can-lien-quan-phim-ca-nhac-ban-va-be-co-xuy-bao-luc-post1155323.vnp",
+    "title_orig": "Khởi tố 8 bị can liên quan phim ca nhạc “Bạn và Bè” cổ xúy bạo lực"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/dt360/hinh-anh-dien-vien-quach-ngoc-tuyen-hieu-hien-bi-bat-tam-giam-20261218083211188.htm",
+    "title_orig": "Hình ảnh diễn viên Quách Ngọc Tuyên, Hiếu Hiền bị bắt tạm giam"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/hieu-hien-hua-minh-dat-quach-ngoc-tuyen-bi-khoi-to-vi-clip-bao-luc-100261218085006898.htm",
+    "title_orig": "Hiếu Hiền, Hứa Minh Đạt, Quách Ngọc Tuyên bị khởi tố vì clip bạo lực"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7060c86dbc1b19a1",
+  "url": "https://tuoitre.vn/thu-doan-tinh-vi-cua-nhom-cho-vay-lai-nang-xuyen-quoc-gia-evo-moneyveo-thu-lai-va-phi-hon-1000-nam-100261218071403945.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T02:27:50.826990+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Thủ đoạn tinh vi của nhóm cho vay lãi nặng xuyên quốc gia EVO Moneyveo, thu lãi và phí hơn 1.000%/năm",
+  "title_vi": "Thủ đoạn của nhóm cho vay lãi nặng xuyên quốc gia EVO Moneyveo",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Công an tỉnh Thanh Hóa khởi tố vụ án và bắt tạm giam người cầm đầu nhóm cho vay lãi nặng xuyên quốc gia EVO Moneyveo, thu lãi và phí hơn 1.000% mỗi năm. Cơ quan điều tra đã bắt giữ, triệu tập hơn 80 nghi phạm. Các nghi phạm người nước ngoài chỉ đạo từ xa, thông qua Nguyễn Xuân Quang, 44 tuổi, điều hành nhiều công ty tại Việt Nam. Nhóm này lập website Moneyveo.vn và ứng dụng EVO Moneyveo để cho vay.",
+  "category": "thoi-su",
+  "keywords": [
+   "EVO Moneyveo",
+   "cho vay lãi nặng",
+   "Công an Thanh Hóa",
+   "Nguyễn Xuân Quang"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e655a59895f966cb",
+  "url": "https://tuoitre.vn/dai-bieu-quoc-hoi-noi-ve-de-xuat-nghien-cuu-giam-phat-tien-voi-vi-pham-giao-thong-vo-y-100261217211509284.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T02:27:50.826990+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Đại biểu Quốc hội nói về đề xuất nghiên cứu giảm phạt tiền với vi phạm giao thông vô ý",
+  "title_vi": "Đại biểu Quốc hội nói về đề xuất giảm phạt tiền với vi phạm giao thông vô ý",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Thủ tướng Chính phủ yêu cầu nghiên cứu giảm phạt tiền với hành vi vô ý vi phạm, vi phạm giao thông ít nghiêm trọng lần đầu, chưa gây hậu quả, thay bằng cảnh cáo hoặc trừ điểm giấy phép lái xe. Đại biểu Phạm Văn Hòa cho rằng đây là hướng tiếp cận tích cực và đề nghị xây dựng bộ tiêu chí xác định rõ các trường hợp được xem xét giảm phạt. Ông nhấn mạnh hành vi nguy hiểm, cố ý như lái xe khi có rượu bia, ma túy, đua xe vẫn phải xử lý nghiêm. Tiến sĩ Khương Kim Tạo cũng đồng tình với hướng này.",
+  "category": "thoi-su",
+  "keywords": [
+   "vi phạm giao thông",
+   "Phạm Văn Hòa",
+   "giảm phạt",
+   "Thủ tướng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "56ee38e74df4f11d",
+  "url": "https://www.scmp.com/news/world/europe/article/3378547/uk-jails-2-men-spying-london-based-journalists-irans-revolutionary-guard",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T02:26:44+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "UK jails 2 men for spying on London-based journalists for Iran’s Revolutionary Guard",
+  "title_vi": "Anh tuyên án tù hai người Iran theo dõi nhà báo ở London cho Vệ binh Cách mạng",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Anh), tòa án ở Anh tuyên án hai người đàn ông Iran làm gián điệp theo dõi các nhà báo của một đài phát thanh truyền hình tiếng Ba Tư tại London. Mostafa Sepahvand, 41 tuổi, bị phạt chín năm tù, còn Farhad Javadi Manesh, 46 tuổi, bị phạt bốn năm tù. Cả hai bị kết tội tại Tòa Hình sự Woolwich hồi tháng trước vì có hành vi có thể hỗ trợ Vệ binh Cách mạng Iran, lực lượng bị Anh cấm hoạt động từ tháng 7.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Iran",
+   "Vệ binh Cách mạng",
+   "gián điệp",
+   "nhà báo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c926ebe88be64907",
+  "url": "https://thanhnien.vn/hon-50-trieu-smartphone-xuat-xuong-nam-2027-co-the-dung-chip-nho-tai-su-dung-185261217150535521.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T02:26:00+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Hơn 50 triệu smartphone xuất xưởng năm 2027 có thể dùng chip nhớ tái sử dụng",
+  "title_vi": "Hơn 50 triệu smartphone năm 2027 có thể dùng chip nhớ tái sử dụng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng nghiên cứu Counterpoint Research ước tính khoảng 20 triệu điện thoại dùng chip nhớ tái sử dụng được xuất xưởng năm 2026, chiếm 1,9% thị phần toàn cầu. Con số này dự kiến vượt 50 triệu máy vào năm 2027, chiếm 4,9%. Nhu cầu chip nhớ của các dự án trí tuệ nhân tạo và trung tâm dữ liệu khiến giá linh kiện tăng, nên nhiều hãng dùng chip thu hồi từ máy cũ để giảm chi phí. Loại chip này được kỳ vọng tiết kiệm 40 đến 60% chi phí và chủ yếu dùng ở phân khúc phổ thông, giá rẻ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "chip nhớ",
+   "smartphone",
+   "Counterpoint Research",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5928947d4c35e878",
+  "url": "https://www.vietnamplus.vn/lanh-dao-dang-nha-nuoc-vao-lang-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post1155331.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T02:23:08+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Lãnh đạo Đảng, Nhà nước vào Lăng viếng Chủ tịch Hồ Chí Minh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+  "title_vi": "Lãnh đạo Đảng, Nhà nước viếng Chủ tịch Hồ Chí Minh nhân 80 năm Ngày Toàn quốc kháng chiến",
+  "summary_vi": "Sáng 18 tháng 12, nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19 tháng 12 năm 1946 – 19 tháng 12 năm 2026), đoàn đại biểu lãnh đạo Đảng, Nhà nước đã đặt vòng hoa và vào Lăng viếng Chủ tịch Hồ Chí Minh. Đoàn cũng dâng hương tại Đài tưởng niệm các Anh hùng liệt sĩ trên đường Bắc Sơn. Dự lễ có Tổng Bí thư, Chủ tịch nước Tô Lâm, Thủ tướng Lê Minh Hưng, Chủ tịch Quốc hội Trần Thanh Mẫn và nhiều lãnh đạo, nguyên lãnh đạo. Đoàn Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam cũng vào viếng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Toàn quốc kháng chiến",
+   "Hồ Chí Minh",
+   "Tô Lâm",
+   "Lăng viếng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b4361f669056e02",
+  "url": "https://en.yna.co.kr/view/AEN20261218006100320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T02:22:57+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "S. Korea approves 2nd payment of US$7.6 bln for Texas energy project",
+  "title_vi": "Hàn Quốc duyệt khoản thanh toán thứ hai 7,6 tỷ USD cho dự án năng lượng ở Texas",
+  "summary_vi": "Ngày 18 tháng 12, Bộ Tài chính và Kinh tế Hàn Quốc cho biết đã phê duyệt khoản thanh toán thứ hai 7,6 tỷ USD cho dự án năng lượng ở Texas, Mỹ. Khoản tiền sẽ được chuyển trước hạn chót vào thứ Ba tuần sau. Trước đó Seoul đã chuyển 2,4 tỷ USD. Dự án có tên \"Project Star\" xây nhà máy điện khí 6.472 megawatt cho các trung tâm dữ liệu AI, tổng chi phí 22,3 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Texas",
+   "Project Star",
+   "đầu tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee38084237e80255",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T02:22:57+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "US State Department rejects Beijing account of Trump’s Taiwan remarks as ‘inaccurate’",
+  "title_vi": "Bộ Ngoại giao Mỹ bác tường thuật của Bắc Kinh về phát biểu của ông Trump về Đài Loan",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, gần 48 giờ sau bữa tối riêng của Tổng thống Donald Trump dành cho Chủ tịch Trung Quốc Tập Cận Bình tại khu nghỉ dưỡng ở Florida, Bộ Ngoại giao Mỹ lên tiếng. Bộ này cho rằng tường thuật của Trung Quốc về phát biểu của ông Trump liên quan Đài Loan là trích dẫn không chính xác. Tân Hoa xã đưa tin ông Trump nói với ông Tập rằng Mỹ không ủng hộ ý tưởng và hành động của nhà lãnh đạo khu vực Đài Loan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Tập Cận Bình",
+   "Đài Loan",
+   "Bộ Ngoại giao Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9b4b42aa6e0f978f",
+  "url": "https://www.vietnamplus.vn/my-cong-bo-chien-luoc-tai-thiet-chuoi-cung-ung-va-tu-chu-san-xuat-post1155330.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T02:18:56+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Mỹ công bố chiến lược tái thiết chuỗi cung ứng và tự chủ sản xuất",
+  "title_vi": "Mỹ công bố chiến lược tái thiết chuỗi cung ứng và tự chủ sản xuất",
+  "summary_vi": "Ngày 17 tháng 12, Bộ trưởng Thương mại Mỹ Howard Lutnick điều trần trước Ủy ban Ngân hàng của Thượng viện. Ông công bố các khoản đầu tư tổng cộng khoảng 1.200 tỷ USD vào ngành bán dẫn Mỹ. Theo ông, Tổng thống Donald Trump yêu cầu đưa các chuỗi cung ứng chiến lược trở lại Mỹ. Ông cho biết Mỹ hướng tới tự sản xuất 40 đến 50% nhu cầu vi mạch tiên tiến, từ mức khoảng 2% khi ông Trump nhậm chức. Các cam kết gồm TSMC 365 tỷ USD, Micron 300 tỷ USD, Samsung 133 tỷ USD và Intel 126 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Lutnick",
+   "bán dẫn",
+   "chuỗi cung ứng",
+   "Mỹ",
+   "TSMC"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1b08b2dce5ad0e38",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378544/us-lawmaker-warns-american-ai-giants-need-be-regulated-much-china",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T02:18:24+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "US lawmaker warns American AI giants need to be regulated as much as China",
+  "title_vi": "Nghị sĩ Mỹ: các hãng AI Mỹ cần bị quản lý chặt như cạnh tranh với Trung Quốc",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Mỹ), tại một tiểu ban của Thượng viện Mỹ, nghị sĩ Chris Van Hollen nói chính sách trí tuệ nhân tạo của Mỹ không nên tập trung chính vào cạnh tranh với Trung Quốc. Ông cho rằng rủi ro chính là để các công ty AI hàng đầu trong nước chi phối cuộc chơi. Ông Van Hollen là thành viên cấp cao của đảng đối lập trong tiểu ban Chuẩn chi Thương mại, Tư pháp, Khoa học.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Chris Van Hollen",
+   "Thượng viện Mỹ",
+   "trí tuệ nhân tạo",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "492d935e45ae6fee",
+  "url": "https://en.yna.co.kr/view/AEN20261218003000315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T02:10:34+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "N. Korea slams Japan's push to review introducing nuclear-powered subs",
+  "title_vi": "Triều Tiên chỉ trích Nhật Bản xem xét trang bị tàu ngầm hạt nhân",
+  "summary_vi": "Ngày 18 tháng 12, Triều Tiên lên án việc Nhật Bản xem xét trang bị tàu ngầm chạy bằng năng lượng hạt nhân, gọi đây là canh bạc nguy hiểm với chiến tranh. Hãng thông tấn trung ương Triều Tiên cảnh báo quân đội nước này sẽ mở rộng vùng mục tiêu nhắm vào Nhật Bản. Lời chỉ trích đưa ra khi nội các Nhật dự kiến thông qua sửa đổi ba văn kiện chính sách an ninh, trong đó có đề xuất cân nhắc việc mua tàu ngầm hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Nhật Bản",
+   "tàu ngầm hạt nhân",
+   "KCNA"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0ec3e2af94c5a7f1",
+  "url": "https://en.yna.co.kr/view/AEN20261218004600320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T02:08:56+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Samsung C&T wins 1.9 tln-won power plant deal in Singapore",
+  "title_vi": "Samsung C&T trúng thầu nhà máy điện 1,9 nghìn tỷ won tại Singapore",
+  "summary_vi": "Ngày 18 tháng 12, Samsung C&T của Hàn Quốc cho biết đã giành hợp đồng trị giá 1,9 nghìn tỷ won, khoảng 1,4 tỷ USD, xây nhà máy điện khí chu trình hỗn hợp tại Singapore. Chủ đầu tư là Senoko Energy. Nhà máy công suất 1 gigawatt sẽ xây trên nền một nhà máy điện chạy dầu cũ. Dự kiến khởi công vào tháng 1 và vận hành thương mại năm 2030.",
+  "category": "kinh-te",
+  "keywords": [
+   "Samsung C&T",
+   "Singapore",
+   "nhà máy điện",
+   "Senoko Energy"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "30acaaf7b4d7f8c6",
+  "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T02:02:10+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+  "title_vi": "Hội đồng Hòa bình ký thỏa thuận với Ai Cập đào tạo lực lượng cảnh sát mới cho Gaza",
+  "summary_vi": "Ngày 17 tháng 12, Hội đồng Hòa bình do Tổng thống Mỹ Donald Trump lập ra cùng chính quyền Palestine được Mỹ hậu thuẫn công bố thỏa thuận với Ai Cập. Theo đó, Ai Cập sẽ đào tạo lực lượng cảnh sát dân sự mới cho Gaza, gồm cả nữ tuyển viên. Ông Jared Kushner cho biết có 300.000 người Palestine đăng ký tham gia đào tạo. Tuyên bố không nêu khi nào lực lượng này được triển khai. Thỏa thuận nằm trong kế hoạch thay thế Hamas trong việc quản lý Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Hội đồng Hòa bình",
+   "Ai Cập",
+   "Hamas"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/hoi-dong-hoa-binh-ky-mot-thoa-thuan-moi-lien-quan-dai-gaza-185261218081915792.htm",
+    "title_orig": "Hội đồng Hòa bình ký một thỏa thuận mới liên quan Dải Gaza"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "51ece29d8d93b458",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+  "source_id": "theverge",
+  "published_at": "2026-12-18T02:01:55+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+  "title_vi": "Trung tâm dữ liệu AI của Meta thử thách luật cấp phép mới của Quốc hội Mỹ",
+  "summary_vi": "Ngày 16 tháng 12 (giờ Mỹ), Ủy ban Dịch vụ Công cộng bang Louisiana phê duyệt đề xuất của công ty điện lực Entergy xây thêm bảy nhà máy điện khí để cấp điện cho trung tâm dữ liệu AI của Meta ở vùng nông thôn Louisiana. Tổ chức Sierra Club cho rằng quyết định này trái với đạo luật cấp phép lưỡng đảng mới do Tổng thống Donald Trump ký hồi đầu tháng 12, nhằm bảo đảm các trung tâm dữ liệu chịu chi phí hạ tầng phục vụ họ. Ủy viên Davante Lewis, người duy nhất bỏ phiếu chống, cũng cho rằng đề xuất chưa phù hợp luật và dự đoán sẽ có kiện tụng. Các ủy viên còn lại cho rằng thỏa thuận, theo đó Meta chi trả chi phí hạ tầng trong 20 năm, tuân thủ luật. Entergy nói thỏa thuận mang lại 4 tỷ USD lợi ích cho khách hàng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Entergy",
+   "Louisiana",
+   "trung tâm dữ liệu",
+   "điện khí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "36e1540a98a08d1d",
+  "url": "https://www.vietnamplus.vn/thoa-thuan-thuong-mai-viet-my-qua-goc-nhin-dau-tu-post1155328.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T02:01:46+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Thỏa thuận thương mại Việt-Mỹ qua góc nhìn đầu tư",
+  "title_vi": "Thỏa thuận thương mại Việt – Mỹ qua góc nhìn đầu tư",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Giáo sư Vũ Mạnh Chiến của Đại học Québec cho rằng việc Việt Nam và Mỹ cơ bản hoàn tất đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng có thể giúp doanh nghiệp Bắc Mỹ giảm bớt bất định khi cân nhắc đầu tư tại Việt Nam. Ông nói tác động sẽ rõ hơn khi biết mức thuế từng mặt hàng, cách xác định xuất xứ và độ ổn định của cam kết. Theo Bộ Công Thương, Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Donald Trump đã ký tuyên bố chung kết thúc đàm phán nội dung hiệp định. Ông cho rằng còn quá sớm để đánh giá bên nào hưởng lợi nhiều hơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định ART",
+   "Việt Nam",
+   "Mỹ",
+   "Vũ Mạnh Chiến",
+   "đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "7e34ad29c7ba7d28",
+  "url": "https://dantri.com.vn/o-to-xe-may/li-auto-lua-chon-cong-nghe-reev-de-tiep-can-thi-truong-viet-dau-la-su-khac-biet-20261218085045652.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T02:00:00+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Li Auto lựa chọn công nghệ REEV để tiếp cận thị trường Việt, đâu là sự khác biệt?",
+  "title_vi": "Li Auto chọn công nghệ REEV để vào thị trường Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng xe Trung Quốc Li Auto dự kiến ra mắt tại Việt Nam vào tháng 1 năm 2027 thông qua nhà phân phối Neera Motors. Giai đoạn đầu hãng giới thiệu ba mẫu SUV dùng công nghệ xe điện phạm vi mở rộng là L6, L8 và L9, nhập khẩu theo cấu hình quốc tế mới nhất. Theo chuẩn NEDC, L6 đi được 295 km thuần điện và khoảng 1.250 km tổng cộng. L8 đạt 425 km và 1.660 km, L9 đạt 420 km và 1.645 km.",
+  "category": "kinh-te",
+  "keywords": [
+   "Li Auto",
+   "REEV",
+   "Neera Motors",
+   "ô tô điện",
+   "Việt Nam"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "670f953b59da8dee",
+  "url": "https://www.vietnamplus.vn/khong-khi-lanh-tang-cuong-thu-do-ha-noi-ret-dam-tu-ngay-1912-post1155327.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T01:57:18+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Không khí lạnh tăng cường, Thủ đô Hà Nội rét đậm từ ngày 19/12",
+  "title_vi": "Không khí lạnh tăng cường, Hà Nội rét đậm từ ngày 19 tháng 12",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Trung tâm Dự báo Khí tượng thủy văn Quốc gia cho biết từ ngày 19 tháng 12, Hà Nội rét đậm, nhiệt độ thấp nhất phổ biến từ 9 đến 11 độ C. Từ ngày 19 đến 22 tháng 12, Hà Nội có mưa nhỏ rải rác, đêm và sáng rét hại. Đây có khả năng là đợt rét nhất ở miền Bắc từ đầu mùa đông. Nhiệt độ thấp nhất trong khoảng ngày 20 đến 22 tháng 12 và tăng dần từ ngày 23 tháng 12. Ngày 16 tháng 12, Ban Chỉ đạo Phòng thủ dân sự Quốc gia đề nghị 16 tỉnh, thành chủ động ứng phó.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "rét đậm",
+   "không khí lạnh",
+   "miền Bắc"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/khong-khi-lanh-manh-tran-ve-mien-bac-ret-dam-co-noi-duoi-6-do-c-100261218060238992.htm",
+    "title_orig": "Không khí lạnh mạnh tràn về, miền Bắc rét đậm, có nơi dưới 6 độ C"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7eccc75a4a4fe1b6",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-trump-he-lo-lien-danh-kho-bi-danh-bai-trong-bau-cu-my-2028-20261218084536599.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T01:56:26+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Tổng thống Trump hé lộ liên danh “khó bị đánh bại” trong bầu cử Mỹ 2028",
+  "title_vi": "Ông Trump nói liên danh Vance – Rubio sẽ khó bị đánh bại ở bầu cử Mỹ 2028",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Mỹ), phát biểu trực tuyến tại một diễn đàn doanh nghiệp ở Miami, bang Florida, Tổng thống Mỹ Donald Trump nói Phó Tổng thống JD Vance và Ngoại trưởng Marco Rubio nên cùng tranh cử năm 2028. Ông nói còn quá sớm và hỏi ai có thể đánh bại liên danh đó. Ông Trump không nói rõ ai nên là ứng viên tổng thống hay phó tổng thống. Cả ông Vance và ông Rubio chưa bày tỏ ý định tranh cử.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "JD Vance",
+   "Marco Rubio",
+   "bầu cử Mỹ 2028"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "af0e854b8be38d8f",
+  "url": "http://www.asahi.com/articles/ASVDL0GSYVDLULFA007M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T01:53:25+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "11月は2.6%上昇 全国の消費者物価 電気・ガス代が押し上げ",
+  "title_vi": "Nhật Bản: giá tiêu dùng cả nước tháng 11 tăng 2,6%, do giá điện và gas",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, giá tiêu dùng toàn Nhật Bản trong tháng 11 tăng 2,6%. Giá điện và gas là yếu tố đẩy mức tăng lên.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "giá tiêu dùng",
+   "lạm phát",
+   "giá điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4112ec3b86f80b63",
+  "url": "https://thanhnien.vn/gia-vang-hom-nay-18122026-bat-tang-pnj-van-mua-thap-nhat-thi-truong-185261218081638742.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T01:52:00+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Giá vàng hôm nay 18.12.2026: Bật tăng, PNJ vẫn mua thấp nhất thị trường",
+  "title_vi": "Giá vàng ngày 18.12.2026 bật tăng, PNJ vẫn mua vào thấp nhất thị trường",
+  "summary_vi": "Sáng 18 tháng 12, giá vàng trong nước tăng sau hai ngày đứng yên. SJC tăng 500.000 đồng, mua vào 132 triệu, bán ra 136 triệu đồng. Vàng nhẫn SJC mua vào 131,8 triệu, bán ra 135,8 triệu đồng. PNJ tăng giá mua nhẫn lên 126,5 triệu, bán ra 131 triệu đồng một lượng, nhưng vẫn mua thấp nhất thị trường. Giá vàng thế giới đạt 3.703 USD một ounce, tăng 46 USD sau một ngày do đồng USD suy yếu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "PNJ",
+   "Phú Quý"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8a7330a700c8b9b3",
+  "url": "https://thanhnien.vn/afc-thay-doi-the-thuc-vong-loai-world-cup-2030-anh-huong-doi-tuyen-viet-nam-185261218083745019.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T01:50:00+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "AFC thay đổi thể thức vòng loại World Cup 2030, ảnh hưởng đội tuyển Việt Nam?",
+  "title_vi": "AFC được cho là đổi thể thức vòng loại World Cup 2030, ảnh hưởng tuyển Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, CNN Indonesia đưa tin đề xuất của Liên đoàn Bóng đá châu Á về thể thức vòng loại World Cup 2030 đã được FIFA phê duyệt, nhưng AFC chưa công bố chính thức. Vòng loại châu Á dự kiến giảm từ năm xuống ba giai đoạn. Vòng hai có 36 đội, trong đó có Việt Nam, chia thành chín bảng. Lễ bốc thăm dự kiến vào tháng 2 năm 2027, trước khi vòng loại thứ nhất khởi tranh vào tháng 3 năm 2027.",
+  "category": "the-thao",
+  "keywords": [
+   "AFC",
+   "World Cup 2030",
+   "vòng loại",
+   "tuyển Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b1016201c64ddb1c",
+  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-18122026-dau-diesel-lao-doc-ve-moc-22000-dong-lit-185261218083621894.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T01:49:00+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 18.12.2026: Dầu diesel lao dốc, về mốc 22.000 đồng/lít",
+  "title_vi": "Giá dầu thế giới tăng mạnh, giá diesel trong nước giảm về 22.188 đồng/lít",
+  "summary_vi": "Ngày 18 tháng 12, giá xăng dầu trong nước được điều chỉnh giảm đồng loạt. Xăng E5 RON92 giảm 586 đồng xuống 17.342 đồng một lít. Xăng E10 RON95-III giảm 689 đồng xuống 18.044 đồng một lít. Dầu diesel 0.05S giảm 1.617 đồng xuống 22.188 đồng một lít, còn dầu mazut giảm 955 đồng xuống 17.408 đồng một ki-lô-gam. Cùng thời điểm, giá dầu Brent tăng 4,04% lên 89,66 USD một thùng do các vụ tấn công tàu chở dầu tại Trung Đông. Ở kỳ điều hành này, liên Bộ trích lập Quỹ bình ổn giá với dầu diesel là 200 đồng một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu diesel",
+   "dầu Brent",
+   "Trung Đông"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHZ3WmF2WjJhU3A2eS1uVHVBeUdhTUJkSTNIUjdDUFVkYWpZZDluSWF6ckU5ZVJkU1ZFNTZPdGIwbFRwdnoxVHBUZWs3V0haUGVGNGFodXFzRlFWVEJQa3hnWWQtSjdoUWJjTkRXV2gyWVVLZVFIeEo4VXdEZFd2UXNXN1dpbWFyREhZdEozVWt4RHhPRjIyd0syQjVQRUZZSlppU18wc2VUUFVQSk13V2RCOVVTUm9RWmdreXhoVWVtREMzVHhPT21n?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 18/12: Thế giới tăng, dầu diesel về 22.000 đồng/lít"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "f82e6e198af7d342",
+  "url": "https://tass.com/politics/2237459",
+  "source_id": "tass",
+  "published_at": "2026-12-18T01:32:31+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Moscow warns of immediate response to Transnistria provocations — deputy foreign minister",
+  "title_vi": "Nga cảnh báo đáp trả ngay mọi hành động khiêu khích nhằm vào Transnistria",
+  "summary_vi": "Ngày 18 tháng 12, Thứ trưởng Ngoại giao Nga Mikhail Galuzin nói với hãng tin TASS rằng Nga sẽ hành động ngay lập tức nếu có bất kỳ hành động khiêu khích nào nhằm vào Transnistria. Ông cảnh báo những người nóng vội ở Kiev và Chisinau rằng Nga sẽ đáp trả ngay và tương xứng. Ông nhấn mạnh khu vực này có nhiều công dân Nga sinh sống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Transnistria",
+   "Mikhail Galuzin",
+   "Moldova"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aec8fc8bfb8135e1",
+  "url": "https://www.scmp.com/opinion/world-opinion/article/3378325/wars-debt-inflation-ai-bubble-it-could-all-come-head-2027",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T01:30:08+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Wars, debt, inflation, the AI bubble. It could all come to a head in 2027",
+  "title_vi": "Chiến tranh, nợ, lạm phát và bong bóng AI có thể cùng bùng lên năm 2027",
+  "summary_vi": "Theo bài đăng ngày 18 tháng 12 của South China Morning Post, năm 2027 ngày càng có dấu hiệu là thời điểm nhiều yếu tố cùng dồn lại. Đó là chiến sự ở Iran và Ukraine, bong bóng trí tuệ nhân tạo, chiến tranh công nghệ và thương mại Mỹ – Trung, gánh nặng nợ toàn cầu và lạm phát. Bài viết cho rằng điều này có thể gây ra khủng hoảng tài chính nhiều tầng. Theo bài, thế giới đến nay vẫn tránh được một cuộc sụp đổ thảm khốc trong năm nay.",
+  "category": "tai-chinh",
+  "keywords": [
+   "khủng hoảng tài chính",
+   "bong bóng AI",
+   "nợ toàn cầu",
+   "lạm phát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9ae51c973fa82c16",
+  "url": "https://dantri.com.vn/the-gioi/my-dua-ra-de-xuat-moi-cham-dut-xung-dot-nga-ukraine-20261218075908904.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T01:29:11+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Mỹ đưa ra đề xuất mới chấm dứt xung đột Nga - Ukraine",
+  "title_vi": "Mỹ đưa ra đề xuất mới nhằm chấm dứt xung đột Nga – Ukraine",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, người phát ngôn Bộ Ngoại giao Ukraine Heorhii Tykhyi cho biết Ukraine đã nhận các đề xuất hòa bình mới của Mỹ trong cuộc gặp ba bên tại Belarus ngày 16 tháng 12. Ông không nêu nội dung cụ thể. Ông nói Ukraine sẵn sàng nhượng bộ và đang chờ sự sẵn sàng tương tự từ Moscow, đây là trở ngại hiện nay. Đặc phái viên Mỹ Jared Kushner cho biết Mỹ sẽ tìm cách chấm dứt chiến tranh ngay trong năm tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Mỹ",
+   "Kushner",
+   "đàm phán hòa bình"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "68caea8ba37985a8",
   "url": "https://tuoitre.vn/gia-vang-hom-nay-18-12-vang-the-gioi-tang-hon-70-usd-vang-mieng-sjc-van-dung-gia-100261218065632112.htm",
   "source_id": "tuoitre",
@@ -120,6 +761,28 @@
   "perspectives": null
  },
  {
+  "id": "1bd6fbce2eb21698",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T01:06:26+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Britain's Miliband to visit Berlin for Iran talks",
+  "title_vi": "Ngoại trưởng Anh Miliband sẽ tới Berlin dự cuộc hội đàm về Iran",
+  "summary_vi": "Theo tin của Reuters đăng ngày 18 tháng 12, ông Miliband của Anh sẽ tới Berlin để tham gia các cuộc hội đàm về Iran. Nguồn tin chỉ cung cấp tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Miliband",
+   "Anh",
+   "Berlin",
+   "Iran"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "25171769888e56a3",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
   "source_id": "reuters",
@@ -156,6 +819,28 @@
    "Indonesia",
    "Lê Tấn Tới",
    "hợp tác nghị viện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8f6a49db2c84ec28",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RbEw5NE9zYjBkVlhWYmQwcmxuZDg1eHo0dnBJR2J4T1BleHB2V2trMHJJZ2tDT0FPNnZWZHRzWlNQWlpZUk1XZ3NVTjZCTmtFUlVtT3J1RTJNT3dtLXhNbjVJUjQtN08tSmVxTXFRN1pqeVZO?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-18T01:01:00+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "FDA approves combination GLP-1 drug, offering a new option for weight loss",
+  "title_vi": "Mỹ phê duyệt thuốc kết hợp GLP-1, thêm lựa chọn giảm cân",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Cục Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) đã phê duyệt một loại thuốc GLP-1 dạng kết hợp, mang đến thêm một lựa chọn để giảm cân.",
+  "category": "suc-khoe",
+  "keywords": [
+   "FDA",
+   "GLP-1",
+   "giảm cân",
+   "thuốc"
   ],
   "importance": 5,
   "related": [],
@@ -205,6 +890,28 @@
   "related": [],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "3a74ec96f5d482b5",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T00:54:23+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+  "title_vi": "Trung Quốc đẩy mạnh biến bất ổn địa chính trị thành lợi thế cho đồng nhân dân tệ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters có bài phân tích về nỗ lực được làm mới của Trung Quốc nhằm biến bất ổn địa chính trị thành lợi thế cho đồng nhân dân tệ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trung Quốc",
+   "nhân dân tệ",
+   "địa chính trị",
+   "Reuters"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -473,6 +1180,27 @@
    "AI"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d98ecdd241efc8fa",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUdHMDllZGxsZVpqcWd1bi1uZEs1YUlvRVZpNFh1bmp1cVQ5QXN5WG5nX3JIOUNkanVpS2RORXMzOWppckttenZaNm9oLVNrTHBTUUQ0UjlTT21HbGl4Y3dGdk9SZnBZNmxqYk1maFhza0VPU0R0OEZJMkMwOThvNHFwejVDWW82N1NQbU9YWVpleVlZ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T00:19:59+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Japan's core consumer inflation jumps in November",
+  "title_vi": "Lạm phát lõi của Nhật Bản tăng mạnh trong tháng 11",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, lạm phát lõi tại Nhật Bản trong tháng 11 tăng mạnh, theo hãng tin Reuters. Dữ liệu được cung cấp chỉ có tiêu đề, không nêu thêm số liệu cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "lạm phát lõi",
+   "giá tiêu dùng"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -1030,6 +1758,27 @@
   "perspectives": null
  },
  {
+  "id": "68beb7dfc0fc2d21",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-17T23:02:38+00:00",
+  "fetched_at": "2026-12-18T02:27:50.826990+00:00",
+  "title_orig": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+  "title_vi": "Zelenskiy: Phản ứng của châu Âu tuần này giống như ngày đầu cuộc chiến",
+  "summary_vi": "Theo tin của Reuters đăng ngày 18 tháng 12, Tổng thống Ukraine Volodymyr Zelenskiy nói phản ứng của châu Âu trong tuần này giống như ngày đầu tiên của cuộc chiến. Nguồn tin chỉ cung cấp tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelenskiy",
+   "Ukraine",
+   "châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "c648068fd1209f25",
   "url": "https://oilprice.com/Energy/Natural-Gas/Britains-Five-Day-Gas-Buffer-Leaves-It-Exposed-to-a-Winter-Energy-Shock.html",
   "source_id": "oilprice",
@@ -1299,7 +2048,13 @@
    "AI"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chung-khoan-my-but-pha-chi-so-nasdaq-tang-hon-4-post1155315.vnp",
+    "title_orig": "Chứng khoán Mỹ bứt phá, chỉ số Nasdaq tăng hơn 4%"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1688,7 +2443,13 @@
    "1,5%"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+    "title_orig": "Bank of Japan to raise rates to 31-year high, signal more hikes"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -3512,6 +4273,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/kuba-beklagt-zunahme-von-us-aufklaerungsfluegen-a-d722daca-ed46-4878-b4b0-1df0bbd443a8#ref=rss",
     "title_orig": "Kuba beklagt Zunahme von US-Aufklärungsflügen"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnlYaFh2OTJ2MGNfUUROcWZHLV9Mc3JJZEUxSTBiRllYV1lva01XNnBtbTIxN0hxQ0lSZHZCVmpucVdQQWd5LWxBQ3hhYWo4QWJwZkhMY2doWXRnN2hmY2hnM2hvc09KNER1SmdqVHFEZ1FKdmNkTnQwbXhlc0xURDF3RDdIc3Z4U1FlUExPWVVhNTdobVBQV1c5SEdjNWM4cEVEY2tRYjhqeDhuZnMw?oc=5",
+    "title_orig": "Cuba bolsters defenses as US military surveillance intensifies"
    }
   ],
   "focus": false,

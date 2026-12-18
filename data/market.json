@@ -269,7 +269,7 @@
   "buy": 25880.0,
   "transfer": 25910.0,
   "sell": 26290.0,
-  "as_of": "12/18/2026 8:18:03 AM"
+  "as_of": "12/18/2026 9:15:41 AM"
  },
  "next_cycle": "2026-12-24",
  "sources": {
@@ -277,36 +277,64 @@
   "fx": "Vietcombank",
   "retail": "tự đọc từ bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-18T01:27:20.194157+00:00",
+ "updated_at": "2026-12-18T02:27:50.826990+00:00",
  "retail": {
-  "effective": "2026-12-17T15:00:00+07:00",
+  "effective": "2026-12-18T00:00:00+07:00",
   "items": [
    {
     "name": "Xăng E5 RON 92",
-    "price": 17340,
-    "change": -580
+    "price": 17342,
+    "change": -586
    },
    {
-    "name": "Xăng E10 RON 95-III",
-    "price": 18040,
-    "change": -690
+    "name": "Xăng E10 RON95-III",
+    "price": 18044,
+    "change": -689
    },
    {
-    "name": "Dầu diesel",
-    "price": 22180,
-    "change": -1620
+    "name": "Dầu diesel 0,05S",
+    "price": 22188,
+    "change": -1617
    },
    {
-    "name": "Dầu mazut",
-    "price": 17400,
-    "change": -960
+    "name": "Dầu mazut 180CST 3,5S",
+    "price": 17408,
+    "change": -955
    }
   ],
-  "article_id": "c27e251e440d355f",
-  "source": "Dân Trí",
-  "url": "https://dantri.com.vn/kinh-doanh/gia-dau-diesel-da-giam-hon-8000-donglit-chi-sau-8-phien-dieu-chinh-20261218002041652.htm"
+  "article_id": "b1016201c64ddb1c",
+  "source": "Thanh Niên",
+  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-18122026-dau-diesel-lao-doc-ve-moc-22000-dong-lit-185261218083621894.htm"
  },
  "retail_history": [
+  {
+   "effective": "2026-12-18T00:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 17342,
+     "change": -586
+    },
+    {
+     "name": "Xăng E10 RON95-III",
+     "price": 18044,
+     "change": -689
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 22188,
+     "change": -1617
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 17408,
+     "change": -955
+    }
+   ],
+   "article_id": "b1016201c64ddb1c",
+   "source": "Thanh Niên",
+   "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-18122026-dau-diesel-lao-doc-ve-moc-22000-dong-lit-185261218083621894.htm"
+  },
   {
    "effective": "2026-12-17T15:00:00+07:00",
    "items": [
