@@ -1,5 +1,439 @@
 [
  {
+  "id": "0a4ce5263c9b8d90",
+  "url": "https://tuoitre.vn/lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-100261218093621014.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T03:27:31.059703+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Lãnh đạo Đảng, Nhà nước viếng Chủ tịch Hồ Chí Minh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+  "title_vi": "Lãnh đạo Đảng, Nhà nước viếng Chủ tịch Hồ Chí Minh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+  "summary_vi": "Sáng 18 tháng 12, nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19-12-1946 – 19-12-2026), đoàn đại biểu lãnh đạo Đảng, Nhà nước do Tổng Bí thư, Chủ tịch nước Tô Lâm dẫn đầu đã đặt vòng hoa và vào Lăng viếng Chủ tịch Hồ Chí Minh. Dự lễ có Thủ tướng Lê Minh Hưng, Chủ tịch Quốc hội Trần Thanh Mẫn, Thường trực Ban Bí thư Trần Cẩm Tú cùng nhiều nguyên lãnh đạo Đảng, Nhà nước. Sau đó, đoàn đặt vòng hoa tại Đài tưởng niệm các anh hùng liệt sĩ trên đường Bắc Sơn, Hà Nội.",
+  "category": "thoi-su",
+  "keywords": [
+   "Toàn quốc kháng chiến",
+   "Tô Lâm",
+   "Lăng Chủ tịch Hồ Chí Minh",
+   "Hà Nội"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tp-ho-chi-minh-trung-bay-195-hinh-anh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post1155353.vnp",
+    "title_orig": "TP Hồ Chí Minh: Trưng bày 195 hình ảnh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/80-nam-toan-quoc-khang-chien-suc-manh-dai-doan-ket-tu-loi-hich-non-song-20261218083651499.htm",
+    "title_orig": "80 năm Toàn quốc kháng chiến: Sức mạnh đại đoàn kết từ \"Lời hịch non sông\""
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "408b401c49ba843c",
+  "url": "https://tuoitre.vn/chung-khoan-18-12-co-phieu-tru-chua-het-ap-luc-vn-index-nguy-co-lui-ve-1600-diem-10026121808270815.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T03:27:31.059703+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Chứng khoán 18-12: Cổ phiếu trụ chưa hết áp lực, VN-Index nguy cơ lùi về 1.600 điểm",
+  "title_vi": "Chứng khoán 18-12: Cổ phiếu trụ còn áp lực, VN-Index có nguy cơ lùi về 1.600 điểm",
+  "summary_vi": "Trong phiên 17 tháng 12, VN-Index giảm 8,97 điểm, tương đương 0,54%, xuống 1.648,63 điểm, độ rộng thị trường nghiêng về sắc đỏ. Chứng khoán TP.HCM dự báo vùng 1.600 đến 1.620 điểm là hỗ trợ mạnh, vùng 1.680 đến 1.700 điểm là kháng cự. Các công ty chứng khoán khuyến nghị nhà đầu tư thận trọng, ưu tiên bảo toàn vốn. Các quỹ ETF ngoại cơ cấu danh mục quý 4 trong phiên 18 tháng 12, danh mục mới dự kiến có hiệu lực từ ngày 21 tháng 12.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "cổ phiếu ngân hàng",
+   "quỹ ETF"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "97936cec3c1b0d1a",
+  "url": "https://asia.nikkei.com/business/transportation/vietnam-fast-tracks-airport-near-hanoi-for-apec-leaders",
+  "source_id": "nikkei",
+  "published_at": "2026-12-18T03:27:31.059703+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Vietnam fast-tracks airport near Hanoi for APEC leaders",
+  "title_vi": "Việt Nam đẩy nhanh xây dựng sân bay gần Hà Nội phục vụ lãnh đạo APEC",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo Nikkei Asia cho biết Việt Nam đang đẩy nhanh tiến độ một sân bay gần Hà Nội để phục vụ các nhà lãnh đạo dự Diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương, gọi tắt là APEC.",
+  "category": "kinh-te",
+  "keywords": [
+   "APEC",
+   "Hà Nội",
+   "sân bay",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9c6727176e65b403",
+  "url": "https://tuoitre.vn/doan-cong-tac-lien-nganh-tham-lam-viec-tai-phai-bo-unisfa-100261217220500773.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T03:27:31.059703+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Đoàn công tác liên ngành thăm, làm việc tại phái bộ UNISFA",
+  "title_vi": "Đoàn công tác liên ngành thăm, làm việc tại phái bộ UNISFA",
+  "summary_vi": "Ngày 17 tháng 12 (giờ địa phương), Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng, dẫn đầu đoàn công tác liên ngành đến Abyei, bắt đầu chuyến thăm và làm việc tại phái bộ An ninh lâm thời của Liên hợp quốc, gọi tắt là UNISFA. Theo chương trình, đoàn làm việc đến ngày 20 tháng 12, gặp lãnh đạo phái bộ, chính quyền địa phương và thăm hỏi lực lượng gìn giữ hòa bình Việt Nam. Chuyến đi nhằm nắm tình hình để đề xuất giải pháp nâng cao hiệu quả tham gia gìn giữ hòa bình.",
+  "category": "thoi-su",
+  "keywords": [
+   "UNISFA",
+   "Abyei",
+   "gìn giữ hòa bình",
+   "Nguyễn Trường Thắng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "207cabc24296e0dc",
+  "url": "https://thanhnien.vn/tuyen-sinh-dh-2027-bo-gd-dt-thong-tin-cac-moc-thoi-gian-quan-trong-can-luu-y-185261218092333419.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T03:20:00+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Tuyển sinh ĐH 2027: Bộ GD-ĐT thông tin các mốc thời gian quan trọng cần lưu ý",
+  "title_vi": "Tuyển sinh đại học 2027: Bộ GD-ĐT thông tin các mốc thời gian quan trọng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ Giáo dục và Đào tạo công bố kế hoạch tuyển sinh đại học, cao đẳng năm 2027. Các trường phải công bố thông tin tuyển sinh trước ngày 31 tháng 12 năm 2026. Thí sinh đăng ký và điều chỉnh nguyện vọng không giới hạn số lần từ 9 giờ ngày 1 tháng 7 đến 16 giờ 30 ngày 13 tháng 7 năm 2027. Các trường công bố điểm trúng tuyển đợt 1 sau 17 giờ ngày 12 tháng 8 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh 2027",
+   "Bộ GD-ĐT",
+   "đại học"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "371d655be42879f1",
+  "url": "https://www.vietnamplus.vn/dau-an-doi-ngoai-2026-tao-da-cho-viet-nam-tai-apec-2027-post1155348.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T03:15:15+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Dấu ấn đối ngoại 2026 tạo đà cho Việt Nam tại APEC 2027",
+  "title_vi": "Dấu ấn đối ngoại 2026 tạo đà cho Việt Nam tại APEC 2027",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, chuyên gia Phan Xuân Dũng của Đại học Quốc gia Australia nhận định các thành tựu đối ngoại năm 2026 là nền tảng để Việt Nam làm chủ nhà APEC năm 2027. Ông nêu ba dấu ấn: quan hệ với các nước lớn được củng cố cân bằng, mạng lưới đối tác mở rộng và tiếng nói tại các diễn đàn đa phương có trọng lượng hơn. Hiện Việt Nam có quan hệ Đối tác Chiến lược Toàn diện với 16 đối tác, trong đó Liên minh châu Âu và Đan Mạch là hai đối tác mới của năm 2026.",
+  "category": "thoi-su",
+  "keywords": [
+   "APEC 2027",
+   "đối ngoại",
+   "Việt Nam",
+   "Phan Xuân Dũng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "450e880c3d27f411",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T03:08:40+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
+  "title_vi": "Lần đầu sau 72 năm, số người rời Mỹ nhiều hơn số người đến",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Việt Nam), báo South China Morning Post dẫn số liệu mới của Cục Điều tra Dân số Mỹ cho biết dân số Mỹ tăng với tốc độ chậm nhất từng ghi nhận. Trong năm tính đến ngày 1 tháng 7, dân số tăng 507.881 người, tương đương 0,15%, lên 342,3 triệu người, nhờ gia tăng tự nhiên. Lần đầu sau nhiều thập niên, số người rời Mỹ nhiều hơn số người nhập cư, trong bối cảnh chính quyền Tổng thống Donald Trump siết nhập cư.",
+  "category": "the-gioi",
+  "keywords": [
+   "dân số Mỹ",
+   "nhập cư",
+   "Donald Trump",
+   "Cục Điều tra Dân số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9baa93494132a5d7",
+  "url": "https://thanhnien.vn/cac-nha-mang-viet-nam-tham-gia-phat-trien-wi-fi-8-185261218085119643.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T03:08:00+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Các nhà mạng Việt Nam tham gia phát triển Wi-Fi 8",
+  "title_vi": "Các nhà mạng Việt Nam tham gia phát triển Wi-Fi 8",
+  "summary_vi": "Ngày 18 tháng 12, tại sự kiện MediaTek Tech Day 2026 ở TP.HCM, đại diện MediaTek Việt Nam cho biết hãng đang hợp tác với Viettel, VNPT và FPT để nghiên cứu, phát triển Wi-Fi 8. Theo MediaTek, Wi-Fi 8 chú trọng nâng cao độ tin cậy và duy trì chất lượng kết nối nhất quán trong môi trường mạng phức tạp. Hãng cũng giới thiệu nền tảng IoT mở MediaTek Genio tại thị trường Việt Nam.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Wi-Fi 8",
+   "MediaTek",
+   "Viettel",
+   "VNPT",
+   "FPT"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c66b393fe31977b1",
+  "url": "https://www.scmp.com/week-asia/economics/article/3378540/north-korean-hackers-take-record-us8-billion-crypto-ai-fuels-huge-heists",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T03:00:07+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "North Korean hackers take record US$8 billion in crypto as AI fuels huge heists",
+  "title_vi": "Tin tặc Triều Tiên chiếm kỷ lục khoảng 8 tỷ USD tiền mã hóa",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo South China Morning Post cho biết các nhà phân tích blockchain ước tính tin tặc Triều Tiên đã lấy cắp gần 8 tỷ USD tiền mã hóa trong năm 2026, mức cao kỷ lục. Họ truy vụ trộm lớn nhất lịch sử tại một sàn giao dịch hoạt động sôi động nhất thế giới hồi tháng 10 về nhóm TraderTraitor có liên hệ với Bình Nhưỡng, và FBI cũng đồng tình. Triều Tiên phủ nhận hoàn toàn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Triều Tiên",
+   "tin tặc",
+   "tiền mã hóa",
+   "TraderTraitor"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "87182fad41118265",
+  "url": "https://thanhnien.vn/chung-cu-cu-o-tphcm-co-quy-dat-lon-duoc-uu-tien-xay-moi-tai-cho-18526121809232451.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T02:58:00+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Chung cư cũ ở TP.HCM có quỹ đất lớn được ưu tiên xây mới tại chỗ",
+  "title_vi": "Chung cư cũ ở TP.HCM có quỹ đất lớn được ưu tiên xây mới tại chỗ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, UBND TP.HCM vừa yêu cầu các địa phương khẩn trương đề xuất phương án xử lý 64 chung cư cũ thuộc diện phải tháo dỡ. Chung cư có quỹ đất lớn, hạ tầng đáp ứng hoặc đã có nhà đầu tư sẽ được nghiên cứu xây lại tại chỗ. Chung cư đơn lẻ ở lõi trung tâm, đất hạn chế sẽ được di dời, tái định cư. Quỹ đất sau di dời ưu tiên làm công viên, trường học, cơ sở y tế và công trình công cộng. UBND các phường báo cáo Sở Xây dựng trước ngày 20 tháng 12, Sở tổng hợp báo cáo Thành ủy trước ngày 22 tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "chung cư cũ",
+   "Sở Xây dựng",
+   "Thanh Đa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9413eed32457d8a2",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T02:57:22+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "US says China inaccurately quoted Trump on Taiwan",
+  "title_vi": "Mỹ nói Trung Quốc trích dẫn không chính xác lời ông Trump về Đài Loan",
+  "summary_vi": "Theo tin Reuters đăng ngày 18 tháng 12, phía Mỹ cho rằng Trung Quốc đã trích dẫn không chính xác phát biểu của Tổng thống Trump về Đài Loan. Dữ liệu cung cấp chỉ có tiêu đề, chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "Đài Loan",
+   "Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ab3a5eac14c32109",
+  "url": "https://en.yna.co.kr/view/AEN20261218002951320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T02:55:18+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "(LEAD) Hyundai Motor Group raises investment in Saemangeum AI data center to 10 tln won",
+  "title_vi": "Tập đoàn Hyundai Motor nâng vốn đầu tư trung tâm dữ liệu AI tại Saemangeum lên 10.000 tỷ won",
+  "summary_vi": "Ngày 18 tháng 12, Tập đoàn Hyundai Motor cho biết đã nâng vốn đầu tư dự kiến cho trung tâm dữ liệu trí tuệ nhân tạo lên 10.000 tỷ won, khoảng 7,5 tỷ USD, từ mức 5.800 tỷ won ban đầu. Trung tâm xây trên vùng đất lấn biển Saemangeum ở Gunsan, khởi công tháng 3 năm sau và hướng tới vận hành thương mại năm 2029. Tập đoàn cũng ký thỏa thuận đầu tư 344,2 tỷ won cho cơ sở điện mặt trời công suất 200 megawatt. Tổng vốn của tập đoàn tại Saemangeum dự kiến lên 13,2 nghìn tỷ won.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hyundai Motor",
+   "Saemangeum",
+   "trung tâm dữ liệu AI",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8de8a10e8d681ab8",
+  "url": "https://www.spiegel.de/wirtschaft/hohe-energiepreise-wirtschaftsweise-schnitzer-warnt-vor-neuen-gasheizungen-a-4a1ef5dc-a731-4102-a70d-5e3a4b084086#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-18T02:55:00+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Hohe Energiepreise: Wirtschaftsweise Schnitzer warnt vor neuen Gasheizungen",
+  "title_vi": "Chuyên gia kinh tế Đức cảnh báo về việc lắp lò sưởi gas mới khi giá năng lượng cao",
+  "summary_vi": "Theo tin Der Spiegel đăng ngày 18 tháng 12, giá gas tăng và lo ngại về cú sốc giá năng lượng trong mùa đông này đang lớn dần. Bà Monika Schnitzer, thành viên Hội đồng chuyên gia kinh tế của Đức, kêu gọi các hộ gia đình không lắp lò sưởi gas mới.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đức",
+   "Monika Schnitzer",
+   "giá gas",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3f8984f20ada5e8a",
+  "url": "https://en.yna.co.kr/view/AEN20261218006151320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T02:50:56+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "(LEAD) S. Korea approves 2nd payment of US$7.6 bln for Texas energy project",
+  "title_vi": "Hàn Quốc phê duyệt khoản thanh toán đợt hai 7,6 tỷ USD cho dự án năng lượng ở Texas",
+  "summary_vi": "Ngày 18 tháng 12, Bộ Tài chính và Kinh tế Hàn Quốc cho biết chính phủ đã phê duyệt khoản thanh toán đợt hai 7,6 tỷ USD cho dự án năng lượng ở Texas, theo sáng kiến đầu tư đã thỏa thuận với Mỹ. Khoản tiền sẽ được hoàn tất trước hạn chót vào thứ Ba tuần sau, sau khi Hàn Quốc nhận yêu cầu góp vốn bổ sung từ phía Mỹ. Trước đó Seoul đã chuyển đợt đầu 2,4 tỷ USD. Dự án có tên \"Project Star\" gồm nhà máy điện khí chu trình hỗn hợp công suất 6.472 megawatt cho các trung tâm dữ liệu trí tuệ nhân tạo, tổng chi phí 22,3 tỷ USD. Một số đơn hàng thiết bị như máy biến áp đã được đặt với doanh nghiệp Hàn Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Texas",
+   "Project Star",
+   "đầu tư Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "76d8ce238c29cb9b",
+  "url": "https://www.vietnamplus.vn/khoi-to-8-nguoi-lien-quan-san-xuat-phat-tan-phim-ca-nhac-co-xuy-bao-luc-post1155341.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T02:47:11+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Khởi tố 8 người liên quan sản xuất, phát tán phim ca nhạc cổ xúy bạo lực",
+  "title_vi": "Khởi tố 8 người liên quan sản xuất, phát tán phim ca nhạc cổ xúy bạo lực",
+  "summary_vi": "Sáng 18 tháng 12, Công an Thành phố Hồ Chí Minh thông tin đã khởi tố vụ án và 8 bị can liên quan việc sản xuất, đăng tải phim ca nhạc \"Bạn và Bè\" trên YouTube. Phim xây dựng hình tượng \"đại ca\", cổ xúy lối sống giang hồ và dùng bạo lực giải quyết mâu thuẫn. Trong số bị can có Hứa Minh Đạt, Quách Ngọc Tuyên, Phạm Hiếu Hiền, Trịnh Xuân Nhản, một số người là diễn viên. Vụ việc được phát hiện khi mở rộng điều tra vụ án Nguyễn Tuấn Hiệp (tức Hiệp \"đen\") và đồng phạm. Phim dài 1 giờ 6 phút 49 giây, có 24 phân đoạn thể hiện bạo lực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bạn và Bè",
+   "Công an TP Hồ Chí Minh",
+   "khởi tố",
+   "phim bạo lực"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/phim-ban-va-be-co-quach-ngoc-tuyen-hua-minh-dat-hieu-hien-dong-co-noi-dung-the-nao-100261216222518239.htm",
+    "title_orig": "Phim 'Bạn và Bè' có Quách Ngọc Tuyên, Hứa Minh Đạt, Hiếu Hiền... đóng có nội dung thế nào?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a2a88117960fc580",
+  "url": "https://thanhnien.vn/nhieu-dia-phuong-dung-nguon-cai-cach-tien-luong-khong-phu-hop-quy-dinh-185261217211235152.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T02:46:00+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Nhiều địa phương dùng nguồn cải cách tiền lương không phù hợp quy định",
+  "title_vi": "Nhiều địa phương dùng nguồn cải cách tiền lương không phù hợp quy định",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo cáo kiểm toán quyết toán ngân sách năm 2025 của Kiểm toán Nhà nước chỉ ra gần 3.440 tỷ đồng nguồn cải cách tiền lương bị sử dụng không phù hợp quy định. Riêng Hà Nội hơn 2.796 tỷ đồng, chiếm hơn 80%. Thanh Hóa có 546,9 tỷ đồng, TP.HCM 72,3 tỷ đồng, Quảng Ngãi 16,2 tỷ đồng. Kiểm toán cũng kiến nghị Hà Nội trích bổ sung 2.148,75 tỷ đồng, và nêu số liệu chênh lệch với Bộ Tài chính tại nhiều địa phương.",
+  "category": "thoi-su",
+  "keywords": [
+   "Kiểm toán Nhà nước",
+   "cải cách tiền lương",
+   "Hà Nội",
+   "ngân sách"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae56c54d9b59628e",
+  "url": "https://www.vietnamplus.vn/gia-vang-nhan-tang-manh-ty-gia-trung-tam-len-muc-cao-nhat-tu-truoc-den-nay-post1155336.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T02:39:15+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Giá vàng nhẫn tăng mạnh, tỷ giá trung tâm lên mức cao nhất từ trước đến nay",
+  "title_vi": "Giá vàng nhẫn tăng mạnh, tỷ giá trung tâm lên mức cao nhất từ trước đến nay",
+  "summary_vi": "Trong phiên sáng 18 tháng 12, giá vàng trong nước đồng loạt tăng. Vàng SJC niêm yết 132 triệu đồng mua vào và 136 triệu đồng bán ra mỗi lượng, tăng 500.000 đồng. Vàng nhẫn tại Bảo Tín Minh Châu giao dịch 131,5 đến 135,5 triệu đồng mỗi lượng, tăng 1,1 triệu đồng. Tỷ giá trung tâm do Ngân hàng Nhà nước công bố là 25.725 đồng đổi một USD, cao nhất từ trước đến nay. Giá vàng thế giới quanh 3.698 USD một ounce, tăng 16 USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "vàng nhẫn",
+   "tỷ giá trung tâm",
+   "SJC"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "576dd8f94429d2bc",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/rescue-teams-search-for-survivors-after-deadly-landslide-in-peru?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T02:33:21+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Rescue teams search for survivors after deadly landslide in Peru",
+  "title_vi": "Lực lượng cứu hộ tìm kiếm người sống sót sau vụ lở đất chết người ở Peru",
+  "summary_vi": "Theo tin Al Jazeera đăng ngày 18 tháng 12, các đội cứu hộ và tình nguyện viên đang đào bới đống đổ nát sau vụ lở đất gồm bùn và đá ở Peru. Vụ việc được mô tả là gây thương vong, nhưng dữ liệu chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Peru",
+   "lở đất",
+   "cứu hộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5f6a87a08f2a317f",
+  "url": "https://www.vietnamplus.vn/chu-tich-chinh-hiep-trung-quoc-vuong-ho-ninh-se-tham-va-lam-viec-tai-viet-nam-post1155338.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T02:31:21+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Chủ tịch Chính hiệp Trung Quốc Vương Hộ Ninh sẽ thăm và làm việc tại Việt Nam",
+  "title_vi": "Chủ tịch Chính hiệp Trung Quốc Vương Hộ Ninh sẽ thăm và làm việc tại Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ Ngoại giao thông báo ông Vương Hộ Ninh, Ủy viên Thường vụ Bộ Chính trị, Chủ tịch Chính hiệp toàn quốc Trung Quốc, sẽ dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc thăm và làm việc tại Việt Nam từ ngày 20 đến 22 tháng 12 năm 2026. Chuyến thăm theo lời mời của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vương Hộ Ninh",
+   "Trung Quốc",
+   "Bộ Ngoại giao",
+   "Chính hiệp"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "19dcea94a47bdd78",
   "url": "https://tuoitre.vn/tong-thong-belarus-canh-bao-nguy-co-xung-dot-quan-su-nga-nato-tai-baltic-100261218075307566.htm",
   "source_id": "tuoitre",
@@ -805,6 +1239,27 @@
   "perspectives": null
  },
  {
+  "id": "a95ed0b830f60e49",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T01:03:26+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Gold poised for second weekly fall as Fed rate concerns loom",
+  "title_vi": "Giá vàng hướng tới tuần giảm thứ hai liên tiếp do lo ngại về lãi suất của Fed",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, giá vàng đang hướng tới tuần giảm thứ hai liên tiếp trong bối cảnh thị trường lo ngại về lãi suất của Cục Dự trữ Liên bang Mỹ. Dữ liệu cung cấp chỉ có tiêu đề nên chưa có thêm chi tiết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "lãi suất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "7bd364c1958b4d04",
   "url": "https://www.vietnamplus.vn/viet-nam-indonesia-thuc-day-hop-tac-nghi-vien-quoc-phong-va-kinh-te-post1155311.vnp",
   "source_id": "vietnamplus",
@@ -1423,6 +1878,48 @@
   "perspectives": null
  },
  {
+  "id": "efc2f058f8fed58e",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcm9oZTd1dDNFcjJiR0pZQm05RlplNDh0OHEtQWY5UnI0eUFqcVRxR3FOVzJIQ2F2Mk1ndUo2MTUyRGs1MjdmZVdCb2Z2LVQ3WWxURHh2VWNHQTdLMkNmYll6WGdXMkFsN0tmTHFxWEFicENQajMwMUJKdGFUVlViZWg1MV9CTFBNZnczTElxdXVjN0Q5SmxDcjRINmZpaEtLLUZNVlNrYlZtYkNXRHM2YTRFZDR5Yl9aRkpJYkh5NlhUSFJWZVZSZXpEa1dJdlFHTjFBRDkyaXdtTnZYM1VNd1ZtSVY2T0VJUFZOWkNPQW9OaDljRzE5YQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-18T00:02:32+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war",
+  "title_vi": "Sĩ quan Không quân Mỹ nói vụ tên lửa trúng trường học ở Iran khiến anh phản đối chiến tranh vì lương tâm",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, CNN đưa tin một sĩ quan Không quân Mỹ cho biết vụ tên lửa tấn công một trường học ở Iran khiến anh trở thành người đầu tiên được biết đến phản đối cuộc chiến với Iran vì lý do lương tâm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Không quân Mỹ",
+   "phản đối chiến tranh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "1303fb5a67b809ad",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T00:00:46+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "China's new measures to promote global yuan use",
+  "title_vi": "Trung Quốc có biện pháp mới thúc đẩy sử dụng đồng nhân dân tệ trên toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng tin Reuters đưa tin về các biện pháp mới của Trung Quốc nhằm thúc đẩy việc sử dụng đồng nhân dân tệ trên toàn cầu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trung Quốc",
+   "nhân dân tệ",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1f5338525adb39de",
   "url": "https://oilprice.com/Energy/Energy-General/US-Battery-Storage-Hits-Record-Highs-Despite-Policy-Rollbacks.html",
   "source_id": "oilprice",
@@ -2032,6 +2529,28 @@
   "perspectives": null
  },
  {
+  "id": "2468d4128458e14f",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDRYQUVUU0lnd1BjcXJRSDQyc3A4UlFDS2NZUWpPcHJReE80cUFicG1OX2UtWkdfaHlndk52QjhzRUR5bzRWMFl0dUhyQjgwdzNuZ2JPaEk2c1hqQU0zZjZ4bWduRGNZVE1tR2RoUVgySURFU2w4aGMySWw4TGRha2dwS0ZLZUI4MmpHWHgyWWVtX0k?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-17T22:36:00+00:00",
+  "fetched_at": "2026-12-18T03:27:31.059703+00:00",
+  "title_orig": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+  "title_vi": "Nguồn tin: Mỹ đang lập kế hoạch quân sự cấp cao cho khả năng có chiến dịch ở Cuba",
+  "summary_vi": "Theo tin CNN đăng ngày 18 tháng 12, các nguồn tin cho biết việc lập kế hoạch quân sự cấp cao đang được tiến hành cho một chiến dịch có thể có của Mỹ ở Cuba. Dữ liệu cung cấp chỉ có tiêu đề, chưa có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "kế hoạch quân sự",
+   "CNN"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ec4db9c77afd07a5",
   "url": "http://www.asahi.com/articles/ASVDK7G86VDKUHBI006M.html?ref=rss",
   "source_id": "asahi",
@@ -2448,6 +2967,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
     "title_orig": "Bank of Japan to raise rates to 31-year high, signal more hikes"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtdDBqSklidy15bDlra3NxTHM1OTE2dWpyQ1BhUk5WZkJSejJDQVZmTVdBMHJNQlpRMGhPbnc3QWNHNGRBODVCMm1ya3dZQ21pbUJVa01Lc3JJdw?oc=5",
+    "title_orig": "BREAKING NEWS: BOJ to consider timing, pace of policy adjustment while examining risks"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
+    "title_orig": "BOJ raises rates to 1.5%, most hikes in a single year since 1989"
    }
   ],
   "focus": false,
