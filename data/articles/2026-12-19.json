@@ -1,5 +1,28 @@
 [
  {
+  "id": "8d707caba7e817a1",
+  "url": "https://tass.com/world/2238163",
+  "source_id": "tass",
+  "published_at": "2026-12-18T19:34:51+00:00",
+  "fetched_at": "2026-12-18T19:42:55.352243+00:00",
+  "title_orig": "E4+R4 countries call for opening additional checkpoint to deliver aid to Gaza",
+  "title_vi": "Nhóm E4 và R4 kêu gọi mở thêm cửa khẩu đưa viện trợ vào Gaza",
+  "summary_vi": "Ngày 18 tháng 12, tại Berlin, ngoại trưởng các nước Đức, Pháp, Ý, Anh (nhóm E4) cùng Ai Cập, Pakistan, Ả Rập Xê Út và Thổ Nhĩ Kỳ (nhóm R4) ra tuyên bố chung sau cuộc tham vấn. Họ kêu gọi Israel và Palestine thực thi Tuyên bố New York ngày 4 tháng 8 năm 2025 và Nghị quyết 2803 của Hội đồng Bảo an Liên Hợp Quốc. Tuyên bố nhấn mạnh cần mở ngay thêm cửa khẩu để viện trợ nhân đạo vào Gaza và khôi phục hạ tầng, đồng thời yêu cầu Israel gỡ phong tỏa nguồn thu thuế của Chính quyền Palestine. Cuộc họp tiếp theo dự kiến tổ chức tại Ai Cập vào đầu năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Berlin",
+   "E4",
+   "R4",
+   "viện trợ nhân đạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f33df0ee9687afa5",
   "url": "https://tuoitre.vn/gia-vang-bien-dong-manh-do-ap-luc-lai-suat-ve-nguong-3650-usd-ounce-100261219001815338.htm",
   "source_id": "tuoitre",
@@ -16,6 +39,29 @@
    "SJC"
   ],
   "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b81c42834cbc1b1",
+  "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
+  "source_id": "france24",
+  "published_at": "2026-12-18T19:27:44+00:00",
+  "fetched_at": "2026-12-18T19:42:55.352243+00:00",
+  "title_orig": "The human cost of India’s growing coal industry",
+  "title_vi": "Cái giá con người của ngành than đang mở rộng ở Ấn Độ",
+  "summary_vi": "Ngày 13 tháng 12, một vụ nổ xảy ra tại mỏ than Chinakuri ở thành phố Asansol, bang Tây Bengal, Ấn Độ, cách mặt đất khoảng 340 mét. Theo tin đăng ngày 19 tháng 12, ít nhất 42 người đã chết và hàng chục người khác vẫn mắc kẹt trong các đường hầm đầy khí độc. Vụ nổ được cho là do khí mê-tan tích tụ. Lực lượng cứu hộ phải làm việc thận trọng vì nguy cơ nổ thêm. Ấn Độ là nước sản xuất than lớn thứ hai thế giới, và than chiếm hơn 74% sản lượng điện của nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "mỏ than",
+   "Tây Bengal",
+   "vụ nổ",
+   "Asansol"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1354,6 +1400,29 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "46bbad5ee624ff70",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWpWZUNDODBXMlFaa0l5T3J5TWtjNEMzS3hVc2c4Qi1uanhjaWhXanN5ZGgzaDhHSTlNVlRDR04zZDNCa2d3dWxVa0VtdjRtZ0xmemhFSGtqdXROMlc3ZGxBamQ4Sm9JemN4aW8xdHRRYy0yUmI1dUhnRlpGNkhvVTBZaTI3di1GaTJXbzhvUDRDb2NEdXNpa2VfT1NFdUxtNXRYMy1kdVVVT2hwbWc5dEJLUXl6dw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T09:19:00+00:00",
+  "fetched_at": "2026-12-18T19:42:55.352243+00:00",
+  "title_orig": "Takeaways from AP investigation on Russia’s bombing of a civilian Ukrainian shelter",
+  "title_vi": "AP điều tra vụ Nga ném bom hầm trú ẩn của dân thường Ukraine",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng thông tấn AP công bố kết quả một cuộc điều tra về vụ Nga ném bom vào một hầm trú ẩn của dân thường ở Ukraine. Dữ liệu được cung cấp chỉ có tiêu đề, không nêu thêm chi tiết về vụ việc.",
+  "category": "the-gioi",
+  "keywords": [
+   "AP",
+   "Nga",
+   "Ukraine",
+   "hầm trú ẩn",
+   "ném bom"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
