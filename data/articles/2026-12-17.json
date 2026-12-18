@@ -2874,7 +2874,13 @@
    "tòa án"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-maduro-ra-toa-de-nghi-mien-tru-truy-to-tai-my-vi-la-nguyen-thu-quoc-gia-10026121800415437.htm",
+    "title_orig": "Tổng thống Maduro ra tòa, đề nghị miễn trừ truy tố tại Mỹ vì là nguyên thủ quốc gia"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
