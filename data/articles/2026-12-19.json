@@ -1,5 +1,49 @@
 [
  {
+  "id": "776a85c495ee7c64",
+  "url": "https://www.vietnamplus.vn/ttxvn-to-chuc-trien-lam-anh-80-nam-toan-quoc-khang-chien-post1155524.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T23:33:10+00:00",
+  "fetched_at": "2026-12-18T23:38:00.070055+00:00",
+  "title_orig": "TTXVN tổ chức Triển lãm ảnh 80 năm Toàn quốc kháng chiến",
+  "title_vi": "TTXVN tổ chức triển lãm ảnh 80 năm Toàn quốc kháng chiến",
+  "summary_vi": "Ngày 18 tháng 12, Thông tấn xã Việt Nam khai mạc triển lãm ảnh nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, tại sân Bái Đường, Văn Miếu-Quốc Tử Giám, Hà Nội. Triển lãm có bốn phần, gần 40 tấm ảnh với hơn 80 hình ảnh tiêu biểu. Nội dung tái hiện hành trình đấu tranh giành độc lập, kháng chiến thống nhất đất nước, bảo vệ chủ quyền đến xây dựng, phát triển và hội nhập quốc tế của Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "TTXVN",
+   "Toàn quốc kháng chiến",
+   "Văn Miếu-Quốc Tử Giám",
+   "triển lãm ảnh"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f74de5782cca78b5",
+  "url": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-18T23:31:00+00:00",
+  "fetched_at": "2026-12-18T23:38:00.070055+00:00",
+  "title_orig": "Drei Handelsschiffe vor Rumäniens Küste von Drohnen getroffen",
+  "title_vi": "Ba tàu thương mại bị máy bay không người lái tấn công ngoài khơi Romania",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Romania thông báo có thêm các vụ tấn công nhằm vào tàu thương mại ở Biển Đen. Ba tàu thương mại bị máy bay không người lái tấn công ngoài khơi bờ biển nước này. Thuyền trưởng của một tàu chở dầu được cho là mất tích. Hiện chưa rõ ai đứng sau các vụ tấn công.",
+  "category": "the-gioi",
+  "keywords": [
+   "Romania",
+   "Biển Đen",
+   "máy bay không người lái",
+   "tàu thương mại"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ec517463f2ed1703",
   "url": "https://vtv.vn/nghien-cuu-sua-nghi-dinh-168-giam-phat-tien-neu-vo-y-vi-pham-100261218232431936.htm",
   "source_id": "vtv",
@@ -167,6 +211,28 @@
   "related": [],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "33c83d342268a7ab",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdXRvaHpPSURLNk45ZDlubXUzb3lBSk5wOFVUdTBjUUlKdy1KcTdoM3lUZFBhQ0dqY1JrWExQbXFTNGRWenp2OWR0b1VhVVIxVW9YMjVsdlFCRl9IQmVWc0V0LWxwZkpyR3kwOEppdFNyNUFPZm5wSTRPVHFuVFVVUjNoUTJ3Y21FNl9wUjhsRFp1ei1RWTUzb2k1VFcydi00Sjd5bzV2NmxISUN5TEpDS0ZyUE9KYlJkT0xpQ08wdUszU1g4ZFVUaUhIbnExZ1pIeVVuVll6c2NGeVk1MGw2T0hYMFYtMU9TN29icWFNb1k4QnJWWXhB?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T23:08:46+00:00",
+  "fetched_at": "2026-12-18T23:38:00.070055+00:00",
+  "title_orig": "Giá xăng dầu sáng nay 19/12: E5 RON92 và E10 RON95 chạm mốc rất rẻ, Diesel giảm không ngừng, giá đầy bình xe máy Piaggio",
+  "title_vi": "Giá xăng dầu ngày 19/12: xăng E5 RON 92 và E10 RON 95 ở mức thấp, dầu diesel tiếp tục giảm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, giá xăng dầu trong nước được cập nhật với nhận định xăng E5 RON 92 và E10 RON 95 ở mức rất thấp, dầu diesel giảm liên tục. Bài cũng đề cập chi phí đổ đầy bình xe máy Piaggio. Dữ liệu cung cấp không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5 RON 92",
+   "E10 RON 95",
+   "diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -539,11 +605,38 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
     "title_orig": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
+    "title_orig": "Trump says a meeting with North Korean leader will be arranged next year"
    }
   ],
   "focus": false,
   "story": null,
   "perspectives": "Yonhap (Hàn Quốc) đưa tin đầy đủ cả việc ông Trump chỉ trích thương mại và chi phí quân sự với Seoul. Theo tiêu đề, TASS (Nga) và South China Morning Post (Hong Kong) tập trung vào dự kiến cuộc gặp với ông Kim Jong-un vào năm tới."
+ },
+ {
+  "id": "bd2676644c952301",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYNlBxX1FyT1EtTlVReGUyRDZlam1IejdmbHA0ZlVnSDAzVFk1bmhuN19SSURlZ0NIeC1pYWRXdmxtMWdoYXQzNWtGS0czWVpvSG1oZGV1NlNxRXZEWXloWWlSaDdnbDg?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-18T22:20:08+00:00",
+  "fetched_at": "2026-12-18T23:38:00.070055+00:00",
+  "title_orig": "Jury reaches verdict for US soldier accused of misusing classified info to profit from Polymarket bets on Maduro capture",
+  "title_vi": "Bồi thẩm đoàn đưa ra phán quyết với binh sĩ Mỹ bị cáo buộc lạm dụng thông tin mật để kiếm lời từ cược Polymarket về vụ bắt Maduro",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, bồi thẩm đoàn ở Mỹ đã đạt phán quyết đối với một binh sĩ Mỹ. Người này bị cáo buộc lạm dụng thông tin mật để trục lợi từ các cược trên nền tảng Polymarket liên quan đến việc bắt ông Maduro. Dữ liệu cung cấp không nêu nội dung phán quyết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Polymarket",
+   "Maduro",
+   "binh sĩ Mỹ",
+   "bồi thẩm đoàn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "04c317fe5c6c5a32",

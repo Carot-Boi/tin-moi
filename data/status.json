@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-18T23:27:33.324409+00:00",
+ "updated_at": "2026-12-18T23:38:00.070055+00:00",
  "run": {
   "fetched": 425,
-  "new": 99,
-  "ranked": 99,
-  "selected": 25,
-  "summarized": 25,
+  "new": 20,
+  "ranked": 20,
+  "selected": 4,
+  "summarized": 4,
   "provider": "claude_cli",
   "source_errors": 0,
-  "merged_into_existing": 3,
+  "merged_into_existing": 2,
   "podcasts": [],
-  "duration_s": 131.5
+  "duration_s": 62.0
  },
  "source_status": {
   "vnexpress": {
