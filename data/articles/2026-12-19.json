@@ -1,5 +1,549 @@
 [
  {
+  "id": "3e48fb7270371b46",
+  "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
+  "source_id": "nikkei",
+  "published_at": "2026-12-18T21:27:35.132199+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
+  "title_vi": "Vụ lúa đồng bằng sông Cửu Long bị đe dọa bởi El Nino và khủng hoảng năng lượng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Nikkei Asia cho biết vụ lúa ở đồng bằng sông Cửu Long của Việt Nam đang bị đe dọa bởi hiện tượng El Nino và khủng hoảng năng lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "đồng bằng sông Cửu Long",
+   "lúa gạo",
+   "El Nino",
+   "năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9be027b41b6398be",
+  "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T21:18:24+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+  "title_vi": "Chile: cựu lính cứu hỏa và nhân viên lâm nghiệp lãnh án tù dài vì gây cháy rừng chết người",
+  "summary_vi": "Ngày 18 tháng 12 (giờ địa phương), một tòa án ở Valparaíso, Chile, tuyên phạt bảy cựu lính cứu hỏa và cán bộ lâm nghiệp từ 20 đến 38 năm tù. Họ bị kết tội gây hỏa hoạn dẫn đến chết người và tham gia tổ chức tội phạm. Các vụ cháy hồi tháng 2 năm 2024 làm 138 người chết và hơn 20.000 người mất nhà ở Viña del Mar, Valparaíso và Quilpué. Công tố đề nghị án chung thân nhưng tòa bác bỏ, hai bị cáo khác được tuyên trắng án. Chưa rõ các bị cáo có kháng cáo hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chile",
+   "cháy rừng",
+   "Valparaíso",
+   "án tù"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "47f48f26378dfbe6",
+  "url": "https://en.yna.co.kr/view/AEN20261219000700315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T21:15:06+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "(URGENT) Trump says his good relations with Kim Jong-un, Xi are 'very good' for S. Korea",
+  "title_vi": "Ông Trump nói quan hệ tốt với ông Kim Jong-un và ông Tập Cận Bình rất có lợi cho Hàn Quốc",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hãng Yonhap đưa tin khẩn rằng Tổng thống Mỹ Donald Trump nói quan hệ tốt của ông với lãnh đạo Triều Tiên Kim Jong-un và Chủ tịch Trung Quốc Tập Cận Bình là rất có lợi cho Hàn Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Kim Jong-un",
+   "Tập Cận Bình",
+   "Hàn Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "739f4c7db4f52629",
+  "url": "https://elpais.com/internacional/2026-12-18/la-onu-baraja-un-lider-para-dos-meses-tras-fracasar-otro-intento-de-atajar-la-crisis.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-18T21:13:30+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "La ONU baraja un líder para dos meses tras fracasar otro intento de atajar la crisis",
+  "title_vi": "Liên Hợp Quốc cân nhắc chọn lãnh đạo trong hai tháng sau nỗ lực mới thất bại",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Hội đồng Bảo an Liên Hợp Quốc hoãn đến thứ Hai quyết định về người lãnh đạo trong thời hạn hai tháng. Bà Catherine Pollard, người Guyana, được xem là ứng viên được ưu ái.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Hội đồng Bảo an",
+   "Catherine Pollard"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5cfaca98def1155",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXzlucHRUNElIX1cwTXpLRW5pRk9JdGdhUWdlZDdPSFA1dGQ3UVVnTjNoMDVnQUhaZjdNSWd6ZXVEVUE3Rm82RlNkWGl5VzFjMnpySVpVbi1VanozblRqd0hrLV9aNmJmd0FZSll0TmVyajV6MzV0Z0ZLWHVlaFV3N0l3eVI3MG0weVFBaUl0dTJHMTZsWC1rci1nQVU3cGNIRXM2TC13T3hKd2tURjY2U2xRUXI5TThHX2hr?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T21:06:42+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 19/12: Xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "title_vi": "Giá xăng dầu ngày 19/12: Xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một bài viết cập nhật giá xăng dầu trong nước, gồm xăng E10, xăng E5 và dầu diesel. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "bc185240e0665ee5",
+  "url": "http://www.asahi.com/articles/ASVDL32BGVDLUTFK003M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T21:00:00+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "高市首相の持論「非核三原則の見直し」は見送り 自民内から異論噴出",
+  "title_vi": "Thủ tướng Takaichi gác lại việc xem xét lại ba nguyên tắc phi hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, việc xem xét lại ba nguyên tắc phi hạt nhân, quan điểm lâu nay của Thủ tướng Nhật Bản Takaichi, bị gác lại. Trong Đảng Dân chủ Tự do cầm quyền có nhiều ý kiến phản đối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Takaichi",
+   "ba nguyên tắc phi hạt nhân",
+   "Đảng Dân chủ Tự do"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6a6c3ac4f942e8fd",
+  "url": "https://tass.com/world/2238185",
+  "source_id": "tass",
+  "published_at": "2026-12-18T20:57:32+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Houthis strike power distribution station in southwestern Saudi Arabia",
+  "title_vi": "Houthi tấn công trạm phân phối điện ở tây nam Saudi Arabia",
+  "summary_vi": "Ngày 18 tháng 12, phát ngôn viên liên minh do Saudi Arabia dẫn đầu, ông Turki al-Maliki, cho biết lực lượng Houthi đã tấn công một trạm phân phối điện ở al Mayad, tỉnh Jizan, tây nam Saudi Arabia. Theo TASS, xung đột giữa lực lượng chính phủ được Saudi hậu thuẫn và Houthi ở Yemen kéo dài từ tháng 8 năm 2014. Houthi đã đẩy mạnh các đợt tấn công xuyên biên giới vào Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Saudi Arabia",
+   "Jizan",
+   "Yemen"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5076528d686876e4",
+  "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T20:53:31+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+  "title_vi": "Mỹ đưa 47 tổ chức vào danh sách đen thương mại, có công ty con của Megaspeed",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Mỹ đã đưa 47 tổ chức vào danh sách đen thương mại, trong đó có Megaspeed Indonesia, công ty con của Megaspeed. Công ty này bị cho là hỗ trợ các \"người dùng đáng lo ngại\", dẫn đến hạn chế tiếp cận công nghệ tiên tiến của Mỹ. Le Monde gắn vụ việc với bê bối liên quan đến Nvidia.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Megaspeed",
+   "Nvidia",
+   "Mỹ",
+   "danh sách đen"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/18/washington-place-sur-liste-noire-megaspeed-indonesie-au-c-ur-du-scandale-nvidia_6822893_3210.html",
+    "title_orig": "Washington place sur liste noire Megaspeed Indonésie, au cœur du scandale Nvidia"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss",
+    "title_orig": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste"
+   }
+  ],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": "Al Jazeera nêu việc Megaspeed Indonesia bị chỉ ra là hỗ trợ người dùng đáng lo ngại và bị hạn chế tiếp cận công nghệ Mỹ. Le Monde đặt công ty này ở trung tâm bê bối Nvidia. Der Spiegel nhấn mạnh việc Mỹ đưa 47 công ty vào danh sách trừng phạt liên quan đến chip AI của Nvidia."
+ },
+ {
+  "id": "fde3e8fbe6972aa1",
+  "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+  "source_id": "france24",
+  "published_at": "2026-12-18T20:50:07+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "French government passes 2027 budget after surviving all no-confidence votes",
+  "title_vi": "Pháp thông qua ngân sách 2027 sau khi chính phủ vượt qua mọi cuộc bỏ phiếu bất tín nhiệm",
+  "summary_vi": "Ngày 18 tháng 12, chính phủ của Thủ tướng Pháp Sébastien Lecornu vượt qua bốn kiến nghị bất tín nhiệm cuối cùng. Nhờ đó, ngân sách năm 2027 được thông qua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sébastien Lecornu",
+   "ngân sách 2027",
+   "bất tín nhiệm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3b7112032653616a",
+  "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-18T20:48:26+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+  "title_vi": "Anthropic muốn kìm tốc độ phát triển AI, Phố Wall lại đặt cược vào tăng tốc",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hai báo cáo phân tích công bố trong tuần của JPMorgan và Wells Fargo đã khởi đầu bao quát cổ phiếu Anthropic với khuyến nghị tăng tỷ trọng. Hai báo cáo dự báo công ty tạo ra hơn 1.000 tỷ USD doanh thu hằng năm vào năm 2031. Trong khi đó, Anthropic đã hoãn huấn luyện mô hình tiên phong kế tiếp ít nhất sáu tuần. Dự luật SB 27 của California và vụ kiện của bốn tổng chưởng lý bang vào thứ Tư có thể buộc làm chậm phát triển AI, làm phức tạp tính toán của Phố Wall.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Phố Wall",
+   "AI",
+   "JPMorgan",
+   "Wells Fargo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3335c0ca92184477",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T20:47:45+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+  "title_vi": "Nhật Bản thông qua chiến lược an ninh quốc gia mới, tăng mạnh chi tiêu quốc phòng",
+  "summary_vi": "Ngày 18 tháng 12, Nhật Bản đã phê duyệt việc sửa đổi các văn kiện chiến lược an ninh, trong đó có việc tăng mạnh chi tiêu quốc phòng. Al Jazeera điểm các nội dung mới như máy bay không người lái và xuất khẩu vũ khí. Một quan chức Lầu Năm Góc nhận xét đây là bước đi đúng hướng. Những người sống sót sau vụ ném bom nguyên tử yêu cầu Nhật Bản giữ vững chính sách phi hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "an ninh quốc gia",
+   "quốc phòng",
+   "xuất khẩu vũ khí"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official",
+    "title_orig": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12bXU5dS1TMnkxTnpKNmpiU09fbVo3Z1ZNQ0dFWVpfT2hrNVZoaWdKam1QWTZXT01HVHZkQ2V1VkZYdmpraDhnME94YUVWaHF6TlFBLU14cGVsZw?oc=5",
+    "title_orig": "A-bomb survivors demand Japan uphold nonnuclear policy after strategy review"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDL3Q0MVDLUTFK00XM.html?ref=rss",
+    "title_orig": "「防衛と経済の好循環」目指し政策転換 防衛産業基盤戦略、初の策定"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Al Jazeera giải thích các nội dung chính của chiến lược như máy bay không người lái và xuất khẩu vũ khí. Nikkei Asia dẫn một quan chức Lầu Năm Góc đánh giá đây là bước đi đúng hướng. Kyodo nêu yêu cầu của những người sống sót sau bom nguyên tử về việc giữ chính sách phi hạt nhân. Asahi tập trung vào chiến lược nền tảng công nghiệp quốc phòng lần đầu được xây dựng, hướng tới vòng tuần hoàn tốt giữa quốc phòng và kinh tế."
+ },
+ {
+  "id": "4dbfa0b17ed4efe7",
+  "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T20:47:38+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+  "title_vi": "Liên Hợp Quốc: Nhu cầu viện trợ ở Chad tăng khi hàng chục nghìn người chạy trốn xung đột Sudan",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một quan chức Cơ quan Tị nạn Liên Hợp Quốc cảnh báo nhu cầu viện trợ ở Chad đang tăng khi hàng chục nghìn người chạy trốn xung đột ở Sudan. Quan chức này nói Chad đang ở \"tuyến đầu của cuộc khủng hoảng di dời lớn nhất thế giới\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Chad",
+   "Sudan",
+   "Liên Hợp Quốc",
+   "người tị nạn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d804ab82f2c4ab59",
+  "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-18T20:39:00+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+  "title_vi": "Tòa án Tối cao Canada: dừng xe ngẫu nhiên là phân biệt đối xử chủng tộc",
+  "summary_vi": "Ngày 18 tháng 12, Tòa án Tối cao Canada phán quyết việc cảnh sát dừng xe ngẫu nhiên, không cần lý do, là hành vi phân biệt đối xử chủng tộc. Vụ kiện do ông Joseph-Christopher Luamba, một người da màu sống ở Montreal, tỉnh Quebec, khởi xướng. Ông bị cảnh sát Quebec dừng xe gần chục lần trong 18 tháng vào các năm 2019 và 2020 nhưng không bị phạt hay buộc tội. Phán quyết đảo ngược quyết định năm 1990 của chính tòa này và có thể ảnh hưởng đến các tỉnh khác có luật tương tự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "Tòa án Tối cao",
+   "Quebec",
+   "phân biệt chủng tộc",
+   "dừng xe"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ffa2559d62186971",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXRJWUxsOFVVMktkUF9NdWQ4cGJBVjg4aVhLc2JELUpZRUlEVXFJSEplY3pjY0pTcTNycTZWdVRaVTd3YkJTTnNFb0tNaVZmbzB5dy1kRTgtXzJHZ3VscWJxdVpYYmxDclMxXzZxb05tSk43d1hMX0xmVmxlT19UWnVXcjE4d1hsS2k2SWZEQ3lyRkw2dlE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T20:26:00+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+  "title_vi": "Lãnh đạo Dân chủ Jeffries công bố chương trình 100 giờ đầu của Quốc hội mới",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12 theo giờ Việt Nam, lãnh đạo phe Dân chủ Hakeem Jeffries công bố chương trình hành động cho 100 giờ đầu tiên của Quốc hội mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jeffries",
+   "đảng Dân chủ",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c2d62855471b894",
+  "url": "https://tass.com/world/2238177",
+  "source_id": "tass",
+  "published_at": "2026-12-18T20:19:00+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "E4+R4 countries call for de-escalation around Iran, ensuring free navigation",
+  "title_vi": "Nhóm E4 và R4 kêu gọi hạ nhiệt quanh Iran, bảo đảm tự do hàng hải",
+  "summary_vi": "Ngày 18 tháng 12, ngoại trưởng Đức, Pháp, Ý, Anh và Ai Cập, Pakistan, Saudi Arabia, Thổ Nhĩ Kỳ họp tại Berlin. Trong tuyên bố chung, họ bày tỏ lo ngại về xung đột giữa Mỹ, Israel và Iran, kêu gọi giải pháp ngoại giao và bảo đảm hàng hải an toàn qua eo biển Hormuz và Bab el-Mandab. Các bộ trưởng cũng lên án Houthi tấn công Yemen và Saudi Arabia, đồng thời kêu gọi ngừng bắn để xuất khẩu ngũ cốc qua Biển Đen. Cuộc họp kế tiếp dự kiến ở Ai Cập vào đầu năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "Berlin",
+   "Houthi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "158670877f5db25a",
+  "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-valeri-zaloujny-ambassadeur-ukrainien-au-royaume-uni-et-rival-de-volodymyr-zelensky-demissionne_6821338_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-18T20:01:36+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : Valeri Zaloujny, ambassadeur ukrainien au Royaume-Uni et rival de Volodymyr Zelensky, démissionne",
+  "title_vi": "Ukraine: ông Valeri Zaluzhny từ chức đại sứ tại Anh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ông Valeri Zaluzhny, đại sứ Ukraine tại Anh và là đối thủ của Tổng thống Volodymyr Zelensky, đã từ chức. Ông từng là biểu tượng của cuộc kháng chiến Ukraine trước Nga, bị Tổng thống cách chức tổng tư lệnh giữa tin đồn bất hòa, và được bổ nhiệm làm đại sứ tại Anh hồi tháng 5 năm 2024.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Zaluzhny",
+   "Zelensky",
+   "Anh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "6a3064d5d2d856c8",
+  "url": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T20:00:00+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "The Question Man’s Uncomfortable Truths About the Future of Energy",
+  "title_vi": "\"Người đặt câu hỏi\" bàn về tương lai ngành năng lượng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, chuyên mục cuối năm của OilPrice.com đưa ra nhận định về dầu mỏ. Tác giả cho rằng về dài hạn, lượng dầu cần cho mỗi đô la GDP giảm dần, giá dầu thực tế gần như không đổi trong nhiều thập kỷ. Cổ phiếu dầu khí cũng cho lợi suất thấp hơn thị trường chung, khoảng 8% so với 14% trong mười năm qua.",
+  "category": "kinh-te",
+  "keywords": [
+   "dầu mỏ",
+   "năng lượng",
+   "giá dầu",
+   "OilPrice.com"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6e7e70787de1a9ce",
+  "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T19:57:35+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+  "title_vi": "Hội đồng Bảo an thông qua nghị quyết rút dần lực lượng gìn giữ hòa bình khỏi Lebanon trong một năm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Hội đồng Bảo an Liên Hợp Quốc đã bỏ phiếu thông qua nghị quyết cho phép phái bộ gìn giữ hòa bình ở Lebanon, gọi là Unifil, tiếp tục một số hoạt động sau khi nhiệm vụ kết thúc. Năm ngoái, hội đồng đã quyết định chấm dứt lực lượng này vào ngày 31 tháng 12. Nghị quyết do Pháp soạn thảo đặt ra lộ trình rút quân theo từng giai đoạn trong một năm, trong đó phái bộ vẫn có thể làm nhiệm vụ như rà phá bom mìn. Lực lượng có khoảng 7.500 binh sĩ từ 45 nước, hiện diện ở miền nam Lebanon từ năm 1978. Chính phủ Lebanon ủng hộ gia hạn, còn Mỹ và Israel phản đối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "Unifil",
+   "Hội đồng Bảo an",
+   "Hezbollah",
+   "Israel"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+    "title_orig": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html",
+    "title_orig": "Liban : le Conseil de sécurité de l’ONU autorise la Finul à continuer certaines missions en 2027"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+    "title_orig": "UN Security Council backs phased UNIFIL exit from Lebanon"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "BBC, Al Jazeera, Le Monde và Reuters đều đưa tin về việc Hội đồng Bảo an thông qua nghị quyết rút dần Unifil. Al Jazeera nhấn mạnh phản ứng thận trọng ủng hộ từ phía Lebanon. Le Monde nêu việc Unifil được tiếp tục một số nhiệm vụ trong năm 2027. Reuters nhấn mạnh việc hội đồng ủng hộ lộ trình rút theo giai đoạn. Nhìn chung các báo đưa tin tương đồng."
+ },
+ {
+  "id": "5594cced721af2ec",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQm9yMHdBOGtieUgyQlZNNUNidDR0RVZ1Q2lBdHdOeXRWQ244WnJNWXk1VXF0dHFBakRzSjk3LUFWc3EwNnphaWk3aTFMWWc2QTg1UXYxd2UxZmFXMWhIdkpEQlVhcUxIdmVYYlRGcTlBTFZVQUtBcl9NT28zSHJ5T1dNQXJtMC1fcnNuT21mTTdCUkstZjB5Rkx1QmpwNnZEcnlpTm1GM1lZdkRxRmt0NnlUODNXWm9mb25Z?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T19:57:21+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay",
+  "title_vi": "Thẩm phán Mỹ bác chính sách giam người di cư ở Guantanamo của ông Trump",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một thẩm phán Mỹ đã bác bỏ chính sách của Tổng thống Donald Trump về việc giam giữ người di cư tại vịnh Guantanamo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Guantanamo",
+   "người di cư",
+   "Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8156e0e03f1c5f2a",
+  "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T19:55:02+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+  "title_vi": "Tưởng niệm đầu bếp gốc Hoa Liang Jie Cai bị sát hại trên tàu điện ngầm New York",
+  "summary_vi": "Ngày 18 tháng 12, hàng trăm người dự lễ tưởng niệm tại Brooklyn, New York, dành cho đầu bếp Liang \"Jacky\" Jie Cai, 42 tuổi. Ông bị tấn công trên sân ga tàu điện ngầm ngày 25 tháng 11 và qua đời ngày 4 tháng 12. Nhiều diễn giả, trong đó có Thị trưởng Zohran Mamdani và Thống đốc Kathy Hochul, kêu gọi tăng cường an toàn cho tàu điện ngầm. Hai thiếu niên 17 tuổi và 13 tuổi bị truy tố tội giết người.",
+  "category": "the-gioi",
+  "keywords": [
+   "New York",
+   "tàu điện ngầm",
+   "Liang Jie Cai",
+   "Brooklyn"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
+    "title_orig": "Jacky Liang is laid to rest as family and officials mourn his death"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
+    "title_orig": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5",
+    "title_orig": "Hundreds attend funeral for Chinese immigrant killed on New York subway"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "BBC, South China Morning Post, Le Monde và Reuters đều đưa tin về lễ tưởng niệm và tang lễ. SCMP gọi ông bằng tên Jacky Liang và nhấn mạnh việc gia đình, quan chức tiễn biệt. Le Monde và Reuters nhấn mạnh hàng trăm người dự, Reuters nêu ông là người nhập cư Trung Quốc. Nhìn chung các báo đưa tin tương đồng."
+ },
+ {
+  "id": "df6d998ff9234fd1",
+  "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T19:47:42+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Serbia raises death toll from arms factory explosions to 16 people",
+  "title_vi": "Serbia: số người chết trong các vụ nổ nhà máy vũ khí tăng lên 16",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Serbia nâng số người chết trong các vụ nổ tại một nhà máy vũ khí lên 16 người. Lực lượng chức năng vẫn tiếp tục tìm kiếm. Các chuyên gia châu Âu đang đánh giá xem người dân đã sơ tán có thể trở về nhà an toàn hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "nổ nhà máy vũ khí",
+   "sơ tán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5d7d540a74949d97",
+  "url": "https://tass.com/politics/2238167",
+  "source_id": "tass",
+  "published_at": "2026-12-18T19:44:56+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Russian, US, Chinese leaders broach nuclear issue at trilateral talks — Medvedev",
+  "title_vi": "Ông Medvedev: lãnh đạo Nga, Mỹ, Trung Quốc đã đề cập vấn đề hạt nhân tại hội đàm ba bên",
+  "summary_vi": "Ngày 18 tháng 12, ông Dmitry Medvedev, Phó Chủ tịch Hội đồng An ninh Nga, cho biết tổng thống Nga Vladimir Putin, chủ tịch Trung Quốc Tập Cận Bình và tổng thống Mỹ Donald Trump đã thảo luận về vũ khí hạt nhân chiến lược tại hội đàm ba bên ở Thâm Quyến. Ông nói việc hạn chế phát triển và sử dụng vũ khí hạt nhân là chủ đề cấp thiết. Theo ông, vấn đề càng phức tạp hơn do trí tuệ nhân tạo có thể giúp vượt qua các cơ chế phòng vệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Medvedev",
+   "Putin",
+   "Tập Cận Bình",
+   "Trump",
+   "vũ khí hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "8d707caba7e817a1",
   "url": "https://tass.com/world/2238163",
   "source_id": "tass",
@@ -87,6 +631,28 @@
   "related": [],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "fae97ec7c3f83397",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T19:10:09+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+  "title_vi": "Lãnh đạo Dân chủ Thượng viện Schumer: đặt rào chắn cho AI sẽ là ưu tiên hàng đầu của đảng trong Quốc hội mới",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, thủ lĩnh phe Dân chủ ở Thượng viện Mỹ Chuck Schumer nói việc đặt ra các rào chắn cho trí tuệ nhân tạo sẽ là ưu tiên hàng đầu trong chương trình nghị sự của đảng Dân chủ ở Quốc hội khóa mới.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Schumer",
+   "trí tuệ nhân tạo",
+   "đảng Dân chủ",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -336,6 +902,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6028b87433a91794",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T18:11:49+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+  "title_vi": "Mỹ ban hành lệnh trừng phạt liên quan Iran nhằm vào thương mại dầu mỏ và sản phẩm hóa dầu",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Mỹ đã ban hành các lệnh trừng phạt liên quan đến Iran. Các biện pháp này nhắm vào hoạt động buôn bán dầu mỏ và sản phẩm hóa dầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "trừng phạt",
+   "dầu mỏ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -782,6 +1370,28 @@
   "perspectives": null
  },
  {
+  "id": "675677963480f219",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T17:12:09+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Trump to review White House report on Fed's Cook 'soon,' Hassett says",
+  "title_vi": "Ông Trump sẽ sớm xem xét báo cáo của Nhà Trắng về bà Cook của Fed",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ông Hassett cho biết Tổng thống Donald Trump sẽ sớm xem xét báo cáo của Nhà Trắng về bà Cook, thành viên Hội đồng Thống đốc Cục Dự trữ Liên bang Mỹ (Fed).",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trump",
+   "Fed",
+   "Lisa Cook",
+   "Hassett"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "20aee9f9c5bfc0da",
   "url": "https://elpais.com/economia/2026-12-18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-lo-detecto-el-lunes-con-el-robo-de-datos-de-sus-clientes.html",
   "source_id": "elpais",
@@ -866,6 +1476,28 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "97d4f3b2f029aca1",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUFhvYnR5SFBtR2VjQkItSTVQd3VWbW02UlE3dEVEd0dJZ3U4MjkxekFrQUQ2akxwWXNqbnIxSm53Z2JGSlZwQmtFeVF5MGlEdm5UZGRLZG5tZ0g4U2stTmFmOFh5NTFXU04yVElIel9fMDNBOVRNQ1Vhd1lsWUxmN0xDbk8yY0pMSjFyT3RVVEVVYnRvdWFSYlRERnlUTHBPQ3NaczdhWlZfeC1hQW9fMlZlTFUxVmdGcmxUaFpQSEVyS0RTd0htVw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T17:00:51+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "US biofuels industry scores major win as Senate passes farm bill with year-round E15",
+  "title_vi": "Thượng viện Mỹ thông qua dự luật nông nghiệp có xăng E15 bán quanh năm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Thượng viện Mỹ đã thông qua dự luật nông nghiệp có điều khoản cho phép bán xăng pha 15 phần trăm ethanol (E15) quanh năm. Reuters cho đây là thắng lợi lớn của ngành nhiên liệu sinh học Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "dự luật nông nghiệp",
+   "E15",
+   "nhiên liệu sinh học"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1333,6 +1965,28 @@
    "Reuters"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e1d166d825e9b5f9",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTktZWZNMnl6clJsTDBBUE01bDJBMzhEYThCendSSE43Rk1ObG1YLXdTYmppTDc3NExCamEyN2lRRHlDMHNNR1VRRkVPY3NIdlB0ZUc0WXVOT3BubnNnclloc0xMN21fUWdUSl9qOGpRR2VZWVB6em40TnlLSG9scmhfRUhqazVuZUZheEpUbTlLaFJfVWM4VThBdE13WmczR0o1UjI1Qjh2RkhCTFE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T14:09:00+00:00",
+  "fetched_at": "2026-12-18T21:27:35.132199+00:00",
+  "title_orig": "Floating data center will operate off Norway to show how offshore wind could power AI",
+  "title_vi": "Trung tâm dữ liệu nổi ngoài khơi Na Uy thử nghiệm dùng điện gió cho AI",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, một trung tâm dữ liệu nổi sẽ hoạt động ngoài khơi Na Uy. Dự án nhằm cho thấy điện gió ngoài khơi có thể cung cấp năng lượng cho trí tuệ nhân tạo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Na Uy",
+   "trung tâm dữ liệu",
+   "điện gió",
+   "AI"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false,
   "story": null,
