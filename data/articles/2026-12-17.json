@@ -1751,6 +1751,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/economie/article/2026/12/17/en-europe-en-rehaussant-les-taux-la-bce-prend-le-risque-d-etouffer-peu-a-peu-l-economie-on-dirait-don-quichotte-qui-se-bat-contre-les-moulins-a-vent_6822585_3234.html",
     "title_orig": "En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ecb-tang-lai-suat-de-kiem-che-lam-phat-100261218102324964.htm",
+    "title_orig": "ECB tăng lãi suất để kiềm chế lạm phát"
    }
   ],
   "focus": false,
@@ -2917,7 +2922,13 @@
    "cứu hộ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5",
+    "title_orig": "Rescuers battle toxic gases as survival hopes fade in India coal mine; 36 killed"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -7650,6 +7661,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/nuoc-song-ha-thap-nhanh-phu-tho-van-hanh-cac-tram-bom-da-chien-100261217183025244.htm",
     "title_orig": "Nước sông hạ thấp nhanh, Phú Thọ vận hành các trạm bơm dã chiến"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hanh-dong-som-ung-pho-nguy-co-han-han-do-el-nino-tai-tay-nguyen-post1155389.vnp",
+    "title_orig": "Hành động sớm ứng phó nguy cơ hạn hán do El Nino tại Tây Nguyên"
    }
   ],
   "focus": false,
