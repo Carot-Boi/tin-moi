@@ -1,5 +1,479 @@
 [
  {
+  "id": "1d692546a1b615aa",
+  "url": "https://vtv.vn/trien-vong-hop-tac-ban-dan-trung-quoc-han-quoc-100261218171507202.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T16:27:29.402793+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Triển vọng hợp tác bán dẫn Trung Quốc - Hàn Quốc",
+  "title_vi": "Triển vọng hợp tác bán dẫn Trung Quốc – Hàn Quốc",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hợp tác bán dẫn Trung Quốc – Hàn Quốc được đánh giá còn nhiều dư địa dù chịu sức ép từ Mỹ. Chính quyền Tổng thống Donald Trump chưa gia hạn giấy phép xuất khẩu thiết bị sản xuất chip vào các nhà máy Hàn Quốc tại Trung Quốc, giấy phép này hết hạn ngày 31 tháng 12. Samsung Electronics và SK hynix là hai nhà đầu tư lớn của Hàn Quốc tại đây. Ông Lee Seung-Woo của Công ty Chứng khoán và Đầu tư Eugene cho rằng hai bên có tiềm năng ở các lĩnh vực như AI trên thiết bị, xe tự hành, nhà máy thông minh và robot.",
+  "category": "cong-nghe",
+  "keywords": [
+   "bán dẫn",
+   "Hàn Quốc",
+   "Trung Quốc",
+   "Samsung",
+   "SK hynix"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "392f3452e09459c6",
+  "url": "https://vtv.vn/lan-song-dau-tu-san-xuat-chip-tiep-tuc-do-vao-my-100261218161411652.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T16:27:29.402793+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Làn sóng đầu tư sản xuất chip tiếp tục đổ vào Mỹ",
+  "title_vi": "Samsung và TSMC công bố đầu tư hàng chục tỷ USD vào Texas",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Samsung Electronics và TSMC cùng công bố kế hoạch mở rộng sản xuất chip tại bang Texas, Mỹ. Samsung dự kiến đầu tư thêm gần 96 tỷ USD, phần lớn để xây nhà máy mới sản xuất chip logic tiên tiến. TSMC xác nhận kế hoạch đầu tư 22,6 tỷ USD xây một nhà máy chip tiên tiến tại Texas.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Samsung",
+   "TSMC",
+   "Texas",
+   "chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bd77f7e18c27cf79",
+  "url": "https://tuoitre.vn/trung-quoc-phong-ve-tinh-mang-ang-ten-dang-o-lon-nhat-the-gioi-vao-khong-gian-100261218220208571.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T16:27:27.717500+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Trung Quốc phóng vệ tinh mang ăng ten dạng ô lớn nhất thế giới vào không gian",
+  "title_vi": "Trung Quốc phóng vệ tinh có ăng ten dạng ô lớn nhất thế giới",
+  "summary_vi": "Theo báo SCMP ngày 18 tháng 12, vệ tinh radar Taijing-6 của công ty MinoSpace được phóng từ một tàu ngoài khơi tỉnh Sơn Đông ngày 16 tháng 12. Ăng ten dạng ô gấp gọn của vệ tinh có đường kính khoảng 6 mét khi mở ra, lớn hơn các vệ tinh radar của Mỹ và Anh có ăng ten từ 3 đến 4,2 mét. Vệ tinh dùng radar khẩu độ tổng hợp, quan sát được cả ban đêm và khi trời nhiều mây. Nó có thể phát hiện sớm sạt lở, sụt lún đô thị và biến dạng công trình, và quan sát lại các khu vực quan trọng sau mỗi hai ngày.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "vệ tinh Taijing-6",
+   "MinoSpace",
+   "radar"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f1c7c5b328b7311c",
+  "url": "https://tuoitre.vn/thu-tuong-israel-tuyen-bo-quan-doi-se-con-o-gaza-rat-lau-100261218203002867.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T16:27:27.717500+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Thủ tướng Israel tuyên bố quân đội sẽ còn ở Gaza rất lâu",
+  "title_vi": "Thủ tướng Israel: Quân đội sẽ còn ở Gaza rất lâu",
+  "summary_vi": "Ngày 18 tháng 12, theo tờ Times of Israel, Thủ tướng Israel Gadi Eisenkot tuyên bố quân đội nước này sẽ còn đóng quân tại Dải Gaza trong thời gian dài, vì mục tiêu đánh bại Hamas và Thánh chiến Hồi giáo Palestine vẫn chưa đạt được. Ông cho biết Israel đã cho phép hàng trăm người dân Gaza sang Ai Cập huấn luyện cảnh sát theo kế hoạch hòa bình do Mỹ hậu thuẫn. Ông vẫn cam kết với kế hoạch 20 điểm của Tổng thống Mỹ Donald Trump, nhưng để ngỏ khả năng dùng vũ lực nếu kế hoạch không hiệu quả. Ông sẽ dành từ vài tháng đến tối đa một năm rưỡi cho kế hoạch này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Eisenkot",
+   "Hamas"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4b99d07c5d611a7a",
+  "url": "https://tuoitre.vn/trao-doi-voi-dan-2-xa-tphcm-ve-tuyen-metro-tham-luong-giap-ranh-tay-ninh-100261218204108713.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T16:27:27.717500+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Trao đổi với dân 2 xã TP.HCM về tuyến metro Tham Lương - giáp ranh Tây Ninh",
+  "title_vi": "Lấy ý kiến dân hai xã TP.HCM về tuyến metro Tham Lương – giáp ranh Tây Ninh",
+  "summary_vi": "Chiều 18 tháng 12, xã Xuân Thới Sơn và xã Bà Điểm, TP.HCM tổ chức hội nghị tham vấn cộng đồng về phương án tuyến và vị trí công trình trên tuyến metro số 2, đoạn Tham Lương – An Hạ, và tuyến 2S, đoạn An Hạ – khu đô thị Tây Bắc. Dự án dài khoảng 34 km, có 26 ga trên cao, đi dọc quốc lộ 22 đến giáp ranh tỉnh Tây Ninh và qua 10 phường, xã. Tuyến qua xã Bà Điểm khoảng 2,8 km với 3 ga, qua xã Xuân Thới Sơn khoảng 8,3 km với 6 ga. Nhà đầu tư đề xuất là Công ty TNHH Viet Him Lam sẽ ghi nhận ý kiến của người dân để hoàn thiện hồ sơ dự án.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 2",
+   "TP.HCM",
+   "Xuân Thới Sơn",
+   "Bà Điểm",
+   "Viet Him Lam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "89e543c2938c46a2",
+  "url": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+  "source_id": "france24",
+  "published_at": "2026-12-18T16:10:16+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
+  "title_vi": "Người Đông Nam Á nói bị lừa sang chiến đấu cho Nga ở Ukraine",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hàng trăm người đàn ông Đông Nam Á hiện đang phục vụ trong quân đội Nga, và gia đình họ kêu gọi chính phủ đưa họ về nước. Nhiều người cho biết bị dụ bằng lời hứa về công việc an toàn. Một người Philippines làm bảo vệ, chỉ được nhắc tên là Juan, nói được hứa lương tốt cho công việc chung như đào hào và sửa hầm. Hiện anh ở trại huấn luyện tại vùng Ukraine bị chiếm đóng và được báo sẽ sớm bị đưa ra tiền tuyến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đông Nam Á",
+   "Nga",
+   "Ukraine",
+   "Philippines"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "1ae9bf83a083bb45",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T16:07:07+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+  "title_vi": "Từ hưng phấn đến lo ngại về AI: năm 2026 nhiều biến động của Nvidia qua năm biểu đồ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters có bài phân tích năm 2026 đầy biến động của Nvidia, từ sự hưng phấn đến lo ngại về trí tuệ nhân tạo, qua năm biểu đồ. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "trí tuệ nhân tạo",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d714817ae2f94085",
+  "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-18T16:00:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "OpenAI adds live video chat to ChatGPT",
+  "title_vi": "OpenAI bổ sung tính năng trò chuyện video trực tiếp cho ChatGPT",
+  "summary_vi": "Ngày 18 tháng 12, OpenAI ra mắt phiên bản mới của mô hình hội thoại hai chiều, tên là GPT-Live-1.2, có khả năng hiểu video. Người dùng có thể cho ChatGPT xem xung quanh qua camera điện thoại hoặc chia sẻ màn hình để nhận câu trả lời, chẳng hạn dịch thực đơn, tìm hiểu chức năng của một linh kiện hay xem hướng dẫn lắp đồ nội thất. GPT-Live-1.2 là mô hình mặc định cho chế độ giọng nói của gói Plus, Pro, Business và Enterprise, còn bản GPT-Live-1.2-Quip dành cho người dùng gói Free và Go. OpenAI cũng bổ sung 15 giọng nói mới và mở mô hình cho nhà phát triển qua API.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "ChatGPT",
+   "GPT-Live-1.2",
+   "trò chuyện video"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8a7f2f3bc205c46a",
+  "url": "https://tass.com/politics/2238073",
+  "source_id": "tass",
+  "published_at": "2026-12-18T15:48:45+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Thailand interested in importing Russian LNG, companies in talks — Russian ambassador",
+  "title_vi": "Đại sứ Nga: Thái Lan quan tâm nhập khẩu khí tự nhiên hóa lỏng của Nga",
+  "summary_vi": "Ngày 18 tháng 12, tại Bangkok, Đại sứ Nga tại Thái Lan Yevgeny Tomikhin cho biết Thái Lan rất quan tâm nhập khẩu khí tự nhiên hóa lỏng của Nga. Các doanh nghiệp hai nước, trong đó có tập đoàn dầu khí PTT của Thái Lan, đang thảo luận về nguồn cung. Theo ông, cần có một hệ thống thanh toán hiệu quả để thực hiện. Trước đây Thái Lan mua phần lớn năng lượng từ Trung Đông.",
+  "category": "kinh-te",
+  "keywords": [
+   "Thái Lan",
+   "Nga",
+   "khí tự nhiên hóa lỏng",
+   "PTT"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a0cdd75f63747d18",
+  "url": "https://www.vietnamplus.vn/nen-kinh-te-lon-nhat-asean-tim-cach-giam-ganh-nang-tro-cap-nang-luong-post1155513.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T15:48:30+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Nền kinh tế lớn nhất ASEAN tìm cách giảm gánh nặng trợ cấp năng lượng",
+  "title_vi": "Indonesia tìm cách giảm gánh nặng trợ cấp năng lượng",
+  "summary_vi": "Ngày 18 tháng 12, Bộ trưởng Năng lượng Indonesia Bahlil Lahadalia cho biết chính phủ đang đánh giá toàn diện các phương án điều chỉnh trợ cấp năng lượng. Chi phí trợ cấp năm 2026 vượt 800.000 tỷ rupiah, khoảng 43,43 tỷ USD, do giá dầu trung bình lên 95 USD một thùng, cao hơn mức 70 USD dự toán ban đầu. Ông khẳng định sẽ không tăng giá nhiên liệu được trợ cấp đến hết năm 2026. Trước đó, các nguồn tin cho biết chính phủ cân nhắc tăng giá tới 30% vào đầu năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Indonesia",
+   "trợ cấp năng lượng",
+   "Bahlil Lahadalia",
+   "giá dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d8fc419a270248c3",
+  "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
+  "source_id": "france24",
+  "published_at": "2026-12-18T15:45:57+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "15 women and children drown as migrant boat hits rocks off Lampedusa",
+  "title_vi": "Ít nhất 15 người di cư chết đuối ngoài khơi đảo Lampedusa của Ý",
+  "summary_vi": "Ngày 18 tháng 12, ít nhất 15 phụ nữ và trẻ em chết đuối khi xuồng cao su va vào đá lúc cố tới đảo Lampedusa của Ý trong bóng tối. Tổ chức Save the Children cho biết xuồng lật chỉ cách nơi an toàn vài mét, đúng Ngày Di cư Quốc tế. Có 32 người được cứu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lampedusa",
+   "Ý",
+   "người di cư",
+   "Save the Children"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "At least 15 people drown after boat capsizes off Italy's Lampedusa"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+    "title_orig": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "France 24, DW và Al Jazeera đưa tin tương đồng về vụ lật thuyền ngoài khơi Lampedusa với ít nhất 15 người thiệt mạng. France 24 nhấn mạnh nạn nhân là phụ nữ và trẻ em cùng việc thuyền va đá."
+ },
+ {
+  "id": "6003bcede72210b1",
+  "url": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
+  "source_id": "france24",
+  "published_at": "2026-12-18T15:42:44+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
+  "title_vi": "G7 kêu gọi hạ nhiệt sau tin tập trung quân ở biên giới Ethiopia – Sudan",
+  "summary_vi": "Ngày 17 tháng 12, các nước G7, Liên minh châu Âu và Thụy Điển bày tỏ lo ngại trước thông tin về việc tập trung chiến binh, thiết bị quân sự và vũ khí dọc biên giới Ethiopia – Sudan, đồng thời kêu gọi hạ nhiệt. Hai nước có chung đường biên giới dài gần 750 km. Sudan nhiều lần cáo buộc Ethiopia giúp lực lượng bán quân sự RSF tấn công chính phủ Sudan, còn Ethiopia bác bỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "G7",
+   "Ethiopia",
+   "Sudan",
+   "biên giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5026cde3805838f1",
+  "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T15:33:47+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+  "title_vi": "Tổng giám đốc WHO kêu gọi chấm dứt xung đột để Congo chống dịch Ebola",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tổng giám đốc Tổ chức Y tế Thế giới kêu gọi chấm dứt xung đột đang cản trở nỗ lực chống Ebola của Congo. Các vụ tấn công vào cơ sở y tế và tình trạng di dời dân làm khó việc khống chế dịch, vốn đã khiến hơn 6.600 người tử vong.",
+  "category": "suc-khoe",
+  "keywords": [
+   "WHO",
+   "Congo",
+   "Ebola",
+   "xung đột"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31e1a8eca1dc817b",
+  "url": "https://dantri.com.vn/the-gioi/nga-neu-lap-truong-ve-su-dung-vu-khi-hat-nhan-20261218222636847.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T15:30:10+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Nga nêu lập trường về sử dụng vũ khí hạt nhân",
+  "title_vi": "Nga nêu lập trường về sử dụng vũ khí hạt nhân",
+  "summary_vi": "Ngày 18 tháng 12, tại cuộc họp báo, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova nói Moscow mặc định các đối thủ đều biết rõ học thuyết hạt nhân của Nga. Theo bà, văn kiện được công khai và do Tổng thống phê chuẩn, quy định đầy đủ các trường hợp Nga bảo lưu quyền đáp trả bằng vũ khí hạt nhân trước hành vi gây hấn nghiêm trọng. Văn kiện được phê chuẩn năm 2024 và Tổng thống Nga có thẩm quyền cao nhất về việc sử dụng vũ khí hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "vũ khí hạt nhân",
+   "Zakharova",
+   "học thuyết hạt nhân"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8e45ba67df0198e0",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T15:30:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Angola’s Oil Production Dips Below Government Target",
+  "title_vi": "Sản lượng dầu của Angola giảm xuống dưới mục tiêu chính phủ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, sản lượng dầu thô của Angola tháng 11 trung bình 978.645 thùng mỗi ngày, giảm 5,4% so với tháng 10 và thấp hơn mức dự báo 986.560 thùng của cơ quan quản lý. Điều này làm dấy lên lo ngại về khả năng đạt mục tiêu 1 triệu thùng mỗi ngày năm 2027. Angola rời OPEC từ tháng 1 năm 2024 nhưng vẫn chật vật tăng sản lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Angola",
+   "dầu thô",
+   "OPEC",
+   "sản lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "19928df04b73ce3a",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80MngzUFJMWEFNd3NFSnVuSXFjajV1QUQ5cWNLU1pqX0hhVjNScHZTRVRicjlvZUlNVUs5TDJxT1ZucFcwMmdCVDRITGhDVl9QaVpjZnlqUGR6Zw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-18T15:25:43+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "BREAKING NEWS: Japan agency issues earthquake advisory",
+  "title_vi": "Cơ quan Nhật Bản ban bố cảnh báo động đất",
+  "summary_vi": "Theo tin nhanh đăng ngày 18 tháng 12, cơ quan khí tượng Nhật Bản đã ban bố cảnh báo động đất. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "động đất",
+   "cảnh báo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6e35b8060827304a",
+  "url": "https://oilprice.com/Energy/Energy-General/Why-Cheaper-Oil-Wont-Bring-Down-Your-Electricity-Bill.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T15:00:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Why Cheaper Oil Won’t Bring Down Your Electricity Bill",
+  "title_vi": "Vì sao dầu rẻ hơn không làm giảm hóa đơn tiền điện tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, giá xăng tại Mỹ giảm còn khoảng 3,46 USD một gallon tính đến ngày 10 tháng 12. Cơ quan Thông tin Năng lượng Mỹ dự báo giá xăng trung bình 2027 là 3,52 USD, so với 3,84 USD năm 2026. Trong khi đó giá điện dân dụng tăng 5,3% năm 2026 và dự báo tăng thêm 2,8% năm 2027. Bài giải thích điện và xăng vận hành trên các thị trường khác nhau, nên chi phí điện còn gồm lưới điện và đầu tư hạ tầng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "giá xăng",
+   "giá điện",
+   "EIA"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1c8630c1c2e7eaa0",
+  "url": "https://www.vietnamplus.vn/tu-ha-tinh-den-gia-lai-chu-dong-ung-pho-voi-mua-lon-lu-quet-va-sat-lo-dat-post1155502.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T14:59:17+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Từ Hà Tĩnh đến Gia Lai chủ động ứng phó với mưa lớn, lũ quét và sạt lở đất",
+  "title_vi": "Từ Hà Tĩnh đến Gia Lai chủ động ứng phó mưa lớn, lũ quét, sạt lở đất",
+  "summary_vi": "Đêm 18 tháng 12, Ban Chỉ đạo Phòng thủ dân sự Quốc gia ban hành văn bản gửi các tỉnh, thành phố từ Hà Tĩnh đến Gia Lai về việc ứng phó mưa lớn, ngập lụt, lũ quét, sạt lở đất. Theo dự báo, đêm 19 và ngày 20 tháng 12, khu vực từ Hà Tĩnh đến Đà Nẵng và phía Đông các tỉnh từ Quảng Ngãi đến Gia Lai có mưa phổ biến 30 đến 60 milimét, cục bộ trên 120 milimét. Từ đêm 20 đến ngày 21 tháng 12, mưa tiếp tục ở Huế, Đà Nẵng và phía Đông các tỉnh từ Quảng Ngãi đến Gia Lai. Các địa phương được đề nghị theo dõi cảnh báo, sẵn sàng lực lượng và thông tin kịp thời đến người dân.",
+  "category": "thoi-su",
+  "keywords": [
+   "mưa lớn",
+   "lũ quét",
+   "sạt lở đất",
+   "miền Trung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2817e4b78b1172f9",
+  "url": "https://www.vietnamplus.vn/ngan-hang-trung-uong-phap-ha-du-bao-tang-truong-kinh-te-nam-2027-xuong-05-post1155501.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T14:58:30+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng kinh tế năm 2027 xuống 0,5%",
+  "title_vi": "Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng năm 2027 xuống 0,5%",
+  "summary_vi": "Ngày 18 tháng 12, Ngân hàng Trung ương Pháp hạ dự báo tăng trưởng kinh tế năm 2027 từ 0,9% xuống 0,5%, đồng thời nâng dự báo lạm phát bình quân từ 1,9% lên 2,9%. Ngân hàng cho rằng giá dầu và khí đốt sẽ cao hơn và giảm chậm hơn dự kiến. Dự báo tăng trưởng năm 2026 cũng giảm từ 0,4% xuống 0,2%. Theo kịch bản cơ sở, tăng trưởng có thể đạt 1% năm 2028 và 1,2% năm 2029.",
+  "category": "kinh-te",
+  "keywords": [
+   "Pháp",
+   "Ngân hàng Trung ương Pháp",
+   "tăng trưởng",
+   "lạm phát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "11656bc6534c3ff2",
+  "url": "https://www.vietnamplus.vn/doanh-thu-kenh-dao-suez-du-kien-dat-64-ty-usd-nam-2026-post1155500.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T14:54:05+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Doanh thu Kênh đào Suez dự kiến đạt 6,4 tỷ USD năm 2026",
+  "title_vi": "Doanh thu kênh đào Suez dự kiến đạt 6,4 tỷ USD năm 2026",
+  "summary_vi": "Ngày 17 tháng 12, Chủ tịch Cơ quan Quản lý Kênh đào Suez Osama Rabie cho biết doanh thu năm 2026 dự kiến đạt 6,4 tỷ USD khi vận tải biển phục hồi và các hãng tàu quay lại. Theo ông, 15 ngày đầu tháng 12 có 726 tàu qua kênh, mang về 373 triệu USD, so với 531 tàu và 186 triệu USD cùng kỳ năm 2025. Cơ quan này cũng đa dạng hóa nguồn thu như đóng tàu và dịch vụ hàng hải.",
+  "category": "kinh-te",
+  "keywords": [
+   "kênh đào Suez",
+   "Ai Cập",
+   "Osama Rabie",
+   "vận tải biển"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bf39bfef8a053b52",
+  "url": "https://dantri.com.vn/the-gioi/iran-canh-bao-tang-yeu-cau-dam-phan-neu-my-tiep-tuc-ap-dat-trung-phat-20261218183227557.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T14:54:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Iran cảnh báo tăng yêu cầu đàm phán nếu Mỹ tiếp tục áp đặt trừng phạt",
+  "title_vi": "Iran cảnh báo nâng yêu cầu đàm phán nếu Mỹ tiếp tục trừng phạt",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Ngoại trưởng Iran Abbas Araghchi nói Tehran sẽ đưa ra điều kiện cứng rắn hơn nếu Mỹ tiếp tục gia tăng sức ép và trừng phạt. Trong cuộc phỏng vấn truyền hình nhà nước, ông cho biết Mỹ đang tìm cách liên lạc qua nhiều kênh, nhưng Iran không vội nối lại đàm phán cho đến khi Washington chấp nhận các điều kiện của mình. Ông khẳng định 7 điều kiện của Iran phải được đáp ứng, trong đó có việc Mỹ dỡ bỏ lệnh phong tỏa hải quân và thực hiện cam kết theo thỏa thuận Islamabad. Khi đó, eo biển Hormuz sẽ mở cửa trở lại và đàm phán về thỏa thuận cuối cùng có thể diễn ra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Araghchi",
+   "trừng phạt",
+   "eo biển Hormuz"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "ee5bfaa7593374d6",
   "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/18/gadi-eisenkot-affirme-qu-israel-ne-quittera-pas-gaza-dans-un-avenir-proche_6822842_6325529.html",
   "source_id": "lemonde",
@@ -44,6 +518,28 @@
   "perspectives": null
  },
  {
+  "id": "6650fe44955e5669",
+  "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-18T14:51:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "China warns Japan to 'stop crossing the line' on Taiwan",
+  "title_vi": "Trung Quốc cảnh báo Nhật Bản 'đừng vượt lằn ranh' về Đài Loan",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Trung Quốc phản ứng giận dữ việc Nhật Bản ký khuôn khổ thỏa thuận kinh tế mới với Đài Loan trong tuần này. Bắc Kinh yêu cầu Tokyo ngừng thách thức yêu sách chủ quyền của Trung Quốc với Đài Loan. Hai nước căng thẳng từ tháng 11 năm 2025, khi Thủ tướng Nhật Sanae Takaichi nói việc Trung Quốc tấn công Đài Loan có thể là tình huống đe dọa sự tồn vong của Nhật. Một nhà phân tích cho rằng khó sớm đưa quan hệ song phương trở lại bình thường.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "Đài Loan",
+   "Takaichi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "eae1b6a4a0c1a32e",
   "url": "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss",
   "source_id": "spiegel",
@@ -80,6 +576,28 @@
    "EU",
    "thép Việt Nam",
    "hạn ngạch"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50ae419fbaa992e8",
+  "url": "https://dantri.com.vn/kinh-doanh/toi-1812-gia-vang-quay-dau-giam-khi-kha-nang-fed-tang-lai-suat-len-toi-85-20261218213441058.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T14:42:51+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Tối 18/12: Giá vàng quay đầu giảm khi khả năng Fed tăng lãi suất lên tới 85%",
+  "title_vi": "Giá vàng quay đầu giảm khi khả năng Fed tăng lãi suất lên tới 85%",
+  "summary_vi": "Tối 18 tháng 12, hợp đồng vàng tương lai giao tháng 2 trên sàn COMEX giảm 1,95%, xuống 3.641 USD một ounce lúc 21 giờ 25 giờ Việt Nam, hướng tới tuần giảm thứ hai liên tiếp. Giới giao dịch đặt cược xác suất Cục Dự trữ Liên bang Mỹ tăng lãi suất 0,25 điểm phần trăm vào tháng 1 lên tới 85%. Tuần trước Fed đã nâng lãi suất lên biên độ 4 đến 4,25%. Ngày 18 tháng 12, Ngân hàng Trung ương Nhật Bản cũng nâng lãi suất lên 1,5%, cao nhất trong 31 năm. Làn sóng bán tháo cổ phiếu AI cũng tác động đến dòng vốn quỹ ETF vàng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "lãi suất",
+   "COMEX"
   ],
   "importance": 6,
   "related": [],
@@ -861,6 +1379,28 @@
   "perspectives": null
  },
  {
+  "id": "836654b035ff98ff",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk1ENHFRMWRTblFoNlVMOUs3NndrV3ZNRmhDNHpUd1k5QmFZbUs2aTg5RHJHcko2MVlNUzJZVVlhcTRTOGFBVnpHTmVDMG82ZXR2OE5GUjNaeTVCWlEyai1OZm8xMjQzeW1FR0dVTkVtNm13Z2J0ekluNERhdjEtQ3FYRWlTbW9LbE0yTXJWaG5ObTIxc1FPbVEzV04?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T13:21:56+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
+  "title_vi": "Triển vọng nhiên liệu mùa đông: tin tốt cho khí đốt, kém hơn với dầu và điện",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng AP đưa tin về triển vọng nhiên liệu mùa đông, cho rằng đa số người dùng khí đốt tự nhiên có tin tốt, còn dầu và điện thì kém khả quan hơn. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "nhiên liệu mùa đông",
+   "khí đốt",
+   "điện",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "039b10e380f23af9",
   "url": "https://en.yna.co.kr/view/AEN20261218011900315",
   "source_id": "yonhap",
@@ -1052,6 +1592,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/ky-luat-khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-20261218195002046.htm",
     "title_orig": "Kỷ luật khai trừ Đảng nguyên Thứ trưởng Bộ Y tế Nguyễn Tri Thức"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-185261218215050392.htm",
+    "title_orig": "Khai trừ Đảng nguyên Thứ trưởng Bộ Y tế Nguyễn Tri Thức"
    }
   ],
   "focus": false,
@@ -1091,6 +1636,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/wirtschaft/stromsteuersenkung-ende-der-bonpflicht-energiepaket-das-sind-die-entscheidungen-des-bundesrats-a-76d1c2cc-39e2-4910-8d7c-2a76dad9e763#ref=rss",
     "title_orig": "Stromsteuersenkung, Ende der Bonpflicht, Energiepaket – das sind die Entscheidungen des Bundesrats"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/thuong-vien-duc-nghien-cuu-kha-nang-cam-dang-cuc-huu-afd-185261218212044608.htm",
+    "title_orig": "Thượng viện Đức nghiên cứu khả năng cấm đảng cực hữu AfD"
    }
   ],
   "focus": false,
@@ -1590,6 +2140,27 @@
   "perspectives": null
  },
  {
+  "id": "483465fef7da7c34",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS05CS3lqLXVXVWlCT21sR0poMWtYUHNmZ2ZoZERvQjJEbU1tVWFFYmJxRmtBbDB4YWNkWDRPcHZONGhpYVdUVGhPOVUxRVl2Y3UxU0NwQ1I3eWRveE5NWDBBT0lsUUxhNFo3OVppNFdSNWVtYU9GdUl2akMyV0JCOUtPellOU3lzV2JoMUZ5VlhjeWVSMTVWd280Y09sekRVbXNfcVZuTXVLcnZMOE83YmUxeVVja2s?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T11:46:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Giá xăng tại Việt Nam so với các quốc gia láng giềng có đang rẻ hơn?",
+  "title_vi": "Giá xăng tại Việt Nam so với các nước láng giềng có rẻ hơn?",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, một bài viết đặt câu hỏi giá xăng tại Việt Nam có rẻ hơn so với các quốc gia láng giềng hay không. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "Việt Nam",
+   "so sánh khu vực"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "7171a8c3b7203947",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0FBLVJyQ3ZUcXQta1BQSG5MSndZQ09lTXE5WGdhaEpnSGEwdXAxOFZENlN3QmNjLUU3QV9hLXlMRXFWRnhSVldfaGR2dlg2Y3dJNGsweDcteTRwc2V2ZHdBa0hDZXo3OGJNa3IyVFBPLXFZUVJtT0lRRGlxbno2bF80UGhBNkRpNG1nSnFJSnhqUTZHR2F2QzVWVEFmX2RHXzRnWEVHTUJsZERXWUV1UktZenBJYWNrVTVqSmZTVm9KX0w4dGRnTFU5NTZTRzBxUGdGOVQzaXA?oc=5",
   "source_id": "xangdau-vn",
@@ -1648,6 +2219,27 @@
    "Mỹ"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fc21ae0c2b0e84dd",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjBhVDRXdU4zNFU4emJGbUw4WFR0bVBnVEhHOTQ5a0NFYnQtcHQ1Y2NCaG1vcXhZR2I3dUEzUkp6YldJNGx1RlA3MnloSXVOci12YUlwVGFQMjRjcGRJQ3hSOGJFYk5nVEpEcWJiSDcwSXo3aVdqcVZ3YUw5UTFRSzlmNXZ2WGNtTEZwNUNpODVfMmhoX3RZ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T11:41:50+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "COMMENTARY: Morning Bid: Is Nvidia off Santa's naughty list?",
+  "title_vi": "Bình luận thị trường: Nvidia đã khỏi danh sách \"hư\" của ông già Noel?",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters có bài bình luận thị trường buổi sáng với tiêu đề hỏi liệu Nvidia đã thoát khỏi danh sách \"nghịch ngợm\" của ông già Noel hay chưa.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nvidia",
+   "Reuters",
+   "thị trường"
+  ],
+  "importance": 3,
   "related": [],
   "focus": false,
   "story": null,
@@ -1758,6 +2350,27 @@
    "Trung Quốc"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e3510a43b13871e7",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T11:22:39+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "Bitcoin likely to remain subdued next year after a painful 2026",
+  "title_vi": "Bitcoin nhiều khả năng vẫn trầm lắng năm tới sau năm 2026 nhiều tổn thất",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters đưa tin Bitcoin nhiều khả năng vẫn trầm lắng trong năm tới, sau một năm 2026 được mô tả là nhiều tổn thất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Bitcoin",
+   "tiền mã hóa",
+   "Reuters"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false,
   "story": null,
@@ -2760,6 +3373,27 @@
   "perspectives": null
  },
  {
+  "id": "482f51bbf5c094ec",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jb0toTGdzZkRqVnNTcjlzZ2IzakZ3cUN3alk1N0MtTlhOSGxUTzB1SnR0YXo4RXYxQWczMXNMM2s5ZXd6X0hQZUVMWnkybm5uZ3RzNmk1VnJIUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-18T09:57:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "BREAKING NEWS: Nuclear-powered submarines could offer major defense advantages: Japan PM",
+  "title_vi": "Thủ tướng Nhật: tàu ngầm hạt nhân có thể mang lại lợi thế quốc phòng lớn",
+  "summary_vi": "Theo tin nhanh đăng ngày 18 tháng 12, Thủ tướng Nhật Bản cho rằng tàu ngầm chạy bằng năng lượng hạt nhân có thể mang lại những lợi thế lớn về quốc phòng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "tàu ngầm hạt nhân",
+   "quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f61f8d6dc709cd8e",
   "url": "https://www.vietnamplus.vn/du-bao-the-gioi-2027-nhieu-thach-thuc-khi-hau-va-an-ninh-nang-luong-post1155456.vnp",
   "source_id": "vietnamplus",
@@ -3254,6 +3888,28 @@
   "perspectives": null
  },
  {
+  "id": "4bf5c4b516f2b4ba",
+  "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+  "source_id": "npr",
+  "published_at": "2026-12-18T09:11:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+  "title_vi": "Đầu bếp José Andrés: tái thiết Gaza \"không thể chờ\"",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, nhà sáng lập tổ chức World Central Kitchen José Andrés kể lại chuyến thăm Gaza thứ ba, kéo dài hai ngày. Ông mô tả người dân sống dưới bạt, ngư dân không thể ra xa bờ và các tổ chức viện trợ khó đưa hàng vào. Ông ước tính người Palestine chỉ tiếp cận được khoảng 40% lãnh thổ. Ông đã gặp Ngoại trưởng Israel Yair Lapid, đề nghị bảo vệ nhân viên nhân đạo và nới hạn chế hàng hóa. Ông nói việc tái thiết cần bắt đầu ngay.",
+  "category": "the-gioi",
+  "keywords": [
+   "José Andrés",
+   "Gaza",
+   "World Central Kitchen",
+   "Israel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "caf06e71b3077b22",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
   "source_id": "reuters",
@@ -3294,6 +3950,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "06b9d9ab8e396c05",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SSXZMcWhaRVh1VDljX0p5NnpBNVJkdWNFblRzY2cwWnktZFVvd0ZHZk1md0V5cWNyRFpFdGVzRkl3Z1poRC0xYWxRQkp0OTh3TW5HeWJhWkcyc2MxTjB6QnBPejNxOWR6LUZKS1NB?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T09:04:12+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "This Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72",
+  "title_vi": "Nơi trú ẩn ở Ukraine từng là trung tâm cộng đồng, rồi vụ tập kích của Nga làm 72 người chết",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng AP đưa tin về một nơi trú ẩn ở Ukraine từng là trung tâm sinh hoạt của cộng đồng, trước khi một cuộc tập kích của Nga làm 72 người thiệt mạng. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "nơi trú ẩn",
+   "AP"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -4163,6 +4841,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/18/le-japon-devoile-une-refonte-de-sa-politique-securitaire-qu-il-presente-comme-defensive_6822838_3210.html",
     "title_orig": "Le Japon dévoile une refonte de sa politique sécuritaire, qu’il présente comme « défensive »"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+    "title_orig": "Japan overhauls defence strategy citing 'strong sense of crisis'"
    }
   ],
   "focus": false,
@@ -5604,6 +6287,27 @@
   "perspectives": null
  },
  {
+  "id": "821890ff5ec259b9",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNci1DbmIxZ0VEbl9oTm1VVWVNdmduY2NENTZSaEcwVkxVVmQ5Wk1EdTdlNW1HTm1CVzczWHlJSV8xNW1pbjJ0T0JRNWJPYW9NektCNHotVXhNNElpMmozMmd2dFpYZC1BcU5qZ1dXcVlWRXgxOWszTGFseWptR0ZaMVc4YWNwTk9kS2VMajhNQXFSdnh5eEFQX3A1UlJRaHcxeUtjWnpmMll0U2ZfY0E5N3F3?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T05:01:00+00:00",
+  "fetched_at": "2026-12-18T16:27:27.717500+00:00",
+  "title_orig": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
+  "title_vi": "Năm 2026: nhiều người lên tiếng chống các hãng công nghệ lớn và sự lan rộng của AI",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng tin AP cho rằng năm 2026 là năm ngày càng nhiều người đứng lên chống lại các hãng công nghệ lớn và phản đối sự lan rộng của trí tuệ nhân tạo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Big Tech",
+   "trí tuệ nhân tạo",
+   "AP"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "dba3f375fc927df9",
   "url": "https://dantri.com.vn/dt360/che-do-huu-tri-nhung-quyen-loi-nguoi-lao-dong-khong-nen-bo-lo-20261217163000306.htm",
   "source_id": "dantri",
@@ -6827,6 +7531,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/my-trung-quoc-khong-dan-dung-loi-tong-thong-trump-noi-ve-dai-loan-100261218113520221.htm",
     "title_orig": "Mỹ: Trung Quốc không dẫn đúng lời Tổng thống Trump nói về Đài Loan"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss",
+    "title_orig": "USA werfen China vor, Aussage von Donald Trump über Taiwan falsch zitiert zu haben"
    }
   ],
   "focus": false,
@@ -8444,6 +9153,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/veto-von-donald-trump-im-fall-jeffrey-epstein-viele-republikaner-stimmen-im-us-kongress-dagegen-a-4fcee802-6704-4039-a44e-f9d959cbf485#ref=rss",
     "title_orig": "Veto von Donald Trump im Fall Jeffrey Epstein: Viele Republikaner stimmen im US-Kongress dagegen"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke",
+    "title_orig": "US Congress overrides Trump's Epstein veto in humiliating rebuke"
    }
   ],
   "focus": false,
