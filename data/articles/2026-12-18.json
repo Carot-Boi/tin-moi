@@ -1,5 +1,423 @@
 [
  {
+  "id": "a68bd6843e2e94d6",
+  "url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-100261218162803236.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T12:27:32.985420+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Phó Thủ tướng yêu cầu nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế",
+  "title_vi": "Phó Thủ tướng yêu cầu nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh do nợ thuế",
+  "summary_vi": "Ngày 18 tháng 12, Văn phòng Chính phủ ban hành thông báo kết luận của Phó Thủ tướng Nguyễn Văn Thắng về tạm hoãn xuất cảnh và xử lý mã số thuế tồn đọng. Ông giao Bộ Tài chính chủ trì, phối hợp Bộ Tư pháp nghiên cứu tạm dừng các biện pháp tạm hoãn xuất cảnh trong thời gian thực hiện Nghị quyết 63/2026/QH16, có hiệu lực đến hết tháng 6 năm 2028. Nội dung này cần báo cáo Chính phủ lấy ý kiến trong tháng 12. Mục tiêu là tháo gỡ khó khăn cho người nộp thuế, đặc biệt là kiều bào về ăn Tết.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nguyễn Văn Thắng",
+   "tạm hoãn xuất cảnh",
+   "nợ thuế",
+   "Bộ Tài chính"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/kip-thoi-thao-go-vuong-mac-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261218172814806.htm",
+    "title_orig": "Kịp thời tháo gỡ vướng mắc về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee506d20306dbe44",
+  "url": "https://tuoitre.vn/di-san-cua-co-nsut-vu-linh-hong-loan-nhan-nha-ba-hong-nhung-hong-phuong-nhan-dat-thoi-tien-100261218171557683.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T12:27:32.985420+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Di sản của cố NSƯT Vũ Linh: Hồng Loan nhận nhà, bà Hồng Nhung, Hồng Phượng nhận đất, 'thối' tiền",
+  "title_vi": "Tòa phúc thẩm tuyên chia di sản NSƯT Vũ Linh theo tỷ lệ 70-15-15",
+  "summary_vi": "Chiều 18 tháng 12, hội đồng xét xử phúc thẩm tuyên án vụ tranh chấp di sản của cố nghệ sĩ ưu tú Vũ Linh. Tòa quyết định bà Võ Thị Hồng Loan được hưởng 70%, bà Võ Thị Hồng Nhung và bà Lê Thị Hồng Phượng mỗi người 15%. Căn nhà số 5 Đoàn Thị Điểm giao cho bà Loan, còn phần đất giao cho mẹ con bà Phượng và thanh toán chênh lệch cho bà Loan.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vũ Linh",
+   "di sản",
+   "phúc thẩm",
+   "Hồng Loan"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tuyen-an-phuc-tham-di-san-nsut-vu-linh-chia-tai-san-ty-le-70-15-15-185261218183048924.htm",
+    "title_orig": "Tuyên án phúc thẩm di sản NSƯT Vũ Linh: Chia tài sản tỷ lệ 70-15-15"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e73244b664d8c190",
+  "url": "https://tuoitre.vn/bo-truong-lam-thi-phuong-thanh-duoc-bau-lam-chu-tich-uy-ban-olympic-viet-nam-10026121815292502.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T12:27:32.985420+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Bộ trưởng Lâm Thị Phương Thanh được bầu làm Chủ tịch Ủy ban Olympic Việt Nam",
+  "title_vi": "Bộ trưởng Lâm Thị Phương Thanh được bầu làm Chủ tịch Ủy ban Olympic Việt Nam",
+  "summary_vi": "Chiều 18 tháng 12, Đại hội đại biểu Ủy ban Olympic Việt Nam nhiệm kỳ VII (2026–2031) được tổ chức tại Hà Nội, cùng lễ kỷ niệm 50 năm thành lập. Bà Lâm Thị Phương Thanh, Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch, được bầu làm Chủ tịch, thay ông Nguyễn Văn Hùng. Đại hội bầu 51 thành viên Ban Chấp hành, trong đó có xạ thủ Hoàng Xuân Vinh. Ông Vũ Xuân Thành được bầu làm Tổng thư ký.",
+  "category": "the-thao",
+  "keywords": [
+   "Ủy ban Olympic Việt Nam",
+   "Lâm Thị Phương Thanh",
+   "Hoàng Xuân Vinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4c045824cb3273bc",
+  "url": "https://dantri.com.vn/phap-luat/nu-ceo-nhat-nam-noi-khong-con-gi-ra-tu-se-di-lam-tra-tien-cac-bi-hai-20261218153459120.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T12:03:07+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Nữ CEO Nhật Nam nói \"không còn gì, ra tù sẽ đi làm trả tiền các bị hại\"",
+  "title_vi": "Bà chủ Nhật Nam nói \"không còn gì\", ra tù sẽ đi làm trả tiền bị hại",
+  "summary_vi": "Chiều 18 tháng 12, đại diện Viện kiểm sát đề nghị Hội đồng xét xử tuyên phạt bị cáo Vũ Thị Thúy, Chủ tịch kiêm Tổng giám đốc Công ty Bất động sản Nhật Nam, mức án chung thân về tội Lừa đảo chiếm đoạt tài sản và 14 đến 15 năm tù về tội Rửa tiền. Tổng hợp hình phạt là tù chung thân. Viện kiểm sát cũng đề nghị buộc bà Thúy và 10 đồng phạm bồi thường gần 5.000 tỷ đồng, riêng bà Thúy phải bồi thường hơn 3.130 tỷ đồng. Khi tự bào chữa, bà Thúy khẳng định không có chủ định lừa đảo từ đầu và nói hiện đã trắng tay, không còn gì.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "lừa đảo chiếm đoạt tài sản",
+   "Viện kiểm sát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Nhật Nam",
+  "perspectives": null
+ },
+ {
+  "id": "8657bbf95b267b28",
+  "url": "http://www.asahi.com/articles/ASVDL3TCDVDLULFA02QM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T12:00:00+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "ガソリン平均価格の目標、春先まで175円で据え置き",
+  "title_vi": "Nhật Bản giữ mục tiêu giá xăng trung bình 175 yên đến đầu mùa xuân",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, báo Asahi Shimbun cho biết mục tiêu giá xăng trung bình của Nhật Bản được giữ nguyên ở mức 175 yên cho đến đầu mùa xuân.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "giá xăng",
+   "175 yên"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86593ab494cc916d",
+  "url": "https://www.vietnamplus.vn/thanh-pho-can-tho-se-co-trung-tam-du-lieu-cong-suat-10mw-post1155477.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T11:58:41+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Thành phố Cần Thơ sẽ có Trung tâm dữ liệu công suất 10MW",
+  "title_vi": "Cần Thơ sẽ có trung tâm dữ liệu công suất 10 MW",
+  "summary_vi": "Theo tin ngày 18 tháng 12, CT Group Hi-Tech đã ký biên bản ghi nhớ với đối tác Autumn Infrastructure LLC của Mỹ để nghiên cứu đầu tư, phát triển và vận hành trung tâm dữ liệu tại Cần Thơ. Trung tâm xây trên khu đất 19.140 mét vuông, công suất thiết kế sơ bộ 10,16 megawatt, sẵn sàng cho trí tuệ nhân tạo. Theo Bộ Khoa học và Công nghệ, đến tháng 11 Việt Nam có 42 trung tâm dữ liệu với tổng công suất thiết kế 372,75 megawatt.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Cần Thơ",
+   "trung tâm dữ liệu",
+   "CT Group",
+   "Autumn Infrastructure"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d64e10c4dac9775a",
+  "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T11:57:00+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+  "title_vi": "Ít nhất 14 người di cư thiệt mạng khi xuồng cao su va đá ngoài khơi đảo Lampedusa của Ý",
+  "summary_vi": "Rạng sáng 18 tháng 12, một xuồng cao su chở người di cư va vào đá gần Cala Maluk, ngoài khơi đảo Lampedusa của Ý, lúc khoảng 1 giờ sáng giờ địa phương. Hội Chữ thập đỏ Ý xác nhận ít nhất 14 người chết, gồm tám phụ nữ và sáu trẻ em. Có 32 người được cứu, lực lượng bảo vệ bờ biển Ý đang tìm hai người nghi mất tích. Theo người sống sót, con tàu rời Zuwara của Libya vào sáng 16 tháng 12. Theo Tổ chức Di cư Quốc tế, năm nay ít nhất 1.186 người đã chết đuối hoặc mất tích trên tuyến đường này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lampedusa",
+   "người di cư",
+   "Ý",
+   "Libya",
+   "Hội Chữ thập đỏ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/18/a-lampesuda-14-femmes-et-enfants-sont-morts-dans-le-naufrage-en-pleine-nuit-de-leur-canot-contre-les-rochers-de-l-ile-italienne_6822822_3212.html",
+    "title_orig": "A Lampesuda, 14 femmes et enfants sont morts dans le naufrage, en pleine nuit, de leur canot contre les rochers de l’île italienne"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c207fc7d0f231b12",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T11:56:00+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Wary China warns Japan on nuclear weapons after Tokyo revises defence policy",
+  "title_vi": "Trung Quốc cảnh báo Nhật Bản về vũ khí hạt nhân sau khi Tokyo điều chỉnh chính sách quốc phòng",
+  "summary_vi": "Ngày 18 tháng 12, Bắc Kinh nói sẽ theo dõi sát các bước đi tiếp theo của Tokyo sau khi nội các Nhật Bản thông qua việc sửa ba văn kiện an ninh quan trọng. Theo Kyodo, nội dung gồm cam kết quyết định trong năm tài khóa 2027 có mua tàu ngầm chạy bằng năng lượng hạt nhân hay không. Trung Quốc cảnh báo các nghĩa vụ phi hạt nhân của Nhật Bản là tuyệt đối. Báo Asahi Shimbun đưa tin về kế hoạch chi tiêu quốc phòng 66 nghìn tỷ yên và hơn 50.000 máy bay không người lái, nguồn tiền chưa rõ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "quốc phòng",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDL3DR6VDLUTFK01BM.html?ref=rss",
+    "title_orig": "防衛費66兆円、無人機5万機超の計画 財源は不透明でツケ払いも"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1846f1548b85d69d",
+  "url": "https://dantri.com.vn/phap-luat/cong-an-hung-yen-triet-pha-duong-day-mua-ban-bo-phan-co-the-nguoi-20261218180752871.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T11:54:40+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Công an Hưng Yên triệt phá đường dây mua bán bộ phận cơ thể người",
+  "title_vi": "Công an Hưng Yên triệt phá đường dây mua bán bộ phận cơ thể người",
+  "summary_vi": "Ngày 18 tháng 12, Công an tỉnh Hưng Yên thông tin đã triệt phá đường dây môi giới mua bán bộ phận cơ thể người. Ngày 15 tháng 12, cơ quan điều tra khởi tố vụ án và bắt tạm giam 9 đối tượng về tội Mua bán bộ phận cơ thể người. Nhóm này dùng mạng xã hội, tham gia các hội nhóm mua bán thận để kết nối người mua và người bán, môi giới thành công 7 trường hợp và thu lợi bất chính hơn 4 tỷ đồng. Cơ quan điều tra đang mở rộng điều tra, làm rõ vai trò các đối tượng liên quan.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hưng Yên",
+   "mua bán thận",
+   "Công an tỉnh Hưng Yên",
+   "bộ phận cơ thể người"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "377bf7c9670cedb3",
+  "url": "https://www.lemonde.fr/international/article/2026/12/18/le-danemark-investit-plus-d-un-milliard-d-euros-dans-des-systemes-de-defense-antiaerienne-franco-italiens_6822817_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-18T11:51:46+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Le Danemark investit plus d’un milliard d’euros dans des systèmes de défense antiaérienne franco-italiens",
+  "title_vi": "Đan Mạch đầu tư hơn 1 tỷ euro vào hệ thống phòng không Pháp – Ý",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Đan Mạch đầu tư hơn 1 tỷ euro vào hệ thống phòng không SAMP/T do Pháp và Ý phát triển. Hệ thống này được giới thiệu là giải pháp thay thế cho Patriot của Mỹ và được thiết kế để đánh chặn tên lửa đạn đạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đan Mạch",
+   "SAMP/T",
+   "phòng không",
+   "Patriot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4387181eb0591ed5",
+  "url": "https://tass.com/economy/2237755",
+  "source_id": "tass",
+  "published_at": "2026-12-18T11:50:58+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "IN BRIEF: What is known about Bank of Russia’s decision to keep key rate at 14%",
+  "title_vi": "Ngân hàng Trung ương Nga giữ lãi suất chủ chốt ở mức 14%",
+  "summary_vi": "Ngày 18 tháng 12, Ngân hàng Trung ương Nga quyết định giữ lãi suất chủ chốt ở mức 14% một năm tại cuộc họp cuối năm của Hội đồng quản trị, với lý do áp lực giá cả vẫn cao. Cơ quan này cho biết sẽ cân nhắc tăng lãi suất tại các cuộc họp tới. Theo dự báo, lạm phát hằng năm sẽ trở về 4% vào năm 2027. Ngân hàng ước tính lạm phát hằng năm đạt 7,8% tính đến ngày 14 tháng 12. Đồng rúp gần như không phản ứng, còn chỉ số MOEX giảm nhẹ khoảng 0,16%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nga",
+   "lãi suất",
+   "lạm phát",
+   "đồng rúp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7171a8c3b7203947",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0FBLVJyQ3ZUcXQta1BQSG5MSndZQ09lTXE5WGdhaEpnSGEwdXAxOFZENlN3QmNjLUU3QV9hLXlMRXFWRnhSVldfaGR2dlg2Y3dJNGsweDcteTRwc2V2ZHdBa0hDZXo3OGJNa3IyVFBPLXFZUVJtT0lRRGlxbno2bF80UGhBNkRpNG1nSnFJSnhqUTZHR2F2QzVWVEFmX2RHXzRnWEVHTUJsZERXWUV1UktZenBJYWNrVTVqSmZTVm9KX0w4dGRnTFU5NTZTRzBxUGdGOVQzaXA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T11:44:40+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Giá xăng dầu hôm nay tối 18/12 giảm đồng loạt, Diesel chỉ hơn 22.000 đồng/lít, iPhone Duo có giảm?",
+  "title_vi": "Giá xăng dầu tối 18/12 giảm đồng loạt, dầu diesel hơn 22.000 đồng một lít",
+  "summary_vi": "Theo tin đăng tối 18 tháng 12, giá xăng dầu giảm đồng loạt, trong đó dầu diesel chỉ hơn 22.000 đồng một lít. Bài không nêu bảng giá chính thức của kỳ điều hành.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "c68fa922092bed29",
+  "url": "https://dantri.com.vn/the-gioi/nga-canh-bao-hau-qua-cua-xung-dot-quan-su-truc-tiep-voi-nato-20261218183221376.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T11:44:21+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Nga cảnh báo hậu quả của xung đột quân sự trực tiếp với NATO",
+  "title_vi": "Nga cảnh báo hậu quả của xung đột quân sự trực tiếp với NATO",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova cảnh báo một cuộc đối đầu quân sự trực tiếp giữa Nga và NATO sẽ gây hậu quả thảm khốc. Bà nhắm tới Pháp, liên quan bản ghi chép bị cho là rò rỉ từ cuộc điện đàm giữa Tổng thống Pháp Emmanuel Macron và Thủ tướng Anh Andy Burnham. Nga đã triệu tập đại sứ Anh và Pháp để phản đối. Anh và Pháp bác bỏ, cho rằng đó là thông tin giả mạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "NATO",
+   "Zakharova",
+   "Pháp",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "9d4794374f3126a2",
+  "url": "https://dantri.com.vn/thoi-su/chinh-phu-yeu-cau-sua-nghi-dinh-168-ve-xu-phat-vi-pham-giao-thong-20261218182855842.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T11:31:53+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Chính phủ yêu cầu sửa Nghị định 168 về xử phạt vi phạm giao thông",
+  "title_vi": "Chính phủ yêu cầu sửa Nghị định 168 về xử phạt vi phạm giao thông",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Văn phòng Chính phủ có Công văn số 13054 truyền đạt chỉ đạo của Phó Thủ tướng Thường trực Phạm Gia Túc. Bộ Công an được giao khẩn trương nghiên cứu sửa đổi, bổ sung một số điều của Nghị định 168 về xử phạt vi phạm giao thông, trong đó có quy định trừ điểm, phục hồi điểm giấy phép lái xe. Nghị định cần được trình Chính phủ ban hành trong quý I năm 2027. Bộ Công an cũng rà soát đề xuất bổ sung các hình thức phạt bổ sung trong dự thảo luật sửa đổi Luật Trật tự, an toàn giao thông đường bộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nghị định 168",
+   "Bộ Công an",
+   "xử phạt giao thông",
+   "Phạm Gia Túc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "45d2eb5da96fffcc",
+  "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T11:31:50+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+  "title_vi": "Thủ tướng Iraq sẽ thăm Jurf al-Sakhar, cứ điểm cũ của Kataib Hezbollah",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Thủ tướng Iraq Ali al-Zaidi sẽ đến thăm Jurf al-Sakhar, cứ điểm trước đây của lực lượng Kataib Hezbollah. Ông al-Zaidi đang siết chặt biện pháp với Kataib Hezbollah nhằm khẳng định quyền kiểm soát của chính phủ Iraq.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Ali al-Zaidi",
+   "Kataib Hezbollah",
+   "Jurf al-Sakhar"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f18ac8835dd01b1d",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T11:30:00+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+  "title_vi": "Hai tàu chở 1,3 triệu thùng dầu Venezuela hướng đến Trung Quốc quay đầu",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, dữ liệu theo dõi tàu do Bloomberg dẫn cho thấy hai tàu chở dầu thô Venezuela là Graff và Porewit đã quay đầu, hiện báo cảng đến là Singapore và Malaysia. Trước đó hai tàu được dự kiến giao tổng cộng 1,3 triệu thùng dầu Merey cho Trung Quốc. Nếu đến nơi, đây sẽ là các lô đầu tiên kể từ khi ông Maduro bị lật đổ hồi đầu tháng 1. Điểm đến cuối cùng của hai lô hàng vẫn chưa rõ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Venezuela",
+   "Trung Quốc",
+   "dầu thô",
+   "Maduro"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5e7664806cc0ebc0",
+  "url": "https://tass.com/economy/2237743",
+  "source_id": "tass",
+  "published_at": "2026-12-18T11:27:49+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Huawei plans to double AI chip shipments in 2027 — Reuters",
+  "title_vi": "Huawei dự kiến tăng gấp đôi lượng chip AI xuất xưởng năm 2027",
+  "summary_vi": "Ngày 18 tháng 12, hãng tin TASS dẫn Reuters cho biết Huawei đặt mục tiêu tăng gấp đôi lượng chip trí tuệ nhân tạo xuất xưởng năm 2027, lên hơn 2 triệu chiếc. Huawei đã thông báo mục tiêu này cho các nhà cung ứng, nhằm giành thị phần từ Nvidia tại Trung Quốc. Việc đạt mục tiêu phụ thuộc vào mở rộng sản xuất, đặc biệt tại SMIC. Năm 2026, Huawei đã xuất xưởng hơn 1 triệu chip Ascend.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Huawei",
+   "chip AI",
+   "Nvidia",
+   "SMIC"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "463c4227640f7d1b",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T11:21:44+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+  "title_vi": "Bộ Tư pháp Mỹ từng muốn thẩm vấn cấp phó của ông Lutnick trong vụ điều tra buôn lậu chip Nvidia",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters dẫn các nguồn tin cho biết Bộ Tư pháp Mỹ từng tìm cách thẩm vấn một cấp phó của ông Lutnick về vai trò liên quan đến cuộc điều tra buôn lậu chip Nvidia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bộ Tư pháp Mỹ",
+   "Lutnick",
+   "Nvidia",
+   "buôn lậu chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "80cf519e05dea5fe",
   "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-rdf",
   "source_id": "dw",
@@ -23,6 +441,27 @@
     "title_orig": "Bundesrat stimmt für Kommission, die AfD-Verbot prüfen soll"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b1dc3069e2ee5261",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T11:14:11+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "1-month-old baby dies from extreme cold in Gaza",
+  "title_vi": "Bé sơ sinh 1 tháng tuổi tử vong vì giá rét cực độ ở Gaza",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, bé Rajaa Abu Hatab, 33 ngày tuổi, đã tử vong vì giá rét cực độ ở Gaza sau sáu ngày điều trị tại khoa chăm sóc đặc biệt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "giá rét",
+   "trẻ sơ sinh"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -305,6 +744,27 @@
    "năm 2027"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0bb730013a12bc91",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T10:49:46+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "ECB policymakers sparred over higher inflation projections, sources say",
+  "title_vi": "Các quan chức ECB tranh luận về dự báo lạm phát cao hơn, theo nguồn tin",
+  "summary_vi": "Theo tin Reuters đăng ngày 18 tháng 12, các nhà hoạch định chính sách của Ngân hàng Trung ương châu Âu đã tranh luận về các dự báo lạm phát cao hơn, theo các nguồn tin. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ECB",
+   "lạm phát",
+   "Reuters"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -1017,6 +1477,27 @@
   "perspectives": null
  },
  {
+  "id": "0ca4dfcce9dda217",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM05IMVNKZFE5aG01RUk4dWFBbG5rX3NYdERaNUxOdjFRT2ZQbFdldnh0Sk5mUmpmbGFMWGpmREQ1NjVCRTlWamZyeWhUUmlyNlp2bkJQMzV5eHpEeWM4aVRiOFdFSFpfYkt4UDNWUnB6T1JHcU1QMERtbGhwS3FkNVJOdUNrSEVDRlpOUzJaejNPWGladUtxRV8zRjFoUjk5bDhQeUxJTnJpeXJCQnNzMERGUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T09:36:32+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Fuel sales and Grand Theft Auto drive up UK retail sales",
+  "title_vi": "Doanh số nhiên liệu và trò chơi Grand Theft Auto đẩy doanh thu bán lẻ Anh tăng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters đưa tin doanh số bán nhiên liệu và trò chơi Grand Theft Auto đã đẩy doanh thu bán lẻ của Anh tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Anh",
+   "bán lẻ",
+   "Grand Theft Auto"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4eb3cc4921215c53",
   "url": "https://www.spiegel.de/mobilitaet/spritpreise-bundesrat-beschliesst-spritpreisdeckel-ab-januar-a-2c3a230a-9103-4ddf-9a20-1a45f8bee966#ref=rss",
   "source_id": "spiegel",
@@ -1057,6 +1538,28 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "997192c14f41a369",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXRaX1FyaXNpSWdmZ3BPNWJIZUcySU0wdEhXWXVwZWhUMk05N2Z6QkxxUUdxTTVCSkpiLUk1cVVaQjIyT05zak5yZ1V5aDloY2ZQeFYwd1ppNWZGeFE3cVcyaEJNdmp3YmNBMWI0bWRoQW9LRFpjcV9sOGNGdEdfVGtSWS1SM1FuVm14bk1NOWthdXdGODJYZG52Y24zbnNPSVZoLWEzNXlxRTVCTVFOZ3lFNDF5NkRXNGFtMXRDdWdBUzdt?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T09:34:13+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "TotalEnergies, NextDecade to develop three more trains at Rio Grande LNG site",
+  "title_vi": "TotalEnergies và NextDecade phát triển thêm ba tổ hợp hóa lỏng khí tại Rio Grande LNG",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, hãng Reuters đưa tin TotalEnergies và NextDecade sẽ phát triển thêm ba tổ hợp hóa lỏng khí tự nhiên tại dự án Rio Grande LNG.",
+  "category": "kinh-te",
+  "keywords": [
+   "TotalEnergies",
+   "NextDecade",
+   "Rio Grande LNG",
+   "khí hóa lỏng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1724,6 +2227,34 @@
   "importance": 6,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c05109a8263e818",
+  "url": "https://www.dw.com/en/germany-news-states-vote-on-afd-ban-review/live-80260581?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-18T08:08:00+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Germany news: States vote on AfD ban review",
+  "title_vi": "Hội đồng Liên bang Đức thông qua việc lập nhóm xem xét cấm đảng AfD",
+  "summary_vi": "Ngày 18 tháng 12, Thượng viện Đức (Bundesrat) bỏ phiếu lập một nhóm làm việc độc lập để xem xét cơ sở pháp lý cho việc cấm đảng cực hữu Lựa chọn thay thế cho nước Đức (AfD). Nhóm này phải nộp báo cáo trước tháng 11 năm 2027. Nếu bằng chứng rõ ràng, Thượng viện có thể khởi động thủ tục tại Tòa án Hiến pháp. Thủ hiến mới của bang Saxony-Anhalt, ông Ulrich Siegmund của AfD, gọi động thái này là nỗ lực \"loại bỏ đối thủ cạnh tranh không mong muốn\". Cùng ngày, Quốc hội Đức thông qua việc huấn luyện bắt buộc từ ba đến 12 tuần mỗi năm cho quân nhân dự bị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "AfD",
+   "Bundesrat",
+   "Saxony-Anhalt"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+    "title_orig": "La cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD"
+   }
+  ],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -2547,6 +3078,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
+    "title_orig": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe durante unas horas el paso de trenes"
    }
   ],
   "focus": false,
@@ -5708,6 +6244,28 @@
    }
   ],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1db9e31d03a8c800",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rQ2J2VC1USjhlOEZvQ3RVVmpER1JqTkhZTGxKVVp1di1YWFA3OE83QzZldXBMcXdWYmpQWE1yY2hXM2lwUmRpdlhhOHMzTUdNVWJNcmw5TjBZZw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-18T01:16:00+00:00",
+  "fetched_at": "2026-12-18T12:27:32.985420+00:00",
+  "title_orig": "Karpowership Signs Agreements with CORPOELEC to Deliver Floating Power Generation in Venezuela",
+  "title_vi": "Karpowership ký thỏa thuận cung cấp điện nổi cho Venezuela với CORPOELEC",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, công ty Karpowership ký các thỏa thuận với CORPOELEC để cung cấp điện từ tàu phát điện nổi tại Venezuela.",
+  "category": "kinh-te",
+  "keywords": [
+   "Karpowership",
+   "CORPOELEC",
+   "Venezuela",
+   "điện"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
