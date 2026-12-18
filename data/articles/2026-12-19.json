@@ -1,5 +1,230 @@
 [
  {
+  "id": "6260688a86a69b0f",
+  "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T18:08:12+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+  "title_vi": "Tòa án Tối cao Canada bác quy định cho phép cảnh sát dừng xe ngẫu nhiên ở Quebec",
+  "summary_vi": "Ngày 18 tháng 12, Tòa án Tối cao Canada phán quyết với tỷ lệ 6 phiếu thuận, 2 phiếu chống rằng một điều khoản trong Bộ luật An toàn đường cao tốc của Quebec cho phép dừng xe ngẫu nhiên là vô hiệu. Tòa cho rằng điều khoản này vi phạm quyền bình đẳng và quyền không bị giam giữ tùy tiện, đồng thời tạo điều kiện cho phân biệt chủng tộc. Vụ việc xuất phát từ đơn kiện của Joseph-Christopher Luamba, người Montreal gốc Congo, nói rằng anh bị dừng xe gần một chục lần trong 18 tháng mà không có lý do. Phán quyết có hiệu lực ngay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "Quebec",
+   "Tòa án Tối cao",
+   "phân biệt chủng tộc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bcabfddf8c4ed4cb",
+  "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T17:58:07+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "US farm bill passes Senate, heads to Trump for signature",
+  "title_vi": "Thượng viện Mỹ thông qua dự luật nông nghiệp, chuyển tới Tổng thống Trump ký",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), Thượng viện Mỹ thông qua dự luật nông nghiệp kéo dài năm năm và chuyển sang Tổng thống Donald Trump để ký. Việc này chấm dứt nhiều năm bế tắc và củng cố mạng lưới hỗ trợ cho nông dân Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "dự luật nông nghiệp",
+   "Trump"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZhaHVuc1RLcE90NHlmWXF5TE01cTFJYmtoM1RjRVRiNlRBanVTUFBaSVRka2NIWlFoUmJ0RDhmbDl3UDlsM0tJSkV2dG9XOGswRU1uamd5bVd1SHMxZl9uclFhbmNiS0NzSzZEclZCS29kX0NWSDdzeHk1cGhwRmxrVGtrdmM2LW9qN0hkSDBzUW5NRzJLVld0SEU?oc=5",
+    "title_orig": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9af6d75dc93f9e4",
+  "url": "https://www.spiegel.de/wirtschaft/service/heizkosten-warum-heizen-mit-holz-teuer-werden-kann-a-80a60c83-3d9f-4272-a50b-a69544165d04#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-18T17:50:00+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Heizkosten: Warum Heizen mit Holz teuer werden kann",
+  "title_vi": "Chi phí sưởi ấm: vì sao sưởi bằng củi có thể đắt đỏ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Der Spiegel của Đức cho biết dầu và khí đốt đắt khiến nhiều người chuyển sang sưởi bằng củi, trong khi lượng cây bị đốn lại giảm, ảnh hưởng đến giá. Bài cũng nói có kẻ lừa đảo lợi dụng tình hình và đưa ra lời khuyên cho người tiêu dùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đức",
+   "sưởi ấm",
+   "củi",
+   "giá năng lượng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2ac473799e81234b",
+  "url": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T17:47:49+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
+  "title_vi": "Mauritius nói đã nhất trí với Anh về “lộ trình” liên quan quần đảo Chagos",
+  "summary_vi": "Ngày 18 tháng 12, Thủ tướng Mauritius Navinchandra Ramgoolam cho biết nước này đã nhất trí với Anh về một “lộ trình” để giành lại quần đảo Chagos ở Ấn Độ Dương, nơi có căn cứ quân sự chung Mỹ – Anh trên đảo Diego Garcia. Thỏa thuận trao trả quần đảo mà Luân Đôn ký hồi tháng 5 năm 2025 đã bị tạm dừng từ tháng 4 năm nay sau khi Tổng thống Mỹ Donald Trump lên tiếng phản đối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mauritius",
+   "Chagos",
+   "Anh",
+   "Diego Garcia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ccf04187306f1a29",
+  "url": "https://tass.com/economy/2238131",
+  "source_id": "tass",
+  "published_at": "2026-12-18T17:47:38+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Bank of Russia notes gradual easing of tensions related to energy supplies",
+  "title_vi": "Ngân hàng Trung ương Nga: căng thẳng nguồn cung năng lượng đang dịu dần",
+  "summary_vi": "Ngày 18 tháng 12, Thống đốc Ngân hàng Trung ương Nga Elvira Nabiullina nói sau cuộc họp Hội đồng quản trị rằng căng thẳng về nguồn cung năng lượng toàn cầu đang dịu dần và thị trường dầu quay lại trạng thái cân bằng sau thời gian thiếu hụt tạm thời. Bà cho biết điều này dẫn tới điều chỉnh giá, và cơ quan điều hành đã tính đến trong dự báo hồi tháng 10. Theo bà, giá toàn cầu cao trong năm nay đã hỗ trợ thu nhập xuất khẩu của Nga dù lượng ngũ cốc xuất qua các cảng vùng Azov – Biển Đen giảm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nga",
+   "Nabiullina",
+   "giá dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dcd71c5ab56a3e46",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T17:38:45+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Jerusalem Daily: Gaza baby dies from extreme cold",
+  "title_vi": "Một em bé 33 ngày tuổi ở Gaza chết vì giá rét",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Al Jazeera đưa tin một em bé Palestine 33 ngày tuổi đã chết vì quá lạnh ở Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "giá rét",
+   "trẻ sơ sinh",
+   "Palestine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5c1cc8088f0be06",
+  "url": "https://tass.com/world/2238135",
+  "source_id": "tass",
+  "published_at": "2026-12-18T17:36:10+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Four killed in Iran after shooter opens fire on people coming out of Friday prayer",
+  "title_vi": "Iran: xả súng sau buổi cầu nguyện thứ Sáu khiến 4 người chết",
+  "summary_vi": "Ngày 18 tháng 12, một vụ xả súng xảy ra sau buổi cầu nguyện thứ Sáu tại thành phố Hajiabad, tỉnh Nam Khorasan, Iran. Người đứng đầu chính quyền địa phương Ali Amini cho biết 4 người đã chết và 12 người bị thương, trong đó có 4 người sau đó tử vong. Nghi phạm đã bị bắt. Ông Amini nói đây không phải vụ khủng bố và dữ liệu ban đầu cho thấy nghi phạm có vấn đề về tâm thần.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Hajiabad",
+   "xả súng",
+   "Nam Khorasan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1348cf9776979dc4",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T17:34:42+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Turkey wants to dispose of Russian S-400s, defence minister says",
+  "title_vi": "Thổ Nhĩ Kỳ muốn loại bỏ hệ thống S-400 của Nga, Bộ trưởng Quốc phòng cho biết",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Reuters dẫn lời Bộ trưởng Quốc phòng Thổ Nhĩ Kỳ cho biết nước này muốn loại bỏ các hệ thống phòng không S-400 của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thổ Nhĩ Kỳ",
+   "S-400",
+   "Nga",
+   "quốc phòng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5ebc4e352fe3e235",
+  "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-18T17:33:00+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+  "title_vi": "Đức kêu gọi đảm bảo tuyến đường biển an toàn giữa các cuộc xung đột ở Ukraine và Iran",
+  "summary_vi": "Ngày 18 tháng 12, Ngoại trưởng Đức Johann Wadephul chủ trì tại Berlin cuộc họp không chính thức với người đồng cấp các nước Ai Cập, Pháp, Ý, Pakistan, Ả Rập Xê Út, Thổ Nhĩ Kỳ và Anh về tự do hàng hải ở Trung Đông và Biển Đen. Ông nói Nga, Iran và lực lượng Houthi đang đe dọa tự do hàng hải và gây áp lực lên thương mại toàn cầu. Ngoại trưởng Iran Abbas Araqchi chỉ trích cuộc họp mang tính khiêu khích và leo thang. Theo Reuters, Iran đã tấn công ít nhất tám tàu chở dầu trong 24 giờ qua, mức cao nhất trong một ngày kể từ khi Mỹ và Israel mở chiến dịch chống Iran hồi tháng 2.",
+  "category": "the-gioi",
+  "keywords": [
+   "Wadephul",
+   "Đức",
+   "Eo biển Hormuz",
+   "Biển Đen",
+   "Iran"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "1ecdba68e91c7847",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T17:30:00+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "Iran's Factories Lose Power as Gas Shortages Worsen",
+  "title_vi": "Các nhà máy Iran mất điện khi tình trạng thiếu khí đốt trầm trọng hơn",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Iran đang tiếp tục đóng cửa các trường đại học và cắt điện các khu công nghiệp tới ba ngày mỗi tuần do thiếu khí đốt tự nhiên. Ngày 18 tháng 12, Công ty Khí đốt Quốc gia Iran cảnh báo tiêu thụ của hộ gia đình đang lấn vào nguồn khí dành cho nhà máy điện và công nghiệp. Các khách hàng dân dụng, thương mại và công nghiệp nhỏ dùng 574 triệu mét khối trong 24 giờ, trong khi sản lượng cả nước là 787 triệu mét khối. Một phần công suất bị mất trong chiến tranh, theo công ty tư vấn FGE NexantECA, chưa thể phục hồi trước cuối năm 2028.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "khí đốt",
+   "South Pars",
+   "thiếu điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "b6b3c7442f27bd1c",
   "url": "https://vtv.vn/dong-chi-le-minh-hung-phan-dau-hoan-thanh-toan-dien-dat-ket-qua-cao-nhat-cac-chi-tieu-nhiem-vu-nam-2027-100261218222023216.htm",
   "source_id": "vtv",
@@ -174,6 +399,28 @@
   "perspectives": null
  },
  {
+  "id": "a5e97a1681e010d2",
+  "url": "https://en.yna.co.kr/view/AEN20261219000200315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T17:27:19+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "S. Korean trade minister visits U.S. for talks on non-tariff barriers",
+  "title_vi": "Bộ trưởng Thương mại Hàn Quốc sang Mỹ bàn về các rào cản phi thuế quan",
+  "summary_vi": "Ngày 18 tháng 12, Bộ trưởng Thương mại Hàn Quốc Park Jung-sung đến Mỹ để hội đàm với Đại diện Thương mại Mỹ Jamieson Greer về việc thực hiện các cam kết liên quan rào cản phi thuế quan, gồm quy định số. Ông nói chuyến đi tập trung vào vấn đề này chứ không phải đầu tư. Hồi tháng trước, Politico đưa tin Mỹ cân nhắc điều tra các quy định số của Hàn Quốc, Liên minh châu Âu và Úc theo Mục 301, làm dấy lo ngại về thuế quan bổ sung. Ông Park cũng nói Seoul đang quản lý chặt vấn đề né tránh xuất khẩu, sau cáo buộc của ông Greer về việc các hãng xe Hàn Quốc “hợp thức hóa” linh kiện Trung Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Park Jung-sung",
+   "Jamieson Greer",
+   "rào cản phi thuế quan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
   "id": "dd46eba9f9580247",
   "url": "https://tass.com/economy/2238125",
   "source_id": "tass",
@@ -344,6 +591,27 @@
    "El Nino",
    "an ninh lương thực",
    "Lý Cường"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9bcf2c41c94ad4d",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDFMZ3JWWk8tb1RXdWF6bjZPY2lUcEhheEFvQ2VQd0FSQ09POU9NbmRKUWNLWjM2cW84eHUxd0h2T3k5Q1lJTHpvd05JZjhVR3JIWlIwYkstOWJESFZGeVpOekc3QmJwZFE1OUdBZ25ydFp3S2VZeFBLaTFaR3pIYXU2Y3YyNXRHbXk3dEhPSnA0clMwMEpCc01xemw5N1NPT190OTdQTjhFbE5o?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T16:41:19+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
+  "title_vi": "Mỹ xếp nhóm Maniac Murder Cult vào danh sách tổ chức khủng bố nước ngoài",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Mỹ đã xếp nhóm theo chủ nghĩa hư vô Maniac Murder Cult vào danh sách tổ chức khủng bố nước ngoài.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Maniac Murder Cult",
+   "khủng bố"
   ],
   "importance": 5,
   "related": [],
@@ -573,6 +841,28 @@
    "Ý"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8987f9cc89d9166e",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUZjSVI4amxHZEV2R2Z2MGxXUTk0RkRDSmdPSDNKUmZSQWJDOVJiWTRGblZkRFVLdnJvbHEwejlHWjlSZTBCSnV6VzNJam1FaHVNZnU3X0FXZnZ1MGszQ1hVcWZkN1NfUHNWWXBHNlhsQTdMVTFCdmVCb1E0bXVjdHJuX2hhSGwta002R2xpM2hmRFRCVmFXbQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T14:32:21+00:00",
+  "fetched_at": "2026-12-18T18:27:31.402917+00:00",
+  "title_orig": "PODCAST: Japan hikes, Europe hesitates",
+  "title_vi": "Podcast Reuters: Nhật Bản tăng lãi suất, châu Âu còn do dự",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Reuters có một chương trình podcast với chủ đề Nhật Bản tăng lãi suất trong khi châu Âu còn do dự.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "châu Âu",
+   "lãi suất",
+   "Reuters"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,

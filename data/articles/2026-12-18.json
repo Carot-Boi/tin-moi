@@ -11631,7 +11631,13 @@
    "Jensen Huang"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdtVlZJTG1GdHNyQXcyN2UzcW9qb2QzZFV0X3kxb2dleTI1TmU3bUFSa0g3QXdETUZ3OUp0ZVVJbWp1Z3RndjhSTGwtTUdiNUw1VkdKMzNNdUxWelM2aFFleEZPbTlRbEl5WmNUaTFia2VLOTM2VC10VWExM29pSw?oc=5",
+    "title_orig": "Who are the key figures implicated in the Nvidia scandal?"
+   }
+  ],
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null
