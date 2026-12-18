@@ -1377,7 +1377,13 @@
    "NATO"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+    "title_orig": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -2879,6 +2885,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/tong-thong-maduro-ra-toa-de-nghi-mien-tru-truy-to-tai-my-vi-la-nguyen-thu-quoc-gia-10026121800415437.htm",
     "title_orig": "Tổng thống Maduro ra tòa, đề nghị miễn trừ truy tố tại Mỹ vì là nguyên thủ quốc gia"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTk9nWkJVSnE3aVFoSDZycHFqRDBqNlZkUTFBOGtWUzV5WTk5TTNGb1Y4X19oMG9IMVEtVmR3QTZ0VTI2b1B1QTFGNDhUbHA0SlAwd20wd0ZsSS0tdmhaQnhSSXJTd3hPYzMydWZrTXNmOUE1NDJ2Yml1b0dHVWdKSFk0Sl81RnNmMEExZmgxcW9IZ3g3?oc=5",
+    "title_orig": "Ex-Venezuelan President Nicolás Maduro returns to court to press sovereign immunity claims"
    }
   ],
   "focus": false,
@@ -5162,7 +5173,13 @@
    "Bộ Công Thương"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVpab3JtOVlRcTY3VUVrZ2xveHFGRnNtVWY4V3FsaHdxNnJzT3BPYUZVUjdneUl1dVlMTDhlVG4tXzZYYUFST0laeEQwT2R6cFpGVGlidVVsZXpjU0c5N21xNHFiN1hyUDZqWVFKaWpjeEZZWUgwa21RU1V6ekNKM0E5REMtYkRxMjVwN2NwZmdwMExjZVUwaTliNDRxV0x6cjYzbndjQlh3SmZjeF80ZHYzRnc3TzJpNXNGZVgwQmhzVnZ1ekYwQ1JuNVlTeE13WDRMaThldG13Q1hvdTNZVmF2c08?oc=5",
+    "title_orig": "Mỗi lít xăng dầu hiện phải gánh những chi phí gì do tầng nấc trung gian, mua bán lòng vòng?"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null
