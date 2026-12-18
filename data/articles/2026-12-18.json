@@ -1498,6 +1498,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFdrRW9vVm1ueWY2cWNnbTlZTHA4bl9kRGtMM3dUR3dlSVdTRjNJT2FLS0VzX3dES3NXb2RtaVF0dFZ4WndEZG82bWN3eDVCZFl5SVlXeG9jU1Rqajg3MGFyejlQdjZXSnhkNTBWRGNwekZaNE1QQ3pCRW5FYUJKNDMwYzdrWURYR2hXY0RJODVqb3RKd2VjeFR6WDBYOXdYQS13cFRrajF4Z0ZTYlItVmJQeFY2VnVyX3FvWGM4NA?oc=5",
     "title_orig": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CT0dyR2U4M1AxS2VudVFTVTVrTlJLb0Y0bUwtbkdWbG9hc3ZZdzVrTnpSdktGSGdETWZvTlU3LTRDazVialI4V1pOSUxvSkxYRjRLZjNfZF9KUQ?oc=5",
+    "title_orig": "M7.4 quake hits off eastern Hokkaido"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDL5GG0VDLUTFL027M.html?ref=rss",
+    "title_orig": "北海道沖地震で発表「後発地震注意情報」とは 今年4月に続き3回目"
    }
   ],
   "focus": false,
@@ -1597,6 +1607,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-185261218215050392.htm",
     "title_orig": "Khai trừ Đảng nguyên Thứ trưởng Bộ Y tế Nguyễn Tri Thức"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ban-bi-thu-xem-xet-thi-hanh-ky-luat-dang-vien-vi-pham-100261218212148684.htm",
+    "title_orig": "Ban Bí thư xem xét, thi hành kỷ luật đảng viên vi phạm"
    }
   ],
   "focus": false,
@@ -12232,7 +12247,13 @@
    "kinh tế"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238117",
+    "title_orig": "Houthis launch attacks on Saudi Arabia’s energy sites — military spokesman"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
