@@ -1,5 +1,544 @@
 [
  {
+  "id": "0442a872c68bdb08",
+  "url": "https://vtv.vn/xuat-nhap-khau-vuot-1100-ty-usd-viet-nam-cung-co-vi-the-thuong-mai-100261218153030418.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T13:27:55.606082+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Xuất nhập khẩu vượt 1.100 tỷ USD, Việt Nam củng cố vị thế thương mại",
+  "title_vi": "Xuất nhập khẩu của Việt Nam vượt 1.100 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, lần đầu tiên tổng kim ngạch xuất nhập khẩu hàng hóa của Việt Nam vượt 1.100 tỷ USD. Theo Bộ Công Thương, con số này vượt 1.000 tỷ USD từ tháng 10 năm 2026. Tính chung 11 tháng đạt khoảng 1.137,2 tỷ USD, tăng 35,2%, trong đó xuất khẩu 564,7 tỷ USD, tăng 31%, và nhập khẩu 572,5 tỷ USD, tăng 39,5%. Máy vi tính, sản phẩm điện tử và linh kiện đạt 178,42 tỷ USD, tăng 83,9%.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất nhập khẩu",
+   "Bộ Công Thương",
+   "kim ngạch",
+   "Việt Nam"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5928f69564acacf7",
+  "url": "https://vtv.vn/thuong-mai-viet-nam-malaysia-dat-hon-22-ty-usd-100261218155353254.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T13:27:55.606082+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Thương mại Việt Nam - Malaysia đạt hơn 22 tỷ USD",
+  "title_vi": "Thương mại Việt Nam – Malaysia đạt hơn 22 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, kim ngạch thương mại Việt Nam – Malaysia trong 11 tháng năm nay đạt gần 22,5 tỷ USD, tăng gần 52% so với cùng kỳ. Mục tiêu 20 tỷ USD vào năm 2030 vì thế đã hoàn thành sớm 4 năm. Malaysia trở thành đối tác thương mại lớn thứ hai của Việt Nam trong ASEAN, sau Thái Lan. Việt Nam nhập khẩu 14,92 tỷ USD hàng hóa từ Malaysia, tăng 49,2%, chủ yếu là máy vi tính, sản phẩm điện tử và linh kiện, xăng dầu, máy móc thiết bị.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Malaysia",
+   "thương mại",
+   "ASEAN"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5556fa95452e1223",
+  "url": "https://vtv.vn/tang-toc-thi-truong-mua-sam-dip-cuoi-nam-100261218160441817.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T13:27:55.606082+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Tăng tốc thị trường mua sắm dịp cuối năm",
+  "title_vi": "Thị trường mua sắm tăng tốc dịp cuối năm",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ Tài chính cho biết 11 tháng năm nay tổng mức bán lẻ hàng hóa và doanh thu dịch vụ tiêu dùng ước đạt hơn 7,3 triệu tỷ đồng, tăng gần 14% so với cùng kỳ. Loại trừ yếu tố giá, mức tăng là 8,4%. Riêng tháng 11 đạt 718 nghìn tỷ đồng. TP.HCM chuẩn bị nguồn hàng Tết gần 30.000 tỷ đồng, tăng 15% so với Tết năm trước.",
+  "category": "kinh-te",
+  "keywords": [
+   "bán lẻ",
+   "Tết 2027",
+   "TP.HCM",
+   "Bộ Tài chính"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1cad75d26fdbdfd2",
+  "url": "https://vtv.vn/nganh-cong-nghiep-o-to-viet-nam-don-lan-song-ty-usd-100261218160828382.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T13:27:55.606082+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Ngành công nghiệp ô tô Việt Nam đón làn sóng tỷ USD",
+  "title_vi": "Ngành ô tô Việt Nam đón làn sóng đầu tư hàng tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, ngành ô tô Việt Nam đang đón làn sóng đầu tư mới, không chỉ mở rộng lắp ráp mà chuyển sang xe điện hóa, nghiên cứu phát triển và công nghệ lõi. Nhiều dự án tại Hưng Yên, Đà Nẵng có vốn hàng trăm triệu USD mỗi dự án, đặt mục tiêu nội địa hóa trên 60%. Theo PwC, doanh số ô tô nửa đầu năm tăng hơn 31%, cao nhất trong 6 thị trường ASEAN được khảo sát. Thị trường được kỳ vọng đạt 700.000 xe trong năm nay.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô",
+   "đầu tư",
+   "xe điện",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "afe07097c5b59fc9",
+  "url": "https://tuoitre.vn/loat-ngan-hang-tang-von-dieu-le-cuoc-dua-tram-ngan-ti-dong-ngay-cang-nong-10026121816492165.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T13:27:54.833694+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Loạt ngân hàng tăng vốn điều lệ, cuộc đua trăm ngàn tỉ đồng ngày càng nóng",
+  "title_vi": "Nhiều ngân hàng tăng vốn điều lệ, cuộc đua trăm nghìn tỷ đồng nóng lên",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, nhiều ngân hàng đang đẩy mạnh tăng vốn điều lệ vào cuối năm 2026. Techcombank, MB và VPBank đã vượt mốc 100.000 tỷ đồng. BIDV sẽ tăng vốn lên hơn 91.754 tỷ đồng, vượt Vietcombank để dẫn đầu nhóm Big 4. Vietcombank dự kiến chào bán riêng lẻ gần 17.818 tỷ đồng, còn VietinBank dự kiến tăng lên gần 92.000 tỷ đồng. Giới phân tích dự báo xu hướng này tiếp diễn trong năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân hàng",
+   "vốn điều lệ",
+   "BIDV",
+   "Vietcombank",
+   "Techcombank"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b55b178fd84f7bbe",
+  "url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-sua-nghi-dinh-xu-phat-hanh-chinh-ve-giao-thong-giam-phat-tien-neu-vo-y-vi-pham-100261218185425834.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T13:27:54.833694+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Phó Thủ tướng yêu cầu sửa nghị định xử phạt hành chính về giao thông, giảm phạt tiền nếu vô ý vi phạm",
+  "title_vi": "Phó Thủ tướng yêu cầu sửa nghị định xử phạt giao thông, giảm phạt tiền với lỗi vô ý",
+  "summary_vi": "Ngày 18 tháng 12, Văn phòng Chính phủ có công văn truyền đạt chỉ đạo của Phó Thủ tướng thường trực Phạm Gia Túc gửi Bộ Công an. Bộ được yêu cầu khẩn trương sửa đổi Nghị định 168/2024/NĐ-CP, trình Chính phủ trong quý 1 năm 2027. Hướng sửa là phân biệt rõ vi phạm nghiêm trọng và ít nghiêm trọng, phạt tối đa với vi phạm nhiều lần, đồng thời giảm phạt tiền với lỗi vô ý hoặc vi phạm nhẹ lần đầu chưa gây hậu quả, thay bằng cảnh cáo hoặc trừ điểm giấy phép lái xe.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Gia Túc",
+   "Bộ Công an",
+   "xử phạt giao thông",
+   "Nghị định 168"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "73351dde2d4ad273",
+  "url": "https://tuoitre.vn/ha-noi-co-the-xuong-9-do-c-gio-mua-tang-cuong-mien-bac-ret-dam-ret-hai-100261218173548018.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T13:27:54.833694+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Hà Nội có thể xuống 9 độ C, gió mùa tăng cường, miền Bắc rét đậm, rét hại",
+  "title_vi": "Hà Nội có thể xuống 9 độ C, miền Bắc rét đậm, rét hại",
+  "summary_vi": "Chiều 18 tháng 12, Trung tâm Dự báo khí tượng thủy văn quốc gia cho biết không khí lạnh mạnh sẽ ảnh hưởng đến Bắc Bộ từ đêm 18 tháng 12, sau đó vào đến Nam Trung Bộ. Đợt rét đậm, rét hại diện rộng kéo dài từ 19 đến 22 tháng 12. Hà Nội có nhiệt độ thấp nhất phổ biến 9 đến 11 độ C; vùng núi cao có thể có băng giá, sương muối. Từ đêm 19 đến 21 tháng 12, khu vực từ Hà Tĩnh đến Đà Nẵng có thể có mưa lớn diện rộng, lượng mưa phổ biến 50 đến 110 mm.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "rét hại",
+   "Hà Nội",
+   "Bắc Bộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4c0733c261aac4aa",
+  "url": "https://tuoitre.vn/nhan-vien-thieu-ky-nang-bao-mat-la-lo-hong-lon-nhat-cua-doanh-nghiep-viet-100261218162358424.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T13:27:54.833694+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Nhân viên thiếu kỹ năng bảo mật là lỗ hổng lớn nhất của doanh nghiệp Việt",
+  "title_vi": "Nhân viên thiếu kỹ năng bảo mật là lỗ hổng lớn nhất của doanh nghiệp Việt",
+  "summary_vi": "Ngày 18 tháng 12, hãng bảo mật Kaspersky công bố khảo sát an ninh mạng tại châu Á – Thái Bình Dương. Có 87% chuyên gia công nghệ thông tin cho biết đơn vị mình gặp ít nhất một sự cố an ninh mạng trong năm qua. Tại Việt Nam, 35% tổ chức cho rằng nhân viên thiếu nhận thức về an ninh mạng là yếu tố hàng đầu khiến các vụ tấn công thành công, cao nhất trong các nước được khảo sát. Các thói quen rủi ro gồm tự cài phần mềm, dùng thiết bị cá nhân lưu dữ liệu công ty và dùng tràn lan công cụ AI bên thứ ba.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Kaspersky",
+   "an ninh mạng",
+   "doanh nghiệp Việt Nam",
+   "nhân viên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ccc71e49c1039b40",
+  "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-survival-proof-is-missing/a-80255380?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-18T13:26:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "FDA clears cancer blood test, but survival proof is missing",
+  "title_vi": "Mỹ phê duyệt xét nghiệm máu tầm soát ung thư, nhưng chưa có bằng chứng về khả năng kéo dài sự sống",
+  "summary_vi": "Ngày 15 tháng 12, Cục Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) phê duyệt Galleri, xét nghiệm máu tầm soát nhiều loại ung thư cùng lúc do hãng Grail sản xuất, cho người từ 50 tuổi trở lên. Trong hai nghiên cứu lớn do Grail tài trợ, xét nghiệm phát hiện 35% ca ung thư ở Bắc Mỹ và 31,6% ở Anh, tức bỏ sót khoảng hai trong ba ca. Hiện chưa có bằng chứng xét nghiệm này cứu được mạng người. FDA nhấn mạnh kết quả âm tính không loại trừ ung thư.",
+  "category": "suc-khoe",
+  "keywords": [
+   "FDA",
+   "Galleri",
+   "Grail",
+   "ung thư",
+   "xét nghiệm máu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be7f2b4ff073ca23",
+  "url": "https://www.vietnamplus.vn/thi-diem-thuong-mai-so-canada-singapore-goi-mo-huong-hop-tac-cho-viet-nam-post1155491.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T13:23:19+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Thí điểm thương mại số Canada-Singapore gợi mở hướng hợp tác cho Việt Nam",
+  "title_vi": "Thí điểm thương mại số Canada – Singapore gợi mở hướng hợp tác cho Việt Nam",
+  "summary_vi": "Ngày 17 tháng 12, nhân chuyến thăm Ottawa của Thủ tướng Singapore Lawrence Wong, Canada công bố chương trình thí điểm thương mại số quốc tế đầu tiên với Singapore. Chương trình dự kiến triển khai trong năm 2027, thử nghiệm trao đổi chứng từ thương mại điện tử an toàn. Bài viết cho rằng đây là hướng hợp tác Canada và Việt Nam có thể nghiên cứu khi chuẩn bị cho Năm APEC 2027. Kim ngạch thương mại hàng hóa Canada – Singapore năm 2025 đạt 5 tỷ CAD, khoảng 3,4 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Canada",
+   "Singapore",
+   "thương mại số",
+   "APEC 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "039b10e380f23af9",
+  "url": "https://en.yna.co.kr/view/AEN20261218011900315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T13:19:03+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "S. Korea, IAEA review safeguard issues tied to Seoul's push for nuclear subs",
+  "title_vi": "Hàn Quốc và IAEA rà soát vấn đề giám sát liên quan tàu ngầm hạt nhân",
+  "summary_vi": "Ngày 18 tháng 12, Hàn Quốc và Cơ quan Năng lượng nguyên tử quốc tế (IAEA) đã rà soát các vấn đề kiểm soát, giám sát liên quan đến việc Seoul theo đuổi tàu ngầm chạy bằng năng lượng hạt nhân, theo Bộ Ngoại giao Hàn Quốc. Cuộc gặp diễn ra tại Vienna giữa ông Choi Won-seok, vụ trưởng phụ trách tổ chức quốc tế và hạt nhân, và ông Massimo Aparo, phó tổng giám đốc IAEA phụ trách giám sát. Hai bên nhất trí tổ chức tham vấn kỹ thuật vào năm tới. Họ cũng trao đổi về khả năng sẵn sàng của IAEA trong việc kiểm chứng chương trình hạt nhân của Triều Tiên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "IAEA",
+   "tàu ngầm hạt nhân",
+   "Triều Tiên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e49c48e125fae1d8",
+  "url": "https://tass.com/world/2237813",
+  "source_id": "tass",
+  "published_at": "2026-12-18T13:17:28+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Military activity raises risk of nuclear accident at Zaporozhye plant — IAEA chief",
+  "title_vi": "Tổng giám đốc IAEA: Hoạt động quân sự làm tăng nguy cơ tai nạn hạt nhân tại Zaporozhye",
+  "summary_vi": "Ngày 18 tháng 12, Tổng giám đốc Cơ quan Năng lượng nguyên tử quốc tế Rafael Grossi cho biết hoạt động quân sự kéo dài gần Nhà máy điện hạt nhân Zaporozhye làm tăng nguy cơ xảy ra tai nạn hạt nhân do tính toán sai hoặc sai sót. Phát biểu được đưa ra sau chuyến thăm nhà máy ngày 17 tháng 12. Theo thông báo, nhóm IAEA nhìn thấy một máy bay không người lái bay qua khu vực bảo vệ của nhà máy và phải nhanh chóng trú ẩn trong lúc lực lượng an ninh cố bắn hạ. Hoạt động của máy bay không người lái tăng cao và các vụ tấn công xe cộ ở khu công nghiệp gần đó khiến việc đi lại của nhân viên giữa nhà máy và thành phố Energodar bị tạm dừng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporozhye",
+   "IAEA",
+   "Grossi",
+   "máy bay không người lái"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "518d0f040c16a5fe",
+  "url": "https://thanhnien.vn/triet-pha-duong-day-cho-vay-nang-lai-den-430-nam-kiem-soat-tai-khoan-icloud-doi-no-185261218193841805.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T13:15:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Triệt phá đường dây cho vay nặng lãi đến 430%/năm, kiểm soát tài khoản iCloud đòi nợ",
+  "title_vi": "Triệt phá đường dây cho vay nặng lãi đến 430% mỗi năm, khống chế tài khoản iCloud để đòi nợ",
+  "summary_vi": "Ngày 18 tháng 12, Công an thành phố Đồng Nai cho biết vừa triệt phá đường dây cho vay nặng lãi núp bóng tiệm cầm đồ, hoạt động tại Đồng Nai, TP.HCM và một số tỉnh phía nam. Ngày 15 tháng 12, khoảng 100 cán bộ, chiến sĩ đã kiểm tra 12 địa điểm và bắt giữ 28 người; hiện 19 người bị tạm giữ hình sự. Người cầm đầu là Hoàng Xuân Huy. Nhóm này cho vay với lãi suất 320 đến 430% mỗi năm, hoặc khống chế tài khoản iCloud trên điện thoại người vay rồi khóa máy từ xa nếu chậm trả.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "cho vay nặng lãi",
+   "tín dụng đen",
+   "iCloud"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/dong-nai-pha-duong-day-cho-vay-lai-nang-430nam-khoa-icloud-doi-no-20261218193406351.htm",
+    "title_orig": "Đồng Nai phá đường dây cho vay lãi nặng 430%/năm, khóa iCloud đòi nợ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a6cfbc006484daf0",
+  "url": "https://www.spiegel.de/ausland/mittelmeer-mindestens-14-menschen-vor-lampedusa-ertrunken-darunter-sechs-kinder-a-bcd26110-82fb-429c-b9c3-b901ee97b73e#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-18T13:02:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Mittelmeer: Mindestens 14 Menschen vor Lampedusa ertrunken – darunter sechs Kinder",
+  "title_vi": "Ít nhất 14 người chết đuối ngoài khơi Lampedusa, có 6 trẻ em",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, một xuồng cao su chở khoảng 50 đàn ông, phụ nữ và trẻ em được cho là gặp nạn trong đêm ngoài khơi đảo Lampedusa của Italia. Ít nhất 14 người đã chết đuối, trong đó có sáu trẻ em. Tuyến di cư này được xem là một trong những tuyến nguy hiểm nhất để vào châu Âu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lampedusa",
+   "Địa Trung Hải",
+   "di cư",
+   "Italia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "712475abb132f0fc",
+  "url": "https://www.vietnamplus.vn/chi-thi-cua-ban-bi-thu-ve-viec-to-chuc-tet-nguyen-dan-dinh-mui-nam-2027-post1155488.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T12:59:09+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Chỉ thị của Ban Bí thư về việc tổ chức Tết Nguyên đán Đinh Mùi năm 2027",
+  "title_vi": "Ban Bí thư ra chỉ thị về tổ chức Tết Nguyên đán Đinh Mùi 2027",
+  "summary_vi": "Ngày 17 tháng 12 năm 2026, Thường trực Ban Bí thư Trần Cẩm Tú ký Chỉ thị số 21-CT/TW về việc tổ chức Tết Nguyên đán Đinh Mùi 2027. Chỉ thị yêu cầu tổ chức Tết vui tươi, lành mạnh, an toàn, tiết kiệm. Các nhiệm vụ gồm chăm lo đời sống nhân dân, bảo đảm an sinh xã hội, ổn định thị trường, giá cả và cung ứng đủ điện, xăng dầu, nước sạch.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ban Bí thư",
+   "Tết Nguyên đán",
+   "Chỉ thị 21-CT/TW",
+   "Trần Cẩm Tú"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "29c65711fc235f97",
+  "url": "https://www.vietnamplus.vn/ban-bi-thu-xem-xet-thi-hanh-ky-luat-dang-vien-vi-pham-post1155486.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T12:51:20+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Ban Bí thư xem xét, thi hành kỷ luật đảng viên vi phạm",
+  "title_vi": "Ban Bí thư khai trừ khỏi Đảng nhiều đảng viên vi phạm",
+  "summary_vi": "Ngày 18 tháng 12 năm 2026, tại Trụ sở Trung ương Đảng, Ban Bí thư quyết định khai trừ khỏi Đảng tám đảng viên, trong đó có nguyên Thứ trưởng Bộ Y tế Nguyễn Tri Thức. Những người còn lại là Vũ Đình Hưng, Nguyễn Đắc Lực, Phạm Thị Trà My, Huỳnh Anh Minh, Lê Hoàng Lâm, Nguyễn Thành Tài và Lê Đình Long. Ban Bí thư nêu các vi phạm gây hậu quả rất nghiêm trọng, dư luận bức xúc. Ban Bí thư cũng khai trừ ông Sử Ngọc Anh, nguyên Phó Giám đốc Sở Kế hoạch và Đầu tư Thành phố Hồ Chí Minh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ban Bí thư",
+   "kỷ luật",
+   "khai trừ Đảng",
+   "Nguyễn Tri Thức"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/ky-luat-khai-tru-dang-nguyen-thu-truong-bo-y-te-nguyen-tri-thuc-20261218195002046.htm",
+    "title_orig": "Kỷ luật khai trừ Đảng nguyên Thứ trưởng Bộ Y tế Nguyễn Tri Thức"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a06d4e8977a61002",
+  "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T12:44:35+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "German states back commission to assess possible AfD ban",
+  "title_vi": "Thượng viện Đức ủng hộ lập ủy ban xem xét khả năng cấm đảng AfD",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Hội đồng Liên bang Đức (Bundesrat) đã bỏ phiếu lập một nhóm công tác xem xét liệu có thể cấm đảng cực hữu Lựa chọn thay thế cho nước Đức (AfD) theo hiến pháp hay không. Có 12 trong 16 bang ủng hộ. Nhóm gồm đại diện chính phủ liên bang và 16 bang, phải báo cáo trước ngày 1 tháng 11 năm 2027, và cũng xét các biện pháp khác như cắt kinh phí nhà nước. Quyết định thành lập diễn ra sau khi AfD nắm quyền chính quyền bang Saxony-Anhalt dưới thủ hiến Ulrich Siegmund, người gọi đề xuất là \"một cuộc tấn công vào nền dân chủ\". Nếu nhóm đề nghị cấm, Tòa án Hiến pháp Liên bang sẽ quyết định.",
+  "category": "the-gioi",
+  "keywords": [
+   "AfD",
+   "Đức",
+   "Bundesrat",
+   "cấm đảng",
+   "Saxony-Anhalt"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Germany news: Coalition divided over approach to AfD ban"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzRsTGdkZXdYSnRlaVlwUWVLVVUzTnJLRTVnanBCdzRhWWZSQlJ6ekZUbWdLbVR5YV9oeklZR2EweWxnMVNZaEV0dHpLcHpZNnFXand0YlppMDR6b2RPVDRCaUJhcXEyQzgzeG5wc1lTVmJleXhjbW9xVmN0ZzM2aUlBUklEVnh4YTZySFEzWmtBXzFDa3Z6bHJRYXU3VG5NSVdtcFoyNGFtV29TTEhCWA?oc=5",
+    "title_orig": "German upper house supports review that could lead to AfD ban"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "BBC nhấn mạnh con số 12/16 bang ủng hộ, ngưỡng cao để cấm đảng và lời Thủ hiến Siegmund gọi đây là tấn công vào dân chủ. Reuters mô tả đây là cuộc xem xét có thể dẫn đến lệnh cấm. DW tập trung vào việc liên minh cầm quyền chia rẽ về cách tiếp cận."
+ },
+ {
+  "id": "584a28305b6f11a5",
+  "url": "https://thanhnien.vn/ong-le-quoc-phong-dat-hang-phuong-xay-dung-khu-dan-cu-kieu-mau-185261218191221873.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T12:36:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Ông Lê Quốc Phong đặt hàng phường xây dựng khu dân cư kiểu mẫu",
+  "title_vi": "Ông Lê Quốc Phong đề nghị mỗi phường xây dựng khu dân cư kiểu mẫu",
+  "summary_vi": "Chiều 18 tháng 12, Chủ tịch UBND TP.HCM Lê Quốc Phong làm việc với chủ tịch UBND 41 phường thuộc các quận Bình Thạnh, Phú Nhuận, Gò Vấp, Tân Phú, Tân Bình, một phần Bình Tân và thành phố Thủ Đức cũ. Ông đề nghị mỗi phường nghiên cứu xây dựng một đến hai khu dân cư kiểu mẫu, chú trọng điều kiện sống, hạ tầng, không gian sinh hoạt, quan hệ cộng đồng, không có tệ nạn ma túy và giữ vững an ninh trật tự. Ông cũng yêu cầu các phường tập trung tăng trưởng, giải ngân đầu tư công, thu ngân sách và xử lý dự án tồn đọng. Theo lộ trình, đến năm 2031 thành phố sẽ giảm 5% công chức và 10% viên chức.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Quốc Phong",
+   "TP.HCM",
+   "khu dân cư kiểu mẫu",
+   "phường"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5c279173a7a102b1",
+  "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T12:34:50+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Eight people die as floods hit Tanzania's main city",
+  "title_vi": "Lũ lụt ở thành phố lớn nhất Tanzania làm 8 người chết",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, mưa lớn nhiều ngày trong tuần đã gây lũ ở Dar es Salaam, thành phố lớn nhất Tanzania, và vùng Coast lân cận, khiến 8 người chết. Cảnh sát cho biết nạn nhân tử vong do cuốn vào nước lũ, sự cố điện và sập công trình. Nước lũ tràn qua cầu Ruvu, buộc phải dừng giao thông trên tuyến cao tốc nối Dar es Salaam với Morogoro. Cơ quan khí tượng cảnh báo vài ngày tới còn mưa lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tanzania",
+   "Dar es Salaam",
+   "lũ lụt",
+   "El Niño"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "518cb64fb4774faa",
+  "url": "https://www.vietnamplus.vn/viet-nam-campuchia-lien-ket-san-xuat-huong-toi-thuong-mai-20-ty-usd-post1155480.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T12:31:40+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Việt Nam-Campuchia: Liên kết sản xuất, hướng tới thương mại 20 tỷ USD",
+  "title_vi": "Việt Nam – Campuchia liên kết sản xuất, hướng tới thương mại 20 tỷ USD",
+  "summary_vi": "Chiều 18 tháng 12, tại Phnom Penh, Campuchia, hơn 200 đại biểu đã dự Diễn đàn Doanh nghiệp và Đầu tư Campuchia – Việt Nam, do Bộ Thương mại Campuchia và Bộ Công Thương Việt Nam phối hợp tổ chức. Hai nước hướng tới kim ngạch thương mại hai chiều 20 tỷ USD thông qua liên kết sản xuất, kết hợp nguồn nguyên liệu nông nghiệp của Campuchia với năng lực chế biến của Việt Nam. Theo Hải quan Việt Nam, năm 2025 kim ngạch hai chiều đạt khoảng 11,33 tỷ USD, tăng 11,7%. Việt Nam hiện có 223 dự án tại Campuchia với tổng vốn đăng ký khoảng 3,4 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Campuchia",
+   "thương mại",
+   "đầu tư",
+   "Phnom Penh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b0c2de8b14dbecec",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbTQwbVFBajlaNVZ5bGRaazdnbnd1cWZsaG9NWjhxdWVEVERXR0JRcDZVT0hDNW9LZGM3Sks2Wk93cGhKV0MtUF9BYmM4LWswQVU0QVVWUmp2YjRKVkozbi04WWYzM2hHbVhJWmd4ZzNOdURlR3R2aVZSVUdINU85Vy1mN0lmRmZkcnRMYnZmRWpuX3lSejlOVW9hU3hpU0QtQjRQRVI0M0lvMFlsU2lFVmNiOWx3cmRLVnhIeDVlbFMySzFuRzNtZUU5SWN5UlJSWlpReExrYlZUM2NaaUJ2Sm5Xd2kyQmtmNllKeWFBdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T12:30:38+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Giá xăng dầu tối nay 18/12: E5 RON 92 chính thức ‘về bờ’, E10 RON 95 giảm hơn 13.000 đồng từ đỉnh, giá đầy bình xe số",
+  "title_vi": "Giá xăng dầu ngày 18/12: xăng E5 RON 92 giảm, E10 RON 95 giảm hơn 13.000 đồng so với đỉnh",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, giá xăng dầu trong nước tiếp tục được cập nhật. Tiêu đề bài báo cho biết xăng E5 RON 92 chính thức \"về bờ\", còn xăng E10 RON 95 giảm hơn 13.000 đồng so với mức đỉnh. Dữ liệu cung cấp không có bảng giá cụ thể từng mặt hàng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5 RON 92",
+   "xăng E10 RON 95"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "9522704b71748293",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T12:30:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
+  "title_vi": "TotalEnergies mở rộng đầu tư xuất khẩu LNG Mỹ tại dự án Rio Grande",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, TotalEnergies và NextDecade ký thỏa thuận khung chiến lược để cùng phát triển thêm ba tổ hợp hóa lỏng khí LNG tại dự án Rio Grande LNG ở Brownsville, bang Texas, Mỹ. Mỗi tổ hợp có công suất 6 triệu tấn mỗi năm. TotalEnergies sẽ nắm 25% vốn các liên doanh và mua 25% công suất mỗi tổ hợp trong 20 năm. Hai bên nhắm quyết định đầu tư cuối cùng cho tổ hợp số 6 vào nửa cuối năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "TotalEnergies",
+   "NextDecade",
+   "LNG",
+   "Rio Grande",
+   "Texas"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/economy/2237787",
+    "title_orig": "NextDecade, TotalEnergies agree to develop three more trains at Rio Grande LNG plant"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bff0cd8388e5b321",
+  "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T12:30:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "The Red Sea Could Become the Next Strait of Hormuz",
+  "title_vi": "Biển Đỏ có thể thành \"eo biển Hormuz\" tiếp theo",
+  "summary_vi": "Theo bài đăng ngày 18 tháng 12, OilPrice.com cho rằng xung đột mới quanh Biển Đỏ có thể đến gần hơn. Ethiopia đang đòi tiếp cận bờ biển của Eritrea, còn Eritrea chuẩn bị phòng thủ và được cho là đang huy động quân. Giao tranh ở miền bắc Ethiopia gia tăng, kéo theo nhiều nước cạnh tranh ảnh hưởng với các cảng và tuyến hàng hải ở khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Biển Đỏ",
+   "Ethiopia",
+   "Eritrea",
+   "Hormuz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "a68bd6843e2e94d6",
   "url": "https://tuoitre.vn/pho-thu-tuong-yeu-cau-nghien-cuu-tam-dung-bien-phap-tam-hoan-xuat-canh-do-no-thue-100261218162803236.htm",
   "source_id": "tuoitre",
@@ -77,6 +616,50 @@
   "perspectives": null
  },
  {
+  "id": "a0376d60080fe3a8",
+  "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T12:17:57+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+  "title_vi": "Bé gái một tháng tuổi chết vì lạnh ở Gaza",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, bé gái Raja Abu Hatab, một tháng tuổi, đã chết vì giá rét ở Gaza trong bối cảnh Israel tiếp tục phong tỏa. Đây là trẻ sơ sinh thứ ba ở Gaza chết vì cái lạnh khắc nghiệt trong mùa đông này. Các quan chức cảnh báo con số này có thể còn tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "trẻ sơ sinh",
+   "giá rét"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c74b5d574fc07d1e",
+  "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T12:07:17+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+  "title_vi": "Liên Hợp Quốc bỏ phiếu về thời hạn rút lực lượng gìn giữ hòa bình, Lebanon chịu tác động ra sao",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Liên Hợp Quốc bỏ phiếu về các điều khoản rút lực lượng gìn giữ hòa bình UNIFIL khỏi Lebanon. Beirut muốn UNIFIL ở lại để theo dõi các hành động thù địch và hỗ trợ việc chuyển viện trợ tại miền nam Lebanon do Israel chiếm đóng.",
+  "category": "the-gioi",
+  "keywords": [
+   "UNIFIL",
+   "Lebanon",
+   "Liên Hợp Quốc",
+   "Israel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4c045824cb3273bc",
   "url": "https://dantri.com.vn/phap-luat/nu-ceo-nhat-nam-noi-khong-con-gi-ra-tu-se-di-lam-tra-tien-cac-bi-hai-20261218153459120.htm",
   "source_id": "dantri",
@@ -96,6 +679,28 @@
   "related": [],
   "focus": false,
   "story": "Vụ án Nhật Nam",
+  "perspectives": null
+ },
+ {
+  "id": "901b5620e6ba3372",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T12:01:00+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+  "title_vi": "Tổng Thư ký Guterres thừa nhận Liên Hợp Quốc chưa bảo vệ được người dân ở Gaza và Ukraine",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tổng Thư ký Liên Hợp Quốc Antonio Guterres thừa nhận tổ chức này đã không bảo vệ được người dân ở Gaza và Ukraine. Ông nói sẽ mang theo nỗi đau của những người mà Liên Hợp Quốc không thể bảo vệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Guterres",
+   "Liên Hợp Quốc",
+   "Gaza",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -396,6 +1001,28 @@
   "perspectives": null
  },
  {
+  "id": "d2ea9adb31cbdffe",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T11:26:17+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Micron shares slide as export curbs, weak China demand cloud outlook",
+  "title_vi": "Cổ phiếu Micron giảm do hạn chế xuất khẩu và nhu cầu yếu từ Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, cổ phiếu hãng chip nhớ Micron giảm do các hạn chế xuất khẩu và nhu cầu yếu từ Trung Quốc làm triển vọng kém sáng sủa, theo Reuters.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Micron",
+   "cổ phiếu",
+   "hạn chế xuất khẩu",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "463c4227640f7d1b",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
   "source_id": "reuters",
@@ -571,7 +1198,13 @@
    "lừa đảo chiếm đoạt tài sản"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ba-chu-nhat-nam-bi-de-nghi-tu-chung-than-phai-boi-thuong-3133-ti-dong-100261218161207168.htm",
+    "title_orig": "Bà chủ Nhật Nam bị đề nghị tù chung thân, phải bồi thường 3.133 tỉ đồng"
+   }
+  ],
   "focus": false,
   "story": "Vụ án Nhật Nam",
   "perspectives": null
@@ -2355,6 +2988,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDL1SX3VDLUSPT00NM.html?ref=rss",
     "title_orig": "漱石の警鐘を思い出す安保3文書、防衛力偏重 外交と経済の奥行きは"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Japan embarks on largest postwar military buildup"
    }
   ],
   "focus": false,
@@ -3380,6 +4018,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
     "title_orig": "Anthropic unveils hundreds of potential biological AI discoveries"
+   },
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "title_orig": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
    }
   ],
   "focus": false,
@@ -3852,6 +4495,28 @@
    "nợ công",
    "xếp hạng tín dụng",
    "GDP"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4453ad9d1266e5d9",
+  "url": "https://vnexpress.net/de-xuat-to-chuc-dan-quan-tu-ve-tac-chien-cong-nghe-cao-5157560.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-18T05:18:55+00:00",
+  "fetched_at": "2026-12-18T13:27:54.833694+00:00",
+  "title_orig": "Đề xuất tổ chức dân quân tự vệ tác chiến công nghệ cao",
+  "title_vi": "Đề xuất tổ chức dân quân tự vệ tác chiến công nghệ cao",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ Quốc phòng đề xuất bổ sung lực lượng bắn tỉa, phương tiện không người lái, tác chiến không gian mạng và tác chiến điện tử vào thành phần dân quân tự vệ. Đề xuất nằm trong dự thảo Tờ trình chính sách của Luật Dân quân tự vệ sửa đổi. Các đơn vị chuyên sâu sẽ được tổ chức tùy địa bàn và nhiệm vụ, không làm tăng tổng quân số. Cơ quan soạn thảo tập trung bồi dưỡng chuyên môn, nghiệp vụ thay vì đào tạo dài hạn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Quốc phòng",
+   "dân quân tự vệ",
+   "tác chiến công nghệ cao",
+   "Luật Dân quân tự vệ"
   ],
   "importance": 6,
   "related": [],
@@ -6871,6 +7536,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/quoc-hoi-my-bac-phu-quyet-cua-tong-thong-trump-ve-ho-so-epstein-post1155396.vnp",
     "title_orig": "Quốc hội Mỹ bác phủ quyết của Tổng thống Trump về hồ sơ Epstein"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/veto-von-donald-trump-im-fall-jeffrey-epstein-viele-republikaner-stimmen-im-us-kongress-dagegen-a-4fcee802-6704-4039-a44e-f9d959cbf485#ref=rss",
+    "title_orig": "Veto von Donald Trump im Fall Jeffrey Epstein: Viele Republikaner stimmen im US-Kongress dagegen"
    }
   ],
   "focus": false,
@@ -8483,6 +9153,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/so-tau-cho-dau-bi-iran-tap-kich-trong-mot-ngay-cao-ky-luc-10026121812240215.htm",
     "title_orig": "Số tàu chở dầu bị Iran tập kích trong một ngày cao kỷ lục"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
+    "title_orig": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs"
    }
   ],
   "focus": true,
