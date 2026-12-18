@@ -1,5 +1,532 @@
 [
  {
+  "id": "40eec75fcf48c4e3",
+  "url": "https://vtv.vn/canh-bao-11627-may-chu-viet-nam-chua-va-sieu-lo-hong-nemesiis-100261217174416249.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T04:27:33.577465+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Cảnh báo 11.627 máy chủ Việt Nam chưa vá siêu lỗ hổng NemesIIS",
+  "title_vi": "Cảnh báo 11.627 máy chủ Việt Nam chưa vá lỗ hổng NemesIIS",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, lỗ hổng NemesIIS trên máy chủ web Microsoft IIS, công bố ngày 8 tháng 12 năm 2026, đang bị khai thác trên diện rộng. Lỗ hổng đạt 9,8 trên 10 điểm nghiêm trọng, cho phép tin tặc chiếm quyền điều khiển từ xa mà không cần đăng nhập. Tính đến ngày 17 tháng 12, Việt Nam có ít nhất 11.627 máy chủ chưa vá, xếp thứ 7 trong 186 quốc gia, theo Bkav. Bkav đã lập chuyên trang ứng cứu khẩn cấp để hỗ trợ các tổ chức.",
+  "category": "cong-nghe",
+  "keywords": [
+   "NemesIIS",
+   "Bkav",
+   "Microsoft IIS",
+   "An ninh mạng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40bcf131d4403125",
+  "url": "https://tuoitre.vn/hang-hang-khong-vietravel-airlines-doi-ten-thanh-viet-phoenix-air-100261218094338509.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T04:27:32.465983+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Hãng hàng không Vietravel Airlines đổi tên thành Viet Phoenix Air",
+  "title_vi": "Vietravel Airlines đổi tên thành Hàng không Phượng Hoàng Việt",
+  "summary_vi": "Theo thông tin đăng ký doanh nghiệp được ghi nhận ngày 17 tháng 12, Vietravel Airlines đã đổi tên thành Công ty cổ phần Hàng không Phượng Hoàng Việt, tên tiếng Anh là Viet Phoenix Air, trụ sở tại Hà Nội. Đầu tháng 12, hãng nâng vốn điều lệ từ 2.250 tỉ đồng lên 4.250 tỉ đồng. Hãng đặt mục tiêu có khoảng 30 tàu bay trong năm 2027. Hồi tháng 9 năm 2026, hãng và Airbus trao thỏa thuận về kế hoạch mua 50 tàu bay thế hệ mới, dự kiến bàn giao từ năm 2029.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vietravel Airlines",
+   "Viet Phoenix Air",
+   "Hàng không",
+   "Vốn điều lệ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/hang-hang-khong-vietravel-airlines-doi-ten-thanh-phuong-hoang-viet-185261218104920966.htm",
+    "title_orig": "Hãng hàng không Vietravel Airlines đổi tên thành Phượng Hoàng Việt"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7af6e2efecbb0353",
+  "url": "https://tuoitre.vn/phuc-sinh-dau-tu-1200-ti-dong-xay-nha-may-ca-phe-tinh-chat-100261218001714411.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T04:27:32.465983+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Phúc Sinh đầu tư 1.200 tỉ đồng xây nhà máy cà phê tinh chất",
+  "title_vi": "Phúc Sinh đầu tư 1.200 tỉ đồng xây nhà máy cà phê tinh chất",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Công ty cổ phần Cà phê Tinh Chất Phúc Sinh công bố đầu tư 1.200 tỉ đồng xây nhà máy cà phê tinh chất tại Khu công nghiệp Việt Nam – Singapore II-A, TPHCM. Công ty mua lại khu đất và nhà máy của một doanh nghiệp Đài Loan với giá 15 triệu USD. Nhà máy dự kiến vận hành vào cuối quý 1 năm 2028, với mục tiêu doanh thu 50 triệu USD trong năm 2028. Đây là dự án lớn nhất từ trước đến nay của Phúc Sinh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Phúc Sinh",
+   "Cà phê tinh chất",
+   "VSIP II-A",
+   "TPHCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d05d42b3233b9ed0",
+  "url": "https://en.yna.co.kr/view/AEN20261218000600315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T04:20:27+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Lee ends official visit to Peru, heads back to U.S. for talks with Trump",
+  "title_vi": "Tổng thống Hàn Quốc rời Peru, sang Mỹ hội đàm với ông Trump",
+  "summary_vi": "Ngày 17 tháng 12 (giờ địa phương), Tổng thống Hàn Quốc Lee Jae Myung kết thúc chuyến thăm chính thức hai ngày tới Peru và lên đường trở lại Mỹ. Tại Lima, ông hội đàm lần đầu với Tổng thống Peru Keiko Fujimori, hai bên nhất trí tăng hợp tác về đóng tàu, quốc phòng và khoáng sản quan trọng. Ông Lee dự kiến gặp Tổng thống Mỹ Donald Trump tại Mar-a-Lago, bang Florida, vào chiều 18 tháng 12 (giờ Mỹ).",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Donald Trump",
+   "Peru",
+   "Mar-a-Lago"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6e1de4fdb39a7256",
+  "url": "https://thanhnien.vn/toi-pham-mang-nam-2027-cong-nghe-ai-giup-lua-dao-lan-rong-185261218110909784.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T04:17:00+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Tội phạm mạng năm 2027: Công nghệ AI giúp lừa đảo lan rộng",
+  "title_vi": "Báo cáo xu hướng tội phạm mạng 2027: AI khiến lừa đảo lan rộng",
+  "summary_vi": "Ngày 18 tháng 12, Dự án Chống Lừa Đảo công bố báo cáo xu hướng tội phạm mạng năm 2027. Báo cáo cho biết tội phạm ngày càng dùng AI agent để tự động hóa tấn công. Tính đến ngày 17 tháng 12 năm 2026, các nhóm ransomware công bố 13.183 nạn nhân trên toàn cầu, tăng 29,4% so với năm 2025. Số tổ chức Việt Nam bị công bố tấn công tăng từ 22 lên 48.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tội phạm mạng",
+   "AI",
+   "Ransomware",
+   "ChongLuaDao"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40dfc4e1e1e804e2",
+  "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+  "source_id": "france24",
+  "published_at": "2026-12-18T04:16:03+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Australia inquiry finds no intelligence failure before Bondi attack",
+  "title_vi": "Australia: điều tra không thấy sai sót tình báo trước vụ tấn công Bondi",
+  "summary_vi": "Ngày 18 tháng 12, ủy ban điều tra hoàng gia Australia công bố báo cáo cuối cùng dài hơn 1.000 trang về nạn bài Do Thái. Báo cáo kết luận không có sai sót tình báo nào khiến vụ xả súng tại lễ Hanukkah ở bãi biển Bondi, Sydney, tháng 12 năm 2025 không được ngăn chặn. Vụ tấn công làm 15 người chết. Ủy ban kiến nghị nhiều biện pháp, gồm cải cách cấp phép súng, báo cáo tội phạm thù hận và giáo dục. Thủ tướng Anthony Albanese cho biết chính phủ ủng hộ về nguyên tắc tất cả kiến nghị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Australia",
+   "Bondi",
+   "bài Do Thái",
+   "Albanese"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Bondi attack may not have been preventable, Australia inquiry says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2xKQ1pDWFdZaXBua3llZXNmNVB1QUxwaHdpc1Q3MjIwRzVGYWZUVWo5RWc4djNFMzV3WHBpQ2h0MXRhM3p4a3d4M2wtdWlYNXJKSTUzb1FFT1hVVDhUaGR6bjBBemVic2tfcW05c2tOTVM0cFlvVDVIMThMczlDOE5SNzN1YVh2aE9RaXVn?oc=5",
+    "title_orig": "Australian antisemitism inquiry finds no intelligence failures before Bondi massacre"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "France 24, DW của Đức và CNN của Mỹ đưa tin tương đồng về kết luận không có sai sót tình báo trước vụ tấn công Bondi. DW nhấn mạnh vụ việc có thể không thể ngăn chặn, còn CNN và France 24 nhấn mạnh các kiến nghị chống bài Do Thái."
+ },
+ {
+  "id": "947f6587b9697123",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T04:15:08+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights",
+  "title_vi": "Bữa tối riêng Tập – Trump bên lề G20 và các tin nổi bật tuần của SCMP",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, South China Morning Post tổng hợp bảy câu chuyện nổi bật trong tuần. Trong đó, Bắc Kinh cho biết trong bữa tối riêng kéo dài hơn 2,5 giờ với Chủ tịch Tập Cận Bình, ông Trump ra tín hiệu Washington sẵn sàng cung cấp thêm chip và khẳng định lập trường về Đài Loan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "Donald Trump",
+   "G20",
+   "Chip"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3d543f0cc4b4f8fa",
+  "url": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T04:15:06+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "China’s brain-computer interface gains put it ahead in tech race",
+  "title_vi": "Trung Quốc dẫn đầu cuộc đua giao diện não – máy tính",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, South China Morning Post cho biết năm nay Trung Quốc có nhiều tiến triển về giao diện não – máy tính. Bệnh nhân bắt đầu được cấy NEO, thiết bị cấy ghép não đầu tiên trên thế giới được phê duyệt thương mại. Một thiết bị khác giúp bệnh nhân thoái hóa thần kinh nói lại tiếng Trung, còn một thiết bị thứ ba có thể là bước đột phá trong điều trị trầm cảm.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Giao diện não – máy tính",
+   "Trung Quốc",
+   "NEO"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e70849a7afac87de",
+  "url": "https://www.vietnamplus.vn/mien-bac-sap-don-dot-lanh-manh-nhat-trong-nam-ha-noi-chi-con-9-do-c-post1155352.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T04:14:39+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Miền Bắc sắp đón đợt lạnh mạnh nhất trong năm, Hà Nội chỉ còn 9 độ C",
+  "title_vi": "Bản tin 60 giây: miền Bắc sắp đón đợt rét mạnh nhất trong năm",
+  "summary_vi": "Bản tin ngày 18 tháng 12 cho biết không khí lạnh mạnh sẽ tràn về miền Bắc từ sáng 19 tháng 12, Hà Nội có thể xuống thấp nhất 9 độ C. Bản tin cũng đưa tin khởi tố các diễn viên Quách Ngọc Tuyên, Hứa Minh Đạt, Hiếu Hiền vì đóng phim giang hồ, và giá xăng giảm xuống mức thấp nhất kể từ đầu năm 2026. Ngoài ra có tin nữ Youtuber Hậu Hoàng qua đời ở tuổi 32.",
+  "category": "thoi-su",
+  "keywords": [
+   "rét đậm",
+   "Hà Nội",
+   "giá xăng",
+   "khởi tố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "94064487acc9c9d1",
+  "url": "https://www.vietnamplus.vn/mexico-dam-phan-voi-my-ve-cat-giam-thue-quan-va-dam-bao-on-dinh-thuong-mai-post1155374.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T04:08:07+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Mexico đàm phán với Mỹ về cắt giảm thuế quan và đảm bảo ổn định thương mại",
+  "title_vi": "Mexico đàm phán với Mỹ về cắt giảm thuế quan, bảo đảm ổn định thương mại",
+  "summary_vi": "Ngày 17 tháng 12, Tổng thống Mexico Claudia Sheinbaum cho biết nước này đang đàm phán với Mỹ để cắt giảm thuế quan hiện hành và tránh các loại thuế mới, song song với việc rà soát hiệp định thương mại USMCA. Các cuộc thảo luận gồm thuế theo Mục 232 đối với ôtô, thép, nhôm và khả năng áp thuế mới theo Mục 301. Bà cho rằng Mexico đang ở vị thế thuận lợi nhất thế giới về thuế quan của Mỹ. Tháng 10 năm 2026, xuất khẩu của Mexico sang Mỹ đạt kỷ lục 67 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mexico",
+   "Mỹ",
+   "thuế quan",
+   "USMCA",
+   "Sheinbaum"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "949ec05d3c44e37e",
+  "url": "https://dantri.com.vn/o-to-xe-may/indonesia-muon-hoc-cong-thuc-phat-trien-nganh-cong-nghiep-o-to-cua-viet-nam-20261218103936562.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T04:07:41+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Indonesia muốn học công thức phát triển ngành công nghiệp ô tô của Việt Nam",
+  "title_vi": "Indonesia muốn học công thức phát triển ngành công nghiệp ô tô của Việt Nam",
+  "summary_vi": "Ngày 15 tháng 12, tại trụ sở Cơ quan Kế hoạch Phát triển Quốc gia Indonesia (Bappenas), Bộ trưởng Rachmat Pambudy cho biết Indonesia muốn học hỏi thành công của Nhật Bản, Hàn Quốc và Việt Nam trong xây dựng ngành công nghiệp ô tô. Ông nói Tổng thống đã đưa kế hoạch phát triển dòng ô tô nội địa vào danh mục dự án chiến lược quốc gia, do PT Pindad điều phối. Thứ trưởng Công nghiệp Faisol Riza nhấn mạnh Hàn Quốc là hình mẫu điển hình, khi nước này đi từ lắp ráp linh kiện nhập khẩu đến tự thiết kế xe và xuất khẩu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Indonesia",
+   "ô tô",
+   "Việt Nam",
+   "Hàn Quốc",
+   "Bappenas"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b1a8d2a6ccd15a79",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JQVVaNkFrQXFGR096Q3ZFOE45c2pXY1BkcHJ3OWkxajR2b3pZNFdiMFFIalowbTBXMnU3eVhDVFZSUTV1U05kVHp0Yk9aLXNxQng5Rmh4dUZhUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-18T04:07:00+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Japan to OK defense overhaul that could advance nuclear-powered sub debate",
+  "title_vi": "Nhật Bản sắp thông qua cải tổ quốc phòng, có thể thúc đẩy bàn luận về tàu ngầm hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Nhật Bản sắp phê duyệt đợt cải tổ quốc phòng, có thể thúc đẩy cuộc thảo luận về tàu ngầm chạy bằng năng lượng hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "quốc phòng",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "68e2447516dadd2e",
+  "url": "https://dantri.com.vn/phap-luat/hua-minh-dat-quach-ngoc-tuyen-bi-khoi-to-cong-an-tphcm-noi-ve-trach-nhiem-nghe-si-20261218090131025.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T04:04:06+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Hứa Minh Đạt, Quách Ngọc Tuyên bị khởi tố: Công an TPHCM nói về trách nhiệm nghệ sĩ",
+  "title_vi": "Công an TPHCM nói về trách nhiệm nghệ sĩ sau vụ khởi tố Hứa Minh Đạt, Quách Ngọc Tuyên",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Công an TPHCM cho biết các diễn viên Hứa Minh Đạt, Quách Ngọc Tuyên, Hiếu Hiền và Lê Nam bị khởi tố, bắt tạm giam về tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông. Công an TPHCM nói tôn trọng quyền tự do sáng tạo nghệ thuật, nhưng kiên quyết ngăn chặn việc lợi dụng nghệ thuật để cổ xúy bạo lực, lối sống giang hồ. Đơn vị khuyến cáo người nổi tiếng nâng cao trách nhiệm nghề nghiệp và xem xét kỹ nội dung sản phẩm trước khi tham gia.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hứa Minh Đạt",
+   "Quách Ngọc Tuyên",
+   "Công an TPHCM",
+   "Phim giang hồ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/khoi-to-cac-dien-vien-quach-ngoc-tuyen-hua-minh-dat-hieu-hien-vi-dong-phim-giang-ho-post1155350.vnp",
+    "title_orig": "Khởi tố các diễn viên Quách Ngọc Tuyên, Hứa Minh Đạt, Hiếu Hiền vì đóng phim giang hồ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d666b57a898ffa92",
+  "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-thu-10-muon-lap-ngan-hang-con-tai-trung-tam-tai-chinh-quoc-te-20261218104616569.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T04:01:06+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Ngân hàng thứ 10 muốn lập ngân hàng con tại Trung tâm Tài chính quốc tế",
+  "title_vi": "Ngân hàng thứ 10 muốn lập ngân hàng con tại Trung tâm Tài chính quốc tế",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, VPBank đang lấy ý kiến cổ đông bằng văn bản về phương án góp 3.000 tỷ đồng lập ngân hàng con 100% vốn tại Trung tâm Tài chính quốc tế Việt Nam ở TPHCM. Thời hạn hoàn tất lấy ý kiến dự kiến là ngày 28 tháng 12. VPBank là ngân hàng thứ 10 theo đuổi kế hoạch này, sau Vietcombank, MB, Techcombank, HDBank, MSB, SHB, TPBank, LPBank và Nam A Bank. Theo Nghị định 329/2025, ngân hàng con cần vốn điều lệ tối thiểu 3.000 tỷ đồng, và ngân hàng mẹ phải đáp ứng các điều kiện về nợ xấu, lợi nhuận và xếp hạng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VPBank",
+   "Trung tâm Tài chính quốc tế",
+   "ngân hàng con",
+   "TPHCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0aa02ba88e1cc4f3",
+  "url": "https://www.scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T03:54:49+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "South Korea approves US$7.6 billion for Texas power plant ahead of Trump talks",
+  "title_vi": "Hàn Quốc chấp thuận 7,6 tỉ USD cho nhà máy điện ở Texas trước cuộc gặp Lee – Trump",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Việt Nam), Bộ Công nghiệp Hàn Quốc cho biết chính phủ đã chấp thuận chuyển 7,6 tỉ USD sang Mỹ cho dự án xây nhà máy điện ở Texas. Quyết định theo yêu cầu ngày 15 tháng 10 của Bộ Thương mại Mỹ. Ủy ban chỉ đạo đầu tư chiến lược Hàn – Mỹ, cơ quan giám sát tổng cộng 350 tỉ USD đầu tư dự kiến vào Mỹ, đã thông qua yêu cầu này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "Texas",
+   "Nhà máy điện",
+   "Đầu tư"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks",
+    "title_orig": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0ab5dc8257789297",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T03:53:14+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Israelis block roads in violent anti-government protests",
+  "title_vi": "Người Israel chặn đường trong các cuộc biểu tình chống chính phủ",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, cảnh sát Israel đã dùng vòi rồng và lựu đạn gây choáng để đối phó với người biểu tình chống chính phủ chặn các tuyến đường ở Jerusalem.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Jerusalem",
+   "biểu tình",
+   "cảnh sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1dcde53704da8420",
+  "url": "https://thanhnien.vn/tam-dung-ap-dung-tam-hoan-xuat-canh-can-lam-nhanh-uu-tien-go-vuong-dien-06-185261218102944876.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T03:53:00+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Tạm dừng áp dụng tạm hoãn xuất cảnh: Cần làm nhanh, ưu tiên gỡ vướng diện 06",
+  "title_vi": "Tạm dừng tạm hoãn xuất cảnh: chuyên gia đề nghị làm nhanh, ưu tiên diện 06",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Phó thủ tướng Nguyễn Văn Thắng giao Bộ Tài chính phối hợp Bộ Tư pháp nghiên cứu tạm dừng biện pháp tạm hoãn xuất cảnh trong thời gian triển khai Nghị quyết 63 của Quốc hội, dự kiến đến hết tháng 6 năm 2028. Bộ Tài chính phải báo cáo Chính phủ trong tháng 12. Các chuyên gia đề xuất sớm ban hành cơ chế chuyển tiếp và ưu tiên gỡ vướng cho người nộp thuế ở trạng thái 06 và người bị mạo danh.",
+  "category": "thoi-su",
+  "keywords": [
+   "tạm hoãn xuất cảnh",
+   "Bộ Tài chính",
+   "Nghị quyết 63",
+   "thuế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc80c40ab5d701f0",
+  "url": "http://www.asahi.com/articles/ASVDL123SVDLUHBI00MM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T03:51:00+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "AIと数学、今年の最重要成果 難問を証明、人の意義問う 米科学誌",
+  "title_vi": "AI trong toán học được tạp chí Mỹ vinh danh là Phát hiện đột phá của năm",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, một tạp chí khoa học của Mỹ chọn cuộc cách mạng của trí tuệ nhân tạo trong toán học là Phát hiện đột phá của năm. Báo Asahi Shimbun của Nhật Bản cho biết AI đã chứng minh được những bài toán khó, đặt ra câu hỏi về vai trò của con người. VietnamPlus cũng đưa tin về việc vinh danh này.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trí tuệ nhân tạo",
+   "Toán học",
+   "Phát hiện đột phá của năm"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/cuoc-cach-mang-cua-ai-trong-toan-hoc-duoc-vinh-danh-la-phat-hien-dot-pha-cua-nam-post1155367.vnp",
+    "title_orig": "Cuộc cách mạng của AI trong toán học được vinh danh là Phát hiện Đột phá của năm"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ba28795c3310a1eb",
+  "url": "https://www.vietnamplus.vn/ngan-hang-nha-nuoc-de-xuat-nang-han-muc-cho-vay-tieu-dung-len-400-trieu-dong-post1155364.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T03:43:29+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Ngân hàng Nhà nước đề xuất nâng hạn mức cho vay tiêu dùng lên 400 triệu đồng",
+  "title_vi": "Ngân hàng Nhà nước đề xuất nâng hạn mức cho vay tiêu dùng lên 400 triệu đồng",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Ngân hàng Nhà nước đang nghiên cứu sửa đổi quy định cho vay tiêu dùng của tổ chức tín dụng phi ngân hàng. Dự thảo đề xuất nâng hạn mức tối đa cho một khách hàng từ 100 triệu đồng lên 400 triệu đồng. Mức trần cũ áp dụng từ năm 2016 và chưa được điều chỉnh. Dự thảo cũng mở rộng nhu cầu vay và cho phép mở điểm giới thiệu dịch vụ tại trường đại học, trường dạy nghề, bệnh viện, khu công nghiệp và chợ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Nhà nước",
+   "vay tiêu dùng",
+   "công ty tài chính",
+   "400 triệu đồng"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/de-xuat-nang-tran-vay-tieu-dung-cua-cong-ty-tai-chinh-len-400-trieu-dong-20261218100827220.htm",
+    "title_orig": "Đề xuất nâng trần vay tiêu dùng của công ty tài chính lên 400 triệu đồng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "70be048ee7463e56",
+  "url": "https://www.vietnamplus.vn/dam-phan-iran-my-be-tac-giua-cang-thang-tai-eo-bien-hormuz-post1155361.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T03:39:28+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Đàm phán Iran-Mỹ bế tắc giữa căng thẳng tại eo biển Hormuz",
+  "title_vi": "Đàm phán Iran – Mỹ bế tắc giữa căng thẳng tại eo biển Hormuz",
+  "summary_vi": "Ngày 17 tháng 12, Ngoại trưởng Iran Abbas Araghchi cho biết Tehran và Washington vẫn trao đổi thông điệp qua các kênh trung gian, nhưng chưa có đàm phán thực chất. Ông cho rằng việc Mỹ trông đợi vào các biện pháp trừng phạt và bất đồng trong nội bộ chính quyền Mỹ là nguyên nhân khiến đàm phán chưa tiến triển. Ông cảnh báo Iran có thể đưa ra yêu cầu khắt khe hơn nếu Mỹ gia tăng sức ép. Cùng ngày, Chủ tịch Quốc hội Iran Mohammad Baqer Qalibaf nói năng lực răn đe quân sự của Iran đã làm thay đổi tính toán của Mỹ. Căng thẳng tại eo biển Hormuz tiếp tục gia tăng với hàng loạt vụ tấn công nhằm vào tàu chở dầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "eo biển Hormuz",
+   "Araghchi",
+   "đàm phán"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "da283c3cb8571146",
+  "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T03:39:16+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Romania says it foiled multiple Russian-linked sabotage attempts",
+  "title_vi": "Romania nói đã ngăn chặn nhiều âm mưu phá hoại liên quan đến Nga",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Bộ Quốc phòng Romania cho biết đã ngăn chặn nhiều âm mưu phá hoại có liên quan đến Nga. Các mục tiêu gồm một căn cứ không quân quan trọng của NATO, các cơ sở sản xuất máy bay không người lái và chất nổ, cùng các địa điểm năng lượng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Romania",
+   "Nga",
+   "NATO",
+   "phá hoại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "353b7fe6d5b92b68",
+  "url": "https://tass.com/politics/2237465",
+  "source_id": "tass",
+  "published_at": "2026-12-18T03:36:23+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "Russian diplomat dismisses claims of downgrade in diplomatic ties with United Kingdom",
+  "title_vi": "Nga bác tin hạ cấp quan hệ ngoại giao với Anh",
+  "summary_vi": "Ngày 18 tháng 12, tại London, Đại biện lâm thời Nga tại Anh Vasily Tsyganov nói với hãng TASS rằng các đồn đoán Moscow hạ cấp quan hệ ngoại giao với London là vô căn cứ và do báo chí Anh bịa ra. Ông cảnh báo không nên gán động cơ chính trị cho việc bổ nhiệm đại sứ mới. Theo ông, thủ tục hành chính vẫn diễn ra như thường lệ. Ngày 1 tháng 9, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova cho biết ông Andrey Kelin, đại sứ từ tháng 11 năm 2019, đã hết nhiệm kỳ theo kế hoạch.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Anh",
+   "Vasily Tsyganov",
+   "Andrey Kelin",
+   "ngoại giao"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0a4ce5263c9b8d90",
   "url": "https://tuoitre.vn/lanh-dao-dang-nha-nuoc-vieng-chu-tich-ho-chi-minh-nhan-ky-niem-80-nam-ngay-toan-quoc-khang-chien-100261218093621014.htm",
   "source_id": "tuoitre",
@@ -247,7 +774,13 @@
    "Trump"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDL131TVDLUHBI00PM.html?ref=rss",
+    "title_orig": "米側、中国発表は「不正確な引用」 台湾めぐるトランプ氏の会談発言"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -428,7 +961,13 @@
    "Chính hiệp"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-sap-tham-viet-nam-100261218100527879.htm",
+    "title_orig": "Chủ tịch Chính hiệp toàn quốc Trung Quốc sắp thăm Việt Nam"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -717,6 +1256,28 @@
    "Trung Quốc"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b36a1a9427ba2f50",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcU5SbWp2czF3RTVWSWVIcXJTOEdiMk82REUwT1BJU3pDOU4xb0xPLVAyYTAtazNDUHJBSnFnWUJ4dHhFYVZDQ3lOcUt4bVFreVh1YXdMYW91R190TkZ2WTNMbVY4UkYzaTVvd1oxcTBQellndHB2aUhqb3Nra0FLT0I1ODFJYkIyREJlZDM4c09nWXlBejlXUDYtTQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-18T02:15:00+00:00",
+  "fetched_at": "2026-12-18T04:27:32.465983+00:00",
+  "title_orig": "ICC unseals warrants for former Venezuelan military officials in crimes against humanity probe tied to Maduro",
+  "title_vi": "Tòa Hình sự Quốc tế công bố lệnh bắt các cựu quan chức quân đội Venezuela",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, Tòa Hình sự Quốc tế đã công bố các lệnh bắt đối với các cựu quan chức quân đội Venezuela. Các lệnh này nằm trong cuộc điều tra tội ác chống lại loài người liên quan đến ông Maduro.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tòa Hình sự Quốc tế",
+   "Venezuela",
+   "Maduro",
+   "lệnh bắt"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1761,6 +2322,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
     "title_orig": "Republicans defy Trump and override veto to release Epstein files"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？"
    }
   ],
   "focus": false,
@@ -2023,7 +2589,13 @@
    "Quỹ bình ổn giá"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU1N0Z2VjbXRlMEVXNGlyX3FSOUZabDREVjJGeW9scUlOVUVTcHlHNEVteEU5U3IxcF80dUF0Z2VDRnc3X1FWaDBIZG50R1ZzNGVGQWFZU0prb3M0Y1N2ZjgzN1U5aFJFSzZfWHdILUVvUURpaElDcm53RVZkQ0F6NVJqR0UxT2xIeXRXODE4dWNGRVFmVmFEeTN5cHg1YlVudGo3aHNjRVNBZGFxNC1KNnZ5Ujg3amlIaWNzWjdtM0NidzNMcUo2bGpGNTYzVWFSTHdPUzBYQ3dwRlk?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay trưa 18/12: Dầu diesel giảm hơn 8.000 đồng/lít sau 8 phiên, hiện còn bao nhiêu?"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null
@@ -2545,7 +3117,13 @@
    "CNN"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+    "title_orig": "Cuba strengthens defences as US military pressure mounts"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2572,6 +3150,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/chung-khoan-my-but-pha-chi-so-nasdaq-tang-hon-4-post1155315.vnp",
     "title_orig": "Chứng khoán Mỹ bứt phá, chỉ số Nasdaq tăng hơn 4%"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks",
+    "title_orig": "Asian shares gain after Nvidia powers rise in US tech stocks"
    }
   ],
   "focus": false,
@@ -2977,6 +3560,11 @@
     "source_id": "nikkei",
     "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
     "title_orig": "BOJ raises rates to 1.5%, most hikes in a single year since 1989"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ngan-hang-trung-uong-nhat-ban-nang-lai-suat-len-muc-cao-nhat-trong-31-nam-post1155380.vnp",
+    "title_orig": "Ngân hàng Trung ương Nhật Bản nâng lãi suất lên mức cao nhất trong 31 năm"
    }
   ],
   "focus": false,
