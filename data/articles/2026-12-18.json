@@ -10894,7 +10894,13 @@
    "Biển Đen"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/nga-tuyen-bo-mo-rong-lenh-ngung-ban-ra-bien-den-185261218223601589.htm",
+    "title_orig": "Nga tuyên bố mở rộng lệnh ngừng bắn ra biển Đen"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null

@@ -1,5 +1,313 @@
 [
  {
+  "id": "75243a96dfab537d",
+  "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives",
+  "source_id": "nikkei",
+  "published_at": "2026-12-18T22:27:39.482372+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
+  "title_vi": "EU chưa thống nhất việc loại Nhật Bản, Hàn Quốc khỏi ưu đãi linh kiện xe điện",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Liên minh châu Âu đang bế tắc về việc có loại Nhật Bản và Hàn Quốc khỏi các ưu đãi dành cho linh kiện xe điện hay không. Dữ liệu chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "Nhật Bản",
+   "Hàn Quốc",
+   "xe điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1444b069222d4f4d",
+  "url": "https://en.yna.co.kr/view/AEN20261219001351315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T22:22:23+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "(LEAD) Trump says he may meet Kim Jong-un next year, calls trade with S. Korea 'unfair'",
+  "title_vi": "Ông Trump nói có thể gặp ông Kim Jong-un vào năm tới, gọi quan hệ thương mại với Hàn Quốc là \"không công bằng\"",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), Tổng thống Mỹ Donald Trump nói ông có thể gặp nhà lãnh đạo Triều Tiên Kim Jong-un vào năm tới. Ông phát biểu trước cuộc gặp với Tổng thống Hàn Quốc Lee Jae Myung tại khu nghỉ dưỡng Mar-a-Lago ở bang Florida. Ông Trump gọi quan hệ với Seoul là không công bằng, nói Mỹ thâm hụt thương mại 90 tỷ USD với Hàn Quốc và phải gánh chi phí quốc phòng. Ông nói nếu không giải quyết được thì Mỹ sẽ phải rời đi, nhưng không nói rõ ý là gì. Hàn Quốc hiện có khoảng 28.500 lính Mỹ đồn trú.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Kim Jong-un",
+   "Hàn Quốc",
+   "Lee Jae Myung",
+   "thâm hụt thương mại"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238191",
+    "title_orig": "Trump expects to meet with Kim Jong Un next year"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+    "title_orig": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Yonhap (Hàn Quốc) đưa tin đầy đủ cả việc ông Trump chỉ trích thương mại và chi phí quân sự với Seoul. Theo tiêu đề, TASS (Nga) và South China Morning Post (Hong Kong) tập trung vào dự kiến cuộc gặp với ông Kim Jong-un vào năm tới."
+ },
+ {
+  "id": "04c317fe5c6c5a32",
+  "url": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-18T22:17:00+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
+  "title_vi": "Pháp: Chính phủ ông Sébastien Lecornu thông qua ngân sách 2027 trong tháng 12",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, chính phủ của Thủ tướng Pháp Sébastien Lecornu đã vượt qua các cuộc bỏ phiếu bất tín nhiệm cuối cùng. Nhờ đó ngân sách thắt lưng buộc bụng cho nước Pháp nợ công cao được thông qua trước thềm năm mới, một phần nhờ nhượng bộ phe dân túy cánh hữu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Sébastien Lecornu",
+   "ngân sách 2027",
+   "bất tín nhiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8e88922f1704cd9f",
+  "url": "http://www.asahi.com/articles/ASVDL7DNGVDLUHBI002M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T22:16:12+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "ウクライナ元総司令官、駐英大使辞任の意向 大統領選出馬に意欲か",
+  "title_vi": "Cựu Tổng tư lệnh Ukraine có ý định từ chức đại sứ tại Anh, được cho là muốn tranh cử tổng thống",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, cựu Tổng tư lệnh quân đội Ukraine, hiện là đại sứ tại Anh, có ý định từ chức. Tiêu đề cho thấy ông có thể muốn tham gia tranh cử tổng thống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "đại sứ tại Anh",
+   "bầu cử tổng thống"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "df6d3acfa966d315",
+  "url": "https://thanhnien.vn/kenh-dao-panama-mang-lai-doanh-thu-ky-luc-185261218220424014.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T22:16:00+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "Kênh đào Panama mang lại doanh thu kỷ lục",
+  "title_vi": "Kênh đào Panama mang lại doanh thu kỷ lục",
+  "summary_vi": "Ngày 17 tháng 12, chính phủ Panama thông báo kênh đào Panama đạt doanh thu kỷ lục 3,73 tỷ USD trong năm tài chính kết thúc vào tháng 9 năm 2026, tăng hơn 25% so với năm trước. Lưu lượng hàng hóa tăng nhờ eo biển Hormuz bị đóng cửa do xung đột Trung Đông, bù đắp phần nào việc số tàu qua kênh mỗi ngày giảm vì hạn hán. Một nửa doanh thu dùng cho vận hành kênh, phần còn lại chuyển vào ngân khố Panama. Kể từ khi Mỹ bàn giao năm 1999, kênh đã mang lại hơn 34 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "kênh đào Panama",
+   "doanh thu",
+   "Hormuz",
+   "Panama"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0db1542d20184837",
+  "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T22:14:40+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "US government to extend Trump tariff refunds to small importers",
+  "title_vi": "Chính phủ Mỹ mở rộng hoàn thuế quan của ông Trump cho các nhà nhập khẩu nhỏ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, các nhà nhập khẩu nhỏ trước đây bị loại khỏi hệ thống hoàn thuế quan điện tử của chính phủ Mỹ nay sẽ được tiếp cận hệ thống này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "thuế quan",
+   "hoàn thuế",
+   "nhà nhập khẩu nhỏ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "de801ce8c46a1597",
+  "url": "https://thanhnien.vn/phuong-trung-tam-tphcm-du-kien-boi-thuong-dat-hon-297-trieu-m-lam-metro-so-2-185261218171837634.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T22:00:00+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "Phường trung tâm TP.HCM dự kiến bồi thường đất hơn 297 triệu/m² làm metro số 2",
+  "title_vi": "Phường Gia Định (TP.HCM) dự kiến bồi thường đất hơn 297 triệu đồng/m² để làm metro số 2",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, phường Gia Định, TP.HCM công khai dự thảo phương án bồi thường, hỗ trợ, tái định cư để làm tuyến metro số 2. Phường dự kiến thu hồi hơn 2.000 m² đất, ảnh hưởng 48 trường hợp, trong đó 6 trường hợp giải tỏa toàn phần. Giá bồi thường đất ở từ hơn 93 triệu đến hơn 297 triệu đồng/m², cao nhất ở vị trí hai mặt tiền đường Xô Viết Nghệ Tĩnh và Nguyễn Cửu Vân. Dự kiến bàn giao toàn bộ mặt bằng trong tháng 3 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 2",
+   "TP.HCM",
+   "phường Gia Định",
+   "bồi thường đất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "947b0acc6d448103",
+  "url": "https://en.yna.co.kr/view/AEN20261219001200315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T21:45:45+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "N. Korean leader presides over key party meeting to set 2027 policy direction: state media",
+  "title_vi": "Ông Kim Jong-un chủ trì hội nghị đảng quan trọng định hướng chính sách năm 2027",
+  "summary_vi": "Ngày 18 tháng 12, nhà lãnh đạo Triều Tiên Kim Jong-un chủ trì hội nghị toàn thể mở rộng lần thứ ba của Ban Chấp hành Trung ương khóa IX Đảng Lao động Triều Tiên tại Bình Nhưỡng, theo Hãng thông tấn trung ương Triều Tiên đưa ngày 19 tháng 12. Hội nghị sẽ xem xét việc thực hiện chính sách năm 2026 và xác định định hướng công tác năm 2027. Nghị trình còn có củng cố kỷ luật đảng, bảo vệ người khuyết tật, tăng cường cơ quan thực thi pháp luật và ngân sách nhà nước năm 2027. Hội nghị đã thông qua nghị trình và bắt đầu thảo luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Kim Jong-un",
+   "Đảng Lao động",
+   "hội nghị toàn thể"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "747a58db8e6c7be5",
+  "url": "https://tass.com/world/2238189",
+  "source_id": "tass",
+  "published_at": "2026-12-18T21:39:00+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "Syrian analysts believe Israeli deliberately attacked UN peacekeepers — newspaper",
+  "title_vi": "Giới phân tích Syria cho rằng Israel cố ý tấn công lực lượng gìn giữ hòa bình Liên Hợp Quốc",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Asharq al-Awsat dẫn ý kiến các chính trị gia và nhà phân tích Syria cho rằng vụ Israel tấn công lực lượng gìn giữ hòa bình Liên Hợp Quốc ở cao nguyên Golan là hành động có chủ đích, nhằm vô hiệu hóa thực tế thỏa thuận rút quân năm 1974. Chính trị gia kiêm luật sư Mohammad Sabra cho rằng Israel muốn tác động đến thảo luận của Hội đồng Bảo an về gia hạn nhiệm vụ của lực lượng quan sát UNDOF. Ông cho rằng tình hình sẽ không leo thang thành đối đầu rộng hơn trong thời gian tới. Ngày 16 tháng 12, bốn lính gìn giữ hòa bình người Nepal thuộc UNDOF thiệt mạng trong vụ tấn công này. Israel nói đó là nhầm lẫn. Ngày 17 tháng 12, Hội đồng Bảo an nhất trí gia hạn nhiệm vụ của lực lượng này đến giữa tháng 6 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Syria",
+   "UNDOF",
+   "Golan",
+   "Liên Hợp Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "79d34ee0ad343a8d",
+  "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+  "source_id": "france24",
+  "published_at": "2026-12-18T21:37:37+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+  "title_vi": "Luigi Mangione bị tuyên 35 năm tù vì vụ sát hại CEO công ty bảo hiểm y tế",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), tòa án liên bang Mỹ tuyên phạt Luigi Mangione, 28 tuổi, 35 năm 4 tháng tù vì vụ sát hại Giám đốc điều hành UnitedHealthcare Brian Thompson. Mức án vượt khung tối đa theo hướng dẫn tuyên án liên bang. Mangione đã nhận tội hồi tháng 8 với cáo buộc theo dõi để giết người; ông Thompson, 50 tuổi, bị bắn ngày 4 tháng 12 năm 2024 trên vỉa hè Manhattan. Trước khi bị tuyên án, Mangione nói đã tuyệt vọng vì chứng đau mãn tính và giận ngành bảo hiểm y tế, đồng thời xin lỗi gia đình nạn nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Luigi Mangione",
+   "Brian Thompson",
+   "UnitedHealthcare",
+   "án tù",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Luigi Mangione gets 35 years in prison over healthcare CEO killing"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2238193",
+    "title_orig": "Luigi Mangione sentenced to over 35 years over UnitedHealthcare CEO’s killing"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+    "title_orig": "Luigi Mangione sentenced to more than 35 years after health exec killing"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+    "title_orig": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+    "title_orig": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+    "title_orig": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo như France 24, DW, TASS, Al Jazeera, South China Morning Post, Le Monde và El País đưa tin tương đồng về mức án khoảng 35 năm tù. Khác biệt chủ yếu ở cách diễn đạt tiêu đề, như \"hơn 35 năm\" hay \"35 năm\"."
+ },
+ {
+  "id": "e03a5dc90ce0ca0a",
+  "url": "http://www.asahi.com/articles/ASVDL71RPVDLUHBI004M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T21:34:42+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "新たな国連トップ、年内の選出断念か 「代行」調整する異常事態",
+  "title_vi": "Liên Hợp Quốc có thể không chọn được tổng thư ký mới trong năm nay, phải tính phương án quyền tổng thư ký",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Asahi Shimbun của Nhật Bản cho biết Liên Hợp Quốc nhiều khả năng sẽ không chọn được người đứng đầu mới trong năm nay. Vì vậy, tổ chức này đang điều phối phương án cử người tạm quyền, một tình huống được báo gọi là bất thường.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Tổng thư ký",
+   "Asahi Shimbun"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3bbb897016388e98",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-18T21:30:00+00:00",
+  "fetched_at": "2026-12-18T22:27:39.482372+00:00",
+  "title_orig": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+  "title_vi": "Houthi tuyên bố tấn công hai nhà máy lọc dầu của Saudi Arabia",
+  "summary_vi": "Ngày 18 tháng 12, lực lượng Houthi ở Yemen tuyên bố tấn công hai nhà máy lọc dầu, hai trạm điện và một nhà máy khí đốt của Saudi Arabia. Phát ngôn viên quân sự Yahya Saree cho biết mục tiêu gồm một nhà máy lọc dầu và trạm điện ở Riyadh, một cơ sở tương tự ở Jazan và nhà máy khí Hawiyah ở tỉnh miền Đông. Saudi Arabia xác nhận một trạm phân phối điện ở Jazan bị tấn công, nhưng chưa báo thiệt hại ở các nhà máy lọc dầu hay nhà máy khí. Các tuyên bố của Houthi chưa được kiểm chứng độc lập và chưa có xác nhận về gián đoạn sản xuất hay xuất khẩu dầu của Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Saudi Arabia",
+   "Jazan",
+   "lọc dầu",
+   "Yemen"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "3e48fb7270371b46",
   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis",
   "source_id": "nikkei",
