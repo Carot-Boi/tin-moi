@@ -1,5 +1,495 @@
 [
  {
+  "id": "ec517463f2ed1703",
+  "url": "https://vtv.vn/nghien-cuu-sua-nghi-dinh-168-giam-phat-tien-neu-vo-y-vi-pham-100261218232431936.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-18T23:27:34.536326+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Nghiên cứu sửa Nghị định 168, giảm phạt tiền nếu vô ý vi phạm",
+  "title_vi": "Nghiên cứu sửa Nghị định 168, giảm phạt tiền nếu vô ý vi phạm",
+  "summary_vi": "Ngày 18 tháng 12 năm 2026, Văn phòng Chính phủ ban hành công văn truyền đạt chỉ đạo của Phó Thủ tướng Thường trực Phạm Gia Túc. Bộ Công an được yêu cầu nghiên cứu sửa Nghị định 168/2024, giảm phạt tiền với hành vi vô ý hoặc vi phạm ít nghiêm trọng lần đầu chưa gây hậu quả, thay bằng cảnh cáo hoặc trừ điểm giấy phép lái xe. Vi phạm nhiều lần, tái phạm sẽ áp mức xử phạt tối đa. Bộ Công an cần trình Chính phủ ban hành trong quý I năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nghị định 168",
+   "Bộ Công an",
+   "Phạm Gia Túc",
+   "xử phạt giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57820a5e9daa6a12",
+  "url": "https://tuoitre.vn/thoi-tiet-hom-nay-19-12-bac-bo-ret-nhat-tu-dau-mua-nam-bo-van-nong-35-do-c-100261218161729495.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T23:27:33.324409+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Thời tiết hôm nay 19-12: Bắc Bộ rét nhất từ đầu mùa, Nam Bộ vẫn nóng 35 độ C",
+  "title_vi": "Thời tiết 19/12: Bắc Bộ rét nhất từ đầu mùa, Nam Bộ nóng 35 độ C",
+  "summary_vi": "Ngày 19 tháng 12, Bắc Bộ bước vào đợt rét đậm, rét hại nhất từ đầu mùa, nhiệt độ thấp nhất 8 đến 11 độ C, vùng núi có nơi dưới 6 độ C, kèm sương muối và băng giá. Hà Nội rét đậm, thấp nhất 9 đến 11 độ C theo bản tin dự báo không khí lạnh. Vịnh Bắc Bộ và bắc Biển Đông có gió đông bắc mạnh cấp 7, biển động mạnh. Nam Bộ vẫn nắng nóng, có nơi tới 35 độ C.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "rét đậm",
+   "Bắc Bộ",
+   "Nam Bộ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thoi-tiet-ngay-1912-bac-bo-ret-dam-ret-hai-vung-nui-cao-de-phong-bang-gia-post1155521.vnp",
+    "title_orig": "Thời tiết ngày 19/12: Bắc Bộ rét đậm, rét hại, vùng núi cao đề phòng băng giá"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ha-noi-ret-dam-nhiet-do-thap-nhat-10-12-do-c-trong-ngay-19-12-100261219055913514.htm",
+    "title_orig": "Hà Nội rét đậm, nhiệt độ thấp nhất 10-12 độ C trong ngày 19/12"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d143beef11d016fc",
+  "url": "https://tuoitre.vn/co-gai-nguoi-cham-lam-dieu-kho-tin-tai-dai-hoi-the-thao-toan-quoc-2026-100261218170708165.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-18T23:27:33.324409+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Cô gái người Chăm làm điều khó tin tại Đại hội Thể thao toàn quốc 2026",
+  "title_vi": "Nữ lực sĩ người Chăm Phasiro phá kỷ lục tại Đại hội Thể thao toàn quốc 2026",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, tại Đại hội Thể thao toàn quốc lần thứ X kết thúc ngày 12 tháng 12 ở TP.HCM, nữ lực sĩ Phasiro giành huy chương vàng và phá kỷ lục Đại hội ở nội dung cử đẩy hạng trên 77kg với mức tạ 146kg. Cô 32 tuổi, là người Chăm, dù chấn thương trước giải. Đoàn TP.HCM giành ngôi nhất toàn đoàn với 197 huy chương vàng, trong đó cử tạ có 7 huy chương vàng.",
+  "category": "the-thao",
+  "keywords": [
+   "Phasiro",
+   "cử tạ",
+   "TP.HCM",
+   "Đại hội Thể thao toàn quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d443f2e87d962030",
+  "url": "https://www.vietnamplus.vn/tin-tac-tan-cong-bo-tai-chinh-bi-danh-cap-du-lieu-cua-600000-nguoi-post1155523.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T23:24:48+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Tin tặc tấn công Bộ Tài chính Bỉ, đánh cắp dữ liệu của 600.000 người",
+  "title_vi": "Tin tặc tấn công Bộ Tài chính Bỉ, đánh cắp dữ liệu của 600.000 người",
+  "summary_vi": "Ngày 18 tháng 12, Cơ quan Dịch vụ công liên bang về Tài chính của Bỉ cho biết đã bị tấn công mạng trong những ngày gần đây. Dữ liệu cá nhân của khoảng 600.000 người bị đánh cắp, gồm họ tên và mã bưu chính; khoảng 27.000 người còn bị lộ địa chỉ và số tài khoản ngân hàng. Cơ quan này khẳng định dữ liệu không đủ để truy cập tài khoản ngân hàng hay tài khoản itsme, nhưng có thể bị dùng để lừa đảo nhắm mục tiêu. Từ ngày 21 tháng 12, cơ quan này sẽ gửi thông báo riêng cho người bị ảnh hưởng và kêu gọi người dân cảnh giác.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Bỉ",
+   "Bộ Tài chính",
+   "tin tặc",
+   "dữ liệu cá nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "10ec2836e4632cc8",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXNpa1R6ZlQyb3JfNXV5SWFvdEFZdk90YXc3QkU1VXhfQm1Ed0QwRlVJQmVwMHdQTGpHRHZKeVVjZ2pIVDZFRTdwcUdic0h3cTJ6MUFjLWlPR3pYR21tVnhUc3NXcHZmTEszclAteFBMaVdJQWY5OU5WQWZsWlhPVlAtR3p1cktkcmJ1aEo0eGhuQQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-18T23:20:48+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 19.12.2026: Giá dầu thế giới nhích lên nhẹ",
+  "title_vi": "Giá xăng dầu ngày 19/12/2026: giá dầu thế giới nhích nhẹ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, giá dầu thế giới nhích lên nhẹ. Bài đăng trên Google News chuyên mục xăng dầu, dữ liệu chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "77f765b466d373f1",
+  "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T23:17:49+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+  "title_vi": "Binh sĩ Mỹ bị kết tội gian lận qua mạng vì đặt cược vụ lật đổ ông Maduro",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), bồi thẩm đoàn ở New York kết luận Gannon Ken Van Dyke, 38 tuổi, binh sĩ lực lượng đặc biệt Mỹ, phạm tội gian lận qua mạng. Công tố cáo buộc ông dùng thông tin có được khi tham gia cuộc đột kích hồi tháng 1 vào dinh thự của ông Nicolás Maduro để đặt cược hơn 400.000 USD trên nền tảng Polymarket. Ông được tuyên trắng án ở bốn tội khác, trong đó có sử dụng trái phép thông tin mật của chính phủ. Tội gian lận qua mạng có mức án tối đa 20 năm tù liên bang.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gannon Ken Van Dyke",
+   "Polymarket",
+   "Maduro",
+   "gian lận qua mạng"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+    "title_orig": "US soldier convicted at trial over Polymarket bets on Maduro's ouster"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e03cfb8a313a09f3",
+  "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T23:17:34+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+  "title_vi": "Dự luật quốc phòng Mỹ bế tắc vì chiến sự Iran, đe dọa các biện pháp hạn chế chip với Trung Quốc",
+  "summary_vi": "Ngày 17 tháng 12 (giờ Mỹ), Hạ viện Mỹ do đảng Cộng hòa kiểm soát bỏ phiếu 205 trên 216 bác dự luật ủy quyền quốc phòng trị giá 1.150 tỷ USD. Đây là lần thứ ba trong tháng dự luật bị bác, sau các lần ngày 10 và 15 tháng 12. Phe phản đối gay gắt việc cấp tiền cho cuộc chiến với Iran. Chuỗi 65 năm dự luật được hai đảng thông qua trước cuối năm có nguy cơ bị phá vỡ, gây lo ngại về kiểm soát xuất khẩu chip.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "NDAA",
+   "Iran",
+   "chip",
+   "Trung Quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "0542cdcfe5eda6cb",
+  "url": "https://en.yna.co.kr/view/AEN20261219001600315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-18T23:01:37+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "N. Korea denounces U.N. human rights resolution as 'political provocation'",
+  "title_vi": "Triều Tiên lên án nghị quyết nhân quyền của Liên Hợp Quốc là \"khiêu khích chính trị\"",
+  "summary_vi": "Ngày 19 tháng 12, Triều Tiên lên án nghị quyết mới của Đại hội đồng Liên Hợp Quốc về tình hình nhân quyền nước này là động thái có động cơ chính trị. Nghị quyết được thông qua ngày 16 tháng 12 (giờ Mỹ) với 95 phiếu thuận, 13 phiếu chống và 63 phiếu trắng, lần đầu phải biểu quyết sau 10 năm thông qua bằng đồng thuận. Mỹ bỏ phiếu trắng vì lo ngại điều khoản đề nghị chuyển vấn đề lên Tòa Hình sự Quốc tế. Đại sứ Triều Tiên Kim Song cũng chỉ trích Tổng thư ký Antonio Guterres về phát biểu liên quan chương trình hạt nhân của nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Liên Hợp Quốc",
+   "nhân quyền",
+   "Guterres"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5df9d1bd7aa35180",
+  "url": "https://dantri.com.vn/noi-vu/muc-tro-cap-nguoi-co-cong-duoc-tang-len-tiep-tuc-mo-rong-doi-tuong-cham-lo-20261218162030387.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T23:01:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Mức trợ cấp người có công được tăng lên, tiếp tục mở rộng đối tượng chăm lo",
+  "title_vi": "Mức trợ cấp người có công tăng, tiếp tục mở rộng đối tượng chăm lo",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, tại hội nghị tổng kết công tác năm 2026 do Bộ Nội vụ tổ chức, Phó Cục trưởng Cục Người có công Vũ Ngọc Thủy cho biết cả nước có 9,2 triệu người có công, trong đó hơn 1 triệu người nhận trợ cấp, phụ cấp hằng tháng. Từ ngày 1 tháng 7, mức chuẩn trợ cấp tăng 8%, lên 3,012 triệu đồng. Cục Người có công tiếp tục tham mưu bổ sung chế độ, chính sách mới từ ngày 1 tháng 7 năm 2027. Pháp lệnh số 05/2026 ban hành trong năm 2026 cũng mở rộng đối tượng và bổ sung chế độ thờ cúng cho Mẹ Việt Nam anh hùng.",
+  "category": "thoi-su",
+  "keywords": [
+   "người có công",
+   "trợ cấp",
+   "Bộ Nội vụ",
+   "Cục Người có công"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "63be06b597031f8f",
+  "url": "https://thanhnien.vn/giam-ap-luc-chi-tieu-cuoi-nam-185261218225832712.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Giảm áp lực chi tiêu cuối năm",
+  "title_vi": "Giảm áp lực chi tiêu cuối năm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, giá xăng dầu trong nước đã giảm sâu. Dầu diesel giảm hơn 1.600 đồng một lít ở kỳ điều chỉnh cách đó 2 ngày, là phiên giảm thứ 8 liên tiếp. Từ đầu tháng 10, xăng E5 RON 92 giảm từ 26.560 xuống 17.342 đồng một lít, xăng E10 RON 95-III xuống 18.044 đồng, dầu diesel xuống 22.188 đồng. Bài cho biết nguyên nhân là các chính sách thuế của Chính phủ, trong đó thuế tiêu thụ đặc biệt với xăng về 0% từ ngày 1 tháng 11 năm 2026 đến hết ngày 31 tháng 3 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "thuế tiêu thụ đặc biệt",
+   "diesel",
+   "Tết 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "56a8510dd391eb6d",
+  "url": "https://thanhnien.vn/vi-sao-ty-gia-tang-nhanh-185261218204816025.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Vì sao tỷ giá tăng nhanh?",
+  "title_vi": "Vì sao tỷ giá tăng nhanh?",
+  "summary_vi": "Ngày 18 tháng 12, Ngân hàng Nhà nước tăng tỷ giá trung tâm thêm 8 đồng, lên 25.725 đồng một USD, mức cao nhất từ trước đến nay. Trong một tháng, tỷ giá trung tâm tăng 125 đồng; so với cuối năm ngoái tăng 604 đồng, hơn 2,5%. Giá bán USD của Cục Quản lý ngoại hối là 26.961 đồng. Giá USD tại ngân hàng thương mại tăng khoảng 2,5% trong 5 tuần sau khi chạm đáy tháng 11, nhưng bài dự báo sẽ không biến động mạnh khi nguồn cung dồi dào.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ giá",
+   "Ngân hàng Nhà nước",
+   "USD",
+   "Vietcombank"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d014694f1b8111a4",
+  "url": "https://www.vietnamplus.vn/huawei-dat-muc-tieu-xuat-xuong-hon-2-trieu-chip-ai-vao-nam-2027-post1155466.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Huawei đặt mục tiêu xuất xưởng hơn 2 triệu chip AI vào năm 2027",
+  "title_vi": "Huawei đặt mục tiêu xuất xưởng hơn 2 triệu chip AI vào năm 2027",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, dẫn ba nguồn tin, Huawei đặt mục tiêu tăng gấp đôi lượng chip trí tuệ nhân tạo xuất xưởng vào năm 2027, lên hơn 2 triệu chip, nhằm cạnh tranh với Nvidia. Công ty có thể không đạt mục tiêu vì thiếu bộ nhớ băng thông cao và năng lực sản xuất chip tiên tiến còn hạn chế. Mục tiêu phụ thuộc vào đối tác SMIC, vốn cũng gặp hạn chế về tỷ lệ thành phẩm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Huawei",
+   "chip AI",
+   "Nvidia",
+   "SMIC"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "848651afbba655bc",
+  "url": "https://www.vietnamplus.vn/quyet-dinh-lich-su-post1154404.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Quyết định lịch sử",
+  "title_vi": "Quyết định lịch sử: 80 năm Ngày Toàn quốc kháng chiến",
+  "summary_vi": "Ngày 19 tháng 12 năm 2026 là kỷ niệm 80 năm Ngày Toàn quốc kháng chiến. Bài nhắc lại rằng ngày 19 tháng 12 năm 1946, trước dã tâm xâm lược của thực dân Pháp, Đảng và Chủ tịch Hồ Chí Minh quyết định phát động Toàn quốc kháng chiến. Bài điểm lại các nỗ lực hòa bình trước đó, gồm Hiệp định Sơ bộ ngày 6 tháng 3 và Tạm ước ngày 14 tháng 9 năm 1946. VTV truyền hình trực tiếp lễ kỷ niệm cấp quốc gia.",
+  "category": "thoi-su",
+  "keywords": [
+   "Toàn quốc kháng chiến",
+   "Hồ Chí Minh",
+   "80 năm",
+   "1946"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/truyen-hinh-truc-tiep-le-ky-niem-cap-quoc-gia-80-nam-ngay-toan-quoc-khang-chien-100261219002441736.htm",
+    "title_orig": "Truyền hình trực tiếp Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f32b08e4fba29073",
+  "url": "http://www.asahi.com/articles/ASVDL2SGTVDLUHBI00BM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "政権交代しても止まらないイスラエルのガザ空爆 西岸では変化の兆し",
+  "title_vi": "Chính quyền đổi thay nhưng Israel vẫn không ngừng không kích Gaza, Bờ Tây có dấu hiệu thay đổi",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Asahi Shimbun của Nhật Bản cho rằng Israel vẫn tiếp tục không kích Gaza dù chính quyền đã thay đổi. Bài cũng nói ở Bờ Tây có dấu hiệu thay đổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Bờ Tây"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "923e9584199fa330",
+  "url": "https://thanhnien.vn/giai-bai-toan-lech-pha-cung-cau-lao-dong-185261218191511025.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Giải bài toán lệch pha cung cầu lao động",
+  "title_vi": "Giải bài toán lệch pha cung cầu lao động",
+  "summary_vi": "Theo bài đăng ngày 19 tháng 12, nhiều ngành thiếu lao động trong khi cả nước có khoảng 1,6 triệu thanh niên \"3 không\", cho thấy thị trường lao động còn nghịch lý. Tiến sĩ Trần Thị Huyền Trang nêu tỷ lệ thất nghiệp chung năm 2025 là 2,22%, nhưng chỉ 42% lao động có trình độ phù hợp với công việc. Bà đề xuất xây dựng cơ sở dữ liệu quốc gia về thị trường lao động và đánh giá chính sách lao động theo kết quả.",
+  "category": "kinh-te",
+  "keywords": [
+   "thị trường lao động",
+   "thanh niên 3 không",
+   "cơ sở dữ liệu quốc gia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e657399a147cffac",
+  "url": "https://thanhnien.vn/rui-ro-dia-chinh-tri-khi-cong-nghe-bao-mat-gap-thach-thuc-185261218220053077.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Rủi ro địa chính trị khi công nghệ bảo mật gặp thách thức",
+  "title_vi": "Rủi ro địa chính trị khi công nghệ bảo mật gặp thách thức",
+  "summary_vi": "Theo bài đăng ngày 19 tháng 12, đầu tháng này Cơ quan An ninh quốc gia Mỹ cảnh báo các tổ chức cần sớm áp dụng thế hệ công cụ mã hóa mới. Sau đó có tin đồn một phòng thí nghiệm AI ở Mỹ bẻ khóa được một thuật toán phổ biến, khiến giá Bitcoin giảm mạnh. Theo Eurasia Group, tin đồn bị thổi phồng, nhưng AI và điện toán lượng tử có thể thay đổi cán cân quyền lực toàn cầu và các chính phủ đang chạy đua chuẩn bị.",
+  "category": "cong-nghe",
+  "keywords": [
+   "mã hóa",
+   "AI",
+   "NSA",
+   "Eurasia Group",
+   "điện toán lượng tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "91bd62a9320b49f3",
+  "url": "https://dantri.com.vn/bat-dong-san/nguoi-mua-nha-ngai-xuong-tien-kenh-nao-dang-hut-von-nhan-roi-cuoi-nam-2026-20261218212407953.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-18T23:00:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Người mua nhà ngại xuống tiền, kênh nào đang hút vốn nhàn rỗi cuối năm 2026?",
+  "title_vi": "Người mua nhà ngại xuống tiền, vốn nhàn rỗi chảy sang kênh nào cuối năm 2026?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, thị trường nhà đất cuối năm 2026 trầm lắng khi lãi vay sau ưu đãi có thể lên tới 12% một năm, khiến nhiều người hoãn mua nhà. Theo Viện Nghiên cứu Đánh giá Thị trường Bất động sản Việt Nam, quý ba năm 2026 có 31.844 sản phẩm mở bán nhưng chỉ có 12.520 giao dịch, tỷ lệ hấp thụ 39%. Trong khi đó, tiền gửi và trái phiếu doanh nghiệp hút vốn nhàn rỗi nhờ lãi suất quanh 9% một năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "bất động sản",
+   "lãi suất",
+   "vay mua nhà",
+   "trái phiếu doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1c20355fc7bf6a5b",
+  "url": "https://www.vietnamplus.vn/trung-quoc-phat-hien-3-ca-benh-mers-trong-do-co-1-ca-tu-vong-post1155520.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-18T22:51:59+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Trung Quốc phát hiện 3 ca bệnh MERS, trong đó có 1 ca tử vong",
+  "title_vi": "Trung Quốc phát hiện 3 ca MERS, 1 ca tử vong",
+  "summary_vi": "Ngày 18 tháng 12, Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh thành phố Urumqi, Tân Cương, Trung Quốc cho biết đã phát hiện 3 ca mắc hội chứng hô hấp Trung Đông (MERS), trong đó 1 bệnh nhân nữ 79 tuổi đã tử vong. Các ca được xác nhận ngày 17 tháng 12, sau khi phát hiện viêm phổi chưa rõ nguyên nhân từ ngày 30 tháng 11. Hai bệnh nhân còn lại đã hồi phục hoặc cải thiện. Hiện chưa ghi nhận ca mới, người tiếp xúc gần không có dấu hiệu bất thường.",
+  "category": "suc-khoe",
+  "keywords": [
+   "MERS",
+   "Urumqi",
+   "Tân Cương",
+   "Trung Quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "06e7d3c2ef452c30",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T22:43:57+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+  "title_vi": "GDP Cuba sụp đổ, Mỹ áp thêm lệnh trừng phạt",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Mỹ công bố các lệnh trừng phạt mới nhằm vào lĩnh vực dịch vụ tài chính, sản xuất và năng lượng của Cuba. Bài của Al Jazeera cũng đề cập GDP của Cuba sụt giảm mạnh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "trừng phạt",
+   "GDP"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dc112db3445e342c",
+  "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-18T22:41:40+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+  "title_vi": "Luigi Mangione bị tuyên hơn 35 năm tù vì vụ sát hại giám đốc công ty bảo hiểm y tế",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), thẩm phán liên bang Margaret Garnett ở New York tuyên Luigi Mangione, 28 tuổi, hơn 35 năm tù trong vụ theo dõi và sát hại giám đốc UnitedHealthcare Brian Thompson năm 2024. Ông còn chịu 5 năm quản chế và buộc điều trị tâm thần. Công tố và gia đình nạn nhân đề nghị tù chung thân, luật sư đề nghị 25 năm. Mangione xin lỗi gia đình nạn nhân; vẫn còn phiên xử cấp bang về tội giết người.",
+  "category": "the-gioi",
+  "keywords": [
+   "Luigi Mangione",
+   "Brian Thompson",
+   "UnitedHealthcare",
+   "New York"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Luigi Mangione sentenced to 35 years over healthcare CEO killing"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d2f963af8d6bf8f7",
+  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "source_id": "theverge",
+  "published_at": "2026-12-18T22:37:33+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "title_vi": "FTC và Bộ Tư pháp Mỹ: thương vụ \"reverse acquihire\" phải qua thẩm định chống độc quyền",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Ủy ban Thương mại Liên bang Mỹ và Bộ Tư pháp Mỹ ra tuyên bố chính sách về các thương vụ \"reverse acquihire\", tức một công ty thâu tóm cả nhân sự lẫn công nghệ của công ty khác. Hai cơ quan cho rằng các bên không báo cáo giao dịch theo Đạo luật Hart-Scott-Rodino là trái luật và có thể bị xử lý. Bài nêu ví dụ thương vụ năm 2024 của Microsoft với Inflection AI, gồm khoản phí 650 triệu USD để cấp phép công nghệ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "FTC",
+   "Bộ Tư pháp Mỹ",
+   "chống độc quyền",
+   "reverse acquihire",
+   "Microsoft"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "75243a96dfab537d",
   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives",
   "source_id": "nikkei",
@@ -352,6 +842,27 @@
   "perspectives": null
  },
  {
+  "id": "7940f53f286998b5",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T21:18:18+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "France passes 2027 budget, Macron's last, ahead of presidential vote",
+  "title_vi": "Pháp thông qua ngân sách 2027, ngân sách cuối cùng của Tổng thống Macron",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hãng tin Reuters cho biết Pháp đã thông qua ngân sách năm 2027. Đây là ngân sách cuối cùng của Tổng thống Macron, trước cuộc bầu cử tổng thống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "ngân sách 2027",
+   "Macron"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "47f48f26378dfbe6",
   "url": "https://en.yna.co.kr/view/AEN20261219000700315",
   "source_id": "yonhap",
@@ -368,6 +879,27 @@
    "Hàn Quốc"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b77f789d1200fa9",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T21:13:51+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+  "title_vi": "OpenAI: nhà nghiên cứu nhiều khi không biết công cụ AI đã quyết định gì, kể cả ở lựa chọn quan trọng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hãng tin Reuters đưa tin OpenAI cho biết các nhà nghiên cứu của họ thường không thể biết các công cụ trí tuệ nhân tạo đã quyết định điều gì, kể cả ở những lựa chọn quan trọng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "trí tuệ nhân tạo",
+   "Reuters"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -2025,7 +2557,13 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/ukraine-de-nghi-mo-rong-lenh-ngung-ban-voi-nga-20261219055506003.htm",
+    "title_orig": "Ukraine đề nghị mở rộng lệnh ngừng bắn với Nga"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -2235,6 +2773,27 @@
   "perspectives": null
  },
  {
+  "id": "7582d0fa0f5a0331",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-18T15:21:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "Death toll from Serbia’s explosives factory blasts rises to 16",
+  "title_vi": "Số người chết trong các vụ nổ nhà máy thuốc nổ ở Serbia tăng lên 16",
+  "summary_vi": "Theo tin đăng ngày 18 tháng 12, số người thiệt mạng trong các vụ nổ tại một nhà máy thuốc nổ ở Serbia đã tăng lên 16.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "nổ nhà máy",
+   "thuốc nổ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "37628464bb54f28f",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ?oc=5",
   "source_id": "reuters-energy",
@@ -2361,6 +2920,27 @@
   "importance": 7,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cba2aadfbccca98e",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRWVXR2s2NGc1WHVVSkktZDl4V2pPU01kaGdJVzY1aHNNanZpbTN3dFc1UXpfTWxKZm9OTTR2T25GY0xPdk81X1dESmVWZzFxQUFiZTlxWTdJZw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-18T10:01:00+00:00",
+  "fetched_at": "2026-12-18T23:27:33.324409+00:00",
+  "title_orig": "BREAKING NEWS: Japan to decide \"comprehensively\" whether to obtain nuclear subs: PM",
+  "title_vi": "Thủ tướng Nhật Bản: sẽ quyết định \"toàn diện\" việc có trang bị tàu ngầm hạt nhân hay không",
+  "summary_vi": "Ngày 18 tháng 12, theo hãng Kyodo, Thủ tướng Nhật Bản cho biết Nhật Bản sẽ quyết định một cách toàn diện về việc có trang bị tàu ngầm hạt nhân hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "tàu ngầm hạt nhân",
+   "Thủ tướng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
