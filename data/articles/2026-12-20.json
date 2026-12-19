@@ -1,5 +1,50 @@
 [
  {
+  "id": "02a753fc99ca228f",
+  "url": "https://tass.com/world/2238369",
+  "source_id": "tass",
+  "published_at": "2026-12-19T19:37:58+00:00",
+  "fetched_at": "2026-12-19T19:47:18.265881+00:00",
+  "title_orig": "NATO calls on large companies to prepare for war",
+  "title_vi": "Quan chức NATO kêu gọi các công ty lớn chuẩn bị cho chiến tranh",
+  "summary_vi": "Ngày 19 tháng 12, ông James Appathurai, Phó Trợ lý Tổng thư ký NATO phụ trách đổi mới, tác chiến lai và an ninh mạng, trả lời Sky News rằng ông thường xuyên trao đổi với các công ty lớn như Microsoft, Palo Alto, ESET và kêu gọi họ \"chuẩn bị cho chiến tranh\". Ông cũng cho biết đang thảo luận xem các công ty này có đáp ứng được nhu cầu của liên minh khi xảy ra xung đột hay không. Hãng tin TASS của Nga nhắc rằng một số chính trị gia và quân nhân phương Tây lo ngại Nga tấn công các nước NATO, còn Tổng thống Putin nói Nga không đe dọa và không có ý định tấn công ai.",
+  "category": "the-gioi",
+  "keywords": [
+   "NATO",
+   "James Appathurai",
+   "Microsoft",
+   "Sky News"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "603a7ffee4f2cc6b",
+  "url": "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-ap-sat-ngoi-dau-cua-arsenal-liverpool-vao-top-3-185261220023044966.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T19:33:00+00:00",
+  "fetched_at": "2026-12-19T19:47:18.265881+00:00",
+  "title_orig": "Bảng xếp hạng Ngoại hạng Anh mới nhất: Man City áp sát ngôi đầu của Arsenal, Liverpool vào tốp 3",
+  "title_vi": "Ngoại hạng Anh: Man City áp sát ngôi đầu của Arsenal, Liverpool lên hạng 3",
+  "summary_vi": "Rạng sáng ngày 20 tháng 12, ở vòng 16 Ngoại hạng Anh, Liverpool thắng Tottenham 2-1 nhờ cú đúp của Cody Gakpo, lên thứ 3 với 29 điểm. Trước đó, Man City thắng Hull City 2-1 với hai bàn của Haaland, có 31 điểm và kém đội đầu bảng Arsenal 3 điểm. Arsenal sẽ tiếp Manchester United lúc 23 giờ 30 ngày 20 tháng 12. Leeds United thắng Fulham 3-0 và có 27 điểm.",
+  "category": "the-thao",
+  "keywords": [
+   "Ngoại hạng Anh",
+   "Man City",
+   "Liverpool",
+   "Arsenal",
+   "Haaland"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "84517abbe7da1eab",
   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-20-12-bac-bo-ret-dam-trung-bo-mua-lon-tren-200mm-100261219165135308.htm",
   "source_id": "tuoitre",
@@ -157,6 +202,28 @@
   "perspectives": null
  },
  {
+  "id": "d66a52618faab353",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-19T18:51:00+00:00",
+  "fetched_at": "2026-12-19T19:47:18.265881+00:00",
+  "title_orig": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+  "title_vi": "Bão lớn đe dọa giao thông dịp Giáng sinh ở nửa phía đông nước Mỹ",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, một cơn bão lớn đang đe dọa việc đi lại trước lễ Giáng sinh ở nửa phía đông nước Mỹ. Đây là thông tin từ hãng thông tấn AP, dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "bão",
+   "Giáng sinh",
+   "giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3d0f2ed4eb01aa99",
   "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
   "source_id": "lemonde",
@@ -195,7 +262,13 @@
    "The New York Times"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss",
+    "title_orig": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -222,6 +295,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2238359",
     "title_orig": "About 73,000 people rally against rising prices in France — AFP"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/frankreich-70-000-polizisten-im-einsatz-gegen-73-000-demonstranten-a-7fadba38-6a0f-4f7b-bdf0-2717bf899da6#ref=rss",
+    "title_orig": "Frankreich: 70.000 Polizisten im Einsatz gegen 73.000 Demonstranten"
    }
   ],
   "focus": false,
