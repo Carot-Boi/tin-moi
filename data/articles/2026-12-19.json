@@ -1,5 +1,345 @@
 [
  {
+  "id": "a1329b374f02bd6f",
+  "url": "https://thanhnien.vn/chot-danh-sach-cac-mon-the-thao-tai-sea-games-34-nam-2027-lan-dau-co-pickleball-185261219132200376.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T06:27:00+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Chốt danh sách các môn thể thao tại SEA Games 34 năm 2027: Lần đầu có pickleball",
+  "title_vi": "Chốt danh sách môn thi đấu SEA Games 34 năm 2027, lần đầu có pickleball",
+  "summary_vi": "Ngày 18 tháng 12, Ban chấp hành Liên đoàn Thể thao Đông Nam Á thông báo chốt danh sách môn thi đấu tại SEA Games 34 năm 2027 ở Malaysia. Pickleball lần đầu được đưa vào với tư cách môn biểu diễn. Đại hội có 46 môn, 75 phân môn và 494 bộ huy chương, diễn ra từ ngày 18 đến 29 tháng 9 năm 2027.",
+  "category": "the-thao",
+  "keywords": [
+   "SEA Games 34",
+   "pickleball",
+   "Malaysia",
+   "2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d5bbb76616c3c00",
+  "url": "https://tass.com/defense/2238249",
+  "source_id": "tass",
+  "published_at": "2026-12-19T06:08:42+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Air defenses intercept 180 Ukrainian UAVs over Russian regions overnight",
+  "title_vi": "Nga cho biết đã bắn hạ 180 UAV Ukraine trong đêm",
+  "summary_vi": "Theo tin của hãng TASS ngày 19 tháng 12, Bộ Quốc phòng Nga cho biết trong đêm lực lượng phòng không đã đánh chặn và tiêu diệt 180 máy bay không người lái của Ukraine. Các UAV bị bắn hạ trên các vùng Rostov, Krasnodar, Crimea và vùng biển Azov, Biển Đen.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "UAV",
+   "phòng không"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "bd6a388d54996fa6",
+  "url": "https://tass.com/defense/2238245",
+  "source_id": "tass",
+  "published_at": "2026-12-19T06:06:31+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Russian forces strike Eskhar heat and power plant in Kharkov Region",
+  "title_vi": "Nga tuyên bố tấn công nhà máy nhiệt điện ở Kharkov và trạm biến áp ở Vinnitsa",
+  "summary_vi": "Theo tin của hãng TASS ngày 19 tháng 12, Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công nhà máy nhiệt điện Eskhar ở vùng Kharkov và trạm biến áp 110 kilovolt tại Kryzhopol, vùng Vinnitsa. Bộ này nói trạm biến áp cấp điện cho các doanh nghiệp công nghiệp quốc phòng của Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kharkov",
+   "Vinnitsa",
+   "nhà máy nhiệt điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "bea91813ebea81f5",
+  "url": "https://tass.com/defense/2238243",
+  "source_id": "tass",
+  "published_at": "2026-12-19T06:04:52+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Russian forces hit Preobrazhensky rail-and-road bridge in Zaporozhye",
+  "title_vi": "Nga tuyên bố tấn công cầu đường sắt – đường bộ Preobrazhensky ở Zaporozhye",
+  "summary_vi": "Ngày 19 tháng 12, Bộ Quốc phòng Nga cho biết lực lượng Nga đã tấn công cầu đường sắt kết hợp đường bộ Preobrazhensky ở thành phố Zaporozhye. Theo Bộ này, cây cầu được dùng để vận chuyển vũ khí cho các nhóm quân Ukraine ở Donbass. Bộ cho biết máy bay không người lái tiếp tục tấn công các cơ sở năng lượng và giao thông của Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Zaporozhye",
+   "cầu Preobrazhensky"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "85119458a7937b44",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHoyVnhPOVdXcENpTW9YX3VVc3pNQ2Rhbk5Tak95Q2dJcjRZYXQtWmFUWFlEWXM1c21FaTdwTlA2OF9sMVY2Wk9FRkdybHVkUFVabHM2bzRQVlJ4NXJzZFdkajQxTTRQbXo1U1k2enhXNDA0d1U5eHlxT2wyeTBaUWJQTGNDb1VmWFBuMUpzdk4yejFxbzlRdjBSMXVEaU5ucUJuZ3VFaW5fY3ZWcjBqMFZyXzJra0VqX3c?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T06:02:00+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Nhóm doanh nghiệp phân phối xăng dầu kiến nghị giữ quyền mua bán với nhau",
+  "title_vi": "Nhóm doanh nghiệp phân phối xăng dầu kiến nghị giữ quyền mua bán với nhau",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một nhóm doanh nghiệp phân phối xăng dầu kiến nghị được giữ quyền mua bán xăng dầu với nhau.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "doanh nghiệp phân phối",
+   "kiến nghị"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "3249056f23c0ac27",
+  "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+  "source_id": "france24",
+  "published_at": "2026-12-19T05:58:46+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Several dead and many missing after floods in Ecuador",
+  "title_vi": "Lũ lụt ở Ecuador: ít nhất 11 người chết, hàng chục người mất tích",
+  "summary_vi": "Ngày 18 tháng 12 (giờ địa phương), lũ lớn tại các thị trấn San Vicente và Manta, miền tây Ecuador, khiến ít nhất 11 người chết và 12 người mất tích, theo lực lượng cứu hộ. Ecuador đã trong tình trạng khẩn cấp từ Chủ nhật theo quyết định của Tổng thống Daniel Noboa do mưa lớn gắn với hiện tượng El Nino. Lực lượng cứu hộ cho biết việc tìm kiếm người mất tích sẽ tiếp tục vào ngày 19 tháng 12 vì thời tiết chưa cho phép. Cơ quan quản lý rủi ro cho biết đã có 74 người chết liên quan đến El Nino ở Ecuador kể từ ngày 29 tháng 8.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "lũ lụt",
+   "El Nino",
+   "San Vicente",
+   "Manta"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c7b8b3df5083e514",
+  "url": "https://dantri.com.vn/bat-dong-san/thanh-khoan-can-ho-tphcm-sut-giam-hon-40-nguon-cung-doi-lich-mo-ban-20261219121828879.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T05:56:00+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Thanh khoản căn hộ TPHCM sụt giảm, hơn 40% nguồn cung dời lịch mở bán",
+  "title_vi": "Thanh khoản căn hộ TPHCM sụt giảm, hơn 40% nguồn cung dời lịch mở bán",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, thị trường căn hộ TPHCM thận trọng khi sức mua cuối năm giảm sâu. Theo One Mount Group, hơn 40% nguồn cung dự kiến ra hàng trong quý III bị dời lịch mở bán. Tại TPHCM, trong 4.300 căn hộ khởi động bán đợt đầu có 1.800 căn dừng ở bước giữ chỗ. Nhiều chủ đầu tư lùi kế hoạch sang năm 2027, bán nhỏ giọt hoặc ưu tiên giữ tiến độ thi công.",
+  "category": "kinh-te",
+  "keywords": [
+   "căn hộ",
+   "TPHCM",
+   "bất động sản",
+   "One Mount Group"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "193e59588b841585",
+  "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-co-that-muon-cho-vay-xanh-doanh-nghiep-cho-gio-giam-2-lai-suat-20261215103339009.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T05:42:28+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Ngân hàng có thật muốn cho vay xanh, doanh nghiệp chờ giờ giảm 2% lãi suất?",
+  "title_vi": "Ngân hàng có thật muốn cho vay xanh, doanh nghiệp chờ giảm 2% lãi suất?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, các ngân hàng đang mở rộng chương trình tín dụng xanh, nhưng doanh nghiệp, nhất là nhóm nhỏ và vừa, vẫn gặp nhiều rào cản khi vay vốn. Tại Diễn đàn Doanh nghiệp Việt Nam, Phó Thống đốc Ngân hàng Nhà nước Nguyễn Ngọc Cảnh cho biết cơ quan này đã hoàn thiện dự thảo nghị định hỗ trợ lãi suất 2% một năm cho dự án xanh, dự án tuần hoàn và áp dụng tiêu chuẩn ESG. Ngân hàng Nhà nước đang tổng hợp ý kiến góp ý để trình cấp có thẩm quyền. Tổng giám đốc TPBank Nguyễn Hưng cho biết dự án xanh vẫn phải đáp ứng yêu cầu quản lý rủi ro môi trường, xã hội và chứng minh khả năng trả nợ.",
+  "category": "kinh-te",
+  "keywords": [
+   "tín dụng xanh",
+   "Ngân hàng Nhà nước",
+   "TPBank",
+   "hỗ trợ lãi suất",
+   "ESG"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "56a59c23a56f7845",
+  "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T05:41:44+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : le point sur la situation",
+  "title_vi": "Ukraine: cựu tổng tư lệnh Zaluzhny xin từ chức đại sứ tại Anh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ông Valeri Zaluzhny, cựu tổng tư lệnh quân đội Ukraine và là đối thủ của Tổng thống Volodymyr Zelensky, đã nộp đơn từ chức đại sứ Ukraine tại Anh. Đây là tin trong bản tin trực tiếp của báo Le Monde về tình hình chiến sự Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaluzhny",
+   "Ukraine",
+   "Zelensky",
+   "Anh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "288e07308ee4f8a7",
+  "url": "https://en.yna.co.kr/view/AEN20261219000655315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-19T05:26:38+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Lee asks for U.S. cooperation on nuclear-powered submarines, nuclear energy issues",
+  "title_vi": "Tổng thống Hàn Quốc đề nghị Mỹ hợp tác về tàu ngầm hạt nhân và năng lượng hạt nhân",
+  "summary_vi": "Ngày 19 tháng 12 (giờ Mỹ, theo Yonhap), Tổng thống Hàn Quốc Lee Jae Myung hội đàm với Tổng thống Mỹ Donald Trump tại câu lạc bộ Mar-a-Lago, bang Florida. Ông Lee đề nghị Mỹ quan tâm và hợp tác để thúc đẩy đàm phán về tàu ngầm hạt nhân và quyền sản xuất nhiên liệu hạt nhân. Đây là cuộc gặp thượng đỉnh thứ tư giữa hai nhà lãnh đạo kể từ khi ông Lee nhậm chức. Một quan chức tổng thống cho biết hai bên nhất trí nối lại đàm phán an ninh, dự kiến vào đầu năm tới. Ông Lee cũng đề nghị ông Trump tiếp tục thúc đẩy nối lại đối thoại Mỹ – Triều Tiên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Donald Trump",
+   "Hàn Quốc",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fd726f0011d71a13",
+  "url": "https://thanhnien.vn/3-anh-em-ruot-cam-dau-duong-day-lua-hang-nghin-nguoi-chiem-doat-hang-tram-ti-185261219114740038.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T05:23:00+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "3 anh em ruột cầm đầu đường dây lừa hàng nghìn người, chiếm đoạt hàng trăm tỉ",
+  "title_vi": "3 anh em ruột cầm đầu đường dây lừa hàng nghìn người, chiếm đoạt hàng trăm tỉ đồng",
+  "summary_vi": "Ngày 19 tháng 12, Công an tỉnh Sơn La cho biết đã khởi tố vụ án và 28 bị can về tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử chiếm đoạt tài sản. Đường dây do ba anh em ruột Nguyễn Viết Hải, Nguyễn Viết Hưng và Nguyễn Viết Lợi cầm đầu, giả danh nhân viên giao hàng để lừa hàng nghìn người, chiếm đoạt hàng trăm tỉ đồng. Công an thu giữ 6,7 tỉ đồng, một ô tô và 107 điện thoại, đồng thời đề nghị các bị hại trình báo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Sơn La",
+   "lừa đảo",
+   "giả danh shipper",
+   "khởi tố"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/pha-chuyen-an-lua-dao-bang-thu-doan-gia-danh-nhan-vien-giao-hang-post1155572.vnp",
+    "title_orig": "Phá chuyên án lừa đảo bằng thủ đoạn giả danh nhân viên giao hàng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc983493b6f3f962",
+  "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T05:18:42+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Trump ties future of US troops in South Korea to trade deficit",
+  "title_vi": "Ông Trump gắn tương lai quân Mỹ tại Hàn Quốc với thâm hụt thương mại",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), Tổng thống Mỹ Donald Trump gây sức ép với Tổng thống Hàn Quốc Lee Jae Myung về cán cân thương mại và chi phí đóng quân của Mỹ tại Hàn Quốc. Trước cuộc gặp tại khu nghỉ dưỡng Mar-a-Lago ở Florida, ông Trump dọa rút quân nếu Seoul không trả thêm tiền và không xóa thặng dư thương mại với Mỹ. Phía Seoul cho biết hai nhà lãnh đạo nhất trí tiếp tục tham vấn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Hàn Quốc",
+   "Lee Jae Myung",
+   "quân đội Mỹ",
+   "thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "699366e2c2eb9f40",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMWNnU0U3eXdjdDBIMW5YRnhDMWlkM3MxZTE5dHZyVmljUDFDaEFrWGJNdVJBNThKT1ptX01HanBFZWhENy1saEM5X2RrX1NOSGxCZldnSURqWlVlQlBUZ1ZQZ05NcnJGUmVTYTk0eUUzX1dER0l5ZTllTFh3VUc1NnJvbzFkazJXRUF6OTMtMkFqbTY3MDVOVVkzS1RMM0NOcUVTdjVPaDFXbTNwdUVPT2ZEVUhmQnh2dk9FckRfYnlsZkNZZGpiMVpIVFg4cC1FWTNrdy03dHBPY1A0QnQwOTcycVh0d0pONFBKQUZ4ZEM?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T05:15:00+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Bộ Công Thương hợp nhất quy chuẩn về mức rủi ro chấp nhận được trong hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện",
+  "title_vi": "Bộ Công Thương hợp nhất quy chuẩn về mức rủi ro chấp nhận được trong dầu khí, xăng dầu, hóa chất và nhiệt điện",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Bộ Công Thương hợp nhất quy chuẩn về mức rủi ro chấp nhận được trong hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Công Thương",
+   "quy chuẩn",
+   "dầu khí",
+   "xăng dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "83044ba39a1a468c",
+  "url": "https://thanhnien.vn/ngat-ket-noi-hon-18000-dia-chi-ip-lua-dao-nuoc-ngoai-nham-vao-nguoi-viet-185261218125725305.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T05:11:00+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Ngắt kết nối hơn 18.000 địa chỉ IP lừa đảo nước ngoài nhắm vào người Việt",
+  "title_vi": "Ngắt kết nối hơn 18.000 địa chỉ IP lừa đảo nước ngoài nhắm vào người Việt",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Meta Việt Nam công bố kết quả chiến dịch phối hợp sau Tuần lễ Phối hợp chống lừa đảo lần thứ năm tại Bangkok, Thái Lan. Meta, Microsoft, LinkedIn cùng cảnh sát Thái Lan, FBI và các đối tác đã ngắt kết nối hơn 18.000 địa chỉ IP của các trung tâm lừa đảo ở Myanmar. Meta gỡ hơn 245.000 tài khoản liên quan, các bên phong tỏa tài sản mã hóa khoảng 6,8 triệu USD và bắt giữ 50 đối tượng. Phần lớn đường dây nhắm vào người dùng tại Việt Nam và 11 quốc gia, vùng lãnh thổ khác.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "lừa đảo",
+   "Myanmar",
+   "Thái Lan",
+   "địa chỉ IP"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c047ad4303718dce",
+  "url": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T05:00:29+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Entre la France et Israël, l’amorce d’un dégel diplomatique",
+  "title_vi": "Pháp và Israel bắt đầu làm ấm lại quan hệ ngoại giao",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Ngoại trưởng Pháp Jean-Noël Barrot có chuyến thăm Israel kéo dài 48 giờ. Paris không đặt điều kiện tiên quyết, kể cả về vấn đề Palestine, cho việc nối lại đối thoại với Israel sau khi chính phủ của ông Eisenkot lên nắm quyền.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Israel",
+   "Jean-Noël Barrot",
+   "Eisenkot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "840bc3802673fb69",
   "url": "https://tuoitre.vn/hon-70-nguoi-nop-thue-phai-xin-xac-nhan-hai-quan-du-khong-xuat-nhap-khau-100261219113522069.htm",
   "source_id": "tuoitre",
@@ -38,6 +378,125 @@
    "khí tượng"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ab3eb80835baca95",
+  "url": "https://www.vietnamplus.vn/hai-nha-sang-lap-anthropic-duoc-vinh-danh-la-nhan-vat-cua-nam-post1155574.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T04:59:06+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Hai nhà sáng lập Anthropic được vinh danh là Nhân vật của năm",
+  "title_vi": "Hai nhà sáng lập Anthropic được Financial Times vinh danh Nhân vật của năm 2026",
+  "summary_vi": "Ngày 18 tháng 12, tờ Financial Times của Anh vinh danh hai anh em Dario Amodei và Daniela Amodei, đồng sáng lập công ty Anthropic của Mỹ, là Nhân vật của năm 2026. Anthropic thành lập năm 2021 và đã trở thành đối thủ lớn của OpenAI và Google với dòng mô hình AI Claude. Hồi tháng 11, công ty thực hiện đợt phát hành cổ phiếu lần đầu ra công chúng lớn nhất từ trước đến nay, trị giá chào bán 93,5 tỷ USD. Ngày 10 tháng 12, tạp chí TIME cũng chọn ông Dario Amodei là Nhân vật của năm 2026.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Dario Amodei",
+   "Daniela Amodei",
+   "Financial Times",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e11bc0f202b3fae0",
+  "url": "https://www.vietnamplus.vn/dien-van-cua-tong-bi-thu-chu-tich-nuoc-to-lam-tai-le-ky-niem-80-nam-ngay-toan-quoc-khang-chien-post1155571.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T04:58:46+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Diễn văn của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+  "title_vi": "Diễn văn của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Lễ kỷ niệm 80 năm Ngày Toàn quốc kháng chiến",
+  "summary_vi": "Sáng 19 tháng 12, tại Hà Nội, lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 – 19/12/2026) được tổ chức trọng thể. Tổng Bí thư, Chủ tịch nước Tô Lâm dự và đọc diễn văn. Ông nhấn mạnh quyết tâm phát huy tinh thần Ngày Toàn quốc kháng chiến trong xây dựng, bảo vệ và phát triển đất nước.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Toàn quốc kháng chiến",
+   "Hà Nội",
+   "kỷ niệm 80 năm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dc86db193ee1e942",
+  "url": "https://tass.com/politics/2238235",
+  "source_id": "tass",
+  "published_at": "2026-12-19T04:57:47+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Some of Russia’s neighbors say ready to host nuclear weapons — diplomat",
+  "title_vi": "Thứ trưởng Ngoại giao Nga: một số nước láng giềng sẵn sàng đặt vũ khí hạt nhân",
+  "summary_vi": "Ngày 19 tháng 12, Thứ trưởng Ngoại giao Nga Mikhail Galuzin nói với hãng TASS rằng một số nước láng giềng của Nga đã tuyên bố sẵn sàng tiếp nhận vũ khí hạt nhân trên lãnh thổ. Ông cũng nói liên minh NATO không giấu kế hoạch biến biển Baltic thành \"hồ nội địa\" của NATO.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Galuzin",
+   "NATO",
+   "vũ khí hạt nhân",
+   "biển Baltic"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f5fa177c4d6163b1",
+  "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T04:57:37+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Rubio clears way to deport Somali refugees without permanent residence",
+  "title_vi": "Ngoại trưởng Mỹ Rubio mở đường trục xuất người tị nạn Somalia chưa có thẻ thường trú",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Bộ Ngoại giao Mỹ coi những người tị nạn Somalia không có thẻ xanh là mối đe dọa tiềm tàng với an ninh quốc gia. Ngoại trưởng Marco Rubio mở đường để trục xuất nhóm này khỏi Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rubio",
+   "Somalia",
+   "người tị nạn",
+   "Mỹ",
+   "trục xuất"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+    "title_orig": "Rubio lays groundwork to deport Somali refugees from US"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1f4d8e9ebea376ad",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T04:52:27+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Hopes fade for survivors of India coal mine blast with 42 dead",
+  "title_vi": "Hy vọng mong manh cho người sống sót sau vụ nổ mỏ than ở Ấn Độ, 42 người chết",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hy vọng tìm thấy người sống sót sau vụ nổ tại một mỏ than ở Ấn Độ đang mờ dần. Số người chết đã lên đến 42.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "mỏ than",
+   "nổ",
+   "thương vong"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -103,6 +562,28 @@
    "đại sứ Mỹ"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0501faa4f3e0a9a8",
+  "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-19T04:45:01+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+  "title_vi": "Chính phủ Tây Ban Nha gộp các biện pháp kinh tế còn lại vào một sắc lệnh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Chính phủ Tây Ban Nha đang chuyển giao quyền lực chuẩn bị gộp các biện pháp bảo vệ kinh tế còn tồn đọng vào một sắc lệnh luật về \"biện pháp khẩn cấp\" vào thứ Hai tới. Gói này gồm việc gia hạn các lá chắn chống phá sản và chống thâu tóm. Quốc hội mới, nơi đảng PP và Vox chiếm đa số, sẽ phải phê chuẩn sắc lệnh này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "sắc lệnh luật",
+   "PP",
+   "Vox"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false,
   "story": null,
@@ -1155,6 +1636,11 @@
     "source_id": "vnexpress",
     "url": "https://vnexpress.net/day-nha-do-sap-tro-khung-sau-vu-chay-o-can-tho-5157838.html",
     "title_orig": "Dãy nhà đổ sập, trơ khung sau vụ cháy ở Cần Thơ"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chay-7-can-nha-lien-ke-o-can-tho-tim-thay-thi-the-2-nan-nhan-post1155579.vnp",
+    "title_orig": "Cháy 7 căn nhà liền kề ở Cần Thơ, tìm thấy thi thể 2 nạn nhân"
    }
   ],
   "focus": false,
@@ -1984,6 +2470,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7aee3a9cafd3336b",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T00:33:43+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Russia accuses Ukraine of Black Sea escalation",
+  "title_vi": "Nga cáo buộc Ukraine leo thang ở Biển Đen",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Nga cáo buộc Ukraine leo thang căng thẳng ở Biển Đen.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Biển Đen"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -2836,6 +3343,28 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "030a0b4b4819c89b",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWpHZm11dEM4MFktU1c0RzBIVTJnVVNjSmIzYnhTTEt3OG9yVWZxVHhZeW02dlhDTTZpMXp1dmxYSkVBRzZDRWNJdEFpMkdRc2VVZ3diaU9JUmZucGpKc1g2Z1VQeGRseVUxcENpOE5zRHJnd0I5SlBlZ0Z0TU94dVdKcVRLYVFoeFdyVGxNQXVma0gyQnZyWngyeWVyMlNOYTJIRjN3TnJUcHZidHdZRG5vNkFNd2JkdTU1azF2cDBfRkhjTnRDQlUzX2JSZw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T22:37:28+00:00",
+  "fetched_at": "2026-12-19T06:27:28.777037+00:00",
+  "title_orig": "Trump administration maintains oil, gas leasing ban near New Mexico's Chaco Canyon",
+  "title_vi": "Chính quyền Trump giữ lệnh cấm cho thuê khai thác dầu khí gần Chaco Canyon ở New Mexico",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, chính quyền Tổng thống Trump giữ nguyên lệnh cấm cho thuê khai thác dầu khí gần khu Chaco Canyon ở bang New Mexico, Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Chaco Canyon",
+   "New Mexico",
+   "dầu khí"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -3719,7 +4248,13 @@
    "Trump"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
+    "title_orig": "US judge bars use of Guantanamo to hold immigrants awaiting deportation"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

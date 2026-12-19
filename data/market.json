@@ -269,7 +269,7 @@
   "buy": 25840.0,
   "transfer": 25870.0,
   "sell": 26250.0,
-  "as_of": "12/19/2026 11:54:08 AM"
+  "as_of": "12/19/2026 1:26:45 PM"
  },
  "next_cycle": "2026-12-24",
  "sources": {
@@ -277,7 +277,7 @@
   "fx": "Vietcombank",
   "retail": "tự đọc từ bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-19T04:59:20.492286+00:00",
+ "updated_at": "2026-12-19T06:27:28.777037+00:00",
  "retail": {
   "effective": "2026-12-18T00:00:00+07:00",
   "items": [
