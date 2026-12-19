@@ -1,5 +1,260 @@
 [
  {
+  "id": "f6a2cf36b27d26a6",
+  "url": "https://vtv.vn/cuba-dat-muc-tieu-phuc-hoi-kinh-te-nam-2027-100261219064911194.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T08:27:30.709860+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Cuba đặt mục tiêu phục hồi kinh tế năm 2027",
+  "title_vi": "Cuba đặt mục tiêu phục hồi kinh tế năm 2027",
+  "summary_vi": "Ngày 18 tháng 12, Chính phủ Cuba công bố kế hoạch kinh tế năm 2027 với mục tiêu tăng trưởng khoảng 2%. Theo Bộ trưởng Kinh tế, năm 2026 nước này chỉ có khoảng 7% lượng nhiên liệu cần thiết, du lịch chỉ đạt khoảng 30% lượng khách dự kiến và 73% khách sạn phải ngừng hoạt động. Kế hoạch ưu tiên khôi phục hệ thống điện, phát triển năng lượng tái tạo, tăng sản xuất lương thực và giảm phụ thuộc hàng nhập khẩu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cuba",
+   "kinh tế",
+   "năng lượng",
+   "kế hoạch 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3b217a6d67db3460",
+  "url": "https://www.vietnamplus.vn/my-cac-doanh-nghiep-nho-co-co-hoi-nhan-lai-hang-chuc-ty-usd-tien-thue-post1155595.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T08:01:15+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Mỹ: Các doanh nghiệp nhỏ có cơ hội nhận lại hàng chục tỷ USD tiền thuế",
+  "title_vi": "Mỹ: doanh nghiệp nhỏ có thể nhận lại tới hàng chục tỷ USD tiền thuế",
+  "summary_vi": "Ngày 18 tháng 12, chính quyền Tổng thống Donald Trump đồng ý bắt đầu xử lý các khoản hoàn thuế cho nhà nhập khẩu nhỏ chưa được hoàn trả đối với thuế quan mà Tòa án Tối cao xác định là thu trái phép. Thẩm phán Richard Eaton yêu cầu cập nhật hệ thống hoàn thuế điện tử và mở cho thêm nhà nhập khẩu trong vòng 60 ngày. Phán quyết có thể giúp họ thu hồi tới 30 tỷ USD. Tính đến ngày 24 tháng 11, Mỹ đã hoàn 138 tỷ USD trong khoảng 166 tỷ USD thuế bị xác định là thu trái phép.",
+  "category": "kinh-te",
+  "keywords": [
+   "hoàn thuế",
+   "IEEPA",
+   "Richard Eaton",
+   "Tòa án Tối cao Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "81cd5a34e167b91a",
+  "url": "https://www.vietnamplus.vn/lam-dong-khan-truong-lam-duong-tam-khoi-phuc-luu-thong-quoc-lo-28-post1155596.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T08:01:10+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Lâm Đồng khẩn trương làm đường tạm, khôi phục lưu thông Quốc lộ 28",
+  "title_vi": "Lâm Đồng khẩn trương làm đường tạm, khôi phục lưu thông Quốc lộ 28",
+  "summary_vi": "Ngày 19 tháng 12, Ban Quản lý dự án đầu tư xây dựng số 3 tỉnh Lâm Đồng cho biết đang thi công khắc phục sụt lún, sạt trượt tại Km136+800 đến Km136+900 trên Quốc lộ 28, đoạn qua xã Phúc Thọ Lâm Hà. Đơn vị làm đường tạm, phấn đấu cơ bản thông tuyến trước ngày 1 tháng 1 năm 2027. Để xử lý lâu dài, tỉnh đầu tư khoảng 150 tỷ đồng xây cầu cạn dài 138 mét, thời gian thực hiện 6 tháng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lâm Đồng",
+   "Quốc lộ 28",
+   "sạt lở",
+   "cầu cạn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4a1e80b558671f6f",
+  "url": "https://www.scmp.com/week-asia/politics/article/3378694/why-turkey-and-central-asia-are-joining-us-backed-route-around-russia-and-iran",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T08:00:13+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Why Turkey and Central Asia are joining a US-backed route around Russia and Iran",
+  "title_vi": "Thổ Nhĩ Kỳ và Trung Á tham gia tuyến vận tải do Mỹ hậu thuẫn, tránh Nga và Iran",
+  "summary_vi": "Ngày 15 tháng 12 (giờ Mỹ), Tổng thống Thổ Nhĩ Kỳ Recep Tayyip Erdogan ký Tuyên bố Hiệp định TRIPP tại lễ bên lề thượng đỉnh G20 ở Florida. TRIPP là Tuyến đường Trump vì Hòa bình và Thịnh vượng Quốc tế, nhằm chấm dứt ba thập kỷ chiến tranh ở Nam Kavkaz. Hai nền kinh tế lớn nhất Trung Á cũng tham gia. Giới phân tích cho rằng điều này có thể thay đổi chính trị và kinh tế khu vực vốn bị Nga chi phối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thổ Nhĩ Kỳ",
+   "Trung Á",
+   "TRIPP",
+   "Erdogan",
+   "Nam Kavkaz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bd0989e7341be64e",
+  "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-nhom-doanh-nghiep-xang-dau-lo-nguy-co-dut-gay-nguon-cung-20261219141657328.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T08:00:03+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Nguyên nhân nhóm doanh nghiệp xăng dầu lo nguy cơ đứt gãy nguồn cung",
+  "title_vi": "Doanh nghiệp xăng dầu lo nguy cơ đứt gãy nguồn cung vì dự thảo nghị định",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nhóm thương nhân phân phối xăng dầu đã có văn bản kiến nghị ngày 17 tháng 12 về dự thảo nghị định kinh doanh xăng dầu. Họ cho rằng quy định chưa cho phép các thương nhân phân phối mua bán xăng dầu với nhau, trừ một số trường hợp đặc biệt, có thể gây đứt gãy chuỗi cung ứng. Cả nước hiện có khoảng 11.000 thương nhân phân phối. Nhóm này đề nghị sửa khoản 4, khoản 5 Điều 18 và rà soát đồng bộ các điều liên quan.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "thương nhân phân phối",
+   "dự thảo nghị định",
+   "nguồn cung"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWi1KUzVNOEJYQzBQUmNQcmpza2NiQmN0WjhSVXY3UXVTWHZ5TW5GU0hsRmEwVHkyRkFzbF96WkxJTE0tWDdBVV94blRySWMtdHJqc3BDWTFuWnN1b1NoS1BXNDRSWXcwQVF1VE84UzR3VnpRSnllMVZoRzNLdVkwaFpWT1BBc2NGSjFLVnRWRHg5ck4tWjNLbTVVbU8?oc=5",
+    "title_orig": "Nhóm doanh nghiệp phân phối xăng dầu kiến nghị giữ quyền mua bán với nhau"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "db367cb466185406",
+  "url": "https://thanhnien.vn/khoi-cong-nha-may-dien-gio-hon-1389-ti-dong-tai-quang-tri-185261219135126819.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T07:52:00+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Khởi công nhà máy điện gió hơn 1.389 tỉ đồng tại Quảng Trị",
+  "title_vi": "Khởi công nhà máy điện gió hơn 1.389 tỉ đồng tại Quảng Trị",
+  "summary_vi": "Ngày 19 tháng 12, tại xã Hướng Phùng, tỉnh Quảng Trị, Công ty cổ phần SCI Quảng Trị khởi công Nhà máy điện gió SCI Hướng Việt. Dự án có tổng vốn hơn 1.389 tỉ đồng, công suất 26 MW, gồm 6 tuabin gió của hãng Vestas, Đan Mạch. Nhà máy dự kiến cung cấp khoảng 82,42 triệu kWh điện mỗi năm và được yêu cầu đưa vào hoạt động trước tháng 8 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Quảng Trị",
+   "điện gió",
+   "SCI Quảng Trị",
+   "khởi công"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/quang-tri-khoi-cong-nha-may-dien-gio-von-dau-tu-hon-1300-ty-dong-post1155592.vnp",
+    "title_orig": "Quảng Trị khởi công nhà máy điện gió vốn đầu tư hơn 1.300 tỷ đồng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fdea1425e6f1d396",
+  "url": "https://www.vietnamplus.vn/nha-trang-don-duong-cho-viec-truc-xuat-hang-nghin-nguoi-ti-nan-somalia-post1155590.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T07:50:20+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Nhà Trắng \"dọn đường\" cho việc trục xuất hàng nghìn người tị nạn Somalia",
+  "title_vi": "Nhà Trắng mở đường trục xuất hơn 4.440 người tị nạn Somalia",
+  "summary_vi": "Ngày 18 tháng 12, Nhà Trắng thông báo chấm dứt quy chế tị nạn với nhóm công dân Somalia chưa có quy chế thường trú nhân tại Mỹ. Quyết định mở đường cho Bộ An ninh Nội địa tiến hành thủ tục trục xuất hơn 4.440 người. Ngoại trưởng Marco Rubio cho rằng việc để họ tiếp tục cư trú có thể gây hậu quả nghiêm trọng cho chính sách đối ngoại và lợi ích quốc gia Mỹ. Quyết định không áp dụng trực tiếp với người đã có thẻ thường trú hoặc đã nhập quốc tịch Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Somalia",
+   "người tị nạn",
+   "trục xuất",
+   "Marco Rubio"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4a3214b21c5fd744",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T07:50:05+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+  "title_vi": "Giới trẻ lo trí tuệ nhân tạo cướp việc, ngày càng có thêm bằng chứng cho thấy lo ngại có cơ sở",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hãng tin Reuters cho biết người trẻ lo sợ trí tuệ nhân tạo đang lấy mất việc làm của họ. Theo tiêu đề bài, ngày càng có nhiều bằng chứng cho thấy nỗi lo này là có cơ sở.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "việc làm",
+   "người trẻ",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "41298dc545b14c33",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmdqanltR3E5ODVqal81ZnBJRjdvZDRON0J3Vy1SRXJYSEdJMThGSzBMV1IwN1BMWFE1dDFRSElRSEo5ZnNJVUpiUXRjTXQ3TndHQVlkV1NxWVR2Y3VpdGY2RjNvV2hSUXpmQjFtdDIxaE1WX0puUm42ak1pS2JyNl9FUC1valFod2VPSExLTGlRak5BU2hzbGhsTFhLbDhjcUZiWTkyY1Q0QjlZVXktWlRPai0xc3hlNnpmcHRRazNKMlZJN3R3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T07:50:00+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Giá xăng dầu hôm nay chiều 19/12: Cập nhật bảng giá mới nhất, xăng E10 neo mức thấp",
+  "title_vi": "Giá xăng dầu chiều 19/12: cập nhật bảng giá mới, xăng E10 ở mức thấp",
+  "summary_vi": "Theo tin đăng chiều 19 tháng 12, bài báo cập nhật bảng giá xăng dầu trong nước, trong đó xăng E10 neo ở mức thấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "bảng giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "1a4242b8b39549db",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T07:34:49+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+  "title_vi": "Bà Meloni đòi quy tắc mới có lợi cho động cơ nhiệt để thông qua thỏa thuận \"sản xuất tại châu Âu\"",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, để thông qua thỏa thuận ưu tiên hàng châu Âu trong một số ngành công nghiệp, 27 nước EU có thể cho phép bán xe mới dùng động cơ nhiệt chạy nhiên liệu sinh học, như yêu cầu của Thủ tướng Ý Giorgia Meloni. Tổ chức phi chính phủ Transport & Environment gọi đây là \"dự án điên rồ\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Giorgia Meloni",
+   "EU",
+   "động cơ nhiệt",
+   "made in Europe"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c37139b02532bbea",
+  "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+  "source_id": "france24",
+  "published_at": "2026-12-19T07:29:50+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+  "title_vi": "Pháp triển khai 70.000 cảnh sát trước nguy cơ tái diễn bất ổn như ngày 17 tháng 10",
+  "summary_vi": "Ngày 19 tháng 12, Pháp đón làn sóng biểu tình mới với 70.000 cảnh sát và hiến binh được triển khai trên cả nước, vì lo ngại lặp lại bạo lực của các cuộc biểu tình ngày 17 tháng 10. Tại Paris, nhà chức trách dự kiến có 15.000 đến 30.000 người tham gia. Biểu tình bị cấm ở trung tâm thành phố và trung tâm mua sắm. Bộ trưởng Nội vụ Laurent Nuñez chỉ trích giọng điệu \"nổi dậy\" của ban tổ chức và cảnh báo lực lượng an ninh sẽ không nhượng bộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "biểu tình",
+   "Laurent Nuñez",
+   "cảnh sát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c06e4c2acfbd8a84",
   "url": "https://vtv.vn/cai-tao-khu-sac-xe-dien-tai-chung-cu-6-thang-co-du-de-go-nhung-nut-that-100261219092811764.htm",
   "source_id": "vtv",
@@ -155,6 +410,28 @@
   "perspectives": null
  },
  {
+  "id": "9d74add09bf534e2",
+  "url": "https://tass.com/economy/2238257",
+  "source_id": "tass",
+  "published_at": "2026-12-19T07:27:10+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+  "title_vi": "Nga và Trung Quốc phát triển các dự án khí đốt mới",
+  "summary_vi": "Ngày 19 tháng 12, Đại sứ Nga tại Trung Quốc Igor Morgulov nói với báo Hoàn Cầu thời báo rằng hai nước đang thúc đẩy các dự án khí tự nhiên quy mô lớn mới để củng cố quan hệ đối tác năng lượng. Ông không nêu chi tiết. Ông cho biết Nga là nhà cung cấp dầu và khí lớn nhất của Trung Quốc, và hợp tác đã mở rộng sang tổ hợp chế biến khí, điện hạt nhân và năng lượng tái tạo.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Trung Quốc",
+   "khí đốt",
+   "Igor Morgulov"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f263cee6080fc604",
   "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
   "source_id": "scmp",
@@ -171,7 +448,18 @@
    "cứu hộ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/hy-vong-can-dan-sau-vu-no-mo-than-o-an-do-100261219065709058.htm",
+    "title_orig": "Hy vọng cạn dần sau vụ nổ mỏ than ở Ấn Độ"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+    "title_orig": "‘I just want my son’: Families of Indian miners reject compensation offer"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -194,6 +482,28 @@
   "importance": 2,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3294a796f868728f",
+  "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T07:17:08+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "UN extends peacekeeping mission in DR Congo for a year",
+  "title_vi": "Liên Hợp Quốc gia hạn thêm một năm phái bộ gìn giữ hòa bình tại CHDC Congo",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Liên Hợp Quốc gia hạn phái bộ gìn giữ hòa bình tại Cộng hòa Dân chủ Congo thêm một năm. Nghị quyết do Pháp dẫn dắt kêu gọi các nhóm vũ trang ngừng bạo lực ở miền đông nước này và yêu cầu Rwanda rút quân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "CHDC Congo",
+   "gìn giữ hòa bình",
+   "Rwanda"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -437,7 +747,13 @@
    "Jeanne Shaheen"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+    "title_orig": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -571,6 +887,27 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "0fc5f430cc27733b",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ2RBNUxDRXg3TXcyUFpMUUdCbElxR3ZBZm1EcU5nQ2ZDSDk1bGN2Uy1aSnFuakZmVlVhblJqelBYVEFJVDFDd0VxZ3VfV2I2azJuZTUyWjMxY3hKcnp0SEhSZW9SMVI0VUNva3lOcjlsOF80azBDTTlzQ0lrUlpPa1hKeTAzSVQ0S0x6RzR3VWJRdllxaUNtdEZoblZoUzkzemIxU1J1T25FeGp2eTVnVi0wZTJ1eEdLWEUwcnRhTjNycVE2eTF0b2tZQ01TZw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T06:06:20+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Cục trưởng Cục Thị trường trong nước thông tin về dự thảo Nghị định kinh doanh xăng dầu",
+  "title_vi": "Cục trưởng Cục Thị trường trong nước thông tin về dự thảo Nghị định kinh doanh xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Cục trưởng Cục Thị trường trong nước đã thông tin về dự thảo Nghị định kinh doanh xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "dự thảo nghị định",
+   "Cục Thị trường trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -866,6 +1203,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "68389bd0f707dd44",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjVTdVhyT1NfdHU5TWpOUllnY1VUY0hLVHRoZU1ZX2FNS0tSVUNqN2ozTTcxY085VUl5ZmtqNmtlM1RSeTlfOG44SUw2NVBpYVFISE9IMUhkYXh5QkMyY0RxTUh1NW5aRVpwbXM3YzQyc0VaaVZtbE9ROExFU0NTSmlCNGpTLTZXVnBHVWFYbUd6OHgyZVJiOFlkSzVWZ29LMjdjWUZCODdidTFyb2t6SjJIbXZNMGo5NHU0?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-19T05:00:20+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Inside the Trump administration security scramble amid threats of an Iranian attack in DC",
+  "title_vi": "Chính quyền ông Trump gấp rút siết an ninh trước đe dọa tấn công từ Iran tại Washington",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, CNN đưa tin về việc chính quyền Tổng thống Donald Trump khẩn trương tăng cường an ninh trước những đe dọa về một vụ tấn công của Iran ở thủ đô Washington.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "Washington",
+   "an ninh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -2119,6 +2478,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-le-ky-niem-cap-quoc-gia-80-nam-ngay-toan-quoc-khang-chien-100261219111257525.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự Lễ kỷ niệm cấp quốc gia 80 năm Ngày Toàn quốc kháng chiến"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/hiep-hoi-nguoi-viet-nam-vung-kansai-to-chuc-ky-niem-80-nam-ngay-toan-quoc-khang-chien-185261219135441737.htm",
+    "title_orig": "Hiệp hội Người Việt Nam vùng Kansai tổ chức kỷ niệm 80 năm Ngày Toàn quốc kháng chiến"
    }
   ],
   "focus": false,
@@ -2408,6 +2772,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2238223",
     "title_orig": "Guyanese diplomat Catherine Pollard may become acting UN head — source"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/uno-generalsekretaer-verwaltungsexpertin-aus-guyana-koennte-vorlaeufig-uno-fuehren-a-1ef9fce5-5041-4f67-bbb3-24011d4305a0#ref=rss",
+    "title_orig": "Uno-Generalsekretär: Verwaltungsexpertin aus Guyana könnte vorläufig Uno führen"
    }
   ],
   "focus": false,
@@ -4244,6 +4613,27 @@
   "perspectives": null
  },
  {
+  "id": "f103dc91904aafa9",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMm9nUUVDTWFWVmVUMjVzeG4wMWJJZXVvVUVobEZNOUV6cllqaEU3M09zRW5EeF83SWxnclQ2ejh5Y1RqdDd2Q0Nnd0VabnZFX2hLbF9Ma2g1eURPdmxaNlRLYXBGV295NnEycktpNjhrYmVDLWtXRk1BSHNJOUotTGJZSF9tU2dzWWYybHZvX3A0dmhncEUwQTdFZnc4d2cxeUVmdkw3NU5YU0FfT3c?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T21:49:43+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "North Korea says it convened key party plenary meeting",
+  "title_vi": "Triều Tiên cho biết đã họp hội nghị toàn thể quan trọng của đảng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Triều Tiên thông báo đã triệu tập một hội nghị toàn thể quan trọng của đảng cầm quyền. Tin đăng trên Reuters chỉ có tiêu đề, chưa nêu thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "hội nghị toàn thể",
+   "đảng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "947b0acc6d448103",
   "url": "https://en.yna.co.kr/view/AEN20261219001200315",
   "source_id": "yonhap",
@@ -4411,6 +4801,28 @@
   "importance": 6,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "655f3f10d3acf148",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlloOFFBa2NiMXdkVGRCUGFfS1ZUNGFFd09LZWlzOXdIYzRpOWM3MkhTU1A0UzZIOUNhUUUxLUtkN25JQ1RMTlA4VmJrR2ZxTk1lMDZLUkNZa2lueXpRSGdzTDM5WllESmZUQTV6UmI1SDI2LW9LLWFGaXh1SFpmdWhxbVBnV19HTzRpa3JScEw2eTl1THB2UXhISTBrcWYxWUh6dXUwc191c05iUjByb0lkeWtHeHpF?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T21:19:27+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "US EPA finalizes rules easing Biden-era heavy-truck requirements",
+  "title_vi": "Cơ quan Bảo vệ Môi trường Mỹ hoàn tất quy định nới lỏng yêu cầu với xe tải hạng nặng thời ông Biden",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12 (giờ Việt Nam), Cơ quan Bảo vệ Môi trường Mỹ đã hoàn tất các quy định nới lỏng yêu cầu đối với xe tải hạng nặng được đặt ra thời chính quyền ông Biden. Tin của Reuters chỉ có tiêu đề, chưa nêu thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "EPA",
+   "xe tải hạng nặng",
+   "khí thải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -5020,6 +5432,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "319933ba7809c416",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-18T19:28:26+00:00",
+  "fetched_at": "2026-12-19T08:27:29.047674+00:00",
+  "title_orig": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say",
+  "title_vi": "Mất điện ở Crimea, Kherson và Zaporizhzhia do Nga kiểm soát",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, các quan chức cho biết xảy ra mất điện tại bán đảo Crimea bị Nga sáp nhập, cùng các khu vực Kherson và Zaporizhzhia do Nga kiểm soát. Tin của Reuters chỉ có tiêu đề, chưa nêu thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Crimea",
+   "Kherson",
+   "Zaporizhzhia",
+   "mất điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
