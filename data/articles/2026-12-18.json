@@ -1063,7 +1063,13 @@
    "phong tỏa"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/iran-de-nghi-5-nuoc-a-rap-boi-thuong-thiet-hai-do-xung-dot-20261219174649701.htm",
+    "title_orig": "Iran đề nghị 5 nước Ả rập bồi thường thiệt hại do xung đột"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
@@ -1518,6 +1524,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/nhat-ban-canh-bao-nguy-co-sieu-dong-dat-khuyen-cao-nguoi-dan-de-phong-trong-mot-tuan-toi-100261219145634883.htm",
     "title_orig": "Nhật Bản cảnh báo nguy cơ siêu động đất, khuyến cáo người dân đề phòng trong một tuần tới"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/nhat-ban-canh-bao-nguy-co-xay-ra-dong-dat-lon-100261219165114845.htm",
+    "title_orig": "Nhật Bản cảnh báo nguy cơ xảy ra động đất lớn"
    }
   ],
   "focus": false,

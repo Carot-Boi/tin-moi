@@ -1,5 +1,475 @@
 [
  {
+  "id": "35ea4d2e7fa2fb06",
+  "url": "https://vtv.vn/na-uy-thu-nghiem-trung-tam-du-lieu-noi-chay-bang-dien-gio-100261219135256923.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T12:27:32.392128+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Na Uy thử nghiệm trung tâm dữ liệu nổi chạy bằng điện gió",
+  "title_vi": "Na Uy thử nghiệm trung tâm dữ liệu nổi chạy bằng điện gió",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Na Uy sắp thử nghiệm một trung tâm dữ liệu nổi dùng điện gió ngoài khơi và nước biển để làm mát. Trung tâm do công ty khởi nghiệp Aikido của Mỹ phát triển, nguyên mẫu đang được lắp ráp tại bang Louisiana và dự kiến đưa tới vùng biển Na Uy vào cuối tháng 12. Hệ thống sẽ vận hành thử trong hai năm. Một số tổ chức môi trường bày tỏ lo ngại, còn Aikido cho rằng sáng kiến giúp giải quyết bài toán địa điểm và nguồn điện.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Na Uy",
+   "Aikido",
+   "trung tâm dữ liệu",
+   "điện gió"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de88d28a1c37dbab",
+  "url": "https://vtv.vn/trung-quoc-phan-doi-chien-luoc-an-ninh-moi-cua-nhat-ban-100261219130255081.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T12:27:32.392128+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Trung Quốc phản đối chiến lược an ninh mới của Nhật Bản",
+  "title_vi": "Trung Quốc phản đối chiến lược an ninh mới của Nhật Bản",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Trung Quốc phản đối việc Nhật Bản điều chỉnh ba văn kiện an ninh quốc gia. Bộ Ngoại giao Trung Quốc cho rằng việc mở rộng năng lực quân sự mang tính tấn công đi ngược cam kết phòng vệ và đe dọa hòa bình khu vực. Nội các Nhật Bản đã thông qua kế hoạch chi 66.000 tỷ yên, tương đương 410 tỷ USD, cho quốc phòng trong 5 năm tới, tăng 54% so với kế hoạch trước. Tổng chi tiêu liên quan quốc phòng và an ninh dự kiến đạt mức tương đương 3% GDP vào năm 2031.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "quốc phòng",
+   "an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a21d545886023656",
+  "url": "https://vtv.vn/de-xuat-giam-tuoi-cap-bang-lai-xe-nang-tuoi-lam-viec-toi-da-voi-tai-xe-xe-khach-100261219164339121.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T12:27:32.392128+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Đề xuất giảm tuổi cấp bằng lái xe, nâng tuổi làm việc tối đa với tài xế xe khách",
+  "title_vi": "Đề xuất giảm tuổi cấp bằng lái xe, nâng tuổi làm việc tối đa của tài xế xe khách",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Cục Cảnh sát giao thông dự kiến đề xuất giảm 1 đến 2 tuổi cấp giấy phép lái xe ở một số hạng khi sửa đổi, bổ sung Luật Trật tự, an toàn giao thông đường bộ năm 2024. Cụ thể, hạng C và BE giảm từ 21 xuống 20 tuổi; hạng D1, D2, C1E, CE giảm từ 24 xuống 22 tuổi; hạng D, D1E, D2E, DE giảm từ 27 xuống 25 tuổi. Cục cũng dự kiến đề xuất nâng tuổi làm việc tối đa của tài xế xe trên 29 chỗ, xe buýt và xe giường nằm, thay cho mức 57 tuổi với nam và 55 tuổi với nữ hiện nay, theo quy định về độ tuổi lao động.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục CSGT",
+   "giấy phép lái xe",
+   "tài xế xe khách",
+   "Luật Trật tự an toàn giao thông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a554449c3ee8f0c5",
+  "url": "https://tuoitre.vn/xe-dien-vespa-lo-dien-o-viet-nam-sap-ra-mat-voi-gia-du-kien-ngang-ban-xang-100261219120602601.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T12:27:31.062150+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Xe điện Vespa lộ diện ở Việt Nam, sắp ra mắt với giá dự kiến ngang bản xăng?",
+  "title_vi": "Xe điện Vespa lộ diện ở Việt Nam, giá dự kiến ngang bản xăng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hình ảnh xe được cho là Vespa điện xuất hiện trên đường phố Hà Nội, cho thấy hãng Piaggio có thể sắp bán xe máy điện tại Việt Nam. Hai mẫu Primavera Elettrica và Sprint Elettrica có giá dự kiến lần lượt 83 đến 84 triệu đồng và 88 triệu đồng, đợt đầu khoảng 200 chiếc, dự kiến về đại lý trong tháng 12. Giá này không chênh nhiều so với bản xăng, hiện từ 80 đến 84,2 triệu đồng với Primavera và từ 85,9 triệu đồng với Sprint. Xe có động cơ đặt trong bánh sau, khác bản châu Âu, và tốc độ tối đa theo một đại lý có thể đạt 80 km/h.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Vespa",
+   "xe máy điện",
+   "Piaggio",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eb990dfd4c0a7f94",
+  "url": "https://tuoitre.vn/vietjet-don-14-tau-bay-trong-14-ngay-sap-mo-wifi-starlink-mien-phi-100261219175734685.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T12:27:31.062150+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Vietjet đón 14 tàu bay trong 14 ngày, sắp mở wifi Starlink miễn phí",
+  "title_vi": "Vietjet đón 14 tàu bay trong 14 ngày, sắp mở wifi Starlink miễn phí",
+  "summary_vi": "Chiều 19 tháng 12, chiếc Airbus A330neo đầu tiên của Vietjet hạ cánh xuống sân bay Tân Sơn Nhất, cùng ngày có 4 chiếc A321neo ACF về Nội Bài. Trong 14 ngày kể từ 19 tháng 12, hãng sẽ nhận 14 máy bay gồm 2 chiếc A330neo, 6 chiếc A321neo ACF và 6 chiếc Boeing 737-8. Bà Nguyễn Thị Phương Thảo, Chủ tịch hội đồng quản trị, gọi đây là chiến dịch tiếp nhận tàu bay lớn nhất từ trước tới nay của hãng. Các máy bay phục vụ cao điểm Tết Nguyên đán 2027 và mở rộng mạng bay quốc tế.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vietjet",
+   "A330neo",
+   "Tân Sơn Nhất",
+   "Tết 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1a854ae7292fdef4",
+  "url": "https://tuoitre.vn/chinh-quyen-tong-thong-trump-chuan-bi-cho-cuoc-chien-phap-ly-ve-ho-so-epstein-100261219132438235.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T12:27:31.062150+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Chính quyền Tổng thống Trump chuẩn bị cho cuộc chiến pháp lý về hồ sơ Epstein",
+  "title_vi": "Chính quyền Trump chuẩn bị cuộc chiến pháp lý về hồ sơ Epstein",
+  "summary_vi": "Theo Hãng tin AP ngày 19 tháng 12, chính quyền Tổng thống Donald Trump chuẩn bị đấu tranh pháp lý chống đạo luật mới yêu cầu công bố thêm hồ sơ Jeffrey Epstein, với lập luận đạo luật vi hiến. Ngày 17 tháng 12, Bộ trưởng Tư pháp Todd Blanche không loại trừ phương án nào, kể cả đề nghị tòa đình chỉ một số phần của đạo luật. Quốc hội đã vượt qua quyền phủ quyết của ông Trump với tỉ lệ 98-1 ở Thượng viện và 415-5 ở Hạ viện. Các nhà lập pháp ủng hộ khẳng định đạo luật hoàn toàn hợp hiến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Epstein",
+   "Trump",
+   "Bộ Tư pháp Mỹ",
+   "Todd Blanche"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5a91714dbb275f94",
+  "url": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T12:27:31.062150+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'",
+  "title_vi": "Nhà nghiên cứu Google DeepMind từ chức, cảnh báo thảm họa 'Chernobyl AI'",
+  "summary_vi": "Ngày 18 tháng 12, theo báo The Guardian, nhà nghiên cứu Neel Nanda của Google DeepMind thông báo từ chức và cảnh báo ngành trí tuệ nhân tạo phát triển quá nhanh, có thể dẫn đến một thảm họa kiểu Chernobyl. Ông cho rằng các biện pháp an toàn chưa theo kịp. Google từ chối bình luận. Ông Nanda chuyển sang làm việc tại Metr, tổ chức phi lợi nhuận ở California chuyên đánh giá rủi ro AI, và ủng hộ làm chậm tốc độ phát triển thay vì ngừng hoàn toàn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Neel Nanda",
+   "Google DeepMind",
+   "AI",
+   "an toàn AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4b2a872614793bfa",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T12:10:09+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+  "title_vi": "Người dân Iraq phải di dời trở về nhà khi Kataib Hezbollah rút lui",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Al Jazeera cho biết các tay súng Kataib Hezbollah, lực lượng được Iran hậu thuẫn, đã rút khỏi thành trì Jurf al-Sakhar ở miền trung Iraq. Người dân Iraq phải di dời đang trở về nhà.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Kataib Hezbollah",
+   "Jurf al-Sakhar"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e4840645d5a360ac",
+  "url": "https://www.spiegel.de/netzwelt/web/angst-vor-kuenstlicher-intelligenz-anthropic-schraenkt-das-training-von-claude-ein-a-b986d426-19a2-4ea9-8f0b-69c9e82aac40#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-19T12:10:00+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein",
+  "title_vi": "Anthropic hạn chế huấn luyện phiên bản Claude tiếp theo vì lo ngại an toàn AI",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Der Spiegel đưa tin các hãng trí tuệ nhân tạo hàng đầu đang vật lộn với vấn đề an toàn của những mô hình mạnh nhất. Anthropic hạn chế hoạt động nghiên cứu với phiên bản Claude kế tiếp, còn tại Google thêm một nhà nghiên cứu xin nghỉ việc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "Google",
+   "an toàn AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4123555d2e1ada2c",
+  "url": "https://www.scmp.com/news/china/science/article/3378553/china-could-lose-lead-humanoid-robot-race-against-us-industry-experts-warn",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T12:00:05+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "China could lose the lead in humanoid robot race against US, industry experts warn",
+  "title_vi": "Chuyên gia cảnh báo Trung Quốc có thể mất lợi thế robot hình người trước Mỹ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, South China Morning Post dẫn chuyên gia cảnh báo Trung Quốc có thể mất lợi thế trong cuộc đua robot hình người. Mỹ dẫn đầu về AI tiên phong, Trung Quốc dẫn đầu về lượng robot hình người xuất xưởng. Ngày 11 tháng 12, mô hình GPT-6.3 Astra của OpenAI đạt 96 trên 100 điểm trong bài đánh giá robot của Artificial Analysis, cao hơn GPT-6.2 17 điểm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "robot hình người",
+   "Trung Quốc",
+   "Mỹ",
+   "OpenAI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "da03ef704334cc08",
+  "url": "https://dantri.com.vn/kinh-doanh/mot-loai-gia-vi-viet-xuat-khau-lap-ky-luc-300-trieu-usd-chi-sau-11-thang-20261219163549919.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T11:48:59+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Một loại gia vị Việt xuất khẩu lập kỷ lục 300 triệu USD chỉ sau 11 tháng",
+  "title_vi": "Xuất khẩu quế Việt Nam đạt kỷ lục gần 304 triệu USD sau 11 tháng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Hiệp hội Hồ tiêu và Cây gia vị Việt Nam cho biết xuất khẩu quế sau 11 tháng năm 2026 đạt 114.679 tấn, kim ngạch 303,78 triệu USD, vượt mức 300,2 triệu USD của cả năm 2025. Giá bình quân khoảng 2.649 USD một tấn, tăng 6,3% so với năm 2025. Châu Á chiếm 67,3% lượng xuất khẩu, còn châu Mỹ tăng 31,9% so với cùng kỳ. Hiệp hội ước tính cả năm đạt khoảng 123.500 tấn, kim ngạch khoảng 315 triệu USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "quế",
+   "xuất khẩu",
+   "VPSA",
+   "gia vị"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4e7248e72d1d302c",
+  "url": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
+  "source_id": "france24",
+  "published_at": "2026-12-19T11:44:13+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "French protests: 70,000 officers deployed amid fears of violence",
+  "title_vi": "Pháp triển khai 70.000 cảnh sát giữa lo ngại bạo lực trong biểu tình",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nước Pháp triển khai 70.000 cảnh sát trước các cuộc biểu tình, trong lo ngại xảy ra bạo lực. DW của Đức cùng đưa tin Pháp chuẩn bị đón làn sóng biểu tình mới về giá sinh hoạt trước lễ Giáng sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "biểu tình",
+   "cảnh sát",
+   "giá sinh hoạt"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "France braces for fresh cost-of-living protests before Christmas"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a8738e21f6bfaab",
+  "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+  "source_id": "france24",
+  "published_at": "2026-12-19T11:42:40+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "French parliament passes 2027 budget as no-confidence measures fail",
+  "title_vi": "Quốc hội Pháp thông qua ngân sách 2027 sau khi các kiến nghị bất tín nhiệm thất bại",
+  "summary_vi": "Tối 18 tháng 12 (giờ địa phương), Quốc hội Pháp hoàn tất việc thông qua ngân sách nhà nước năm 2027. Bốn kiến nghị bất tín nhiệm của phe cực tả không đủ phiếu ủng hộ. Chính phủ thiểu số đã dùng một điều khoản đặc biệt của hiến pháp để thông qua ngân sách mà không cần biểu quyết, dẫn tới các kiến nghị này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "ngân sách 2027",
+   "Quốc hội",
+   "bất tín nhiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44968d141eca9833",
+  "url": "https://dantri.com.vn/tam-diem/dong-tau-lon-khong-chi-can-tho-gioi-20261219081714783.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T11:33:38+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Đóng tàu lớn không chỉ cần thợ giỏi",
+  "title_vi": "Đóng tàu lớn không chỉ cần thợ giỏi",
+  "summary_vi": "Theo bài đăng ngày 19 tháng 12, Việt Nam đứng thứ tư thế giới về sản lượng đóng tàu năm 2024 và giữ vị trí này năm 2025, với gần 900.000 GT và hơn 1% thị phần toàn cầu. Bài viết cho rằng thứ hạng này còn khoảng cách lớn với Trung Quốc, Hàn Quốc và Nhật Bản, ba nước chiếm hơn 90% thị phần. Các xưởng ở Việt Nam chủ yếu đóng tàu hàng rời và tàu dầu cỡ trung, giá trị gia tăng thấp, còn tàu xuất khẩu lớn chủ yếu đến từ doanh nghiệp vốn nước ngoài và liên doanh. Bài nêu cần tháo gỡ nút thắt về tài chính, nguồn thép và phát triển công nghiệp phụ trợ.",
+  "category": "kinh-te",
+  "keywords": [
+   "đóng tàu",
+   "Việt Nam",
+   "Hyundai",
+   "công nghiệp phụ trợ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57c8f2d7a1e935ef",
+  "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T11:30:48+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Why is the world fighting over AI chips?",
+  "title_vi": "Vì sao thế giới tranh giành chip trí tuệ nhân tạo?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Al Jazeera đặt câu hỏi vì sao thế giới tranh giành chip trí tuệ nhân tạo. Bài cho biết các chính phủ đang chặn các lô chip máy tính tiên tiến tại biên giới.",
+  "category": "cong-nghe",
+  "keywords": [
+   "chip AI",
+   "chính phủ",
+   "Al Jazeera"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef73a02398c75d6c",
+  "url": "https://thanhnien.vn/de-xuat-buoc-hoc-kiem-tra-lai-kien-thuc-phap-luat-khi-lan-dau-pham-loi-khong-doi-mu-bao-hiem-185261219172033978.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T11:26:00+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Đề xuất buộc học, kiểm tra lại kiến thức pháp luật khi lần đầu phạm lỗi không đội mũ bảo hiểm",
+  "title_vi": "Đề xuất buộc học, kiểm tra lại kiến thức pháp luật khi lần đầu không đội mũ bảo hiểm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Cục CSGT (Bộ Công an) dự kiến phạt cảnh cáo người đi xe máy không đội mũ bảo hiểm lần đầu, đồng thời buộc học và kiểm tra lại kiến thức pháp luật giao thông, miễn phí hoặc trực tuyến. Lần vi phạm thứ hai sẽ phạt tiền kèm trừ điểm bằng lái, các lần sau phạt lũy kế và trừ điểm cao hơn. Đề xuất nằm trong việc nghiên cứu sửa Nghị định 168 theo Chỉ thị 42 ngày 15 tháng 12 của Thủ tướng, nhằm phân biệt lỗi cố ý và vô ý.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục CSGT",
+   "mũ bảo hiểm",
+   "Nghị định 168",
+   "xử phạt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "95f4249cd08eb95c",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T11:20:58+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+  "title_vi": "48 năm UNIFIL ở Lebanon: lịch sử sứ mệnh nhiều thương vong nhất của Liên Hợp Quốc",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, lực lượng gìn giữ hòa bình Liên Hợp Quốc UNIFIL sắp rút khỏi Lebanon sau 48 năm hiện diện. Al Jazeera điểm lại một số vụ tấn công đẫm máu nhất nhằm vào lực lượng này.",
+  "category": "the-gioi",
+  "keywords": [
+   "UNIFIL",
+   "Lebanon",
+   "Liên Hợp Quốc",
+   "Al Jazeera"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "618dfbf399a76158",
+  "url": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-ratingagentur-moodys-blickt-duester-in-die-zukunft-a-8219c603-8fa5-4f35-bc06-802c26eee86c#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-19T11:10:00+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Volkswagen: Ratingagentur Moody's blickt düster in die Zukunft",
+  "title_vi": "Moody's cảnh báo triển vọng tài chính ảm đạm của Volkswagen",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Der Spiegel cho biết hãng xếp hạng tín nhiệm Moody's nhìn triển vọng của Volkswagen khá ảm đạm. Nếu nhà sản xuất ô tô lớn nhất châu Âu không sớm cải thiện tình hình tài chính, xếp hạng tín nhiệm có thể bị hạ. Điều này về lâu dài sẽ khiến tập đoàn tốn hàng tỷ euro.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Volkswagen",
+   "Moody's",
+   "xếp hạng tín nhiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "437255276b9f9d3b",
+  "url": "https://www.vietnamplus.vn/nhieu-duong-bay-dip-cao-diem-tet-nguyen-dan-2027-het-cho-khan-hiem-ve-post1155622.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T11:08:33+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Nhiều đường bay dịp cao điểm Tết Nguyên đán 2027 hết chỗ, khan hiếm vé",
+  "title_vi": "Nhiều đường bay dịp cao điểm Tết Đinh Mùi 2027 hết chỗ, khan hiếm vé",
+  "summary_vi": "Theo số liệu của Cục Hàng không Việt Nam tính đến ngày 18 tháng 12, nhiều đường bay dịp Tết Nguyên đán Đinh Mùi 2027 có tỷ lệ đặt chỗ rất cao. Từ ngày 30 tháng 1 đến 4 tháng 2 năm 2027, các đường bay từ Thành phố Hồ Chí Minh đi Huế, Pleiku, Quy Nhơn, Chu Lai và Đồng Hới đều trên 90%, riêng Chu Lai đạt 98 đến 100%. Chiều về sau Tết, từ ngày 9 đến 15 tháng 2, nhiều đường bay duy trì trên 90%. Đường trục Hà Nội – Thành phố Hồ Chí Minh vẫn còn nhiều ghế trống. Cục sẽ tiếp tục theo dõi sát tình hình.",
+  "category": "thoi-su",
+  "keywords": [
+   "vé máy bay",
+   "Tết 2027",
+   "Cục Hàng không",
+   "đặt chỗ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b164c3bf820f67ab",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T11:03:51+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+  "title_vi": "Thượng viện Mỹ sẽ điều tra việc ông Trump đưa nước Mỹ vào chiến tranh với Iran",
+  "summary_vi": "Theo tin độc quyền đăng ngày 19 tháng 12, Reuters dẫn lời một nghị sĩ cấp cao cho biết Thượng viện Mỹ sẽ điều tra việc Tổng thống Donald Trump đưa nước Mỹ vào cuộc chiến với Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "Trump",
+   "Iran"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "24a47a9b7aaff9c9",
+  "url": "https://tass.com/defense/2238279",
+  "source_id": "tass",
+  "published_at": "2026-12-19T10:57:56+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Russian forces strike Ukrainian army’s transport, energy sites over past day — top brass",
+  "title_vi": "Nga tuyên bố đánh vào hạ tầng giao thông, năng lượng của Ukraine",
+  "summary_vi": "Ngày 19 tháng 12, Bộ Quốc phòng Nga thông báo trong 24 giờ qua lực lượng Nga đã tấn công hạ tầng giao thông, năng lượng, nơi chứa máy bay không người lái, sân bay quân sự và các khu tập kết của Ukraine tại 148 địa điểm. Bộ này nói quân đội Ukraine mất khoảng 1.030 binh sĩ trên toàn tuyến. Theo Moscow, các nhóm xung kích Nga đang tiêu diệt lực lượng Ukraine bị bao vây gần Kirovo ở vùng Zaporozhye, và phòng không Nga bắn hạ 582 máy bay không người lái của Ukraine. Đây là số liệu từ phía Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Bộ Quốc phòng Nga",
+   "Zaporozhye"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-les-dernieres-informations_6821338_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : les dernières informations"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "c1442866af472e94",
   "url": "https://tuoitre.vn/tiet-lo-thu-nhap-cua-tong-thong-phap-emmanuel-macron-100261219163948534.htm",
   "source_id": "tuoitre",
@@ -102,6 +572,28 @@
    "Ủy viên dự khuyết Trung ương",
    "Học viện Chính trị quốc gia Hồ Chí Minh",
    "Đại hội XIV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c613cf82d343b15e",
+  "url": "https://dantri.com.vn/kinh-doanh/sap-het-nam-them-ngan-hang-nang-lai-suat-thoa-thuan-len-sat-9nam-20261219160014896.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T10:30:17+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Sắp hết năm, thêm ngân hàng nâng lãi suất thỏa thuận lên sát 9%/năm",
+  "title_vi": "Sắp hết năm, thêm ngân hàng nâng lãi suất thỏa thuận lên sát 9%/năm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một số ngân hàng nâng lãi suất tiền gửi cuối năm. GPBank áp trần 8,9%/năm kỳ hạn 6 đến 13 tháng theo cơ chế phê duyệt có điều kiện. Cake by VPBank có ưu đãi đưa lãi suất tối đa lên 9,1%/năm đến hết ngày 31 tháng 12, còn Vikki Bank có thể đạt 9%/năm. Về lãi suất niêm yết, mức cao nhất kỳ hạn 12 đến 24 tháng là 7,6%/năm, riêng SCB giữ 8,7%/năm kỳ hạn 13 tháng. Nhóm ngân hàng quốc doanh vẫn giữ mặt bằng thấp hơn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "lãi suất",
+   "ngân hàng",
+   "GPBank",
+   "tiền gửi"
   ],
   "importance": 6,
   "related": [],
@@ -732,6 +1224,27 @@
   "perspectives": null
  },
  {
+  "id": "eed8e7fbd47fea68",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-19T09:17:43+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "US Treasury lifts sanctions on six companies and nine tankers",
+  "title_vi": "Bộ Tài chính Mỹ dỡ trừng phạt sáu công ty và chín tàu chở dầu",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Reuters cho biết Bộ Tài chính Mỹ đã dỡ bỏ lệnh trừng phạt đối với sáu công ty và chín tàu chở dầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bộ Tài chính Mỹ",
+   "trừng phạt",
+   "tàu chở dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "218505b3ef2bc59b",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFREYXVFLWZNYktEbUpVX0VESUFaSGdINmhGSXNnTkU3aGlaU1V2a0lxRW9HUU1NWWFNZGdBdTk5d2VselNYLW04M1pjaXpFTDZRSFctUTlkbDdxbGpsODV6a1BXWjc4S25zQUFCUXBFV2k2SjFQVEZ5c1BodU9pekZVWTZsVjc2T015cWdydDRVYzNmQ1V4YmNxZk9rV0U3Z1pR?oc=5",
   "source_id": "xangdau-vn",
@@ -923,6 +1436,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b410e31b918730c3",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T08:36:20+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
+  "title_vi": "Tấn công bằng drone ở miền nam Nga: ba người bị thương, một cơ sở cháy",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Reuters dẫn lời giới chức cho biết các cuộc tấn công bằng máy bay không người lái vào miền nam nước Nga làm ba người bị thương. Một cơ sở doanh nghiệp bị cháy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "drone",
+   "miền nam nước Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -2166,6 +2700,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7067e8359e2f2de9",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-19T05:01:21+00:00",
+  "fetched_at": "2026-12-19T12:27:31.062150+00:00",
+  "title_orig": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies",
+  "title_vi": "Iran mở rộng tấn công ra ngoài eo biển Hormuz, đe dọa nguồn cung dầu",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, CNN đưa tin Iran đã mở rộng các cuộc tấn công ra ngoài khu vực eo biển Hormuz. Theo tiêu đề bài báo, động thái này đe dọa làm nghẽn nguồn cung dầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "dầu mỏ",
+   "CNN"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -5368,6 +5924,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0lIRnZtSE5FQ0xiaEhaVmREYjZ0aGVnbm03VnNMZlBFdUV6UjNMTGhveTh5a3NLc2tYNmFOdnAzU2lMNDBaT1hSWjhRbjBZVDVkdnprM0xXVFlhYXR0eHZPdEFCRDFOME1nMnQzR0RzVEVkVzdvNE1JVFJwOGJrWWRERm1tRnN2dUhKemgyOA?oc=5",
     "title_orig": "Luigi Mangione sentenced to just over 35 years in prison"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson",
+    "title_orig": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson"
    }
   ],
   "focus": false,
@@ -6138,6 +6699,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
     "title_orig": "Japan approves major defence spending boost in response to 'strong sense of crisis'"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+    "title_orig": "Japan overhauls defence strategy citing 'strong sense of crisis'"
    }
   ],
   "focus": false,
@@ -6319,6 +6885,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5",
     "title_orig": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
+    "title_orig": "United Nations Security Council backs phased UNIFIL exit from Lebanon"
    }
   ],
   "focus": false,
