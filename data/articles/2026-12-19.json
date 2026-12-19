@@ -1,5 +1,27 @@
 [
  {
+  "id": "2216d25cb2c55370",
+  "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T15:45:05+00:00",
+  "fetched_at": "2026-12-19T15:51:23.390807+00:00",
+  "title_orig": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+  "title_vi": "Không kích của Israel ở miền nam Liban làm 2 người chết khi lực lượng gìn giữ hòa bình LHQ chuẩn bị rút",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một cuộc không kích của Israel ở miền nam Liban đã làm hai người thiệt mạng. Vụ tấn công xảy ra khi lực lượng gìn giữ hòa bình của Liên Hợp Quốc chuẩn bị rời miền nam Liban, nơi Israel vẫn tiếp tục chiếm đóng một số khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Liban",
+   "Liên Hợp Quốc",
+   "gìn giữ hòa bình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "e66d7ac4136a89e5",
   "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-cau-truyen-hinh-dac-biet-niem-tin-thang-loi-100261219194121664.htm",
   "source_id": "tuoitre",
@@ -49,6 +71,28 @@
    "doanh nghiệp"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b0f00e35800c485d",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T15:24:58+00:00",
+  "fetched_at": "2026-12-19T15:51:23.390807+00:00",
+  "title_orig": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+  "title_vi": "Phó Tổng thống Vance thử nghiệm thông điệp tranh cử 2028 với giới trẻ bảo thủ sau thất bại của đảng Cộng hòa",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Phó Tổng thống Mỹ JD Vance đang thử nghiệm thông điệp cho cuộc bầu cử tổng thống năm 2028 trước những người trẻ theo xu hướng bảo thủ. Động thái diễn ra sau khi đảng Cộng hòa thất bại trong cuộc bầu cử giữa kỳ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vance",
+   "đảng Cộng hòa",
+   "bầu cử 2028",
+   "Mỹ"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -6592,6 +6636,16 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "title_orig": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+    "title_orig": "Romania accuses Russia over Black Sea drone attacks on 3 ships"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Emmanuel Macron dénonce la poursuite de l’« escalade » russe en mer Noire après l’attaque de navires marchands"
    }
   ],
   "focus": true,
