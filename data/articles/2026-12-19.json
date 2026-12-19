@@ -1,5 +1,344 @@
 [
  {
+  "id": "5de8ed1904c6e02e",
+  "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T10:17:20+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Powerful floods leave 11 dead and more missing in Ecuador",
+  "title_vi": "Lũ lớn ở Ecuador làm 11 người chết, nhiều người mất tích",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, lũ lụt dữ dội tại các thị trấn San Vicente và Manta ở miền tây Ecuador khiến 11 người chết. South China Morning Post cho biết có 12 người mất tích. Trận lũ được cho là liên quan đến các cơn bão do hiện tượng El Nino.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "lũ lụt",
+   "El Nino",
+   "San Vicente",
+   "Manta"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms",
+    "title_orig": "Ecuador floods kill 11, 12 missing amid El Nino storms"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8423b228660a5fcb",
+  "url": "https://thanhnien.vn/kha-nang-sieu-el-nino-manh-nhat-lich-su-giam-185261219170810084.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T10:16:00+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Khả năng siêu El Nino mạnh nhất lịch sử giảm",
+  "title_vi": "Khả năng xuất hiện siêu El Nino mạnh nhất lịch sử giảm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, El Nino hiện có cường độ rất mạnh với chỉ số RONI là 2,2 độ C. Khả năng nó trở thành sự kiện mạnh nhất lịch sử giảm còn khoảng 25%, so với 69% trong các báo cáo trước. Cơ quan Khí quyển và Đại dương Mỹ cho biết El Nino có thể đạt đỉnh trong một hoặc hai tháng tới rồi suy yếu, và chuyển sang trạng thái trung tính khoảng giữa năm 2027. Tại Việt Nam, đồng bằng sông Cửu Long đang có đợt xâm nhập mặn đầu mùa khô, cao điểm từ 24 đến 27 tháng 12.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "NOAA",
+   "xâm nhập mặn",
+   "ĐBSCL"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3df569870783da23",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tham-trung-tam-dieu-duong-thuong-binh-va-nguoi-co-cong-long-dat-post1155613.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T10:12:20+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng thăm Trung tâm Điều dưỡng thương binh và người có công Long Đất",
+  "title_vi": "Thủ tướng Lê Minh Hưng thăm Trung tâm Điều dưỡng thương binh và người có công Long Đất",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Thủ tướng Lê Minh Hưng đến thăm và tặng quà thương binh, bệnh binh đang điều trị tại Trung tâm Điều dưỡng thương binh và người có công Long Đất, xã Long Hải, Thành phố Hồ Chí Minh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "thương binh",
+   "người có công",
+   "Long Đất"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1d0560ae86ad9a07",
+  "url": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-19T10:12:12+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Un juez de EE UU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
+  "title_vi": "Thẩm phán Mỹ công nhận quyền miễn trừ của Delcy Rodríguez, bác đơn kiện tra tấn",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một thẩm phán Mỹ công nhận quyền miễn trừ của bà Delcy Rodríguez và bác đơn kiện liên quan đến cáo buộc tra tấn. Báo El País cho biết quyết định được đưa ra một ngày sau khi cựu lãnh đạo Nicolás Maduro đề nghị được hưởng quyền miễn trừ tương tự để không bị xét xử ở New York.",
+  "category": "the-gioi",
+  "keywords": [
+   "Delcy Rodríguez",
+   "Maduro",
+   "quyền miễn trừ",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c93c457da2a01c62",
+  "url": "https://thanhnien.vn/du-kien-giam-do-tuoi-cap-gplx-nang-tuoi-lam-viec-voi-lai-xe-cho-khach-185261219164104468.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T10:09:00+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Dự kiến giảm độ tuổi cấp GPLX, nâng tuổi làm việc với lái xe chở khách",
+  "title_vi": "Dự kiến giảm tuổi cấp bằng lái xe, nâng tuổi làm việc của lái xe chở khách",
+  "summary_vi": "Chiều 19 tháng 12, Cục Cảnh sát giao thông cho biết đang nghiên cứu đề xuất giảm độ tuổi cấp giấy phép lái xe và nâng tuổi làm việc tối đa của lái xe chở khách khi sửa luật Trật tự an toàn giao thông đường bộ năm 2024. Hạng C, BE dự kiến giảm từ 21 xuống 20 tuổi. Các hạng D1, D2, C1E, CE giảm từ 24 xuống 22 tuổi, và các hạng D, D1E, D2E, DE giảm từ 27 xuống 25 tuổi. Tuổi làm việc tối đa của lái xe chở khách hiện là 57 với nam và 55 với nữ, được đề xuất điều chỉnh theo quy định về tuổi lao động. Cục nhấn mạnh an toàn giao thông vẫn là mục tiêu hàng đầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục CSGT",
+   "giấy phép lái xe",
+   "độ tuổi",
+   "luật giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "74e5a6f4251f3c7b",
+  "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T10:03:36+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Russia drones turn Ukraine city into killing zone for last few citizens",
+  "title_vi": "Máy bay không người lái Nga biến thành phố Ukraine thành vùng sát thương",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, thành phố Kramatorsk ở miền đông Ukraine đang dần bị nuốt vào vùng sát thương rộng tới 30 km hai bên, nơi máy bay không người lái tấn công mọi thứ di chuyển. Nhiều tòa nhà ở trung tâm gần như bỏ hoang, cửa sổ vỡ, đường phố vắng, chỉ còn vài người kéo hàng hoặc nước trên xe trượt trên tuyết. Tin dẫn nguồn hãng thông tấn AP.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kramatorsk",
+   "Ukraine",
+   "máy bay không người lái",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "5e370c83e87c575c",
+  "url": "https://dantri.com.vn/thoi-su/vi-covid-19-viet-nam-phai-cho-6-nam-de-can-moc-1-trieu-chuyen-baynam-20261219161356866.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T10:03:31+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Vì Covid-19, Việt Nam phải chờ 6 năm để cán mốc 1 triệu chuyến bay/năm",
+  "title_vi": "Vì Covid-19, Việt Nam phải chờ 6 năm để cán mốc 1 triệu chuyến bay mỗi năm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Tổng công ty Quản lý bay Việt Nam cho biết sản lượng điều hành bay năm 2026 ước đạt 1.003.846 lần chuyến, lần đầu vượt mốc một triệu. Trước đó, năm 2019 con số là 973.000 chuyến và ngành từng dự báo đạt một triệu chuyến vào năm 2020, nhưng đại dịch Covid-19 làm chậm mốc này. Năm 2027, đơn vị đặt mục tiêu điều hành 1.062.000 lần chuyến bay thương mại và bảo đảm an toàn khi khai thác sân bay Long Thành cùng APEC 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Quản lý bay Việt Nam",
+   "VATM",
+   "hàng không",
+   "Covid-19"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f905ded727aaf5f9",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQngyVmhZZ3c5SGdzQ1RaMl8tZ24zdXhXUEs0dDgwVEUyMFYwM29GRlRCTDl2VmFfaGJEVVVQTmM3TTdoYWZRNnVsektNNEp2b1ZDLVBZamhqdlNKSUtKR3J0TDBOc3pUWXZlRXVJcTFkXzhNbTdXWVUyalRrN19fMldkcURMaVFFaEdra21ua3c?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T10:00:00+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ ngày 19.12 tại hệ thống PVOIL",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 19.12 tại hệ thống PVOIL",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, có bài đăng về giá xăng dầu bán lẻ ngày 19 tháng 12 tại hệ thống PVOIL. Dữ liệu cung cấp không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "PVOIL",
+   "bán lẻ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "90ecc822ef18fbd2",
+  "url": "https://en.yna.co.kr/view/AEN20261219004300315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-19T09:56:55+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Senior S. Korean, U.S. diplomats meet to discuss N.K. nuclear issue",
+  "title_vi": "Quan chức ngoại giao cấp cao Hàn Quốc và Mỹ họp về vấn đề hạt nhân Triều Tiên",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), Thứ trưởng Ngoại giao Hàn Quốc Jeong Yeon-doo gặp Thứ trưởng Ngoại giao Mỹ phụ trách chính trị Allison Hooker tại Bộ Ngoại giao Mỹ ở Washington. Hai bên bàn về vấn đề hạt nhân Triều Tiên, quan hệ song phương và các vấn đề khác, và nhất trí duy trì hợp tác chặt chẽ. Cùng ngày, Tổng thống Lee Jae Myung và Tổng thống Donald Trump họp thượng đỉnh tại Mar-a-Lago, nơi ông Trump nhắc khả năng gặp lãnh đạo Triều Tiên Kim Jong-un vào năm tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "Triều Tiên",
+   "hạt nhân",
+   "Jeong Yeon-doo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3c29a2433bcc5128",
+  "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+  "source_id": "france24",
+  "published_at": "2026-12-19T09:56:18+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+  "title_vi": "Binh sĩ Mỹ tham gia bắt ông Maduro bị kết tội gian lận vì đặt cược việc ông bị lật đổ",
+  "summary_vi": "Ngày 18 tháng 12 (giờ Mỹ), bồi thẩm đoàn tòa liên bang Manhattan kết luận binh sĩ Lực lượng Đặc biệt Mỹ Gannon Ken Van Dyke, 38 tuổi, phạm tội gian lận qua mạng. Anh bị cáo buộc dùng bí mật quân sự để thắng hơn 400.000 USD trên sàn Polymarket khi đặt cược về việc ông Maduro bị lật đổ. Anh đặt 13 cược, tổng hơn 30.000 USD, trong những ngày trước chiến dịch bắt ông Maduro ngày 3 tháng 1. Bồi thẩm đoàn tuyên trắng án bốn tội danh khác, và bản án dự kiến được tuyên ngày 25 tháng 6.",
+  "category": "the-gioi",
+  "keywords": [
+   "Maduro",
+   "Gannon Ken Van Dyke",
+   "Polymarket",
+   "Venezuela"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "27c4adcd0adfa368",
+  "url": "https://thanhnien.vn/campuchia-sap-tich-thu-hang-ti-usd-lien-quan-cac-duong-day-lua-dao-truc-tuyen-185261219164527253.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T09:52:00+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Campuchia sắp tịch thu hàng tỉ USD liên quan các đường dây lừa đảo trực tuyến",
+  "title_vi": "Campuchia sắp tịch thu tài sản hàng tỷ USD liên quan các đường dây lừa đảo trực tuyến",
+  "summary_vi": "Theo tờ Khmer Times ngày 19 tháng 12, một quan chức cấp cao Campuchia cho biết nước này sẽ tịch thu tài sản trị giá hàng tỷ USD liên quan các đường dây lừa đảo trực tuyến lớn, sau khi các phiên tòa bắt đầu từ tháng 1 năm 2027. Trong đó có vụ liên quan tập đoàn Prince Group. Ông Chhay Sinarith nói cơ quan chức năng đã trấn áp các nhóm tội phạm mạng tại hơn 1.000 địa điểm. Ngày 18 tháng 12, Thủ tướng Hun Manet cho biết việc trấn áp đã làm chậm hoạt động kinh tế ở Sihanoukville và thành phố cần thêm thời gian phục hồi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Campuchia",
+   "lừa đảo trực tuyến",
+   "Prince Group",
+   "Hun Manet",
+   "Sihanoukville"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4b332d8ae5888baf",
+  "url": "https://thanhnien.vn/ep-te-bao-ung-thu-tieu-thu-duong-mo-ra-huong-nghien-cuu-dieu-tri-moi-185261215141317291.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T09:51:00+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Ép tế bào ung thư tiêu thụ đường, mở ra hướng nghiên cứu điều trị mới",
+  "title_vi": "Ép tế bào ung thư tiêu thụ đường quá mức, mở hướng điều trị mới",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nghiên cứu công bố trên tạp chí Nature Chemical Biology do các chuyên gia Đại học Texas (Mỹ) dẫn đầu đề xuất hướng tiếp cận mới. Thay vì hạn chế đường, nhóm tìm cách thúc đẩy tế bào ung thư tiêu thụ glucose quá mức, đồng thời ngăn chúng dùng chất béo để tạo năng lượng. Hợp chất thử nghiệm tác động lên nhiều dòng tế bào ung thư trong phòng thí nghiệm và làm giảm đáng kể tế bào ung thư hắc tố ở chuột. Các nhà nghiên cứu cho biết cần thêm nghiên cứu về hiệu quả và độ an toàn trước khi thử nghiệm trên người.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "ung thư",
+   "glucose",
+   "Đại học Texas",
+   "Nature Chemical Biology"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2a8ed7eb9cc2992c",
+  "url": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+  "source_id": "france24",
+  "published_at": "2026-12-19T09:43:36+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "'Yes, we Cannes': French right finds a new free market star",
+  "title_vi": "David Lisnard, ngôi sao mới của cánh hữu Pháp, vươn lên thứ ba trong cuộc đua tổng thống",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ông David Lisnard, thị trưởng thành phố Cannes theo cánh hữu, đang vươn lên vị trí thứ ba trong cuộc đua bầu cử tổng thống Pháp. Ông ủng hộ thị trường tự do và quan điểm bảo thủ về xã hội. Cuộc bầu cử để chọn người kế nhiệm Tổng thống Emmanuel Macron còn khoảng bốn tháng nữa. Các nhà thăm dò nhận định ông đã tái lập nền tảng cử tri của cánh hữu truyền thống, nhưng khối cử tri này còn biến động.",
+  "category": "the-gioi",
+  "keywords": [
+   "David Lisnard",
+   "Pháp",
+   "bầu cử tổng thống",
+   "Cannes"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ddeb284982d93631",
+  "url": "https://tass.com/defense/2238259",
+  "source_id": "tass",
+  "published_at": "2026-12-19T09:40:08+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Latest Kamerton hypersonic missile system to shield Russia’s Arctic, Baltic areas — expert",
+  "title_vi": "Chuyên gia Nga: tổ hợp tên lửa siêu thanh Kamerton sẽ bảo vệ khu vực Bắc Cực và Baltic",
+  "summary_vi": "Theo tin của hãng TASS đăng ngày 19 tháng 12, chuyên gia quân sự Alexander Stepanov cho rằng tổ hợp tên lửa siêu thanh Kamerton sẽ tăng cường phòng thủ các khu vực trọng yếu của Nga, trong đó có hướng Bắc Cực và Baltic. Ngày 17 tháng 12, Bộ trưởng Quốc phòng Nga Andrey Belousov thông báo Nga bắt đầu sản xuất hàng loạt tổ hợp này. Ông Stepanov cũng nói hệ thống có thể được xuất khẩu cho các nước đồng minh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kamerton",
+   "tên lửa siêu thanh",
+   "Nga",
+   "Belousov"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de8c58c20b1bb736",
+  "url": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-19T09:30:00+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+  "title_vi": "Mexico, Brazil và Canada hình thành trục cấp tiến mới đối trọng với ông Trump",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo El País cho rằng hội nghị thượng đỉnh G20 gần đây thúc đẩy một nỗ lực ngoại giao mới nhằm gắn kết Mexico, Brazil và Canada trước ảnh hưởng của ông Donald Trump trong khu vực, giữa làn sóng bảo thủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mexico",
+   "Brazil",
+   "Canada",
+   "Donald Trump",
+   "G20"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "afb024a73cc94521",
   "url": "https://vtv.vn/dan-mach-va-phap-hop-tac-san-xuat-ten-lua-phong-khong-100261219065129118.htm",
   "source_id": "vtv",
@@ -83,6 +422,72 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1328ba4071fad141",
+  "url": "https://www.vietnamplus.vn/nguon-cung-tang-nhung-nguoi-dan-van-kho-mua-nha-o-post1155606.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T09:25:20+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Nguồn cung tăng nhưng người dân vẫn khó mua nhà ở",
+  "title_vi": "Nguồn cung tăng nhưng người dân vẫn khó mua nhà ở",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, các chuyên gia cho rằng tăng nguồn cung nhà ở chưa đủ nếu sản phẩm không phù hợp thu nhập. Theo Savills, trong 14 thị trường được phân tích, chỉ Singapore và Nhật Bản có lượng nhà hoàn thành vượt nhu cầu trong năm 2025. Tại Việt Nam, quý 3 năm 2026, Thành phố Hồ Chí Minh có khoảng 1.900 căn hộ mới, nhưng khoảng 80% thuộc phân khúc hạng A và B, tỷ lệ hấp thụ chỉ khoảng 25%. Ở Hà Nội, nguồn cung mới giảm 42% theo quý, giao dịch giảm 26%.",
+  "category": "kinh-te",
+  "keywords": [
+   "nhà ở",
+   "Savills",
+   "bất động sản",
+   "khả năng chi trả"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "06f6d254e3caf3b3",
+  "url": "https://www.vietnamplus.vn/go-vuong-co-che-day-nhanh-giam-dinh-18000-mau-hai-cot-liet-sy-post1155609.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T09:25:09+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Gỡ vướng cơ chế, đẩy nhanh giám định 18.000 mẫu hài cốt liệt sỹ",
+  "title_vi": "Gỡ vướng cơ chế, đẩy nhanh giám định 18.000 mẫu hài cốt liệt sỹ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Bộ Nội vụ đề xuất hoàn thiện định mức chi phí giám định ADN và tháo gỡ vướng mắc thanh quyết toán để giám định khoảng 18.000 mẫu hài cốt liệt sỹ trước ngày 27 tháng 7 năm 2027. Hiện ba đơn vị gồm Viện Pháp y Quân đội, Viện Pháp y quốc gia và Công ty Gene Việt đề nghị thanh toán kinh phí giám định đã thực hiện. Bộ Nội vụ đã đưa vào dự thảo sửa đổi Nghị quyết số 26 cơ chế bảo đảm thanh toán, quyết toán phần kinh phí vượt định mức.",
+  "category": "thoi-su",
+  "keywords": [
+   "hài cốt liệt sỹ",
+   "giám định ADN",
+   "Bộ Nội vụ",
+   "Nghị quyết 26"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "db853ddb056cfe07",
+  "url": "https://www.vietnamplus.vn/cuba-chuyen-doi-nang-luong-xanh-hoan-thanh-lap-dat-49-cong-vien-quang-dien-post1155605.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T09:25:01+00:00",
+  "fetched_at": "2026-12-19T10:27:29.831300+00:00",
+  "title_orig": "Cuba chuyển đổi năng lượng xanh: Hoàn thành lắp đặt 49 công viên quang điện",
+  "title_vi": "Cuba hoàn thành lắp đặt 49 công viên điện mặt trời",
+  "summary_vi": "Ngày 18 tháng 12, Thủ tướng Cuba Manuel Marrero cho biết nước này đã hoàn thành lắp đặt 49 công viên quang điện, tổng công suất 1.071 megawatt, hướng tới mục tiêu 1.500 megawatt. Ông cũng công bố các lựa chọn tín dụng ngân hàng mới giúp hộ gia đình tiếp cận công nghệ năng lượng tái tạo. Hơn 90% điện của Cuba hiện được sản xuất từ nhiên liệu hóa thạch, gần một nửa là nhập khẩu. Lệnh phong tỏa dầu mỏ của Mỹ từ ngày 29 tháng 1 đã đẩy Cuba vào khủng hoảng điện.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cuba",
+   "năng lượng tái tạo",
+   "quang điện",
+   "Manuel Marrero"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1109,6 +1514,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/nha-trang-phe-duyet-ban-vu-khi-6-ti-usd-cho-israel-khong-qua-quoc-hoi-100261219140630946.htm",
     "title_orig": "Nhà Trắng phê duyệt bán vũ khí 6 tỉ USD cho Israel, không qua Quốc hội"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/my-thuc-day-chuyen-giao-gan-7-ti-usd-vu-khi-tan-cong-cho-israel-185261219162813343.htm",
+    "title_orig": "Mỹ thúc đẩy chuyển giao gần 7 tỉ USD vũ khí tấn công cho Israel"
    }
   ],
   "focus": false,
