@@ -1,5 +1,333 @@
 [
  {
+  "id": "a1e0b639c30452b9",
+  "url": "https://vtv.vn/thu-tuong-nam-2027-se-tong-ra-soat-chinh-sach-doi-voi-thuong-binh-gia-dinh-liet-si-100261219182501345.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T13:27:52.141894+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Thủ tướng: Năm 2027 sẽ tổng rà soát chính sách đối với thương binh, gia đình liệt sĩ",
+  "title_vi": "Thủ tướng: Năm 2027 sẽ tổng rà soát chính sách với thương binh, gia đình liệt sĩ",
+  "summary_vi": "Chiều 19 tháng 12, nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến và 82 năm Ngày thành lập Quân đội nhân dân Việt Nam, Thủ tướng Lê Minh Hưng thăm, tặng quà tại Trung tâm Điều dưỡng thương binh và người có công Long Đất và một số gia đình chính sách ở TPHCM. Thủ tướng cho biết trong năm 2027, Chính phủ sẽ tiếp tục tổng rà soát cơ chế, chính sách dành cho thương binh, gia đình liệt sĩ, Mẹ Việt Nam Anh hùng và gia đình có công với cách mạng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "thương binh",
+   "người có công",
+   "Long Đất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "620873074fe67723",
+  "url": "https://www.vietnamplus.vn/thuong-truc-ban-bi-thu-tham-tang-qua-nhan-chung-lich-su-tai-hai-phong-post1155638.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T13:18:58+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Thường trực Ban Bí thư thăm, tặng quà nhân chứng lịch sử tại Hải Phòng",
+  "title_vi": "Thường trực Ban Bí thư thăm, tặng quà nhân chứng lịch sử tại Hải Phòng",
+  "summary_vi": "Chiều 19 tháng 12, nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến, Thường trực Ban Bí thư Trần Cẩm Tú thăm và tặng quà các nhân chứng lịch sử ở phường Hải An và phường Gia Viên, thành phố Hải Phòng. Ông thăm hỏi cụ Tô Hồng Phong, sinh năm 1927, và cụ Phan Phúc, sinh năm 1930. Cùng ngày, các lãnh đạo khác cũng thăm các gia đình chính sách và nhân chứng ở nhiều địa phương.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "Hải Phòng",
+   "Toàn quốc kháng chiến",
+   "nhân chứng lịch sử"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "057e0224a06693ea",
+  "url": "https://www.vietnamplus.vn/phap-thong-qua-ngan-sach-nam-2027-sau-khi-bac-kien-nghi-bat-tin-nhiem-post1155636.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T13:17:22+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Pháp thông qua ngân sách năm 2027 sau khi bác kiến nghị bất tín nhiệm",
+  "title_vi": "Pháp thông qua ngân sách 2027 sau khi bác các kiến nghị bất tín nhiệm",
+  "summary_vi": "Tối 18 tháng 12, Hạ viện Pháp bác cả bốn kiến nghị bất tín nhiệm chính phủ Thủ tướng Sébastien Lecornu. Nhờ đó, dự luật ngân sách nhà nước và ngân sách an sinh xã hội năm 2027 được thông qua. Ông Lecornu đã viện dẫn Điều 49.3 Hiến pháp để thông qua mà không cần bỏ phiếu trực tiếp. Không kiến nghị nào đạt ngưỡng 288 phiếu cần thiết. Chính phủ đặt mục tiêu giảm thâm hụt khu vực công từ 5,4% GDP năm 2026 xuống 5% năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Lecornu",
+   "ngân sách 2027",
+   "bất tín nhiệm"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3e46265cc6484c0a",
+  "url": "https://tass.com/world/2238309",
+  "source_id": "tass",
+  "published_at": "2026-12-19T13:14:20+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Two oil tankers hit mines in Strait of Hormuz — Iranian military",
+  "title_vi": "Hai tàu chở dầu trúng thủy lôi ở eo biển Hormuz, theo Iran",
+  "summary_vi": "Ngày 19 tháng 12, Hải quân Lực lượng Vệ binh Cách mạng Hồi giáo Iran thông báo hai tàu chở dầu trúng thủy lôi và bốc cháy ở eo biển Hormuz. Theo thông báo, một tàu bị nổ ở phía bắc đảo Ghannam, tàu còn lại ở phía đông eo biển. Iran cho biết hai tàu đi theo tuyến chưa được phép, đã bị bỏ lại và vẫn đang cháy. Iran nói các quy tắc hàng hải đã nhiều lần được thông báo tới thủy thủ đoàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "eo biển Hormuz",
+   "Iran",
+   "tàu chở dầu",
+   "thủy lôi"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "a9cf657fff9efd80",
+  "url": "https://thanhnien.vn/vi-sao-thu-tuong-anh-muon-xoa-bo-thuong-vien-hien-nay-185261219182053495.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T13:07:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Vì sao Thủ tướng Anh muốn xóa bỏ Thượng viện hiện nay?",
+  "title_vi": "Vì sao Thủ tướng Anh muốn xóa bỏ Thượng viện hiện nay?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Thủ tướng Anh Andy Burnham muốn xóa bỏ Thượng viện hiện nay, vốn không thông qua bầu cử. Ông muốn thay bằng một thượng viện có thành viên được bầu chọn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Anh",
+   "Andy Burnham",
+   "Thượng viện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9a64fa6760a27f21",
+  "url": "https://www.spiegel.de/ausland/lampedusa-mindestens-17-tote-bei-bootsunglueck-im-mittelmeer-a-d8ad1e55-0dc9-4895-93c3-10fc94a293cb#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-19T13:01:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Lampedusa: Mindestens 17 Tote bei Bootsunglück im Mittelmeer",
+  "title_vi": "Chìm tàu chở người di cư ngoài khơi Lampedusa, ít nhất 17 người chết",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ít nhất 17 người chết trong một vụ tai nạn tàu thuyền ngoài khơi đảo Lampedusa ở Địa Trung Hải. Vụ việc xảy ra đúng Ngày Quốc tế Người di cư. Trong số nạn nhân có nhiều phụ nữ và trẻ vị thành niên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lampedusa",
+   "Địa Trung Hải",
+   "người di cư",
+   "chìm tàu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98246c23d6c8bc26",
+  "url": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T13:00:11+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+  "title_vi": "Liban: Hezbollah đối đầu chính quyền làm rõ thêm các rạn nứt xã hội",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, tại Liban, Hezbollah tăng cường biểu tình và chặn đường để ngăn nhà nước cấm các hoạt động quân sự của họ. Theo Le Monde, cuộc khủng hoảng làm sống lại các chia rẽ tôn giáo và chính trị trong một xã hội đã bị chiến tranh làm chấn động.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liban",
+   "Hezbollah",
+   "biểu tình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ade306157233ab33",
+  "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-19T12:53:39+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+  "title_vi": "GLS bị tấn công mạng, lộ dữ liệu người nhận bưu kiện giữa mùa Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, công ty logistics GLS bị tấn công mạng làm lộ dữ liệu của người nhận bưu kiện, đúng dịp cao điểm Giáng sinh. Công ty đã báo vụ rò rỉ cho cơ quan bảo vệ dữ liệu và đề nghị khách hàng cảnh giác với các tin nhắn đòi tiền hoặc thông tin cá nhân.",
+  "category": "cong-nghe",
+  "keywords": [
+   "GLS",
+   "tấn công mạng",
+   "rò rỉ dữ liệu",
+   "Giáng sinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2601a9b0d860dfdb",
+  "url": "https://dantri.com.vn/bat-dong-san/co-hoi-lam-du-an-nha-o-thuong-mai-tren-dat-nong-nghiep-tai-tphcm-20261219193350513.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T12:52:45+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Cơ hội làm dự án nhà ở thương mại trên đất nông nghiệp tại TPHCM",
+  "title_vi": "TPHCM nhận hồ sơ làm nhà ở thương mại trên đất nông nghiệp đến hết ngày 29/1/2027",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Sở Nông nghiệp và Môi trường TPHCM thông báo tiếp tục nhận hồ sơ đăng ký của doanh nghiệp làm dự án nhà ở thương mại thí điểm đến 17 giờ ngày 29 tháng 1 năm 2027. Trước đó, ngày 9 tháng 12, Hội đồng nhân dân thành phố đã thông qua danh mục 23 khu đất, tổng diện tích khoảng 40,7 héc-ta. Sở đã nhận 104 hồ sơ, trong đó 23 hồ sơ đáp ứng điều kiện, còn 80 hồ sơ cần rà soát tiếp. Cơ chế thí điểm theo Nghị quyết 171 của Quốc hội, có hiệu lực từ ngày 1 tháng 4 năm 2025, kéo dài 5 năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "TPHCM",
+   "nhà ở thương mại",
+   "đất nông nghiệp",
+   "Nghị quyết 171"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea7e71a5e8be4a33",
+  "url": "https://www.spiegel.de/panorama/justiz/berlin-islamist-plante-womoeglich-anschlag-auf-weihnachtsmarkt-festnahme-a-31587047-235b-4af9-b809-fefae7f82ea8#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-19T12:48:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Berlin: Islamist plante womöglich Anschlag auf Weihnachtsmarkt – Festnahme",
+  "title_vi": "Berlin: bắt nghi phạm Hồi giáo cực đoan có thể âm mưu tấn công chợ Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, cảnh sát Đức ở Berlin đã bắt một người đàn ông 23 tuổi tên Fayes F., bị nghi chuẩn bị tấn công khủng bố. Nhà chức trách từ lâu xếp người này vào diện có nguy cơ gây nguy hiểm. Vụ việc diễn ra mười năm sau vụ tấn công ở Breitscheidplatz.",
+  "category": "the-gioi",
+  "keywords": [
+   "Berlin",
+   "chợ Giáng sinh",
+   "khủng bố",
+   "bắt giữ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "58a6a99947d5e123",
+  "url": "https://thanhnien.vn/du-bao-thoi-tiet-ngay-mai-2012-mien-bac-ret-manh-hon-185261219191646996.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T12:46:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Dự báo thời tiết ngày mai 20.12: Miền Bắc rét mạnh hơn",
+  "title_vi": "Dự báo thời tiết ngày 20/12: miền Bắc rét mạnh hơn, miền Trung mưa lớn",
+  "summary_vi": "Theo dự báo đăng ngày 19 tháng 12, ngày 20 tháng 12 miền Bắc nằm sâu trong khối không khí lạnh, rét đậm, rét hại mạnh hơn. Nhiệt độ thấp nhất phổ biến từ 8 đến 11 độ C, vùng núi cao như Mẫu Sơn, Y Tý, Sa Pa có khả năng xuất hiện băng giá, sương muối. Từ đêm 19 đến 21 tháng 12, các khu vực từ Hà Tĩnh đến Đà Nẵng và phía đông các tỉnh từ Quảng Ngãi đến Gia Lai có mưa vừa, mưa to, có nơi trên 200 mm. Cơ quan khí tượng cảnh báo nguy cơ ngập úng, lũ quét và sạt lở đất.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "rét đậm",
+   "miền Bắc",
+   "mưa lớn miền Trung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ce88d3eab72b5000",
+  "url": "https://thanhnien.vn/doanh-thu-2026-vuot-3-ti-ho-kinh-doanh-loay-hoay-chua-biet-tinh-thue-the-nao-185261219182730996.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T12:43:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Doanh thu 2026 vượt 3 tỉ, hộ kinh doanh loay hoay chưa biết tính thuế thế nào",
+  "title_vi": "Doanh thu 2026 vượt 3 tỉ, hộ kinh doanh loay hoay chưa biết tính thuế thế nào",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nhiều hộ kinh doanh đầu năm 2026 chọn tính thuế thu nhập cá nhân theo doanh thu vì dự kiến doanh thu dưới 3 tỉ đồng. Nay doanh thu thực tế vượt 3 tỉ đồng, các hộ băn khoăn không biết tính thuế thế nào. Một hộ được một cán bộ thuế hướng dẫn tiếp tục tính theo doanh thu, nhưng cán bộ khác lại hướng dẫn tính theo thu nhập tính thuế. Câu trả lời của Thuế cơ sở 9 TP.HCM đăng ngày 11 tháng 12 chưa đi thẳng vào câu hỏi.",
+  "category": "thoi-su",
+  "keywords": [
+   "hộ kinh doanh",
+   "thuế thu nhập cá nhân",
+   "Bộ Tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0a1d7c21adfec1f5",
+  "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T12:35:33+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+  "title_vi": "Học giả cấp cao Iran: Thủ tướng Iraq “không có tính chính danh”, “nghe lệnh” Mỹ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một học giả cấp cao của Iran nói Thủ tướng Iraq al-Zaidi không có tính chính danh và đang nghe lệnh Mỹ. Ông al-Zaidi bị chỉ trích vì nhắm vào các nhóm được Iran hậu thuẫn trong chiến dịch giải giáp, trong bối cảnh chịu sức ép từ Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Iran",
+   "al-Zaidi",
+   "giải giáp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c3bee0d366cbb191",
+  "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-19T12:34:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+  "title_vi": "Niger trục xuất người Ả Rập Mahamid, hàng nghìn người phải sang Nigeria và Chad",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, chính quyền quân sự Niger buộc cộng đồng người Ả Rập Mahamid rời đất nước trước cuối năm. Theo các quan chức biên giới, khoảng 13.000 người đã vào bang Yobe của Nigeria và 2.000 người sang Chad. Liên Hợp Quốc cảnh báo nguy cơ khủng hoảng nhân đạo. Chính quyền Niger cáo buộc cộng đồng này buôn bán vũ khí và hỗ trợ các nhóm Hồi giáo cực đoan nhưng không đưa ra bằng chứng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Niger",
+   "người Mahamid",
+   "Nigeria",
+   "Chad",
+   "Liên Hợp Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d986d8041e2463db",
+  "url": "https://dantri.com.vn/giao-duc/it-nhat-35-chi-tieu-dao-tao-nganh-cong-nghe-cao-se-theo-don-dat-hang-20261219113039503.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T12:29:00+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Ít nhất 35% chỉ tiêu đào tạo ngành công nghệ cao sẽ theo đơn đặt hàng",
+  "title_vi": "Ít nhất 35% chỉ tiêu đào tạo ngành công nghệ cao sẽ theo đơn đặt hàng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Phó Thủ tướng Lê Tiến Châu ký Quyết định 2460 phê duyệt đề án thúc đẩy hợp tác Nhà nước – Nhà trường – Doanh nghiệp trong giáo dục đại học và giáo dục nghề nghiệp. Đến năm 2030, ít nhất 70% chương trình đại học các ngành kỹ thuật, công nghệ có doanh nghiệp tham gia xây dựng, riêng các cơ sở trọng điểm là 90%. Đề án cũng đặt mục tiêu ít nhất 35% quy mô đào tạo ngành công nghệ cao, công nghệ chiến lược theo cơ chế đặt hàng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Tiến Châu",
+   "đào tạo",
+   "doanh nghiệp",
+   "công nghệ cao"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "35ea4d2e7fa2fb06",
   "url": "https://vtv.vn/na-uy-thu-nghiem-trung-tam-du-lieu-noi-chay-bang-dien-gio-100261219135256923.htm",
   "source_id": "vtv",
@@ -154,6 +482,28 @@
   "perspectives": null
  },
  {
+  "id": "2ded4a5dae42cc88",
+  "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T12:27:30+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+  "title_vi": "Nepal và Syria đòi truy cứu trách nhiệm vụ Israel tấn công làm lính gìn giữ hòa bình thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Nepal và Syria muốn truy cứu trách nhiệm sau vụ Israel tấn công khiến lính gìn giữ hòa bình thiệt mạng. Ngoại trưởng Nepal, trong chuyến thăm Damascus và Tel Aviv, nói những người chịu trách nhiệm về cái chết của bốn công dân Nepal phải bị đưa ra công lý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nepal",
+   "Syria",
+   "Israel",
+   "lính gìn giữ hòa bình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4b2a872614793bfa",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
   "source_id": "aljazeera",
@@ -194,6 +544,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "11293e13b02c5e9d",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWpmak1KVFc2V3pEc1MxUVBDSlViOFI1ZFoxMUxPTnp3SWNKal9mZ1U1RUpNV2hQZlJLdHVacU1HcXYtVVZsbGdoX3AxNjNkSm1DUExuaXV6VXFqcGZDanlULW5UdC1vVThrblFXc0laRmJxa2huc1UwYzVYOEt5YlNMbWRDVmQ0MFFnLTlCZHE5bnNwdkV0T3I0YjdPVlJpcnhQSjJ0VEd4UDFLUlpSY3BmQ3ZFMHhVTDlNenZJNFpIMW85U1hZMFpGT1VwNDJ3LXJLZ3hvT1JjcGR6a0k1ZGY0dnY3TDc1TmtBY3FKdDNHQQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T12:09:21+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Giá xăng dầu tối 19/12: E10 RON 95 rẻ hơn cả đáy, E5 RON 92 áp sát mốc 16.000 đồng/lít, giá đầy bình xe côn tay 150cc",
+  "title_vi": "Giá xăng dầu tối 19/12: E10 RON 95 rẻ hơn cả đáy, E5 RON 92 áp sát 16.000 đồng/lít",
+  "summary_vi": "Theo tin đăng tối ngày 19 tháng 12, giá xăng E10 RON 95 rẻ hơn cả mức đáy, còn xăng E5 RON 92 áp sát mốc 16.000 đồng một lít. Tiêu đề cũng nhắc tới giá đầy bình xe côn tay 150 phân khối.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E10 RON 95",
+   "E5 RON 92"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -285,6 +656,28 @@
    "bất tín nhiệm"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6741911cf642cf8d",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T11:39:40+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+  "title_vi": "Các thành phố của Pháp tăng cường phòng vệ vì lo bất ổn mới ảnh hưởng mùa mua sắm Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Reuters cho biết các thành phố của Pháp đang tăng cường các biện pháp phòng vệ. Nguyên nhân là lo ngại bất ổn mới có thể làm gián đoạn mùa mua sắm Giáng sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Giáng sinh",
+   "bất ổn",
+   "Reuters"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false,
   "story": null,
@@ -4582,6 +4975,28 @@
   "perspectives": null
  },
  {
+  "id": "172b11182ef2aa91",
+  "url": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T01:30:10+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Có bằng đại học vẫn thi lại trường Y, bà mẹ 32 tuổi đỗ thủ khoa kép",
+  "title_vi": "Mẹ 32 tuổi thi lại trường Y, đỗ thủ khoa cả đầu vào và đầu ra",
+  "summary_vi": "Sáng 19 tháng 12, tại lễ tốt nghiệp, Ngô Nguyễn Ý Thơ, 32 tuổi, được vinh danh thủ khoa đầu ra ngành Răng-Hàm-Mặt, Trường Đại học Khoa học Sức khỏe, Đại học Quốc gia TPHCM. Chị từng tốt nghiệp ngành Xét nghiệm của Đại học Y Dược TPHCM, lập gia đình rồi sinh con. Năm 2020, chị thi lại và đỗ thủ khoa đầu vào của trường. Chị thường học đến 2–3 giờ sáng sau khi dỗ con ngủ.",
+  "category": "khac",
+  "keywords": [
+   "thủ khoa",
+   "Răng-Hàm-Mặt",
+   "Đại học Quốc gia TPHCM",
+   "Ý Thơ"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "85e6f0d3e7afccac",
   "url": "https://vtv.vn/suc-ep-nang-luong-chi-phoi-loat-quyet-dinh-lai-suat-cuoi-nam-100261218142945668.htm",
   "source_id": "vtv",
@@ -4797,6 +5212,28 @@
   "perspectives": null
  },
  {
+  "id": "671139d6981f3a94",
+  "url": "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T01:17:46+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Kim Thanh và đôi tay vàng làm nên kỳ tích của bóng đá nữ Việt Nam",
+  "title_vi": "Kim Thanh và đôi tay vàng làm nên kỳ tích của bóng đá nữ Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, thủ môn Trần Thị Kim Thanh, 33 tuổi, vẫn là chỗ dựa của tuyển nữ Việt Nam và giúp TP HCM giành cú ăn ba năm 2026. Tối 1 tháng 12 trên sân Bà Rịa, cô cản phá hai lượt luân lưu, giúp TP HCM thắng Thái Nguyên 4-2 để giành huy chương vàng Đại hội Thể thao toàn quốc, lần đầu từ năm 2018. TP HCM cũng vô địch quốc gia lần thứ tám liên tiếp và bảo vệ Cup Quốc gia.",
+  "category": "the-thao",
+  "keywords": [
+   "Kim Thanh",
+   "bóng đá nữ",
+   "TP HCM",
+   "Đại hội Thể thao toàn quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "382682e49372c51f",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXFhX1pZcFljYXB5RzFhQi1DWWRRZzEzZEo1RVU4Y0xvanlQcjlJelV5d0RZeHBFNloyam0yYXRFaGg1d1paZzROTGhQVjljU01zb1ZfV0RoOEdpdjQ3aE1OWWNzQ21QUWdZdlhKOGVnNFlPdXMyemh5MUhUNy05bDlnLXBPM2dfNjIw?oc=5",
   "source_id": "cnn",
@@ -4838,6 +5275,29 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "396e1dc0cdf6030a",
+  "url": "https://vnexpress.net/ong-trump-hoa-giai-hai-bo-truong-sau-man-dau-to-vu-chip-nvidia-5157797.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T01:07:01+00:00",
+  "fetched_at": "2026-12-19T13:27:50.952585+00:00",
+  "title_orig": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia",
+  "title_vi": "Ông Trump hòa giải hai bộ trưởng sau tranh cãi về chip Nvidia",
+  "summary_vi": "Ngày 18 tháng 12, Tổng thống Mỹ Donald Trump họp kín tại Mar-a-Lago, bang Florida, với Bộ trưởng Thương mại Howard Lutnick, Bộ trưởng Tài chính Scott Bessent và Chánh văn phòng Nhà Trắng Stephen Miller. Hai bộ trưởng bất đồng về việc ai chịu trách nhiệm trong vụ chip trí tuệ nhân tạo của Nvidia bị tuồn sang Trung Quốc. Ông Trump nói hai người đã hòa thuận hơn và nội các đã đoàn kết. Cuộc họp diễn ra một ngày sau khi ông Lutnick bị các thượng nghị sĩ chất vấn gay gắt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Lutnick",
+   "Bessent",
+   "Nvidia",
+   "Megaspeed"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
   "perspectives": null
  },
  {
@@ -5860,7 +6320,13 @@
    "Trung Quốc"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/trung-quoc-ghi-nhan-ca-mac-mers-dau-tien-sau-hon-mot-thap-ky-10026121918493829.htm",
+    "title_orig": "Trung Quốc ghi nhận ca mắc MERS đầu tiên sau hơn một thập kỷ"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
