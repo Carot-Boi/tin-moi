@@ -1,5 +1,169 @@
 [
  {
+  "id": "e66d7ac4136a89e5",
+  "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-cau-truyen-hinh-dac-biet-niem-tin-thang-loi-100261219194121664.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T15:27:36.477436+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự cầu truyền hình đặc biệt Niềm tin thắng lợi",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự cầu truyền hình đặc biệt Niềm tin thắng lợi",
+  "summary_vi": "Tối 19 tháng 12, cầu truyền hình đặc biệt Niềm tin thắng lợi kỷ niệm 80 năm Ngày Toàn quốc kháng chiến được truyền hình trực tiếp lúc 20 giờ trên kênh VTV1. Chương trình kết nối 6 điểm cầu gồm Hà Nội, TP.HCM, Hải Phòng, Đà Nẵng, Đắk Lắk và Điện Biên. Tổng Bí thư, Chủ tịch nước Tô Lâm dự tại điểm cầu Hà Nội. Chương trình kéo dài 120 phút, gồm ba chương: Niềm tin chính nghĩa, Niềm tin sức dân và Niềm tin lòng dân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Toàn quốc kháng chiến",
+   "Niềm tin thắng lợi",
+   "VTV1"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chuong-trinh-chinh-luan-nghe-thuat-niem-tin-thang-loi-dien-ra-tai-6-diem-cau-post1155651.vnp",
+    "title_orig": "Chương trình chính luận nghệ thuật 'Niềm tin thắng lợi' diễn ra tại 6 điểm cầu"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giai-tri/thoi-khac-dac-biet-6-diem-cau-phat-lai-loi-keu-goi-toan-quoc-khang-chien-20261219201548837.htm",
+    "title_orig": "Thời khắc đặc biệt: 6 điểm cầu phát lại Lời kêu gọi Toàn quốc kháng chiến"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bd18fa4772c11b64",
+  "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+  "source_id": "nikkei",
+  "published_at": "2026-12-19T15:27:36.477436+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Japanese companies issue record $160bn in foreign-currency bonds",
+  "title_vi": "Doanh nghiệp Nhật Bản phát hành kỷ lục 160 tỷ USD trái phiếu ngoại tệ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, các doanh nghiệp Nhật Bản đã phát hành mức kỷ lục 160 tỷ USD trái phiếu bằng ngoại tệ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "trái phiếu",
+   "ngoại tệ",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "887c640a4763ccf4",
+  "url": "https://www.vietnamplus.vn/iran-va-eu-bat-dong-quan-diem-ve-tinh-hinh-an-ninh-khu-vuc-post1155654.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T15:09:26+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Iran và EU bất đồng quan điểm về tình hình an ninh khu vực",
+  "title_vi": "Iran và EU bất đồng về tình hình an ninh khu vực",
+  "summary_vi": "Ngày 19 tháng 12, người phát ngôn Bộ Ngoại giao Iran Esmaeil Baghaei bác bỏ nhận định của Đại diện cấp cao EU Kaja Kallas rằng Tehran góp phần làm gia tăng bất ổn khu vực. Ông cho rằng EU cần có cách tiếp cận cân bằng hơn, đồng thời nêu việc một số nước châu Âu cho Mỹ dùng lãnh thổ cho hoạt động quân sự. Về phía EU, Liên minh kêu gọi Iran chấm dứt các hành động ảnh hưởng đến vận tải hàng hải thương mại, sau thông tin ít nhất 8 tàu bị tấn công trong một ngày. Cùng ngày, Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết hai tàu chở dầu phát nổ, bốc cháy khi đi qua eo biển Hormuz theo các tuyến Tehran cho là không được phép.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "EU",
+   "eo biển Hormuz",
+   "Kaja Kallas"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "008830a24386a9b3",
+  "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T15:06:01+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+  "title_vi": "5 người chết trong đụng độ giữa người ủng hộ bà Hasina và lực lượng an ninh Bangladesh",
+  "summary_vi": "Ngày 19 tháng 12, lực lượng an ninh đụng độ với những người ủng hộ cựu Thủ tướng bị lật đổ Sheikh Hasina ở Bangladesh, làm ít nhất 5 người chết và hơn 60 người bị thương, nhiều người được cho là bị đạn bắn. Vụ việc xảy ra tại các huyện Gopalganj, quê tổ tiên bà Hasina, và Madaripur, nơi người biểu tình chặn đường cao tốc để ủng hộ kế hoạch trở về từ Ấn Độ của bà. Căng thẳng gia tăng trước khả năng bà Hasina trở về từ lưu vong.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bangladesh",
+   "Sheikh Hasina",
+   "Gopalganj",
+   "đụng độ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93a67a211b7e26ce",
+  "url": "https://tass.com/defense/2238329",
+  "source_id": "tass",
+  "published_at": "2026-12-19T15:05:57+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Russia strikes power substation in Krivoi Rog, Dnepropetrovsk Region — Defense Ministry",
+  "title_vi": "Nga tuyên bố đánh trạm biến áp ở Krivoi Rog",
+  "summary_vi": "Ngày 19 tháng 12, Bộ Quốc phòng Nga cho biết quân đội Nga đã tấn công một trạm biến áp điện ở thành phố Krivoi Rog, vùng Dnepropetrovsk. Theo Bộ này, trạm biến áp PS-150 cung cấp điện cho các cơ sở công nghiệp quân sự. Bộ cho biết các đợt tập kích bằng thiết bị bay không người lái và vũ khí chính xác phóng từ trên không nhằm vào các cơ sở năng lượng, hạ tầng giao thông, cảng và tàu hải quân của Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Krivoi Rog",
+   "trạm biến áp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "62ac0a4ffafce5f9",
+  "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "source_id": "theverge",
+  "published_at": "2026-12-19T15:00:00+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "The year AI got better, and the backlash got worse",
+  "title_vi": "Năm 2026: AI tiến bộ hơn, phản ứng của công chúng cũng gay gắt hơn",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, trang The Verge phát tập podcast tổng kết cuối năm về trí tuệ nhân tạo cùng phóng viên Hayden Field. Bài cho rằng năm 2026 AI chuyển từ chatbot sang các tác nhân tự động, mô hình mạnh hơn rõ rệt, còn công chúng thêm bức xúc về trung tâm dữ liệu, tiền bạc và các lãnh đạo công nghệ. Bài nhắc việc Anthropic trở thành công ty đại chúng, ông Jensen Huang của Nvidia xuất hiện tại một phiên điều trần của Quốc hội Mỹ, và Quốc hội mới do đảng Dân chủ kiểm soát cam kết giám sát ngành công nghệ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI",
+   "The Verge",
+   "Anthropic",
+   "Jensen Huang",
+   "Nvidia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f91f32d00a7c44e6",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPajQ3b3dZbnJiWU1LWkd0bEI5VDZtSVM5MkNzRm1ocXNLY3dXdTBCZklyTTdlOW1OTFhMVWxXVFlnbXJ2RHg0WDFHUk8xMUoydkZSUE1fdm4zZ0ZsdUNybDB3dEZtVHBKUjFGTXVUS0JVMFpDYVVTcTJxaVU3UE9JMVBhbTBVdmF6aURBWXBPazhzR3hva28ycEZGOExJRGk4M1Y4ZjdGNUFIZw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T14:36:02+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 19/12: Giá dầu ổn định, hướng tới mức tăng theo tuần",
+  "title_vi": "Giá xăng dầu ngày 19/12: Giá dầu ổn định, hướng tới mức tăng theo tuần",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, giá dầu thế giới đang ổn định và hướng tới mức tăng theo tuần.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "f31941c6fbd416b3",
   "url": "https://vtv.vn/ro-ri-du-lieu-cua-600000-nguoi-nop-thue-tai-bi-100261219195253197.htm",
   "source_id": "vtv",
@@ -115,6 +279,28 @@
   "perspectives": null
  },
  {
+  "id": "b73a39fc588ca6d2",
+  "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
+  "source_id": "france24",
+  "published_at": "2026-12-19T14:20:32+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "In Cuba, solar power drive accelerates in face of US oil blockade",
+  "title_vi": "Cuba đẩy nhanh điện mặt trời trước lệnh phong tỏa dầu của Mỹ",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, tại Cuba, điện mặt trời trở thành phao cứu sinh khi hòn đảo do Đảng Cộng sản lãnh đạo đang khủng hoảng tìm cách đối phó với lệnh phong tỏa dầu do Washington áp đặt. Quá trình chuyển sang năng lượng mặt trời tại đây đã được thúc đẩy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "điện mặt trời",
+   "phong tỏa dầu",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "34a05b65311f8029",
   "url": "https://www.spiegel.de/politik/deutschland/oekostrom-in-norddeutschland-kuestenstaedte-fordern-steuereinnahmen-aus-offshore-windparks-a-fa3b05df-e1c2-4475-826f-a34f0bc50423#ref=rss",
   "source_id": "spiegel",
@@ -134,6 +320,49 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bc1d4dea756f8e9e",
+  "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
+  "source_id": "france24",
+  "published_at": "2026-12-19T14:08:11+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "France deploys police and imposes restrictions ahead of cost of living protests",
+  "title_vi": "Pháp triển khai cảnh sát, siết hạn chế trước các cuộc biểu tình về giá sinh hoạt",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Pháp triển khai cảnh sát và áp đặt các biện pháp hạn chế trước các cuộc biểu tình về chi phí sinh hoạt. Chương trình có sự tham gia của giảng viên cao cấp Joseph Downing.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "biểu tình",
+   "chi phí sinh hoạt",
+   "cảnh sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2f0fd408457d211f",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T14:07:34+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+  "title_vi": "Tập kích của Nga làm một trẻ em thiệt mạng ở Zaporizhzhia, Ukraine",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một cuộc tập kích của Nga đã làm một trẻ em thiệt mạng tại Zaporizhzhia, Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Zaporizhzhia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -285,6 +514,28 @@
   "perspectives": null
  },
  {
+  "id": "91a723abd8603410",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T13:40:09+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+  "title_vi": "Syria và Nepal đề nghị Liên hợp quốc điều tra độc lập vụ Israel nổ súng làm 4 lính gìn giữ hòa bình thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Syria và Nepal thúc đẩy việc Liên hợp quốc tiến hành cuộc điều tra độc lập về vụ Israel nổ súng khiến bốn lính gìn giữ hòa bình thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Syria",
+   "Nepal",
+   "Israel",
+   "Liên hợp quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "47582726263b0f66",
   "url": "https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea#ref=rss",
   "source_id": "spiegel",
@@ -304,6 +555,26 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc495e14f392ef5c",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlhrS3ZIbHZNbUQ0QWZkX1VTbi16ZFB2SHpRNzNhM2thWGxCajlmam9yQVVOblRLQ2RKMDBoMzljTzdqVFZLd1RhNEx5VVZnbFlaYXVnLWNkUGdPX2NYOFZkaFBIRnZ4MklWVVdQTEhLX0JiVDltaVQ0YWRsYm5WS1Zza3U2OXluNDFQTGNZRmk5ZV9qRnM3U2pFNEk?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T13:35:06+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Giá xăng dầu (12-9): Giá dầu thế giới quay đầu giảm mạnh",
+  "title_vi": "Giá xăng dầu: Giá dầu thế giới quay đầu giảm mạnh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, giá dầu thế giới quay đầu giảm mạnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -409,6 +680,28 @@
    "thương binh",
    "người có công",
    "Long Đất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d9540e29c52c0583",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-19T13:25:00+00:00",
+  "fetched_at": "2026-12-19T15:27:36.477436+00:00",
+  "title_orig": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+  "title_vi": "Số người chết trong vụ chìm tàu chở người di cư ngoài khơi Ý tăng lên 19, có 9 trẻ em",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, số người chết trong vụ chìm tàu chở người di cư ngoài khơi nước Ý đã tăng lên 19 người. Trong số nạn nhân có 9 trẻ em.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ý",
+   "người di cư",
+   "chìm tàu",
+   "trẻ em"
   ],
   "importance": 5,
   "related": [],
@@ -1272,6 +1565,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/thuong-nghi-si-my-muon-dieu-tran-ve-quyet-dinh-cua-ong-trump-doi-voi-iran-185261219195424652.htm",
     "title_orig": "Thượng nghị sĩ Mỹ muốn điều trần về quyết định của ông Trump đối với Iran"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/phe-dan-chu-quoc-hoi-my-khoa-moi-muon-dieu-tra-tong-thong-trump-ve-nguon-con-dan-toi-cuoc-chien-voi-iran-100261219203233164.htm",
+    "title_orig": "Phe Dân chủ Quốc hội Mỹ khóa mới muốn điều tra Tổng thống Trump về nguồn cơn dẫn tới cuộc chiến với Iran"
    }
   ],
   "focus": false,
@@ -2226,7 +2524,13 @@
    "chiến dịch quân sự"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUtiN3JvMmdPemMzOHE1SFFhaElkZnNPTUpaM1ltTzJZa2JOWVVUQ0E2dDJhX3Joak9rMm1VMjhZbnZEUFQ3M2ZlU1kyRnl1UDQ5VVh6RTNNN3BMeXc3emxDb3VnZTUwbXA0T09FQjNWUXhIdV80dC16VFdVWjRzZzRIMjlId1NXQ19XSFNRTmRVdl8tQk01TGZZbUFnVm93SGNwYVZLLVVFRmlhaFVVMWpnb1o?oc=5",
+    "title_orig": "Israeli strike kills 2 in Gaza as army ramps up forces in West Bank, and other Mideast news"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -6278,6 +6582,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
     "title_orig": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+    "title_orig": "Romanian president blames Russia for drone strikes on ships in the Black Sea"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
    }
   ],
   "focus": true,
@@ -7297,6 +7611,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
     "title_orig": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+    "title_orig": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region"
    }
   ],
   "focus": true,
@@ -8326,7 +8645,13 @@
    "Hamas"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+    "title_orig": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

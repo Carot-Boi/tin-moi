@@ -292,7 +292,18 @@
    "xung đột"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
+    "title_orig": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/africa/article/3378726/who-boss-again-visits-ebola-hit-drc-violence-hinders-response",
+    "title_orig": "WHO boss again visits Ebola-hit DRC as violence hinders response"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
