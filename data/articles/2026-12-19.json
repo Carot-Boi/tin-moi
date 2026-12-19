@@ -1,5 +1,329 @@
 [
  {
+  "id": "afb024a73cc94521",
+  "url": "https://vtv.vn/dan-mach-va-phap-hop-tac-san-xuat-ten-lua-phong-khong-100261219065129118.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T09:27:31.486888+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Đan Mạch và Pháp hợp tác sản xuất tên lửa phòng không",
+  "title_vi": "Đan Mạch và Pháp hợp tác sản xuất tên lửa phòng không",
+  "summary_vi": "Ngày 18 tháng 12, phát biểu tại Copenhagen, Bộ trưởng Quốc phòng Đan Mạch cho biết nước này sẽ mua thêm hệ thống phòng không SAMP/T do Pháp và Italy cùng phát triển. Khoản đầu tư ước khoảng 8 tỷ krone, tương đương 1,15 tỷ USD, trong giai đoạn 2026 đến 2035. Bộ trưởng Quốc phòng Pháp khẳng định an ninh của Greenland và Đan Mạch là bộ phận không thể tách rời của an ninh châu Âu. Hợp tác này mở ra khả năng sản xuất và bảo dưỡng tên lửa tại Đan Mạch.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đan Mạch",
+   "Pháp",
+   "SAMP/T",
+   "phòng không",
+   "Greenland"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c1fce9daefc4beb3",
+  "url": "https://tuoitre.vn/ho-tu-than-khong-lo-xuat-hien-giua-long-new-york-100261219153215111.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T09:27:30.379458+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "'Hố tử thần' khổng lồ xuất hiện giữa lòng New York",
+  "title_vi": "Hố sụt lớn xuất hiện ở Brooklyn, New York sau vỡ ống nước",
+  "summary_vi": "Sáng 18 tháng 12 (giờ địa phương), theo Fox News, đường ống nước 136 năm tuổi vỡ lúc khoảng 3 giờ ở khu Sunset Park, quận Brooklyn, New York, tạo hố sụt lớn. Một tòa nhà bị xô lệch, khoảng 30 người phải sơ tán. Nguyên nhân chưa rõ, tuyến tàu điện ngầm qua khu vực tạm ngừng và giao lộ dự kiến bị phong tỏa suốt cuối tuần.",
+  "category": "the-gioi",
+  "keywords": [
+   "New York",
+   "Brooklyn",
+   "hố sụt",
+   "vỡ ống nước"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fe580b2f04c51c3c",
+  "url": "https://tuoitre.vn/khoi-cong-nha-may-dien-gio-gan-1400-ti-dong-o-quang-tri-cam-ket-phat-dien-truoc-thang-8-2027-100261219140327098.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T09:27:30.379458+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Khởi công nhà máy điện gió gần 1.400 tỉ đồng ở Quảng Trị, cam kết phát điện trước tháng 8-2027",
+  "title_vi": "Khởi công nhà máy điện gió gần 1.400 tỉ đồng ở Quảng Trị",
+  "summary_vi": "Ngày 19 tháng 12, Nhà máy điện gió SCI Hướng Việt được khởi công tại xã Hướng Phùng, tỉnh Quảng Trị. Dự án có công suất 26 MW, vốn hơn 1.389 tỉ đồng, gồm 6 tuabin của hãng Vestas. Chủ đầu tư cam kết phát điện trước tháng 8 năm 2027 và mỗi năm cung cấp hơn 82 triệu kWh điện sạch.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Trị",
+   "điện gió",
+   "SCI Hướng Việt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6af1033c37aa82bc",
+  "url": "https://tuoitre.vn/ve-may-bay-tet-vi-sao-co-chang-dat-kin-100-co-chieu-chi-49000-dong-100261219134448651.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T09:27:30.379458+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Vé máy bay Tết: Vì sao có chặng đặt kín 100%, có chiều chỉ 49.000 đồng?",
+  "title_vi": "Vé máy bay Tết: có chặng kín chỗ, có chiều chỉ 49.000 đồng",
+  "summary_vi": "Ngày 19 tháng 12, Cục Hàng không Việt Nam cho biết nhiều chặng về quê dịp Tết 2027 đã có tỉ lệ đặt chỗ trên 90%, riêng TP.HCM đi Chu Lai gần 100% nhiều ngày. Giá vé phổ thông một chiều dao động từ 49.000 đến 3.537.000 đồng, chưa gồm thuế, phí. Cục cho rằng tình trạng này do nhu cầu lệch giữa hai chiều bay.",
+  "category": "thoi-su",
+  "keywords": [
+   "vé máy bay Tết",
+   "Cục Hàng không Việt Nam",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e262dd78a0ae22d0",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObDhoc29xT2dkanNYZ1ZVVmhsaGFSRkJGSUtIYzhzN3lGX1piTXdQT210MTZXLU9PNUdoaFV3NTBScExmalFfNDcwMWJEQTdaQmNGaktyd0QydHdxLVFHZlplZDNXMDVyYkxIV1FsRFktM2JQdmZEXzNFUDltcHh3YW5B?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T09:21:36+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Dự báo giá xăng dầu có thể sẽ tăng",
+  "title_vi": "Dự báo giá xăng dầu có thể sẽ tăng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, có dự báo cho rằng giá xăng dầu trong nước có thể sẽ tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dự báo",
+   "trong nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "218505b3ef2bc59b",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFREYXVFLWZNYktEbUpVX0VESUFaSGdINmhGSXNnTkU3aGlaU1V2a0lxRW9HUU1NWWFNZGdBdTk5d2VselNYLW04M1pjaXpFTDZRSFctUTlkbDdxbGpsODV6a1BXWjc4S25zQUFCUXBFV2k2SjFQVEZ5c1BodU9pekZVWTZsVjc2T015cWdydDRVYzNmQ1V4YmNxZk9rV0U3Z1pR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T09:15:41+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Cập nhật giá xăng dầu trong nước, thế giới hôm nay 19.12.2026",
+  "title_vi": "Cập nhật giá xăng dầu trong nước và thế giới ngày 19 tháng 12",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, bài báo cập nhật giá xăng dầu trong nước và thế giới trong ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "thế giới",
+   "trong nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "a70d901949ff7508",
+  "url": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T09:00:09+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
+  "title_vi": "Ebola: nhiếp ảnh gia kể về tâm dịch ở Cộng hòa Dân chủ Congo",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, bệnh do virus Ebola đã làm hơn 6.400 người chết ở Cộng hòa Dân chủ Congo kể từ tháng 5. Nhiếp ảnh gia Philémon Barbier kể về loạt ảnh ông thực hiện cho báo Le Monde tại Bunia và Beni, hai tâm dịch.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "Congo",
+   "Le Monde"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0de056d1078111af",
+  "url": "https://www.vietnamplus.vn/nhat-ban-thuc-day-dien-gio-ngoai-khoi-thong-qua-ho-tro-tai-chinh-post1155598.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T08:54:14+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Nhật Bản thúc đẩy điện gió ngoài khơi thông qua hỗ trợ tài chính",
+  "title_vi": "Nhật Bản thúc đẩy điện gió ngoài khơi bằng hỗ trợ tài chính",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, dẫn nhật báo Nikkei, Chính phủ Nhật Bản dự định lập các khu vực đặc biệt phát triển điện gió ngoài khơi vào năm 2027. Chính phủ sẽ chọn một hoặc hai khu vực và có thể hỗ trợ tài chính như bảo lãnh nợ dài hạn. Chiến lược nhằm giảm phụ thuộc nhiên liệu hóa thạch nhập khẩu từ Trung Đông. Chi tiết sẽ được công bố ngày 21 tháng 12 tại cuộc họp do Thủ tướng Sanae Takaichi chủ trì.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "điện gió ngoài khơi",
+   "Sanae Takaichi"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eba9c2f456364536",
+  "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T08:53:59+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+  "title_vi": "Gia đình binh sĩ Nepal bị Israel sát hại ở Syria đòi công lý",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, thân nhân bốn binh sĩ gìn giữ hòa bình Nepal thiệt mạng trong cuộc tấn công của Israel vào một trạm của Liên Hợp Quốc ở miền nam Syria đang đòi truy cứu trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nepal",
+   "Israel",
+   "Syria",
+   "Liên Hợp Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "21f462eac72e1c40",
+  "url": "http://www.asahi.com/articles/ASVDM2H77VDMUTIL00BM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-19T08:44:44+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "安保3文書決定翌日、国会前に5万人 政治に抗議、全国各地でデモ",
+  "title_vi": "Một ngày sau khi thông qua ba văn kiện an ninh, 50.000 người biểu tình trước Quốc hội Nhật Bản",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một ngày sau khi chính phủ Nhật Bản quyết định ba văn kiện an ninh, khoảng 50.000 người đã tập trung trước Quốc hội để phản đối. Các cuộc biểu tình cũng diễn ra ở nhiều nơi trên cả nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "biểu tình",
+   "an ninh",
+   "Quốc hội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a12def86b4e01ab8",
+  "url": "https://thanhnien.vn/vu-nu-sinh-bi-phat-squat-250-cai-tieu-co-van-khi-van-dong-qua-suc-nguy-hiem-den-co-nao-185261219153554892.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T08:42:00+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Vụ nữ sinh bị phạt squat 250 cái: Tiêu cơ vân khi vận động quá sức nguy hiểm đến cỡ nào?",
+  "title_vi": "Nữ sinh bị phạt squat 250 cái: tiêu cơ vân nguy hiểm đến mức nào?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một nữ sinh 13 tuổi phải nhập viện vì tiêu cơ vân cấp sau khi bị giáo viên phạt squat 250 cái. Theo Bệnh viện Trung ương Quân đội 108, em bắt đầu đau cơ chân sau khoảng 50 lần nhưng vẫn cố hoàn thành. Bốn ngày sau em nhập viện, nước tiểu sẫm màu, không gập được gối. Sau 6 ngày điều trị, em đỡ đau nhưng men cơ vẫn rất cao. Các bác sĩ cảnh báo tiêu cơ vân có thể gây suy thận cấp và khuyến cáo trường học không dùng bài tập nặng để phạt học sinh.",
+  "category": "suc-khoe",
+  "keywords": [
+   "tiêu cơ vân",
+   "squat",
+   "nữ sinh",
+   "Bệnh viện 108"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "38cd991c4d5a9b9b",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T08:41:21+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+  "title_vi": "Israel mở chiến dịch quân sự quy mô lớn ở Bờ Tây",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, lực lượng Israel đã tiến hành các cuộc đột kích trên khắp Bờ Tây bị chiếm đóng. Theo Al Jazeera, chiến dịch này làm đảo lộn cuộc sống của hơn hai triệu người.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Bờ Tây",
+   "chiến dịch quân sự"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "37245f32cc211c2e",
+  "url": "https://dantri.com.vn/kinh-doanh/gia-vang-giam-tiep-quy-vang-lon-nhat-the-gioi-van-mua-hon-14-tan-trong-dem-20261219150137960.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T08:41:08+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Giá vàng giảm tiếp, quỹ vàng lớn nhất thế giới vẫn mua hơn 14 tấn trong đêm",
+  "title_vi": "Giá vàng giảm tiếp, quỹ vàng lớn nhất thế giới vẫn mua hơn 14 tấn",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, giá vàng thế giới giảm tuần thứ hai liên tiếp do USD tăng và lợi suất trái phiếu Mỹ ở mức cao. Giá vàng giao ngay giảm 2% trong tuần, đóng cửa ở 3.658 USD một ounce. Đêm 18 tháng 12 (giờ Việt Nam), quỹ SPDR Gold Trust mua ròng 14,2 tấn, nâng lượng nắm giữ lên 1.039,2 tấn. Ngân hàng Nhân dân Trung Quốc mua thêm gần 20 tấn trong tháng 11, tháng thứ 25 liên tiếp tăng dự trữ vàng, đưa tổng lượng nắm giữ lên khoảng 2.455 tấn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SPDR Gold Trust",
+   "Trung Quốc",
+   "ngân hàng trung ương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fdbc57a840fd10fe",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T08:40:24+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
+  "title_vi": "Đức ký mua 50% KNDS, ngang hàng với Pháp trong tập đoàn vũ khí mặt đất",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Đức đã ký thỏa thuận mua 50% cổ phần tập đoàn vũ khí mặt đất KNDS, qua đó kiểm soát tập đoàn ngang bằng với Pháp. Bộ trưởng Kinh tế Đức Katherina Reiche nói việc nhà nước liên bang tham gia vốn giúp bảo đảm năng lực quốc phòng chiến lược của nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Pháp",
+   "KNDS",
+   "quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8612b961b09e534c",
+  "url": "https://dantri.com.vn/thoi-su/uy-ban-kiem-tra-duoc-quyen-truy-cap-du-lieu-cac-co-quan-de-phuc-vu-cong-tac-20261219150325209.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T08:34:17+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Ủy ban kiểm tra được quyền truy cập dữ liệu các cơ quan để phục vụ công tác",
+  "title_vi": "Ủy ban kiểm tra được quyền truy cập dữ liệu của các cơ quan nhà nước",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Ban Bí thư cho phép ủy ban kiểm tra các cấp kết nối, truy cập, khai thác cơ sở dữ liệu của các cơ quan nhà nước để phục vụ kiểm tra, giám sát tổ chức đảng và đảng viên. Nội dung nằm trong Hướng dẫn số 03 thực hiện Quy định số 225 của Trung ương. Hướng dẫn yêu cầu công bố quyết định, kế hoạch kiểm tra trong 5 ngày kể từ ngày ký. Việc biểu quyết kỷ luật tổ chức đảng và đảng viên chỉ thực hiện một lần bằng bỏ phiếu kín. Việc khai thác dữ liệu phải bảo mật và không xâm phạm đời sống riêng tư.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ban Bí thư",
+   "ủy ban kiểm tra",
+   "kỷ luật Đảng",
+   "dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f6a2cf36b27d26a6",
   "url": "https://vtv.vn/cuba-dat-muc-tieu-phuc-hoi-kinh-te-nam-2027-100261219064911194.htm",
   "source_id": "vtv",
@@ -410,6 +734,34 @@
   "perspectives": null
  },
  {
+  "id": "835e7ea5f91616fe",
+  "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-19T07:27:23+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "US says thousands of Somali refugees could be deported",
+  "title_vi": "Mỹ cho biết hàng nghìn người tị nạn Somalia có thể bị trục xuất",
+  "summary_vi": "Ngày 19 tháng 12, theo BBC, Bộ Ngoại giao Mỹ cho biết hàng nghìn người tị nạn Somalia chưa có thẻ xanh có thể bị trục xuất. Lệnh do Ngoại trưởng Marco Rubio ký vào thứ Sáu, với lý do họ gây hệ quả đối ngoại bất lợi nghiêm trọng. Nhà Trắng cho biết hơn 4.440 công dân Somalia bị ảnh hưởng. Tổ chức Global Refuge gọi động thái này là tàn nhẫn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Somalia",
+   "người tị nạn",
+   "Marco Rubio"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+    "title_orig": "Somali refugees in the US face deportation under new plans"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9d74add09bf534e2",
   "url": "https://tass.com/economy/2238257",
   "source_id": "tass",
@@ -752,6 +1104,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
     "title_orig": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nha-trang-phe-duyet-ban-vu-khi-6-ti-usd-cho-israel-khong-qua-quoc-hoi-100261219140630946.htm",
+    "title_orig": "Nhà Trắng phê duyệt bán vũ khí 6 tỉ USD cho Israel, không qua Quốc hội"
    }
   ],
   "focus": false,
@@ -820,6 +1177,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a01dc272f3f2dbe1",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2ZtYzdyUU93SzVGUGNEOEZIamhKZmJSN2w3NXZTWFpjU3IwSVQ0RUFsSUNwd2s4OHVYMG9OTGJlVXRGaVpWV2FhWlpKUDUyQ3RjSGdnYmdsaFFMMllkdE1lMVVEM1RibnREM0pRb0hJeDZVV2lFTDNta0kySGY4OGN3N09ERG5SWVB4VDhmNDlROHNJcmowclA3NWw3d3B4ZnhSNEN4UQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T06:26:25+00:00",
+  "fetched_at": "2026-12-19T09:27:30.379458+00:00",
+  "title_orig": "Khởi tố, bắt tạm giam nhân viên cửa hàng xăng dầu về hành vi tham ô tài sản",
+  "title_vi": "Khởi tố, bắt tạm giam nhân viên cửa hàng xăng dầu về hành vi tham ô tài sản",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một nhân viên cửa hàng xăng dầu bị khởi tố và bắt tạm giam về hành vi tham ô tài sản.",
+  "category": "thoi-su",
+  "keywords": [
+   "tham ô",
+   "cửa hàng xăng dầu",
+   "khởi tố"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -1695,7 +2073,13 @@
    "hội đồng quản trị"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/nvidia-he-lo-ly-do-dua-ceo-jensen-huang-tro-lai-sau-11-ngay-tu-chuc-20261219153333265.htm",
+    "title_orig": "Nvidia hé lộ lý do đưa CEO Jensen Huang trở lại sau 11 ngày từ chức"
+   }
+  ],
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null
@@ -2358,7 +2742,13 @@
    "tàu ngầm hạt nhân"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+    "title_orig": "Trump threatens to pull US troops from South Korea over trade deficit"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2657,6 +3047,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/chay-7-can-nha-lien-ke-o-can-tho-tim-thay-thi-the-2-nan-nhan-post1155579.vnp",
     "title_orig": "Cháy 7 căn nhà liền kề ở Cần Thơ, tìm thấy thi thể 2 nạn nhân"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/can-tho-chay-day-nha-gan-cho-3-nguoi-tu-vong-100261219124429961.htm",
+    "title_orig": "Cần Thơ: Cháy dãy nhà gần chợ, 3 người tử vong"
    }
   ],
   "focus": false,
