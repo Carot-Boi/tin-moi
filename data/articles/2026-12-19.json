@@ -1,5 +1,491 @@
 [
  {
+  "id": "c06e4c2acfbd8a84",
+  "url": "https://vtv.vn/cai-tao-khu-sac-xe-dien-tai-chung-cu-6-thang-co-du-de-go-nhung-nut-that-100261219092811764.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T07:27:32.185788+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Cải tạo khu sạc xe điện tại chung cư: 6 tháng có đủ để gỡ những nút thắt?",
+  "title_vi": "Cải tạo khu sạc xe điện tại chung cư: 6 tháng có đủ để gỡ nút thắt?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Thông tư 31 của Bộ Xây dựng có hiệu lực từ ngày 15 tháng 12 cho các chung cư 6 tháng để rà soát, cải tạo khu trông giữ và sạc xe điện theo quy chuẩn mới. Nhiều ban quản trị gặp khó về khoảng cách đỗ xe, hệ thống phòng cháy chữa cháy và kinh phí. Ông Đinh Quốc Dân của Bộ Xây dựng cho rằng 6 tháng đủ để rà soát, nhưng triển khai phức tạp, liên quan chi phí và sự đồng thuận của cư dân.",
+  "category": "thoi-su",
+  "keywords": [
+   "chung cư",
+   "xe điện",
+   "Thông tư 31",
+   "phòng cháy chữa cháy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5621abba3cf241a8",
+  "url": "https://vtv.vn/hoc-sinh-lop-9-duoc-dung-ai-khi-hoc-ngu-van-giam-yeu-cau-can-dat-100261218213938525.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T07:27:32.185788+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Học sinh lớp 9 được dùng AI khi học Ngữ văn, giảm yêu cầu cần đạt",
+  "title_vi": "Dự thảo Ngữ văn: giảm 185 văn bản đọc mở rộng, bổ sung nội dung dùng AI",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Bộ Giáo dục và Đào tạo đang lấy ý kiến dự thảo điều chỉnh chương trình môn Ngữ văn. Tổng số văn bản tối thiểu của 12 lớp dự kiến giảm từ 661 xuống 476, tức giảm 185 văn bản, khoảng 28%. Sáu tác phẩm bắt buộc được giữ nguyên. Dự thảo giảm yêu cầu ở cả ba cấp học và bổ sung nội dung sử dụng trí tuệ nhân tạo trong học tập.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ngữ văn",
+   "Bộ Giáo dục và Đào tạo",
+   "chương trình 2018",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "13046124cc25da39",
+  "url": "https://vtv.vn/de-xuat-tang-tien-thuc-pham-bua-an-ca-theo-vung-tu-nam-2027-100261219094748076.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T07:27:32.185788+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Đề xuất tăng tiền thực phẩm bữa ăn ca theo vùng từ năm 2027",
+  "title_vi": "Đề xuất tăng tiền thực phẩm trong bữa ăn ca theo vùng từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Tổng Liên đoàn Lao động Việt Nam đề xuất từ năm 2027 công đoàn cơ sở thương lượng phần thực phẩm mỗi suất ăn ca tối thiểu 35.000 đồng ở vùng 1, 30.000 đồng ở vùng 2, 28.000 đồng ở vùng 3 và 25.000 đồng ở vùng 4. Đây là mức khuyến nghị để thương lượng, không bắt buộc với doanh nghiệp. Ngoài ra, TP Hồ Chí Minh đang lấy ý kiến dự thảo hỗ trợ tiền thuê nhà trọ tới 2 triệu đồng, góp ý đến hết ngày 22 tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "bữa ăn ca",
+   "Tổng Liên đoàn Lao động",
+   "người lao động",
+   "hỗ trợ thuê nhà"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d5c3f01f915b60f7",
+  "url": "https://tuoitre.vn/de-xuat-giam-tuoi-duoc-thi-lay-bang-lai-xe-tai-xe-xe-khach-duoc-lam-lau-hon-100261219120433051.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T07:27:30.748274+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Đề xuất giảm tuổi được thi lấy bằng lái xe, tài xế xe khách được làm lâu hơn",
+  "title_vi": "Đề xuất giảm tuổi thi bằng lái xe, tài xế xe khách được làm việc lâu hơn",
+  "summary_vi": "Ngày 19 tháng 12, Cục Cảnh sát giao thông cho biết đang nghiên cứu giảm tuổi cấp bằng lái và nâng tuổi làm việc tối đa của lái xe chở khách, trong quá trình sửa đổi Luật Trật tự, an toàn giao thông đường bộ. Theo đề xuất, hạng C và BE giảm từ 21 xuống 20 tuổi, hạng D1, D2, C1E, CE từ 24 xuống 22 tuổi, hạng D, D1E, D2E, DE từ 27 xuống 25 tuổi. Tuổi làm việc tối đa của tài xế xe trên 29 chỗ, xe buýt, xe giường nằm sẽ theo quy định về tuổi lao động thay vì 57 với nam và 55 với nữ. Cơ quan này nhấn mạnh an toàn giao thông vẫn là mục tiêu hàng đầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "bằng lái xe",
+   "Cục Cảnh sát giao thông",
+   "tài xế",
+   "Luật Trật tự an toàn giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "02eae802b862a20a",
+  "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers",
+  "source_id": "nikkei",
+  "published_at": "2026-12-19T07:27:30.748274+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Japan's Aeon to install perovskite solar cells on shopping centers",
+  "title_vi": "Aeon của Nhật Bản lắp pin mặt trời perovskite trên các trung tâm mua sắm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, tập đoàn bán lẻ Aeon của Nhật Bản sẽ lắp đặt pin mặt trời perovskite trên các trung tâm mua sắm của mình. Nguồn tin là báo Nikkei Asia.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Aeon",
+   "pin mặt trời perovskite",
+   "Nhật Bản",
+   "trung tâm mua sắm"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef6af2cc99975d7f",
+  "url": "https://tuoitre.vn/anh-ngu-ames-noi-da-chuyen-tiep-hoc-vien-gan-nhu-tat-ca-nguoi-trong-cuoc-len-tieng-10026121913293434.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T07:27:30.748274+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Anh ngữ AMES nói đã chuyển tiếp học viên 'gần như tất cả', người trong cuộc lên tiếng",
+  "title_vi": "Anh ngữ AMES nói đã chuyển tiếp 'gần như tất cả' học viên, Apollo cho biết con số thấp hơn",
+  "summary_vi": "Ngày 19 tháng 12, Công ty cổ phần Đào tạo AMES cho biết gần như tất cả học viên đã được chuyển sang các trung tâm khác, sau khi khoảng 17 chi nhánh tại Hà Nội, Đà Nẵng và Nghệ An đóng cửa. Tuy nhiên, Apollo English cho biết tính đến ngày 16 tháng 12, hơn 800 học viên nhận thư mời chuyển tiếp nhưng mới hơn 350 người xác nhận đồng ý, hơn 300 hoàn tất thủ tục và hơn 200 đã bắt đầu học. AMES cũng cho biết đang giải quyết việc nợ lương, chậm đóng bảo hiểm xã hội và sẽ hoàn thành sớm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Anh ngữ AMES",
+   "Apollo English",
+   "học viên",
+   "đóng cửa chi nhánh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0165a2c25cfd8bfd",
+  "url": "https://tuoitre.vn/nguoi-mua-nha-tphcm-san-sang-tim-can-ho-ngay-cang-xa-trung-tam-100261219131049902.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T07:27:30.748274+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Người mua nhà TP.HCM sẵn sàng tìm căn hộ ngày càng xa trung tâm",
+  "title_vi": "Người mua nhà TP HCM sẵn sàng tìm căn hộ ngày càng xa trung tâm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, do giá căn hộ khu trung tâm cao, người mua nhà TP HCM mở rộng tìm kiếm sang Bình Dương cũ, nhất là Dĩ An và Thuận An. Theo Batdongsan.com.vn, chỉ số quan tâm chung cư Bình Dương cũ từ người tìm kiếm ở TP HCM cũ dự kiến đạt 208 điểm trong quý 4 năm 2026, so với 94 điểm của chung cư TP HCM cũ. Dĩ An và Thuận An chiếm khoảng 84% mức quan tâm. Khảo sát 1.033 người cho thấy 78% sẵn sàng chuyển ra đô thị vệ tinh nếu có hạ tầng kết nối.",
+  "category": "kinh-te",
+  "keywords": [
+   "căn hộ",
+   "TP HCM",
+   "Bình Dương",
+   "Dĩ An",
+   "Thuận An"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f263cee6080fc604",
+  "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T07:27:06+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Hopes fade for missing Indian miners after blast kills 42",
+  "title_vi": "Hy vọng mong manh cho các thợ mỏ Ấn Độ mất tích sau vụ nổ làm 42 người chết",
+  "summary_vi": "Ngày 19 tháng 12, theo South China Morning Post, hy vọng tìm thấy người sống sót tại một mỏ than ở miền đông Ấn Độ đang giảm dần. Vụ nổ xảy ra vào Chủ nhật tuần trước đã làm 42 người chết, và hơn chục công nhân vẫn mất tích. Lực lượng cứu hộ gặp khó khăn do ngập nước, khí độc và hạ tầng hư hại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "mỏ than",
+   "vụ nổ",
+   "cứu hộ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "84acf07600ae34ed",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2QwVWtHN01pb2pRbDR3d2hCVU5HV0pkRm5CeDBHc2xzNC1oYmE4X2Q3SUxuZC1mSlVpOWRvT015Qk9BRXNMU0Eyb09KOGo5Rlc0dDR2cW5zQ2s1VFpyQUo2a2IwTDM5Rmx5T1I1ZnVTR3ZiRXd4aGRyRmxISzFxYjVrYkJpR3VXWVp6a3p0Rl9qSVVDRWlpYVEwamJlLUtKY3Z1eGJ0RmNCZ3YtRTNxMA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T07:18:09+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Bắt nhân viên xăng dầu ở An Giang chiếm đoạt hơn 261 triệu đồng tiền bán hàng",
+  "title_vi": "Bắt nhân viên xăng dầu ở An Giang chiếm đoạt hơn 261 triệu đồng tiền bán hàng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, cơ quan chức năng đã bắt một nhân viên xăng dầu ở An Giang vì chiếm đoạt hơn 261 triệu đồng tiền bán hàng.",
+  "category": "thoi-su",
+  "keywords": [
+   "An Giang",
+   "xăng dầu",
+   "chiếm đoạt tài sản"
+  ],
+  "importance": 2,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b2cb094d6e4c5ee4",
+  "url": "https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen-a-1756f1ae-9095-4192-9c1c-70f844bbaa1d#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-19T07:11:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "»NYT«: US-Luftfahrtbehörde FAA will Fluglotsen-Aufgaben an KI übertragen",
+  "title_vi": "Cục Hàng không Liên bang Mỹ muốn giao một phần việc của kiểm soát viên không lưu cho AI",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Der Spiegel dẫn báo New York Times cho biết Cục Hàng không Liên bang Mỹ muốn giao một số nhiệm vụ của kiểm soát viên không lưu cho trí tuệ nhân tạo. Hệ thống AI tên Smart hiện đã hỗ trợ kiểm soát viên. Cơ quan này được cho là muốn để AI tự điều hướng máy bay ở độ cao lớn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "FAA",
+   "trí tuệ nhân tạo",
+   "kiểm soát không lưu",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "45904a1fb5217fd7",
+  "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-19T07:00:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Trump administration moves to deport 4,400 Somali refugees",
+  "title_vi": "Chính quyền Trump tiến tới trục xuất hơn 4.400 người tị nạn Somalia",
+  "summary_vi": "Ngày 19 tháng 12, theo tin đăng, Bộ Ngoại giao Mỹ cho biết chính quyền Tổng thống Donald Trump đã mở đường để trục xuất hơn 4.400 người tị nạn Somalia chưa có thẻ thường trú. Ngoại trưởng Marco Rubio kết luận nhóm này gây \"hậu quả nghiêm trọng bất lợi cho chính sách đối ngoại\", theo phát biểu của quan chức Bộ Ngoại giao Dylan Johnson hôm thứ Sáu. Quyết định cho phép Bộ An ninh Nội địa bắt đầu thủ tục trục xuất. Tổ chức Global Refuge phản đối, cho rằng những người này đã qua kiểm tra an ninh kỹ lưỡng và nhiều người chờ hồ sơ thẻ xanh nhiều tháng mà cơ quan liên bang không xử lý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "người tị nạn Somalia",
+   "Marco Rubio",
+   "trục xuất",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "950f0f0d06b4a8bd",
+  "url": "https://tass.com/politics/2238251",
+  "source_id": "tass",
+  "published_at": "2026-12-19T06:54:44+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Putin-Xi-Trump meeting lays basis for strategic dialogue — Russian envoy",
+  "title_vi": "Đại sứ Nga: cuộc gặp Putin – Tập – Trump đặt nền tảng cho đối thoại chiến lược",
+  "summary_vi": "Ngày 19 tháng 12, Đại sứ Nga tại Trung Quốc Igor Morgulov nói với báo Hoàn cầu Thời báo rằng cuộc gặp giữa Tổng thống Nga Vladimir Putin, ông Tập Cận Bình và Tổng thống Mỹ Donald Trump đã đặt nền tảng cho đối thoại chiến lược ba nước. Cuộc gặp ba bên đầu tiên diễn ra bên lề hội nghị thượng đỉnh APEC ở Thâm Quyến hồi tháng 11. Ba nhà lãnh đạo đã thông qua một tuyên bố hòa bình chung. Theo ông Morgulov, phía Trung Quốc với vai trò chủ nhà đã tạo điều kiện cho các trao đổi thẳng thắn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Tập Cận Bình",
+   "Trump",
+   "APEC",
+   "Igor Morgulov"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "438980b143c44769",
+  "url": "https://dantri.com.vn/phap-luat/cap-duoi-cua-ba-chu-nhat-nam-the-chap-ca-nha-vo-con-dang-o-de-gop-von-20261219134146757.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T06:53:42+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Cấp dưới của bà chủ Nhật Nam thế chấp cả nhà vợ con đang ở để góp vốn",
+  "title_vi": "Cấp dưới bà chủ Nhật Nam thế chấp nhà vợ con đang ở để góp vốn",
+  "summary_vi": "Sáng 19 tháng 12, phiên xử sơ thẩm bị cáo Vũ Thị Thúy, Chủ tịch kiêm Tổng giám đốc Công ty Bất động sản Nhật Nam, cùng 10 đồng phạm tiếp tục phần tranh luận. Luật sư của bị cáo Nguyễn Quang Đại cho biết ông Đại có 23 hợp đồng góp vốn, tổng hơn 23,5 tỷ đồng. Đến tháng 12 năm 2022, ông Đại còn thế chấp căn hộ vợ con ở để lấy 3 tỷ đồng góp vốn. Luật sư đề nghị hội đồng xét xử phân hóa trách nhiệm và xem xét việc thu hồi tài sản trả bị hại, với thiệt hại gần 5.000 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "Nguyễn Quang Đại",
+   "phiên tòa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Nhật Nam",
+  "perspectives": null
+ },
+ {
+  "id": "52f659a8fb77a129",
+  "url": "https://www.vietnamplus.vn/thu-thach-cho-dong-von-chung-khoan-tu-dau-moc-nang-hang-post1155585.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T06:52:36+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Thử thách cho dòng vốn chứng khoán từ dấu mốc nâng hạng",
+  "title_vi": "Thách thức cho dòng vốn chứng khoán sau mốc nâng hạng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, cổ phiếu Việt Nam chính thức vào rổ chỉ số thị trường mới nổi của FTSE Russell từ ngày 21 tháng 9 năm 2026. Tuy nhiên đến giữa tháng 12, VN-Index giảm khoảng 7%, và giảm 16,2% nếu không tính nhóm cổ phiếu Vingroup. Thanh khoản giảm, giá trị giao dịch bình quân khoảng 24.300 tỷ đồng mỗi phiên, giảm 15,7% so với năm 2025, và nhà đầu tư nước ngoài tiếp tục bán ròng. Bài viết cho rằng để thu hút vốn dài hạn, thị trường cần nâng chất lượng doanh nghiệp, minh bạch thông tin và hoàn thiện hạ tầng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "FTSE Russell",
+   "nâng hạng",
+   "VN-Index",
+   "chứng khoán Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b538d125aeacfa2a",
+  "url": "https://www.vietnamplus.vn/nuoi-bien-cong-nghiep-mo-rong-du-dia-tang-truong-cho-nganh-thuy-san-viet-nam-post1155582.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T06:52:13+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Nuôi biển công nghiệp mở rộng dư địa tăng trưởng cho ngành thủy sản Việt Nam",
+  "title_vi": "Nuôi biển công nghiệp mở rộng dư địa tăng trưởng cho thủy sản Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Cục Thủy sản và Kiểm ngư cho biết sản lượng nuôi biển của Việt Nam tăng từ 648.100 tấn năm 2021 lên 859.200 tấn năm 2025. Năm 2026, sản lượng ước đạt 1,157 triệu tấn, tăng 28% so với năm 2025. Mục tiêu là 1,229 triệu tấn năm 2027 và 1,45 triệu tấn năm 2030. Chủ tịch Hiệp hội Nuôi biển Việt Nam cho rằng ngành cần chuyển từ thủ công sang công nghiệp, từ vùng biển kín ven bờ ra vùng biển mở xa bờ.",
+  "category": "kinh-te",
+  "keywords": [
+   "nuôi biển",
+   "thủy sản",
+   "Cục Thủy sản và Kiểm ngư",
+   "xuất khẩu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "db63d76daf8c1838",
+  "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T06:52:02+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+  "title_vi": "Người dân Sudan phải di dời đối mặt tình trạng thiếu thuốc",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Al Jazeera cho biết giá thuốc ở Sudan tăng 500% do xung đột và hạ tầng bị hư hại. Các nỗ lực từ thiện đang chi trả cho việc điều trị thiết yếu của người dân phải di dời.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "thiếu thuốc",
+   "xung đột",
+   "người di dời"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e7f979293a00d6b1",
+  "url": "https://www.vietnamplus.vn/hiep-dinh-art-mo-ra-nhieu-co-hoi-hop-tac-va-quan-he-thuong-mai-on-dinh-hon-post1155581.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T06:51:29+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Hiệp định ART: Mở ra nhiều cơ hội hợp tác và quan hệ thương mại ổn định hơn",
+  "title_vi": "Hiệp định ART với Hoa Kỳ mở ra triển vọng thương mại ổn định hơn",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, sau khi Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Hoa Kỳ Donald Trump ký Tuyên bố chung ngày 15 tháng 12 về việc kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng, gọi tắt là ART, giới chuyên gia và doanh nghiệp quốc tế đã đưa ra đánh giá. Họ cho rằng kết quả này mở ra triển vọng quan hệ thương mại ổn định hơn và thêm cơ hội hợp tác. Tiến sỹ Nguyễn Khắc Giang của Viện Nghiên cứu Đông Nam Á ISEAS cho rằng hiệp định có thể giúp Việt Nam giữ sức hấp dẫn đầu tư và thúc đẩy doanh nghiệp trong nước tham gia chuỗi cung ứng. Ông Csaba Bundik, cựu Giám đốc Điều hành EuroCham Vietnam, nhận định đây là bước tiến đáng khích lệ dù nội dung cụ thể vẫn được chờ đợi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định ART",
+   "Việt Nam",
+   "Hoa Kỳ",
+   "Tô Lâm",
+   "Donald Trump"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "3f552f3aad84a88a",
+  "url": "https://dantri.com.vn/suc-khoe/tre-so-sinh-nguy-kich-vi-rsv-bac-si-canh-bao-benh-nang-20261218170210734.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T06:49:34+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Trẻ sơ sinh nguy kịch vì RSV, bác sĩ cảnh báo bệnh nặng",
+  "title_vi": "Trẻ sơ sinh nguy kịch vì RSV, bác sĩ cảnh báo bệnh có thể nặng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nhiều trẻ sơ sinh ở TP.HCM phải thở máy hoặc thở oxy dòng cao do nhiễm virus hợp bào hô hấp RSV. Bệnh viện Nhi đồng Thành phố điều trị một bé gái sinh non 15 ngày tuổi bị tím tái, ngưng thở; sau 14 ngày bé xuất viện. Bệnh viện Nhi đồng 2 cũng nhận nhiều trẻ đủ tháng, đủ cân, không bệnh nền nhiễm virus này. Bác sĩ cảnh báo bệnh có thể khởi phát như cảm lạnh nhưng nhanh chóng nặng lên.",
+  "category": "suc-khoe",
+  "keywords": [
+   "RSV",
+   "trẻ sơ sinh",
+   "Bệnh viện Nhi đồng",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f2f2e6416f268a01",
+  "url": "https://thanhnien.vn/chu-tich-ubnd-tphcm-giao-phuong-xa-xu-ly-du-an-ton-dong-185261219131245661.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T06:42:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Chủ tịch UBND TP.HCM giao phường, xã xử lý dự án tồn đọng",
+  "title_vi": "Chủ tịch UBND TP.HCM giao phường, xã xử lý dự án tồn đọng",
+  "summary_vi": "Sáng 19 tháng 12, Chủ tịch UBND TP.HCM Lê Quốc Phong cùng các Phó chủ tịch làm việc với chủ tịch các phường, xã khu vực ngoại thành của TP.HCM cũ. Các địa phương nêu khó khăn về dự án treo kéo dài, quản lý trật tự xây dựng và vướng mắc bồi thường. Ông Phong yêu cầu rà soát, đẩy nhanh dự án tồn đọng, trường hợp không đủ điều kiện phải kiên quyết thu hồi. Sở Tài chính cho biết thành phố dự kiến vay, phát hành trái phiếu để tăng vốn đầu tư năm 2027, có thể lên tới 280.000 tỉ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Lê Quốc Phong",
+   "dự án tồn đọng",
+   "phường xã"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fdeef5eb939fcd0a",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T06:31:38+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "United States approves US$6 billion in arms sales to Israel",
+  "title_vi": "Mỹ phê duyệt bán vũ khí trị giá 6 tỷ USD cho Israel",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Nhà Trắng đã phê duyệt việc bán vũ khí trị giá 6 tỷ USD cho Israel mà không qua phê chuẩn của Quốc hội, theo một thượng nghị sĩ đảng Dân chủ phản đối thương vụ. Thượng nghị sĩ Jeanne Shaheen ra thông cáo ngày 18 tháng 12 (giờ Mỹ), cho rằng việc chuyển giao hàng chục nghìn pound bom tấn công là quá sớm. Bà nói vậy dù lạc quan về ban lãnh đạo mới của Israel sau khi ông Benjamin Netanyahu bị bỏ phiếu loại khỏi chức vụ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Israel",
+   "bán vũ khí",
+   "Jeanne Shaheen"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f32da64793859cf7",
+  "url": "https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-19T06:31:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Oklahoma: Erster US-Staat verklagt Justizministerium wegen Epstein-Akten",
+  "title_vi": "Oklahoma là bang đầu tiên kiện Bộ Tư pháp Mỹ vì hồ sơ Epstein",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, bang Oklahoma, nơi đảng Cộng hòa nắm quyền vững chắc, đã khởi kiện chính quyền liên bang trong tranh cãi về việc công bố hồ sơ mật liên quan đến Jeffrey Epstein. Báo Der Spiegel cho biết sự phản đối Tổng thống Donald Trump đang tăng lên, kể cả trong đảng của ông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Oklahoma",
+   "Epstein",
+   "Bộ Tư pháp Mỹ",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "47e75bcbcc94196a",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNGZOZG5kbjBUdFdpTi0teGgzVVNJbW9ac1ZaSHVwMlFmcm5xdUlsQUZBWXBpUXZNVDNQU2QwUjFwSVI2RUhpTlhwY0VJdDJPQk1sMFRlaGhtT2lBNnNaRzByM0gtMmlfRUt4RU1ZYmJRc19ja0hfcFlScDk1SmtRc1lYaTF6TkdUVVhXSlVKbWl4OVNzU2c3eWlSeDNjRmwxc2pjZGt5UQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T06:29:50+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Doanh nghiệp xăng dầu lo khó xoay nguồn hàng khi nguồn cung gián đoạn",
+  "title_vi": "Doanh nghiệp xăng dầu lo khó xoay nguồn hàng khi nguồn cung gián đoạn",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, doanh nghiệp xăng dầu bày tỏ lo ngại khó xoay xở nguồn hàng khi nguồn cung bị gián đoạn.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "doanh nghiệp",
+   "nguồn cung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "a1329b374f02bd6f",
   "url": "https://thanhnien.vn/chot-danh-sach-cac-mon-the-thao-tai-sea-games-34-nam-2027-lan-dau-co-pickleball-185261219132200376.htm",
   "source_id": "thanhnien",
@@ -14,6 +500,27 @@
    "pickleball",
    "Malaysia",
    "2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4598d29dd258611",
+  "url": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T06:19:27+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+  "title_vi": "David Lisnard, thị trưởng Cannes, là ai mà làm xáo trộn cuộc đua tổng thống Pháp?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Al Jazeera giới thiệu David Lisnard, thị trưởng thành phố Cannes. Các cam kết cắt giảm chi tiêu công và siết quy định nhập cư của ông đang thu hút cử tri từ phe cánh hữu truyền thống của Pháp.",
+  "category": "the-gioi",
+  "keywords": [
+   "David Lisnard",
+   "Cannes",
+   "bầu cử tổng thống Pháp"
   ],
   "importance": 5,
   "related": [],
@@ -315,6 +822,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aa1a7bfbf7278b98",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-19T05:01:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+  "title_vi": "Máy bay không người lái Nga biến một thành phố Ukraine thành vùng chết với số cư dân ít ỏi còn lại",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hãng tin AP đưa tin máy bay không người lái của Nga đã biến một thành phố của Ukraine thành vùng nguy hiểm chết người đối với số ít cư dân còn ở lại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "máy bay không người lái",
+   "AP"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -693,7 +1222,13 @@
    "lễ kỷ niệm"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/dung-that-tot-tung-nam-thang-hoa-binh-de-dat-nuoc-giau-manh-20261219112657870.htm",
+    "title_orig": "\"Dùng thật tốt từng năm tháng hòa bình để đất nước giàu mạnh\""
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1193,6 +1728,28 @@
   "perspectives": null
  },
  {
+  "id": "98a67d73dc44d0c0",
+  "url": "https://vnexpress.net/tong-giam-doc-cong-ty-nghe-si-quyen-linh-bi-yeu-cau-trinh-dien-5157872.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T03:45:57+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Tổng giám đốc Công ty Nghệ sĩ Quyền Linh bị yêu cầu trình diện",
+  "title_vi": "Tổng giám đốc Công ty Nghệ sĩ Quyền Linh bị yêu cầu trình diện",
+  "summary_vi": "Ngày 19 tháng 12, Cơ quan Cảnh sát điều tra Công an TP HCM yêu cầu bà Nguyễn Thị Vân Anh, Tổng giám đốc Công ty Nghệ sĩ Quyền Linh, có mặt trong 7 ngày để làm rõ vụ án mua bán trái phép hóa đơn. Bà Vân Anh, 40 tuổi, hiện không có mặt tại nơi cư trú và chưa đến làm việc theo giấy triệu tập. Trước đó, cơ quan điều tra đã khởi tố Cao Văn Vinh, chồng bà, cùng 5 người khác. Nhóm này bị cáo buộc xuất 201 hóa đơn khống trị giá hơn 665,6 tỷ đồng, trong đó 92 hóa đơn dùng để vay vốn, giúp công ty được ngân hàng giải ngân hơn 370,9 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quyền Linh",
+   "Nguyễn Thị Vân Anh",
+   "Công an TP HCM",
+   "mua bán hóa đơn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3f67210f7edc71d0",
   "url": "https://www.vietnamplus.vn/thu-hut-von-fdi-but-pha-va-yeu-cau-nang-chat-cho-dong-von-post1155550.vnp",
   "source_id": "vietnamplus",
@@ -1354,6 +1911,34 @@
   "perspectives": null
  },
  {
+  "id": "a3ad9cbe87df75e1",
+  "url": "https://vnexpress.net/ba-anh-em-ruot-lap-duong-day-gia-shipper-lua-hang-tram-ty-dong-5157848.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T03:12:22+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Ba anh em ruột lập đường dây giả shipper, lừa hàng trăm tỷ đồng",
+  "title_vi": "Ba anh em ruột lập đường dây giả shipper, lừa hàng trăm tỷ đồng",
+  "summary_vi": "Ngày 19 tháng 12, Công an tỉnh Sơn La cho biết đã khởi tố 28 người về tội sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử chiếm đoạt tài sản. Đường dây do Nguyễn Viết Hải, 28 tuổi, cùng hai anh em ruột là Nguyễn Viết Hưng và Nguyễn Viết Lợi cầm đầu, giả danh nhân viên giao hàng gọi điện lừa người dân thao tác tài khoản ngân hàng. Ngày 17 tháng 11, công an khám xét nhiều địa điểm ở Hà Nội và Sơn La. Số tiền chiếm đoạt ước tính hàng trăm tỷ đồng, công an thu giữ hơn 6,7 tỷ đồng và 107 điện thoại.",
+  "category": "thoi-su",
+  "keywords": [
+   "Sơn La",
+   "lừa đảo",
+   "giả danh shipper",
+   "Nguyễn Viết Hải"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/bat-28-bi-can-trong-duong-day-lua-dao-gia-danh-shipper-thu-giu-hon-67-ty-dong-100261219131055667.htm",
+    "title_orig": "Bắt 28 bị can trong đường dây lừa đảo giả danh shipper, thu giữ hơn 6,7 tỷ đồng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1c2796e90eecd895",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmMta0cweVowSHI4R3B5bnZ3OXdwYUJrQTRRZFVQX2Q4dUdoNk1uTmV4RDhxTTcxbkZIdjkwN0NrS3dyOWtBREI4SFB3MWFidThURFJHRDlGeGxiMzVlTjFaTUFEejMzR3VCZHNwWE5vbllRc3pDaDlUX3JzSWZaSU5KaW9xWmNNXzBjWXZaWFktdHZkOUxKQk1VWEFodnhDM29KMmdwS2d6d21lUGV6dk9qWDlxNkVqTFZsVEtJUE1vd0Fr?oc=5",
   "source_id": "xangdau-vn",
@@ -1372,6 +1957,73 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "a0ec1bb40e7ffe0b",
+  "url": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T03:00:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+  "title_vi": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hàng loạt dự án điện gió với tổng vốn hàng tỷ USD đang được doanh nghiệp trong và ngoài nước xúc tiến tại Việt Nam. Ngày 14 tháng 12, tỉnh Cà Mau chấp thuận nhà đầu tư hai dự án tổng công suất 160 MW, vốn hơn 6.640 tỷ đồng. Tính riêng 10 dự án được nêu, tổng mức đầu tư khoảng 41.800 tỷ đồng, gần 1,6 tỷ USD. Theo Chứng khoán SHS, hoạt động đầu tư điện gió và điện mặt trời đang khởi động trở lại sau nhiều năm trầm lắng.",
+  "category": "kinh-te",
+  "keywords": [
+   "điện gió",
+   "Cà Mau",
+   "vốn đầu tư",
+   "năng lượng tái tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7e7f56e50a3432e2",
+  "url": "http://www.asahi.com/articles/ASVDM0HHWVDMUHBI02BM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-19T03:00:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "米韓首脳会談で逆に深まった溝 在韓米軍撤収に言及、原潜協議も空転",
+  "title_vi": "Thượng đỉnh Mỹ – Hàn làm khoảng cách thêm sâu, Mỹ nhắc rút quân khỏi Hàn Quốc",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Asahi Shimbun của Nhật Bản cho biết thượng đỉnh Mỹ – Hàn Quốc khiến bất đồng giữa hai bên sâu thêm. Tiêu đề bài nêu có đề cập việc rút quân Mỹ đồn trú tại Hàn Quốc, và các cuộc thảo luận về tàu ngầm hạt nhân không có tiến triển.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Hàn Quốc",
+   "thượng đỉnh",
+   "quân Mỹ",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "61341f6889887086",
+  "url": "https://vnexpress.net/loat-thiet-bi-apple-ra-mat-nua-dau-2027-5155122.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-19T03:00:00+00:00",
+  "fetched_at": "2026-12-19T07:27:30.748274+00:00",
+  "title_orig": "Loạt thiết bị Apple ra mắt nửa đầu 2027",
+  "title_vi": "Loạt thiết bị Apple dự kiến ra mắt nửa đầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Apple dự kiến ra mắt 8 sản phẩm mới trong nửa đầu năm 2027, gồm iPhone 18, iPhone Air 2, MacBook và iPad thế hệ mới. Theo Macrumors, đợt đầu diễn ra vào tháng 2 hoặc đầu tháng 3, đợt hai có thể vào cuối tháng 3 hoặc tháng 4. Nếu đúng, đây sẽ là lần đầu Apple công bố iPhone tiêu chuẩn mới vào đầu năm thay vì tháng 9.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Apple",
+   "iPhone 18",
+   "MacBook",
+   "iPad"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -2510,7 +3162,13 @@
    "cổ phiếu AI"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html",
+    "title_orig": "Vốn hóa Anthropic lần đầu vượt 2.000 tỷ USD"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
