@@ -1,5 +1,631 @@
 [
  {
+  "id": "85e6f0d3e7afccac",
+  "url": "https://vtv.vn/suc-ep-nang-luong-chi-phoi-loat-quyet-dinh-lai-suat-cuoi-nam-100261218142945668.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T01:27:30.226579+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Sức ép năng lượng chi phối loạt quyết định lãi suất cuối năm",
+  "title_vi": "Sức ép năng lượng chi phối các quyết định lãi suất cuối năm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ba ngân hàng trung ương lớn là Nhật Bản, châu Âu và Anh đã công bố quyết định lãi suất cuối năm. Ngân hàng Trung ương Nhật Bản tăng lãi suất thêm 0,25 điểm phần trăm, lên 1,5%, mức cao nhất từ năm 1995. Ngày 17 tháng 12, Ngân hàng Trung ương châu Âu tăng cả ba mức lãi suất điều hành thêm 0,25 điểm phần trăm, đưa lãi suất tiền gửi lên 2,75%. Ngân hàng Trung ương Anh giữ lãi suất ở mức 4% và để ngỏ khả năng tăng trong cuộc họp tháng 2 năm sau.",
+  "category": "tai-chinh",
+  "keywords": [
+   "lãi suất",
+   "Ngân hàng Trung ương Nhật Bản",
+   "ECB",
+   "Ngân hàng Trung ương Anh",
+   "giá năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "479c6f77d96e50cc",
+  "url": "https://vtv.vn/nhieu-dia-phuong-ho-tro-ho-gia-dinh-lap-dien-mat-troi-mai-nha-1002612182033191.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T01:27:30.226579+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Nhiều địa phương hỗ trợ hộ gia đình lắp điện mặt trời mái nhà",
+  "title_vi": "Nhiều địa phương hỗ trợ hộ gia đình lắp điện mặt trời mái nhà",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nhiều địa phương đang hỗ trợ người dân lắp điện mặt trời mái nhà. Hà Nội và Quảng Ninh hỗ trợ mỗi hộ tối đa 6 triệu đồng, Hải Phòng và Quảng Trị tối đa 4 triệu đồng, TP. Huế và Bắc Ninh tối đa 3 triệu đồng. Tại Hà Nội, giai đoạn 2026–2027 mỗi xã, phường phấn đấu hỗ trợ tối thiểu 60 hộ, giai đoạn 2028–2030 tối thiểu 50 hộ mỗi năm.",
+  "category": "thoi-su",
+  "keywords": [
+   "điện mặt trời mái nhà",
+   "Hà Nội",
+   "hỗ trợ",
+   "năng lượng xanh"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "22557d0905b659bc",
+  "url": "https://vtv.vn/de-xuat-nang-tran-cho-vay-tieu-dung-len-400-trieu-dong-100261219071238974.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T01:27:30.226579+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Đề xuất nâng trần cho vay tiêu dùng lên 400 triệu đồng",
+  "title_vi": "Đề xuất nâng trần cho vay tiêu dùng lên 400 triệu đồng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Ngân hàng Nhà nước đề xuất nâng trần cho vay tiêu dùng với một khách hàng tại tổ chức tín dụng phi ngân hàng lên 400 triệu đồng, gấp 4 lần hiện nay. Mức 100 triệu đồng hiện hành áp dụng từ năm 2016 và chưa điều chỉnh. Nhà điều hành lo mức trần thấp khiến người dân tìm đến tín dụng đen.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Nhà nước",
+   "cho vay tiêu dùng",
+   "công ty tài chính"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5cdb7c621f01f361",
+  "url": "https://vtv.vn/suc-mua-o-to-sut-giam-can-tet-100261218205131135.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-19T01:27:30.226579+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Sức mua ô tô sụt giảm cận Tết",
+  "title_vi": "Sức mua ô tô giảm khi cận Tết",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, doanh số ô tô toàn ngành tháng 11 giảm 25% so với tháng trước, tháng thứ hai liên tiếp đi xuống. Thị trường tiêu thụ gần 49.900 xe, giảm hơn 27% so với cùng kỳ năm trước. Tính chung 11 tháng, ngành bán hơn 600.000 xe, tăng gần 15% so với cùng kỳ 2025. Chuyên gia dự báo năm 2027 thị trường tăng khoảng 15 đến 20%.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô",
+   "doanh số",
+   "VAMA",
+   "lãi suất"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "56f4256c0b2df001",
+  "url": "https://tuoitre.vn/nguoi-viet-mat-32-nam-thu-nhap-moi-mua-noi-chung-cu-100261218181839082.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T01:27:28.807072+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Người Việt mất 32 năm thu nhập mới mua nổi chung cư",
+  "title_vi": "Người Việt cần 32 năm thu nhập để mua một căn chung cư",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, tại diễn đàn bất động sản ở TP.HCM, chuyên gia Cấn Văn Lực của BIDV cho biết người dân đô thị lớn cần trung bình 32 năm thu nhập để mua căn hộ chung cư tầm trung. Trong quý 3 năm 2026, 88% nguồn cung căn hộ mới thuộc phân khúc cao cấp. Chín tháng đầu năm, dư nợ cho vay kinh doanh bất động sản tăng 20,2%, còn cho vay mua, sửa nhà ở chỉ tăng 1,5%. Ông Lực cho rằng giá nhà quá cao và lãi vay phổ biến 11 đến 13% một năm khiến người dân ít vay mua nhà.",
+  "category": "kinh-te",
+  "keywords": [
+   "chung cư",
+   "giá nhà",
+   "Cấn Văn Lực",
+   "BIDV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "654c24759f52d451",
+  "url": "https://tuoitre.vn/nhat-ban-bo-de-xuat-ve-vu-khi-hat-nhan-trung-quoc-phan-ung-ra-sao-100261219071045653.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T01:27:28.807072+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Nhật Bản bỏ đề xuất về vũ khí hạt nhân, Trung Quốc phản ứng ra sao?",
+  "title_vi": "Nhật Bản bỏ đề xuất về vũ khí hạt nhân, Trung Quốc phản ứng",
+  "summary_vi": "Ngày 18 tháng 12, Chính phủ Nhật Bản chính thức thông qua việc sửa đổi ba văn kiện an ninh quốc gia và vẫn giữ ba nguyên tắc phi hạt nhân. Nhật Bản đã gác lại kế hoạch làm rõ lập trường về nguyên tắc không đưa vũ khí hạt nhân vào lãnh thổ. Cùng ngày, người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Côn nói Nhật Bản có các nghĩa vụ không thể phủ nhận theo luật pháp quốc tế. Ông cho biết cộng đồng quốc tế sẽ theo dõi chặt chẽ hành động của Nhật Bản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Trung Quốc",
+   "vũ khí hạt nhân",
+   "Quách Gia Côn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e08b6030ee884b75",
+  "url": "https://tuoitre.vn/100-chuong-trinh-dai-hoc-nganh-ky-thuat-cong-nghe-phai-co-thuc-hanh-tai-doanh-nghiep-100261218180636363.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T01:27:28.807072+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "100% chương trình đại học ngành kỹ thuật, công nghệ phải có thực hành tại doanh nghiệp",
+  "title_vi": "100% chương trình đại học kỹ thuật, công nghệ phải có thực hành tại doanh nghiệp",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Thủ tướng phê duyệt đề án hợp tác giữa Nhà nước, nhà trường và doanh nghiệp. Đến năm 2030, 100% chương trình đại học ngành kỹ thuật, công nghệ, công nghệ số phải có phần thực hành tại doanh nghiệp. Ít nhất 80% cơ sở giáo dục đại học và 60% cơ sở giáo dục nghề nghiệp có mô hình hợp tác này. Đề án cũng hướng tới hình thành ít nhất 10 trung tâm đổi mới sáng tạo trực thuộc cơ sở giáo dục đại học.",
+  "category": "thoi-su",
+  "keywords": [
+   "đề án",
+   "đại học",
+   "doanh nghiệp",
+   "Bộ Giáo dục và Đào tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5f5c181ac9545d23",
+  "url": "https://tuoitre.vn/van-sat-son-loi-hieu-trieu-toan-quoc-khang-chien-100261218205805066.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-19T01:27:28.807072+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Vẫn sắt son lời hiệu triệu Toàn quốc kháng chiến",
+  "title_vi": "Vẫn sắt son lời hiệu triệu Toàn quốc kháng chiến",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nhân dịp 80 năm Ngày Toàn quốc kháng chiến, báo Tuổi Trẻ nhắc lại lời hiệu triệu của Chủ tịch Hồ Chí Minh. Bài kể câu chuyện cụ Hoàng Giáp, cựu tiểu đoàn trưởng pháo binh từng tham gia chiến đấu từ đêm 19 tháng 12 năm 1946 ở Hà Nội và sau đó tham gia chiến dịch Điện Biên Phủ. Báo Thanh Niên và VietnamPlus cũng có bài nhân dịp kỷ niệm này.",
+  "category": "thoi-su",
+  "keywords": [
+   "Toàn quốc kháng chiến",
+   "Hồ Chí Minh",
+   "Hà Nội",
+   "Hoàng Giáp"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tu-dung-len-khang-chien-den-dung-len-kien-quoc-185261210190415048.htm",
+    "title_orig": "Từ 'đứng lên kháng chiến' đến 'đứng lên kiến quốc'"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/80-nam-ngay-toan-quoc-khang-chien-tu-khat-vong-doc-lap-hoa-binh-den-phat-trien-post1153997.vnp",
+    "title_orig": "80 năm Ngày Toàn quốc kháng chiến: Từ khát vọng độc lập, hòa bình đến phát triển"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c68011d36650f074",
+  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-19122026-tuan-tang-manh-hon-6-18526121907552865.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T01:23:00+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 19.12.2026: Tuần tăng mạnh hơn 6%",
+  "title_vi": "Giá dầu thế giới tăng hơn 5% trong tuần, giá xăng dầu trong nước đang ở mức thấp",
+  "summary_vi": "Sáng 19 tháng 12, dầu Brent tăng 36 cent, lên 90,01 USD một thùng. Dầu WTI của Mỹ giảm 26 cent, xuống 81,25 USD một thùng. Tính cả tuần, hai loại dầu này đều tăng khoảng 5 đến 6% do lo ngại an ninh tại Trung Đông, nhất là các vụ tấn công tàu chở dầu và eo biển Hormuz. Trong nước, giá xăng dầu đang ở mức thấp sau 7 đến 8 phiên giảm liên tiếp. Kỳ điều hành tới, dự kiến ngày 24 tháng 12, giá có thể tăng trở lại.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu Brent",
+   "Trung Đông",
+   "Petrolimex"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY3k0bDQweGYyZVg3MGtic25lbGl3ODhVbWZSOVlNdVFjdGZQd2pINGZTOW1HWFkyM05LSzY5T3R2b3liNmllRDMtTV9lMWNhRmtTNHNVcGZzSWNlY0MzS252dTQ1LWY2OHF6SXpZMGZJeDFESUV6WXBpd3pQa0JuMWtvemJaRkVrdExVQ2FRV25zbHVQWGdLOUUyZ21fZGhFR0psRHRlN2h2Zw?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 19/12: Dầu thô thế giới tăng, xăng dầu trong nước giảm"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "2fed64932d463867",
+  "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T01:08:07+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Death toll from mudslide in Peruvian Andes rises to 21",
+  "title_vi": "Sạt lở bùn đá ở dãy Andes của Peru làm 21 người chết",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, số người chết trong vụ sạt lở bùn đá ở vùng Huancavelica, dãy Andes của Peru, đã tăng lên 21. Lực lượng cứu hộ đang tìm kiếm 11 người còn mất tích.",
+  "category": "the-gioi",
+  "keywords": [
+   "Peru",
+   "Huancavelica",
+   "sạt lở",
+   "Andes"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3a9fe37cad28232c",
+  "url": "https://thanhnien.vn/moi-gioi-bat-dong-san-nghi-tet-som-185261218182009054.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T01:07:00+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Môi giới bất động sản nghỉ tết sớm",
+  "title_vi": "Môi giới bất động sản nghỉ tết sớm",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, nhiều sàn giao dịch bất động sản cho nhân viên nghỉ tết sớm, dù còn gần 1,5 tháng nữa mới đến Tết Nguyên đán. Lý do là thanh khoản thị trường thấp trong khi chi phí hoạt động tăng cao. Nhiều doanh nghiệp môi giới đã cắt giảm nhân sự từ 7 đến 10%, có nơi tới 70%. Nhiều môi giới cả năm không bán được sản phẩm nên bỏ nghề.",
+  "category": "kinh-te",
+  "keywords": [
+   "bất động sản",
+   "môi giới",
+   "TP.HCM",
+   "Tết"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b62eda5ab573a945",
+  "url": "https://thanhnien.vn/mot-xa-o-da-nang-thu-ngan-sach-hon-12700-ti-dong-185261218165455822.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T01:05:00+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Một xã ở Đà Nẵng thu ngân sách hơn 12.700 tỉ đồng",
+  "title_vi": "Xã Núi Thành, Đà Nẵng ước thu ngân sách hơn 12.700 tỉ đồng",
+  "summary_vi": "Ngày 18 tháng 12, Đảng ủy xã Núi Thành, thành phố Đà Nẵng, cho biết năm 2026 tổng thu ngân sách trên địa bàn ước đạt hơn 12.759 tỉ đồng. Tính đến ngày 14 tháng 12, số thu đã đạt hơn 11.082 tỉ đồng. Xã vượt cả 6 trên 6 tiêu chí thành phố giao và được xếp loại hoàn thành xuất sắc nhiệm vụ. Năm 2027, xã đặt mục tiêu thu nhập bình quân đầu người 74,1 triệu đồng một năm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Núi Thành",
+   "Đà Nẵng",
+   "Chu Lai",
+   "ngân sách"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4fa1cd935b78fae6",
+  "url": "https://dantri.com.vn/phap-luat/chay-7-can-nha-o-can-tho-5-nguoi-mat-tich-20261219074522877.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T01:03:16+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Cháy 7 căn nhà ở Cần Thơ, 5 người mất tích",
+  "title_vi": "Cháy 7 căn nhà ở Cần Thơ, 5 người mất tích",
+  "summary_vi": "Khoảng 0 giờ 20 ngày 19 tháng 12, lửa bùng phát tại khu vực chợ Trung An, thành phố Cần Thơ, ảnh hưởng 7 căn nhà. Năm người trong một căn nhà chưa được tìm thấy. Đám cháy đã được khống chế và lực lượng chức năng đang tiếp tục tìm kiếm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cần Thơ",
+   "hỏa hoạn",
+   "chợ Trung An",
+   "mất tích"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "36607c21f30b8190",
+  "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378526/sky-high-airfares-where-are-hongkongers-headed-christmas",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T01:00:13+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "With sky-high airfares, where are Hongkongers headed this Christmas?",
+  "title_vi": "Giá vé máy bay tăng cao, người Hồng Kông chọn đi đâu dịp Giáng sinh?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, xung đột kéo dài ở Trung Đông đẩy chi phí đi lại bằng đường hàng không của người Hồng Kông tăng lên dịp Giáng sinh. Nhiều người chuyển sang đi đường sắt cao tốc đến Trung Quốc đại lục hoặc hoãn kỳ nghỉ. Giám đốc Miramar Travel cho biết giá tour trọn gói tăng 5% so với năm ngoái, trong đó phụ thu nhiên liệu chiếm tỷ trọng đáng kể.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hồng Kông",
+   "giá vé máy bay",
+   "Giáng sinh",
+   "Trung Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e27f21a769b2d827",
+  "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-19T00:57:14+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+  "title_vi": "Quân nhân Mỹ bị kết tội gian lận vì cược vụ lật đổ ông Maduro khi tham gia bắt giữ ông",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, một quân nhân Mỹ bị kết tội gian lận. Ông này đã đặt cược trên nền tảng dự đoán Polymarket về việc ông Nicolas Maduro bị lật đổ, trong khi tham gia vụ bắt giữ ông. Vụ quân đội Mỹ bắt tổng thống Venezuela và phu nhân tại thủ đô nước này diễn ra ngày 3 tháng 1 và giúp viên hạ sĩ quan này thu lợi lớn. AP cũng đưa tin ông bị kết tội gian lận qua mạng viễn thông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Maduro",
+   "Venezuela",
+   "Polymarket",
+   "quân nhân Mỹ",
+   "gian lận"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
+    "title_orig": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5ec627ed5fc43977",
+  "url": "https://www.vietnamplus.vn/trung-quoc-nang-canh-bao-bao-tuyet-va-bang-gia-tren-toan-quoc-post1155532.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T00:53:52+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Trung Quốc nâng cảnh báo bão tuyết và băng giá trên toàn quốc",
+  "title_vi": "Trung Quốc nâng cảnh báo bão tuyết và băng giá",
+  "summary_vi": "Ngày 18 tháng 12, Trung tâm Khí tượng Quốc gia Trung Quốc ban hành cảnh báo bão tuyết màu cam và băng giá màu vàng cho miền Trung và miền Đông. Từ 14 giờ ngày 18 đến 14 giờ ngày 19 tháng 12, tuyết dày dự báo ở các tỉnh An Huy, Hồ Bắc, Hồ Nam, Giang Tây, Quý Châu và một số nơi khác, lượng tuyết mới 5 đến 15 cm. Tuyết lớn có thể ảnh hưởng giao thông, đời sống và nguồn cung năng lượng. Nhiệt độ nhiều nơi giảm 4 đến 8 độ C trong hai ngày tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "bão tuyết",
+   "băng giá",
+   "Hồ Bắc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8aeacf1adb2f3a4a",
+  "url": "https://dantri.com.vn/cong-nghe/vneid-sap-co-them-tinh-nang-quan-trong-nguoi-dan-can-biet-20261219023436394.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T00:53:02+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "VNeID sắp có thêm tính năng quan trọng người dân cần biết",
+  "title_vi": "Người dân sẽ được cấp chữ ký số miễn phí trên VNeID",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Phó Thủ tướng Hồ Quốc Dũng ký Quyết định 2461 phê duyệt đề án cấp chữ ký số tập trung trên VNeID giai đoạn 2026-2030. Công dân đủ điều kiện được đăng ký, cấp và dùng chữ ký số cá nhân miễn phí. Hệ thống phục vụ dịch vụ công phải hoàn thành trước ngày 1 tháng 3 năm 2027. Đến năm 2028, mục tiêu là 100% công dân có tài khoản định danh mức 2 được cấp miễn phí nếu có nhu cầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "VNeID",
+   "chữ ký số",
+   "Bộ Công an",
+   "Hồ Quốc Dũng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f53963f210f1c4e2",
+  "url": "https://thanhnien.vn/cuu-tong-tu-lenh-quan-doi-ukraine-zaluzhnyi-tu-chuc-dai-su-anh-18526121907383949.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T00:46:00+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Cựu Tổng tư lệnh quân đội Ukraine Zaluzhnyi từ chức Đại sứ Anh",
+  "title_vi": "Ông Zaluzhnyi từ chức Đại sứ Ukraine tại Anh",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, ông Valeriy Zaluzhnyi, cựu Tổng tư lệnh quân đội Ukraine, đã nộp đơn từ chức Đại sứ tại Anh. Phát ngôn viên Oksana Torop xác nhận việc này và cho biết Tổng thống Zelensky cần xem xét, phê chuẩn thì việc miễn nhiệm mới có hiệu lực. Một nguồn tin ngoại giao nói ông không báo trước cho ông Zelensky, và Văn phòng Tổng thống biết tin qua truyền thông. Phát ngôn viên không nêu lý do.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaluzhnyi",
+   "Zelensky",
+   "Ukraine",
+   "Đại sứ Anh"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238199",
+    "title_orig": "Zelensky not yet received Zaluzhny’s resignation letter"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "8f922c9706e37d08",
+  "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T00:43:17+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+  "title_vi": "Chile: lính cứu hỏa và công nhân lâm nghiệp bị tuyên án tù dài hạn vì gây cháy rừng chết người",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, các bị cáo ở Chile bị tuyên từ 21 đến 38 năm tù. Họ bị kết tội gây ra các vụ cháy rừng năm 2024 làm 138 người chết. Các bị cáo gồm lính cứu hỏa và công nhân lâm nghiệp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chile",
+   "cháy rừng",
+   "lính cứu hỏa",
+   "án tù"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08f9a3802ddd73f0",
+  "url": "https://www.vietnamplus.vn/thuong-vien-my-thong-qua-du-luat-nong-nghiep-tri-gia-1400-ty-usd-post1155531.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T00:41:24+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Thượng viện Mỹ thông qua dự luật nông nghiệp trị giá 1.400 tỷ USD",
+  "title_vi": "Thượng viện Mỹ thông qua dự luật nông nghiệp 1.400 tỷ USD",
+  "summary_vi": "Ngày 18 tháng 12, Thượng viện Mỹ thông qua Dự luật Nông nghiệp, Thực phẩm và An ninh Quốc gia năm 2026 với 88 phiếu thuận, 9 phiếu chống. Dự luật trị giá 1.400 tỷ USD, có thời hạn 5 năm, và được chuyển tới Tổng thống Donald Trump chờ ký. Hạ viện đã thông qua ngày 11 tháng 12 với tỷ lệ 376 trên 42. Dự luật hoãn đến tháng 10 năm 2029 việc buộc các bang có tỷ lệ sai sót cao chia sẻ chi phí tem phiếu thực phẩm SNAP.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "dự luật nông nghiệp",
+   "SNAP",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0ee55cdae24cf471",
+  "url": "https://www.vietnamplus.vn/cong-ty-ai-anthropic-lan-dau-vuot-moc-von-hoa-2000-ty-usd-post1155530.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T00:30:51+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Công ty AI Anthropic lần đầu vượt mốc vốn hóa 2.000 tỷ USD",
+  "title_vi": "Anthropic lần đầu vượt mốc vốn hóa 2.000 tỷ USD",
+  "summary_vi": "Ngày 18 tháng 12, cổ phiếu Anthropic tăng 12%, đưa vốn hóa công ty lần đầu vượt 2.000 tỷ USD. Anthropic phát hành cổ phiếu lần đầu ra công chúng với quy mô kỷ lục vào tháng 11. Từ ngày 25 tháng 11, cổ phiếu chỉ có hai phiên giảm. Theo CNBC, công ty dự kiến gia nhập chỉ số Nasdaq-100 khi thị trường mở cửa ngày 21 tháng 12. Ngày 16 tháng 12, Piper Sandler xếp hạng tăng tỷ trọng, với giá mục tiêu 170 USD một cổ phiếu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Anthropic",
+   "vốn hóa",
+   "Nasdaq",
+   "cổ phiếu AI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93b11d885a3a3c1d",
+  "url": "https://www.vietnamplus.vn/tang-cuong-ket-noi-doanh-nghiep-va-khai-thac-co-hoi-tu-hiep-dinh-viet-nam-efta-post1155528.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T00:17:24+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Tăng cường kết nối doanh nghiệp và khai thác cơ hội từ Hiệp định Việt Nam-EFTA",
+  "title_vi": "Kết nối doanh nghiệp Việt Nam – Thụy Sĩ tận dụng Hiệp định EFTA",
+  "summary_vi": "Ngày 17 tháng 12, Đại sứ quán Việt Nam tại Thụy Sĩ phối hợp Diễn đàn Kinh tế Thụy Sĩ-Việt Nam tổ chức sự kiện triển vọng kinh doanh và đầu tư Việt Nam 2027 tại Zurich. Khoảng 70 doanh nghiệp hai nước tham dự. Đại sứ Châu Mai Anh cho biết năm 2027 hai bên cần ưu tiên phê chuẩn Hiệp định thương mại tự do Việt Nam-EFTA, ký ngày 18 tháng 10 năm 2026 tại Hà Nội, và giúp doanh nghiệp tận dụng ưu đãi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Thụy Sĩ",
+   "EFTA",
+   "Zurich"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "039bdbc690b1fdc0",
+  "url": "https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end",
+  "source_id": "scmp",
+  "published_at": "2026-12-19T00:00:20+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
+  "title_vi": "Khói mù Đông Nam Á: vì sao chưa chấm dứt được?",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, South China Morning Post cho biết đợt khói mù tồi tệ nhất hơn một thập kỷ ở Đông Nam Á năm nay gây thiệt hại hàng tỷ USD cho Malaysia, Singapore và Indonesia. Từ tháng 8 đến đầu tháng 11, khói từ cháy rừng ở Indonesia lan qua biên giới, buộc hàng triệu người ở trong nhà và hàng trăm nghìn người phải điều trị. Hiệp ước khu vực duy nhất về vấn đề này chỉ ràng buộc chính phủ, không ràng buộc các công ty bị cáo buộc.",
+  "category": "the-gioi",
+  "keywords": [
+   "khói mù",
+   "Indonesia",
+   "Malaysia",
+   "Singapore",
+   "cháy rừng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "58c32d1bb870c03d",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T00:00:00+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+  "title_vi": "Iran cáo buộc Mỹ trang bị vũ khí cho phần tử đối lập, thu giữ gần 500 vũ khí",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Iran tuyên bố Mỹ tiếp tục trang bị vũ khí cho các phần tử bất đồng chính kiến. Tehran cho biết đã thu giữ gần 500 vũ khí buôn lậu trong vòng một tháng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Tehran",
+   "vũ khí"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "7f66b8e515fb737f",
+  "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-18T23:54:45+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+  "title_vi": "Al Jazeera: Việc luận tội bà Sara Duterte không phải chiến thắng của nền dân chủ Philippines",
+  "summary_vi": "Theo bài bình luận đăng ngày 19 tháng 12 trên Al Jazeera, việc luận tội bà Sara Duterte không phải là chiến thắng của nền dân chủ Philippines. Bài cho rằng cuộc chiến giành ghế tổng thống năm 2028 đã được đặt lên trên cuộc đấu tranh chống tham nhũng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sara Duterte",
+   "Philippines",
+   "luận tội",
+   "bầu cử 2028"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2df1cb4f9b6bf1aa",
+  "url": "http://www.asahi.com/articles/ASVDL7V46VDLUHBI00RM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-18T23:50:30+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "北朝鮮で党中央委総会始まる 核戦力の強化策示すか、対米政策も焦点",
+  "title_vi": "Triều Tiên khai mạc hội nghị toàn thể Ban Chấp hành Trung ương đảng",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo Asahi Shimbun của Nhật cho biết Triều Tiên đã khai mạc hội nghị toàn thể Ban Chấp hành Trung ương đảng. Báo cho rằng hội nghị có thể đưa ra các biện pháp tăng cường lực lượng hạt nhân, và chính sách đối với Mỹ cũng là tâm điểm chú ý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "hội nghị toàn thể",
+   "hạt nhân",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "572741e105992ee1",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
+  "source_id": "scmp",
+  "published_at": "2026-12-18T23:40:22+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+  "title_vi": "Quốc hội Mỹ thông qua dự luật đẩy nhanh bán vũ khí cho Đài Loan, siết mua đất của người nước ngoài",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Quốc hội Mỹ trong những ngày cuối nhiệm kỳ hai năm đã thông qua các dự luật của hai đảng. Đạo luật PORCUPINE, nhằm đơn giản hóa việc chuyển giao vũ khí cho Đài Loan, được thông qua vào thứ Tư. Dự luật nông nghiệp có thời hạn năm năm, tăng cường giám sát việc người nước ngoài, trong đó có người mua Trung Quốc, mua đất nông nghiệp Mỹ, được hai viện thông qua vào thứ Sáu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "Đài Loan",
+   "PORCUPINE",
+   "đất nông nghiệp",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "776a85c495ee7c64",
   "url": "https://www.vietnamplus.vn/ttxvn-to-chuc-trien-lam-anh-80-nam-toan-quoc-khang-chien-post1155524.vnp",
   "source_id": "vietnamplus",
@@ -22,6 +648,28 @@
   "perspectives": null
  },
  {
+  "id": "7345ed7d91dd0162",
+  "url": "https://elpais.com/us/2026-12-18/ee-uu-golpea-al-sector-financiero-cubano-con-11-sanciones-en-medio-de-la-tension-por-una-posible-intervencion-en-la-isla.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-18T23:33:06+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "EE UU golpea al sector financiero cubano con 11 sanciones en medio de la tensión por una posible intervención en la isla",
+  "title_vi": "Mỹ áp 11 lệnh trừng phạt lên lĩnh vực tài chính Cuba giữa lo ngại về can thiệp vào hòn đảo",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, báo El País của Tây Ban Nha cho biết Mỹ đã áp 11 lệnh trừng phạt nhằm vào lĩnh vực tài chính Cuba. Các biện pháp viện dẫn một sắc lệnh hành pháp của ông Trump nhằm vào những người chịu trách nhiệm đàn áp ở Cuba và các mối đe dọa an ninh quốc gia. Động thái diễn ra khi căng thẳng về khả năng can thiệp vào hòn đảo gia tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "trừng phạt",
+   "Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f74de5782cca78b5",
   "url": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
   "source_id": "spiegel",
@@ -38,9 +686,43 @@
    "tàu thương mại"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+    "title_orig": "Drones hit three ships off Romania, leaving one captain missing"
+   }
+  ],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "75f7ffa00b19ac90",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-18T23:27:40+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "Nvidia board consulted US national security officials before Huang's return",
+  "title_vi": "Hội đồng quản trị Nvidia đã tham vấn quan chức an ninh quốc gia Mỹ trước khi ông Huang trở lại",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, hãng tin Reuters cho biết hội đồng quản trị Nvidia đã tham vấn các quan chức an ninh quốc gia Mỹ trước khi ông Jensen Huang trở lại. CNN đưa tin hội đồng này đã trao đổi với các quan chức cấp cao của chính quyền Trump trước khi quyết định phục chức giám đốc điều hành cho ông Huang.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "chính quyền Trump",
+   "an ninh quốc gia"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mUVZJY2p2UHBYTHVhUVA0LWx3SXVSTGlHTmVld1VOY0E5YkFhZ2Z3bERsNDBsY0tuZFdkb2dNVHAwMGJST2gxTFRvMm4xZW8zMHdQS3FKRXFtNVQyN09KblNQbHAtT3NaUGZPRXpmLWxHWWdmWHV3?oc=5",
+    "title_orig": "Nvidia board reveals it consulted top Trump administration officials before deciding to reinstate Jensen Huang as CEO"
+   }
+  ],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
   "perspectives": null
  },
  {
@@ -274,6 +956,28 @@
    "Cục Người có công"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9dbb9afc3c906c78",
+  "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+  "source_id": "france24",
+  "published_at": "2026-12-18T23:00:36+00:00",
+  "fetched_at": "2026-12-19T01:27:28.807072+00:00",
+  "title_orig": "UK PM wants to replace the unelected chamber with an elected Senate",
+  "title_vi": "Thủ tướng Anh muốn thay Thượng viện không qua bầu cử bằng Thượng viện dân cử",
+  "summary_vi": "Theo tin đăng ngày 19 tháng 12, Thủ tướng Anh Andy Burnham bảo vệ kế hoạch mười năm nhằm bãi bỏ Thượng viện Anh, một trong những thiết chế lâu đời nhất của nước này, và thay bằng thượng viện dân cử. Cung điện Buckingham hiếm hoi ra tuyên bố về vấn đề này, nói về cách bảo vệ Thượng viện. Đảng Bảo thủ cho rằng đề xuất thiếu cân nhắc và là sự đánh lạc hướng khỏi các vấn đề thực sự của nước Anh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Andy Burnham",
+   "Thượng viện Anh",
+   "Cung điện Buckingham",
+   "Đảng Bảo thủ"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -526,6 +1230,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Luigi Mangione sentenced to 35 years over healthcare CEO killing"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+    "title_orig": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO"
    }
   ],
   "focus": false,
@@ -610,6 +1319,26 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
     "title_orig": "Trump says a meeting with North Korean leader will be arranged next year"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/tong-thong-my-doa-rut-quan-khoi-han-quoc-du-kien-gap-lanh-dao-trieu-tien-20261219071212229.htm",
+    "title_orig": "Tổng thống Mỹ dọa rút quân khỏi Hàn Quốc, dự kiến gặp lãnh đạo Triều Tiên"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+    "title_orig": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+    "title_orig": "Trump threatens to pull US troops in meeting with South Korean leader"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDL7T94VDLUHBI00QM.html?ref=rss",
+    "title_orig": "トランプ氏「話つかなければ在韓米軍撤退」 正恩氏とは「来年会う」"
    }
   ],
   "focus": false,
@@ -885,7 +1614,13 @@
    "Yemen"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+    "title_orig": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
