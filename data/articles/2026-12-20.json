@@ -1,5 +1,330 @@
 [
  {
+  "id": "6dbb46a53589b7e4",
+  "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+  "source_id": "france24",
+  "published_at": "2026-12-19T21:17:44+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Nigeria faces widespread electricity outage",
+  "title_vi": "Nigeria mất điện trên diện rộng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Nigeria lại chìm trong bóng tối khi lưới điện quốc gia sụp đổ lần thứ hai trong vòng 48 giờ, khiến phần lớn cả nước mất điện. Bản tin của France 24 cũng nhắc đến khủng hoảng lương thực ở Sudan do chiến tranh và hạn hán, và việc hàng nghìn người Ả Rập du mục phải rời Niger sang Nigeria.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "mất điện",
+   "lưới điện quốc gia",
+   "Sudan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b5963100d97bae5d",
+  "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T21:10:29+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Three survivors rescued after US boat strike in Pacific",
+  "title_vi": "Cứu được ba người sống sót sau vụ Mỹ tấn công tàu ở Thái Bình Dương",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, ba người sống sót đã được cứu sau vụ quân đội Mỹ tấn công một tàu bị cho là liên quan đến buôn lậu ma túy ở vùng biển Thái Bình Dương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Thái Bình Dương",
+   "buôn lậu ma túy",
+   "tấn công tàu"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-19/ee-uu-ataca-una-supuesta-narcolancha-en-el-pacifico-y-hay-tres-sobrevivientes.html",
+    "title_orig": "EE UU ataca una supuesta narcolancha en el Pacífico y hay tres sobrevivientes"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b25ad0927b9e9577",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVgzNjhlLS1PSGRHM2tzbXNaRVpZMEk2STRISkhtaGxpbEJWREMxSGExWTk5SmtnMXV3NnEzcjJTc3FSUHg2NlNUeF9TQzlfVUx0QnhfUjJwb1hKeDNMUEFFRVFxMU5QbUVISHFFU3FlOS1zRFplcUVaUmFlQnZCQ1piTUFFY1VnYWU0aWw0UlFvS1FwaXdHZWVSNTktT2JTYzUzeEtJbVd0TEFMUk5JdGFXdHlMcUprb0dZ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-19T21:06:25+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 20/12: Xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "title_vi": "Giá xăng dầu ngày 20/12: xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, một bài báo cập nhật giá xăng dầu trong nước, gồm xăng E10, xăng E5 và dầu diesel. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "6ad0c2e9e73f2141",
+  "url": "https://thanhnien.vn/tphcm-cuoi-nam-van-ham-hap-nang-nong-co-the-keo-dai-den-thang-52027-185261219222721633.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T20:48:00+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "TP.HCM cuối năm vẫn hầm hập, nắng nóng có thể kéo dài đến tháng 5.2027",
+  "title_vi": "TP.HCM cuối năm vẫn nắng nóng, có thể kéo dài đến tháng 5 năm 2027",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, trong khi miền Bắc đón không khí lạnh mạnh, TP.HCM và nhiều tỉnh Nam bộ vẫn nắng nóng gay gắt, có nơi nhiệt độ vượt 35 độ C. Đài Khí tượng thủy văn Nam bộ cho biết không khí lạnh đẩy áp thấp nóng xuống phía nam, còn khối khí lạnh nhanh suy yếu khi xuống phía nam đèo Hải Vân. Chuyên gia Nguyễn Ngọc Huy của VinUni cho rằng tác động của El Nino có thể khiến nắng nóng kéo dài đến tháng 5 năm 2027. Chuyên gia Lê Thị Xuân Lan nhận định dịp Tết Dương lịch thời tiết Nam bộ có thể dịu mát hơn.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "nắng nóng",
+   "El Nino",
+   "Nam bộ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6d539caec915fbd",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-19T20:38:17+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+  "title_vi": "Đệ nhất phu nhân Melania Trump bác cáo buộc liên quan Epstein của nghị sĩ Thomas Massie",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, bà Melania Trump gọi các cáo buộc của nghị sĩ Cộng hòa Thomas Massie là dối trá. Ông Massie cho rằng Tổng thống Donald Trump chống việc công bố thêm hồ sơ Jeffrey Epstein vì có thông tin bất lợi cho vợ ông. Bà yêu cầu ông Massie đính chính và xin lỗi. Trong tuần, cả hai viện Quốc hội đã vượt qua quyền phủ quyết của ông Trump để buộc Bộ Tư pháp công bố thêm hồ sơ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Melania Trump",
+   "Thomas Massie",
+   "Epstein",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+    "title_orig": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "846a55b1f083986d",
+  "url": "https://tass.com/world/2238377",
+  "source_id": "tass",
+  "published_at": "2026-12-19T20:27:01+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Pentagon sees positive signs in settlement in Ukraine",
+  "title_vi": "Lầu Năm Góc thấy tín hiệu tích cực trong tiến trình giải quyết xung đột Ukraine",
+  "summary_vi": "Ngày 19 tháng 12, Thứ trưởng Quốc phòng Mỹ phụ trách chính sách Elbridge Colby nói với nhà báo Christiane Amanpour rằng Lầu Năm Góc thấy một số tín hiệu tích cực, như việc trao đổi tù binh. Theo TASS, ngày 11 tháng 12 Tổng thống Nga Vladimir Putin đề xuất trao đổi tù binh quy mô lớn và Tổng thống Mỹ Donald Trump ủng hộ. Việc trao đổi diễn ra ngày 15 và 16 tháng 12 tại Belarus, mỗi bên nhận 1.002 tù binh. Các đặc phái viên Steve Witkoff và Jared Kushner đến Belarus ngày 16 tháng 12 để theo dõi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Elbridge Colby",
+   "Lầu Năm Góc",
+   "Ukraine",
+   "trao đổi tù binh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "3df8437188b4f41b",
+  "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T20:24:59+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Spain’s rail operator hit by cyberattack, compromising personal data",
+  "title_vi": "Hãng đường sắt Tây Ban Nha Renfe bị tấn công mạng, lộ dữ liệu cá nhân",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Renfe, nhà khai thác đường sắt của Tây Ban Nha, bị tấn công mạng làm lộ dữ liệu cá nhân. Renfe chưa xác nhận số khách hàng bị ảnh hưởng và đề nghị người dùng trang web thận trọng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Renfe",
+   "Tây Ban Nha",
+   "tấn công mạng",
+   "dữ liệu cá nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bbe69c2f415f86ab",
+  "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+  "source_id": "france24",
+  "published_at": "2026-12-19T20:17:34+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+  "title_vi": "Ông Netanyahu kêu gọi người biểu tình ở Tel Aviv chống chính phủ mới của Israel",
+  "summary_vi": "Ngày 19 tháng 12 (giờ địa phương), hàng nghìn người biểu tình tập trung ở Tel Aviv trong cuộc tập hợp lớn nhất kể từ khi tân Thủ tướng Israel Gadi Eisenkot nhậm chức hồi đầu tháng. Cựu Thủ tướng Benjamin Netanyahu phát biểu qua video, kêu gọi đấu tranh chống chính phủ mới ở Knesset, trên đường phố và mọi nơi. Phóng viên AFP ước tính có 7.000 đến 8.000 người lúc cuộc tập hợp bắt đầu. Chính phủ cảnh báo về bạo lực nhắm vào công dân Ả Rập, còn ông Eisenkot kêu gọi bình tĩnh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Netanyahu",
+   "Eisenkot",
+   "Tel Aviv",
+   "biểu tình"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238379",
+    "title_orig": "Thousands of Netanyahu supporters protest against new Eisenkot cabinet"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+    "title_orig": "Israël : des milliers de manifestants défilent à Tel-Aviv à l’appel de Nétanyahou contre le gouvernement Eisenkot"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html",
+    "title_orig": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
+    "title_orig": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1SbXdHTmZFVXUyeG13TlR4MFlUZ3MzZUJJam0xTVA5eW01QXlDTjNiZk1DUGpubm9SQS1MS1Y5eHl6a1ZzcTNiOXJQWGVRdkI1TUZ0dllhRUdGZUZLNy1VSC1aWTRjWFQySWRyaE5TOEVDTXZnQkE3NV96TXRMb3lxLU5tc3piS2FHMjNQUTY?oc=5",
+    "title_orig": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "France 24, Le Monde, TASS, El País, AP và CNN cùng đưa tin về cuộc biểu tình do ông Netanyahu kêu gọi chống chính phủ Eisenkot. Le Monde và TASS nhấn mạnh việc hàng nghìn người ủng hộ ông Netanyahu xuống đường. El País dẫn lời ông Netanyahu về việc biểu tình đến khi lật đổ chính phủ. AP nêu đây là cuộc biểu tình lớn nhất từ khi ông Eisenkot nhậm chức, còn CNN nhấn mạnh ông Netanyahu đưa chiến dịch ra đường phố."
+ },
+ {
+  "id": "48c2f7ade109011e",
+  "url": "https://tass.com/world/2238375",
+  "source_id": "tass",
+  "published_at": "2026-12-19T20:17:07+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Pentagon does not see US stuck in war against Iran",
+  "title_vi": "Lầu Năm Góc cho rằng Mỹ không sa lầy trong cuộc chiến với Iran",
+  "summary_vi": "Ngày 19 tháng 12, Thứ trưởng Bộ Chiến tranh Mỹ phụ trách chính sách Elbridge Colby nói với nhà báo Christiane Amanpour rằng ông không cho đây là một vũng lầy. Ông cho biết Mỹ đã làm suy giảm khả năng triển khai sức mạnh quân sự của Iran trong khu vực. Ông trả lời khi được hỏi về thông tin Đô đốc Bradley Cooper từng cảnh báo cần lập kế hoạch kỹ hơn trước chiến tranh. Theo TASS, Mỹ và Israel mở chiến dịch chống Iran ngày 28 tháng 2.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "Elbridge Colby",
+   "Lầu Năm Góc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "97c68c6869050719",
+  "url": "https://tass.com/world/2238373",
+  "source_id": "tass",
+  "published_at": "2026-12-19T20:09:00+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Saudi Arabia intercepts three vessels carrying contraband for Houthis",
+  "title_vi": "Liên quân do Ả Rập Xê Út dẫn đầu chặn ba tàu chở hàng lậu cho Houthi",
+  "summary_vi": "Ngày 19 tháng 12, phát ngôn viên liên quân do Ả Rập Xê Út dẫn đầu, Thiếu tướng Turki al-Maliki, cho biết đã chặn ba tàu chở hàng tiếp tế cho lực lượng Houthi đến cảng Ras Isa ở Yemen. Ông nói các tàu vi phạm cơ chế xác minh và kiểm tra của Liên Hợp Quốc khi vào lãnh hải Yemen không phép. Liên quân cũng đánh vào các cơ sở của phiến quân quanh cảng. Hãng tin SABA do Houthi kiểm soát đưa tin về các cuộc không kích vào ngày 17 và 18 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yemen",
+   "Houthi",
+   "Ả Rập Xê Út",
+   "Ras Isa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a0810aa18a74df2c",
+  "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-19T20:05:57+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+  "title_vi": "Anthropic hạn chế nghiên cứu AI vì an toàn hay để cản đối thủ?",
+  "summary_vi": "Ngày 19 tháng 12 (giờ Mỹ), đồng sáng lập Anthropic Sam McCandlish công bố các hạn chế mới về việc dùng mô hình của công ty cho nghiên cứu AI. Ở phiên bản Opus tiếp theo, công ty sẽ chặn nghiên cứu về huấn luyện trước, giai đoạn đầu xây dựng mô hình ngôn ngữ lớn. Ông cho biết mục tiêu là không để các mô hình vượt xa khả năng của Claude Opus 5.5 trong nghiên cứu AI, và nói công ty muốn chính phủ ban hành luật áp dụng cho mọi nhà phát triển hàng đầu. Trên mạng xã hội có nhiều bài đăng cáo buộc công ty hành xử phản cạnh tranh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Sam McCandlish",
+   "nghiên cứu AI",
+   "Claude Opus"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fe52dcf38c2a4bf6",
+  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-19T20:00:00+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
+  "title_vi": "MIT thử nghiệm chất phụ gia giúp nhiên liệu uranium của Mỹ dùng được lâu hơn",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Học viện Công nghệ Massachusetts (MIT) đang nghiên cứu cách làm cho nhiên liệu hạt nhân dùng được lâu hơn. Hiện chỉ 7 phần trăm uranium dùng trong lò phản ứng của Mỹ đến từ nguồn trong nước. Nghiên cứu nhằm giảm phụ thuộc vào nguồn cung nước ngoài, nhất là Nga và Trung Quốc.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "MIT",
+   "uranium",
+   "năng lượng hạt nhân",
+   "Mỹ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40a30eee4f923af1",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T19:47:32+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+  "title_vi": "Lực lượng Houthi ở Yemen đe dọa các cảng của Ả Rập Xê Út sau chiến dịch ở Ras Isa",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Reuters đưa tin lực lượng Houthi ở Yemen đe dọa các cảng của Ả Rập Xê Út sau chiến dịch ở Ras Isa. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Yemen",
+   "Ả Rập Xê Út",
+   "Ras Isa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "02a753fc99ca228f",
   "url": "https://tass.com/world/2238369",
   "source_id": "tass",
@@ -129,7 +454,13 @@
    "di cư"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkZxaG04aEU1dkNSVEF0dVB4bzlVSEFzZ3BRZ045Rkw5a0RqcmhlT2RKRVpPZXAwSDB1S3FOa0hNS19ad3ZpTlI3Z2pDVFl2V2gxSTNDYVZoRjJEWHZ3RlNiRDRWWUUtaW5fLTdlX0xKVFZ5UlpIdnhjc05NbWFXeVdIZDAyVlJDSUllSTFYbzdDYy01Ym1rQVBzVVR6aG5kVTRZcXFaOUdrNDhUTnI0QWNPcEpjUEU?oc=5",
+    "title_orig": "Four more bodies recovered off Lampedusa island after migrant shipwreck"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -267,6 +598,21 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-explosion-in-serbischer-sprengstoffabrik-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8#ref=rss",
     "title_orig": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstoffabrik"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
+    "title_orig": "Serbia to seek international help for probe into blasts at an explosives factory"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+    "title_orig": "US believes Russia was behind Serbia explosives factory blast, report says"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+    "title_orig": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »"
    }
   ],
   "focus": false,
@@ -323,7 +669,23 @@
    "can thiệp quân sự"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+    "title_orig": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
+    "title_orig": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/donald-trump-liebaeugelt-mit-einem-schlag-gegen-kuba-so-gefaehrlich-waere-ein-angriff-a-a5b93afc-a2a0-4d54-aca3-aa7a992b8511#ref=rss",
+    "title_orig": "Donald Trump liebäugelt mit einem Schlag gegen Kuba – so gefährlich wäre ein Angriff"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -944,6 +1306,39 @@
   "focus": false,
   "story": null,
   "perspectives": null
+ },
+ {
+  "id": "efa2732f2678c978",
+  "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+  "source_id": "france24",
+  "published_at": "2026-12-19T15:17:35+00:00",
+  "fetched_at": "2026-12-19T21:27:31.251374+00:00",
+  "title_orig": "Small crowds in France defy bans on cost of living protests amid high police presence",
+  "title_vi": "Đám đông nhỏ ở Pháp bất chấp lệnh cấm biểu tình về giá cả sinh hoạt",
+  "summary_vi": "Ngày 19 tháng 12, Pháp huy động khoảng 70.000 cảnh sát và cấm biểu tình ở nhiều thành phố, trong đó có Paris. Cảnh sát dùng hơi cay giải tán các nhóm nhỏ ở Paris, Marseille, Lyon, Bordeaux, Rennes và Montpellier. Bộ Nội vụ đếm 73.000 người biểu tình trên cả nước và 370 người bị bắt, con số sau đó theo TASS tăng lên 662. Lượng người tham gia thấp hơn nhiều so với các đợt trước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "biểu tình",
+   "giá cả sinh hoạt",
+   "cảnh sát"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238371",
+    "title_orig": "Number of detainees at demonstrations in France increases to 662 — Interior Ministry"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-19/manifestaciones-dispersas-y-mas-de-600-detenidos-en-la-jornada-de-insurreccion-en-francia.html",
+    "title_orig": "Manifestaciones dispersas y más de 600 detenidos en la jornada “de insurrección” en Francia"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "France 24 nhấn mạnh lực lượng cảnh sát lớn, lệnh cấm và các đám đông nhỏ bất chấp lệnh cấm. TASS tập trung vào số người bị bắt tăng lên 662 theo Bộ Nội vụ. El País mô tả các cuộc biểu tình rải rác và hơn 600 người bị bắt trong ngày được gọi là \"nổi dậy\"."
  },
  {
   "id": "05d9e52cd07df1ee",
