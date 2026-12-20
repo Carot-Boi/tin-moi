@@ -9713,7 +9713,13 @@
    "eo biển Hormuz"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2dvZl82bHZVeWdWTDRqRENtQUNld1Z6M1pYaVZqY01ZQVUwUjh2UUdGYVZkeEtnRGhJMm5sMjhUaGZtZ283LXpscF9DOUdjQlIxWjJ1T05MWGxrRy1iSFZCQkFJT0twZS1feEtIVzRQT2lYRkpic25jV0tVU2NLNWxKaFhDQTdCQWlOVV9qMUJkX25lSF9Ed202S1k1OWhKSzVvY3hzc1JoeTJXdkFN?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 20/12: Giá dầu tăng do các vụ tấn công tàu chở dầu"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
