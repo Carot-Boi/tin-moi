@@ -468,6 +468,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
     "title_orig": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport"
    }
   ],
   "focus": false,
@@ -516,6 +521,16 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2238509",
     "title_orig": "One killed, three wounded in clashes after Hezbollah rally in Beirut"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
+    "title_orig": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+    "title_orig": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »"
    }
   ],
   "focus": false,

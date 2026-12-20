@@ -1,5 +1,82 @@
 [
  {
+  "id": "489006dadd0f037f",
+  "url": "https://tass.com/world/2238541",
+  "source_id": "tass",
+  "published_at": "2026-12-20T19:05:42+00:00",
+  "fetched_at": "2026-12-20T19:16:53.690984+00:00",
+  "title_orig": "Houthis say they struck East-West pipeline in Saudi Arabia",
+  "title_vi": "Houthi tuyên bố tấn công đường ống Đông – Tây của Ả Rập Xê Út",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, lực lượng Houthi (phong trào Ansar Allah) ở Yemen tuyên bố đã tấn công trạm bơm số 5 trên đường ống Đông – Tây ở Ả Rập Xê Út. Phát ngôn viên Yahya Saree cho biết nhóm này cũng tấn công cơ sở của công ty GASCO và các cảng Jedda, Jizan. Đường ống dài 1.200 km nối các mỏ dầu ở tỉnh miền Đông Ả Rập Xê Út với cảng Yanbu bên Biển Đỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Ả Rập Xê Út",
+   "Yemen",
+   "đường ống Đông – Tây"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "37399e5f9fd45c64",
+  "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T18:37:44+00:00",
+  "fetched_at": "2026-12-20T19:16:53.690984+00:00",
+  "title_orig": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+  "title_vi": "Israel bắt hơn 60 người Palestine trong các cuộc đột kích ở Bờ Tây",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, quân đội Israel bắt giữ hơn 60 người Palestine trong các cuộc đột kích ở Bờ Tây bị chiếm đóng. Các vụ bắt giữ diễn ra cùng lúc với hàng loạt vụ tấn công của người định cư. Pháp lên án những hành vi này là \"hành động khủng bố\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Bờ Tây",
+   "Israel",
+   "Palestine",
+   "Pháp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "507a9a5190e4048c",
+  "url": "https://thanhnien.vn/mu-lap-ky-luc-buon-thua-cay-dang-arsenal-roi-xuong-day-bang-ngoai-hang-anh-185261221012906121.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T18:32:00+00:00",
+  "fetched_at": "2026-12-20T19:16:53.690984+00:00",
+  "title_orig": "M.U lập kỷ lục buồn, thua cay đắng Arsenal: Rơi xuống đáy bảng Ngoại hạng Anh",
+  "title_vi": "M.U thua Arsenal 2-3, rơi xuống cuối bảng Ngoại hạng Anh",
+  "summary_vi": "Rạng sáng 21 tháng 12 (giờ Việt Nam), Manchester United thua Arsenal 2-3 ở vòng 16 Ngoại hạng Anh mùa 2026-2027. Arsenal dẫn 3-1 nhờ các bàn của Christos Tzolis, Piero Hincapie và Kai Havertz. Bruno Fernandes ghi hai bàn cho M.U. M.U có 11 điểm sau 16 trận và rơi xuống cuối bảng, trong khi Arsenal có 37 điểm, hơn Man City 6 điểm.",
+  "category": "the-thao",
+  "keywords": [
+   "Manchester United",
+   "Arsenal",
+   "Ngoại hạng Anh",
+   "Bruno Fernandes"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-thao/man-utd-thua-arsenal-roi-xuong-cuoi-bang-xep-hang-20261221012348600.htm",
+    "title_orig": "Man Utd thua Arsenal, rơi xuống cuối bảng xếp hạng"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+    "title_orig": "Manchester United go bottom of Premier League table after defeat to Arsenal"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Thanh Niên và Dân Trí của Việt Nam đưa tin theo hướng M.U thua trận và rơi xuống cuối bảng. Al Jazeera (Qatar) cũng nhấn mạnh việc M.U xuống cuối bảng sau thất bại trước Arsenal. Các báo đưa tin tương đồng."
+ },
+ {
   "id": "8cb9ffbfc5592502",
   "url": "https://tuoitre.vn/thi-truong-thanh-tri-cua-ukraine-o-donetsk-keu-goi-nguoi-dan-roi-thanh-pho-100261220230509837.htm",
   "source_id": "tuoitre",
@@ -89,6 +166,28 @@
   "perspectives": null
  },
  {
+  "id": "848450ad5b6c3df9",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T18:25:29+00:00",
+  "fetched_at": "2026-12-20T19:16:53.690984+00:00",
+  "title_orig": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+  "title_vi": "Biểu tình ở Israel chống chính phủ mới của ông Eisenkot gia tăng",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, các cuộc biểu tình ở Israel phản đối chính phủ mới do ông Eisenkot đứng đầu đang gia tăng. Hơn 7.000 người biểu tình đã chặn đường cao tốc Ayalon ở Tel Aviv.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Eisenkot",
+   "biểu tình",
+   "Tel Aviv"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "9d3ccfc163cb984f",
   "url": "https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop",
   "source_id": "scmp",
@@ -103,6 +202,28 @@
    "Vua Charles",
    "Thượng viện Anh",
    "Anh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "24b6d212f272b887",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T18:09:55+00:00",
+  "fetched_at": "2026-12-20T19:16:53.690984+00:00",
+  "title_orig": "Chile suspends Anglo American copper mine after toxic river spill",
+  "title_vi": "Chile đình chỉ mỏ đồng Los Bronces của Anglo American sau sự cố tràn chất độc ra sông",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Chile ra lệnh đình chỉ hoạt động của mỏ đồng Los Bronces thuộc Anglo American. Mỏ này đã làm ô nhiễm sông Mapocho.",
+  "category": "kinh-te",
+  "keywords": [
+   "Chile",
+   "Anglo American",
+   "Los Bronces",
+   "sông Mapocho"
   ],
   "importance": 5,
   "related": [],
@@ -484,6 +605,27 @@
   "importance": 6,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "073c70353064dceb",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QUmY4c09nb2k4ZXZHQ2tXa2FYMWEyeFVLd3NHR1NJSnJaNWNlSmJMaW5LMDI2dEIzV3p0UHhuT3V6VzlTNmNxS0N4WTNWeERuUG5LQVB5OVV6eENwNTJ1c0tRQVhRUjBQVzdqeWNxdU1DV2NZSGc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T15:08:36+00:00",
+  "fetched_at": "2026-12-20T19:16:53.690984+00:00",
+  "title_orig": "'Ông lớn' xăng dầu thu 300.000 tỷ đồng năm nay",
+  "title_vi": "'Ông lớn' xăng dầu thu 300.000 tỷ đồng năm nay",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, một doanh nghiệp xăng dầu lớn trong nước thu khoảng 300.000 tỷ đồng trong năm nay.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "doanh thu",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
