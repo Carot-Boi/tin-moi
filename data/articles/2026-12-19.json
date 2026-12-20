@@ -4662,7 +4662,13 @@
    "Zakharova"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2238409",
+    "title_orig": "West’s attempts to block Kaliningrad may end up with war against nuclear power — Pushilin"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -6415,6 +6421,11 @@
     "source_id": "vnexpress",
     "url": "https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html",
     "title_orig": "Vốn hóa Anthropic lần đầu vượt 2.000 tỷ USD"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/anthropic-vuot-von-hoa-2000-ty-usd-sau-mot-thang-len-san-nasdaq-20261220075110493.htm",
+    "title_orig": "Anthropic vượt vốn hóa 2.000 tỷ USD sau một tháng lên sàn Nasdaq"
    }
   ],
   "focus": false,
