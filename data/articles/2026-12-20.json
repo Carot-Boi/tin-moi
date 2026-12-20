@@ -1,5 +1,294 @@
 [
  {
+  "id": "a3398629dad3ec35",
+  "url": "https://vtv.vn/lo-ngai-bao-luc-ky-thi-sac-toc-gia-tang-o-israel-100261220141409266.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-20T07:27:32.394994+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Lo ngại bạo lực, kỳ thị sắc tộc gia tăng ở Israel",
+  "title_vi": "Lo ngại bạo lực, kỳ thị sắc tộc gia tăng ở Israel",
+  "summary_vi": "Tối 19 tháng 12, hàng nghìn người ủng hộ cánh hữu biểu tình tại Tel Aviv để gây sức ép với chính phủ của tân Thủ tướng Gadi Eisenkot, tuần thứ hai liên tiếp. Xô xát khiến 29 cảnh sát bị thương và 45 người bị bắt. Cựu Thủ tướng Benjamin Netanyahu, nay là lãnh đạo phe đối lập, tham gia qua video và tuyên bố tiếp tục phản đối. Bộ trưởng An ninh Nội địa Yair Golan cáo buộc ông Netanyahu kích động bạo lực. Làn sóng biểu tình dấy lên lo ngại về phân biệt đối xử với người Ả Rập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Tel Aviv",
+   "Netanyahu",
+   "Eisenkot",
+   "biểu tình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "066b5f5dc97b9523",
+  "url": "https://thanhnien.vn/google-ra-mat-gemini-helium-nhanh-va-re-hon-cho-tac-vu-nang-18526122012081898.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T07:20:00+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Google ra mắt Gemini Helium nhanh và rẻ hơn cho tác vụ nặng",
+  "title_vi": "Google ra mắt Gemini Helium nhanh và rẻ hơn cho tác vụ nặng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, dẫn GSMArena, Google giới thiệu mô hình AI Gemini Helium, nâng cấp từ Gemini Hydrogen. Mô hình đạt mức trí thông minh tương đương Hydrogen nhưng dùng ít hơn hơn 40% token đầu ra. Trong thử nghiệm lập trình nội bộ, chi phí ước tính giảm 20 đến 30% ở mức medium. Helium được triển khai toàn cầu với giá 1,50 USD mỗi triệu token đầu vào và 7,50 USD mỗi triệu token đầu ra.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Gemini Helium",
+   "AI",
+   "Gemini"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2af1b45028fd3b1d",
+  "url": "https://www.vietnamplus.vn/thai-lan-chi-phi-y-te-hang-nam-do-o-nhiem-khong-khi-uoc-tinh-tren-87-ty-usd-post1155741.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T07:17:16+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Thái Lan: Chi phí y tế hằng năm do ô nhiễm không khí ước tính trên 8,7 tỷ USD",
+  "title_vi": "Thái Lan: Chi phí y tế do ô nhiễm không khí ước tính trên 8,7 tỷ USD mỗi năm",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Bộ Thương mại Thái Lan cho biết ô nhiễm không khí làm chi phí chăm sóc sức khỏe tăng thêm 300 tỷ baht, khoảng 8,77 tỷ USD mỗi năm. Dẫn báo cáo của Ngân hàng Thế giới, quan chức bộ này nói bụi mịn PM2.5 gây thiệt hại ước tính 1.550 tỷ baht mỗi năm, tương đương khoảng 3,9% GDP. Tại Bangkok, bụi mịn vượt ngưỡng an toàn quốc gia ở 21 quận trong những ngày gần đây. Dự báo gió mạnh từ ngày 20 đến 22 tháng 12 có thể giúp giảm ô nhiễm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "ô nhiễm không khí",
+   "bụi mịn PM2.5",
+   "Bangkok"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "20d882607e89b53e",
+  "url": "https://www.vietnamplus.vn/hyundai-ec-trung-thau-du-an-lng-tri-gia-hon-800-trieu-usd-tai-papua-new-guinea-post1155739.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T07:13:30+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Hyundai E&C trúng thầu dự án LNG trị giá hơn 800 triệu USD tại Papua New Guinea",
+  "title_vi": "Hyundai E&C trúng thầu dự án LNG hơn 800 triệu USD tại Papua New Guinea",
+  "summary_vi": "Ngày 20 tháng 12, Tập đoàn Xây dựng và Kỹ thuật Hyundai của Hàn Quốc thông báo đã ký xong hợp đồng xây dựng tổ hợp khí tự nhiên hóa lỏng tại Papua New Guinea, trị giá khoảng 1.079 tỷ won, tức 801,9 triệu USD. Dự án có công suất khoảng 6 triệu tấn mỗi năm, dùng khí từ mỏ Elk-Antelope. Hyundai sẽ xây ba dây chuyền mới công suất khoảng 4 triệu tấn mỗi năm, cách thủ đô Port Moresby 18 km về phía Tây Bắc, và cải tạo cơ sở hiện có để thêm khoảng 2 triệu tấn. Hyundai nắm 40% cổ phần trong dự án.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hyundai E&C",
+   "LNG",
+   "Papua New Guinea",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2525f7c8165758d8",
+  "url": "https://www.vietnamplus.vn/chu-tich-chinh-hiep-toan-quoc-nuoc-cong-hoa-nhan-dan-trung-hoa-vuong-ho-ninh-den-ha-noi-bat-dau-tham-va-lam-viec-tai-viet-nam-post1155738.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T07:13:20+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Chủ tịch Chính hiệp toàn quốc nước Cộng hòa nhân dân Trung Hoa Vương Hộ Ninh đến Hà Nội, bắt đầu thăm và làm việc tại Việt Nam",
+  "title_vi": "Chủ tịch Chính hiệp Trung Quốc Vương Hộ Ninh đến Hà Nội, bắt đầu thăm Việt Nam",
+  "summary_vi": "Trưa ngày 20 tháng 12, ông Vương Hộ Ninh, Ủy viên Thường vụ Bộ Chính trị, Chủ tịch Chính hiệp toàn quốc Trung Quốc, dẫn đầu đoàn đại biểu Đảng Cộng sản Trung Quốc đến Hà Nội. Ông thăm và làm việc tại Việt Nam từ ngày 20 đến 22 tháng 12 năm 2026, theo lời mời của Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam. Ra sân bay đón đoàn có Bộ trưởng Bộ Ngoại giao Lê Hoài Trung và Chủ tịch Ủy ban nhân dân thành phố Hà Nội Vũ Đại Thắng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vương Hộ Ninh",
+   "Trung Quốc",
+   "Hà Nội",
+   "Chính hiệp"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5302c85e35fda402",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93UnJIcUptREIyYnY5RWk1WlF4QlVQdzUwZ0pPQmxFalV6NS1nODZzZHloWDZVSmJsYVdhUm03WThvbUtTNDZwWjN6Q3RlX1BoWVk2QW5pdDlJQQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-20T07:07:43+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "BREAKING NEWS: 52% against Japan's introduction of nuclear submarine: Kyodo poll",
+  "title_vi": "Khảo sát Kyodo: 52% phản đối Nhật Bản trang bị tàu ngầm hạt nhân",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, khảo sát của hãng tin Kyodo cho thấy 52% người được hỏi phản đối việc Nhật Bản đưa vào trang bị tàu ngầm hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "tàu ngầm hạt nhân",
+   "Kyodo",
+   "khảo sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "722c999ed0f7ec40",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR2JIVEF1YkdpN1VCcGlpOGZOTDJtRGJ3ekFkYTcwM2hYMnJEWmZxbWVVLXRvdDBRTTA4NzVyd0NYWENBV05nSWNadG0wMktLNGE0VVRwNTR4dmU4Yms0azJJQ1VJZlVUeHBZVWx1RWFZSDlvMFhJVWI4cnZVeGpzb0hfTWkxU3FLZThFbDVzbXcwR2RvWUJGS2Z5dnRNOTdhUElnXzBvM2UtUEhkaUJqa1NIR0t2cjdnR20yU2xfRGRFNnQ1SkJJbXd0Tmw1X2M?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T07:00:00+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 20/12: Thế giới có tuần tăng mạnh, trong nước giảm sâu",
+  "title_vi": "Giá xăng dầu ngày 20/12: thế giới tăng mạnh trong tuần, trong nước giảm sâu",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, giá xăng dầu thế giới có tuần tăng mạnh, còn giá trong nước giảm sâu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "trong nước",
+   "thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "7611081917cec95d",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWGphOHZYNS10aHVKRGU0SHFzbVZPRi1LeFdiZDZvTUtJTHVhSF9Nd3hod3ZrN1NodENsWkFVeFpMa1RVaWsxRWpWZk1CXzllVEtkdnJ5QnVhTGpBT0d5a0V5eXFpX1RGZTB1WDR2TWpuRGxDT3Z1R2p2WGp1ZzNfcGR0QUh3RHdkV0dQTjk0enFGY2x1d3ZYeENYUW80MzdfYkNlNGt2bDB5M3hrSGFFbjBfeURMNGViZElhNm9Ud1BfUWdFbWlwSDJENFZYdWxLYXdMeFlKUUFDdWM4QjNmMFNOcFlGdnhyVmNnWjh1UHM?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T06:57:30+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Giá xăng dầu chiều nay 20/12: Xăng tiếp đà giảm sâu 8 lần qua 9 kỳ, E5 rớt đáy còn hơn 17.300 đồng, giá iPhone Air rẻ",
+  "title_vi": "Giá xăng giảm sâu 8 lần qua 9 kỳ điều hành, E5 còn hơn 17.300 đồng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, giá xăng trong nước tiếp tục giảm sâu, giảm 8 lần qua 9 kỳ điều hành. Xăng E5 xuống còn hơn 17.300 đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "E5",
+   "điều hành giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "147862f1036e1e6c",
+  "url": "https://thanhnien.vn/microsoft-xac-nhan-thay-doi-lon-tren-windows-11-27h2-185261220123827154.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T06:54:00+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Microsoft xác nhận thay đổi lớn trên Windows 11 27H2",
+  "title_vi": "Microsoft siết chữ ký xác thực driver, có thể áp dụng từ Windows 11 27H2",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, dẫn Neowin, Microsoft thông báo sẽ hạn chế chữ ký xác thực đối với trình điều khiển trên thiết bị Windows bán lẻ. Từ nửa cuối năm 2027, mọi driver cho thiết bị này phải qua kiểm thử phần cứng và nhận chứng nhận chính thức của Windows. Các driver đã ký và cài đặt vẫn hoạt động bình thường. Microsoft chưa xác nhận chính xác thời điểm áp dụng trên Windows 11 27H2.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Microsoft",
+   "Windows 11",
+   "driver",
+   "bảo mật"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f942c4109fccf47f",
+  "url": "https://dantri.com.vn/thoi-su/gia-lai-duoc-giao-hoan-thien-de-an-thi-diem-taxi-bay-khong-nguoi-lai-20261220133007936.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-20T06:49:00+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Gia Lai được giao hoàn thiện đề án thí điểm taxi bay không người lái",
+  "title_vi": "Gia Lai được giao hoàn thiện đề án thí điểm taxi bay không người lái",
+  "summary_vi": "Ngày 20 tháng 12, UBND tỉnh Gia Lai cho biết Văn phòng Chính phủ đã truyền đạt ý kiến của Phó Thủ tướng Thường trực Phạm Gia Túc về thí điểm taxi bay không người lái trên địa bàn tỉnh. Gia Lai chủ trì hoàn thiện đề án, bảo đảm tuyệt đối an ninh, an toàn. Đề án đề xuất thí điểm ban đầu tại cụm Quy Nhơn - Phù Cát với hai tuyến bay, dài hơn 3 km và hơn 20 km. Các bộ Quốc phòng, Công an, Khoa học và Công nghệ, Xây dựng, Văn hóa, Thể thao và Du lịch phối hợp thực hiện.",
+  "category": "thoi-su",
+  "keywords": [
+   "Gia Lai",
+   "taxi bay",
+   "Phạm Gia Túc",
+   "Quy Nhơn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "778b6929813c24e2",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-20T06:47:00+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+  "title_vi": "Quốc hội Mỹ thông qua cải tổ toàn diện thể thao đại học, chuyển sang Tổng thống Trump",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12 (giờ Việt Nam), Quốc hội Mỹ đã thông qua dự luật cải tổ toàn diện thể thao đại học. Dự luật được chuyển tới Tổng thống Donald Trump.",
+  "category": "the-thao",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "thể thao đại học",
+   "Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e618c3c52b665a69",
+  "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
+  "source_id": "france24",
+  "published_at": "2026-12-20T06:45:19+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
+  "title_vi": "Ukraine lại tấn công cầu nối Nga với Crimea, hơn 200 UAV và tên lửa",
+  "summary_vi": "Ngày 20 tháng 12, nhà lãnh đạo Crimea do Moskva bổ nhiệm cho biết Ukraine nhắm vào cây cầu nối Nga với bán đảo Crimea bị sáp nhập, lần thứ hai trong ba ngày. Theo ông, đợt tấn công gồm hơn 200 máy bay không người lái và tên lửa, khiến các chuyến tàu phải dừng. Cây cầu quan trọng này đã bị hư hại trong các đợt tấn công trước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Crimea",
+   "cầu Crimea"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2238431",
+    "title_orig": "Ukrainian troops attack Crimean Bridge, launch over 200 drones and missiles"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "05d3b1ecfa2d4a45",
+  "url": "https://www.vietnamplus.vn/volkswagen-co-nguy-co-bi-ha-bac-tin-nhiem-do-loi-nhuan-sut-giam-post1155734.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T06:40:26+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Volkswagen có nguy cơ bị hạ bậc tín nhiệm do lợi nhuận sụt giảm",
+  "title_vi": "Moody’s hạ triển vọng tín nhiệm của Volkswagen xuống tiêu cực",
+  "summary_vi": "Ngày 19 tháng 12, hãng xếp hạng Moody’s hạ triển vọng tín nhiệm của Volkswagen từ ổn định xuống tiêu cực, vẫn giữ xếp hạng dài hạn Baa1. Moody’s cảnh báo tập đoàn có thể bị hạ bậc trong 12 đến 18 tháng tới nếu không cải thiện tài chính. Tổng nợ tài chính của Volkswagen vượt 280 tỷ euro, doanh thu dự kiến năm 2026 khoảng 310 tỷ euro. Volkswagen đã hạ dự báo biên lợi nhuận hoạt động năm 2026 xuống khoảng 1%, so với mục tiêu ban đầu 5,5%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Volkswagen",
+   "Moody’s",
+   "xếp hạng tín nhiệm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "e582b0a2fd70acfb",
   "url": "https://tuoitre.vn/chu-tich-kim-jong-un-neu-dinh-huong-chinh-sach-cho-nam-2027-100261220114836254.htm",
   "source_id": "tuoitre",
@@ -94,6 +383,50 @@
   "perspectives": null
  },
  {
+  "id": "f8ec82c616f800fe",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T06:26:42+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Heavy rain triggers powerful mudslide in Ecuador",
+  "title_vi": "Mưa lớn gây sạt lở bùn đất mạnh ở Ecuador",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, mưa lớn gây sạt lở bùn đất mạnh ở Ecuador, cuốn trôi đường phố và nhà cửa. Lực lượng cứu hộ đang tìm kiếm người sống sót.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "sạt lở",
+   "mưa lớn",
+   "cứu hộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31a3121f891cedc6",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-20T06:16:00+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+  "title_vi": "Thượng viện Mỹ phê chuẩn hơn 100 nhân sự do ông Trump đề cử",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12 (giờ Việt Nam), Thượng viện Mỹ đã phê chuẩn hơn 100 nhân sự do Tổng thống Trump đề cử. Hãng tin AP mô tả đây là một trong những hành động cuối cùng của đa số đảng Cộng hòa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "Trump",
+   "đảng Cộng hòa",
+   "phê chuẩn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0a33f050860f7193",
   "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html",
   "source_id": "lemonde",
@@ -154,7 +487,13 @@
    "xăng E5 RON 92"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONTdaam5hVlZvT1RLTW9tMzNlVFc3cWdjelVhT0JPLTRKcjBHQ3locmlONktVdkx1R1U4RTFCZDY3d2ZFOERhUklIUTBEbFN1X2hSM3FTbWx3SjdXYV90ZFZySzIxTzJLeXdkMWFPaHNqTmlyV3NzdFd4V1dUN0FpcnhKYTVybk9mZ1JuNWFnVGktdUdHODJSOHY2ZjdKTnN2VTJxbGJWZVpOREJxYkZEQXo4SlphMGlCV1k0SWJmR2c1aUZVT0E?oc=5",
+    "title_orig": "Giá xăng dầu giảm hơn 8.000 đồng/lít sau hơn một tháng, thấp hơn nhiều nước"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null
@@ -600,6 +939,28 @@
   "perspectives": null
  },
  {
+  "id": "2a4628e89bacb38e",
+  "url": "https://elpais.com/el-tiempo/2026-12-20/la-borrasca-diane-se-aleja-pero-aun-mantiene-bajo-aviso-a-16-comunidades-y-melilla.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-20T04:30:01+00:00",
+  "fetched_at": "2026-12-20T07:27:31.276273+00:00",
+  "title_orig": "La borrasca ‘Diane’ se aleja, pero aún mantiene bajo aviso a 16 comunidades y Melilla",
+  "title_vi": "Bão Diane suy yếu nhưng 16 vùng tự trị và Melilla vẫn trong diện cảnh báo",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, báo El País của Tây Ban Nha cho biết cơn bão Diane đang rời xa nhưng 16 vùng tự trị và Melilla vẫn trong diện cảnh báo. Cảnh báo đỏ được đưa ra ở xứ Basque, cùng với Asturias, Cantabria và Galicia, nơi sóng có thể còn cao tới 12 mét.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "bão Diane",
+   "cảnh báo đỏ",
+   "Galicia"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "01d72c7ad75b2fa7",
   "url": "https://tuoitre.vn/nga-huong-toi-kich-ban-doi-dau-quan-su-truc-tiep-voi-nato-100261220095201331.htm",
   "source_id": "tuoitre",
@@ -828,6 +1189,16 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
     "title_orig": "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Australia's Home Affairs department hit in latest cyberattack"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/australien-meldet-hackerangriff-auf-innenministerium-a-64915165-29e8-4469-b710-922c2bda8c12#ref=rss",
+    "title_orig": "Australien meldet Hackerangriff auf Innenministerium"
    }
   ],
   "focus": false,
