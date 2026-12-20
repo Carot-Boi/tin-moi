@@ -836,7 +836,13 @@
    "thủy lôi"
   ],
   "importance": 9,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX0RvMXdjdVR2SWFxTWJvNGRLYkdKNEEzSi1fT0tMY2NhTHhVa0VDYWFmdWU0dk4xWDZCUHQ2OEpKMlJPSU96a2dmRVVWYlMxMHhlZ3NhWElGQktzZTZHMm54Z2FnWC1OeVJvbXVPcEF4V1pIOTgzMGY1VmlDT0ZQVDFIMXFoR1JHRXRxSFFuTlJESzdiRWVuVjFVTW55LTVLRHo5X1pReFJhamo1dXhZNA?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 20/12: Giá dầu tăng do các vụ tấn công tàu chở dầu"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
