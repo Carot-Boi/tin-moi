@@ -1,5 +1,147 @@
 [
  {
+  "id": "06672d6f9efbab79",
+  "url": "https://tass.com/politics/2238557",
+  "source_id": "tass",
+  "published_at": "2026-12-20T22:15:44+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "Putin to gather CIS leaders for informal pre-New Year’s summit",
+  "title_vi": "Ông Putin tiếp lãnh đạo các nước SNG trong hội nghị không chính thức trước Năm mới",
+  "summary_vi": "Ngày 21 tháng 12, Tổng thống Nga Vladimir Putin gặp lãnh đạo các nước thuộc Cộng đồng các quốc gia độc lập tại Saint Petersburg. Ông gọi đây là cuộc gặp thân mật, không chính thức. Ngày 22 tháng 12, hội nghị Liên minh Kinh tế Á–Âu sẽ bàn các vấn đề hiện nay và triển vọng hội nhập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "SNG",
+   "Saint Petersburg",
+   "Liên minh Kinh tế Á–Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "48a73ca71047df52",
+  "url": "https://www.spiegel.de/wissenschaft/weltall/spacex-sagt-starship-testflug-wegen-problemen-am-boden-ab-a-d4f46bb1-a2b2-4378-85b3-6bfc7e6332b0#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-20T22:12:00+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "SpaceX sagt Starship-Testflug wegen Problemen am Boden ab",
+  "title_vi": "SpaceX hoãn chuyến bay thử Starship do trục trặc ở bệ phóng",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, SpaceX hoãn chuyến bay thử tên lửa Starship vì sự cố ở bệ phóng. AP cho biết rò rỉ nhiên liệu khiến việc đếm ngược phóng phải dừng. Starship giữ vai trò quan trọng trong kế hoạch không gian của SpaceX và NASA.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "SpaceX",
+   "Starship",
+   "NASA",
+   "Elon Musk"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+    "title_orig": "SpaceX postpones Starship test flight over launchpad glitch"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGFFd0Z2R2RET1NDakMtOGhmQmZkRWV0TV9nR3hCSDdJLUJZcFBzUkRoSGxCYkhXUHpVTWt6UmkxMTh1enc4dFBfaUxKQ3FLOUlONUF3b0xzMVJwcHdxU00xVTlhd3Y5ME9UNFl5MHBKU0w3WHFUZTAxdHVTQVdXbUxfeFQ2eFZvYjhYbGRMaWo?oc=5",
+    "title_orig": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Der Spiegel (Đức) nhấn mạnh đây là một bước lùi với kế hoạch không gian của SpaceX và NASA. Reuters (Anh) nêu nguyên nhân là trục trặc ở bệ phóng, còn AP (Mỹ) nói rõ hơn là rò rỉ nhiên liệu làm dừng đếm ngược. Các báo đưa tin về cơ bản tương đồng."
+ },
+ {
+  "id": "fd5d877a80638f9a",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQlp2MDZHT0lFQi0zYzY5dlFQc19PTV9EOW54ZWk2enhWZGg2S05ZU19KYVhZTW9FOHdSc0dvWGJWQXl4bVREX1ZUTzBtaGZQVFM5SS1LUHZRNmk3VXI3bjl5aU5YcWVraDZrZFBXTmVNR1IzYXZUZWdudFZ1Q0ZJYWV0ZUhjZ015TWtiVUhwQnVFM2JsQnVneFlQUFNZeHdLLWUybDRSNGRjUFZvNXZ2Sl9qMHg4YmtmTlkzTzVpeFllSElLOHhTU3hldHVNMTJ5b3hz?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T22:08:04+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 21/12: Xăng E10 giảm 2.709 đồng/lít sau 6 tháng, dầu diesel lao dốc mạnh",
+  "title_vi": "Giá xăng dầu ngày 21/12: xăng E10 giảm 2.709 đồng/lít sau 6 tháng, dầu diesel giảm mạnh",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, giá xăng E10 giảm 2.709 đồng mỗi lít sau 6 tháng. Dầu diesel cũng giảm mạnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "dầu diesel"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "6e5c5e2e90f4011d",
+  "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-20T22:00:00+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
+  "title_vi": "Khủng hoảng Hormuz vẽ lại bản đồ năng lượng của Ấn Độ",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, cuộc chiến ở Iran và xung đột Trung Đông khiến Ấn Độ nhanh chóng đa dạng hóa nguồn nhập khẩu năng lượng. Iran tiếp tục hạn chế thương mại qua eo biển Hormuz từ tháng 2. Năm 2025, Ấn Độ nhập khoảng 40% dầu thô, 60% khí tự nhiên hóa lỏng và 90% khí dầu mỏ hóa lỏng qua eo biển này. Nhập khẩu khí dầu mỏ hóa lỏng từ Mỹ tăng gấp bốn lần, lên khoảng 35%, dù chi phí và thời gian vận chuyển cao hơn. Thâm hụt thương mại hàng hóa quý hai tăng lên 86,1 tỷ USD, nhưng GDP thực vẫn tăng 7,8%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "eo biển Hormuz",
+   "năng lượng",
+   "LPG"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "06275d271f82be69",
+  "url": "https://tass.com/politics/2238555",
+  "source_id": "tass",
+  "published_at": "2026-12-20T21:44:49+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "Diplomat slams attempts to deny authenticity of Macron-Burnham conversation as ‘nonsense’",
+  "title_vi": "Nga bác bỏ việc phủ nhận tính xác thực cuộc trò chuyện Macron – Burnham",
+  "summary_vi": "Ngày 21 tháng 12, người phát ngôn Bộ Ngoại giao Nga Maria Zakharova gọi những nỗ lực phủ nhận tính xác thực của bản ghi cuộc trò chuyện giữa Tổng thống Pháp Emmanuel Macron và Thủ tướng Anh Andy Burnham là vô nghĩa. Bà nói vấn đề nằm ở nội dung chứ không phải hình thức. Theo bài, ngày 2 tháng 12 bản ghi này được nhà báo quân sự Alexander Kots đề cập. Phát ngôn viên Điện Kremlin Dmitry Peskov nói Điện Kremlin không nghi ngờ tính xác thực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zakharova",
+   "Macron",
+   "Burnham",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "6d548bc323eb6acd",
+  "url": "https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay",
+  "source_id": "scmp",
+  "published_at": "2026-12-20T21:30:05+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "2026 has exposed America as a giant with feet of clay",
+  "title_vi": "Năm 2026 cho thấy nước Mỹ là gã khổng lồ chân đất sét",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, bài bình luận trên South China Morning Post cho rằng cuộc chiến của Mỹ và Israel chống Iran, bắt đầu từ tháng 2, đã trở thành thảm họa. Bài viết nói chính quyền Trump được cho là đang quảng bá kế hoạch lật đổ chính quyền ở Cuba. Tác giả cho rằng động thái này sẽ là bước ngoặt trong sự suy yếu của vị thế Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "Cuba",
+   "Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "c8024182c9bd348c",
   "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner",
   "source_id": "nikkei",
@@ -16,6 +158,49 @@
    "Mrs. Watanabe"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "72f6bd5b26fb1f04",
+  "url": "https://elpais.com/us/2026-12-20/al-menos-4-personas-muertas-en-un-nuevo-ataque-a-una-supuesta-narcolancha-en-el-caribe.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-20T21:21:15+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "Al menos 4 personas muertas en un nuevo ataque a una supuesta narcolancha en el Caribe",
+  "title_vi": "Ít nhất 4 người chết trong vụ tấn công mới vào tàu nghi chở ma túy ở Caribe",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, ít nhất 4 người chết trong một vụ tấn công mới của quân đội Mỹ vào tàu nhỏ bị nghi chở ma túy ở Caribe. Đây là vụ đánh bom thứ hai nhằm vào tàu nhỏ trong chưa đầy 48 giờ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Caribe",
+   "tàu chở ma túy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de89c6f608fb9d37",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T21:16:55+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "What will the end of the UN mission in Lebanon mean?",
+  "title_vi": "Việc kết thúc phái bộ Liên Hợp Quốc ở Lebanon có ý nghĩa gì?",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, lực lượng gìn giữ hòa bình Liên Hợp Quốc sẽ rút khỏi Lebanon theo từng giai đoạn. Trong khi đó, phái bộ của Liên Hợp Quốc tại Syria được gia hạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Lebanon",
+   "Syria",
+   "gìn giữ hòa bình"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -249,6 +434,28 @@
   "perspectives": null
  },
  {
+  "id": "2f96b384fde8dad7",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-20T19:55:10+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+  "title_vi": "Ukraine nhận 3,15 tỷ USD từ Canada cho ngân sách 2027",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Tổng thống Zelenskiy cho biết Ukraine đã bảo đảm 3,15 tỷ USD từ Canada cho ngân sách năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Canada",
+   "Zelenskiy",
+   "ngân sách 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "954834036b7f4566",
   "url": "https://www.scmp.com/news/world/europe/article/3378778/french-police-detain-2-teenagers-over-terror-plot-targeting-melenchons-far-left-party",
   "source_id": "scmp",
@@ -394,6 +601,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/sport/fussball/premier-league-manchester-united-stuerzt-nach-arsenal-pleite-ans-tabellenende-a-48476a79-b71d-434f-8480-2bb378d3a32d#ref=rss",
     "title_orig": "Premier League: Manchester United stürzt nach Arsenal-Pleite ans Tabellenende"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/tu-cuoc-chien-pizza-den-su-dao-chieu-giua-arsenal-va-man-utd-5158181.html",
+    "title_orig": "Từ cuộc chiến pizza đến sự đảo chiều giữa Arsenal và Man Utd"
    }
   ],
   "focus": false,
@@ -1079,6 +1291,28 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a26c5de87bc9d1f4",
+  "url": "https://vnexpress.net/nhung-luu-y-de-doanh-nghiep-thich-nghi-hang-rao-ky-thuat-eu-5158169.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-20T09:30:00+00:00",
+  "fetched_at": "2026-12-20T22:27:48.224025+00:00",
+  "title_orig": "Những lưu ý để doanh nghiệp thích nghi hàng rào kỹ thuật EU",
+  "title_vi": "Những lưu ý để doanh nghiệp thích nghi hàng rào kỹ thuật EU",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Điểm TBT quốc gia khuyến cáo doanh nghiệp Việt rà soát quy định mới của Liên minh châu Âu về bao bì. Doanh nghiệp cũng cần chuẩn bị dữ liệu cho hộ chiếu số sản phẩm, dự kiến áp dụng với hàng may mặc. Quy định về bao bì và chất thải bao bì áp dụng từ ngày 12 tháng 8 năm 2026. Xuất khẩu của Việt Nam sang EU đạt khoảng 58,33 tỷ USD trong 10 tháng đầu năm 2026.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "hàng rào kỹ thuật",
+   "bao bì",
+   "hộ chiếu số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  }
