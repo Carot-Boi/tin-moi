@@ -1,5 +1,275 @@
 [
  {
+  "id": "e582b0a2fd70acfb",
+  "url": "https://tuoitre.vn/chu-tich-kim-jong-un-neu-dinh-huong-chinh-sach-cho-nam-2027-100261220114836254.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T06:27:30.523174+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Chủ tịch Kim Jong Un nêu định hướng chính sách cho năm 2027",
+  "title_vi": "Chủ tịch Kim Jong Un nêu định hướng chính sách cho năm 2027",
+  "summary_vi": "Ngày 20 tháng 12, truyền thông nhà nước Triều Tiên cho biết Chủ tịch Ủy ban Quốc vụ Kim Jong Un phát biểu tại Hội nghị toàn thể mở rộng lần thứ 3 Ban Chấp hành Trung ương khóa IX Đảng Lao động Triều Tiên. Hội nghị khai mạc ngày 18 tháng 12 tại Bình Nhưỡng. Ông Kim đề ra định hướng cho năm 2027, nhấn mạnh nâng cao năng lực thực thi và phát huy nguồn lực. Các đại biểu thống nhất lập nhóm rà soát kế hoạch ngân sách năm 2027. Theo AFP, trong bài phát biểu ngày 19 tháng 12, ông Kim chưa đề cập vấn đề hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kim Jong Un",
+   "Triều Tiên",
+   "Đảng Lao động Triều Tiên",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b96093c3a41742d",
+  "url": "https://tuoitre.vn/el-nino-sap-qua-dinh-nhung-mien-tay-van-doi-mat-mua-kho-dang-ngai-100261220111050574.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T06:27:30.523174+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "El Nino sắp qua đỉnh nhưng miền Tây vẫn đối mặt mùa khô đáng ngại",
+  "title_vi": "El Nino sắp qua đỉnh nhưng miền Tây vẫn đối mặt mùa khô đáng ngại",
+  "summary_vi": "Theo bản tin ngày 10 tháng 12 năm 2026, Trung tâm Dự báo khí hậu Hoa Kỳ cho rằng El Nino nhiều khả năng đạt đỉnh trong một đến hai tháng tới, rồi suy yếu dần vào mùa xuân 2027. Xác suất El Nino duy trì mạnh đến rất mạnh từ tháng 1 đến tháng 3 năm 2027 vẫn trên 81%. Dung tích Biển Hồ cuối tháng 11 thấp hơn cùng kỳ năm 2025 khoảng 40%. Mực nước tại Tân Châu và Châu Đốc, đầu nguồn Đồng bằng sông Cửu Long, đang giảm nhanh.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "Đồng bằng sông Cửu Long",
+   "Mekong",
+   "mùa khô"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e7479816a2f65e0f",
+  "url": "https://tuoitre.vn/dai-tuong-phan-van-giang-gap-mat-can-bo-cao-cap-quan-doi-nghi-huu-khu-vuc-phia-nam-100261220090731506.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T06:27:30.523174+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Đại tướng Phan Văn Giang gặp mặt cán bộ cao cấp quân đội nghỉ hưu khu vực phía Nam",
+  "title_vi": "Đại tướng Phan Văn Giang gặp mặt cán bộ cao cấp quân đội nghỉ hưu khu vực phía Nam",
+  "summary_vi": "Sáng 20 tháng 12, tại TP.HCM, Quân ủy Trung ương và Bộ Quốc phòng tổ chức gặp mặt đại biểu cán bộ cao cấp quân đội nghỉ hưu khu vực phía Nam. Buổi gặp nhân kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam và 37 năm Ngày hội Quốc phòng toàn dân. Đại tướng Phan Văn Giang, Bộ trưởng Bộ Quốc phòng, chủ trì và thông báo tình hình thời sự, kết quả công tác quốc phòng năm 2026 cùng phương hướng năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phan Văn Giang",
+   "Bộ Quốc phòng",
+   "TP.HCM",
+   "Quân đội nhân dân"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/bo-quoc-phong-gap-mat-dai-bieu-cao-cap-quan-doi-nghi-huu-khu-vuc-phia-nam-post1155728.vnp",
+    "title_orig": "Bộ Quốc phòng gặp mặt đại biểu cao cấp Quân đội nghỉ hưu khu vực phía Nam"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4cb609bb425cb9b9",
+  "url": "https://tuoitre.vn/gan-300-co-phieu-nghi-giao-dich-hai-ngay-trong-tuan-toi-nha-dau-tu-can-luu-y-gi-100261220113645033.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T06:27:30.523174+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Gần 300 cổ phiếu nghỉ giao dịch hai ngày trong tuần tới, nhà đầu tư cần lưu ý gì?",
+  "title_vi": "Gần 300 cổ phiếu nghỉ giao dịch hai ngày trong tuần tới, nhà đầu tư cần lưu ý gì?",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, ngày 23 tháng 12 là phiên cuối của 299 cổ phiếu trên Sở Giao dịch chứng khoán Hà Nội trước khi chuyển sang sàn TP.HCM. Các cổ phiếu tạm ngừng giao dịch hai ngày 24 và 25 tháng 12, rồi giao dịch trên HoSE từ ngày 28 tháng 12. Biên độ giá thu hẹp từ 10% xuống 7%. Nhà đầu tư không phải mở tài khoản mới hay làm thủ tục chuyển đổi.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HNX",
+   "HoSE",
+   "chuyển sàn",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0a33f050860f7193",
+  "url": "https://www.lemonde.fr/un-si-proche-orient/article/2026/12/20/le-moyen-orient-a-ete-en-partie-recompose-a-partir-d-enclaves-assiegees_6823715_6116995.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-20T06:00:11+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "« Le Moyen-Orient a été en partie recomposé à partir d’enclaves assiégées »",
+  "title_vi": "Sử gia Jean-Pierre Filiu: Trung Đông được tái định hình một phần từ các vùng bị bao vây",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, trong chuyên mục trên báo Le Monde, sử gia Jean-Pierre Filiu cho rằng các cường quốc khu vực và quốc tế không lường trước được những cú sốc từ năm 2023 phát sinh từ Dải Gaza, vùng Idlib của Syria và miền bắc Yemen.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Đông",
+   "Jean-Pierre Filiu",
+   "Gaza",
+   "Idlib",
+   "Yemen"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c88c898b480cec69",
+  "url": "https://thanhnien.vn/nguoi-tre-the-gioi-lo-lang-ra-sao-ve-nguy-co-ai-gay-mat-viec-lam-185261220113124211.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T05:57:00+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Người trẻ thế giới lo lắng ra sao về nguy cơ AI gây mất việc làm?",
+  "title_vi": "Người trẻ thế giới lo lắng ra sao về nguy cơ AI gây mất việc làm?",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, các nghiên cứu từ Hàn Quốc, Pháp, Mỹ và Anh cho thấy tuyển dụng ở cấp khởi đầu đối với công việc văn phòng đang sụt giảm. Đây là những vị trí dễ bị trí tuệ nhân tạo thay thế hơn cả.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "việc làm",
+   "người trẻ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5e496bfa573c684f",
+  "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-giam-hon-8000-donglit-sau-hon-mot-thang-thap-hon-nhieu-nuoc-20261220123001785.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-20T05:51:03+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Giá xăng dầu giảm hơn 8.000 đồng/lít sau hơn một tháng, thấp hơn nhiều nước",
+  "title_vi": "Giá xăng dầu giảm hơn 8.000 đồng/lít sau hơn một tháng, thấp hơn nhiều nước",
+  "summary_vi": "Từ 15 giờ ngày 17 tháng 12, giá xăng E5 RON 92 giảm 580 đồng, còn 17.340 đồng một lít. Xăng E10 RON 95-III giảm 690 đồng, xuống 18.040 đồng một lít. Dầu diesel giảm 1.620 đồng, còn 22.180 đồng một lít, và dầu mazut giảm 960 đồng, xuống 17.400 đồng một ki-lô-gam. So với trước kỳ điều hành ngày 1 tháng 11, xăng E5 RON 92 giảm 8.680 đồng một lít, còn dầu diesel giảm 8.060 đồng một lít. Theo Bộ Công Thương, giá xăng dầu Việt Nam thấp hơn Trung Quốc, Lào, Campuchia và Thái Lan.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Bộ Công Thương",
+   "dầu diesel",
+   "xăng E5 RON 92"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "39d981fa6f3f0b7e",
+  "url": "https://dantri.com.vn/phap-luat/dien-bien-moi-vu-lat-ca-no-lam-15-du-khach-tu-vong-o-phu-quoc-20261220122116040.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-20T05:50:15+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Diễn biến mới vụ lật ca nô làm 15 du khách tử vong ở Phú Quốc",
+  "title_vi": "Khởi tố bổ sung giám đốc công ty trong vụ lật ca nô làm 15 du khách tử vong ở Phú Quốc",
+  "summary_vi": "Ngày 20 tháng 12, Công an tỉnh An Giang ra quyết định khởi tố bổ sung và lệnh cấm đi khỏi nơi cư trú đối với ông Diệp Nguyên Quốc, 56 tuổi, Giám đốc Công ty TNHH Du lịch Minh Huy PQ. Ông bị cáo buộc tội giao phương tiện cho người không đủ điều kiện điều khiển, do đã giao ca nô cho ông Nguyễn Hồng Hải. Khoảng 13 giờ ngày 11 tháng 7, ca nô chở 32 du khách Ấn Độ cùng 3 thuyền viên và 1 hướng dẫn viên bị lật sau khi rời bến khoảng 300 mét. Vụ tai nạn làm 15 người tử vong. Trước đó, ông Hải đã bị khởi tố và tạm giam, còn bà Phan Võ Kiều Trúc Linh bị cấm đi khỏi nơi cư trú.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phú Quốc",
+   "lật ca nô",
+   "An Giang",
+   "khởi tố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "638f15427621e7fe",
+  "url": "https://www.vietnamplus.vn/ba-mat-xich-dinh-hinh-cho-thi-truong-bat-dong-san-post1155727.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T05:43:28+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Ba “mắt xích” định hình cho thị trường bất động sản",
+  "title_vi": "Ba “mắt xích” định hình cho thị trường bất động sản",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Quốc hội đã thông qua đồng bộ ba luật Đất đai, Nhà ở và Kinh doanh bất động sản vào ngày 21 tháng 11 năm 2026. Các chuyên gia kỳ vọng ba luật tháo gỡ điểm nghẽn pháp lý, tăng minh bạch và liên thông từ quỹ đất, dự án đến giao dịch. Bảng giá đất và hệ số điều chỉnh giá đất theo cơ chế mới áp dụng từ ngày 1 tháng 1 năm 2028.",
+  "category": "kinh-te",
+  "keywords": [
+   "bất động sản",
+   "Luật Đất đai",
+   "Luật Nhà ở",
+   "Quốc hội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4d71d26d52e9d1ab",
+  "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-chu-dong-nhan-dien-tham-muu-xu-ly-tu-som-voi-tinh-than-khong-de-xay-ra-toi-pham-moi-la-tot-20261220124435085.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-20T05:38:00+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Chủ động nhận diện, tham mưu xử lý từ sớm với tinh thần “không để xảy ra tội phạm mới là tốt”",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Chủ động nhận diện, xử lý sớm, không để xảy ra tội phạm",
+  "summary_vi": "Sáng 20 tháng 12, tại Hà Nội, Bộ Công an tổ chức lễ kỷ niệm 75 năm Ngày truyền thống Lực lượng Văn phòng Cơ quan Cảnh sát điều tra và đón nhận Huân chương Hồ Chí Minh, danh hiệu Anh hùng lực lượng vũ trang nhân dân. Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu. Ông chỉ rõ công tác điều tra, xử lý tội phạm phải chuyển mạnh sang kiến tạo phát triển, gắn với xây dựng xã hội kỷ cương, thượng tôn pháp luật. Ông nhấn mạnh tinh thần không để xảy ra tội phạm mới là tốt.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Bộ Công an",
+   "Cảnh sát điều tra",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3cce98ec32ccea8",
+  "url": "https://www.vietnamplus.vn/vn-index-doi-mat-ap-luc-dieu-chinh-trong-tuan-toi-post1155725.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T05:34:41+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "VN-Index đối mặt áp lực điều chỉnh trong tuần tới",
+  "title_vi": "VN-Index đối mặt áp lực điều chỉnh trong tuần tới",
+  "summary_vi": "Trong tuần giao dịch từ ngày 14 đến 18 tháng 12, VN-Index giảm 16,77 điểm, tương đương 1,01%, xuống 1.643,33 điểm, với bốn phiên giảm liên tiếp. Các công ty chứng khoán dự báo chỉ số có thể tiếp tục điều chỉnh, vùng hỗ trợ 1.620 đến 1.640 điểm. SSI cảnh báo đà giảm có thể về vùng 1.580 đến 1.600 điểm nếu mất hỗ trợ. Khối ngoại bán ròng khoảng 1.504 tỷ đồng trên HoSE.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "HoSE",
+   "khối ngoại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "235565c4e10cbc3b",
+  "url": "https://www.lemonde.fr/international/article/2026/12/20/la-jordanie-execute-neuf-condamnes-a-mort-pour-terrorisme_6823714_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-20T05:32:17+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "La Jordanie exécute neuf condamnés à mort pour « terrorisme »",
+  "title_vi": "Jordan treo cổ chín tử tù về tội “khủng bố”",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Jordan đã hành quyết chín người bị kết án tử hình về tội khủng bố bằng hình thức treo cổ. Trong số đó có ba người bị kết án vì vụ tấn công một nhà thờ Chính thống giáo Hy Lạp hồi tháng 10 ở miền nam nước này. Đây là đợt hành quyết lớn nhất tại vương quốc này trong gần mười năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jordan",
+   "hành quyết",
+   "khủng bố",
+   "án tử hình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "d3683d5583355830",
   "url": "https://vtv.vn/doanh-nghiep-cong-nghe-viet-mo-rong-hoat-dong-tai-tay-ban-nha-100261219231247366.htm",
   "source_id": "vtv",
@@ -19,6 +289,29 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9dbb604df56f3604",
+  "url": "https://tass.com/world/2238417",
+  "source_id": "tass",
+  "published_at": "2026-12-20T05:25:31+00:00",
+  "fetched_at": "2026-12-20T06:27:30.523174+00:00",
+  "title_orig": "Russia, Ukraine still have work on conflict settlement — US Marco Rubio",
+  "title_vi": "Ngoại trưởng Mỹ Rubio: Nga và Ukraine còn nhiều việc phải làm để đạt thỏa thuận",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Ngoại trưởng Mỹ Marco Rubio nói trong một cuộc phỏng vấn với Fox News rằng ông chưa thể thông báo Moscow và Kyiv sẵn sàng cho một thỏa thuận cuối cùng chấm dứt xung đột. Ông cho rằng vẫn còn việc phải làm. Ông cũng nhắc đến việc 3.000 tù binh được trao trả trong một đợt trao đổi và gọi đó là tin tốt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marco Rubio",
+   "Nga",
+   "Ukraine",
+   "Fox News",
+   "trao đổi tù binh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -460,7 +753,13 @@
    "Thái Bình Dương"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+    "title_orig": "US strike on alleged drug boat in Caribbean kills four"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -524,7 +823,13 @@
    "Bộ Nội vụ"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Australia's Home Affairs department hit in latest wave of cyber-attacks"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -589,7 +894,13 @@
    "khởi công"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/khoi-cong-cao-toc-bac-kan-cao-bang-khoang-29300-ty-dong-20261220125222812.htm",
+    "title_orig": "Khởi công cao tốc Bắc Kạn - Cao Bằng khoảng 29.300 tỷ đồng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -3582,6 +3893,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/houthi-tap-kich-can-cu-quan-su-nha-may-dien-cua-a-rap-xe-ut-20261220062045851.htm",
     "title_orig": "Houthi tập kích căn cứ quân sự, nhà máy điện của Ả rập Xê út"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/lien-quan-saudi-arabia-tap-kich-3-tau-o-bien-do-houthi-canh-bao-tra-dua-100261220112346689.htm",
+    "title_orig": "Liên quân Saudi Arabia tập kích 3 tàu ở Biển Đỏ, Houthi cảnh báo trả đũa"
    }
   ],
   "focus": true,
