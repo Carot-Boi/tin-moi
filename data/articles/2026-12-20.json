@@ -1,5 +1,346 @@
 [
  {
+  "id": "d83f445ff335872d",
+  "url": "https://tuoitre.vn/xe-dien-chay-1-trieu-km-hau-het-sac-nhanh-tiet-kiem-5-ti-so-voi-xe-xang-100261220103041257.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T10:27:31.746415+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Xe điện chạy 1 triệu km: Hầu hết sạc nhanh, tiết kiệm 5 tỉ so với xe xăng",
+  "title_vi": "Tesla Model S tại Úc chạy 1 triệu km, chủ xe nói tiết kiệm hơn 5 tỉ đồng",
+  "summary_vi": "Ngày 18 tháng 12, ông Nigel Raynard đưa chiếc Tesla Model S đời 2018 đến cơ sở của Tesla ở Sydney, Úc, khi đồng hồ hiển thị đúng 1 triệu km. Xe chạy dịch vụ đưa đón khách từ tháng 8 năm 2018, gần như chỉ sạc nhanh, và được thay pin ở mốc 666.666 km theo bảo hành 8 năm. Chủ xe ước tính tiết kiệm 250.000 đến 300.000 đô la Úc, khoảng 4,2 đến 5,1 tỉ đồng, so với xe BMW hoặc Mercedes-Benz. Đây là tính toán riêng của chủ xe và có tranh luận trên mạng xã hội. Ông đặt mục tiêu tiếp theo là 2 triệu km.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla Model S",
+   "xe điện",
+   "Úc",
+   "1 triệu km"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0e598db4de0da66c",
+  "url": "https://tuoitre.vn/nato-keu-goi-cac-tap-doan-cong-nghe-lon-chuan-bi-cho-chien-tranh-100261220161647963.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T10:27:31.746415+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "NATO kêu gọi các tập đoàn công nghệ lớn chuẩn bị cho chiến tranh",
+  "title_vi": "NATO kêu gọi các tập đoàn công nghệ lớn chuẩn bị cho chiến tranh",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, ông James Appathurai, Phó trợ lý Tổng thư ký NATO, cho biết liên minh đang trao đổi với Microsoft, Palo Alto Networks, ESET và các hãng khác với thông điệp \"hãy chuẩn bị cho chiến tranh\". NATO bàn về khả năng duy trì hoạt động và đáp ứng nhu cầu của liên minh nếu chiến tranh nổ ra. NATO cũng định lập mạng lưới hợp tác tương tự với đơn vị vận hành nhà máy điện và trang trại điện gió. Căng thẳng giữa Nga và NATO đang gia tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "NATO",
+   "Microsoft",
+   "Nga",
+   "an ninh mạng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a63af9958da9054b",
+  "url": "https://tuoitre.vn/tong-thong-putin-canh-bao-dap-tra-neu-bi-day-den-gioi-han-100261220151050569.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T10:27:31.746415+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Tổng thống Putin cảnh báo đáp trả nếu bị 'đẩy đến giới hạn'",
+  "title_vi": "Tổng thống Putin cảnh báo đáp trả nếu bị 'đẩy đến giới hạn'",
+  "summary_vi": "Ngày 20 tháng 12, trong thông điệp nhân Ngày truyền thống của lực lượng an ninh Nga, Tổng thống Vladimir Putin cảnh báo mọi nỗ lực đẩy Nga đến giới hạn sẽ vấp phải sự đáp trả thích đáng. Ông cáo buộc các cơ quan tình báo nước ngoài dùng gián điệp, phá hoại, sức ép kinh tế và thông tin để làm suy yếu Nga, nhưng không nêu tên nước nào. Ngày 17 tháng 12, ông đã chỉ thị Bộ Quốc phòng chuẩn bị hạ tầng quân sự để triển khai thêm binh sĩ gần biên giới các nước NATO.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "NATO",
+   "lực lượng an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "84f01e5b8397eb66",
+  "url": "https://tuoitre.vn/my-tan-cong-tau-nghi-van-chuyen-ma-tuy-tu-my-latin-3-nguoi-song-sot-100261220153757836.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T10:27:31.746415+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Mỹ tấn công tàu nghi vận chuyển ma túy từ Mỹ Latin, 3 người sống sót",
+  "title_vi": "Mỹ tấn công tàu nghi chở ma túy ở Đông Thái Bình Dương, 3 người sống sót",
+  "summary_vi": "Ngày 19 tháng 12, quân đội Mỹ cho biết đã tấn công thêm một tàu bị nghi vận chuyển ma túy từ khu vực Mỹ Latin, trên các tuyến buôn ma túy ở phía Đông Thái Bình Dương. Theo Bộ Tư lệnh miền Nam của quân đội Mỹ, thông tin tình báo cho thấy con tàu này tham gia buôn bán ma túy. Ba người sống sót được phát hiện dưới nước, sau đó được tàu Spencer của Lực lượng Bảo vệ bờ biển Mỹ tiếp nhận và đưa tới Colombia. Theo thống kê, số người thiệt mạng trong các vụ tập kích của Mỹ ở biển Caribê và phía Đông Thái Bình Dương đã tăng lên ít nhất 253 người kể từ tháng 9 năm 2025.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "SOUTHCOM",
+   "Thái Bình Dương",
+   "buôn ma túy",
+   "Colombia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c21afce7796f68f1",
+  "url": "https://tass.com/economy/2238461",
+  "source_id": "tass",
+  "published_at": "2026-12-20T10:18:11+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "China increases Russian pipeline gas imports by almost 11% in January-November",
+  "title_vi": "Trung Quốc tăng nhập khí đường ống của Nga gần 11% trong 11 tháng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, số liệu hải quan Trung Quốc cho thấy giá trị khí đốt Nga bán cho Trung Quốc trong 11 tháng đầu năm tăng 10,7%, đạt 9,568 tỉ USD. Riêng tháng 11, giá trị nhập khí đường ống từ Nga tăng 60,2% so với tháng 10, lên 1,22 tỉ USD. Nga là nhà cung cấp khí đường ống lớn nhất của Trung Quốc, tiếp theo là Turkmenistan với 8,05 tỉ USD. Hải quan Trung Quốc không công bố khối lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "khí đường ống",
+   "Nga",
+   "Trung Quốc",
+   "Turkmenistan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2928748dde538738",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96Y1FyckR3MmNtSzhFNVdfNHEwVU9iQTNQV1hlZ3FrWEJRMk5jZGR3cDNINmdlMHcxenJKekhRWTZoWkVvRHVGMnk0dnJ2VElDQ2J3WGQ4Q3RRamhETHF5UVdCbmVoTmhTZ09xaVpDSnRwZURjQU9fQ0REN3A?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T10:16:19+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Giá xăng dầu trong nước hôm nay 20/12",
+  "title_vi": "Giá xăng dầu trong nước ngày 20/12",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, báo đăng bản tin về giá xăng dầu trong nước ngày 20 tháng 12. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "trong nước"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "c9a6a3484e94995b",
+  "url": "https://tass.com/economy/2238459",
+  "source_id": "tass",
+  "published_at": "2026-12-20T10:15:04+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Russian LNG exports to China rise by almost 40% to 9.4 mln tons in January-November",
+  "title_vi": "Trung Quốc nhập khí LNG của Nga tăng gần 40% trong 11 tháng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, số liệu hải quan Trung Quốc cho thấy nước này nhập 9,4 triệu tấn khí tự nhiên hóa lỏng từ Nga trong 11 tháng đầu năm, tăng 39,9% so với cùng kỳ. Giá trị đạt 5,62 tỉ USD, tăng 52,3%. Nga đứng thứ hai trong các nhà cung cấp, sau Australia với 19 triệu tấn. Riêng tháng 11, xuất khẩu của Nga sang Trung Quốc giảm 37,8% so với tháng 10, còn 939.500 tấn.",
+  "category": "kinh-te",
+  "keywords": [
+   "LNG",
+   "Nga",
+   "Trung Quốc",
+   "hải quan Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0d6a26ffccc8fbbc",
+  "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
+  "source_id": "france24",
+  "published_at": "2026-12-20T10:11:37+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "French foreign minister Barrot visits Israel in bid to reset strained ties",
+  "title_vi": "Ngoại trưởng Pháp Barrot thăm Israel nhằm hàn gắn quan hệ",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Ngoại trưởng Pháp Jean-Noël Barrot dự kiến có mặt tại Jerusalem vào Chủ nhật, ngày 20 tháng 12, để hội đàm với người đồng cấp Israel mới là Yair Lapid. Hai nước muốn cải thiện quan hệ vốn căng thẳng dưới thời cựu thủ tướng Benjamin Netanyahu. Chính phủ mới của Thủ tướng Gadi Eisenkot nhậm chức ngày 10 tháng 12. Trước đó, Bộ Ngoại giao Pháp bày tỏ lo ngại việc Israel tiếp tục xây dựng tại các khu định cư ở Bờ Tây.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Israel",
+   "Jean-Noël Barrot",
+   "Yair Lapid",
+   "Bờ Tây"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9bf97d3ae5975c93",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYUUyZFJhUHYydFZ3cVdjQUNRYW5KT1kwVU9qZXA0NWVRSlE4djJIZ1ZocUNqQWVkTUxOcGIzTzFpLUI2OTBCLU1FdW1aV0FCUnJFMGZ2QzE2QXljOC01dEN1Tk01TFBTekxoNkhJREJSYm1zX3E4REI1VGZ4NzFKYVhGeXE1a2o4SEQ2SmVaaFpxVE11UGp1V0JFT05NaVZESFdLWHJ5V1M1dzBoOUlKUmhRYw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T10:03:27+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Giá xăng giảm sâu, điều kiện để xem xét điều chỉnh phương án bình ổn giá",
+  "title_vi": "Giá xăng giảm sâu, điều kiện xem xét điều chỉnh phương án bình ổn giá",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, báo đề cập việc giá xăng giảm sâu và điều kiện để xem xét điều chỉnh phương án bình ổn giá. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "bình ổn giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "73b26297a1d8f4cf",
+  "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-20T10:02:11+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+  "title_vi": "Ukraine: Zelensky nói Zaporizhzhia bị Nga bắn phá liên tục",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Tổng thống Ukraine Volodymyr Zelensky cho biết thành phố Zaporizhzhia bị Nga bắn phá liên tục và tàn bạo. Trong 24 giờ qua, bốn người chết và 65 người bị thương trong vùng. Sáng cùng ngày, nhà chức trách Nga xác nhận có thêm một vụ tấn công vào cầu Kerch ở Crimea.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporizhzhia",
+   "Zelensky",
+   "cầu Kerch",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "f526e8c13165be68",
+  "url": "https://www.vietnamplus.vn/anthropic-siet-kiem-soat-claude-trong-nghien-cuu-tri-tue-nhan-tao-post1155774.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T10:01:14+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Anthropic siết kiểm soát Claude trong nghiên cứu Trí tuệ Nhân tạo",
+  "title_vi": "Anthropic siết kiểm soát Claude trong nghiên cứu trí tuệ nhân tạo",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, công ty Anthropic thông báo mở rộng các biện pháp kiểm soát việc dùng Claude trong nghiên cứu trí tuệ nhân tạo. Claude sẽ từ chối các yêu cầu liên quan đến tiền huấn luyện mô hình ngôn ngữ lớn, gồm dữ liệu huấn luyện, kiến trúc mô hình và thuật toán tối ưu hóa. Anthropic cũng hoãn đợt tiền huấn luyện quy mô lớn tiếp theo ít nhất 6 tuần và thử áp dụng thời gian chờ 14 ngày trước khi dùng mô hình tiên tiến mới để phát triển các phiên bản kế nhiệm. Công ty cho biết chính sách không nhằm ngăn toàn bộ nghiên cứu AI.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "trí tuệ nhân tạo",
+   "tiền huấn luyện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "61b9b9a81799274a",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFQWNFUmlkSzFxSVdUaFlNUFZlV3FwdHQ1T2R0VzA0dnVPYWJTUzBpbE5ueDZoaUE5dHRXbmdtSEV0SVJUbF9MM1VfV3pld0FUUk4tV3dpSWRvYk5iX3dGeFhyWGJOS2M5bm1KMzZ1MDd0RnhXOGZWeW5n?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-20T10:00:21+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Democrats plan major changes to how Congress operates when they take power",
+  "title_vi": "Đảng Dân chủ lên kế hoạch thay đổi lớn cách vận hành Quốc hội Mỹ khi nắm quyền",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, CNN đưa tin Đảng Dân chủ lên kế hoạch thực hiện những thay đổi lớn về cách Quốc hội Mỹ vận hành khi giành quyền kiểm soát. Dữ liệu cung cấp chỉ có tiêu đề, không nêu chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đảng Dân chủ",
+   "Quốc hội Mỹ",
+   "CNN"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "86bc7b888101009c",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3378755/us-breaks-65-year-streak-does-not-approve-us1-trillion-defence-budget",
+  "source_id": "scmp",
+  "published_at": "2026-12-20T09:59:52+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "US breaks 65-year streak, does not approve US$1 trillion defence budget",
+  "title_vi": "Thượng viện Mỹ không thông qua dự luật quốc phòng khoảng 1.000 tỉ USD, phá kỷ lục 65 năm",
+  "summary_vi": "Rạng sáng 20 tháng 12 (giờ Mỹ), Thượng viện Mỹ không thể thúc đẩy dự luật chính sách quốc phòng trị giá ước tính 1.000 tỉ USD. Dự luật không đạt ngưỡng 60 phiếu cần thiết, chủ yếu theo ranh giới đảng phái. Việc này chấm dứt kỷ lục 65 năm Quốc hội thông qua gói thường niên quy định tăng lương cho binh sĩ và các ưu tiên quân sự khác. Đảng Dân chủ dẫn đầu phe phản đối nhằm hạn chế Tổng thống Donald Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "ngân sách quốc phòng",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+    "title_orig": "US Senate blocks defense policy bill; approves FISA renewal"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObmZEQUZSUmxKNThTNHVKR25oelgzV1c4dUg1b2g2bGlHLWhxaUZnS3g2UXY1SXF2Vnl3NzlyQWtPN2tiUWZNQzNITEVVV1pvazVTbEdMQmdib01vNnhzY0ZZeVJZLXE3Y205YlNWVHNDaGlEZnhrMDQzTlBVZUhtRGRCRU1zV09Yc1dlMXpaLS1nRF95VzFIbXFfbzhxS1lrUHRKWkdB?oc=5",
+    "title_orig": "US spy powers set for temporary extension as Congress gives final approval"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1pQQUR1MGtUQVV6QVhHcDVVSjNzZ0wtVE0tWEE0X3RUN2xXQ3p6YWNpQ3BEM0tLems0NlY4QWFfTnZYWGNqYnYwSTkwX3pCQzV4UWdrR19wQ0Z2OTBfRVpwSk5iOEx2aVdkQktwdEtZZlJ3Nm9Hd0kyXzBFS21hdG0xMmVRblE?oc=5",
+    "title_orig": "Senate successfully passes college sports overhaul and key surveillance bill at the 11th hour"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "South China Morning Post và Reuters tập trung vào việc dự luật quốc phòng bị chặn; SCMP nhấn mạnh việc phá kỷ lục 65 năm. AP News và CNN nêu thêm việc Quốc hội gia hạn tạm thời quyền giám sát tình báo, CNN còn nhắc dự luật cải cách thể thao đại học được thông qua vào phút chót."
+ },
+ {
+  "id": "8a909921d693a46b",
+  "url": "https://www.vietnamplus.vn/kinh-te-2026-du-bao-2027-chuyen-huong-xuc-tien-sau-chuoi-cung-ung-da-giay-post1155769.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T09:43:04+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Kinh tế 2026, dự báo 2027: Chuyển hướng xúc tiến sâu chuỗi cung ứng da giày",
+  "title_vi": "Ngành da giày chuyển hướng xúc tiến chuỗi cung ứng, hướng tới xuất khẩu gần 30 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Việt Nam và Hoa Kỳ đã ký tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng, tạo kỳ vọng ổn định thuế quan. Ngành da giày, túi xách đặt mục tiêu xuất khẩu 29,95 đến 30 tỷ USD năm 2026. Hai tháng cuối năm dự kiến đạt 5,4 đến 5,63 tỷ USD. Hoa Kỳ là thị trường lớn nhất với 9,88 tỷ USD, tăng 9%. Ngành đang hướng tới thu hút đầu tư thượng nguồn để tự chủ nguyên phụ liệu.",
+  "category": "kinh-te",
+  "keywords": [
+   "da giày",
+   "xuất khẩu",
+   "LEFASO",
+   "Hiệp định ART",
+   "Hoa Kỳ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "78fa1a1c11d6bcd2",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QNFNjV0RUNzFGaHZLZ3V4WFMwWkxucXk1SVI4ZlZLUHN0cFZwRl9tUjkyN3ZUT09ycV95SUYzWmJLUllLdUdWeFIxWWVkc0pPZ3VrcElPVmVDc3BwOHZVMnJYbFNQaHFSWGdmc0JNa2YyY0IwOVRkZDlR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T09:25:11+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Dự báo giá xăng dầu tuần sau",
+  "title_vi": "Dự báo giá xăng dầu tuần sau",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, báo đăng bài dự báo giá xăng dầu tuần sau. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dự báo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "b6ac6204695273e9",
   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
   "source_id": "aljazeera",
@@ -525,7 +866,23 @@
    "Sở Giáo dục và Đào tạo"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ngay-mai-hoc-sinh-ha-noi-co-phai-nghi-hoc-vi-troi-ret-100261220163738211.htm",
+    "title_orig": "Ngày mai học sinh Hà Nội có phải nghỉ học vì trời rét?"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/hoc-sinh-cap-1-ha-noi-duoc-nghi-hoc-neu-duoi-10-do-c-20261220163247799.htm",
+    "title_orig": "Học sinh cấp 1 Hà Nội được nghỉ học nếu dưới 10 độ C"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/troi-ret-dam-ngay-21-12-hoc-sinh-ha-noi-co-duoc-nghi-hoc-100261220161408509.htm",
+    "title_orig": "Trời rét đậm ngày 21/12, học sinh Hà Nội có được nghỉ học?"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -895,6 +1252,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss",
     "title_orig": "Ukraine-Krieg: Russland berichtet neuen Angriff auf Krimbrücke"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nga-cao-buoc-ukraine-phong-hon-200-uav-ten-lua-vao-cau-crimea-20261220153435847.htm",
+    "title_orig": "Nga cáo buộc Ukraine phóng hơn 200 UAV, tên lửa vào cầu Crimea"
    }
   ],
   "focus": false,
@@ -1055,7 +1417,13 @@
    "cứu hộ"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o",
+    "title_orig": "Ecuador searches for the missing after heavy rains turbocharged by El Niño"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -3950,6 +4318,28 @@
   "importance": 4,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b7577d732475bf41",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93a0pnREM1eks5aVkwZnpLSTdMQUVvVmwxQmF0aW1SRzZkZjBKRXZJS0g2SkR4aklJdkhjeFNSN3BZcFZMUU51ZTdBU3VQbE04MkdHWHNfd011WTFNR0RnQnNSRm1iTllTOFRTNg?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-19T20:39:00+00:00",
+  "fetched_at": "2026-12-20T10:27:31.746415+00:00",
+  "title_orig": "Samsung S&P GSCI Crude Oil ER Futures ETF (3175.HK) | Stock Price & Latest News",
+  "title_vi": "Quỹ ETF hợp đồng tương lai dầu thô Samsung S&P GSCI (3175.HK)",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Reuters có trang thông tin về giá cổ phiếu và tin mới nhất của quỹ hoán đổi danh mục Samsung S&P GSCI Crude Oil ER Futures, mã 3175.HK. Dữ liệu cung cấp không có thêm chi tiết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Samsung",
+   "ETF",
+   "dầu thô",
+   "Reuters"
+  ],
+  "importance": 2,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
