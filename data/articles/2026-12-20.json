@@ -1,5 +1,321 @@
 [
  {
+  "id": "575032cf06ef74eb",
+  "url": "https://thanhnien.vn/chu-tich-quoc-hoi-de-nghi-lam-dong-day-nhanh-cac-du-an-trong-diem-185261220184549658.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T13:27:00+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Chủ tịch Quốc hội đề nghị Lâm Đồng đẩy nhanh các dự án trọng điểm",
+  "title_vi": "Chủ tịch Quốc hội đề nghị Lâm Đồng đẩy nhanh các dự án trọng điểm",
+  "summary_vi": "Chiều 20 tháng 12, Chủ tịch Quốc hội Trần Thanh Mẫn làm việc với Ban Thường vụ Tỉnh ủy Lâm Đồng. Ông đề nghị tỉnh khẩn trương tháo gỡ vướng mắc, đẩy nhanh các công trình trọng điểm và nhấn mạnh không đánh đổi môi trường và lòng dân lấy tăng trưởng. Năm 2026, GRDP của Lâm Đồng ước tăng 9,39%, thu ngân sách dự kiến đạt 35.600 tỉ đồng. Năm 2027, tỉnh đặt mục tiêu tăng trưởng 11%.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lâm Đồng",
+   "Trần Thanh Mẫn",
+   "Quốc hội",
+   "tăng trưởng GRDP"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-lam-dong-xac-dinh-tang-truong-11-la-menh-lenh-hanh-dong-post1155788.vnp",
+    "title_orig": "Chủ tịch Quốc hội: Lâm Đồng xác định tăng trưởng 11% là mệnh lệnh hành động"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "01892b60dfd55836",
+  "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge",
+  "source_id": "scmp",
+  "published_at": "2026-12-20T13:23:52+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge",
+  "title_vi": "Hong Kong: bé gái 6 tuổi chưa tiêm vắc xin nguy kịch vì cúm, cơ quan y tế cảnh báo đợt cúm mùa đông",
+  "summary_vi": "Tối 20 tháng 12, Trung tâm Bảo vệ Sức khỏe thuộc Sở Y tế Hong Kong cho biết một bé gái 6 tuổi chưa tiêm vắc xin đang nguy kịch vì cúm. Em trước đó khỏe mạnh, bắt đầu sốt và ho từ thứ Năm, hôm sau nhập Bệnh viện Princess Margaret với nôn và mệt mỏi, rồi bệnh nặng thêm. Nhà chức trách cảnh báo hoạt động cúm có thể tăng trong thời tiết lạnh.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Hong Kong",
+   "cúm",
+   "vắc xin",
+   "Princess Margaret"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "13e0ed73085b6136",
+  "url": "https://tass.com/politics/2238485",
+  "source_id": "tass",
+  "published_at": "2026-12-20T13:14:42+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Putin discussed possible reaction to his G20 address with Trump in advance",
+  "title_vi": "Ông Putin trao đổi trước với ông Trump về phản ứng có thể có với bài phát biểu tại G20",
+  "summary_vi": "Ngày 20 tháng 12, người phát ngôn Điện Kremlin Dmitry Peskov cho biết Tổng thống Nga Vladimir Putin đã trao đổi trước với Tổng thống Mỹ Donald Trump về phản ứng của một số thành viên G20 trước bài phát biểu của ông. Ngày 14 tháng 12, ông Putin phát biểu tại hội nghị thượng đỉnh G20 qua video. Ông Peskov nói ông Putin đã báo trước sự xuất hiện của mình sẽ gây căng thẳng, còn ông Trump đáp rằng sẽ xử lý. Theo ông Peskov, mọi việc diễn ra khá suôn sẻ và ông Putin cũng trực tiếp nghe ý kiến của một số người tham dự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Trump",
+   "G20",
+   "Peskov"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "188659dd773584c6",
+  "url": "https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-20T13:14:00+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
+  "title_vi": "Pháp: tin tặc tấn công Crédit Mutuel Arkéa, mất cắp 220 triệu euro",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, vụ tấn công mạng vào ngân hàng Crédit Mutuel Arkéa của Pháp dường như đã lấy đi 220 triệu euro, hơn gấp đôi ước tính ban đầu. Chín nghi phạm đang bị điều tra.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Crédit Mutuel Arkéa",
+   "tấn công mạng",
+   "Pháp",
+   "220 triệu euro"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0badc23fce4b7aca",
+  "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T13:13:48+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+  "title_vi": "Chính quyền Trump tìm cách trục xuất người tị nạn Somalia, gây lo ngại",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, chính quyền Tổng thống Trump động thái trục xuất người tị nạn Somalia. Theo Nhà Trắng, biện pháp này có thể ảnh hưởng tới hơn 4.400 người Somalia nhập cảnh vào Mỹ với tư cách người tị nạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "Somalia",
+   "người tị nạn",
+   "trục xuất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "42911cac4fd0335c",
+  "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T13:05:44+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+  "title_vi": "Nga tấn công Zaporizhzhia khiến 4 người chết; Ukraine lại đánh cầu Crimea",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, các cuộc tấn công của Nga vào Zaporizhzhia làm 4 người chết. Tổng thống Zelenskyy cho biết Nga đã đánh vào các mục tiêu ở bảy vùng trong đêm, trong đó có tuyến đường sắt ở thành phố Nikopol miền nam. Ukraine cũng tiếp tục tấn công cầu Crimea.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporizhzhia",
+   "Nga",
+   "Ukraine",
+   "cầu Crimea",
+   "Nikopol"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "3bc0348caf4f848b",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/20/guerre-en-ukraine-l-objectif-de-vladimir-poutine-est-de-faire-enteriner-le-principe-qu-un-etat-peut-obtenir-par-la-seule-force-une-modification-officielle-des-frontieres_6823742_3232.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-20T13:00:12+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Guerre en Ukraine : « L’objectif de Vladimir Poutine est de faire entériner le principe qu’un Etat peut obtenir, par la seule force, une modification officielle des frontières »",
+  "title_vi": "Nhà kinh tế Nga: Mục tiêu của ông Putin là buộc công nhận việc đổi biên giới bằng vũ lực",
+  "summary_vi": "Theo bài đăng ngày 20 tháng 12 trên báo Le Monde, nhà kinh tế người Nga Vladislav Inozemtsev cho rằng nếu Ukraine nhượng lãnh thổ cho Nga trong các cuộc đàm phán hòa bình, đó sẽ là tiền lệ phá hủy nền tảng trật tự quốc tế. Theo ông, mục tiêu của Tổng thống Putin là buộc thừa nhận nguyên tắc một quốc gia có thể thay đổi chính thức biên giới chỉ bằng vũ lực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Ukraine",
+   "đàm phán hòa bình",
+   "Inozemtsev"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "fa912ebedd90fd1e",
+  "url": "http://www.asahi.com/articles/ASVDN2RH0VDNUZPS002M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-20T13:00:00+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "消費減税後の食料品値下げ「期待できない」61% 朝日世論調査",
+  "title_vi": "61% người dân không kỳ vọng giá thực phẩm giảm sau khi cắt giảm thuế tiêu dùng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, cuộc thăm dò dư luận của báo Asahi Shimbun cho thấy 61% số người được hỏi không kỳ vọng giá thực phẩm sẽ giảm sau khi giảm thuế tiêu dùng ở Nhật Bản.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "thuế tiêu dùng",
+   "giá thực phẩm",
+   "Asahi Shimbun"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e613cf80296e8562",
+  "url": "https://www.vietnamplus.vn/nang-cao-chat-luong-dich-vu-y-te-ung-dung-thiet-thuc-cua-ai-doi-voi-viet-nam-post1155795.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-20T12:55:54+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Nâng cao chất lượng dịch vụ y tế - Ứng dụng thiết thực của AI đối với Việt Nam",
+  "title_vi": "Ứng dụng AI nâng cao chất lượng dịch vụ y tế tại Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, nhà khoa học gốc Việt Nguyễn Tiến Dũng, nhà sáng lập nhóm doanh nghiệp Torus AI, trao đổi với phóng viên TTXVN tại Pháp về ứng dụng trí tuệ nhân tạo trong y tế. Ông cho rằng Việt Nam nên ưu tiên dùng AI để phát hiện bệnh sớm, nâng cao hiệu quả khám chữa bệnh và mở rộng khả năng tiếp cận dịch vụ, nhất là ở nơi thiếu nhân lực chuyên môn. Nhóm của ông đã phát triển giải pháp AI cho mắt, nhận diện hơn 500 bệnh lý. Ông nhấn mạnh AI chỉ hỗ trợ, bác sĩ vẫn quyết định chẩn đoán và điều trị cuối cùng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "y tế",
+   "Nguyễn Tiến Dũng",
+   "Torus AI",
+   "Việt Nam"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "176334225e81e7ee",
+  "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T12:46:41+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+  "title_vi": "Chiến lược Gaza của ông Eisenkot: vừa ngoại giao với Trump vừa đe dọa chiến sự",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, trước cuộc hội đàm với Tổng thống Mỹ Trump, tân Thủ tướng Israel Eisenkot nói quân đội sẽ tiếp tục đóng chắc tại Gaza. Al Jazeera nhận định chiến lược của ông kết hợp ngoại giao với ông Trump và các đe dọa nối lại chiến sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Eisenkot",
+   "Gaza",
+   "Israel",
+   "Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f171e9fb3a369168",
+  "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-20T12:43:44+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Trump anuncia que se ha presentado un informe sobre fraude e injerencia extranjera en las elecciones de noviembre",
+  "title_vi": "Ông Trump thông báo đã có báo cáo về gian lận và can thiệp nước ngoài trong bầu cử tháng 11",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Tổng thống Trump thông báo đã có một báo cáo về gian lận và sự can thiệp của nước ngoài trong cuộc bầu cử tháng 11. Đảng của ông bị thua trong cuộc bầu cử giữa kỳ. Ông cho biết báo cáo hiện được giữ bí mật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trump",
+   "bầu cử giữa kỳ",
+   "gian lận",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4db7bf7b7520a4a4",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVGtmUmNjQ0ZvZ21GZFFUQTVodm9yX3Q3R2hmMUNPM1dERldjVEtUM1c0ZjFtVnlHU0pFVHRnY05ZSy1kV3pzOVRqYW90bjlPcjdYSWkxRkp6bHBma0twMEhCaWpEdGtuaFJXQTEtSUI5ZzBiTUFxRVJ2eU84MV9ESEQ0NkhuS1ozV1VaUlhHVUkxRnU1aWQ4d2lBWnJVRmtrLWZWN3lqSVlIY0RfaERuYWhIT21kTU5wLUhpS3BMVC04RFJjbG83QkNYY2hKOXhtMDMwdFVuaEdhYzhOR1B4SEpOeHV1VzA1T0Jad1RDbkk?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T12:38:56+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Giá xăng PVOIL, PETROLIMEX tối 20/12, Xăng E5, E10 thấp nhất hơn 17.000 đồng, iPhone 15 Plus cực rẻ",
+  "title_vi": "Giá xăng PVOIL, Petrolimex tối 20/12: xăng E5, E10 thấp nhất hơn 17.000 đồng",
+  "summary_vi": "Theo tin đăng tối ngày 20 tháng 12, giá xăng của PVOIL và Petrolimex được cập nhật, trong đó xăng E5 và E10 có mức thấp nhất hơn 17.000 đồng. Dữ liệu cung cấp không có bảng giá chi tiết từng mặt hàng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "PVOIL",
+   "Petrolimex",
+   "xăng E5"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "c638bae745d92c20",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-20T12:37:50+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "For some young conservatives, Trump's immigration crackdown hasn't gone far enough",
+  "title_vi": "Một số thanh niên bảo thủ cho rằng chính sách trấn áp nhập cư của ông Trump chưa đủ mạnh",
+  "summary_vi": "Theo tin của Reuters đăng ngày 20 tháng 12, một bộ phận thanh niên bảo thủ ở Mỹ cho rằng chiến dịch trấn áp nhập cư của Tổng thống Donald Trump vẫn chưa đi đủ xa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Donald Trump",
+   "nhập cư",
+   "thanh niên bảo thủ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "656ded0cc4746a14",
+  "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T12:33:11+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Drone attack in Sudan kills 13 civilians, rights group says",
+  "title_vi": "Tấn công máy bay không người lái ở Sudan khiến 13 dân thường thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, một vụ tấn công bằng máy bay không người lái vào sân bóng đá trong trại di dời ở Nyala, Sudan, làm 13 dân thường thiệt mạng. Nhóm Emergency Lawyers, một tổ chức nhân quyền, cho rằng quân đội Sudan chịu trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Nyala",
+   "máy bay không người lái",
+   "dân thường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "05be58f34b0fb562",
   "url": "https://tuoitre.vn/cong-tac-dieu-tra-xu-ly-toi-pham-phai-chuyen-manh-sang-kien-tao-phat-trien-gan-voi-xay-dung-xa-hoi-ky-cuong-100261220174157922.htm",
   "source_id": "tuoitre",
@@ -139,6 +455,28 @@
   "perspectives": null
  },
  {
+  "id": "c42d35410246bad7",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "source_id": "theverge",
+  "published_at": "2026-12-20T11:59:15+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "title_vi": "OpenAI tuyên bố giải được giả thuyết Birch và Swinnerton-Dyer, một bài toán Thiên niên kỷ",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, OpenAI cho biết đã giải được giả thuyết Birch và Swinnerton-Dyer, một trong bảy bài toán Thiên niên kỷ. Nhà khoa học Dan Roberts của OpenAI thông báo trên mạng X, kèm bản thảo 900 trang và chứng minh máy tính viết bằng ngôn ngữ Lean. Kết quả chưa được kiểm chứng độc lập và chưa được Viện Toán học Clay công nhận. Theo quy định của viện, lời giải phải được công bố và qua ít nhất hai năm thẩm định mới được xét giải thưởng 1 triệu USD.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "bài toán Thiên niên kỷ",
+   "Birch và Swinnerton-Dyer",
+   "Viện Toán học Clay"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "7b46765047588b92",
   "url": "https://www.vietnamplus.vn/lam-dong-xac-dinh-tang-truong-11-la-menh-lenh-hanh-dong-post1155788.vnp",
   "source_id": "vietnamplus",
@@ -264,6 +602,28 @@
    "Al Jazeera"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f1aa27ff828e23e8",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJwaUJjNmpmQVVfU3FweXlYcFlyS25RLUEzYkZ3Ml9NTUZxUDBhOGxRZ2tIYlBBQ05JMTZhWTFzTkJiZDVwQ3RYTFMydVZXelBlVU9zYkp6UXJ5VktTLV9HT29uUWYxUVJfdUtvMGdKVF9jMUdkWFVnZUJDN2NQLTBGMXFidUlDZ0hEaWZjbTZ0Y21JRzRYay0ybkxaVU5hSkhzS1psOF9LQXM4RDNqczBhZkU4M1hjcWljRQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-20T11:10:49+00:00",
+  "fetched_at": "2026-12-20T13:27:32.649085+00:00",
+  "title_orig": "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
+  "title_vi": "Đảng Dân chủ ở Texas thừa hưởng bộ máy trục xuất của ông Trump, liệu có kiềm chế được?",
+  "summary_vi": "Theo tin của Reuters đăng ngày 20 tháng 12, bài viết đặt câu hỏi liệu các quan chức Đảng Dân chủ ở bang Texas, Mỹ, sau khi thừa hưởng bộ máy trục xuất của ông Trump, có thể kiềm chế bộ máy này hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Texas",
+   "Đảng Dân chủ",
+   "trục xuất",
+   "Donald Trump"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false,
   "story": null,
@@ -921,6 +1281,16 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1pQQUR1MGtUQVV6QVhHcDVVSjNzZ0wtVE0tWEE0X3RUN2xXQ3p6YWNpQ3BEM0tLems0NlY4QWFfTnZYWGNqYnYwSTkwX3pCQzV4UWdrR19wQ0Z2OTBfRVpwSk5iOEx2aVdkQktwdEtZZlJ3Nm9Hd0kyXzBFS21hdG0xMmVRblE?oc=5",
     "title_orig": "Senate successfully passes college sports overhaul and key surveillance bill at the 11th hour"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/my-du-luat-quoc-phong-1150-ty-usd-tac-tai-thuong-vien-post1155793.vnp",
+    "title_orig": "Mỹ: Dự luật quốc phòng 1.150 tỷ USD \"tắc\" tại Thượng viện"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss",
+    "title_orig": "NDAA: US-Senat blockiert Verteidigungsgesetz"
    }
   ],
   "focus": false,
@@ -1227,6 +1597,21 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html",
     "title_orig": "Liban : le Hezbollah organise un « grand rassemblement populaire » près du siège du gouvernement à Beyrouth"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+    "title_orig": "Hezbollah stages largest anti-government rally yet in Beirut"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+    "title_orig": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+    "title_orig": "Hezbollah rallies in opposition to Lebanese disarmament plans"
    }
   ],
   "focus": false,
@@ -1786,6 +2171,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-den-ha-noi-bat-dau-tham-viet-nam-100261220141443032.htm",
     "title_orig": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh đến Hà Nội, bắt đầu thăm Việt Nam"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/cung-co-nen-tang-xa-hoi-vung-chac-cho-quan-he-viet-nam-trung-quoc-185261220185131679.htm",
+    "title_orig": "Củng cố nền tảng xã hội vững chắc cho quan hệ Việt Nam - Trung Quốc"
    }
   ],
   "focus": false,
