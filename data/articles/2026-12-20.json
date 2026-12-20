@@ -60,7 +60,13 @@
    "Eisenkot"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/20/gaza-des-drones-israeliens-font-trois-morts-selon-les-secours-palestiniens_6823774_3210.html",
+    "title_orig": "Gaza : des drones israéliens font trois morts, selon les secours palestiniens"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -494,6 +500,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Lebanon: Hezbollah stages large anti-government protest in Beirut"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss",
+    "title_orig": "Libanon: Zehntausende Hisbollah-Anhänger protestieren in Beirut"
    }
   ],
   "focus": false,
