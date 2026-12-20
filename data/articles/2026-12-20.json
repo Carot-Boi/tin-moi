@@ -1,5 +1,483 @@
 [
  {
+  "id": "3979ca04e07898ad",
+  "url": "https://vtv.vn/dong-nguoi-di-cu-dao-chieu-tai-my-chuyen-gi-dang-xay-ra-100261219200512984.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-20T00:27:51.220893+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Dòng người di cư đảo chiều tại Mỹ: Chuyện gì đang xảy ra?",
+  "title_vi": "Mỹ lần đầu sau 72 năm ghi nhận di cư quốc tế ròng âm",
+  "summary_vi": "Theo số liệu Cục Điều tra dân số Mỹ công bố ngày 17 tháng 12, từ tháng 7 năm 2025 đến tháng 7 năm 2026, số người rời Mỹ nhiều hơn số người chuyển đến 28.344 người. Đây là lần đầu tiên kể từ năm 1954 Mỹ có mức di cư quốc tế ròng âm. Tốc độ tăng dân số giảm còn 0,15%, tương đương thêm 507.881 người, đưa dân số lên khoảng 342,3 triệu người. Có 17 bang và Đặc khu Columbia ghi nhận dân số suy giảm, so với 5 bang một năm trước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "di cư",
+   "dân số",
+   "Cục Điều tra dân số Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "07b1abe2c4681896",
+  "url": "https://vtv.vn/eu-tang-1155-han-ngach-rieng-cho-thep-viet-nam-100261219072840103.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-20T00:27:51.220893+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "EU tăng 11,55% hạn ngạch riêng cho thép Việt Nam",
+  "title_vi": "EU tăng 11,55% hạn ngạch riêng cho thép Việt Nam",
+  "summary_vi": "Ngày 17 tháng 12, Ủy ban châu Âu thông qua quy định thực thi mới về phân bổ hạn ngạch nhập khẩu thép, đăng Công báo ngày 18 tháng 12. Từ ngày 1 tháng 1 năm 2027, tổng hạn ngạch dành riêng cho 6 nhóm thép xuất xứ Việt Nam tăng từ khoảng 276.006 tấn lên 307.889 tấn mỗi quý, tức tăng 11,55%. Toàn bộ mức tăng thuộc phần hạn ngạch dành cho đối tác có hiệp định thương mại tự do với EU. Việt Nam cũng được tiếp cận hạn ngạch bổ sung khi dùng hết hạn ngạch riêng.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "thép",
+   "hạn ngạch",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1b8b7050d3714ec1",
+  "url": "https://vtv.vn/quan-ly-thue-tren-moi-truong-so-khong-de-lot-doanh-thu-ngoai-san-1002612190732432.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-20T00:27:51.220893+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Quản lý thuế trên môi trường số: Không để lọt doanh thu ngoài sàn",
+  "title_vi": "Quản lý thuế trên môi trường số: Không để lọt doanh thu ngoài sàn",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, ngành thuế đang tăng cường kết nối dữ liệu để kiểm soát doanh thu kinh doanh trên môi trường số. Theo Cục Thuế, đến hết tháng 10 năm 2026, thu thuế từ thương mại điện tử đạt 241.220 tỷ đồng, tăng hơn 42% so với cùng kỳ. Cơ quan thuế ghi nhận một số hộ, cá nhân có doanh thu lớn nhưng chưa kê khai đầy đủ hoặc chia doanh thu vào nhiều tài khoản. Ông Nguyễn Tiến Trung đề xuất xây dựng kiến trúc dữ liệu liên thông giữa cơ quan thuế, ngân hàng, trung gian thanh toán và sàn thương mại điện tử.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục Thuế",
+   "thương mại điện tử",
+   "thất thu thuế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d26e1ce4e62bfb0b",
+  "url": "https://vtv.vn/na-uy-de-xuat-gioi-han-do-tuoi-su-dung-mang-xa-hoi-100261219200545845.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-20T00:27:51.220893+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Na Uy đề xuất giới hạn độ tuổi sử dụng mạng xã hội",
+  "title_vi": "Na Uy đề xuất giới hạn độ tuổi sử dụng mạng xã hội",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Na Uy đề xuất giới hạn độ tuổi dùng mạng xã hội là 16, xác định theo năm sinh. Dự thảo luật quy định doanh nghiệp công nghệ chịu trách nhiệm xác minh độ tuổi, trẻ em và phụ huynh không bị phạt. Chính phủ kỳ vọng áp dụng từ tháng 7 năm 2027, nhưng cần Quốc hội thông qua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Na Uy",
+   "mạng xã hội",
+   "trẻ em"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eefe0a2ca0426d0b",
+  "url": "https://tuoitre.vn/cody-gakpo-lap-cu-dup-dua-liverpool-len-vi-tri-thu-ba-100261220050235939.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-20T00:27:50.219673+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Cody Gakpo lập cú đúp đưa Liverpool lên vị trí thứ ba",
+  "title_vi": "Gakpo lập cú đúp, Liverpool thắng Tottenham 2-1",
+  "summary_vi": "Trong trận đấu tại Premier League trên sân Anfield, theo tin đăng ngày 20 tháng 12, Liverpool thắng Tottenham 2-1. Cody Gakpo ghi bàn ở phút 37 và phút 83, còn Maddison gỡ hòa 1-1 cho Tottenham ở phút 55. Với chiến thắng này, Liverpool lên thứ ba với 29 điểm, kém đội đầu bảng Arsenal 5 điểm.",
+  "category": "the-thao",
+  "keywords": [
+   "Liverpool",
+   "Tottenham",
+   "Gakpo",
+   "Premier League"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-thao/liverpool-danh-bai-tottenham-ap-sat-ngoi-dau-ngoai-hang-anh-20261220060637904.htm",
+    "title_orig": "Liverpool đánh bại Tottenham, áp sát ngôi đầu Ngoại hạng Anh"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "63b2aec31f81dcf8",
+  "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-20T00:26:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+  "title_vi": "Đệ nhất phu nhân Melania Trump cáo buộc nghị sĩ nói dối về hồ sơ Epstein",
+  "summary_vi": "Ngày 19 tháng 12 (giờ Mỹ), Đệ nhất phu nhân Mỹ Melania Trump đòi nghị sĩ Cộng hòa Thomas Massie xin lỗi vì cho rằng, không đưa bằng chứng, hồ sơ Epstein có thể chứa thông tin bất lợi cho bà. Bà viết trên mạng X rằng những lời cáo buộc là dối trá. Trước đó, ngày 18 tháng 12, hai viện Quốc hội Mỹ bỏ phiếu bác quyền phủ quyết của Tổng thống Donald Trump đối với dự luật buộc công bố thêm hồ sơ liên quan đến Jeffrey Epstein.",
+  "category": "the-gioi",
+  "keywords": [
+   "Melania Trump",
+   "Epstein",
+   "Thomas Massie",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378732/melania-trump-demands-apology-us-lawmaker-over-epstein-comments",
+    "title_orig": "Melania Trump demands apology from US lawmaker over Epstein comments"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733#ref=rss",
+    "title_orig": "Melania Trump über Jeffrey Epstein: First Lady weist Spekulationen zurück"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "DW và South China Morning Post nhấn mạnh việc bà Melania đòi nghị sĩ xin lỗi. Der Spiegel nêu rằng bà bác bỏ các suy đoán về mối liên hệ với Epstein. Nhìn chung các báo đưa tin tương đồng."
+ },
+ {
+  "id": "0c680608f12dbef4",
+  "url": "https://thanhnien.vn/gia-usd-hom-nay-20122026-neo-cao-khi-euro-bang-anh-sut-giam-18526121921052286.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T00:14:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Giá USD hôm nay 20.12.2026: Neo cao khi euro, bảng Anh sụt giảm",
+  "title_vi": "Giá USD ngày 20/12/2026: neo cao khi euro, bảng Anh giảm",
+  "summary_vi": "Sáng 20 tháng 12, tỷ giá trung tâm do Ngân hàng Nhà nước công bố ở mức 25.725 đồng đổi một USD, tăng 36 đồng và lập kỷ lục. Tại Vietcombank, USD mua vào 25.870 đồng, bán ra 26.250 đồng, không đổi. Euro và bảng Anh giảm. Trên thế giới, chỉ số USD-Index lên 106,44 điểm, cao nhất gần hai năm sau khi Fed nâng lãi suất. Ngày 17 tháng 12, Ngân hàng Trung ương châu Âu tăng lãi suất thêm 0,25 điểm phần trăm, còn Ngân hàng Trung ương Anh giữ nguyên ở mức 4%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá USD",
+   "tỷ giá",
+   "Vietcombank",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "46811eca369c5ca8",
+  "url": "https://thanhnien.vn/gia-vang-hom-nay-20122026-nguoi-mua-lo-nang-sau-mot-tuan-185261219170031199.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-20T00:13:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Giá vàng hôm nay 20.12.2026: Người mua lỗ nặng sau một tuần",
+  "title_vi": "Giá vàng ngày 20/12/2026: người mua vào lỗ nặng sau một tuần",
+  "summary_vi": "Sáng 20 tháng 12, giá vàng thế giới xuống 3.656 USD một ounce, giảm 73 USD so với tuần trước, tương đương 115,7 triệu đồng một lượng. Công ty SJC mua vàng miếng 131,5 triệu đồng, bán ra 135,5 triệu đồng một lượng, giảm 500.000 đồng. Vàng miếng SJC đắt hơn thế giới 19,8 triệu đồng. Vàng giảm do USD mạnh lên khi nhà đầu tư cho rằng Fed sẽ tăng lãi suất thêm trong năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "PNJ",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9a346e275e0f6bb4",
+  "url": "https://en.yna.co.kr/view/AEN20261219004500315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-20T00:11:27+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "(News Focus) S. Korea on track to revive talks with U.S. on nuclear-powered submarines, nuclear power program",
+  "title_vi": "Hàn Quốc có thể nối lại đàm phán với Mỹ về tàu ngầm hạt nhân",
+  "summary_vi": "Ngày 19 tháng 12 (giờ địa phương), Tổng thống Hàn Quốc Lee Jae Myung và Tổng thống Mỹ Donald Trump hội đàm lần thứ tư tại Mar-a-Lago, bang Florida. Một quan chức cấp cao Hàn Quốc cho biết hai ông đạt đồng thuận rộng rãi về việc đẩy nhanh tham vấn các vấn đề an ninh còn tồn đọng, gồm tàu ngầm hạt nhân và quyền sử dụng năng lượng hạt nhân. Các cuộc tham vấn cấp làm việc dự kiến bắt đầu vào đầu năm tới. Đàm phán đã đình trệ từ tháng 6.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "tàu ngầm hạt nhân",
+   "Lee Jae Myung",
+   "Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c96f89d20fbad46c",
+  "url": "https://tass.com/politics/2238401",
+  "source_id": "tass",
+  "published_at": "2026-12-20T00:09:58+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Foreign intel services resort to all means to undermine Russia’s sovereignty — Putin",
+  "title_vi": "Ông Putin: Tình báo nước ngoài dùng mọi biện pháp làm suy yếu chủ quyền Nga",
+  "summary_vi": "Ngày 20 tháng 12, Tổng thống Nga Vladimir Putin nói trong thông điệp chúc mừng Ngày công nhân ngành an ninh Nga rằng các cơ quan tình báo nước ngoài dùng nhiều biện pháp để làm suy yếu chủ quyền và sự hòa hợp giữa các sắc tộc của Nga. Theo ông, họ dùng cả thủ đoạn tình báo, phá hoại, gián điệp, cùng sức ép kinh tế và thông tin nhằm làm Nga yếu đi, gây bất ổn nội bộ và chia rẽ xã hội. Ông cũng nói ngày lễ này tôn vinh những người bảo vệ xã hội và nhà nước trước các mối đe dọa trong và ngoài nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Nga",
+   "tình báo",
+   "chủ quyền"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b36b7487d93f188d",
+  "url": "https://dantri.com.vn/kinh-doanh/cac-tap-doan-lon-dua-lam-hang-khong-co-he-sinh-thai-chua-chac-de-ban-ve-20261219215501633.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-20T00:01:42+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Các tập đoàn lớn đua làm hàng không: Có hệ sinh thái chưa chắc dễ bán vé",
+  "title_vi": "Các tập đoàn lớn đua làm hàng không: Có hệ sinh thái chưa chắc dễ bán vé",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, nhiều hãng bay Việt có tập đoàn tư nhân hậu thuẫn đang mở rộng đội bay. Ngày 17 tháng 12, Vietravel Airlines đổi tên thành Viet Phoenix Air. Ngày 13 tháng 12, Sun PhuQuoc Airways ký thỏa thuận mua tối đa 20 máy bay Boeing 777X trị giá 19,5 tỷ USD. Bài viết nhận định sở hữu hệ sinh thái lớn chưa chắc bảo đảm nguồn khách và doanh thu ổn định.",
+  "category": "kinh-te",
+  "keywords": [
+   "hàng không",
+   "Sun PhuQuoc Airways",
+   "Viet Phoenix Air",
+   "Masterise"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6f60e5742801262f",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-20T00:00:26+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+  "title_vi": "Iran cảnh báo Mỹ về rủi ro lớn hơn nếu giao tranh tái diễn",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Iran cảnh báo Mỹ sẽ đối mặt những rủi ro \"lớn hơn\" nếu giao tranh tiếp tục. Cùng lúc, Syria và Nepal yêu cầu làm rõ trách nhiệm sau vụ tấn công của Israel khiến bốn lính gìn giữ hòa bình Nepal thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Syria",
+   "Nepal",
+   "Israel"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "cd4b60814ef021ac",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50cjZfeFR2dWN2NXp1aUlZRmx1M3pFaGFMbkZ6MjF1S2Y3LWtodURmbHVnV3BKa3IxT2lHS3FpNUNQc2Y2c1B3YnVuWXZLVzRHczlNRnJ6N1J2NVpVZWR1QzJLaDRVc1lxNVE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Dự báo giá xăng dầu 24/12: Brent tăng 6%, xăng có thể tăng lại",
+  "title_vi": "Dự báo giá xăng dầu ngày 24/12: dầu Brent tăng 6%, xăng có thể tăng trở lại",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, giá dầu Brent tăng 6% và giá xăng trong nước có thể tăng trở lại ở kỳ điều hành ngày 24 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu Brent",
+   "điều hành giá"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "f13386ee70b0922c",
+  "url": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-20T00:00:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Germany May Need 50 New Power Plants to Keep the Lights On",
+  "title_vi": "Đức có thể cần thêm 50 nhà máy điện mới",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Cơ quan Mạng lưới Liên bang Đức cảnh báo nguồn cung điện của nước này có thể thiếu hụt so với nhu cầu trong vòng một thập kỷ nếu không bổ sung công suất khoảng 25,3 gigawatt. Cuối tháng 11, giá điện bán buôn tại Đức vọt lên gần 1.000 euro mỗi megawatt giờ do thời kỳ lặng gió. Đợt đấu thầu năm nay nhắm tới 12 gigawatt nhưng chỉ chọn được 5,16 gigawatt, chi phí khoảng 12 tỷ euro.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đức",
+   "điện",
+   "Energiewende",
+   "nhà máy điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "679a7e059c847cd6",
+  "url": "https://dantri.com.vn/the-thao/thang-dam-du-bi-duoi-nguoi-barcelona-bo-xa-real-madrid-den-11-diem-20261220063742914.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-19T23:56:35+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Thắng đậm dù bị đuổi người, Barcelona bỏ xa Real Madrid đến 11 điểm",
+  "title_vi": "Barcelona thắng Sociedad 3-0, hơn Real Madrid 11 điểm",
+  "summary_vi": "Sáng 20 tháng 12, Barcelona thắng Real Sociedad 3-0 trên sân Camp Nou ở vòng 17 La Liga dù bị thẻ đỏ ở phút 38. Raphinha lập cú đúp, Joao Cancelo ghi bàn còn lại. Barcelona có chuỗi 12 trận thắng trên mọi đấu trường, khép lại năm 2026 với 51 điểm sau 18 trận và hơn Real Madrid 11 điểm.",
+  "category": "the-thao",
+  "keywords": [
+   "Barcelona",
+   "Real Sociedad",
+   "La Liga",
+   "Raphinha"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c93ace895523f78b",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-19T23:48:26+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Why has Nigeria’s national power grid crashed again?",
+  "title_vi": "Vì sao lưới điện quốc gia Nigeria lại sập",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, lưới điện quốc gia Nigeria lại gặp sự cố, gây mất điện tại nước đông dân nhất châu Phi, cũng là nước sản xuất dầu lớn nhất châu lục này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "lưới điện",
+   "mất điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3206d5f6e2f105df",
+  "url": "https://www.vietnamplus.vn/thoi-tiet-ngay-2012-bac-bo-ret-dam-trung-bo-co-noi-mua-rat-to-post1155672.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-19T23:29:19+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Thời tiết ngày 20/12: Bắc Bộ rét đậm, Trung Bộ có nơi mưa rất to",
+  "title_vi": "Thời tiết ngày 20/12: Bắc Bộ rét đậm, Trung Bộ có nơi mưa rất to",
+  "summary_vi": "Ngày 20 tháng 12, không khí lạnh khiến Bắc Bộ rét đậm, rét hại đến ngày 22 tháng 12, nhiệt độ thấp nhất phổ biến 8 đến 11 độ C. Từ Hà Tĩnh đến Đà Nẵng và phía Đông các tỉnh từ Quảng Ngãi đến Đắk Lắk có mưa to, cục bộ rất to đến sáng 21 tháng 12. Nhiều vùng biển có gió mạnh, sóng cao 3 đến 5 mét.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "rét đậm",
+   "mưa lớn",
+   "Bắc Bộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "16b00858247adbe9",
+  "url": "https://thanhnien.vn/siet-mua-ban-long-vong-xang-dau-18526121921473091.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T23:18:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Siết mua bán lòng vòng xăng dầu",
+  "title_vi": "Siết mua bán lòng vòng xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Phó thủ tướng thường trực Phạm Gia Túc yêu cầu cắt giảm khâu trung gian trong hệ thống cung ứng xăng dầu, loại bỏ các giao dịch mua đi bán lại không tạo thêm nguồn cung nhưng làm phát sinh chi phí. Dự thảo nghị định thứ 16 về kinh doanh xăng dầu quy định thương nhân phân phối không được mua bán xăng dầu với thương nhân phân phối khác. Chủ tịch Hiệp hội Xăng dầu Việt Nam Bùi Ngọc Bảo cho rằng cần phân biệt việc sắp xếp lại hệ thống phân phối với xử lý vi phạm.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "Phạm Gia Túc",
+   "thương nhân phân phối",
+   "dự thảo nghị định"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "8f406db20d4f9add",
+  "url": "https://thanhnien.vn/trung-dong-chua-thoat-vong-xoay-bat-on-185261219220025141.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-19T23:01:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Trung Đông chưa thoát vòng xoáy bất ổn",
+  "title_vi": "Trung Đông chưa thoát vòng xoáy bất ổn",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Mỹ và Iran tiếp tục gia tăng sức ép lẫn nhau nhưng chưa có lối thoát ngoại giao. Ngày 18 tháng 12, Tổng thống Donald Trump nói cần một dự luật quốc phòng để \"hoàn thành công việc\" với Iran. Theo Al Jazeera, xuất khẩu dầu đường biển của Iran giảm từ 1,8 triệu xuống khoảng 300.000 thùng mỗi ngày. Ngoại trưởng Iran Abbas Araqchi nói hai bên mới trao đổi thông điệp, chưa có đàm phán nghiêm túc. Tại Gaza, tân Thủ tướng Israel Gadi Eisenkot nói quân đội sẽ hiện diện lâu dài.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "eo biển Hormuz",
+   "Gaza",
+   "Li Băng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "d1e8c3f4e14aa448",
+  "url": "http://www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-19T23:00:00+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "日本の「分断」狙う中国の認知戦 標的は沖縄、中国製AIもリスクに",
+  "title_vi": "Chiến tranh nhận thức của Trung Quốc nhằm chia rẽ Nhật Bản, nhắm vào Okinawa",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, báo Asahi Shimbun cho biết chiến dịch chiến tranh nhận thức của Trung Quốc nhằm chia rẽ xã hội Nhật Bản đang nhắm vào Okinawa. Báo cũng nêu trí tuệ nhân tạo do Trung Quốc sản xuất là một rủi ro.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "Okinawa",
+   "chiến tranh nhận thức"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d245a0ba38b2c2fb",
+  "url": "https://tass.com/politics/2238393",
+  "source_id": "tass",
+  "published_at": "2026-12-19T22:51:01+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Kiev troops bombard Donetsk People’s Republic 11 times over past day",
+  "title_vi": "Cơ quan Donetsk: Quân đội Ukraine bắn pháo 11 lần vào Cộng hòa Nhân dân Donetsk trong một ngày",
+  "summary_vi": "Ngày 20 tháng 12, bộ phận ghi nhận tội ác chiến tranh của Ukraine thuộc văn phòng người đứng đầu và chính quyền cái gọi là Cộng hòa Nhân dân Donetsk do Nga hậu thuẫn cho biết quân đội Ukraine bắn pháo 11 lần vào các khu dân cư trong 24 giờ qua. Theo thông báo, một dân thường thiệt mạng và năm người bị thương. Hai tòa nhà dân cư, một đầu máy diesel, một xe tải và ba phương tiện khác bị hư hại. Thông tin này do hãng TASS của Nga đăng lại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donetsk",
+   "Ukraine",
+   "Nga",
+   "pháo kích"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "fbb54aa6426efefd",
   "url": "https://thanhnien.vn/khong-chi-la-ket-noi-185261219213242813.htm",
   "source_id": "thanhnien",
@@ -216,6 +694,27 @@
   "perspectives": null
  },
  {
+  "id": "6dd15c346f932fda",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T22:07:41+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Jordan to execute three men over deadly church attack, state media says",
+  "title_vi": "Jordan sẽ xử tử ba người đàn ông trong vụ tấn công nhà thờ",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, truyền thông nhà nước Jordan cho biết nước này sẽ xử tử ba người đàn ông liên quan đến một vụ tấn công nhà thờ làm nhiều người chết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jordan",
+   "tử hình",
+   "tấn công nhà thờ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1929b658f49b1a66",
   "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
   "source_id": "scmp",
@@ -347,6 +846,28 @@
    "mất điện",
    "lưới điện quốc gia",
    "Sudan"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9c38cea6289acd66",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-19T21:13:06+00:00",
+  "fetched_at": "2026-12-20T00:27:50.219673+00:00",
+  "title_orig": "Trump says he wants group probing alleged China interference to work longer",
+  "title_vi": "Ông Trump muốn nhóm điều tra cáo buộc Trung Quốc can thiệp làm việc lâu hơn",
+  "summary_vi": "Theo tin đăng ngày 20 tháng 12, Tổng thống Mỹ Donald Trump nói ông muốn nhóm đang điều tra cáo buộc Trung Quốc can thiệp được làm việc thêm thời gian. Nguồn chỉ cung cấp tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Trung Quốc",
+   "điều tra",
+   "can thiệp"
   ],
   "importance": 5,
   "related": [],
@@ -1378,7 +1899,13 @@
    "Saudi Arabia"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/houthi-tap-kich-can-cu-quan-su-nha-may-dien-cua-a-rap-xe-ut-20261220062045851.htm",
+    "title_orig": "Houthi tập kích căn cứ quân sự, nhà máy điện của Ả rập Xê út"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
