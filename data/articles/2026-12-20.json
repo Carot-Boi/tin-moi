@@ -176,7 +176,13 @@
    "Liên Hợp Quốc"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+    "title_orig": "Drone strikes kill dozens in Sudan displacement camp, UN says"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -505,6 +511,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss",
     "title_orig": "Libanon: Zehntausende Hisbollah-Anhänger protestieren in Beirut"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238509",
+    "title_orig": "One killed, three wounded in clashes after Hezbollah rally in Beirut"
    }
   ],
   "focus": false,
@@ -4392,7 +4403,13 @@
    "Sarmat"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2238519",
+    "title_orig": "Russian diplomat assesses risk of war in Europe now higher than during Cold War"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -5978,7 +5995,13 @@
    "điều hành giá"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/defense/2238527",
+    "title_orig": "Nearly 50 Ukrainian drone shot down over Russian regions during day"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null
