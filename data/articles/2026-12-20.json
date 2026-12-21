@@ -385,6 +385,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSWJ1YUZoSzJCZnBKdDM5SlA2U1dSbXB0V1N0ZnN3ei1TSkxzNFJQdkl6SXZFVGpjbGtBdzlTdV9ENzRpajZlVlNoX05iUnFZeTZvOEQtRDJxNGd3bTJqTTFidkgyRjZqRklkTnpOVTRBRl9xTzRwZ1k2OFR5UnE2Sy1nbw?oc=5",
     "title_orig": "Car blast kills two near Tehran in ‘targeted assassination,’ Iranian media say"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/no-xe-gan-tehran-chuyen-gia-cap-cao-iran-nghi-thiet-mang-20261221084451511.htm",
+    "title_orig": "Nổ xe gần Tehran, \"chuyên gia cấp cao\" Iran nghi thiệt mạng"
    }
   ],
   "focus": false,
@@ -488,6 +493,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/ukraine-noi-cau-crimea-te-liet-hoan-toan-phia-nga-cao-buoc-phuong-tay-tiep-tay-kiev-100261221071159416.htm",
     "title_orig": "Ukraine nói cầu Crimea tê liệt hoàn toàn, phía Nga cáo buộc phương Tây tiếp tay Kiev"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFhRNmFCRHZMdThGSUZDb1k4YlVwZE5pczRUeXRWbF9EVEtlaDUwUnE2OVNScUxKc3JqZGRFLXl0c09tTW5Id0MwOVFCMXlBd2VOS09WeDk0TVF2OW9fQXBwMEFCekNZUjhETFhaTTBncEp3bGZadjhpTUFDQmZrQnNmSWFYVUIwTzdVa3ZZWkxkOE5vVVNYcnJB?oc=5",
+    "title_orig": "Ukraine attacks Putin’s bridge to occupied Crimea, suspending rail traffic"
    }
   ],
   "focus": false,
@@ -2215,7 +2225,13 @@
    "2026"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/xuat-nhap-khau-viet-nam-cham-moc-1255-ty-usd-100261221092523232.htm",
+    "title_orig": "Xuất nhập khẩu Việt Nam chạm mốc 1.255 tỷ USD"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
