@@ -1,5 +1,363 @@
 [
  {
+  "id": "a3d7384f8130b6b7",
+  "url": "https://tuoitre.vn/thu-tuong-yeu-cau-khan-truong-dieu-tra-vu-tai-nan-lam-3-nguoi-chet-o-dak-lak-100261221120304077.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T06:27:50.187881+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Thủ tướng yêu cầu khẩn trương điều tra vụ tai nạn làm 3 người chết ở Đắk Lắk",
+  "title_vi": "Thủ tướng yêu cầu khẩn trương điều tra vụ tai nạn làm 3 người chết ở Đắk Lắk",
+  "summary_vi": "Ngày 21 tháng 12, Phó Thủ tướng thường trực Phạm Gia Túc ký công điện của Thủ tướng yêu cầu khẩn trương điều tra vụ tai nạn giao thông đặc biệt nghiêm trọng tại xã Xuân Cảnh, tỉnh Đắk Lắk. Vụ việc xảy ra khoảng 2 giờ 40 cùng ngày, liên quan một xe máy va vào hàng rào ven đường, làm 3 người tử vong. Thủ tướng yêu cầu Bộ Công an điều tra nguyên nhân, tỉnh Đắk Lắk hỗ trợ gia đình nạn nhân, đồng thời các địa phương tăng cường xử lý vi phạm và bảo đảm an toàn giao thông.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "tai nạn giao thông",
+   "Thủ tướng",
+   "Bộ Công an"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thu-tuong-chi-dao-khac-phuc-hau-qua-vu-tai-nan-giao-thong-tai-dak-lak-post1155892.vnp",
+    "title_orig": "Thủ tướng chỉ đạo khắc phục hậu quả vụ tai nạn giao thông tại Đắk Lắk"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "350bbd9c04ecaa40",
+  "url": "https://tuoitre.vn/giu-lua-doi-moi-de-but-pha-100261220101136932.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T06:27:50.187881+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Giữ lửa Đổi mới để bứt phá",
+  "title_vi": "Giữ lửa Đổi mới để bứt phá",
+  "summary_vi": "Theo bài đăng ngày 21 tháng 12 năm 2026 trên Tuổi Trẻ, chuyên gia kinh tế Đỗ Thiên Anh Tuấn nhìn lại 40 năm Đổi mới. Ông cho rằng thành tựu lớn nhất là giải phóng tư duy và khơi thông tiềm năng của xã hội. Theo ông, đất nước cần tiếp tục đổi mới để vượt qua những giới hạn cũ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đổi mới",
+   "Đỗ Thiên Anh Tuấn",
+   "kinh tế Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "85fdd6930e382409",
+  "url": "https://tuoitre.vn/thuy-dien-ialy-vuot-chi-tieu-phat-dien-du-thuy-van-bat-loi-100261221094509996.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T06:27:50.187881+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Thủy điện Ialy vượt chỉ tiêu phát điện dù thủy văn bất lợi",
+  "title_vi": "Thủy điện Ialy vượt chỉ tiêu phát điện dù thủy văn bất lợi",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12 năm 2026, Công ty thủy điện Ialy ước đạt sản lượng điện năm 2026 là 4.970 triệu kWh, bằng 102% kế hoạch do Tập đoàn Điện lực Việt Nam giao. Lượng nước về hồ cả năm ước đạt 7.232 triệu mét khối, chỉ bằng 90% trung bình nhiều năm và 69% so với năm 2025. Công ty cho biết đã nộp ngân sách 1.078 tỷ đồng trong năm 2026.",
+  "category": "kinh-te",
+  "keywords": [
+   "thủy điện Ialy",
+   "EVN",
+   "sản lượng điện"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7c08d31cb6bff9c2",
+  "url": "https://tuoitre.vn/chuyen-gia-sinh-vien-can-som-hinh-thanh-tu-duy-tu-hanh-biet-giao-viec-va-giam-sat-ai-100261221120455538.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T06:27:50.187881+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Chuyên gia: Sinh viên cần sớm hình thành 'tư duy tự hành', biết giao việc và giám sát AI",
+  "title_vi": "Chuyên gia: Sinh viên cần sớm hình thành tư duy tự hành, biết giao việc và giám sát AI",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, PGS.TS Lê Hoành Sử, Trưởng khoa Hệ thống thông tin Trường đại học Kinh tế - Luật, thuộc Đại học Quốc gia TP.HCM, cho rằng các trường cần sớm chuẩn bị cho sinh viên tư duy tự hành. Đó là biết tổ chức công việc, giao nhiệm vụ cho AI, giám sát và chịu trách nhiệm cuối cùng về kết quả. Ông cho rằng khi giao việc cho AI, cần xác định rõ quyền hạn, khả năng truy vết, quy định phải tuân thủ và cách xử lý khi AI làm sai.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI",
+   "tư duy tự hành",
+   "sinh viên",
+   "Lê Hoành Sử"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "29a037d5f00ab6ce",
+  "url": "https://asia.nikkei.com/business/materials/canadian-miner-barrick-declares-force-majeure-at-reko-diq-mine-in-pakistan",
+  "source_id": "nikkei",
+  "published_at": "2026-12-21T06:27:50.187881+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Canadian miner Barrick declares force majeure at Reko Diq mine in Pakistan",
+  "title_vi": "Barrick tuyên bố bất khả kháng tại mỏ Reko Diq ở Pakistan",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Nikkei Asia đưa tin hãng khai khoáng Barrick của Canada tuyên bố bất khả kháng tại mỏ Reko Diq ở Pakistan.",
+  "category": "kinh-te",
+  "keywords": [
+   "Barrick",
+   "Reko Diq",
+   "Pakistan",
+   "bất khả kháng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d2568ed55a52df98",
+  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+  "source_id": "nikkei",
+  "published_at": "2026-12-21T06:27:50.187881+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Vietnam's Kim Long taps BYD technology in new battery plant",
+  "title_vi": "Kim Long của Việt Nam dùng công nghệ BYD trong nhà máy pin mới",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Nikkei Asia đưa tin công ty Kim Long của Việt Nam sử dụng công nghệ của BYD trong nhà máy sản xuất pin mới.",
+  "category": "kinh-te",
+  "keywords": [
+   "Kim Long",
+   "BYD",
+   "nhà máy pin",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bc2e2e8e377b90e7",
+  "url": "https://tass.com/society/2238611",
+  "source_id": "tass",
+  "published_at": "2026-12-21T06:16:19+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Confirmed Ebola cases in DR Congo exceed 13,500 — Health Ministry",
+  "title_vi": "Số ca Ebola được xác nhận tại CHDC Congo vượt 13.500",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Viện Y tế công cộng quốc gia thuộc Bộ Y tế Cộng hòa Dân chủ Congo cho biết nước này ghi nhận 13.566 ca Ebola được xác nhận từ tháng 5 năm 2026, trong đó 6.800 ca tử vong, tỷ lệ tử vong 50,1%. Tỉnh Ituri vẫn là tâm dịch với 64,1% số ca. Dịch ảnh hưởng 69 trong 178 vùng y tế ở tám tỉnh. Riêng ngày 18 tháng 12 có 73 ca mới và 33 ca tử vong. Theo Tổ chức Y tế Thế giới, dịch do virus Bundibugyo gây ra, chưa có vaccine hay thuốc điều trị được cấp phép.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "CHDC Congo",
+   "Ituri",
+   "virus Bundibugyo"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c63e7db14c17b9d5",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-tiep-doan-dai-bieu-giao-hoi-phat-giao-viet-nam-post1155894.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T06:04:25+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước tiếp Đoàn đại biểu Giáo hội Phật giáo Việt Nam",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước tiếp Đoàn đại biểu Giáo hội Phật giáo Việt Nam",
+  "summary_vi": "Sáng 21 tháng 12 năm 2026, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Đoàn đại biểu Giáo hội Phật giáo Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Giáo hội Phật giáo Việt Nam",
+   "Hà Nội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "443ca793ea85ddba",
+  "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+  "source_id": "scmp",
+  "published_at": "2026-12-21T06:00:10+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+  "title_vi": "Các nhà phát triển AI Trung Quốc điều chỉnh mô hình cho chip nội địa khi Mỹ siết kiểm soát",
+  "summary_vi": "Theo tin South China Morning Post đăng ngày 21 tháng 12 năm 2026, các nhà phát triển AI Trung Quốc ngày càng điều chỉnh mô hình và phần mềm để tận dụng tối đa chip sản xuất trong nước. Việc này diễn ra khi Mỹ siết hạn chế xuất khẩu chip tiên tiến. Theo giới phân tích, các bản cập nhật gần đây của DeepSeek và MiniMax cho thấy họ tinh chỉnh cách quản lý bộ nhớ và xử lý dữ liệu theo giới hạn của chip Trung Quốc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AI Trung Quốc",
+   "chip",
+   "DeepSeek",
+   "MiniMax",
+   "Nvidia"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "53ce68da5b5a5a3b",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWU05aURJakJNbmZGR0tBaW1kdjNFdEMybDd1QlltVXJYVUp5U1JDNE11cUpJcncyVHMwTkxKQi13YlkyUmZuWWdHODliUmRQeU0zTEpPRjVBMGl5eS0wN1VSal8zQmtFNUFlT1kzckFmS2M1TlBMYnlTeEVTVTRMZm9WVXdrODV3bjh3LXdlWkVEQXQwWEp2REVkYmlwdmVGaWVFVlRQZnJ6VGJTY0NRa0s4WEl0T3FCTzUxM3d4YmVPQQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-21T05:59:21+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "WEEKAHEAD Indian rupee may stumble on upbeat dollar, bonds seen falling amid oil surge",
+  "title_vi": "Rupee Ấn Độ có thể chịu sức ép do đồng USD mạnh, trái phiếu giảm giá vì giá dầu tăng vọt",
+  "summary_vi": "Theo tin Reuters đăng ngày 21 tháng 12 năm 2026, đồng rupee Ấn Độ có thể suy yếu do đồng USD mạnh lên. Trái phiếu được dự báo giảm giá trong bối cảnh giá dầu tăng vọt.",
+  "category": "tai-chinh",
+  "keywords": [
+   "rupee",
+   "Ấn Độ",
+   "trái phiếu",
+   "giá dầu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "975d7b8c27215b80",
+  "url": "https://dantri.com.vn/cong-nghe/tin-xau-cho-nguoi-chuan-bi-mua-dien-thoai-moi-20261221112105582.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-21T05:58:51+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Tin xấu cho người chuẩn bị mua điện thoại mới",
+  "title_vi": "Giá điện thoại thông minh năm 2027 dự báo tiếp tục tăng",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, giá điện thoại thông minh năm 2027 được dự báo tiếp tục tăng do chi phí chip xử lý và linh kiện bộ nhớ cao. Theo nguồn tin từ Android Central, chip Snapdragon 8 Elite Gen 6 của Qualcomm có giá bán buôn 280 đến 320 USD, tăng khoảng 40 USD so với thế hệ trước. Hãng nghiên cứu Omdia dự báo giá bán trung bình của smartphone năm 2027 sẽ chạm mức cao kỷ lục. Nhiều khả năng các hãng sẽ chuyển phần chi phí tăng thêm sang người tiêu dùng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "smartphone",
+   "Qualcomm",
+   "Snapdragon",
+   "Omdia",
+   "giá chip"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7c9e4d8b43aed04e",
+  "url": "https://www.vietnamplus.vn/thuong-mai-viet-nam-an-do-lap-ky-luc-moi-mo-huong-dau-tu-dan-dat-thuong-mai-post1155893.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T05:56:03+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Thương mại Việt Nam-Ấn Độ lập kỷ lục mới, mở hướng đầu tư dẫn dắt thương mại",
+  "title_vi": "Thương mại Việt Nam – Ấn Độ lập kỷ lục mới",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12 năm 2026, tính đến hết tháng 10 năm 2026, kim ngạch thương mại hai chiều Việt Nam – Ấn Độ đạt khoảng 17,1 tỷ USD, tăng 27,5% so với cùng kỳ. Xuất khẩu từ Việt Nam sang Ấn Độ hơn 10 tỷ USD, tăng khoảng 20%. Nhập khẩu gần 7 tỷ USD, tăng gần 40%. Thương vụ Việt Nam tại Ấn Độ đang triển khai các giải pháp tháo gỡ rào cản kỹ thuật cho doanh nghiệp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Ấn Độ",
+   "kim ngạch thương mại",
+   "xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c4383b6c3f85f463",
+  "url": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+  "source_id": "scmp",
+  "published_at": "2026-12-21T05:47:46+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Nvidia could reap higher profits renting AI chips, but full cloud pivot unlikely: Bernstein",
+  "title_vi": "Bernstein: Nvidia có thể lãi hơn nếu cho thuê chip AI, nhưng khó chuyển hẳn sang điện toán đám mây",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, một báo cáo của Bernstein do nhà phân tích Stacy Rasgon dẫn đầu cho rằng Nvidia có thể thu lợi nhuận cao hơn đáng kể nếu cho thuê chip trí tuệ nhân tạo thay vì bán đứt. Nhận định này được đưa ra sau khi Giám đốc điều hành Jensen Huang gợi ý công ty có thể cho thuê các chip tiên tiến như Vera Rubin. Bernstein cho rằng với các giả định hợp lý, mô hình cho thuê có thể mang lại hiệu quả kinh tế hấp dẫn hơn nhiều so với bán phần cứng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Bernstein",
+   "Jensen Huang",
+   "chip AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ac4be0a24a9fdce0",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-21T05:41:26+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
+  "title_vi": "Pháp và Đức nhắm niêm yết KNDS trên sàn chứng khoán năm 2027 khi \"bong bóng quốc phòng\" xẹp dần",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Le Monde cho biết ngày 18 tháng 12, Đức chính thức nắm 50% vốn của nhà sản xuất pháo và xe tăng KNDS, ngang với Pháp. Việc này làm sống lại kế hoạch niêm yết cổ phiếu của công ty. Tuy nhiên, điều kiện trên thị trường còn xa mới thuận lợi.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KNDS",
+   "Pháp",
+   "Đức",
+   "niêm yết",
+   "quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1e4e0533afa5284f",
+  "url": "https://www.vietnamplus.vn/trieu-tien-buoc-vao-giai-doan-quyet-dinh-tai-hoi-nghi-trung-uong-dang-lao-dong-post1155886.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T05:30:54+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Triều Tiên bước vào giai đoạn quyết định tại Hội nghị Trung ương Đảng Lao động",
+  "title_vi": "Hội nghị Trung ương Đảng Lao động Triều Tiên bước vào ngày họp thứ ba",
+  "summary_vi": "Ngày 21 tháng 12 năm 2026, Hãng thông tấn Trung ương Triều Tiên đưa tin hội nghị toàn thể lần thứ ba Ban Chấp hành Trung ương khóa IX đã họp ngày thứ ba tại Bình Nhưỡng vào ngày 20 tháng 12. Các đại biểu thảo luận và hoàn thiện dự thảo nghị quyết về nhiệm vụ của Đảng và Nhà nước năm 2027. Bộ Chính trị dự kiến họp mở rộng ngày 21 tháng 12 để xem xét lần cuối các dự thảo. Hội nghị khai mạc ngày 18 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Kim Jong Un",
+   "Đảng Lao động",
+   "Bình Nhưỡng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eba9c15478082f91",
+  "url": "https://www.vietnamplus.vn/thuong-truc-ban-bi-thu-tran-cam-tu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-post1155890.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T05:30:31+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Thường trực Ban Bí thư Trần Cẩm Tú dự Hội nghị triển khai nhiệm vụ năm 2027 của Học viện Chính trị quốc gia Hồ Chí Minh",
+  "title_vi": "Thường trực Ban Bí thư Trần Cẩm Tú dự hội nghị triển khai nhiệm vụ năm 2027 của Học viện Chính trị quốc gia Hồ Chí Minh",
+  "summary_vi": "Sáng 21 tháng 12, Học viện Chính trị quốc gia Hồ Chí Minh tổ chức hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027, theo hình thức kết hợp trực tiếp và trực tuyến. Thường trực Ban Bí thư Trần Cẩm Tú dự và phát biểu chỉ đạo. Ông cho rằng Học viện cần đổi mới mô hình dạy học theo hướng đồng kiến tạo, đúc kết các tình huống thực tiễn thành bài tập sư phạm để huấn luyện cán bộ. Theo báo cáo, năm 2026 Học viện chuyển từ truyền thụ tri thức một chiều sang mô hình giảng viên và học viên cùng kiến tạo tri thức.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "Học viện Chính trị quốc gia Hồ Chí Minh",
+   "đồng kiến tạo",
+   "năm 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "e327d5dd54214e82",
   "url": "https://vtv.vn/quoc-hoi-my-bat-dong-ve-du-luat-quoc-phong-2027-100261221102630992.htm",
   "source_id": "vtv",
@@ -63,6 +421,50 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "88ef98c2132693f6",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T05:12:52+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Another record wave of borrowing could shake global markets in 2027",
+  "title_vi": "Làn sóng vay nợ kỷ lục mới có thể làm rung chuyển thị trường toàn cầu năm 2027",
+  "summary_vi": "Theo tin Reuters đăng ngày 21 tháng 12 năm 2026, một làn sóng vay nợ kỷ lục khác có thể gây chấn động thị trường toàn cầu trong năm 2027. Dữ liệu cung cấp chỉ có tiêu đề.",
+  "category": "tai-chinh",
+  "keywords": [
+   "vay nợ",
+   "thị trường toàn cầu",
+   "2027",
+   "Reuters"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "160ceabd3e82c52c",
+  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOWEh2YVhRMFdFamszUWQ3R1NfTVVubWd1MGhQVEowd25qbFdoNzNteXFfM25xbVZMd3RIa19jUkpVc0dPZzRxR1J5anpiZ1dodW1fVDk3Rlp4WExyMHNOX0FJMzhpUnJxdHMySlBBa0prQ3pOR2ZiR1Y1ZGM4bWlvWUg5RjlYZFU5QXNuRG5ZdXRMV0huQzNNckxOMUtKcFFXMl9GY3RMRW9YT3pSaUdUR0hnWFJwTGVJcnRTdnFDa1QzNmNzUE1VamRtUEFSMldhY041VjFuZ3M0TUt2dEpERXhHVmJJdWlhYXZEdl9zR1BleDVZVUYyQV9sR3BYTkNrTE1GUm5n?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-21T05:12:00+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Giá xăng dầu trưa hôm nay 21/12/2026: Xăng E5 giảm 6.878 đồng/lít, E10 giảm 6.106 đồng/lít sau 9 kỳ điều hành",
+  "title_vi": "Giá xăng dầu ngày 21/12/2026: xăng E5 giảm 6.878 đồng/lít, E10 giảm 6.106 đồng/lít sau 9 kỳ điều hành",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12 năm 2026, giá xăng E5 giảm 6.878 đồng một lít và xăng E10 giảm 6.106 đồng một lít sau 9 kỳ điều hành. Dữ liệu cung cấp chỉ có tiêu đề, không có bảng giá bán lẻ cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5",
+   "xăng E10",
+   "điều hành giá"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -208,6 +610,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEVTZWRlTVRnemJXSFVvOW1NdFl3dF9iMzgzU0lJeV9IUExrek1ucGMzU3dFLVZUWWtPdzU1TDVUdmp4QjNhOHNnTDdFM3Q3X2JSWjJOclRlMzNfbUtQSVJXMmdfRnNiV01hbHE3NmwzYmZENURuU0NYNmdvNElicnFObUlCNHVnLXFIN3h4cTA0UzNzLUljMGJubzZTNXo3NVNkaVVSSDVHNmcyaWVhRUt3?oc=5",
     "title_orig": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-philippines-de-cu-thuong-nghi-si-tung-la-cuu-danh-hai-lam-pho-tong-thong-100261221115058987.htm",
+    "title_orig": "Tổng thống Philippines đề cử thượng nghị sĩ từng là cựu danh hài làm phó tổng thống"
    }
   ],
   "focus": false,
@@ -231,6 +638,27 @@
   "importance": 3,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3880f72ee38de4f1",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1FmUDVHTUNGUkZ4MERYcDFHSEZadmF4ZGJMZHpPa0J5aHY4NmFKVkVZM0tLc1lBY1lLeENXR0l2SllTOC1EcE5feGdzQ3Z0LWlKd2NxOWFjZjZybkhsMmFxc1ZSQ2J4T3IyMGhYVWtBTk5PSmFRRHJrc013djNxaWo4SU5lY2JKODFDd0w4cm11SE0?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-21T04:40:00+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Singapore ramps up investigation of Megaspeed saying ‘further allegations’ have emerged",
+  "title_vi": "Singapore đẩy mạnh điều tra Megaspeed khi xuất hiện thêm cáo buộc",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, CNN đưa tin Singapore tăng cường điều tra công ty Megaspeed, cho biết đã có thêm các cáo buộc mới xuất hiện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Singapore",
+   "Megaspeed",
+   "điều tra"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -301,6 +729,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/evn-bu-dap-het-lo-luy-ke-bao-dam-dien-cho-muc-tieu-tang-truong-hai-con-so-post1155882.vnp",
     "title_orig": "EVN bù đắp hết lỗ lũy kế, bảo đảm điện cho mục tiêu tăng trưởng hai con số"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/pho-thu-tuong-yeu-cau-evn-khong-de-thieu-dien-phan-dau-giam-gia-20261221095641171.htm",
+    "title_orig": "Phó Thủ tướng yêu cầu EVN không để thiếu điện, phấn đấu giảm giá"
    }
   ],
   "focus": true,
@@ -346,7 +779,13 @@
    "sạt lở đất"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+    "title_orig": "Death toll rises to 19 in Ecuador floods linked to El Nino"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -483,6 +922,28 @@
   "perspectives": null
  },
  {
+  "id": "9242e7ae8ec0c8b1",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T04:23:19+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "Gold muted as markets await inflation data for Fed rate clues",
+  "title_vi": "Giá vàng đi ngang khi thị trường chờ số liệu lạm phát để đoán hướng lãi suất của Fed",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Reuters đưa tin giá vàng ít biến động khi thị trường chờ số liệu lạm phát để tìm manh mối về hướng lãi suất của Cục Dự trữ Liên bang Mỹ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "lạm phát",
+   "lãi suất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "a1a89adba773adcc",
   "url": "https://thanhnien.vn/vua-het-lo-luy-ke-evn-doi-mat-suc-ep-lon-tu-san-luong-thuy-dien-185261221105547995.htm",
   "source_id": "thanhnien",
@@ -568,6 +1029,16 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2238589",
     "title_orig": "South Korea, US do not discuss American troop witdrawal — top defense official"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUlReGdiVnhQU1dHZDJRdTM0SnJmR0Y2QXQwcW1sR1RENDFMRHhsM09YT21CNnVrazU0YXVSUm9sdzJWNUozbXZtS0VBbEZ3ZkR1TFZKeXY0M3ZKQVdTTTFiLWxPTDl5OW5RNEItSTJaWG1zWUxiVFJtMkdKamttdnNGXzc3RmJQYUNURnRuRTkwRGFFLUxscC1YN2I0aWhrZmpYc3ZfR3NMTGtT?oc=5",
+    "title_orig": "South Korea says it held no talks with US on troop withdrawal or cuts"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/week-asia/politics/article/3378820/south-korea-weathers-trumps-troop-pullout-threat-now",
+    "title_orig": "South Korea weathers Trump’s troop pullout threat – for now"
    }
   ],
   "focus": false,
@@ -1552,6 +2023,16 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
     "title_orig": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdTROQmkxRy1kbE5iQnlDYkZkazhGM0ZxUjNOUk8yZFVXcjZRc1pSOF9MMnZvZ19Bc09qa1g5dFdkc0F1akVmVlhWV01oa2Q4bXJaNGJyY2JZUURGRE5GOXZjZXVMYUNfc2hGT3padWlTSm5mVlFsOUhtNGM5MC1iZi1R?oc=5",
+    "title_orig": "OpenAI says it cut off an experimental AI model after agents held virtual wedding"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "AI wedding bells set off alarm bells at OpenAI"
    }
   ],
   "focus": false,
@@ -3680,7 +4161,13 @@
    "đường ống Đông – Tây"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+    "title_orig": "Oil Prices Rise as Houthis Target Saudi Refineries Again"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -3940,6 +4427,29 @@
    "Anglo American",
    "Los Bronces",
    "sông Mapocho"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eb4d0b1fec05a5d4",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFZfUXNyZF9PcmZKRFdySUlNc0VVSGNqOG54cTdvREcxcGlJT1NXZjI2M0JWRVc1d3FXZkZNODlQeUktVjRBYm8yZEFvNE1WNURxX0xOQS1JMEc0bUlOZU9Ca2RDWFNoVGVWUWgxdjA2T1dKdVhYT2pNaUEzUVRxS0ZmS1d0YlhLYXZ5TTFtYnlUZ052NkoxSDV4aDg3ZWJFXzBnN0c2RnJTbFBUX044?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-20T18:02:54+00:00",
+  "fetched_at": "2026-12-21T06:27:50.187881+00:00",
+  "title_orig": "A Christmas week storm threatens millions of travelers with everything from blizzard conditions to tornadoes",
+  "title_vi": "Bão lớn trong tuần Giáng sinh đe dọa hàng triệu người đi lại tại Mỹ",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12 (giờ Việt Nam), CNN của Mỹ đưa tin một cơn bão trong tuần lễ Giáng sinh đe dọa hàng triệu người đi lại. Tiêu đề bài báo cho biết thời tiết có thể từ bão tuyết đến lốc xoáy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bão",
+   "Giáng sinh",
+   "Mỹ",
+   "Bão tuyết",
+   "Lốc xoáy"
   ],
   "importance": 5,
   "related": [],
