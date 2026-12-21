@@ -1,5 +1,484 @@
 [
  {
+  "id": "5c89c8b6c7b77dda",
+  "url": "https://vtv.vn/ai-mo-ra-huong-di-moi-trong-phat-trien-thuoc-100261221171847295.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-21T23:27:57.410315+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "AI mở ra hướng đi mới trong phát triển thuốc",
+  "title_vi": "Mô hình AI mới mở ra hướng đi trong phát triển thuốc",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các nhà khoa học Trung Quốc và Đan Mạch vừa phát triển mô hình trí tuệ nhân tạo có thể dự đoán sự biến đổi cấu trúc của protein. Công nghệ này rút ngắn một số tác vụ tính toán từ vài tuần, thậm chí vài tháng, xuống còn vài phút. Nó mở ra triển vọng đẩy nhanh việc phát triển thuốc và tìm cách điều trị các bệnh phức tạp như Alzheimer.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "protein",
+   "phát triển thuốc",
+   "Alzheimer"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5f9660097678836d",
+  "url": "https://vtv.vn/thuong-nghi-si-my-canh-bao-hau-qua-neu-tan-cong-cuba-100261221210402773.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-21T23:27:57.410315+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Thượng nghị sĩ Mỹ cảnh báo hậu quả nếu tấn công Cuba",
+  "title_vi": "Thượng nghị sĩ Mỹ cảnh báo hậu quả nếu tấn công Cuba",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Thượng nghị sĩ Mỹ Jack Reed cảnh báo một cuộc tấn công quân sự vào Cuba có thể gây thảm họa nhân đạo, kéo theo xung đột kéo dài và làm suy yếu vị thế của Mỹ. Trả lời kênh ABC, ông cho rằng Cuba không phải mối đe dọa cận kề đối với Washington. Đại sứ Cuba tại Liên hợp quốc khẳng định người dân nước này sẵn sàng bảo vệ chủ quyền nhưng không muốn đối đầu quân sự. La Habana cho biết vẫn để ngỏ khả năng đối thoại trên cơ sở bình đẳng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Jack Reed",
+   "căng thẳng quân sự"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "c24fd5b875cdf51e",
+  "url": "https://vtv.vn/mua-ban-than-nup-bong-hien-tang-nhan-dao-moi-gioi-huong-500-trieu-dong-qua-100261221204245852.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-21T23:27:57.410315+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Mua bán thận núp bóng hiến tạng nhân đạo: Môi giới hưởng 500 triệu đồng/quả",
+  "title_vi": "Phá đường dây mua bán thận núp bóng hiến tạng nhân đạo",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Công an tỉnh Hưng Yên vừa phát hiện một đường dây mua bán thận hoạt động tại Hà Nội và nhiều tỉnh, thành. Cơ quan điều tra đã khởi tố vụ án, khởi tố và bắt tạm giam 9 đối tượng. Mỗi quả thận được mua bán khoảng 700 triệu đồng, trong đó người môi giới hưởng tới 500 triệu đồng. Các đối tượng dùng tiếng lóng trên mạng xã hội và lập hồ sơ hiến tặng tự nguyện để che giấu giao dịch.",
+  "category": "thoi-su",
+  "keywords": [
+   "mua bán thận",
+   "Công an Hưng Yên",
+   "hiến tạng",
+   "khởi tố"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8771219095fc2bf8",
+  "url": "https://vtv.vn/chay-lon-tai-cay-xang-o-tp-ho-chi-minh-cot-khoi-den-boc-cao-hang-chuc-met-100261221220311238.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-21T23:27:57.410315+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Cháy lớn tại cây xăng ở TP Hồ Chí Minh, cột khói đen bốc cao hàng chục mét",
+  "title_vi": "Cháy lớn tại cây xăng ở TP Hồ Chí Minh",
+  "summary_vi": "Khoảng 17 giờ ngày 21 tháng 12, cháy lớn bùng phát tại một cây xăng trên đường Tây Lân, phường Bình Tân, TP Hồ Chí Minh. Nhiều xe chữa cháy cùng hàng chục cán bộ, chiến sĩ được điều động để khống chế lửa và ngăn cháy lan sang nhà dân. Đến hơn 19 giờ, việc dập lửa vẫn đang tiếp tục. Chưa có thống kê cụ thể về thương vong, thiệt hại, và nguyên nhân đang được làm rõ.",
+  "category": "thoi-su",
+  "keywords": [
+   "cháy cây xăng",
+   "TP Hồ Chí Minh",
+   "phường Bình Tân",
+   "phòng cháy chữa cháy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ed8789b00c0e5d04",
+  "url": "https://tass.com/world/2239083",
+  "source_id": "tass",
+  "published_at": "2026-12-21T23:24:41+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Iran hit US Patriot SAM system in Kuwait — IRGC",
+  "title_vi": "Iran tuyên bố tấn công hệ thống phòng không Patriot của Mỹ tại Kuwait",
+  "summary_vi": "Theo hãng tin TASS của Nga ngày 22 tháng 12, Vệ binh Cách mạng Hồi giáo Iran tuyên bố đã tấn công một hệ thống phòng không Patriot tại căn cứ không quân Ali Al Salem ở Kuwait, nơi có lực lượng Mỹ. Lực lượng này cho biết đã sử dụng tên lửa đất đối đất.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Vệ binh Cách mạng Hồi giáo",
+   "Patriot",
+   "Kuwait",
+   "Mỹ"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "cc69e3591cc5748a",
+  "url": "https://www.vietnamplus.vn/thoi-tiet-ngay-2212-ha-noi-va-bac-bo-hung-nang-nhiet-do-tang-nhe-post1156015.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T23:20:42+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Thời tiết ngày 22/12: Hà Nội và Bắc Bộ hửng nắng, nhiệt độ tăng nhẹ",
+  "title_vi": "Thời tiết ngày 22/12: Hà Nội và Bắc Bộ hửng nắng, nhiệt độ tăng nhẹ",
+  "summary_vi": "Ngày 22 tháng 12, Bắc Bộ trời rét, trưa chiều hửng nắng, vùng núi cao cần đề phòng băng giá và sương muối. Hà Nội không mưa, nhiệt độ từ 15 đến 19 độ C. Thành phố Hồ Chí Minh ngày nắng, nhiệt độ cao nhất từ 32 đến 34 độ C. Trên biển, phía đông bắc Biển Đông, vùng biển từ Gia Lai đến Cà Mau và phía tây nam Biển Đông có gió mạnh cấp 6 đến 7, sóng cao 3 đến 5 mét.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "Bắc Bộ",
+   "Hà Nội",
+   "sương muối",
+   "Biển Đông"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/bac-bo-trua-chieu-hung-nang-vung-nui-cao-de-phong-bang-gia-suong-muoi-100261222061810277.htm",
+    "title_orig": "Bắc Bộ trưa chiều hửng nắng, vùng núi cao đề phòng băng giá, sương muối"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3b2a80ee2e91e0e9",
+  "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-21T23:06:49+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Hydropower project threatens one of India's richest biodiversity hotspots",
+  "title_vi": "Dự án thủy điện đe dọa vùng đa dạng sinh học ở Ấn Độ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, dự án thủy điện tích năng của công ty Torrent Power ở dãy Western Ghats, bang Maharashtra, đang bị người dân và giới môi trường phản đối. Gần 2.000 cây đã bị đốn trước khi một cán bộ lâm nghiệp cho dừng công việc vào ngày 26 tháng 10. Công ty cho biết đã được cấp phép và sẽ trồng bù 90.000 cây. Vụ việc cho thấy việc đẩy mạnh năng lượng sạch đang gây sức ép lên các vùng sinh thái nhạy cảm của Ấn Độ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "thủy điện tích năng",
+   "Western Ghats",
+   "đa dạng sinh học",
+   "phá rừng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dd8d5a588175e704",
+  "url": "https://www.vietnamplus.vn/algeria-giai-cuu-6-cong-dan-trung-quoc-bi-bat-coc-o-khu-vuc-sahel-post1156012.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T23:05:09+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Algeria giải cứu 6 công dân Trung Quốc bị bắt cóc ở khu vực Sahel",
+  "title_vi": "Algeria giải cứu 6 công dân Trung Quốc bị bắt cóc ở khu vực Sahel",
+  "summary_vi": "Ngày 21 tháng 12, Bộ Quốc phòng Algeria thông báo quân đội nước này đã giải cứu an toàn 6 công dân Trung Quốc. Họ bị một nhóm vũ trang liên kết với tổ chức Nhà nước Hồi giáo tự xưng bắt cóc và giam giữ hơn một năm tại khu vực Sahel, trên lãnh thổ Mali. Sức khỏe của những người này hiện ổn định.",
+  "category": "the-gioi",
+  "keywords": [
+   "Algeria",
+   "Trung Quốc",
+   "Sahel",
+   "Mali",
+   "bắt cóc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca768c832dd0942d",
+  "url": "https://dantri.com.vn/the-gioi/nga-moi-tong-thong-ukraine-toi-moscow-neu-lap-truong-dam-phan-20261222060336941.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-21T23:03:55+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Nga mời Tổng thống Ukraine tới Moscow, nêu lập trường đàm phán",
+  "title_vi": "Nga mời Tổng thống Ukraine tới Moscow đàm phán",
+  "summary_vi": "Ngày 21 tháng 12, Thứ trưởng Ngoại giao Nga Sergey Ryabkov cho biết Tổng thống Ukraine Volodymyr Zelensky đã được mời tới Moscow và Nga không cân nhắc địa điểm nào khác cho cuộc gặp. Ngoại trưởng Ukraine Andrii Sybiha xác nhận lời mời, nhưng Kiev không xem xét nghiêm túc đề xuất này và yêu cầu địa điểm gặp không phải Moscow hay Belarus. Cùng ngày, Điện Kremlin cho biết Nga vẫn để ngỏ hình thức đàm phán ba bên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Zelensky",
+   "Putin",
+   "đàm phán"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "1d0b3932261fd5b9",
+  "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-21T23:02:47+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Why Canada is asking citizens to keep cash on hand",
+  "title_vi": "Vì sao Canada khuyên người dân giữ sẵn tiền mặt?",
+  "summary_vi": "Trong tháng 12 năm 2026, chính phủ Canada công bố danh mục hướng dẫn hộ gia đình chuẩn bị cho tình huống gián đoạn kỹ thuật số kéo dài, trong đó khuyên giữ một khoản tiền mặt vừa phải. Lý do là lo ngại các cuộc tấn công mạng có sự hỗ trợ của trí tuệ nhân tạo. Tối 19 tháng 12 (giờ Canada), Bộ trưởng Tài chính François-Philippe Champagne trấn an rằng chính phủ bảo đảm đầy đủ cho tiền gửi ngân hàng. Trước đó, cơ quan bảo hiểm tiền gửi cảnh báo bảo hiểm của họ không chi trả thiệt hại do gian lận, trộm cắp hay tấn công mạng, khiến nhiều người lo lắng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "tiền mặt",
+   "ngân hàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0e8343459ac443fa",
+  "url": "https://www.vietnamplus.vn/quan-doi-nhan-dan-viet-nam-quan-doi-vi-doc-lap-hoa-binh-va-phat-trien-post1155909.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T23:00:23+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Quân đội Nhân dân Việt Nam: Quân đội vì độc lập, hòa bình và phát triển",
+  "title_vi": "Quân đội Nhân dân Việt Nam: Quân đội vì độc lập, hòa bình và phát triển",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 năm 2026, Quân đội Nhân dân Việt Nam được thành lập ngày 22 tháng 12 năm 1944, tiền thân là Đội Việt Nam Tuyên truyền Giải phóng quân. Đây là lực lượng quân sự nòng cốt dưới sự lãnh đạo của Đảng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quân đội Nhân dân Việt Nam",
+   "ngày 22/12",
+   "Đảng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5316dabc3bd5fc26",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-21T23:00:00+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+  "title_vi": "Saudi Arabia vượt Nga, dẫn đầu nguồn cung dầu cho Trung Quốc trong tháng 11",
+  "summary_vi": "Số liệu hải quan Trung Quốc công bố ngày 20 tháng 12 cho thấy Saudi Arabia đã vượt Nga, trở thành nguồn cung dầu thô lớn nhất cho nước này trong tháng 11. Trung Quốc nhập khoảng 2,93 triệu thùng dầu Saudi mỗi ngày, tăng 60% so với cùng kỳ năm trước và 53% so với tháng trước. Lượng dầu nhập từ Nga là 2,38 triệu thùng mỗi ngày. Nhập khẩu từ Malaysia và Indonesia giảm mạnh, cho thấy dòng dầu Iran có thể đã suy yếu do Mỹ phong tỏa trên biển.",
+  "category": "kinh-te",
+  "keywords": [
+   "Saudi Arabia",
+   "Trung Quốc",
+   "Nga",
+   "dầu thô",
+   "nhập khẩu dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a67c603dafd81ff",
+  "url": "https://thanhnien.vn/thuong-vien-my-truoc-buoc-chuyen-quyen-luc-185261221205516141.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T23:00:00+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Thượng viện Mỹ trước bước chuyển quyền lực",
+  "title_vi": "Thượng viện Mỹ gấp rút thông qua nhân sự trước khi chuyển quyền kiểm soát",
+  "summary_vi": "Ngày 20 tháng 12 (giờ Mỹ), Thượng viện Mỹ phê chuẩn một lượt 103 ứng viên do Tổng thống Donald Trump đề cử, trong đó có hơn 20 đại sứ. Thượng viện cũng thông qua 3 dự luật siết kiểm soát xuất khẩu chip và quy định cấm quan hệ tình dục giữa thượng nghị sĩ với nhân viên. Tuy nhiên, một dự luật quan trọng trị giá 1.000 tỉ USD vẫn bế tắc. Đảng Cộng hòa đang tranh thủ phê chuẩn nhân sự trước khi đảng Dân chủ nắm quyền kiểm soát Thượng viện từ ngày 3 tháng 1 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thượng viện Mỹ",
+   "Donald Trump",
+   "đảng Dân chủ",
+   "đảng Cộng hòa",
+   "xuất khẩu chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a05548f5526abdb9",
+  "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
+  "source_id": "scmp",
+  "published_at": "2026-12-21T22:56:20+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks",
+  "title_vi": "Hội đồng Hòa bình: Giải trừ quân bị ở Gaza có cơ hội thành công",
+  "summary_vi": "Ngày 21 tháng 12, Hội đồng Hòa bình của Tổng thống Mỹ Donald Trump cho biết nỗ lực phi quân sự hóa Gaza bằng ngoại giao sẽ có cơ hội thành công thực sự, trong khung thời gian xác định. Tuyên bố được đưa ra sau cuộc gặp với Thủ tướng Israel Gadi Eisenkot. Việc giải giáp Hamas vẫn là vướng mắc lớn trong triển khai kế hoạch hòa bình, vốn cũng yêu cầu Israel rút quân song song.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Hội đồng Hòa bình",
+   "Gadi Eisenkot",
+   "Hamas",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "d50cee58f1a1db26",
+  "url": "https://www.vietnamplus.vn/iran-canh-bao-dap-tra-moi-cuoc-tan-cong-tu-cac-can-cu-trong-khu-vuc-post1156011.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T22:50:39+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Iran cảnh báo đáp trả mọi cuộc tấn công từ các căn cứ trong khu vực",
+  "title_vi": "Iran cảnh báo đáp trả mọi cuộc tấn công từ các căn cứ trong khu vực",
+  "summary_vi": "Ngày 21 tháng 12, người phát ngôn Vệ binh Cách mạng Iran, Chuẩn tướng Hossein Mohebbi, cảnh báo sẽ coi các căn cứ Mỹ ở bất kỳ nước nào là mục tiêu nếu chúng được dùng để tấn công Iran. Phát biểu được đưa ra sau khi một cựu chỉ huy Không quân Các Tiểu vương quốc Ả Rập Thống nhất có tuyên bố được cho là thừa nhận nước này tham gia cuộc chiến 40 ngày chống Iran cùng Mỹ và Israel. Bộ Ngoại giao Iran cho biết đã gửi công hàm phản đối và yêu cầu phía Các Tiểu vương quốc làm rõ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Các Tiểu vương quốc Ả Rập Thống nhất",
+   "Vệ binh Cách mạng Iran"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "ce51e4a6fd856039",
+  "url": "https://thanhnien.vn/don-bay-nguoc-nang-chuan-benh-vien-tam-quoc-te-185261221215421455.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T22:49:00+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "'Đòn bẩy ngược' nâng chuẩn bệnh viện tầm quốc tế",
+  "title_vi": "Du lịch y tế tạo 'đòn bẩy ngược' nâng chuẩn bệnh viện",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, Đề án Phát triển du lịch y tế giai đoạn 2026 - 2030 đặt mục tiêu đến năm 2030 có ít nhất 20 bệnh viện đạt chứng nhận chất lượng quốc tế, trong đó tối thiểu 5 bệnh viện công lập. Trước đó, ngày 1 tháng 12, Bộ Y tế đã công bố bộ tiêu chuẩn chất lượng nâng cao gồm 112 tiêu chuẩn và 2.026 tiêu chí. Theo chuyên gia, Việt Nam cần chuẩn hóa chất lượng bệnh viện và xây dựng sản phẩm du lịch y tế trọn gói.",
+  "category": "suc-khoe",
+  "keywords": [
+   "du lịch y tế",
+   "Bộ Y tế",
+   "bệnh viện",
+   "tiêu chuẩn quốc tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "21e3d0a6332df227",
+  "url": "https://thanhnien.vn/tin-tac-nham-vao-chinh-quyen-nhieu-nuoc-185261221202051525.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T22:47:00+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Tin tặc nhắm vào chính quyền nhiều nước",
+  "title_vi": "Tin tặc nhắm vào chính quyền nhiều nước",
+  "summary_vi": "Ngày 19 và 20 tháng 12, chính quyền tỉnh bang Alberta của Canada và Bộ Nội vụ Úc lần lượt thông báo về các sự cố tấn công mạng. Tại Alberta, tin tặc đã đánh cắp và công bố thông tin của khoảng 350.000 người. Tại Thụy Sĩ, một liên đoàn của thẩm phán, giáo viên và công chức ở bang Wallis cũng bị đánh cắp dữ liệu. Giới chức cảnh báo các cuộc tấn công có trí tuệ nhân tạo hỗ trợ đang gia tăng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tin tặc",
+   "an ninh mạng",
+   "trí tuệ nhân tạo",
+   "Úc",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "22a226609f59bdfe",
+  "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+  "source_id": "france24",
+  "published_at": "2026-12-21T22:46:40+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Security Council picks top official Pollard as interim UN chief",
+  "title_vi": "Hội đồng Bảo an chọn bà Catherine Pollard làm lãnh đạo tạm quyền Liên Hợp Quốc",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), Hội đồng Bảo an Liên Hợp Quốc bỏ phiếu chọn bà Catherine Pollard, một quan chức cấp cao của tổ chức này, làm lãnh đạo tạm quyền. Quyết định được đưa ra sau khi Hội đồng không chọn được Tổng Thư ký chính thức mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Hội đồng Bảo an",
+   "Catherine Pollard",
+   "Tổng Thư ký"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a393304d2137d7d2",
+  "url": "https://thanhnien.vn/nguoi-chua-du-kha-nang-mua-nha-se-duoc-thue-dai-han-185261221222337337.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T22:46:00+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Người chưa đủ khả năng mua nhà sẽ được thuê dài hạn",
+  "title_vi": "Người chưa đủ khả năng mua nhà sẽ được thuê dài hạn",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, Luật Nhà ở 2026 cho phép người chưa đủ khả năng mua nhà được thuê dài hạn từ ngày 1 tháng 7 năm 2027. Nguồn nhà đến từ Quỹ nhà ở do địa phương thành lập, giá thuê do Ủy ban nhân dân cấp tỉnh quyết định và không vì lợi nhuận. Đây là cơ hội an cư cho người thu nhập thấp, nhất là người trẻ và công nhân ở đô thị lớn. Giới chuyên môn cho rằng điểm nghẽn lớn nhất vẫn là quỹ đất, vốn đầu tư và quản lý vận hành.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Nhà ở 2026",
+   "nhà ở cho thuê",
+   "người thu nhập thấp",
+   "Quỹ nhà ở"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7eb78aa43051a64c",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378909/chinese-state-think-tank-accuses-us-backed-rivals-secret-talks-over-high-seas-treaty",
+  "source_id": "scmp",
+  "published_at": "2026-12-21T22:42:02+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Chinese state think tank accuses US-backed rivals of secret talks over High Seas Treaty",
+  "title_vi": "Viện nghiên cứu Trung Quốc cáo buộc Chile và Bỉ đàm phán bí mật về Hiệp ước Biển cả",
+  "summary_vi": "Ngày 18 tháng 12, một viện nghiên cứu của chính phủ Trung Quốc cáo buộc Chile và Bỉ đàm phán bí mật để giành quyền đặt ban thư ký Hiệp ước Biển cả. Đề xuất chung này được Mỹ ủng hộ và đang cạnh tranh với thành phố Hạ Môn của Trung Quốc. Cáo buộc nằm trong báo cáo của Viện Các vấn đề Biển Trung Quốc, thuộc Bộ Tài nguyên Thiên nhiên nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Hiệp ước Biển cả",
+   "Chile",
+   "Bỉ",
+   "Hạ Môn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b0ea751079b32d96",
+  "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+  "source_id": "theverge",
+  "published_at": "2026-12-21T22:37:01+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Congress approves warrantless surveillance — but swears change is coming",
+  "title_vi": "Quốc hội Mỹ gia hạn quyền giám sát không cần lệnh tòa, hứa sẽ cải cách",
+  "summary_vi": "Rạng sáng 20 tháng 12 (giờ Mỹ), Thượng viện Mỹ thông qua việc gia hạn Điều 702 của Đạo luật Giám sát Tình báo Nước ngoài với tỷ lệ 73 phiếu thuận, 25 phiếu chống. Điều khoản này cho phép chính phủ liên bang chặn thu liên lạc của người nước ngoài mà không cần lệnh tòa. Việc gia hạn chỉ kéo dài đến giữa tháng 6 và chưa có các thay đổi mà giới bảo vệ quyền riêng tư yêu cầu. Tổng thống Donald Trump được cho là sẽ ký thành luật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "Điều 702",
+   "giám sát",
+   "quyền riêng tư",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Gia hạn luật giám sát FISA",
+  "perspectives": null
+ },
+ {
   "id": "322e2f05dfc7b1d9",
   "url": "https://thanhnien.vn/song-gio-chinh-truong-philippines-185261221203010545.htm",
   "source_id": "thanhnien",
@@ -110,10 +589,37 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLW9sMUdXXzYwWm5ORFNJcUFUa0VpXzU1amNjUjM3OE9mM0s3VUR4VFRSVlFfR2RWYjhONEVCVnJGRVRjSl9CaXpzX1NibVgtT0ZDV3U1UU1udHZmYzZmRGRSY3pyRzlLWTI1bDJLRXBvOUMyek5UZ1owUXl5WDFGakphbGVfTGt0UUpVVFJVV0tiRjd4cEpnV1h3SHhWWldwTFo1VnZFbVR1LWpuZGJ2Mw?oc=5",
     "title_orig": "Musk, SpaceX begin distributing shares to millions of children in US"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE50QzU4SjdNTEwtZE9xcW1YcEN6bGxvRm5ETG1nMmk3Wkk5YXdiX2Z2VlIwcEthRi0tRWJGaVVRSzMtTGlFTmZoa0FJQlpfbFRndmo1WXFxblVlNUZ5S01HdXlVRlM4R1lLS3JJRV9ycGxXWDZLYVh1b2VwWQ?oc=5",
+    "title_orig": "Elon Musk and SpaceX deposit shares in Trump Accounts"
    }
   ],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee920216a2dac975",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T22:04:54+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Trump imposes 100% tariff on US anthracite coal imports",
+  "title_vi": "Ông Trump áp thuế 100% với than antraxit nhập khẩu vào Mỹ",
+  "summary_vi": "Theo tin của hãng Reuters đăng ngày 22 tháng 12 (giờ Việt Nam), Tổng thống Mỹ Donald Trump áp thuế 100% đối với than antraxit nhập khẩu vào nước này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Donald Trump",
+   "thuế nhập khẩu",
+   "than antraxit",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
   "perspectives": null
  },
  {
@@ -140,6 +646,28 @@
   "perspectives": null
  },
  {
+  "id": "782a727013529cf1",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WWFZNNkFmT19PVDVSOEFZU2FVRm4wU0h5SzFsNFA3UHozMFJjaWVnVUs1bEtLRXdSeDJ1T25FRGtJSjZfRW14UVlUbDh2Q0szT1JCcW5MbUpZUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-21T22:00:00+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Japan business leaders meet with China vice premier to normalize ties",
+  "title_vi": "Lãnh đạo doanh nghiệp Nhật Bản gặp Phó Thủ tướng Trung Quốc để bình thường hóa quan hệ",
+  "summary_vi": "Theo tin của hãng Kyodo đăng ngày 22 tháng 12 (giờ Việt Nam), các lãnh đạo doanh nghiệp Nhật Bản đã gặp một Phó Thủ tướng Trung Quốc nhằm bình thường hóa quan hệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Trung Quốc",
+   "doanh nghiệp",
+   "Phó Thủ tướng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Nhật – Trung",
+  "perspectives": null
+ },
+ {
   "id": "aaa2311973508d60",
   "url": "https://tass.com/world/2239067",
   "source_id": "tass",
@@ -157,7 +685,13 @@
    "châu Âu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/my-vach-dieu-kien-dam-bao-an-ninh-cho-ukraine-20261222060004023.htm",
+    "title_orig": "Mỹ vạch điều kiện đảm bảo an ninh cho Ukraine"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -303,6 +837,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378906/spacex-launches-starship-rocket-eyeing-first-double-catch",
     "title_orig": "SpaceX launches Starship rocket eyeing first double-catch"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wissenschaft/weltall/elon-musk-spacex-faengt-untere-boosterstufe-nach-start-von-starship-rakete-auf-a-ab7b5fff-acfc-4d4f-9872-c82607666b73#ref=rss",
+    "title_orig": "Elon Musk: SpaceX fängt untere Boosterstufe nach Start von Starship-Rakete auf"
    }
   ],
   "focus": false,
@@ -1481,7 +2020,13 @@
    "máy bay không người lái"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2239079",
+    "title_orig": "NATO countries deploy anti-drone systems in Romania — Reuters"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -2422,6 +2967,73 @@
    "Mỹ",
    "Cuba",
    "CNN"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6f23499603a2f056",
+  "url": "https://vnexpress.net/vi-sao-chung-virus-sot-xuat-huyet-denv-3-tai-xuat-o-mien-nam-sau-7-nam-5158240.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-21T05:09:36+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Vì sao chủng virus sốt xuất huyết DENV-3 tái xuất ở miền Nam sau 7 năm?",
+  "title_vi": "Vì sao virus sốt xuất huyết DENV-3 tái xuất ở miền Nam sau 7 năm?",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, giải trình tự gene ghi nhận khoảng 6 đến 7 bệnh nhân sốt xuất huyết ở phía Nam nhiễm virus DENV-3, lần đầu chủng này được phát hiện trở lại sau 7 năm. Phó viện trưởng Viện Pasteur TP HCM Nguyễn Vũ Thượng cho rằng virus có thể xâm nhập từ nước ngoài hoặc đã âm thầm lưu hành ở mức thấp. Ông cảnh báo người từng nhiễm chủng khác, nếu mắc thêm DENV-3, có nguy cơ diễn tiến nặng. Tính đến giữa tháng 12, miền Nam chiếm hơn 60% số ca sốt xuất huyết cả nước, trong đó có 33 trường hợp tử vong.",
+  "category": "suc-khoe",
+  "keywords": [
+   "sốt xuất huyết",
+   "DENV-3",
+   "Viện Pasteur TP HCM",
+   "miền Nam"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a7a4ed94f5c0dd12",
+  "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-21T05:02:25+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+  "title_vi": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+  "summary_vi": "Từ ngày 28 tháng 12, gần 300 cổ phiếu trên sàn Hà Nội sẽ chuyển sang giao dịch tại Sở Giao dịch Chứng khoán TP HCM. Theo các công ty chứng khoán, việc này không tự động làm VN-Index tăng điểm, vì hệ số chia của chỉ số sẽ được điều chỉnh để bảo đảm tính liên tục. Công ty chứng khoán SHS ước tính nếu toàn bộ nhóm chuyển sàn cùng tăng 1%, các mã khác đứng giá, VN-Index chỉ tăng khoảng 0,8 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "HoSE",
+   "HNX",
+   "chuyển sàn",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "392e0ae3d1db3565",
+  "url": "https://vnexpress.net/doanh-nghiep-nhat-muon-noi-tran-gio-lam-them-5158408.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-21T05:01:39+00:00",
+  "fetched_at": "2026-12-21T23:27:56.622326+00:00",
+  "title_orig": "Doanh nghiệp Nhật muốn nới trần giờ làm thêm",
+  "title_vi": "Doanh nghiệp Nhật đề nghị nới trần giờ làm thêm",
+  "summary_vi": "Ngày 21 tháng 12, tại đối thoại giữa Tổng Liên đoàn Lao động Việt Nam và Hiệp hội Doanh nghiệp Nhật Bản, phía doanh nghiệp Nhật đề nghị xem xét lại trần giờ làm thêm. Tổng giám đốc Canon Việt Nam cho biết nhu cầu tuyển cộng dồn trong năm 2026 của công ty lên tới 40.000 người, nhưng số người nghỉ cũng tới 39.000. Theo ông, thiếu nhân công khiến Canon khó đáp ứng đơn hàng xuất khẩu khoảng 60 triệu USD. Luật hiện hành giới hạn làm thêm không quá 200 giờ mỗi năm, một số ngành được tối đa 300 giờ.",
+  "category": "kinh-te",
+  "keywords": [
+   "giờ làm thêm",
+   "doanh nghiệp Nhật Bản",
+   "Canon Việt Nam",
+   "lao động"
   ],
   "importance": 6,
   "related": [],
