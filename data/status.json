@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-21T14:27:28.712071+00:00",
+ "updated_at": "2026-12-21T14:58:22.344320+00:00",
  "run": {
-  "fetched": 425,
-  "new": 103,
-  "ranked": 103,
-  "selected": 25,
-  "summarized": 25,
+  "fetched": 410,
+  "new": 52,
+  "ranked": 52,
+  "selected": 13,
+  "summarized": 13,
   "provider": "claude_cli",
-  "source_errors": 0,
-  "merged_into_existing": 5,
+  "source_errors": 1,
+  "merged_into_existing": 4,
   "podcasts": [],
-  "duration_s": 111.1
+  "duration_s": 115.0
  },
  "source_status": {
   "vnexpress": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "tuoitre": {
    "count": 15,
