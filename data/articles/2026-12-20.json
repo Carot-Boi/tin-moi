@@ -1806,7 +1806,13 @@
    "phong tỏa"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/iran-tim-cach-vuot-qua-lenh-phong-toa-cua-my-100261221132856481.htm",
+    "title_orig": "Iran tìm cách vượt qua lệnh phong tỏa của Mỹ"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
