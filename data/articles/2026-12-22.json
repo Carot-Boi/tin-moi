@@ -1,5 +1,139 @@
 [
  {
+  "id": "9b2e75d5b67319ce",
+  "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
+  "source_id": "nikkei",
+  "published_at": "2026-12-21T19:27:30.934011+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Japan plans rapid renewable buildup to power AI data centers",
+  "title_vi": "Nhật Bản lên kế hoạch nhanh chóng mở rộng năng lượng tái tạo để cấp điện cho trung tâm dữ liệu AI",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, báo Nikkei Asia cho biết Nhật Bản lên kế hoạch nhanh chóng phát triển năng lượng tái tạo để cấp điện cho các trung tâm dữ liệu trí tuệ nhân tạo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhật Bản",
+   "năng lượng tái tạo",
+   "trung tâm dữ liệu",
+   "AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eafef50f17c19e1c",
+  "url": "https://tass.com/world/2239033",
+  "source_id": "tass",
+  "published_at": "2026-12-21T19:00:28+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "US strikes Iran-backed targets in Iraq — Axios",
+  "title_vi": "Mỹ tấn công các mục tiêu được Iran hậu thuẫn ở Iraq, theo Axios",
+  "summary_vi": "Ngày 21 tháng 12, phóng viên Barak Ravid của Axios và Kênh 12 Israel đăng trên mạng X rằng Mỹ đã tiến hành một cuộc tấn công nhằm vào các mục tiêu do Iran hậu thuẫn trên lãnh thổ Iraq. Ông dẫn lời một quan chức cấp cao Mỹ cho biết cuộc tấn công diễn ra vào thứ Hai và nhằm vào \"các phần tử Iran\", nhưng không nêu thêm chi tiết. Bộ Tư lệnh Trung tâm Mỹ chưa trả lời yêu cầu bình luận của hãng TASS.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iraq",
+   "Iran",
+   "Axios",
+   "Bộ Tư lệnh Trung tâm Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "73fc8d86c168db5f",
+  "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-21T19:00:00+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
+  "title_vi": "Trung Á đối mặt khủng hoảng nhiên liệu mùa đông do thiếu nguồn cung",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Kyrgyzstan, Tajikistan và Uzbekistan vừa đưa ra các biện pháp khẩn cấp để đối phó tình trạng thiếu nhiên liệu khi mùa đông đến. Kyrgyzstan gia hạn trợ giá xăng AI-92, dầu diesel và khí hóa lỏng để kiềm chế lạm phát. Tajikistan bỏ thuế nhập khẩu một số sản phẩm dầu khí từ ngoài khu vực thương mại tự do CIS. Uzbekistan cấm xuất khẩu xăng từ ngày 13 tháng 12 đến ít nhất cuối tháng 3 và tạm ngừng xuất khẩu khí đốt sang Trung Quốc. Nga, vốn cũng thiếu hụt nhiên liệu, đã giảm mạnh nguồn cung cho Tajikistan trong nửa cuối năm 2026.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Á",
+   "Uzbekistan",
+   "Tajikistan",
+   "Kyrgyzstan",
+   "nhiên liệu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "60c0e7ed2f2474ba",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "source_id": "theverge",
+  "published_at": "2026-12-21T19:00:00+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Anthropic debuts new models with controversial restrictions on AI research",
+  "title_vi": "Anthropic ra mô hình mới kèm hạn chế gây tranh cãi với nghiên cứu AI",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), Anthropic giới thiệu hai mô hình mới là Claude Opus 5.6 và Claude Sonnet 5.6, mô tả là các mô hình thông minh hơn cho lập trình hằng ngày và công việc chuyên môn. Trước đó vài ngày, công ty thông báo sẽ chặn mô hình hỗ trợ nhiều hình thức nghiên cứu AI hơn, bắt đầu từ lần ra mắt mô hình kế tiếp, trước hết là nghiên cứu về giai đoạn tiền huấn luyện. Đồng sáng lập Sam McCandlish cho biết mục tiêu là làm chậm một số khía cạnh của nghiên cứu và phát triển AI, trong đó có khả năng AI tự cải thiện. Quyết định bị chỉ trích rộng rãi vì giới hạn không áp dụng cho các mô hình nội bộ của công ty. Kỹ sư AI Tejas Kumar của IBM đặt câu hỏi liệu đây có phải là kiểm duyệt AI.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "nghiên cứu AI",
+   "Sam McCandlish"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b66a96a31d17e590",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-21T18:41:17+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Will Benjamin Netanyahu be able to make a comeback?",
+  "title_vi": "Ông Benjamin Netanyahu có thể trở lại nắm quyền?",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Al Jazeera đặt câu hỏi liệu ông Benjamin Netanyahu có thể trở lại hay không. Cựu thủ tướng Israel đã kêu gọi những người ủng hộ xuống đường biểu tình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Benjamin Netanyahu",
+   "Israel",
+   "biểu tình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e5461cb93e375dcb",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-21T18:30:00+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
+  "title_vi": "ExxonMobil trúng lô dầu đầu tiên của mỏ Bacalhau (Brazil) kể từ khi ngừng khai thác",
+  "summary_vi": "Tại phiên đấu giá ngày 17 tháng 12, ExxonMobil trúng lô dầu 1 triệu thùng của chính phủ Brazil từ mỏ Bacalhau, dự kiến bốc hàng ngày 28 và 29 tháng 1. Đây là lô dầu chính phủ đầu tiên của mỏ công suất 220.000 thùng mỗi ngày này kể từ khi hoạt động bị dừng ngày 18 tháng 11 do sự cố làm hỏng thiết bị trên tàu sản xuất nổi. Equinor, đơn vị vận hành, chưa thông báo thời điểm khởi động lại và từng ước tính việc ngừng kéo dài 5 đến 8 tuần. Prio cũng trúng hai trong bốn lô dầu Búzios, PetroChina và TotalEnergies mỗi bên một lô.",
+  "category": "kinh-te",
+  "keywords": [
+   "ExxonMobil",
+   "Bacalhau",
+   "Brazil",
+   "Equinor",
+   "dầu mỏ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "89133640b1555d23",
   "url": "https://tuoitre.vn/su-giup-do-cua-viet-nam-tao-tien-de-de-campuchia-co-hoa-binh-on-dinh-va-phat-trien-ngay-nay-100261221222518489.htm",
   "source_id": "tuoitre",
@@ -40,6 +174,58 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0231cf20f03a7934",
+  "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-21T18:26:21+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+  "title_vi": "Ông Trump nói Iran được trao \"giấy chứng nhận hy vọng\" sau khi dự luật ngân sách Lầu Năm Góc không được thông qua",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Tổng thống Mỹ Donald Trump chỉ trích đảng Dân chủ vì phản đối ngân sách quốc phòng thường niên 1,1 nghìn tỷ USD của Lầu Năm Góc. Phía Dân chủ đang thúc đẩy đặt giới hạn đối với cuộc chiến với Iran. Ông Trump nói Iran đã được trao \"giấy chứng nhận hy vọng\" khi dự luật cấp ngân sách không được thông qua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Iran",
+   "Lầu Năm Góc",
+   "đảng Dân chủ",
+   "ngân sách quốc phòng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "f414e41ca1871161",
+  "url": "https://tass.com/economy/2239009",
+  "source_id": "tass",
+  "published_at": "2026-12-21T18:24:32+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Russian consumers to receive gas from Kharasavey field until 2131",
+  "title_vi": "Nga khánh thành mỏ khí Kharasavey, Gazprom nói sẽ khai thác đến năm 2131",
+  "summary_vi": "Ngày 21 tháng 12, tại lễ đưa mỏ khí Kharasavey trên bán đảo Yamal vào hoạt động có Tổng thống Vladimir Putin tham dự, Giám đốc Gazprom Alexey Miller nói mỏ sẽ khai thác đến năm 2131. Theo ông, mỏ chủ yếu bảo đảm nhu cầu khí đốt và sưởi ấm cho người dân Nga vào mùa cao điểm mùa đông. Mỏ có trữ lượng khoảng 2 nghìn tỷ mét khối, công suất thiết kế 32 tỷ mét khối mỗi năm. Ông Miller cho biết toàn bộ thiết bị và phần mềm tại mỏ do doanh nghiệp Nga sản xuất.",
+  "category": "kinh-te",
+  "keywords": [
+   "Gazprom",
+   "Kharasavey",
+   "Nga",
+   "Putin",
+   "khí đốt"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
+    "title_orig": "Russia’s Putin praises giant Arctic gas field once intended for exports to China"
+   }
+  ],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -155,6 +341,28 @@
   "perspectives": null
  },
  {
+  "id": "9cff0664cd67d34b",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T18:00:52+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+  "title_vi": "Các nước NATO triển khai thiết bị chống máy bay không người lái tới Romania khi các vụ tấn công ở Biển Đen gia tăng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Reuters cho biết các đồng minh NATO triển khai thiết bị chống máy bay không người lái tới Romania khi các vụ tấn công ở khu vực Biển Đen gia tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "NATO",
+   "Romania",
+   "Biển Đen",
+   "máy bay không người lái"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "73cedc708aa84d91",
   "url": "https://www.lemonde.fr/international/article/2026/12/21/au-danemark-la-reforme-du-service-militaire-desormais-obligatoire-pour-les-femmes-n-a-pas-fait-ses-preuves_6824123_3210.html",
   "source_id": "lemonde",
@@ -213,6 +421,27 @@
    "tấn công mạng",
    "Anneli Tuominen",
    "tiền mặt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6b19aa20b87276a4",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3ZBU2hfUS1xUnl4X3U3X2JTMUh5dDJtcGVvc0k4Yl9weDUxc2pycGhEdU9tamVwV1paalVFaFV4VnpaUEMwRVN3TmxLWnkzRkFWcFdGbXNrbnFNZVJfRVhESVlEVklodTJ5akFuZUVwd3dweHhFVi1POExEcG1LRHVnWllvTFRERUNQVA?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-21T17:49:07+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Can Trump and Eisenkot turn military gains into diplomatic agreements?",
+  "title_vi": "Ông Trump và ông Eisenkot có thể biến thành quả quân sự thành thỏa thuận ngoại giao?",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, CNN đặt câu hỏi liệu ông Trump và ông Eisenkot có thể biến các thành quả quân sự thành các thỏa thuận ngoại giao hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Eisenkot",
+   "ngoại giao"
   ],
   "importance": 6,
   "related": [],
@@ -397,6 +626,27 @@
   "perspectives": null
  },
  {
+  "id": "b92a3d1ddc66fac8",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T17:19:01+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
+  "title_vi": "Tổng thống Ukraine Zelenskiy có thể đối mặt thách thức mới từ đối thủ Zaluzhnyi",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, hãng tin Reuters cho rằng Tổng thống Ukraine Volodymyr Zelenskiy có thể phải đối mặt thách thức mới từ đối thủ Valerii Zaluzhnyi. Dữ liệu cung cấp chỉ có tiêu đề, không có thêm chi tiết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Zelenskiy",
+   "Zaluzhnyi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "1f14990660c6c70a",
   "url": "https://thanhnien.vn/noi-hach-khong-dau-khi-nao-can-kiem-tra-nguy-co-ung-thu-185261221184625153.htm",
   "source_id": "thanhnien",
@@ -500,7 +750,13 @@
    "vụ nổ"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2239037",
+    "title_orig": "Serbia calls for EU to be excluded from probe into blast at defense plant"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -544,6 +800,28 @@
    "Reuters"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6bce8357ce3358dd",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-21T17:01:36+00:00",
+  "fetched_at": "2026-12-21T19:27:30.934011+00:00",
+  "title_orig": "As Trump floats invading Cuba, caution flags go up — including from Rubio",
+  "title_vi": "Ông Trump nhắc đến khả năng xâm lược Cuba, nhiều cảnh báo thận trọng xuất hiện, trong đó có từ ông Rubio",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, CNN cho biết Tổng thống Mỹ Donald Trump nhắc đến khả năng xâm lược Cuba. Nhiều cảnh báo thận trọng đã xuất hiện, kể cả từ Ngoại trưởng Marco Rubio.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Cuba",
+   "Marco Rubio",
+   "Mỹ"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -688,6 +966,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2238953",
     "title_orig": "Greenland PM says feared he might be kidnapped like Maduro"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-21/el-lider-de-groenlandia-revela-que-trazo-un-plan-de-contingencia-por-si-trump-le-capturaba-al-estilo-de-maduro-para-tomar-la-isla.html",
+    "title_orig": "El líder de Groenlandia revela que trazó un plan de contingencia por si Trump le capturaba al estilo de Maduro para tomar la isla"
    }
   ],
   "focus": false,
