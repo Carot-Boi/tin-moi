@@ -2562,7 +2562,13 @@
    "Ukraine"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Ukrainians in 'tormented city' see life upended by Russian strikes"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
