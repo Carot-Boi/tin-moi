@@ -2250,6 +2250,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/xuat-nhap-khau-viet-nam-lap-ky-luc-moi-lan-dau-cham-moc-1255-ty-usd-20261221145913679.htm",
     "title_orig": "Xuất nhập khẩu Việt Nam lập kỷ lục mới, lần đầu chạm mốc 1.255 tỷ USD"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-kim-ngach-xuat-nhap-khau-cham-moc-1255-ti-usd-nhap-sieu-uoc-7-ti-usd-100261221154044831.htm",
+    "title_orig": "Tổng kim ngạch xuất nhập khẩu chạm mốc 1.255 tỉ USD, nhập siêu ước 7 tỉ USD"
    }
   ],
   "focus": false,
@@ -6076,7 +6081,13 @@
    "Israel"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2238703",
+    "title_orig": "Iran vows decisive response to any further US strikes on its territory — MFA"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null

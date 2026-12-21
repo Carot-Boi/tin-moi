@@ -1,5 +1,587 @@
 [
  {
+  "id": "d1c6e6ae5083ff90",
+  "url": "https://vtv.vn/thu-tuong-khan-truong-tinh-chinh-bo-may-va-xay-dung-hoan-thien-cac-de-an-ve-tien-luong-viec-lam-100261221161006574.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-21T10:27:28.640045+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Thủ tướng: Khẩn trương tinh chỉnh bộ máy và xây dựng, hoàn thiện các đề án về tiền lương, việc làm",
+  "title_vi": "Thủ tướng: Khẩn trương tinh chỉnh bộ máy, hoàn thiện đề án về tiền lương, việc làm",
+  "summary_vi": "Sáng 21 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự và phát biểu tại hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của ngành Nội vụ. Theo báo cáo, số người có việc làm đạt 52,7 triệu người. Từ ngày 1 tháng 7 năm 2026, hơn 2 triệu cán bộ, công chức, viên chức và lực lượng vũ trang được tăng lương 8%, khoảng 3,53 triệu người hưởng lương hưu và trợ cấp được tăng mức hưởng 8%. Ngành Nội vụ cũng tham mưu thành lập 3 thành phố là Đồng Nai, Bắc Ninh, Quảng Ninh và 22 phường.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thủ tướng Lê Minh Hưng",
+   "Bộ Nội vụ",
+   "tiền lương",
+   "việc làm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "60aed36b3615a63b",
+  "url": "https://tuoitre.vn/chu-tich-evn-khong-muon-lam-vao-tinh-trang-an-dong-can-phai-quan-tri-chi-phi-100261221133030403.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T10:27:27.238736+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Chủ tịch EVN: Không muốn lâm vào tình trạng ăn đong, cần phải quản trị chi phí",
+  "title_vi": "Chủ tịch EVN: Cần quản trị chi phí để không lâm vào tình trạng ăn đong",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Chủ tịch Tập đoàn Điện lực Việt Nam (EVN), ông An, nhấn mạnh yêu cầu quản trị chi phí, cơ cấu lại nguồn lực và nâng cao năng suất lao động. Năm 2027, tổng vốn đầu tư của EVN dự kiến hơn 140.000 tỉ đồng, tăng khoảng 10.000 tỉ đồng. Ông cho rằng thách thức lớn nhất là nguồn vốn, khi khả năng tiếp cận tín dụng ngày càng giảm. Ông cũng cảnh báo tài chính ngành điện chưa bền vững, nếu thay đổi cơ cấu nguồn hay El Nino kéo dài thì có thể quay lại tình trạng như năm 2022.",
+  "category": "kinh-te",
+  "keywords": [
+   "EVN",
+   "cung ứng điện",
+   "vốn đầu tư",
+   "quản trị chi phí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3a51cd4227352b9a",
+  "url": "https://tuoitre.vn/vn-index-chua-dut-da-giam-hon-56-trieu-co-phieu-pnj-cho-ban-gia-san-10026122115324404.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T10:27:27.238736+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "VN-Index chưa dứt đà giảm, hơn 5,6 triệu cổ phiếu PNJ chờ bán giá sàn",
+  "title_vi": "VN-Index giảm phiên thứ năm liên tiếp, cổ phiếu PNJ dư bán giá sàn",
+  "summary_vi": "Ngày 21 tháng 12, VN-Index giảm 24,67 điểm, tương đương 1,5%, xuống 1.618,66 điểm, phiên giảm thứ năm liên tiếp. Cổ phiếu PNJ giảm hết biên độ 6,99% xuống 13.300 đồng, còn dư bán 5,6 triệu cổ phiếu tại giá sàn. Trước đó, PNJ đã tăng gần 34% trong 6 phiên từ ngày 10 đến 17 tháng 12. Thanh khoản sàn HoSE đạt hơn 14.722 tỉ đồng, trong đó giao dịch thỏa thuận hơn 4.921 tỉ đồng. Cổ phiếu VJC của Vietjet tăng 3,62%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "PNJ",
+   "chứng khoán",
+   "HoSE"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/vn-index-mat-gan-25-diem-ap-luc-ban-lan-rong-toan-thi-truong-post1155941.vnp",
+    "title_orig": "VN-Index mất gần 25 điểm, áp lực bán lan rộng toàn thị trường"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b5fe7b5826599453",
+  "url": "https://tuoitre.vn/bo-cau-hoi-diem-liet-hoc-vien-het-hoc-meo-trong-sat-hach-lai-xe-tu-2027-100261221162048311.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T10:27:27.238736+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Bỏ câu hỏi điểm liệt, học viên hết học mẹo trong sát hạch lái xe từ 2027",
+  "title_vi": "Bỏ câu hỏi điểm liệt, học viên hết học mẹo trong sát hạch lái xe từ 2027",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, từ ngày 1 tháng 1 năm 2027, kỳ sát hạch lái xe bắt buộc nhận diện điện tử đối với thí sinh. Từ ngày 1 tháng 3 năm 2027, nội dung sát hạch mới được áp dụng, bỏ câu hỏi điểm liệt trong thi lý thuyết, tăng số câu hỏi và đổi đề liên tục để hạn chế học mẹo. Bài thi trên đường của ô tô được nâng quãng đường từ 2 km lên 5 km với 12 bài thi. Các nội dung này được quy định trong Nghị định 94/2026 và các thông tư của Bộ Công an, Bộ Xây dựng.",
+  "category": "thoi-su",
+  "keywords": [
+   "sát hạch lái xe",
+   "điểm liệt",
+   "Nghị định 94/2026",
+   "giấy phép lái xe"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "83aa52726d8d2456",
+  "url": "https://tuoitre.vn/khong-nen-de-nguoi-dan-phai-go-nhieu-cua-de-chung-minh-minh-khong-no-thue-100261221161051466.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-21T10:27:27.238736+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Không nên để người dân phải gõ nhiều cửa để chứng minh mình không nợ thuế",
+  "title_vi": "Không nên để người dân phải gõ nhiều cửa để chứng minh mình không nợ thuế",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, theo Chi cục Hải quan khu vực II, hơn 70% người nộp thuế phải đến cơ quan hải quan xin xác nhận để hoàn tất thủ tục đóng mã số thuế dù không có hoạt động xuất nhập khẩu. Luật sư Trần Xoa cho rằng việc này là không hợp lý. Ông nhắc lại Công văn 5299 ngày 28 tháng 7 năm 2026 của Cục Thuế yêu cầu không bắt người nộp thuế liên hệ hải quan để xác nhận nợ. Các chuyên gia cho rằng cơ quan thuế nên chủ động khai thác dữ liệu và phối hợp với hải quan.",
+  "category": "thoi-su",
+  "keywords": [
+   "mã số thuế",
+   "Cục Thuế",
+   "hải quan",
+   "nợ thuế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "efb7d377f324a75d",
+  "url": "https://thanhnien.vn/luat-dat-dai-moi-don-gian-de-thuc-hien-bot-giay-to-cho-dan-185261221155334535.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T10:24:00+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Luật Đất đai mới: Đơn giản, dễ thực hiện, bớt giấy tờ cho dân",
+  "title_vi": "Luật Đất đai mới: đơn giản thủ tục, bớt giấy tờ cho dân",
+  "summary_vi": "Ngày 21 tháng 12, tại thành phố Huế, Báo Nông nghiệp và Môi trường phối hợp Cục Quản lý đất đai tổ chức hội thảo về Luật Đất đai năm 2026. Quốc hội đã thông qua luật sửa đổi này ngày 21 tháng 11 năm 2026. Đại diện Cục cho biết người dân không phải nộp lại giấy tờ đã có trong cơ sở dữ liệu đất đai. Khi giải quyết thủ tục, cơ quan chỉ được yêu cầu bổ sung hồ sơ một lần.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Đất đai 2026",
+   "Cục Quản lý đất đai",
+   "thủ tục hành chính",
+   "Huế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a7cb733936bb0bf2",
+  "url": "https://www.vietnamplus.vn/ceo-microsoft-keu-goi-thay-doi-cach-tiep-can-an-ninh-mang-trong-ky-nguyen-ai-post1155951.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T10:20:38+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "CEO Microsoft kêu gọi thay đổi cách tiếp cận an ninh mạng trong kỷ nguyên AI",
+  "title_vi": "CEO Microsoft kêu gọi thay đổi cách tiếp cận an ninh mạng trong kỷ nguyên AI",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Giám đốc điều hành Microsoft Satya Nadella kêu gọi thay đổi cán cân giữa tấn công và phòng thủ mạng. Ông đề xuất các phòng thí nghiệm AI cho lực lượng phòng thủ tiếp cận sớm các năng lực AI tiên tiến nhất và hạn chế đối tượng xấu sử dụng. Ông cũng đề xuất định giá theo năng lực xử lý thực tế thay cho cách tính theo số token. Theo ông, nếu không được kiểm soát, mỗi bước tiến của AI sẽ làm tăng chi phí phòng thủ cho toàn thế giới.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Microsoft",
+   "Satya Nadella",
+   "an ninh mạng",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "49610306024fc868",
+  "url": "https://www.vietnamplus.vn/buoc-tien-trong-tien-trinh-phe-chuan-hiep-dinh-bao-ho-dau-tu-giua-viet-nam-va-eu-post1155949.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T10:16:03+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Bước tiến trong tiến trình phê chuẩn Hiệp định Bảo hộ đầu tư giữa Việt Nam và EU",
+  "title_vi": "Pháp hoàn tất bước lập pháp phê chuẩn Hiệp định Bảo hộ đầu tư Việt Nam – EU",
+  "summary_vi": "Luật cho phép phê chuẩn Hiệp định Bảo hộ đầu tư giữa Việt Nam và Liên minh châu Âu, gọi tắt là EVIPA, đã có hiệu lực tại Pháp từ ngày 19 tháng 12. Luật số 2026-1193 do Tổng thống Emmanuel Macron ký ngày 17 tháng 12. Bước tiếp theo là Tổng thống Pháp ký văn kiện phê chuẩn rồi thông báo cho Hội đồng EU. Hiện 21 trong 27 nước thành viên EU đã thông báo hoàn tất phê chuẩn, và hiệp định cần đủ 27 nước mới có hiệu lực.",
+  "category": "kinh-te",
+  "keywords": [
+   "EVIPA",
+   "Pháp",
+   "Việt Nam",
+   "Liên minh châu Âu",
+   "bảo hộ đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c9f9668ff6a4fc5b",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtKNVpsOEZVMjdvTUpvZDU5cEFoY3lROHVaVGhZa01WTzB1VkZrNUJvOHViNkZOYVd1eGhrbHE4Vzk5MFJPM3JSVUhnZHZhMndBZi10T1BWSk0wd0wtUGhsN3ljRTNxemN2aXBfRVlUMEJ5bTNkTXVrczVyMVdyWjVCUGJEc21KM0VWS0NlWjZLV2ZyQ1N1NlNPY0YtY1FWalhwVFZmc1ZfVG9IT3Mtc3IyVklNZnlKRmlwTHZHZVpDUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T10:10:34+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Imperial Brands mulling sweetened $38 billion takeover bid",
+  "title_vi": "Imperial Brands cân nhắc đề nghị thâu tóm 38 tỷ USD với giá cao hơn",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, hãng Reuters cho biết Imperial Brands đang cân nhắc một đề nghị thâu tóm trị giá 38 tỷ USD đã được nâng giá. Dữ liệu chỉ có tiêu đề, không nêu thêm chi tiết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Imperial Brands",
+   "thâu tóm",
+   "38 tỷ USD"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "92e6f66bedb996cb",
+  "url": "https://tass.com/economy/2238719",
+  "source_id": "tass",
+  "published_at": "2026-12-21T10:06:12+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Share of Russian-made equipment in electric power sector reaches 81% — Novak",
+  "title_vi": "Tỷ lệ thiết bị nội địa trong ngành điện Nga đạt 81%",
+  "summary_vi": "Ngày 21 tháng 12, Phó Thủ tướng Nga Alexander Novak cho biết tỷ lệ thiết bị sản xuất trong nước trong ngành điện lực Nga là 81%. Con số này đã tăng từ 75% trong 5 năm qua và mục tiêu trong thời gian tới là 90%. Ông Novak nói tại cuộc họp Chính phủ rằng phát triển sản xuất trong nước các tuabin khí công suất lớn và hệ thống lưu trữ năng lượng là một trong những mục tiêu chính.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "ngành điện",
+   "thiết bị nội địa"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee66c6e89b033c24",
+  "url": "https://tass.com/economy/2238715",
+  "source_id": "tass",
+  "published_at": "2026-12-21T10:03:44+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Capacity of renewable energy sources in Russia reaches 10 GW — Novak",
+  "title_vi": "Công suất năng lượng tái tạo của Nga đạt 10 GW",
+  "summary_vi": "Ngày 21 tháng 12, Phó Thủ tướng Nga Alexander Novak cho biết công suất lắp đặt của các nguồn năng lượng tái tạo trong hệ thống điện Nga đạt 10 GW, chiếm 3,5% tổng công suất phát điện. Ông phát biểu tại cuộc họp Chính phủ. Nga dự kiến xây dựng khoảng 17 GW công suất phát điện từ năng lượng tái tạo đến năm 2042.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "năng lượng tái tạo",
+   "Alexander Novak"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de9f2de840d60f6d",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-tuc-lan-toa-hinh-anh-nguoi-chien-sy-sao-vuong-trong-long-nhan-dan-post1155947.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T10:02:05+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tiếp tục lan tỏa hình ảnh người chiến sỹ “Sao vuông” trong lòng nhân dân",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tiếp tục lan tỏa hình ảnh người chiến sỹ “Sao vuông” trong lòng nhân dân",
+  "summary_vi": "Chiều 21 tháng 12, tại Hà Nội, Quân ủy Trung ương và Bộ Quốc phòng tổ chức Lễ đón nhận Huân chương Quân công hạng Nhất và gặp mặt điển hình tiên tiến lực lượng dân quân tự vệ. Tổng Bí thư, Chủ tịch nước Tô Lâm dự và phát biểu. Ông nhấn mạnh phát huy vai trò nòng cốt của dân quân tự vệ trong xây dựng cơ sở chính trị địa phương vững mạnh và xây dựng “thế trận lòng dân”. Sự kiện diễn ra nhân dịp kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "dân quân tự vệ",
+   "Quân ủy Trung ương",
+   "Huân chương Quân công"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e914e2c72a6319a3",
+  "url": "https://thanhnien.vn/don-tap-kich-cua-nga-kich-no-hang-nghin-bom-ten-lua-cua-ukraine-185261221155520441.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T10:01:00+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Đòn tập kích của Nga kích nổ hàng nghìn bom, tên lửa của Ukraine",
+  "title_vi": "Đòn tập kích của Nga kích nổ hàng nghìn bom, tên lửa của Ukraine",
+  "summary_vi": "Ngày 17 tháng 12, trang tin điều tra Slidstvo của Ukraine dẫn hồ sơ tòa án cho biết hơn 200 tên lửa, 3.200 quả bom hàng không và 58,5 tấn chất nổ bị phá hủy trong các vụ nổ kho hàng ngày 28 tháng 8 tại làng Myla, gần Kyiv. Các vụ nổ xảy ra sau cuộc tấn công bằng máy bay không người lái của Nga vào một nhà kho từng chứa rau củ. Giới chức Ukraine nói 35 người thiệt mạng, 21 người bị thương và một người mất tích. Nghi phạm duy nhất là trung tá Pavlo Kulikov của đơn vị đặc nhiệm Alpha thuộc Cơ quan An ninh Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Myla",
+   "Kyiv",
+   "kho đạn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "c8e2c8e99a014e91",
+  "url": "https://www.lemonde.fr/idees/article/2026/12/21/israel-la-fuite-en-avant-de-benyamin-netanyahou_6824063_3232.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-21T10:00:08+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Israël : la fuite en avant de Benyamin Nétanyahou",
+  "title_vi": "Israel: Ông Netanyahu tiếp tục đẩy căng tình hình sau bầu cử",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, báo Le Monde cho rằng cựu Thủ tướng Israel Benjamin Netanyahu không chấp nhận việc đa số cử tri bác bỏ ông trong cuộc bầu cử ngày 27 tháng 10. Theo báo này, ông muốn lấy lại thế trên đường phố. Những xáo trộn ở Tel Aviv hôm thứ Bảy, tức ngày 20 tháng 12, cho thấy canh bạc này rất nguy hiểm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Netanyahu",
+   "Tel Aviv",
+   "bầu cử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9be20b1ff7c606ef",
+  "url": "https://thanhnien.vn/chinh-phu-moi-cua-israel-doi-hamas-giai-giap-trong-3-thang-185261221165547616.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T09:59:00+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Chính phủ mới của Israel đòi Hamas giải giáp trong 3 tháng",
+  "title_vi": "Chính phủ mới của Israel đòi Hamas giải giáp trong 3 tháng",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, chính phủ mới của Israel đã đặt thời hạn 3 tháng để Hamas giải giáp. Báo đưa tin nếu không, Hamas sẽ phải đối diện với mọi tình huống có thể xảy ra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Hamas",
+   "giải giáp"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c75127b19ccbd086",
+  "url": "https://dantri.com.vn/thoi-su/thu-tuong-bo-nhiem-lai-2-thu-truong-bo-cong-an-20261221165059078.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-21T09:57:15+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Thủ tướng bổ nhiệm lại 2 Thứ trưởng Bộ Công an",
+  "title_vi": "Thủ tướng bổ nhiệm lại 2 Thứ trưởng Bộ Công an",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Thủ tướng Lê Minh Hưng ký quyết định bổ nhiệm lại Thượng tướng Lê Văn Tuyến và Thượng tướng Nguyễn Văn Long giữ chức Thứ trưởng Bộ Công an. Hai quyết định số 2555 và 2556 có hiệu lực từ ngày 17 tháng 1 năm 2027. Cả hai ông đều giữ chức Thứ trưởng từ tháng 1 năm 2022.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Công an",
+   "Thứ trưởng",
+   "Lê Văn Tuyến",
+   "Nguyễn Văn Long"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2e370a2f9e4f77ab",
+  "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+  "source_id": "npr",
+  "published_at": "2026-12-21T09:51:22+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "3 people survive U.S. strike on boat in Eastern Pacific",
+  "title_vi": "Ba người sống sót sau vụ Mỹ tấn công xuồng ở Đông Thái Bình Dương",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, ba người đã sống sót sau vụ tấn công quân sự mới nhất của Mỹ nhằm vào các xuồng nhỏ ở Đông Thái Bình Dương và Caribe. Chính quyền Tổng thống Trump cho biết các vụ tấn công tương tự đã khiến ít nhất 260 người bị gọi là “khủng bố ma túy” thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Đông Thái Bình Dương",
+   "Caribe",
+   "tấn công xuồng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "32e2bb2ec211bd21",
+  "url": "https://www.spiegel.de/ausland/polen-will-mutmasslich-russischen-brandanschlag-verhindert-haben-a-c129f384-bf16-4d7f-8aaa-73760c5434e3#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-21T09:51:00+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Polen will mutmaßlich russischen Brandanschlag verhindert haben",
+  "title_vi": "Ba Lan nói đã ngăn chặn vụ phóng hỏa nghi do Nga đứng sau",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, nhiều người ở Ba Lan bị bắt vì kế hoạch phóng hỏa một kho lốp xe dành cho quân đội Ukraine. Theo Warsaw, những người này hành động theo chỉ đạo của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ba Lan",
+   "Nga",
+   "Ukraine",
+   "phóng hỏa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "dfed6c786a17f185",
+  "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+  "source_id": "france24",
+  "published_at": "2026-12-21T09:50:55+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+  "title_vi": "Lebanon bắt cựu tư lệnh quân đội và ba quan chức cấp cao vụ nổ cảng Beirut",
+  "summary_vi": "Ngày 21 tháng 12, giới chức Lebanon bắt bốn quan chức cấp cao, gồm cựu tư lệnh quân đội Jean Kahwaji, liên quan vụ nổ cảng Beirut năm 2020. Nguồn tư pháp cho AFP biết cựu giám đốc tình báo và hai cựu tướng cũng bị bắt. Vụ nổ ngày 4 tháng 8 năm 2020 làm hơn 220 người chết và hơn 6.500 người bị thương. Tuần trước, thẩm phán Tarek Bitar đã triệu tập 30 người, trong đó có cựu Thủ tướng Hassan Diab. Đến nay chưa ai bị trừng phạt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "vụ nổ cảng Beirut",
+   "Jean Kahwaji",
+   "Tarek Bitar"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html",
+    "title_orig": "Explosion dans le port de Beyrouth : quatre hauts gradés arrêtés ; l’enquête relancée après des années de blocage"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9112da0034984ee",
+  "url": "https://dantri.com.vn/bat-dong-san/tin-vui-cho-nguoi-chua-du-tien-mua-nha-o-20261221160646501.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-21T09:45:12+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Tin vui cho người chưa đủ tiền mua nhà ở",
+  "title_vi": "Người chưa đủ tiền mua nhà sẽ được thuê nhà dài hạn từ Quỹ nhà ở",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, từ ngày 1 tháng 7 năm 2027, người gặp khó khăn về nhà ở có thể thuê nhà dài hạn từ Quỹ nhà ở do địa phương thành lập, giá thuê theo nguyên tắc không vì lợi nhuận. Quy định nằm trong Luật Nhà ở 2026, được Quốc hội thông qua ngày 21 tháng 11. Người thuê phải có quốc tịch Việt Nam và khó khăn về nhà ở. Người có công, thân nhân liệt sĩ, người khuyết tật, hộ nghèo được ưu tiên trước. Nếu số đăng ký vượt số nhà thì bốc thăm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Luật Nhà ở 2026",
+   "Quỹ nhà ở",
+   "nhà cho thuê"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "58432417eb0303fe",
+  "url": "https://dantri.com.vn/the-gioi/ro-tin-nga-dua-ten-lua-tang-hinh-gia-re-tham-chien-buoc-dot-pha-cong-nghe-20261219112441747.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-21T09:42:50+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Rộ tin Nga đưa tên lửa tàng hình giá rẻ tham chiến: Bước đột phá công nghệ",
+  "title_vi": "Tin Nga đưa tên lửa hành trình giá rẻ Filin vào chiến đấu",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, hãng tin nhà nước Ukraine Ukrinform đưa tin ngày 13 tháng 10 rằng Nga đã đưa vào chiến đấu tên lửa hành trình giá rẻ Filin, tầm bắn 1.200 km, tốc độ tới 800 km/h. Theo Ukrinform, tên lửa được sử dụng từ cuối mùa hè năm 2026. Loại tên lửa này do công ty NPO Molniya, thuộc Tập đoàn Kalashnikov, phát triển. Một chuyên gia quân sự Nga cho rằng vũ khí giá rẻ phù hợp với cuộc chiến tiêu hao kéo dài.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Filin",
+   "tên lửa hành trình",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "1eda458907041e10",
+  "url": "https://thanhnien.vn/giao-vien-mam-non-tu-thuc-duoc-ho-tro-toi-thieu-800000-dong-thang-185261221161830638.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T09:39:00+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
+  "title_vi": "Giáo viên mầm non tư thục được hỗ trợ tối thiểu 800.000 đồng/tháng",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Chính phủ ban hành Nghị định 443/2026 sửa đổi Nghị định 105/2020 về chính sách phát triển giáo dục mầm non. Từ ngày 1 tháng 2 năm 2027, giáo viên đủ điều kiện tại cơ sở mầm non dân lập, tư thục được hỗ trợ tối thiểu 800.000 đồng mỗi tháng. Nghị định cũng nâng mức hỗ trợ tiền ăn trưa cho trẻ thuộc diện hưởng chính sách từ 160.000 đồng lên 360.000 đồng mỗi trẻ mỗi tháng, tối đa 9 tháng mỗi năm học.",
+  "category": "thoi-su",
+  "keywords": [
+   "giáo viên mầm non",
+   "Nghị định 443/2026",
+   "tư thục",
+   "hỗ trợ tiền ăn trưa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3f4b1471c038b0c",
+  "url": "https://www.vietnamplus.vn/siet-trach-nhiem-go-vuong-mat-bang-de-tang-toc-giai-ngan-von-dau-tu-cong-post1155935.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T09:38:18+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Siết trách nhiệm, gỡ vướng mặt bằng để tăng tốc giải ngân vốn đầu tư công",
+  "title_vi": "Siết trách nhiệm, gỡ vướng mặt bằng để tăng tốc giải ngân vốn đầu tư công",
+  "summary_vi": "Theo báo cáo của Bộ Tài chính ngày 15 tháng 12 năm 2026, đến hết ngày 10 tháng 12 cả nước giải ngân 841.959,5 tỉ đồng vốn đầu tư công, đạt 86,9% kế hoạch Thủ tướng giao. Hà Nội dẫn đầu với 143.837,5 tỉ đồng, đạt 115,7% kế hoạch. Vốn ngân sách trung ương mới đạt 69,4%, vốn chương trình mục tiêu quốc gia đạt 32,7%. Còn gần 126.830 tỉ đồng cần giải ngân. Bài nhấn mạnh bài học về mặt bằng, vật liệu và trách nhiệm người đứng đầu cho năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "giải ngân đầu tư công",
+   "Bộ Tài chính",
+   "giải phóng mặt bằng",
+   "2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44aa50943472ca74",
+  "url": "https://tass.com/emergencies/2238697",
+  "source_id": "tass",
+  "published_at": "2026-12-21T09:37:28+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Heavy rains in Ecuador claim 85 lives, affect over 307,000 others since late August",
+  "title_vi": "Mưa lớn ở Ecuador làm 85 người chết kể từ cuối tháng 8",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Ban Quản lý rủi ro Ecuador cho biết từ ngày 29 tháng 8 đến 20 tháng 12, mưa lớn làm 85 người chết, 4 người mất tích và khoảng 307.000 người bị ảnh hưởng. Tỉnh Manabi có 32 người chết. Hơn 79.000 ngôi nhà bị hư hại và 311 nhà bị phá hủy. Chính phủ ban bố tình trạng khẩn cấp 90 ngày trên toàn quốc từ ngày 13 tháng 12. Mưa lớn được cho là do hiện tượng El Nino.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "mưa lớn",
+   "El Nino",
+   "tình trạng khẩn cấp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d76905d0af6196f0",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Canada-Says-New-Oil-Pipeline-Is-Critical-to-National-Security.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-21T09:30:00+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Canada Says New Oil Pipeline Is Critical to National Security",
+  "title_vi": "Canada: Đường ống dẫn dầu mới có vai trò then chốt với an ninh quốc gia",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Bộ trưởng Năng lượng và Tài nguyên thiên nhiên Canada Tim Hodgson nói với BBC rằng đường ống dẫn dầu mới Pacific Link là dự án then chốt về thống nhất quốc gia, độc lập kinh tế và an ninh quốc gia. Đường ống công suất 1 triệu thùng mỗi ngày sẽ đưa dầu từ Alberta ra bờ biển British Columbia, giúp tăng xuất khẩu sang châu Á và giảm phụ thuộc vào Mỹ. Canada đặt mục tiêu phê duyệt dự án trước tháng 9 năm 2027. Dự án còn vướng các vụ kiện của các cộng đồng bản địa, nhưng ông Hodgson khẳng định chính phủ sẽ không từ bỏ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Canada",
+   "Pacific Link",
+   "đường ống dẫn dầu",
+   "Alberta"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "61c91f5bf74acf2b",
+  "url": "http://www.asahi.com/articles/ASVDP32ZZVDPULFA003M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-21T09:27:14+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "洋上風力「重点地域」新設、次世代太陽電池を集中導入 政府GX戦略",
+  "title_vi": "Nhật Bản lập khu vực trọng điểm điện gió ngoài khơi, đẩy mạnh pin mặt trời thế hệ mới",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, báo Asahi Shimbun đưa tin chính phủ Nhật Bản, trong chiến lược chuyển đổi xanh, sẽ lập các khu vực trọng điểm cho điện gió ngoài khơi. Chính phủ cũng sẽ tập trung triển khai pin mặt trời thế hệ mới.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Nhật Bản",
+   "điện gió ngoài khơi",
+   "pin mặt trời",
+   "chuyển đổi xanh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "fd2719aa0699ee1f",
   "url": "https://thanhnien.vn/saigon-coop-doi-moi-mo-hinh-logistics-ban-le-van-hanh-trung-tam-phan-phoi-mien-trung-185261221155020033.htm",
   "source_id": "thanhnien",
@@ -16,6 +598,29 @@
    "Gia Lai"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9ca05e6281ccdf55",
+  "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+  "source_id": "france24",
+  "published_at": "2026-12-21T09:21:16+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Emmanuel Macron to visit soldiers in Lebanon",
+  "title_vi": "Tổng thống Pháp Macron thăm binh sĩ Pháp tại Lebanon",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, Tổng thống Pháp Emmanuel Macron sắp tới Lebanon để thăm lực lượng gìn giữ hòa bình của Pháp. Khoảng 700 binh sĩ Pháp đang phục vụ trong lực lượng gìn giữ hòa bình của Liên Hợp Quốc. Chuyến thăm diễn ra sau cuối tuần người ủng hộ Hezbollah tổ chức cuộc tập hợp lớn nhất trong nhiều tuần tại thủ đô Beirut, khiến một người ủng hộ thiệt mạng và nhiều người bị thương. Hezbollah sau đó tuyên bố sẽ không bị kéo vào bất ổn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Macron",
+   "Lebanon",
+   "Hezbollah",
+   "Beirut",
+   "gìn giữ hòa bình"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -41,6 +646,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98df006c888f1fcc",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0UzOGhrRzY4UDQ1UXg5Y0hkcWdfbmZ5YTVsdXNVdUhlWGhRNkw3LTVJOU13TEpmek5LLTVnYkZlclNfazJfejFtNHJ3UUtUQlE5d2w1a3lCWk5QVUVGVzk5Vkt2R2tjZTVCV1NKd29qV2RELTN0bW1iMTllZGNvWi1pRnhrNVl6TEdsczRYTTBwQ0lUbDF0QUlUX20waTVlU1c1Z2R2SjRfMXdrQXFzQ0M1X2N4a0FIOGtBZnhEbi00SFBTNVB6MQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T09:19:41+00:00",
+  "fetched_at": "2026-12-21T10:27:27.238736+00:00",
+  "title_orig": "Ukraine regains another 100 sq km on east front, senior commander says",
+  "title_vi": "Ukraine tiếp tục giành lại 100 km vuông ở mặt trận phía đông",
+  "summary_vi": "Theo tin đăng ngày 21 tháng 12, một chỉ huy cấp cao của Ukraine cho biết lực lượng Ukraine đã giành lại thêm 100 km vuông ở mặt trận phía đông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "mặt trận phía đông",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -1168,7 +1794,13 @@
    "Mỹ"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/politics/article/3378860/verbal-slip-or-signal-xi-trumps-made-china-chips-remark-unsettles-taipei",
+    "title_orig": "Verbal slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -3908,6 +4540,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/openai-dung-mo-hinh-ai-vi-len-ke-hoach-tu-tao-con-gai-va-to-chuc-dam-cuoi-20261221142628177.htm",
     "title_orig": "OpenAI dừng mô hình AI vì lên kế hoạch \"tự tạo con gái và tổ chức đám cưới\""
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ai-tu-xay-the-gioi-ao-to-chuc-dam-cuoi-tap-the-openai-phai-dung-thu-nghiem-100261221154233158.htm",
+    "title_orig": "AI tự xây thế giới ảo, tổ chức 'đám cưới tập thể', OpenAI phải dừng thử nghiệm"
    }
   ],
   "focus": false,
@@ -6579,6 +7216,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
     "title_orig": "US Senate passes chip export controls amid Nvidia scandal"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
+    "title_orig": "US Senate passes AI chip export control bill in wake of Nvidia scandal"
    }
   ],
   "focus": false,
