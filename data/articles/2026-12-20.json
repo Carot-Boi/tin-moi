@@ -390,6 +390,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/no-xe-gan-tehran-chuyen-gia-cap-cao-iran-nghi-thiet-mang-20261221084451511.htm",
     "title_orig": "Nổ xe gần Tehran, \"chuyên gia cấp cao\" Iran nghi thiệt mạng"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2239055",
+    "title_orig": "Sunday's car explosion near Tehran kills two tech company employees"
    }
   ],
   "focus": false,
@@ -1655,7 +1660,13 @@
    "Reuters"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "UN food agency scales up efforts to prevent famine in South Sudan"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null

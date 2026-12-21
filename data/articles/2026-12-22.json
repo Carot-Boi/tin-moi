@@ -1,5 +1,290 @@
 [
  {
+  "id": "b5a645e2c29bbb38",
+  "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales",
+  "source_id": "nikkei",
+  "published_at": "2026-12-21T21:27:34.031762+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "BYD brings Shark hybrid pickup to China to rekindle domestic sales",
+  "title_vi": "BYD đưa bán tải hybrid Shark về Trung Quốc để vực dậy doanh số nội địa",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, hãng xe BYD đưa mẫu bán tải hybrid Shark vào thị trường Trung Quốc nhằm vực dậy doanh số trong nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "BYD",
+   "bán tải Shark",
+   "xe hybrid",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a462785da8b9994f",
+  "url": "https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining",
+  "source_id": "nikkei",
+  "published_at": "2026-12-21T21:27:34.031762+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Vietnam's rise and food heritage fuel surge in fine dining",
+  "title_vi": "Đà vươn lên của Việt Nam và di sản ẩm thực thúc đẩy làn sóng ẩm thực cao cấp",
+  "summary_vi": "Theo tin của Nikkei Asia đăng ngày 22 tháng 12 năm 2026, đà vươn lên của Việt Nam cùng di sản ẩm thực đang thúc đẩy sự bùng nổ của loại hình ẩm thực cao cấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "ẩm thực cao cấp",
+   "di sản ẩm thực"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5d8aee10af719de5",
+  "url": "https://elpais.com/ciencia/2026-12-21/lanzamiento-de-starship-de-spacex-el-reto-de-elon-musk.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-21T21:22:03+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Directo | SpaceX atrapa el propulsor de Starship y mantiene vivo el gran reto espacial de Elon Musk",
+  "title_vi": "SpaceX bắt được tầng đẩy Starship, giữ vững thử thách không gian lớn của Elon Musk",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, SpaceX đã bắt được tầng đẩy của Starship, tên lửa lớn nhất lịch sử, trong một chuyến bay thử mang tính quyết định. Mục tiêu tiếp theo là bắt cả tàu vũ trụ trong ngày thứ Ba, 22 tháng 12, sau 22 giờ rưỡi bay.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "SpaceX",
+   "Starship",
+   "Elon Musk",
+   "tên lửa"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thử nghiệm Starship",
+  "perspectives": null
+ },
+ {
+  "id": "117ffaba2214da21",
+  "url": "https://en.yna.co.kr/view/AEN20261222000400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-21T21:19:31+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "(URGENT) N. Korea wraps up 4-day party meeting, makes no mention of policy toward S. Korea, U.S.",
+  "title_vi": "Triều Tiên bế mạc họp đảng 4 ngày, không nhắc đến chính sách với Hàn Quốc và Mỹ",
+  "summary_vi": "Theo tin khẩn đăng ngày 22 tháng 12 của hãng thông tấn Yonhap, Triều Tiên đã kết thúc cuộc họp đảng kéo dài 4 ngày. Cuộc họp không đề cập đến chính sách đối với Hàn Quốc và Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "họp đảng",
+   "Hàn Quốc",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Họp đảng Triều Tiên",
+  "perspectives": null
+ },
+ {
+  "id": "1e1674f2d451bc32",
+  "url": "https://en.yna.co.kr/view/AEN20261222000300315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-21T21:15:44+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "(URGENT) N. Korea's Kim vows to strengthen nuclear posture in key party meeting",
+  "title_vi": "Ông Kim Jong Un cam kết tăng cường thế trận hạt nhân tại cuộc họp đảng quan trọng",
+  "summary_vi": "Theo tin khẩn đăng ngày 22 tháng 12 của hãng thông tấn Yonhap, nhà lãnh đạo Triều Tiên Kim Jong Un cam kết tăng cường thế trận hạt nhân tại một cuộc họp quan trọng của đảng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Kim Jong Un",
+   "vũ khí hạt nhân",
+   "họp đảng"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Họp đảng Triều Tiên",
+  "perspectives": null
+ },
+ {
+  "id": "b525b6a1b4b34bd4",
+  "url": "https://tass.com/world/2239059",
+  "source_id": "tass",
+  "published_at": "2026-12-21T21:13:51+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Poland’s top diplomat makes case for Ukrainian troops at proposed European legion",
+  "title_vi": "Ngoại trưởng Ba Lan đề xuất đưa quân nhân Ukraine vào quân đoàn châu Âu",
+  "summary_vi": "Theo tin của hãng thông tấn Nga TASS đăng ngày 22 tháng 12 năm 2026, Ngoại trưởng Ba Lan Radoslaw Sikorski đề xuất tuyển quân nhân Ukraine cho một quân đoàn châu Âu có thể được thành lập. Trả lời báo Gazeta Wyborcza, ông nói muốn họ gia nhập quân đoàn này hơn là đi tìm việc ở nơi khác. Theo ông, một số quân nhân Ukraine có thể tham gia các lực lượng vũ trang châu Âu sau khi chiến sự với Nga kết thúc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ba Lan",
+   "Radoslaw Sikorski",
+   "quân đoàn châu Âu",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "34e3775aa32b6819",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTVOSURxaUkwNkotc0JZWUU2S3JTWGFpS1ZzSHV5OHczZDhCWmR0dUYtX2tyaFlmRkwzMUVqWjlmbk5BaFhEVWJhUzR0UXcwYVlzb2paQzZnRVVJZzduVTFXV3RUUlZFaHFKTVZpRl9yZUdFMnhPemh1WFozdkhxWWh2cXpncEpQWkN4WFhtdGlTT0lPOHZtYUlIblozc2UzWHQ0anRCYzVFaXNYdDlPbEtDNDZ4UXYzaFFZ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-21T21:08:27+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 22/12: Xăng E10, xăng E5, dầu diesel bao nhiêu một lít?",
+  "title_vi": "Giá xăng dầu ngày 22/12: Xăng E10, E5 và dầu diesel bao nhiêu một lít?",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, bài báo đề cập giá mỗi lít xăng E10, xăng E5 và dầu diesel trong nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "1b64aec6b9899487",
+  "url": "https://www.spiegel.de/ausland/aserbaidschan-journalist-in-u-haft-gestorben-a-5da5d315-fec5-4c42-a52e-8c55b22cb9db#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-21T21:08:00+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Aserbaidschan: Journalist in U-Haft gestorben",
+  "title_vi": "Azerbaijan: Một nhà báo chết trong khi bị tạm giam",
+  "summary_vi": "Theo tin của Der Spiegel đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), một nhà báo có quan điểm phê phán chính phủ đã chết trong một nhà tù ở Azerbaijan. Tờ báo cho biết quốc gia do chính quyền chuyên chế điều hành này nhiều năm qua đã gia tăng siết tự do báo chí.",
+  "category": "the-gioi",
+  "keywords": [
+   "Azerbaijan",
+   "nhà báo",
+   "tạm giam",
+   "tự do báo chí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "02110a468e860525",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-21T21:00:00+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
+  "title_vi": "Các tập đoàn dầu khí lớn thận trọng chi tiêu dù lãi kỷ lục năm 2026",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các tập đoàn ExxonMobil, Chevron, BP, Shell và TotalEnergies cho biết gần như không tăng ngân sách năm 2027, dù thu về lượng tiền mặt dồi dào. Họ tiếp tục ưu tiên giảm nợ và chi trả cho cổ đông. Theo dự báo do LSEG tổng hợp, tổng lợi nhuận của 5 tập đoàn năm 2026 có thể đạt 178,5 tỷ USD, gấp đôi năm trước. Giá dầu Brent năm 2026 trung bình 100 USD một thùng, sau khi chiến tranh với Iran làm nghẽn nguồn cung qua eo biển Hormuz.",
+  "category": "kinh-te",
+  "keywords": [
+   "tập đoàn dầu khí",
+   "giá dầu Brent",
+   "lợi nhuận kỷ lục",
+   "eo biển Hormuz"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "729e13a2a57c5161",
+  "url": "https://tass.com/world/2239057",
+  "source_id": "tass",
+  "published_at": "2026-12-21T20:57:28+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Iran to raise issue of UAE participation in aggression against it at UN Security Council",
+  "title_vi": "Iran sẽ nêu tại Hội đồng Bảo an việc UAE tham gia tấn công nước này",
+  "summary_vi": "Theo tin ngày 21 tháng 12 từ Tehran, Thứ trưởng Ngoại giao Iran Kazem Gharibabadi cho biết nước này sẽ đưa ra Hội đồng Bảo an Liên Hợp Quốc việc Các Tiểu vương quốc Ả Rập Thống nhất (UAE) tham gia hành động quân sự của Mỹ và Israel chống Iran. Ông dẫn sự thừa nhận công khai của cựu tư lệnh không quân UAE, hiện là cố vấn cho chính quyền Tổng thống nước này. Iran tuyên bố bảo lưu quyền đáp trả và yêu cầu UAE bồi thường thiệt hại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "UAE",
+   "Hội đồng Bảo an",
+   "Kazem Gharibabadi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "1d1443ad36a5f00f",
+  "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+  "source_id": "theverge",
+  "published_at": "2026-12-21T20:50:41+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+  "title_vi": "NASA công bố những bức ảnh cuối cùng từ tàu quỹ đạo sao Hỏa Odyssey",
+  "summary_vi": "Ngày 7 tháng 12 năm 2026, NASA đã gửi lệnh kết thúc sứ mệnh của tàu quỹ đạo Mars Odyssey, sau 25 năm hoạt động quanh sao Hỏa khi tàu gần cạn nhiên liệu. Cơ quan này đã công bố những bức ảnh đen trắng cuối cùng tàu gửi về, trong đó có hố Gale, nơi xe tự hành Curiosity hạ cánh năm 2012. Odyssey đã chụp hơn 1,5 triệu ảnh và từng làm trạm chuyển tiếp liên lạc giữa các xe tự hành với Trái Đất.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "NASA",
+   "Mars Odyssey",
+   "sao Hỏa",
+   "Curiosity"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5de453b87fbdc646",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-21T20:50:13+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Egyptian music legend Mohamed Mounir dies at 72",
+  "title_vi": "Huyền thoại âm nhạc Ai Cập Mohamed Mounir qua đời ở tuổi 72",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, huyền thoại âm nhạc Ai Cập Mohamed Mounir, người được gọi là \"El Malik\" (Nhà vua), đã qua đời ở tuổi 72.",
+  "category": "giai-tri",
+  "keywords": [
+   "Mohamed Mounir",
+   "Ai Cập",
+   "âm nhạc",
+   "qua đời"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "956fba0c111f15ed",
+  "url": "https://www.scmp.com/news/world/europe/article/3378904/eu-hits-china-wto-challenge-over-retaliatory-duties-european-dairy-products",
+  "source_id": "scmp",
+  "published_at": "2026-12-21T20:48:24+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "EU hits China with WTO challenge over ‘retaliatory’ duties on European dairy products",
+  "title_vi": "EU kiện Trung Quốc ra WTO vì thuế \"trả đũa\" với sản phẩm sữa châu Âu",
+  "summary_vi": "Ngày 21 tháng 12, Liên minh châu Âu (EU) khởi kiện Trung Quốc tại Tổ chức Thương mại Thế giới (WTO) về thuế đánh vào một số sản phẩm sữa châu Âu. EU cho rằng các mức thuế này vô căn cứ và mang tính trả đũa. Theo Ủy ban châu Âu, mức thuế tới 11,7% mà Bắc Kinh áp dụng từ tháng 2 không phù hợp với quy tắc thương mại quốc tế.",
+  "category": "kinh-te",
+  "keywords": [
+   "EU",
+   "Trung Quốc",
+   "WTO",
+   "thuế sản phẩm sữa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "407a937ed23c2383",
   "url": "https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think",
   "source_id": "nikkei",
@@ -12,6 +297,28 @@
   "keywords": [
    "Nhật Bản",
    "chi tiêu quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "eea02f5d3c9bec37",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzY5dWRPZlZiWDExM2JlUzVCZVl4YTlsQ1FKSEIwOU44bU5SMEpGa29ZRFN4Tjd3bW5aXzhrcGF3Zi0xV0lwb2EySFJHTnRfZDBIeG56UVlLY0dsbEpCY0Q5S2VQSlZld05kRkY2VlZOU0U5VVBaWElmYzBNSFdCb1BudjA3cVFwVF9LZGoyUHJDdmJ5S1hiSEFKalpXUVVBMGNYcjI2ci1Kd0M0VmVmNHB6bmxkOGV3Q1E?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T20:16:24+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments",
+  "title_vi": "Ai Cập phát hiện các quan tài đá liên quan đến vị hoàng tử từng phục dựng di tích cổ",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), các nhà khảo cổ Ai Cập đã tìm thấy những quan tài đá có liên hệ với một hoàng tử từng phục dựng các công trình cổ.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Ai Cập",
+   "khảo cổ",
+   "quan tài đá",
+   "hoàng tử"
   ],
   "importance": 5,
   "related": [],
@@ -111,7 +418,13 @@
    "Mỹ Latinh"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVljWHlha0tkU0dlcjcxX1lqWmxzMkt4b1dSd3B3aEgwNEJFc1hqcG5KZmlKak0tT0Zqd3lvWTR3QUFudkdUaVQ2aDJnZ1lPdXNnMXJCcFFKVThMQTU1bGNfS0NWZlhZOWR4b3YtV19scDBhSFQwRnRkLWJINkdxOFA1NjZ5WVQzLVQ0VHowLW44VTNLZExxRmg5TnEtdXZkRFdqUE5JNjY?oc=5",
+    "title_orig": "US revokes visas of 9 Latin Americans accused of helping China undermine American interests"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -334,7 +647,13 @@
    "mô hình 3D"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1JwZjcybVR4enMxUXpNS0xrbExRbTdkUmpfOUotVWc2aXVFUFQ1U1RYUTMyREVBOTZORTFZSUZjbFRxOEVaYjM5aEwyZTF1NENQdHZ6MEo5LVhfYWw4TERId2dZc2JFM1VobGVHc0R3SVRpY05UdEhMeWRWYm5XYmF4ZDFyR3NoMzhfR3J5RUsyRS16QnBoOUF0bF9RTEFkd29LUWhYZmhWZw?oc=5",
+    "title_orig": "Anthropic launches Claude 5.6 models with tighter safeguards"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -403,6 +722,72 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9791d400ef5f8e2d",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZG1hdXlscWgyS0xFZnpWUkFlRzZlVjNmZTZaV3p0aVBtZDVnZHVzR0dsRVJOVHZSU2piaEhVbElLZk02V1pYajV3azBrTzY1OVV5Q1VIT1BmT0VXV05NS2FjY1VrUmc0QUd5SzVNNGMxYzVIc012N00wNVYyanl2dVd1WXhSQzk2aU9fcHhzc3dBdnRCYlJ4dmhCR1N1cmRVQXdweUpBVUJ1LXE5RVBF?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-21T19:19:51+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
+  "title_vi": "Quốc hội Mỹ xúc tiến cấm đặt cược trên thị trường dự đoán về cái chết, ám sát và chiến tranh",
+  "summary_vi": "Theo tin của AP đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), Quốc hội Mỹ đang xúc tiến việc cấm đặt cược trên các thị trường dự đoán về những sự kiện như cái chết, ám sát và chiến tranh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "thị trường dự đoán",
+   "cá cược",
+   "chiến tranh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "242d634e13d3b3be",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T19:18:07+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Anthropic revises Claude Constitution to curb AI agent misuse",
+  "title_vi": "Anthropic sửa đổi \"hiến chương\" của Claude để hạn chế việc tác tử AI bị lạm dụng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, công ty trí tuệ nhân tạo Anthropic đã sửa đổi bản hiến chương của mô hình Claude nhằm hạn chế việc lạm dụng các tác tử AI.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "tác tử AI",
+   "an toàn AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a372d0795a1f230e",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXR5b0lnbzdzekNEWXA1aXNMZk5oSlBnbWdWMU8tNnBmdFpXTEhJMDdXMjBEd0wxRDVLTUdKdzV5Sk05ZjBxTTZwRXIwQXFpVmVBbTlHTUtGTnpsOG5hc0dXY21uYk1BMHNXVTFSTVZsNzREREpVMEc2bG5TZFZvMk5DeEdVckVlc3hxZnhqa3JVa3JaZnpiOFpBcDg4SGs?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-21T19:16:00+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Ukrainian engineers built replicas of the Kerch Bridge to sharpen strikes on Moscow's link to Crimea",
+  "title_vi": "Kỹ sư Ukraine dựng bản sao cầu Kerch để đánh chính xác hơn vào tuyến nối Nga với Crimea",
+  "summary_vi": "Theo tin của AP đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), các kỹ sư Ukraine đã dựng những bản sao của cầu Kerch. Mục đích là nâng cao hiệu quả các đòn đánh vào tuyến nối giữa Nga và bán đảo Crimea.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "cầu Kerch",
+   "Crimea"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -495,6 +880,28 @@
   "perspectives": null
  },
  {
+  "id": "b1a51eaa29a0f454",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnczV2Vla1hhdXlaNzQ3X0E4X2FoSV9pd180NVhvVDJfeEg4MG9jU19RVVlnZ1hBUE53X2w4SFBYNXk3RTVPY0lzZ0ZTUWI2eXVEZE14MHhfM3ZXY01QZjVaZTJkUzV5MHNYTzRnWGtURUJqSDBNX0FrUkQ3VWh0MHNmSnMyRUdnX1VCNnE3ZUZURnQ0MmRLUjRtdGxEMHZxRkR6ZUx1cFJwRWVHVEx0RlJaYy13Q25qYlRCcnNKYXAxbHBISDVacXg5N2FrN2c?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T18:34:22+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+  "title_vi": "Hội đồng Hòa bình: Việc phi quân sự hóa Gaza có cơ hội thành công",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), Hội đồng Hòa bình cho rằng việc phi quân sự hóa Dải Gaza có cơ hội thành công. Nhận định này được đưa ra sau cuộc gặp với ông Eisenkot.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hội đồng Hòa bình",
+   "Gaza",
+   "Eisenkot",
+   "phi quân sự hóa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
   "id": "e5461cb93e375dcb",
   "url": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
   "source_id": "oilprice",
@@ -579,7 +986,13 @@
    "ngân sách quốc phòng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak",
+    "title_orig": "US Senate fails to pass defence policy budget, set to break 65-year streak"
+   }
+  ],
   "focus": false,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
@@ -943,6 +1356,28 @@
   "perspectives": null
  },
  {
+  "id": "6041687dd715d2f1",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-21T17:30:09+00:00",
+  "fetched_at": "2026-12-21T21:27:34.031762+00:00",
+  "title_orig": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
+  "title_vi": "Tây Ban Nha: Gần 4.000 trẻ vị thành niên không người đi kèm mắc kẹt tại Ceuta",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), chính phủ Tây Ban Nha cho biết gần 4.000 trẻ vị thành niên không có người lớn đi kèm đang mắc kẹt tại Ceuta.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "Ceuta",
+   "trẻ vị thành niên",
+   "di cư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1e2cf9bd734c4700",
   "url": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
   "source_id": "oilprice",
@@ -1156,7 +1591,18 @@
    "Hội đồng Bảo an"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "title_orig": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDP5J0FVDPUHBI00YM.html?ref=rss",
+    "title_orig": "次の国連トップの年内選出を断念 安保理、異例の臨時職を設置へ"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
