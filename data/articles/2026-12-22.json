@@ -1,5 +1,49 @@
 [
  {
+  "id": "322e2f05dfc7b1d9",
+  "url": "https://thanhnien.vn/song-gio-chinh-truong-philippines-185261221203010545.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-21T22:31:00+00:00",
+  "fetched_at": "2026-12-21T22:33:36.601751+00:00",
+  "title_orig": "Sóng gió chính trường Philippines",
+  "title_vi": "Tổng thống Philippines đề cử ông Sotto làm phó tổng thống thay bà Sara Duterte",
+  "summary_vi": "Ngày 21 tháng 12, Tổng thống Philippines Ferdinand Marcos Jr. cho biết đã đề cử thượng nghị sĩ kỳ cựu Vicente Sotto III làm phó tổng thống. Ông Sotto sẽ thay bà Sara Duterte, người vừa bị Thượng viện kết tội trong phiên tòa luận tội và bị bãi nhiệm. Việc bổ nhiệm cần lưỡng viện quốc hội phê chuẩn, và Thượng viện dự kiến bỏ phiếu ngày 23 tháng 12. Bộ Tư pháp Philippines cho biết bà Duterte còn phải ra tòa về cáo buộc đe dọa nghiêm trọng, trong đó có phát ngôn dọa ám sát Tổng thống Marcos.",
+  "category": "the-gioi",
+  "keywords": [
+   "Philippines",
+   "Ferdinand Marcos Jr.",
+   "Sara Duterte",
+   "Vicente Sotto III",
+   "luận tội"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Philippines",
+  "perspectives": null
+ },
+ {
+  "id": "d59703273861132c",
+  "url": "https://www.vietnamplus.vn/82-nam-quan-doi-nhan-dan-viet-nam-tu-canh-rung-tran-hung-dao-den-ky-nguyen-moi-post1155919.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-21T22:30:00+00:00",
+  "fetched_at": "2026-12-21T22:33:36.601751+00:00",
+  "title_orig": "82 năm Quân đội nhân dân Việt Nam - Từ cánh rừng Trần Hưng Đạo đến kỷ nguyên mới",
+  "title_vi": "82 năm Quân đội nhân dân Việt Nam: Từ rừng Trần Hưng Đạo đến kỷ nguyên mới",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Quân đội nhân dân Việt Nam đã trải qua 82 năm, từ 34 chiến sĩ đầu tiên dưới tán rừng Trần Hưng Đạo đến một quân đội cách mạng, chính quy, tinh nhuệ, hiện đại. Quân đội luôn là lực lượng nòng cốt của nền quốc phòng toàn dân trong sự nghiệp giải phóng dân tộc, xây dựng và bảo vệ Tổ quốc.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quân đội nhân dân Việt Nam",
+   "ngày 22 tháng 12",
+   "quốc phòng toàn dân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "106e1239e7cb6079",
   "url": "https://tuoitre.vn/hon-10-ngay-nua-dang-dan-chu-kiem-soat-thuong-vien-my-so-phan-de-cu-cua-ong-hung-cao-ra-sao-100261222001151963.htm",
   "source_id": "tuoitre",
@@ -2256,6 +2300,27 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "28404157766be1da",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1JNY0JaaC1zMHpKQnBfN0ZmT2VRR1EzazdqNG95UmUxX0RVdWlUUzE3alBQRDg0RjBnU1NlTExUOGJfOWZhRHo5cHVYSTA1QmV1RWRKcjdiZmN6blVDQXBTc3drV05vdmxYclpRWXdneG1TR05PNGtHMzdLdnQtM2o2STVEbUVJMlhJaWNFbw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-21T15:41:00+00:00",
+  "fetched_at": "2026-12-21T22:33:36.601751+00:00",
+  "title_orig": "Nữ đại gia xăng dầu Chu Thị Thành bị dẫn giải ra tòa",
+  "title_vi": "Nữ đại gia xăng dầu Chu Thị Thành bị dẫn giải ra tòa",
+  "summary_vi": "Theo tin đăng tối 21 tháng 12, bà Chu Thị Thành, được gọi là nữ đại gia xăng dầu, đã bị dẫn giải ra tòa.",
+  "category": "thoi-su",
+  "keywords": [
+   "Chu Thị Thành",
+   "xăng dầu",
+   "tòa án"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
