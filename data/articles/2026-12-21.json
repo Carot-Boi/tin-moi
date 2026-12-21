@@ -378,6 +378,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg?oc=5",
     "title_orig": "Saddam Haftar to take over from his father as Libya's eastern military chief, lawmakers and local media say"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html",
+    "title_orig": "En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée"
    }
   ],
   "focus": false,
@@ -552,7 +557,13 @@
    "tác tử AI"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "title_orig": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -666,6 +677,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-vuong-quoc-campuchia-20261221221431598.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó Thủ tướng Vương quốc Campuchia"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-pho-thu-tuong-campuchia-10026122119432804.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Phó Thủ tướng Campuchia"
    }
   ],
   "focus": false,
