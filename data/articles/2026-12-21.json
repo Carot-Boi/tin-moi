@@ -229,7 +229,13 @@
    "Mỹ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/ong-netanyahu-noi-da-chuan-bi-tan-cong-iran-truoc-khi-roi-chuc-thu-tuong-israel-18526122209343348.htm",
+    "title_orig": "Ông Netanyahu nói đã chuẩn bị tấn công Iran trước khi rời chức thủ tướng Israel"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null

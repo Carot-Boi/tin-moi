@@ -1,5 +1,396 @@
 [
  {
+  "id": "e5a132c87fdeb521",
+  "url": "https://www.vietnamplus.vn/amazon-lan-dau-tien-mo-cua-trang-web-cho-ai-ben-ngoai-post1156052.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T03:20:39+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Amazon lần đầu tiên mở cửa trang web cho AI bên ngoài",
+  "title_vi": "Amazon lần đầu mở cửa trang web cho tác nhân AI bên ngoài",
+  "summary_vi": "Ngày 21 tháng 12, tập đoàn Amazon thông báo đạt thỏa thuận cho phép tác nhân trí tuệ nhân tạo của công ty khởi nghiệp Instinct kết nối với nền tảng thương mại điện tử của mình. Đây là lần đầu tiên Amazon làm điều này, sau thời gian dài chặn các tác nhân AI bên ngoài. Quyền truy cập còn rất hạn chế: để mua hàng, người dùng phải chuyển sang Amazon và đăng nhập tài khoản.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Amazon",
+   "Instinct",
+   "tác nhân AI",
+   "thương mại điện tử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "404900fa2b1fbdb3",
+  "url": "https://tass.com/politics/2239103",
+  "source_id": "tass",
+  "published_at": "2026-12-22T03:19:51+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Unfounded reports about causes of explosion near Belgrade look like planned action",
+  "title_vi": "Bộ trưởng Nga: Cáo buộc vội vã về vụ nổ gần Belgrade có vẻ là hành động có tính toán",
+  "summary_vi": "Theo tin hãng thông tấn TASS đăng ngày 22 tháng 12 năm 2026, Bộ trưởng Phát triển Kinh tế Nga Maxim Reshetnikov nói các thông tin được cài cắm về nguyên nhân vụ nổ tại nhà máy quốc phòng gần Belgrade có vẻ là một chiến dịch có tính toán. Trả lời Đài Phát thanh Truyền hình Serbia, ông cho rằng cuộc điều tra chưa được tiến hành nhưng đã xuất hiện những lời cáo buộc. Theo ông, việc đòi kết luận vội vàng dường như nhằm chia rẽ Nga và Serbia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Nga",
+   "Belgrade",
+   "Maxim Reshetnikov",
+   "vụ nổ nhà máy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ nhà máy Serbia",
+  "perspectives": null
+ },
+ {
+  "id": "943e16a867ba1c65",
+  "url": "https://www.vietnamplus.vn/lich-chay-hai-tuyen-metro-ha-noi-trong-dip-tet-nguyen-dan-2027-post1156055.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T03:12:05+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Lịch chạy hai tuyến Metro Hà Nội trong dịp Tết Nguyên đán 2027",
+  "title_vi": "Lịch chạy hai tuyến metro Hà Nội dịp Tết Nguyên đán 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, Hà Nội Metro đã có lịch chạy tàu Tết Đinh Mùi cho hai tuyến Cát Linh - Hà Đông và Nhổn - Ga Hà Nội. Ngày 4 tháng 2 năm 2027, tức 28 Tết, tàu chạy từ 5 giờ 30 đến 22 giờ. Ngày 29 Tết tàu chạy đến 19 giờ, còn mùng 1 Tết chạy từ 10 giờ đến 18 giờ. Mùng 2 tàu chạy từ 8 giờ đến 19 giờ, mùng 3 từ 6 giờ đến 20 giờ. Từ mùng 4, tức ngày 9 tháng 2, hai tuyến trở lại lịch bình thường.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội Metro",
+   "Tết Nguyên đán 2027",
+   "Cát Linh - Hà Đông",
+   "Nhổn - Ga Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7dc76ccf369a134a",
+  "url": "https://en.yna.co.kr/view/AEN20261222002500320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T03:00:17+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "N. Korean economy expands 3.5 pct in 2025; exports up 30 pct",
+  "title_vi": "Kinh tế Triều Tiên tăng 3,5% năm 2025, xuất khẩu tăng 30%",
+  "summary_vi": "Số liệu do Bộ Dữ liệu và Thống kê Hàn Quốc công bố ngày 22 tháng 12 cho thấy GDP thực của Triều Tiên tăng 3,5% trong năm 2025. Động lực đến từ xây dựng, khai khoáng và chế tạo. Xuất khẩu tăng 30%, đạt 470 triệu USD, nhưng chỉ bằng 0,07% của Hàn Quốc. Trung Quốc chiếm 94,1% kim ngạch xuất khẩu của Triều Tiên, còn Việt Nam đứng thứ ba với 0,9%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Triều Tiên",
+   "Hàn Quốc",
+   "GDP",
+   "xuất khẩu",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e4cec21e317ab30",
+  "url": "https://www.scmp.com/news/world/europe/article/3378928/greenland-had-prepared-us-seize-prime-minister-maduro",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T02:54:18+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Greenland had prepared for US to seize prime minister like Maduro",
+  "title_vi": "Thủ tướng Greenland từng lo bị Mỹ bắt giữ như ông Maduro",
+  "summary_vi": "Trong phát biểu với đài DR của Đan Mạch, đăng ngày 21 tháng 12, Thủ tướng Greenland Jens-Frederik Nielsen cho biết hồi đầu năm nay ông từng lo bị Mỹ bắt giữ, tương tự trường hợp ông Nicolas Maduro của Venezuela. Phát biểu được đưa ra sau nhiều tháng căng thẳng giữa Tổng thống Mỹ Donald Trump với Đan Mạch và Greenland. Lãnh đạo Greenland và Đan Mạch khi đó lo ngại Mỹ sẽ hành động quân sự để kiểm soát hòn đảo Bắc Cực này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Greenland",
+   "Jens-Frederik Nielsen",
+   "Mỹ",
+   "Đan Mạch",
+   "Maduro"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vấn đề Greenland",
+  "perspectives": null
+ },
+ {
+  "id": "e375f3d8e6cd52db",
+  "url": "https://thanhnien.vn/khong-bo-sot-mot-tac-dat-tim-thay-hang-chuc-hai-cot-liet-si-o-quang-ngai-185261222082408893.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T02:50:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Không bỏ sót một tấc đất, tìm thấy hàng chục hài cốt liệt sĩ ở Quảng Ngãi",
+  "title_vi": "Quảng Ngãi tìm thấy hàng chục hài cốt liệt sĩ tại xã Bình Chương",
+  "summary_vi": "Sáng 22 tháng 12, lãnh đạo xã Bình Chương, tỉnh Quảng Ngãi, cho biết việc tìm kiếm, quy tập hài cốt liệt sĩ vẫn đang được khẩn trương triển khai. Từ ngày 18 tháng 11 đến nay, lực lượng quân đội đã tìm thấy 27 hài cốt liệt sĩ và một bộ hài cốt tập thể chưa bóc tách. Các hài cốt được tìm thấy tại khu vực Gò Mồ và thôn Thạch An. Riêng diện tích tìm kiếm ở Gò Mồ đã mở rộng lên khoảng 4.000 mét vuông.",
+  "category": "thoi-su",
+  "keywords": [
+   "hài cốt liệt sĩ",
+   "Quảng Ngãi",
+   "xã Bình Chương",
+   "Gò Mồ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chien-dich-500-ngay-dem-hanh-trinh-bang-rung-vuot-nui-tim-dong-doi-post1156056.vnp",
+    "title_orig": "Chiến dịch 500 ngày đêm: Hành trình băng rừng, vượt núi tìm đồng đội"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "06bd4d09949c1b39",
+  "url": "https://thanhnien.vn/lebanon-lan-dau-bat-loat-cuu-quan-chuc-cap-cao-lien-quan-vu-no-cang-beirut-185261222093900868.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T02:47:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Lebanon lần đầu bắt loạt cựu quan chức cấp cao liên quan vụ nổ cảng Beirut",
+  "title_vi": "Lebanon lần đầu bắt nhiều cựu quan chức cấp cao trong vụ nổ cảng Beirut",
+  "summary_vi": "Ngày 21 tháng 12, hãng tin AFP dẫn nguồn tư pháp Lebanon cho biết Thẩm phán Tarek Bitar đã ra lệnh bắt nhiều cựu quan chức, trong đó có cựu Thủ tướng Hassan Diab, liên quan vụ nổ cảng Beirut. Ông cũng đề nghị quốc hội xem xét đưa cựu Tổng thống Michel Aoun ra một tòa án đặc biệt. Theo Reuters, cựu Tư lệnh quân đội Jean Kahwaji và 7 cựu quan chức quân đội, an ninh đã bị bắt. Vụ nổ ngày 4 tháng 8 năm 2020 làm hơn 220 người thiệt mạng và hơn 6.500 người bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lebanon",
+   "cảng Beirut",
+   "Tarek Bitar",
+   "Hassan Diab",
+   "Michel Aoun"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ cảng Beirut",
+  "perspectives": null
+ },
+ {
+  "id": "8471853e83a033f1",
+  "url": "https://en.yna.co.kr/view/AEN20261222004300315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T02:44:48+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Lee rejects criticism of receiving 'unjust demands' at summit with Trump",
+  "title_vi": "Tổng thống Hàn Quốc bác chỉ trích về “yêu sách bất công” tại thượng đỉnh với ông Trump",
+  "summary_vi": "Ngày 22 tháng 12, Tổng thống Hàn Quốc Lee Jae Myung nói việc công kích chính phủ vì nhận “yêu sách bất công” từ nước ngoài không phục vụ lợi ích quốc gia. Phát biểu tại họp nội các dường như nhằm đáp lại chỉ trích rằng ông chỉ nhận về các “hóa đơn” khi gặp Tổng thống Mỹ Donald Trump ở Florida trong tuần bắt đầu từ ngày 14 tháng 12. Trước cuộc gặp, ông Trump nói Mỹ thâm hụt thương mại 90 tỷ USD với Hàn Quốc. Ông cũng cảnh báo lực lượng Mỹ có thể rời đi nếu hai đồng minh không giải quyết được vấn đề này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Donald Trump",
+   "Hàn Quốc",
+   "thâm hụt thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null
+ },
+ {
+  "id": "daa82169b930ad28",
+  "url": "https://thanhnien.vn/dot-pha-cach-tao-nhua-de-tai-che-tu-co2-pha-loang-185261222090939033.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T02:43:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Đột phá cách tạo nhựa dễ tái chế từ CO2 pha loãng",
+  "title_vi": "Nhật Bản tìm ra cách tạo nhựa dễ tái chế từ CO2 pha loãng",
+  "summary_vi": "Ngày 21 tháng 12, tạp chí Science công bố nghiên cứu của các nhà hóa học Đại học Tokyo và trung tâm nghiên cứu Riken của Nhật Bản. Nhóm đã tạo ra nhựa tái chế được từ khí CO2 pha loãng, ở nhiệt độ phòng, áp suất khí quyển và không cần chất xúc tác. Khi cho vào dung dịch, nhựa phân rã trở lại thành các thành phần hóa học ban đầu. Tuy nhiên, chuyên gia lưu ý chi phí là rào cản lớn, và việc thay thế lượng lớn nhựa thông thường không hề đơn giản.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "nhựa tái chế",
+   "CO2",
+   "Đại học Tokyo",
+   "Riken"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d90da79ce68f5e11",
+  "url": "https://www.vietnamplus.vn/quang-tri-go-vuong-cho-15-du-an-dien-gio-voi-tong-cong-suat-gan-800-mw-post1156049.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T02:41:10+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Quảng Trị: Gỡ vướng cho 15 dự án điện gió với tổng công suất gần 800 MW",
+  "title_vi": "Quảng Trị gỡ vướng cho 15 dự án điện gió tổng công suất gần 800 MW",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, tỉnh Quảng Trị đang đẩy mạnh tháo gỡ vướng mắc để đưa 15 dự án điện gió, tổng công suất 791 megawatt, vào vận hành trong năm 2027. Các vấn đề chính gồm bồi thường, giải phóng mặt bằng, chuyển mục đích sử dụng đất rừng và đấu nối lưới điện. Tỉnh đã đề xuất Bộ Công Thương điều chỉnh phương án đấu nối cho dự án Quảng Trị Win 1. Trong số này, 13 dự án với 735 megawatt dự kiến hoàn thành hoặc đóng điện toàn bộ trong quý 4 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Quảng Trị",
+   "điện gió",
+   "Bộ Công Thương",
+   "giải phóng mặt bằng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c95fda31fb4bd50a",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T02:35:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+  "title_vi": "Cựu đại sứ Mỹ làm gián điệp cho Cuba chấp nhận bị tước quốc tịch",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của hãng tin AP, một cựu đại sứ Mỹ từng làm gián điệp cho Cuba đã đồng ý để bị tước quốc tịch Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "gián điệp",
+   "cựu đại sứ",
+   "quốc tịch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6535a424f1001b1c",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-22T02:33:29+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Oil holds steady as Middle East risks offset rising supply",
+  "title_vi": "Giá dầu đi ngang khi rủi ro Trung Đông bù lại nguồn cung tăng",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12, giá dầu giữ ổn định. Rủi ro tại Trung Đông đã bù lại tác động của nguồn cung đang tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Trung Đông",
+   "nguồn cung dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fb1447fde0e9e7fe",
+  "url": "https://thanhnien.vn/khu-nam-tphcm-sap-co-cau-can-dep-nhu-mo-cuu-ket-xe-duong-nguyen-huu-tho-185261222092020636.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T02:33:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Khu Nam TP.HCM sắp có cầu cạn 'đẹp như mơ' cứu kẹt xe đường Nguyễn Hữu Thọ",
+  "title_vi": "TP.HCM duyệt dự án cầu cạn, nâng cấp đường Nguyễn Hữu Thọ gần 6.928 tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Ủy ban Nhân dân TP.HCM vừa phê duyệt dự án nâng cấp đường Nguyễn Hữu Thọ theo hợp đồng BOT, tổng vốn gần 6.928 tỷ đồng. Tuyến dài khoảng 7,82 km, gồm cầu cạn 4 làn xe và đường bên 6 làn xe. Công trình dự kiến đưa vào khai thác cuối năm 2028, kết nối trung tâm thành phố với khu Nam Sài Gòn và khu đô thị - cảng Hiệp Phước. Thời gian thu phí hoàn vốn dự kiến là 22 năm 10 tháng.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Nguyễn Hữu Thọ",
+   "cầu cạn",
+   "BOT"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c2b6610da530b041",
+  "url": "https://dantri.com.vn/kinh-doanh/tu-quan-mi-byd-o-singapore-den-lan-song-thuong-mai-xanh-trung-quoc-20261222042103685.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T02:32:26+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Từ quán mì BYD ở Singapore đến làn sóng thương mại xanh Trung Quốc",
+  "title_vi": "Công nghiệp xanh thúc đẩy xuất khẩu Trung Quốc khi bất động sản hạ nhiệt",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 của báo Dân Trí, công nghiệp xanh đã chiếm 11% GDP Trung Quốc trong năm 2025. Trong 10 tháng đầu năm 2026, xuất khẩu pin mặt trời, pin lưu trữ và xe điện tăng gần 47%, đạt hơn 1.000 tỷ nhân dân tệ, khoảng 150 tỷ USD. Công nghệ sạch giá rẻ giúp nhiều nước đang phát triển tăng an ninh năng lượng. Trong khi đó, Mỹ duy trì thuế quan để hạn chế công nghệ xanh Trung Quốc, còn châu Âu muốn tránh tổn hại sản xuất nội địa.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "công nghiệp xanh",
+   "xe điện",
+   "BYD",
+   "xuất khẩu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "41e9273700da1e1f",
+  "url": "https://dantri.com.vn/thoi-su/lo-dien-nhip-vom-vo-cuc-dau-tien-cua-cau-tran-hung-dao-20261222090712255.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T02:32:24+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Lộ diện nhịp vòm vô cực đầu tiên của cầu Trần Hưng Đạo",
+  "title_vi": "Cầu Trần Hưng Đạo hợp long nhịp vòm thép đầu tiên",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, cầu Trần Hưng Đạo bắc qua sông Hồng ở Hà Nội đã hợp long nhịp vòm thép đầu tiên, dài 145 mét. Phần cầu chính có 6 nhịp, với kiến trúc hình vô cực và các vòm thép nghiêng tới 33 độ. Toàn dự án đã đạt gần 60% khối lượng thi công và đang vượt kế hoạch 18 tháng khoảng 4%.",
+  "category": "thoi-su",
+  "keywords": [
+   "cầu Trần Hưng Đạo",
+   "Hà Nội",
+   "sông Hồng",
+   "hợp long"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b97a078cbf0c5956",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ycE1EQmY1TXFrM3F1NjR6YTVuNk1QZ3VxZlhUaW5FVHhBbWpHeFJVRTYwNHR2bDBjYlJKU0ZyeXFtYkF2ZTQtdmpPbk9ENXFGaFJhMnp2TzNSQQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-22T02:30:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "S. Korea repatriates 146 transnational crime suspects from 7 countries",
+  "title_vi": "Hàn Quốc đưa về 146 nghi phạm tội phạm xuyên quốc gia từ 7 nước",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của hãng thông tấn Kyodo, Hàn Quốc đã hồi hương 146 nghi phạm liên quan tội phạm xuyên quốc gia từ 7 nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "tội phạm xuyên quốc gia",
+   "hồi hương nghi phạm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b0b9f6b479181a3",
+  "url": "https://en.yna.co.kr/view/AEN20261222004200320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T02:29:39+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Seoul shares extend losses late Tue. morning on tech losses",
+  "title_vi": "Chứng khoán Hàn Quốc giảm sâu do cổ phiếu công nghệ lao dốc",
+  "summary_vi": "Cuối buổi sáng 22 tháng 12, chỉ số KOSPI của Hàn Quốc giảm 91,35 điểm, tương đương 1,73%, xuống 5.198,99 điểm. Đà giảm chủ yếu đến từ các cổ phiếu công nghệ lớn, trong bối cảnh còn lo ngại về độ bền của đợt tăng giá nhờ trí tuệ nhân tạo. Tâm lý thị trường cũng chịu sức ép khi Hạ viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip phục vụ trí tuệ nhân tạo. Cổ phiếu Samsung Electronics giảm 3,07%, còn SK hynix mất 4,65%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Hàn Quốc",
+   "cổ phiếu công nghệ",
+   "chip AI",
+   "Samsung Electronics"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+    "title_orig": "Asian tech stocks slump as US passes AI chip export control bill"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "146741b6bce0547d",
   "url": "https://vtv.vn/de-xuat-tach-mon-lich-su-dia-ly-giam-tai-khoa-hoc-tu-nhien-100261222000056772.htm",
   "source_id": "vtv",
@@ -117,6 +508,74 @@
   "perspectives": null
  },
  {
+  "id": "aa6af5dfd88d4e31",
+  "url": "https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-22T02:27:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+  "title_vi": "Quốc hội Mỹ thông qua luật cấm cá cược về cái chết và chiến tranh",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của tạp chí Đức Der Spiegel, Quốc hội Mỹ đã thông qua một đạo luật cấm cá cược về các trường hợp tử vong và chiến tranh. Đạo luật còn chờ Tổng thống Donald Trump ký.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "cá cược",
+   "chiến tranh",
+   "Donald Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9949380d239b4150",
+  "url": "https://dantri.com.vn/kinh-doanh/ngan-hang-giam-2-lai-vay-cho-cong-ty-lam-ben-vung-lieu-co-den-tay-sme-20261216100014414.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T02:23:31+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Ngân hàng giảm 2% lãi vay cho công ty làm bền vững, liệu có đến tay SME?",
+  "title_vi": "Đề xuất hỗ trợ 2% lãi suất cho dự án xanh: Doanh nghiệp nhỏ có tiếp cận được?",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Ngân hàng Nhà nước đã hoàn thiện dự thảo nghị định hỗ trợ lãi suất 2% một năm cho các dự án xanh. Đến cuối tháng 6, dư nợ tín dụng xanh đạt hơn 856.000 tỷ đồng, tăng 9,87% so với cuối năm 2025. Chuyên gia Nguyễn Trí Hiếu cho rằng quy mô này vẫn còn rất nhỏ. Ông cũng lưu ý vấn đề là có bao nhiêu doanh nghiệp đáp ứng được tiêu chí để vay vốn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Nhà nước",
+   "tín dụng xanh",
+   "hỗ trợ lãi suất",
+   "doanh nghiệp nhỏ và vừa",
+   "ESG"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "123df432db7d99bc",
+  "url": "https://dantri.com.vn/thoi-su/tu-ha-noi-den-ca-mau-bang-may-bay-chi-hon-2-gio-20261221182904794.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T02:18:33+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Từ Hà Nội đến Cà Mau bằng máy bay chỉ hơn 2 giờ",
+  "title_vi": "Sân bay Cà Mau dự kiến đón chuyến bay trở lại ngày 24/12, từ Hà Nội bay hơn 2 giờ",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Ủy ban nhân dân tỉnh Cà Mau cho biết sân bay Cà Mau dự kiến đón ba chuyến bay đầu tiên vào ngày 24 tháng 12, sau khi được mở rộng, nâng cấp. Hai chuyến đến từ TPHCM của Vietnam Airlines và hãng VASCO, một chuyến từ Hà Nội của Viet Phoenix Air, trước đây là Vietravel Airlines. Theo tính toán sơ bộ, bay từ Hà Nội đến Cà Mau mất hơn 2 giờ, còn từ TPHCM mất hơn 1 giờ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cà Mau",
+   "sân bay Cà Mau",
+   "hàng không",
+   "Hà Nội",
+   "TPHCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0f80c4f4ee5dd57c",
   "url": "https://www.vietnamplus.vn/dai-hoi-dai-bieu-toan-quoc-hoi-nha-bao-viet-nam-lan-thu-xii-nhiem-ky-2026-2031-post1156043.vnp",
   "source_id": "vietnamplus",
@@ -133,7 +592,13 @@
    "báo chí"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/540-dai-bieu-du-dai-hoi-hoi-nha-bao-viet-nam-185261222092955579.htm",
+    "title_orig": "540 đại biểu dự Đại hội Hội Nhà báo Việt Nam"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -338,6 +803,29 @@
    "nhiệm vụ 2027"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1ca6fa1a71366720",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWNvV2w0RGFra3B6bWhjNlg1SldsTklHYVBScmFFTGdZQ3ZQaEIyaXhpdkc2Ym5CbTBxNEhoYW9WMFpPN2pOQ3RsQUQ3bnFTRFJTcFNBUlJWRVJXeENqcGdkUlBqaDFhZDkyZEpuRlV4di1fbUFiY0N3YkdxV1hfaEFjclVrNFlBdjVIT0hma1U5bU4yVVRjQ0ZsWHFqWk5tYmluX016WGNhLWdjVnNvMnJn?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T01:42:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+  "title_vi": "Tòa phúc thẩm bác đơn kiện của chính quyền Trump nhằm chặn chiến thắng của bà Peltola ở Alaska",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), một tòa phúc thẩm Mỹ đã bác đơn kiện của chính quyền Tổng thống Trump. Đơn kiện này nhằm chặn chiến thắng của bà Peltola trong cuộc đua vào Thượng viện ở bang Alaska.",
+  "category": "the-gioi",
+  "keywords": [
+   "Peltola",
+   "Alaska",
+   "Thượng viện Mỹ",
+   "chính quyền Trump",
+   "tòa phúc thẩm"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -957,6 +1445,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-roi-gan-xuong-day-gan-ba-tuan-do-loi-suat-trai-phieu-my-tang-post1156033.vnp",
     "title_orig": "Giá vàng thế giới rơi gần xuống đáy gần ba tuần do lợi suất trái phiếu Mỹ tăng"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+    "title_orig": "Gold hits near three-week low; US inflation data in focus"
    }
   ],
   "focus": false,
@@ -1300,6 +1793,27 @@
   "perspectives": null
  },
  {
+  "id": "fe2a519b38c2a011",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNl9KekdtS21KUloyUGZsSElWLWRuVm9ZU2E0Mm94aF9Pemk3Z2padi1JU3FKd1c2RXZSdDNLb1NxY2hYYzRjczhKeXctRFotWXh6cG1IU2l0Y2I3Sjc5cG1reURaeUpLTjktUmE2Q1NYN1hSTWw0VFVKM3ZjWDNNTFdwUDdHZkNiZlE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-21T23:42:00+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Parts of South Sudan face imminent threat of famine as peace deal falters",
+  "title_vi": "Nhiều vùng Nam Sudan đối mặt nguy cơ nạn đói khi thỏa thuận hòa bình lung lay",
+  "summary_vi": "Theo tin của hãng AP đăng ngày 22 tháng 12, nhiều khu vực tại Nam Sudan đang đối mặt nguy cơ nạn đói cận kề, trong khi thỏa thuận hòa bình đang lung lay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "nạn đói",
+   "thỏa thuận hòa bình"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4bb405e675b126ff",
   "url": "https://dantri.com.vn/the-thao/chot-mon-thi-dau-sea-games-34-chien-luoc-moi-cua-the-thao-viet-nam-20261222004618388.htm",
   "source_id": "dantri",
@@ -1533,6 +2047,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/iran-tuyen-bo-tan-cong-can-cu-quan-su-my-canh-bao-lan-ranh-do-20261222074049938.htm",
     "title_orig": "Iran tuyên bố tấn công căn cứ quân sự Mỹ, cảnh báo lằn ranh đỏ"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+    "title_orig": "Kuwait responds to missile and drone attack as Iran targets US Patriot system"
    }
   ],
   "focus": false,
@@ -1728,6 +2247,28 @@
   "perspectives": null
  },
  {
+  "id": "b3e25bf160c36ac1",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-21T22:58:03+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+  "title_vi": "Số phận biểu đồ dự báo lãi suất của Fed bỏ ngỏ khi ông Warsh đổi cách truyền thông",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12, tương lai của biểu đồ dự báo lãi suất do Cục Dự trữ Liên bang Mỹ (Fed) công bố đang chưa chắc chắn. Nguyên nhân là ông Warsh đang cải tổ cách Fed truyền thông với công chúng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fed",
+   "Warsh",
+   "lãi suất",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "a05548f5526abdb9",
   "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
   "source_id": "scmp",
@@ -1888,6 +2429,28 @@
    "Chile",
    "Bỉ",
    "Hạ Môn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "43eae467f5cf18b5",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTlF0Z2ZsNnM2bnM5TC1KVERqWW1iZmpJU251SmpGSDlXbDZlckJtVHJjcmVXWE9CcmhqR1A3VkNJMThnUThzdzg4ZWM2eDNkUWtTOGRyck9RWXR2Wk1zUFlOWEJobXhfTHlhNk5TdjNoLWNDT0JkSXlzMmc?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-21T22:38:20+00:00",
+  "fetched_at": "2026-12-22T03:27:30.874674+00:00",
+  "title_orig": "Trump administration proposes subsidy for married stay-at-home parents",
+  "title_vi": "Chính quyền Trump đề xuất trợ cấp cho cha mẹ đã kết hôn ở nhà chăm con",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), chính quyền Tổng thống Mỹ Donald Trump đề xuất một khoản trợ cấp dành cho các bậc cha mẹ đã kết hôn và ở nhà chăm con.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "chính quyền Trump",
+   "trợ cấp",
+   "cha mẹ ở nhà chăm con"
   ],
   "importance": 5,
   "related": [],
