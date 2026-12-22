@@ -1,5 +1,527 @@
 [
  {
+  "id": "aea3f52d0758bf3b",
+  "url": "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T08:27:27.800337+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
+  "title_vi": "Nikkei Asia: Việt Nam tận dụng hoạt động kinh doanh riêng của ông Trump trong thỏa thuận thương mại",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, báo Nikkei Asia của Nhật Bản có bài viết cho rằng Việt Nam tận dụng hoạt động kinh doanh tư nhân của ông Trump, với tiêu đề nhắc đến việc \"đổi tòa tháp lấy thỏa thuận thương mại\". Dữ liệu hiện có chỉ gồm tiêu đề, chưa có chi tiết cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Donald Trump",
+   "thỏa thuận thương mại",
+   "Nikkei Asia"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "9f06ae733364c9bb",
+  "url": "https://tuoitre.vn/cuc-canh-sat-giao-thong-de-xuat-3-noi-dung-sua-doi-luat-trat-tu-an-toan-giao-thong-duong-bo-100261222133949721.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T08:27:27.800337+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Cục Cảnh sát giao thông đề xuất 3 nội dung sửa đổi Luật Trật tự, an toàn giao thông đường bộ",
+  "title_vi": "Cục Cảnh sát giao thông đề xuất 3 hướng sửa Luật Trật tự, an toàn giao thông đường bộ",
+  "summary_vi": "Ngày 22 tháng 12, Cục Cảnh sát giao thông, Bộ Công an, thông tin định hướng sửa đổi Luật Trật tự, an toàn giao thông đường bộ. Ba nhóm đề xuất gồm: hoàn thiện quy định điều hành giao thông, trong đó từng bước xóa bỏ giao thông hỗn hợp; cho phép UBND cấp tỉnh dùng biện pháp hành chính, kinh tế để giảm ùn tắc; và hoàn thiện cơ chế xử lý phản ánh của người dân. Cả nước hiện có hơn 76,6 triệu xe máy và gần 7,28 triệu ô tô.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục Cảnh sát giao thông",
+   "Luật Trật tự, an toàn giao thông",
+   "ùn tắc giao thông",
+   "Bộ Công an"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "05795ded9894a8d9",
+  "url": "https://tuoitre.vn/trung-quoc-go-hon-300000-video-ngan-gia-ngheo-kho-gia-nguoi-that-bang-ai-100261222143634146.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T08:27:27.800337+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Trung Quốc gỡ hơn 300.000 video ngắn giả nghèo khổ, giả người thật bằng AI",
+  "title_vi": "Trung Quốc gỡ hơn 300.000 video ngắn giả nghèo khổ, dùng AI giả người thật",
+  "summary_vi": "Ngày 22 tháng 12, Cơ quan Quản lý không gian mạng Trung Quốc thông báo đã gỡ hơn 300.000 video và xử phạt hơn 64.000 tài khoản. Chiến dịch nhắm vào các video mạo danh người yếu thế, dùng trí tuệ nhân tạo giả làm người thật, cũng như nội dung giả bằng cấp, cổ xúy xa hoa hay truyền bá mê tín. Một số tài khoản dựng người ảo với câu chuyện bi thương bịa đặt để câu lượt xem và bán hàng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "video ngắn",
+   "trí tuệ nhân tạo",
+   "kiểm duyệt mạng"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/trung-quoc-xoa-300000-video-xu-ly-64000-tai-khoan-vi-noi-dung-doc-hai-20261222141432728.htm",
+    "title_orig": "Trung Quốc xóa 300.000 video, xử lý 64.000 tài khoản vì nội dung độc hại"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5345c9a096f12cde",
+  "url": "https://tuoitre.vn/nga-len-tieng-ve-cao-buoc-dung-sau-vu-no-nhu-bom-nguyen-tu-o-serbia-10026122214023696.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T08:27:27.800337+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Nga lên tiếng về cáo buộc đứng sau vụ 'nổ như bom nguyên tử' ở Serbia",
+  "title_vi": "Nga bác cáo buộc đứng sau vụ nổ nhà máy thuốc nổ ở Serbia",
+  "summary_vi": "Ngày 21 tháng 12, ông Dmitry Polyansky, đại diện Nga tại Tổ chức An ninh và Hợp tác châu Âu, bác bỏ cáo buộc Nga đứng sau loạt vụ nổ tại nhà máy thuốc nổ Prva Iskra gần Belgrade. Loạt vụ nổ ngày 12 tháng 12 làm 17 người chết và hơn 1.770 người bị thương. Trước đó, báo New York Times đưa tin tình báo Mỹ đánh giá tình báo quân đội Nga là bên gây ra vụ việc. Giới chức Serbia chưa xác định nguyên nhân, không loại trừ khả năng phá hoại nhưng cảnh báo không nên vội quy trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Serbia",
+   "vụ nổ nhà máy",
+   "Dmitry Polyansky"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ nhà máy Serbia",
+  "perspectives": null
+ },
+ {
+  "id": "5019748b99ace196",
+  "url": "https://tuoitre.vn/co-quan-chuc-nang-khuyen-cao-gi-khi-nhieu-nguoi-nghi-bi-ngo-doc-sau-an-banh-mi-100261222140829021.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T08:27:27.800337+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Cơ quan chức năng khuyến cáo gì khi nhiều người nghi bị ngộ độc sau ăn bánh mì?",
+  "title_vi": "Hà Tĩnh khuyến cáo người ăn bánh mì Tứ Quý 2 theo dõi sức khỏe sau vụ nghi ngộ độc",
+  "summary_vi": "Ngày 22 tháng 12, Sở Y tế Hà Tĩnh cho biết đã vào cuộc sau khi nhiều người nghi bị ngộ độc do ăn bánh mì tại cơ sở Tứ Quý 2, xã Đức Minh. Sở đề nghị tạm dừng cung cấp thực phẩm nghi liên quan và lấy mẫu kiểm nghiệm để xác định nguyên nhân. Người đã ăn bánh mì tại đây nếu đau bụng, buồn nôn, nôn, tiêu chảy hoặc sốt cần đến ngay cơ sở y tế, không tự mua thuốc điều trị.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Hà Tĩnh",
+   "ngộ độc thực phẩm",
+   "bánh mì",
+   "Sở Y tế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c236db5e6ac5798d",
+  "url": "https://www.vietnamplus.vn/tang-kha-nang-chong-chiu-truoc-nhung-cu-soc-nang-luong-post1156125.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T08:25:50+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Tăng khả năng chống chịu trước những cú sốc năng lượng",
+  "title_vi": "Thị trường năng lượng có thể bước vào chu kỳ điều chỉnh mới năm 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, nguồn cung phục hồi từ Vùng Vịnh, khả năng tăng sản lượng ngoài khối OPEC (các nước xuất khẩu dầu mỏ) và nhu cầu suy yếu đang tạo tiền đề cho chu kỳ điều chỉnh mới trong năm 2027. Trước đó, xung đột tại Trung Đông đã làm gián đoạn vận tải và nguồn cung dầu, với tâm điểm là eo biển Hormuz. Tính đến ngày 15 tháng 12, giá dầu Brent bình quân từ đầu năm đạt 96,18 USD một thùng, cao hơn mức bình quân năm 2025 là 27,04 USD. Cơ quan Thông tin Năng lượng Mỹ cho biết tồn kho dầu toàn cầu đã giảm lũy kế 462 triệu thùng kể từ khi chiến sự bùng phát.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "eo biển Hormuz",
+   "năng lượng",
+   "OPEC",
+   "Trung Đông"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "241c65c1f9c21356",
+  "url": "https://www.vietnamplus.vn/an-giang-de-an-1-trieu-ha-lua-giup-nong-dan-tang-loi-nhuan-giam-chi-phi-post1156128.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T08:22:44+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "An Giang: Đề án 1 triệu ha lúa giúp nông dân tăng lợi nhuận, giảm chi phí",
+  "title_vi": "An Giang: Đề án 1 triệu ha lúa giúp nông dân tăng lợi nhuận, giảm chi phí",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, nhiều nông dân An Giang tham gia Đề án 1 triệu héc-ta lúa chất lượng cao, phát thải thấp đã giảm chi phí và tăng lợi nhuận. Một nông dân ở xã Châu Phong cho biết vụ Thu Đông 2026, chi phí giảm khoảng 3,5 triệu đồng mỗi héc-ta, lợi nhuận đạt khoảng 28 triệu đồng. Giá lúa ông bán cũng cao hơn thị trường khoảng 1.000 đồng mỗi ki-lô-gam.",
+  "category": "kinh-te",
+  "keywords": [
+   "An Giang",
+   "lúa chất lượng cao",
+   "phát thải thấp",
+   "nông dân"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "700f607c5842470d",
+  "url": "https://thanhnien.vn/ung-thu-dung-dau-cac-nguyen-nhan-tu-vong-o-phu-nu-tre-tai-tphcm-185261222143411352.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T08:21:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Ung thư đứng đầu các nguyên nhân tử vong ở phụ nữ trẻ tại TP.HCM",
+  "title_vi": "Ung thư là nguyên nhân tử vong hàng đầu ở phụ nữ trẻ tại TP.HCM",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Trung tâm Kiểm soát bệnh tật TP.HCM cho biết ung thư là nguyên nhân tử vong hàng đầu ở phụ nữ từ 15 đến 49 tuổi tại thành phố. Khảo sát 1.067 trường hợp tử vong trong năm 2025 và 9 tháng đầu năm 2026 cho thấy 360 trường hợp do ung thư, chiếm 33,7%. Trong nhóm ung thư, ung thư vú đứng đầu, tiếp đến là ung thư cổ tử cung và nội mạc tử cung.",
+  "category": "suc-khoe",
+  "keywords": [
+   "TP.HCM",
+   "ung thư",
+   "phụ nữ trẻ",
+   "ung thư cổ tử cung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae479d4fbcd9f5aa",
+  "url": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T08:12:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Germany news: Merz rejects joint working group on AfD ban",
+  "title_vi": "Thủ tướng Đức Merz bác đề nghị lập nhóm công tác chung về khả năng cấm đảng AfD",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, Thủ tướng Đức Friedrich Merz bác đề nghị của một số bang về việc chính phủ liên bang tham gia nhóm công tác xem xét khả năng cấm đảng cực hữu Sự lựa chọn vì nước Đức, viết tắt là AfD. Ông cho rằng các bang đã có đủ thông tin để tự đánh giá, và Hạ viện hiện không có đa số ủng hộ việc này. Trước đó, Thượng viện Đức, cơ quan đại diện cho 16 bang, đã bỏ phiếu với đa số lớn đề nghị chính phủ liên bang lập nhóm công tác chung. Ông Merz cũng loại trừ khả năng hợp tác với AfD vì lập trường thân Moskva, phản đối NATO và chủ trương dân tộc chủ nghĩa của đảng này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Friedrich Merz",
+   "đảng AfD",
+   "Thượng viện Đức"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4cf8c71732885e1b",
+  "url": "http://www.asahi.com/articles/ASVDQ0T39VDQUTFL012M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-22T08:01:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "ネイチャーが中国研究者の論文撤回 関連の臨床試験で6歳女児が死亡",
+  "title_vi": "Tạp chí Nature rút bài của nhà nghiên cứu Trung Quốc, bé gái 6 tuổi tử vong trong thử nghiệm liên quan",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, tạp chí khoa học Nature đã rút một bài báo của nhà nghiên cứu Trung Quốc. Một bé gái 6 tuổi đã tử vong trong thử nghiệm lâm sàng có liên quan.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Nature",
+   "rút bài báo",
+   "Trung Quốc",
+   "thử nghiệm lâm sàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "db623890ef0d4853",
+  "url": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T08:00:12+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Japan eyes 18-fold increase in arms exports, further straining ties with China",
+  "title_vi": "Nhật Bản đặt mục tiêu tăng xuất khẩu vũ khí khoảng 18 lần",
+  "summary_vi": "Ngày 18 tháng 12, chính phủ Nhật Bản công bố Chiến lược Cơ sở Công nghiệp Quốc phòng đầu tiên. Nước này đặt mục tiêu chuyển giao thiết bị quân sự khoảng 1.000 tỷ yên, tương đương 6,2 tỷ USD, mỗi năm vào khoảng tài khóa 2035, so với mức ước tính 55 tỷ yên trước đó. Theo báo South China Morning Post, sự chuyển hướng này có thể tác động đến Trung Quốc và an ninh khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "xuất khẩu vũ khí",
+   "công nghiệp quốc phòng",
+   "Trung Quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Nhật – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "3a3fe9004691be2a",
+  "url": "https://www.scmp.com/business/china-business/article/3378955/china-allow-drug-companies-set-own-launch-prices-novel-therapies",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T08:00:09+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "China to allow drug companies to set own launch prices for novel therapies",
+  "title_vi": "Trung Quốc cho phép hãng dược tự định giá ra mắt thuốc đổi mới",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, cơ quan bảo hiểm y tế Trung Quốc công bố quy định mới cho phép các hãng dược tự xác định giá ra mắt đối với những liệu pháp đổi mới đủ điều kiện. Từ ngày 1 tháng 1, doanh nghiệp có thể đăng ký định giá thuốc hóa học và sinh học mới ra thị trường dựa trên hệ thống tự đánh giá, xét đến các yếu tố như tính đổi mới và giá trị lâm sàng. Động thái này nhằm thúc đẩy đổi mới trong ngành dược sinh học.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Trung Quốc",
+   "giá thuốc",
+   "dược sinh học",
+   "bảo hiểm y tế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8fb1d00c426022e6",
+  "url": "https://thanhnien.vn/ha-noi-mo-rong-vung-phat-thai-thap-chuyen-manh-sang-phat-nguoi-xe-vi-pham-185261222141949295.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T07:59:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Hà Nội mở rộng vùng phát thải thấp, chuyển mạnh sang phạt nguội xe vi phạm",
+  "title_vi": "Hà Nội mở rộng vùng phát thải thấp, tăng phạt nguội xe vi phạm",
+  "summary_vi": "Sáng 22 tháng 12 năm 2026, Công an Hà Nội thông tin phương án kiểm soát phương tiện khi mở rộng vùng phát thải thấp từ ngày 1 tháng 1 năm 2027. Theo đề án, vùng này mở thêm khu vực rộng 3,6 km2 thuộc phường Hoàn Kiếm và Cửa Nam, với quy định siết chặt hơn đối với xe máy công nghệ chạy xăng, ô tô không đạt chuẩn khí thải mức 4 và xe tải trên 3,5 tấn theo khung giờ. Công an sẽ chuyển mạnh sang phạt nguội qua camera. Xe máy đi vào khu vực cấm bị phạt từ 2 đến 3 triệu đồng, ô tô bị phạt từ 4 đến 6 triệu đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "vùng phát thải thấp",
+   "phạt nguội",
+   "Hoàn Kiếm",
+   "giao thông"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ha-noi-mo-rong-vung-phat-thai-thap-tu-1-1-2027-100261222143933402.htm",
+    "title_orig": "Hà Nội mở rộng Vùng phát thải thấp từ 1/1/2027"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aaf9045fd6003dc1",
+  "url": "https://www.vietnamplus.vn/chinh-phu-phe-duyet-de-an-phat-trien-du-lich-y-te-giai-doan-2026-2030-post1156124.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T07:54:52+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Chính phủ phê duyệt Đề án “Phát triển du lịch y tế giai đoạn 2026-2030\"",
+  "title_vi": "Phê duyệt Đề án phát triển du lịch y tế giai đoạn 2026-2030",
+  "summary_vi": "Ngày 22 tháng 12, Bộ Y tế cho biết Thủ tướng Chính phủ đã phê duyệt Đề án Phát triển du lịch y tế giai đoạn 2026-2030. Mục tiêu đến năm 2030 là hình thành chuỗi dịch vụ du lịch y tế đồng bộ, an toàn, chất lượng cao và xây dựng thương hiệu Việt Nam trên thị trường quốc tế. Các sản phẩm ưu tiên gồm khám và tầm soát bệnh, nha khoa, hỗ trợ sinh sản, y học cổ truyền và phục hồi chức năng. Một số điểm đến trọng điểm là Hà Nội, Thành phố Hồ Chí Minh, Đà Nẵng và Huế.",
+  "category": "suc-khoe",
+  "keywords": [
+   "du lịch y tế",
+   "Bộ Y tế",
+   "Thủ tướng Chính phủ",
+   "y học cổ truyền"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d77fd1b3cee63b72",
+  "url": "https://thanhnien.vn/xuat-khau-det-may-dat-48-ti-usd-co-doanh-nghiep-da-chot-don-hang-den-giua-nam-2027-185261222140308705.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T07:53:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Xuất khẩu dệt may đạt 48 tỉ USD, có doanh nghiệp đã chốt đơn hàng đến giữa năm 2027",
+  "title_vi": "Xuất khẩu dệt may năm 2026 ước đạt 48 tỷ USD",
+  "summary_vi": "Ngày 22 tháng 12, Tập đoàn Dệt may Việt Nam (Vinatex) cho biết xuất khẩu dệt may năm 2026 ước đạt 48 tỷ USD, tăng khoảng 4% so với năm 2025. Mỹ vẫn là thị trường lớn nhất với khoảng 19 tỷ USD, còn Trung Quốc tăng nhanh nhất, ở mức 16%. Một số doanh nghiệp may đã có đơn hàng đến hết quý 2 năm 2027, nhưng tình hình chưa đồng đều. Vinatex dự báo năm 2027 còn nhiều khó khăn, tổng cầu dệt may thế giới chỉ tăng khoảng 2%.",
+  "category": "kinh-te",
+  "keywords": [
+   "dệt may",
+   "Vinatex",
+   "xuất khẩu",
+   "đơn hàng 2027"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1d71ebf53e547a28",
+  "url": "https://thanhnien.vn/bat-dong-san-cong-nghiep-huong-loi-tu-hiep-dinh-art-185261222142307361.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T07:52:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Bất động sản công nghiệp hưởng lợi từ hiệp định ART",
+  "title_vi": "Bất động sản công nghiệp được kỳ vọng hưởng lợi từ hiệp định thương mại Việt Nam - Mỹ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Việt Nam và Mỹ vừa ký tuyên bố kết thúc đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng, gọi tắt là ART. Công ty Avison Young Việt Nam cho rằng khi được ký kết và có hiệu lực, hiệp định có thể thúc đẩy nhu cầu và đầu tư vào bất động sản công nghiệp. Trong 11 tháng đầu năm 2026, vốn đầu tư nước ngoài đăng ký vào Việt Nam đạt 58,11 tỷ USD, tăng 72,5% so với cùng kỳ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định ART",
+   "Việt Nam - Mỹ",
+   "bất động sản công nghiệp",
+   "Avison Young",
+   "FDI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "ea058d43b887087f",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T07:50:52+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+  "title_vi": "Độc quyền Reuters: Intel giành được cam kết lớn về chip AI tại Trung Quốc",
+  "summary_vi": "Theo tin độc quyền của hãng tin Reuters đăng ngày 22 tháng 12 năm 2026, tập đoàn Intel đã giành được những cam kết lớn về chip trí tuệ nhân tạo tại Trung Quốc, trong lúc Nvidia gặp khó.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Intel",
+   "Nvidia",
+   "chip AI",
+   "Trung Quốc"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "82fbb56e36659669",
+  "url": "https://www.vietnamplus.vn/doanh-nghiep-viet-tim-dong-luc-tang-truong-moi-trong-nam-2027-post1156122.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T07:44:34+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Doanh nghiệp Việt tìm động lực tăng trưởng mới trong năm 2027",
+  "title_vi": "Doanh nghiệp Việt tìm động lực tăng trưởng mới cho năm 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, khảo sát mới công bố của Ngân hàng UOB cho thấy 93% doanh nghiệp Việt Nam tin tưởng vào môi trường kinh doanh, tăng từ 85% hồi nửa đầu năm. UOB dự báo kinh tế Việt Nam tăng trưởng 8,8% trong năm 2027. Doanh nghiệp đang đẩy mạnh ứng dụng trí tuệ nhân tạo, củng cố chuỗi cung ứng và ưu tiên mở rộng sang thị trường ASEAN. Thách thức vẫn đến từ chi phí tăng, bất ổn địa chính trị và biến động thị trường năng lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "UOB",
+   "doanh nghiệp Việt Nam",
+   "tăng trưởng 2027",
+   "trí tuệ nhân tạo",
+   "ASEAN"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3cebc0396d3c9967",
+  "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T07:43:20+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Famine to hit several areas of South Sudan imminently, experts warn",
+  "title_vi": "Chuyên gia cảnh báo nạn đói sắp xảy ra ở nhiều khu vực Nam Sudan",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các chuyên gia cảnh báo nạn đói sắp xảy ra tại nhiều khu vực của Nam Sudan. Ủy ban Đánh giá Nạn đói dự báo tình trạng này sẽ xảy ra ở ba hạt thuộc bang Jonglei, phần lớn do phe đối lập kiểm soát.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "nạn đói",
+   "Jonglei",
+   "Ủy ban Đánh giá Nạn đói"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4540618b115fbb43",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRll5dDBoaXd6V3ZmWFlHWFRXY081Sm9VU2k4UGpkY1Vob29TZVI5WF8zMUVrMERrMXVORmxjcF9IaHdzM0h6RjFNNHZNRjZJQVkzSDhpaDUxempfSXZPSlA2WTc1YTRkMi1FNFg4cWRvZVpyYjRwLWs1SWpuaFdDbVA4WWxuMUU3bVhiekF1NFlHUUFXMW5GN1FYcHAxUmRjeDd4ajQtd2VHMzNyUThsZmd4WjJVdDNpZWxqWUJ3N0xYenRwNzYzakxzb3U0OUs0NFRFa2tR?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T07:39:59+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Giá xăng dầu hôm nay chiều 22/12: Cập nhật bảng giá PVOIL, dầu diesel ở mức hơn 22.000 đồng/lít",
+  "title_vi": "Giá xăng dầu chiều 22/12: Dầu diesel PVOIL hơn 22.000 đồng/lít",
+  "summary_vi": "Chiều 22 tháng 12 năm 2026, bảng giá của PVOIL, Tổng công ty Dầu Việt Nam, được cập nhật, trong đó dầu diesel ở mức hơn 22.000 đồng một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "PVOIL",
+   "dầu diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "df0fefc4ffc65ec6",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T07:39:50+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Inflation, AI and debt will test central bankers' mettle in 2027",
+  "title_vi": "Lạm phát, AI và nợ sẽ thử thách bản lĩnh các ngân hàng trung ương trong năm 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của hãng Reuters, lạm phát, trí tuệ nhân tạo và nợ sẽ là những yếu tố thử thách bản lĩnh của lãnh đạo các ngân hàng trung ương trong năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân hàng trung ương",
+   "lạm phát",
+   "trí tuệ nhân tạo",
+   "nợ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "66618d74569c00a7",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDNoelI0NWNLcGx4RUpDTmoybWhnbnBDZTZhdHZLRkcxSXFzcHIwdm1fMmQyajc2QVhCZkJXbHNXWXJIZ0U0QkVwcEljcVRCSklRTHMtZ0JyYmxVUVRweGhzNUtmSy1FNWlUdC1LNzhHay1VQXFSLU1EekdtbjVkbl9VVE84bktINEkxbUtmeWt3bjFTcVkyZy1ua3lNUUI3bXBRQ01iSkhDSGhWMmFZQW0taE9YLVVhWVctWTVPaXZwYU0xMlY0?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T07:31:30+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
+  "title_vi": "Vụ Trung Quốc thử vũ khí vệ tinh được ví như \"khoảnh khắc Sputnik\" mới",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của hãng tin Reuters, vụ thử vũ khí vệ tinh của Trung Quốc đánh dấu một \"khoảnh khắc Sputnik\" trong cuộc chạy đua không gian mới. Cách ví này gợi lại việc Liên Xô phóng vệ tinh Sputnik, sự kiện từng gây chấn động thế giới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "vũ khí vệ tinh",
+   "chạy đua không gian",
+   "Sputnik"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6785e8b50fc33d57",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T07:30:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+  "title_vi": "RBC nghi ngờ dự báo dư cung dầu năm 2027, cảnh báo giá có thể lên 120 USD",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, công ty RBC Capital Markets cho rằng thị trường dầu có thể không chuyển sang dư cung trong năm 2027, do rủi ro xung đột Trung Đông leo thang còn đáng kể. RBC dự báo giá dầu Brent ở kịch bản cơ sở là 88 USD một thùng, và có thể lên 120 USD nếu căng thẳng leo thang thêm. Theo công ty dữ liệu Vortexa, lượng dầu thô qua eo biển Hormuz trong tuần đầu tháng 12 đạt trung bình 8,6 triệu thùng mỗi ngày, bằng 60% mức trước chiến tranh.",
+  "category": "kinh-te",
+  "keywords": [
+   "RBC",
+   "giá dầu Brent",
+   "eo biển Hormuz",
+   "Iran",
+   "dư cung"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "fe3a2f99fe625624",
   "url": "https://vtv.vn/nga-khai-thac-mo-khi-dot-2000-ty-m-tai-bac-cuc-100261222135058843.htm",
   "source_id": "vtv",
@@ -114,6 +636,28 @@
   "perspectives": null
  },
  {
+  "id": "890e394e625185f7",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcHhwVkJWOTBnakptZXhDTTM2NVFIYnBEa3dqMUxTcWE4MnBZcE9zT3hsc2k2WHRkWVpkSjBVd01KRkNMcU83Y1hONnVSNTZMYm1TRzYwdUJZeDdKdlNjYjR3eHprZGNtZ2YwSzl3dVRVbE4xWGhHTEMzTTNFTjA0YnpuN3czcW1maEtFOTl2VTFhY2Y2ZllLN3FHWXoyOTVCeHlGN0ItN1dkLUtsRnZ0Y1RUVVBNdG80TmZwNUNGOG1jeWFxRlE1WTlSZ3M?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T07:18:01+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Dung Quất và Nghi Sơn ước sản xuất 16,42 triệu tấn xăng dầu năm 2026, tương đương 62,1% nguồn cung",
+  "title_vi": "Dung Quất và Nghi Sơn ước đáp ứng 62,1% nguồn cung xăng dầu năm 2026",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, hai nhà máy lọc dầu Dung Quất và Nghi Sơn ước sản xuất 16,42 triệu tấn xăng dầu trong năm 2026. Sản lượng này tương đương 62,1% nguồn cung.",
+  "category": "kinh-te",
+  "keywords": [
+   "Dung Quất",
+   "Nghi Sơn",
+   "xăng dầu",
+   "nguồn cung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f8f3678facebbfd2",
   "url": "https://www.vietnamplus.vn/dut-gay-chuoi-cung-ung-viet-nam-co-43-tau-bay-dang-bao-quan-dung-bay-post1156114.vnp",
   "source_id": "vietnamplus",
@@ -158,6 +702,29 @@
   "perspectives": null
  },
  {
+  "id": "6f1d30bf28390392",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T07:15:00+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Trump and Israel’s Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+  "title_vi": "Ông Trump và ông Eisenkot sắp bàn về Iran, Gaza, Syria trong lần gặp trực tiếp đầu tiên",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của hãng tin AP, ông Trump và ông Eisenkot của Israel sẽ thảo luận về Iran, Gaza và Syria. Đây là cuộc hội đàm trực tiếp đầu tiên giữa hai người.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Eisenkot",
+   "Israel",
+   "Iran",
+   "Gaza"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Chính trường Israel",
+  "perspectives": null
+ },
+ {
   "id": "387b561b6f8d3df4",
   "url": "https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-can-gan-18300-ty-dong-de-chuyen-doi-giao-thong-xanh-post1156116.vnp",
   "source_id": "vietnamplus",
@@ -175,7 +742,23 @@
    "Côn Đảo"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5158872.html",
+    "title_orig": "TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tphcm-khuyen-khich-chuyen-doi-xe-xang-sang-dien-ho-tro-len-den-250-trieu-dong-tuy-thoi-diem-loai-xe-100261222133352616.htm",
+    "title_orig": "TP.HCM khuyến khích chuyển đổi xe xăng sang điện, hỗ trợ lên đến 250 triệu đồng tùy thời điểm, loại xe"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tphcm-ho-tro-nguoi-dan-toi-20-trieu-doi-xe-dien-185261222144133298.htm",
+    "title_orig": "TP.HCM hỗ trợ người dân tới 20 triệu đổi xe điện"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -201,6 +784,28 @@
   "related": [],
   "focus": false,
   "story": "UNIFIL rút khỏi Liban",
+  "perspectives": null
+ },
+ {
+  "id": "9d6208e152fbc535",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T07:13:43+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Iran's security chief promises revenge for 'hasty assassinations'",
+  "title_vi": "Lãnh đạo an ninh Iran tuyên bố trả thù các vụ ám sát",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của hãng tin Reuters, người đứng đầu cơ quan an ninh Iran tuyên bố sẽ trả thù cho những vụ mà ông gọi là \"ám sát vội vã\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "an ninh",
+   "ám sát",
+   "trả thù"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -246,6 +851,29 @@
   "importance": 6,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "842df6c3c3a0c69e",
+  "url": "https://vnexpress.net/anthropic-openai-ra-mo-hinh-moi-giua-bao-tranh-luan-5158865.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-22T07:05:49+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Anthropic, OpenAI ra mô hình mới giữa 'bão' tranh luận",
+  "title_vi": "Anthropic, OpenAI ra mô hình AI mới giữa tranh luận về an toàn",
+  "summary_vi": "Ngày 21 tháng 12, hai công ty trí tuệ nhân tạo OpenAI và Anthropic cùng công bố mô hình mới, sau khi vấp phải nhiều ý kiến trái chiều về an toàn AI. OpenAI ra mắt GPT-6.2 Cyber, chuyên tìm và vá lỗ hổng bảo mật, và cho biết sẽ cung cấp mô hình GPT-Ada cho một số tổ chức, nhà nghiên cứu được chọn. Anthropic giới thiệu Claude Opus 5.6 và Claude Sonnet 5.6, cả hai đều được tăng cường biện pháp an toàn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "Anthropic",
+   "trí tuệ nhân tạo",
+   "an toàn AI",
+   "an ninh mạng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -654,6 +1282,28 @@
   "perspectives": null
  },
  {
+  "id": "9d8d2c9951c00a10",
+  "url": "https://vnexpress.net/vinatex-lai-cao-nhat-trong-31-nam-5158721.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-22T06:23:07+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Vinatex lãi cao nhất trong 31 năm",
+  "title_vi": "Vinatex ước lãi cao nhất trong 31 năm",
+  "summary_vi": "Ngày 22 tháng 12, Tập đoàn Dệt may Việt Nam (Vinatex) cho biết lãi trước thuế năm nay ước đạt 1.918 tỷ đồng, tăng 30% và cao nhất trong 31 năm. Doanh thu hợp nhất ước đạt 20.850 tỷ đồng, tăng 7%. Kết quả này đến từ sự phục hồi của ngành sợi và việc ngành may tận dụng khoảng 150 ngày thuận lợi về thuế quan tại Mỹ, từ tháng 2 đến tháng 7.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vinatex",
+   "dệt may",
+   "lợi nhuận kỷ lục",
+   "thuế quan Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ca0c143f14b5120b",
   "url": "https://www.vietnamplus.vn/cang-thang-thuong-mai-lien-minh-chau-au-trung-quoc-gia-tang-post1156105.vnp",
   "source_id": "vietnamplus",
@@ -818,9 +1468,43 @@
    "tập trận"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ?oc=5",
+    "title_orig": "US military conducting training near Cuba, Southern Command says"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-us-militaer-haelt-manoever-in-der-karibik-ab-a-9ca3b93b-284a-437e-9696-a4192d029030#ref=rss",
+    "title_orig": "Kuba: US-Militär hält Manöver in der Karibik ab"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "4af370a0e8e089c1",
+  "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T06:00:17+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+  "title_vi": "Người Iran kể về nạn tra tấn và hành quyết gia tăng",
+  "summary_vi": "Theo bài của đài BBC đăng ngày 22 tháng 12 năm 2026, các tổ chức nhân quyền cho biết Iran đã tăng cường tra tấn người bị giam giữ kể từ cuộc đàn áp biểu tình hồi tháng 1 năm 2026. Một phụ nữ dùng tên giả là Azar kể rằng cô bị đánh đập, đe dọa sau khi viết khẩu hiệu phản đối chính quyền ở thành phố Isfahan. Tổ chức Ân xá Quốc tế cho rằng tra tấn ở Iran mang tính hệ thống ngay từ khi một người bị bắt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "tra tấn",
+   "nhân quyền",
+   "biểu tình",
+   "Ân xá Quốc tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -1232,6 +1916,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/khoa-hoc/bo-nganh-dia-phuong-la-khach-hang-dau-tien-cua-cong-nghe-viet-20261222113434206.htm",
     "title_orig": "Bộ, ngành, địa phương là khách hàng đầu tiên của công nghệ Việt"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thu-tuong-le-minh-hung-tao-dieu-kien-chua-tung-co-tien-le-cho-khoa-hoc-cong-nghe-100261222134547106.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng: Tạo điều kiện \"chưa từng có tiền lệ\" cho khoa học, công nghệ"
    }
   ],
   "focus": false,
@@ -2140,6 +2829,29 @@
   "perspectives": null
  },
  {
+  "id": "b09918d89a4d6358",
+  "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T02:55:57+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "US passes bill to ban prediction market bets on death and war",
+  "title_vi": "Quốc hội Mỹ thông qua dự luật cấm cá cược về cái chết và chiến tranh trên thị trường dự đoán",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), Quốc hội Mỹ thông qua dự luật cấm các thị trường dự đoán do liên bang quản lý, như Kalshi và Polymarket, cho người dùng đặt cược vào chiến tranh, ám sát, khủng bố hay những sự kiện phụ thuộc vào cái chết của một người. Dự luật còn cần Tổng thống Donald Trump ký mới thành luật. Các nền tảng này bị giám sát ngày càng chặt sau khi người dùng dường như đã kiếm tiền từ những vụ cược gây tranh cãi, trong đó có chiến dịch quân sự Mỹ bắt cựu Tổng thống Venezuela Nicolás Maduro.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "thị trường dự đoán",
+   "Polymarket",
+   "Kalshi",
+   "cá cược"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "b9247670e324d78b",
   "url": "https://dantri.com.vn/giao-duc/de-xuat-hoc-bong-tai-nang-toi-da-200-trieu-dong-moi-nam-20261222085050178.htm",
   "source_id": "dantri",
@@ -2901,6 +3613,27 @@
    "nhiệm vụ 2027"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f78158056e4f8c82",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOGh3RTh1M3A4UjJNc1ZWS1M5b3U5eWhEWXVCMHk1T090ckhvZDhVa1pxbHozMTVoX1Jid2hfWkhONU9sbDNOdXh5NWtnZk5QbmRKMnBROEk4Y3Bob25JYjhITkRaNnp6V0V2Y2J6Y3RSNEdhbkY0dzZFWjRRRWotbkRNRS1URW12UkVId2tjNkQza3hCNTBCcU5RbmdQWXluWk8wSDl4b1B2SE4yWDRhZFpNTU9hUEtOM1luYkUyT1ptbEYtMm1yUA?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-22T01:43:43+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "South Korea sees stronger economic growth next year, aims to target inequality",
+  "title_vi": "Hàn Quốc dự báo kinh tế tăng trưởng mạnh hơn trong năm tới, đặt mục tiêu giải quyết bất bình đẳng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của hãng Reuters, Hàn Quốc dự báo kinh tế sẽ tăng trưởng mạnh hơn trong năm tới. Nước này cũng đặt mục tiêu giải quyết tình trạng bất bình đẳng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "tăng trưởng kinh tế",
+   "bất bình đẳng"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -6010,6 +6743,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150#ref=rss",
     "title_orig": "Irak: Bagdad kritisiert angeblichen US-Angriff mit Drohne auf eigenem Boden"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+    "title_orig": "Deadly drone strike in Iraq sparks calls for revenge in Iran"
    }
   ],
   "focus": true,
@@ -6497,6 +7235,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1c2f055f512ebc35",
+  "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-21T17:38:19+00:00",
+  "fetched_at": "2026-12-22T08:27:27.800337+00:00",
+  "title_orig": "Beirut port blast judge issues new arrest warrants for former senior officials",
+  "title_vi": "Thẩm phán vụ nổ cảng Beirut ra lệnh bắt mới với nhiều cựu quan chức cấp cao",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 (giờ Việt Nam), thẩm phán Tarek Bitar đã ra lệnh bắt mới với nhiều cựu quan chức cấp cao và công bố cáo trạng được chờ đợi từ lâu về vụ nổ cảng Beirut năm 2020. Ít nhất 4 người đã bị tạm giữ, trong đó có cựu Tư lệnh quân đội Liban Jean Kahwaji. Vụ nổ làm 220 người chết và hơn 6.500 người bị thương, nhưng trước đó chưa ai bị truy tố. Thủ tướng Nawaf Salam gọi đây là bước đi quan trọng để làm rõ sự thật và thực thi công lý.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liban",
+   "cảng Beirut",
+   "Tarek Bitar",
+   "Jean Kahwaji"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ cảng Beirut",
   "perspectives": null
  },
  {
