@@ -3189,6 +3189,16 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
     "title_orig": "Zelensky claims first successful strike on Russia using Ukrainian-made missile"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine claims first successful use of its own ballistic missile"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss",
+    "title_orig": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7"
    }
   ],
   "focus": false,
@@ -4216,6 +4226,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
     "title_orig": "PODCAST: US chip bill angers allies"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "EU pushes back against new US export controls on AI chips"
    }
   ],
   "focus": false,
@@ -4326,6 +4341,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wUFBNUEJpMG5aUDEtaWZrNndXZDlLYkNQN0Rtejh2U3F0eDJ1elZZWGNOazNSSDM2X0luek9TaHBBbmgyMHFvMkZQVzdTZFZ5cDJOcXZDY050eVlWTDlUS21vQ19WSEI4ZU9NdDJpLVdRUDhOS0JuVWZtOVY?oc=5",
     "title_orig": "Iraqi PM tells US not to use country for attacks against neighbors after lethal drone strike"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXQtSEpBYkt2M2djQ1BIWnVvWEFHQUtHNXNBdnZqVU1HdXJtb0k2RlRCeUZVSVVraUp5M1ZWMHVkbEtYbTlNVWdMampDWFd0c3V2bmRvS29aRloyQ2h5VTdlMmxyaTBUUHp3eTJMVWtLemNNck02eDhDZ2lZWl8xQVZlcXdRaGttT1hrTnlKVWpMYW9kRmFoZzVXai1jTksxd3pmM3ln?oc=5",
+    "title_orig": "Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi"
    }
   ],
   "focus": false,
@@ -6009,6 +6029,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
     "title_orig": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+    "title_orig": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM"
    }
   ],
   "focus": true,
@@ -6844,6 +6869,16 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html",
     "title_orig": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions accrues entre les deux Etats"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
+    "title_orig": "US military is carrying out exercises in the Caribbean Sea near Cuba"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-22/estados-unidos-realiza-ejercicios-militares-cerca-de-guantanamo-y-planea-el-envio-de-mas-personal-a-la-base.html",
+    "title_orig": "Estados Unidos realiza ejercicios militares cerca de Guantánamo y planea el envío de más personal a la base"
    }
   ],
   "focus": false,
