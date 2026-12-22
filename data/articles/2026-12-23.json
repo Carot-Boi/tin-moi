@@ -1,5 +1,472 @@
 [
  {
+  "id": "f32d4a39293f4daf",
+  "url": "https://vtv.vn/australia-lo-ngai-lan-song-tan-cong-mang-tiep-dien-100261222204624654.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T23:27:30.805290+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Australia lo ngại làn sóng tấn công mạng tiếp diễn",
+  "title_vi": "Australia lo ngại làn sóng tấn công mạng tiếp diễn",
+  "summary_vi": "Ngày 22 tháng 12, Bộ Nội vụ Australia cảnh báo dữ liệu bị đánh cắp có thể được tin tặc dùng cho các đợt tấn công lừa đảo tiếp theo. Hơn 90 tổ chức tại nước này đã gặp sự cố an ninh mạng trong tháng 12. Chuỗi siêu thị Woolworths ước tính thiệt hại hơn 100 triệu USD. Giới chức tình báo cho rằng phần lớn vụ tấn công do tội phạm mạng ở nước ngoài thực hiện để trục lợi.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Australia",
+   "tấn công mạng",
+   "Woolworths",
+   "đánh cắp dữ liệu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Tấn công mạng tại Australia",
+  "perspectives": null
+ },
+ {
+  "id": "1bf3218007184aba",
+  "url": "https://vtv.vn/chuyen-giao-khu-di-tich-chu-tich-ho-chi-minh-ve-van-phong-chinh-phu-quan-ly-100261222224111361.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T23:27:30.805290+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh về Văn phòng Chính phủ quản lý",
+  "title_vi": "Chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh về Văn phòng Chính phủ quản lý",
+  "summary_vi": "Ngày 19 tháng 12 năm 2026, Phó Thủ tướng Thường trực Phạm Gia Túc ký quyết định của Thủ tướng về việc chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh tại Phủ Chủ tịch. Đơn vị này đang trực thuộc Bộ Văn hóa, Thể thao và Du lịch, sẽ do Văn phòng Chính phủ trực tiếp quản lý từ ngày 15 tháng 1 năm 2027. Phạm vi chuyển giao đất đai, công trình và di tích chỉ gồm khu vực A do Khu Di tích trực tiếp quản lý. Quyết định yêu cầu bảo đảm tính toàn vẹn và xác thực của di tích quốc gia đặc biệt, không để thất thoát, lãng phí hay tiêu cực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Khu Di tích Chủ tịch Hồ Chí Minh",
+   "Phủ Chủ tịch",
+   "Văn phòng Chính phủ",
+   "Phạm Gia Túc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "244d8f87aacbb0d7",
+  "url": "https://www.vietnamplus.vn/eaeu-thong-qua-ke-hoach-phat-trien-thi-truong-khi-dot-chung-den-nam-2030-post1156251.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T23:24:44+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "EAEU thông qua kế hoạch phát triển thị trường khí đốt chung đến năm 2030",
+  "title_vi": "Liên minh Kinh tế Á-Âu thông qua kế hoạch phát triển thị trường khí đốt chung đến năm 2030",
+  "summary_vi": "Ngày 22 tháng 12, tại Saint Petersburg, lãnh đạo các nước Liên minh Kinh tế Á-Âu đã thông qua kế hoạch phát triển thị trường khí đốt chung đến năm 2030. Hội nghị cũng quyết định đẩy nhanh việc hình thành thị trường chung về dầu mỏ và sản phẩm dầu mỏ. Theo Tổng thống Nga Vladimir Putin, thương mại nội khối tăng 11,3% trong 9 tháng đầu năm và dự kiến vượt 100 tỷ USD cả năm. Ông cho biết hơn 98% thanh toán giữa Nga và các đối tác trong khối được thực hiện bằng đồng nội tệ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh Kinh tế Á-Âu",
+   "Vladimir Putin",
+   "khí đốt",
+   "Saint Petersburg"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "062e2c9ca9ef62f9",
+  "url": "https://www.vietnamplus.vn/tang-cuong-bao-dam-an-ninh-trat-tu-dip-tet-duong-lich-tet-nguyen-dan-dinh-mui-post1156250.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T23:24:27+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Tăng cường bảo đảm an ninh, trật tự dịp Tết Dương lịch, Tết Nguyên đán Đinh Mùi",
+  "title_vi": "Thủ tướng yêu cầu tăng cường bảo đảm an ninh, trật tự dịp Tết Dương lịch và Tết Đinh Mùi",
+  "summary_vi": "Ngày 14 tháng 12, Phó Thủ tướng Thường trực Phạm Gia Túc ký Công điện số 78 của Thủ tướng Chính phủ về tăng cường bảo đảm an ninh, trật tự dịp Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027. Công điện được gửi đến các bộ, cơ quan ngang bộ và Ủy ban Nhân dân các tỉnh, thành phố.",
+  "category": "thoi-su",
+  "keywords": [
+   "công điện",
+   "an ninh trật tự",
+   "Tết Đinh Mùi",
+   "Phạm Gia Túc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ecad8e67b8275c80",
+  "url": "https://en.yna.co.kr/view/AEN20261223000900315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T23:20:24+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "N. Korea calls Japan's security revisions 'reinvasion' bid, threatens to target all of Japan",
+  "title_vi": "Triều Tiên lên án Nhật sửa văn kiện an ninh, cảnh báo có thể nhắm vào toàn bộ nước Nhật",
+  "summary_vi": "Ngày 23 tháng 12, Bộ Ngoại giao Triều Tiên lên án việc Nhật Bản sửa đổi ba văn kiện an ninh chủ chốt, gọi đây là mưu đồ \"tái xâm lược\". Bình Nhưỡng cảnh báo toàn bộ quần đảo Nhật Bản có thể trở thành mục tiêu nếu Tokyo tiếp tục tăng cường quân sự. Các văn kiện được nội các Nhật thông qua trong tháng 12, nêu việc tăng chi tiêu quốc phòng và xem xét khả năng sở hữu tàu ngầm hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Nhật Bản",
+   "văn kiện an ninh",
+   "tàu ngầm hạt nhân"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDQ7JMYVDQUHBI00FM.html?ref=rss",
+    "title_orig": "北朝鮮、日本の安保3文書を批判 「列島全体を標的に」と警告"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "265e8b8dd3213cb9",
+  "url": "https://www.vietnamplus.vn/nam-2026-ha-tang-so-but-pha-cong-nghe-chien-luoc-tung-buoc-di-vao-thuc-tien-post1156249.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T23:19:31+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Năm 2026: Hạ tầng số bứt phá, công nghệ chiến lược từng bước đi vào thực tiễn",
+  "title_vi": "Năm 2026: Hạ tầng số bứt phá, công nghệ chiến lược từng bước đi vào thực tiễn",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, trong năm 2026, số trạm 5G của Việt Nam tăng từ hơn 40.000 lên 68.375 trạm, phủ sóng 93,4% dân số, vượt mục tiêu 70%. Số thuê bao 5G đạt 29,2 triệu, tăng 52,8%. Việt Nam đã xóa lõm sóng tại 483 thôn, bản, dừng công nghệ 2G và lần đầu cung cấp thương mại dịch vụ viễn thông vệ tinh tầm thấp. Doanh nghiệp trong nước đã làm chủ khoảng 85% công nghệ lõi mạng 5G.",
+  "category": "cong-nghe",
+  "keywords": [
+   "hạ tầng số",
+   "5G",
+   "Internet vệ tinh",
+   "Bộ Khoa học và Công nghệ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dde0947041b6e81e",
+  "url": "https://elpais.com/us/2026-12-22/las-vegas-tendra-un-equipo-en-la-nba.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T23:17:36+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Las Vegas tendrá un equipo en la NBA",
+  "title_vi": "Giải bóng rổ NBA trao đội bóng mới cho Las Vegas",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giải bóng rổ nhà nghề Mỹ NBA đã trao suất đội bóng mới cho Las Vegas, đội sẽ tham gia từ mùa 2029-2030. Seattle cũng sắp có thêm một đội, nâng tổng số đội của giải lên 32.",
+  "category": "the-thao",
+  "keywords": [
+   "NBA",
+   "Las Vegas",
+   "Seattle",
+   "bóng rổ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+    "title_orig": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EeWlXUWxwQ3ZWWk05V2dHbl9nTkI1V1BwRUQ5NTRKSDRxRGs2STgySEIwZm9lYml6aGFqVXl2QzNFazFtdTJ2Y21zNTRsckV6ZzF4UUNwazllQWRKMVNxb0JIZ2xHRVE5cVh4SmM4U1I0X3ctTUpV?oc=5",
+    "title_orig": "NBA awards expansion franchise to Las Vegas"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo đưa tin tương đồng về việc Las Vegas có đội bóng NBA mới. AP News của Mỹ nêu rõ đội sẽ tham gia từ mùa 2029-2030. El País của Tây Ban Nha nhấn mạnh thêm rằng Seattle cũng sắp có đội, nâng giải lên 32 đội. CNN đưa tiêu đề ngắn gọn về quyết định trao suất cho Las Vegas."
+ },
+ {
+  "id": "ab3c200074a3cb81",
+  "url": "https://www.vietnamplus.vn/thoi-tiet-ngay-2312-vung-nui-cao-dong-bac-bo-ret-hai-co-noi-duoi-10-do-c-post1156246.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T23:15:04+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Thời tiết ngày 23/12: Vùng núi cao Đông Bắc Bộ rét hại, có nơi dưới 10 độ C",
+  "title_vi": "Thời tiết ngày 23/12: Vùng núi cao Đông Bắc Bộ rét hại, có nơi dưới 10 độ C",
+  "summary_vi": "Ngày và đêm 23 tháng 12, Bắc Bộ và Bắc Trung Bộ tiếp tục rét, vùng núi cao phía Đông Bắc Bộ có nơi dưới 10 độ C. Hà Nội có nhiệt độ từ 14 đến 19 độ C, còn Thành phố Hồ Chí Minh ngày nắng, cao nhất 32 đến 34 độ C. Trên biển, nhiều vùng có gió mạnh cấp 6 và biển động.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "không khí lạnh",
+   "rét hại",
+   "Bắc Bộ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/khong-khi-lanh-suy-yeu-ha-noi-tang-them-3-do-c-100261223055253196.htm",
+    "title_orig": "Không khí lạnh suy yếu, Hà Nội tăng thêm 3 độ C"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "886468e23e63fc8c",
+  "url": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T23:12:52+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "US Congress passes bill to ban prediction market bets on war and death",
+  "title_vi": "Quốc hội Mỹ thông qua dự luật cấm cá cược về chiến tranh và cái chết",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), Hạ viện Mỹ thông qua dự luật lưỡng đảng mang tên Death Bets Act. Dự luật cấm các thị trường dự đoán do liên bang quản lý niêm yết hợp đồng cá cược nêu rõ về khủng bố, ám sát, chiến tranh hoặc quân đội Mỹ. Các thị trường dự đoán đang phát triển thành ngành trị giá nhiều tỷ USD tại Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "thị trường dự đoán",
+   "cá cược",
+   "chiến tranh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be469b5a59dc9fe4",
+  "url": "https://thanhnien.vn/can-co-che-giam-sat-sinh-vien-su-pham-sau-tot-nghiep-185261222220038811.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T23:05:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Cần cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
+  "title_vi": "Đề xuất cơ chế giám sát sinh viên sư phạm sau tốt nghiệp",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, đại diện một số đại học cho rằng chính sách hỗ trợ học phí và sinh hoạt phí cho sinh viên sư phạm theo Nghị định 116 còn nhiều vướng mắc. Hiện chưa có dữ liệu về việc sinh viên tốt nghiệp có làm trong ngành hay không. Các ý kiến đề xuất gắn đặt hàng đào tạo với kế hoạch tuyển dụng và làm rõ trách nhiệm bồi hoàn kinh phí.",
+  "category": "thoi-su",
+  "keywords": [
+   "sinh viên sư phạm",
+   "Nghị định 116",
+   "tuyển dụng giáo viên",
+   "giáo dục"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f0c5df9c0ee4108b",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVEpoY0RVQ2xGUEg3RUtwUzhwMmpjbzk1SFFZbkJaTWtMa19iaEhRRFhjUkVMMUZIYThJM0ZRYUpQaURVOWFmX3pOVHBmVlRwa3E5WWRxZXcyUWhueHFaQnI4ZXE1S2NUU2FTNjRSeTNlT2RMTjNTam5vNHl1UW5YR1VxX1dOeWtNcEFPNFFXd0dPcVdRSlRMN3VWcElmVlc1VTdyd1RaclJ3MXBWWkhFUGZYQl9IYjBlTnp4bXZRNjFHMXZ0elBrOGxrSkZ2UUp3dHlRR3hLbHl2SU1SYU9seg?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Bảng giá xăng dầu 23/12: Xăng dầu trong nước dự báo mai điều chỉnh, 1 mặt hàng tăng mạnh nhất 600 đồng?",
+  "title_vi": "Dự báo giá xăng dầu trong nước điều chỉnh ngày 24/12, có mặt hàng tăng tới 600 đồng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá xăng dầu trong nước được dự báo sẽ điều chỉnh vào ngày 24 tháng 12. Bài báo đặt khả năng có một mặt hàng tăng mạnh nhất tới 600 đồng. Đây mới là dự báo, chưa phải giá công bố chính thức.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dự báo giá",
+   "kỳ điều hành"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "c50176e430c828e3",
+  "url": "https://dantri.com.vn/kinh-doanh/xang-giam-gan-8700-donglit-vi-sao-banh-mi-hu-tieu-van-chua-ha-gia-20261222192331202.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Xăng giảm gần 8.700 đồng/lít, vì sao bánh mì, hủ tiếu vẫn chưa hạ giá?",
+  "title_vi": "Xăng giảm gần 8.700 đồng/lít, vì sao bánh mì, hủ tiếu vẫn chưa hạ giá?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá xăng E5 RON92 còn 17.342 đồng một lít, giảm 8.678 đồng so với kỳ điều hành cuối tháng 10. Tuy vậy, giá nhiều món quen thuộc như bánh mì, hủ tiếu, cơm trưa vẫn chưa giảm. Một số hàng quán cho biết nguyên liệu không giảm đồng loạt, còn chi phí nguyên liệu và nhân công dịp cận Tết khó đoán.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng",
+   "giá thực phẩm",
+   "hàng quán",
+   "Tết Nguyên đán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "2fdb2d4f662c3e23",
+  "url": "https://dantri.com.vn/kinh-doanh/nvidia-alphabet-spacex-mat-gan-5800-ty-usd-von-hoa-kich-ban-kho-tin-nam-2026-20261222221412271.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Nvidia, Alphabet, SpaceX mất gần 5.800 tỷ USD vốn hóa: Kịch bản khó tin năm 2026",
+  "title_vi": "Nvidia, Alphabet, SpaceX mất gần 5.800 tỷ USD vốn hóa trong năm 2026",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, ba tập đoàn Nvidia, Alphabet và SpaceX đã mất gần 5.800 tỷ USD vốn hóa trong năm 2026, tính từ đỉnh xuống đáy. Số liệu này do Yahoo Finance tính toán. Cả ba từng lập đỉnh lịch sử nhờ cơn sốt trí tuệ nhân tạo, rồi giảm mạnh sau các biến cố như thương vụ sáp nhập đổ vỡ, doanh thu hụt kỳ vọng và bê bối của giám đốc điều hành Nvidia Jensen Huang.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nvidia",
+   "Alphabet",
+   "SpaceX",
+   "vốn hóa",
+   "phố Wall"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40afcb20123d229f",
+  "url": "https://thanhnien.vn/doanh-nghiep-thich-ung-quy-dinh-ghi-nhan-moi-cua-trung-quoc-185261222200437348.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Doanh nghiệp thích ứng quy định ghi nhãn mới của Trung Quốc",
+  "title_vi": "Doanh nghiệp Việt thích ứng quy định ghi nhãn thực phẩm mới của Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, doanh nghiệp Việt Nam đang rà soát bao bì để đáp ứng quy định ghi nhãn thực phẩm mới của Trung Quốc, dự kiến có hiệu lực từ ngày 16 tháng 3 năm 2027. Quy định yêu cầu tên sản phẩm phải trung thực và công bố rõ 8 nhóm chất gây dị ứng nếu được dùng làm nguyên liệu. Một số doanh nghiệp lo phải bỏ bao bì tồn kho, làm tăng chi phí.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "ghi nhãn thực phẩm",
+   "xuất khẩu",
+   "Bộ Công Thương",
+   "chất gây dị ứng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "abc1966f62c89359",
+  "url": "https://thanhnien.vn/chinh-sach-tam-ngung-ap-dung-hoan-xuat-canh-vua-cho-vua-lo-185261222200003314.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Chính sách tạm ngưng áp dụng hoãn xuất cảnh: Vừa chờ vừa lo",
+  "title_vi": "Người nộp thuế chờ quyết định tạm ngưng hoãn xuất cảnh trước Tết 2027",
+  "summary_vi": "Tính đến ngày 23 tháng 12, nhiều kiều bào và người nộp thuế trong nước vẫn chờ quyết định chính thức về việc tạm dừng biện pháp tạm hoãn xuất cảnh. Tại cuộc họp ngày 17 tháng 12, Phó thủ tướng Nguyễn Văn Thắng giao Bộ Tài chính nghiên cứu phương án này và báo cáo Chính phủ trong tháng 12. Do chưa có quyết định, nhiều người còn chưa dám đặt vé máy bay cho dịp Tết Nguyên đán 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "tạm hoãn xuất cảnh",
+   "người nộp thuế",
+   "Bộ Tài chính",
+   "kiều bào",
+   "Tết Nguyên đán 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e4af8d4277e8f43d",
+  "url": "https://dantri.com.vn/kinh-doanh/hom-nay-toan-bo-co-phieu-san-hnx-chuyen-nha-sang-hose-20261222220854638.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Hôm nay, toàn bộ cổ phiếu sàn HNX “chuyển nhà” sang HoSE",
+  "title_vi": "Ngày giao dịch cuối của cổ phiếu niêm yết trên sàn HNX trước khi chuyển sang HoSE",
+  "summary_vi": "Ngày 23 tháng 12 là phiên giao dịch cuối của gần 300 cổ phiếu niêm yết tại Sở Giao dịch Chứng khoán Hà Nội trước khi chuyển sang sàn TP.HCM. Các mã này tạm ngừng giao dịch trong hai ngày 24 và 25 tháng 12, rồi giao dịch trên HoSE từ ngày 28 tháng 12. Nhà đầu tư không cần làm thủ tục chuyển sàn, tài khoản và quyền sở hữu giữ nguyên. Cổ phiếu trên thị trường UPCoM không thuộc diện chuyển.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HNX",
+   "HoSE",
+   "cổ phiếu",
+   "chuyển sàn",
+   "chứng khoán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7f1a629a692eeef0",
+  "url": "https://dantri.com.vn/kinh-doanh/477-lan-bi-khai-tu-bitcoin-lai-doi-mat-phep-thu-sinh-ton-20261222224507812.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "477 lần bị \"khai tử\", bitcoin lại đối mặt phép thử sinh tồn",
+  "title_vi": "Bitcoin mất gần nửa giá trị trong năm 2026, đối mặt phép thử mới",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, bitcoin giao dịch quanh mức 45.418 USD, thấp hơn khoảng 48,5% so với đầu năm và giảm khoảng 62% so với đỉnh gần 126.000 USD hồi tháng 10 năm 2025. Đồng tiền này đứng trước khả năng giảm giá hai năm liên tiếp, lần đầu trong lịch sử, giữa lúc lãi suất cao và có lo ngại về rủi ro bảo mật từ trí tuệ nhân tạo. Từ ngày 3 tháng 12, hơn 1.200 ví nằm im ít nhất 7 năm đã chuyển lượng bitcoin trị giá hơn 1 tỷ USD. Theo tạp chí The Economist, điều này không đồng nghĩa chủ ví đang bán ồ ạt, vì họ có thể chỉ đang tăng cường bảo vệ tài sản.",
+  "category": "tai-chinh",
+  "keywords": [
+   "bitcoin",
+   "tiền số",
+   "bảo mật",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e1f131d3b2c900c",
+  "url": "https://thanhnien.vn/xay-dung-nen-bao-chi-chuyen-nghiep-nhan-van-hien-dai-185261222205525536.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T22:59:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Xây dựng nền báo chí chuyên nghiệp, nhân văn, hiện đại",
+  "title_vi": "Đại hội Hội Nhà báo Việt Nam lần thứ XII: Xây dựng nền báo chí chuyên nghiệp, nhân văn, hiện đại",
+  "summary_vi": "Ngày 23 tháng 12, phiên chính thức Đại hội Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026 - 2031, diễn ra tại Hà Nội với 540 đại biểu chính thức và 100 khách mời. Ông Lê Quốc Minh, Tổng biên tập Báo Nhân Dân, tái đắc cử Chủ tịch Hội. Ba Phó chủ tịch gồm các ông Nguyễn Đức Lợi, Trần Trọng Dũng và Nguyễn Ngọc Hiển.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hội Nhà báo Việt Nam",
+   "Lê Quốc Minh",
+   "báo chí",
+   "Đại hội XII"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ce481ba261e27ee6",
+  "url": "https://tass.com/world/2239681",
+  "source_id": "tass",
+  "published_at": "2026-12-22T22:37:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "US strikes Panama-flagged commercial ship in Gulf of Oman",
+  "title_vi": "Mỹ tấn công tàu hàng treo cờ Panama trên Vịnh Oman",
+  "summary_vi": "Ngày 22 tháng 12, quân đội Mỹ đã tấn công tàu hàng Ken G treo cờ Panama trên Vịnh Oman, làm tê liệt hệ thống đẩy của tàu. Bộ Tư lệnh Trung tâm Mỹ cho biết thủy thủ đoàn phớt lờ nhiều cảnh báo và tìm cách vượt lệnh phong tỏa hải quân đối với Iran, và không ai trong số họ bị thương. Theo cơ quan này, từ giữa tháng 7, lực lượng Mỹ đã buộc 175 tàu thương mại đổi hướng và vô hiệu hóa 8 tàu không tuân thủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Iran",
+   "Vịnh Oman",
+   "phong tỏa hải quân",
+   "tàu hàng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "1007da4798cca7a3",
+  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T22:36:31+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+  "title_vi": "Mỹ chấp thuận bán hệ thống cảnh báo tên lửa đạn đạo 12 tỷ USD cho Saudi Arabia",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Mỹ đã chấp thuận đề xuất bán hệ thống cảnh báo tên lửa đạn đạo trị giá 12 tỷ USD cho Saudi Arabia. Bộ Ngoại giao Mỹ cho rằng thương vụ sẽ thúc đẩy các mục tiêu đối ngoại và an ninh quốc gia của nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Saudi Arabia",
+   "tên lửa đạn đạo",
+   "bán vũ khí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5740cc47598d09ea",
   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort",
   "source_id": "nikkei",
@@ -14,6 +481,49 @@
    "SK",
    "Hàn Quốc",
    "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6198be67f685cc52",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T22:13:39+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Mexico’s president condemns death of another Mexican in US ICE custody",
+  "title_vi": "Tổng thống Mexico lên án vụ thêm một công dân chết khi bị Cơ quan Di trú Mỹ giam giữ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Tổng thống Mexico Claudia Sheinbaum đã lên án cái chết của ông Ricardo Rojas-Morales, một người Mexico bị Cơ quan Thực thi Di trú và Hải quan Mỹ giam giữ. Bà gọi vụ việc là điều gây phẫn nộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mexico",
+   "Claudia Sheinbaum",
+   "ICE",
+   "người di cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7da4236bea485170",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T22:11:43+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "Bitcoin rises 6% to $47,580",
+  "title_vi": "Giá bitcoin tăng 6%, lên 47.580 USD",
+  "summary_vi": "Theo tin của hãng Reuters đăng ngày 23 tháng 12 năm 2026 (giờ Việt Nam), giá bitcoin tăng 6%, lên 47.580 USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "bitcoin",
+   "tiền số",
+   "giá bitcoin"
   ],
   "importance": 5,
   "related": [],
@@ -66,6 +576,28 @@
   "perspectives": null
  },
  {
+  "id": "ec0317f85f3d7868",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Petroleum-Inventories-See-Big-Gains.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T22:00:00+00:00",
+  "fetched_at": "2026-12-22T23:27:29.628277+00:00",
+  "title_orig": "US Petroleum Inventories See Big Gains",
+  "title_vi": "Tồn kho dầu thô, xăng và nhiên liệu chưng cất của Mỹ tăng mạnh",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Viện Dầu khí Mỹ ước tính tồn kho dầu thô nước này tăng khoảng 2,48 triệu thùng trong tuần kết thúc ngày 18 tháng 12. Tồn kho xăng tăng hơn 4 triệu thùng, còn nhiên liệu chưng cất tăng gần 3,8 triệu thùng. Dự trữ dầu chiến lược giảm thêm 3,7 triệu thùng, còn 259,4 triệu thùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Viện Dầu khí Mỹ",
+   "tồn kho dầu",
+   "giá dầu",
+   "dự trữ dầu chiến lược"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3417117d3faf002c",
   "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
   "source_id": "dw",
@@ -83,7 +615,13 @@
    "ngừng bắn Giáng sinh"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+    "title_orig": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -271,6 +809,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
     "title_orig": "Latest landslide in southern Peru kills at least 23 people"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tiep-dien-lo-dat-nghiem-trong-tai-peru-it-nhat-23-nguoi-thiet-mang-post1156243.vnp",
+    "title_orig": "Tiếp diễn lở đất nghiêm trọng tại Peru, ít nhất 23 người thiệt mạng"
    }
   ],
   "focus": false,
@@ -926,7 +1469,13 @@
    "xuất khẩu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+    "title_orig": "S&P downgrades Nvidia credit rating over Jensen Huang scandal"
+   }
+  ],
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null
@@ -1273,6 +1822,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
     "title_orig": "SpaceX makes historic double catch of Starship rocket"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/spacex-cham-tay-vao-chen-thanh-nganh-ten-lua-18526122220173573.htm",
+    "title_orig": "SpaceX chạm tay vào 'chén thánh' ngành tên lửa"
    }
   ],
   "focus": false,

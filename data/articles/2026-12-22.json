@@ -1590,6 +1590,11 @@
     "source_id": "oilprice",
     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
     "title_orig": "Brent Surges to $94 in Pre-Christmas Rally"
+   },
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYjFVZy1NTFhOdlFJbXUxUTk1Mk5jMzBpaVpGX1FYekd3M0tUM2ZnQ1VDUDhBU3VKWkY0M1VtdjhzaWZqU21nYk9maWhIN3FuSFZsaUViU2ZiOU9fSGtrR2xUX0phbUxtRHhfZll1U2xOZ1oxd2xLd1luUGlwRFF3dWlrdVR5ZG8?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 23/12: Dầu thế giới tăng hơn 3%"
    }
   ],
   "focus": true,
@@ -2659,7 +2664,13 @@
    "người tiêu dùng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/san-xuat-buon-ban-hang-gia-co-the-bi-phat-toi-400-trieu-dong-100261222223424618.htm",
+    "title_orig": "Sản xuất, buôn bán hàng giả có thể bị phạt tới 400 triệu đồng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -4386,7 +4397,13 @@
    "bảo đảm an ninh"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/phan-ung-tu-chau-au-sau-toi-hau-thu-cua-my-ve-ukraine-20261223055926867.htm",
+    "title_orig": "Phản ứng từ châu Âu sau “tối hậu thư” của Mỹ về Ukraine"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -6061,6 +6078,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
     "title_orig": "US: Trump meets new Israeli PM Eisenkot for first time"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDQ6X8VVDQUHBI002M.html?ref=rss",
+    "title_orig": "トランプ氏、イスラエル新首相と初の首脳会談 イラン情勢など議論か"
    }
   ],
   "focus": true,
