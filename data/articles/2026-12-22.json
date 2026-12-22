@@ -1,5 +1,685 @@
 [
  {
+  "id": "528a0db79d9e8578",
+  "url": "https://vtv.vn/540-dai-bieu-tham-du-phien-thu-nhat-dai-hoi-xii-hoi-nha-bao-viet-nam-100261222114220455.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T05:27:35.115888+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "540 đại biểu tham dự Phiên thứ nhất Đại hội XII Hội Nhà báo Việt Nam",
+  "title_vi": "540 đại biểu dự phiên thứ nhất Đại hội XII Hội Nhà báo Việt Nam",
+  "summary_vi": "Sáng 22 tháng 12 năm 2026, tại Hà Nội, Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026–2031, khai mạc phiên thứ nhất với 540 đại biểu. Đại hội thảo luận văn kiện, sửa đổi Điều lệ Hội và chuẩn bị nhân sự khóa mới. Chủ tịch Hội Lê Quốc Minh nhấn mạnh yêu cầu đổi mới tư duy, chuyển đổi số và đưa Hội thực sự trở thành điểm tựa của người làm báo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hội Nhà báo Việt Nam",
+   "Đại hội XII",
+   "Lê Quốc Minh",
+   "báo chí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cbfc8993c34101e9",
+  "url": "https://vtv.vn/30-nam-vsip-trong-chien-luoc-dau-tu-singapore-viet-nam-100261222103551125.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T05:27:35.115888+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "30 năm VSIP trong chiến lược đầu tư Singapore – Việt Nam",
+  "title_vi": "30 năm VSIP trong chiến lược đầu tư Singapore – Việt Nam",
+  "summary_vi": "Ngày 3 tháng 12 năm 2026, tại Thành phố Hồ Chí Minh, Thủ tướng Lê Minh Hưng và Thủ tướng Singapore Lawrence Wong cùng dự lễ kỷ niệm 30 năm Khu công nghiệp Việt Nam – Singapore, gọi tắt là VSIP. Sau ba thập niên, hệ thống này có 31 dự án đã, đang và sẽ triển khai tại 19 tỉnh, thành phố. VSIP đã thu hút hơn 1.000 doanh nghiệp từ hơn 30 quốc gia và vùng lãnh thổ. Tổng vốn đầu tư đạt hơn 32 tỷ USD, tạo ra hơn 1 triệu việc làm trực tiếp và gián tiếp.",
+  "category": "kinh-te",
+  "keywords": [
+   "VSIP",
+   "Singapore",
+   "đầu tư nước ngoài",
+   "khu công nghiệp",
+   "Lawrence Wong"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3c6b5fadc487f4a1",
+  "url": "https://tuoitre.vn/openai-he-lo-chuong-trinh-chon-loc-doanh-nghiep-de-trao-ai-manh-nhat-100261222085741078.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T05:27:33.992676+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "OpenAI hé lộ chương trình chọn lọc doanh nghiệp để trao AI mạnh nhất",
+  "title_vi": "OpenAI mở chương trình chọn lọc doanh nghiệp được dùng AI mạnh nhất",
+  "summary_vi": "Theo hãng tin AFP ngày 22 tháng 12 năm 2026, OpenAI vừa ra mắt chương trình Voyager, cho phép một số doanh nghiệp được chọn sử dụng các mô hình trí tuệ nhân tạo tiên tiến chưa cung cấp cho công chúng. Các đối tác đầu tiên gồm công ty thiết kế chip AMD, nền tảng thương mại điện tử Shopify và nhà phát hành game Epic Games. Họ sẽ được dùng GPT-Ada, mô hình mới nhất của OpenAI chưa ra thị trường. Theo trang tin Axios, một số thỏa thuận có thể trị giá hàng trăm triệu USD mỗi hợp đồng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "Voyager",
+   "GPT-Ada",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cf7f8d8365fe6946",
+  "url": "https://tuoitre.vn/sau-30-nam-tai-viet-nam-honda-buoc-vao-cuoc-dua-khac-truoc-100261222103943002.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T05:27:33.992676+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Sau 30 năm tại Việt Nam, Honda bước vào cuộc đua khác trước",
+  "title_vi": "Sau 30 năm tại Việt Nam, Honda bước vào cuộc đua khác trước",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Honda vẫn dẫn đầu thị trường xe máy Việt Nam với gần 2,09 triệu xe bán ra trong 11 tháng đầu năm 2026, tăng khoảng 3,2%. Trong năm nay, hãng đã mở bán hai mẫu xe điện CUV e: và UC3, và dự kiến bổ sung một mẫu xe máy điện giá dưới 30 triệu đồng vào năm 2027. Ở mảng ô tô, tổng doanh số giảm khoảng 24%, nhưng các mẫu xe lai xăng điện vẫn tăng trưởng mạnh. Honda cũng tìm cách làm mới hình ảnh để kết nối với khách hàng trẻ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Honda",
+   "xe máy điện",
+   "xe hybrid",
+   "thị trường xe Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31f0d86e112320a6",
+  "url": "https://tuoitre.vn/xet-xu-cuu-canh-sat-giao-thong-khong-cuu-giup-nam-sinh-lop-12-gap-tai-nan-o-dak-lak-100261222092657447.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T05:27:33.992676+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Xét xử cựu cảnh sát giao thông không cứu giúp nam sinh lớp 12 gặp tai nạn ở Đắk Lắk",
+  "title_vi": "Xét xử cựu cảnh sát giao thông không cứu giúp nam sinh bị tai nạn ở Đắk Lắk",
+  "summary_vi": "Sáng 22 tháng 12, Tòa án nhân dân khu vực 8, tỉnh Đắk Lắk, xét xử sơ thẩm ông Nguyễn Quang Hoàng, 38 tuổi, cựu cảnh sát giao thông, về tội không cứu giúp người đang nguy hiểm đến tính mạng. Theo cáo trạng, ngày 15 tháng 4 năm 2026, ông Hoàng tự ý dùng mô tô đặc chủng đuổi theo một học sinh lớp 12 chạy xe máy, khiến em này mất lái và gặp tai nạn. Ông Hoàng thấy nạn nhân nhưng quay xe bỏ đi. Em học sinh được người dân đưa đi cấp cứu nhưng đã tử vong. Gia đình yêu cầu bồi thường tổng cộng 628 triệu đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "cảnh sát giao thông",
+   "Nguyễn Quang Hoàng",
+   "xét xử",
+   "tai nạn giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f74ad7a9ca9db465",
+  "url": "https://tuoitre.vn/fifa-bi-phan-doi-du-doi-khi-de-netflix-so-huu-ban-quyen-phat-song-world-cup-100261222091930074.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T05:27:33.992676+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "FIFA bị phản đối dữ dội khi để Netflix sở hữu bản quyền phát sóng World Cup",
+  "title_vi": "FIFA bị phản đối tại Mỹ vì trao bản quyền World Cup cho Netflix",
+  "summary_vi": "Ngày 17 tháng 12, Liên đoàn Bóng đá thế giới FIFA xác nhận Netflix được độc quyền phát sóng World Cup 2030 và 2034 tại Mỹ, trong thương vụ được báo chí Mỹ cho là trị giá từ 3,75 đến 4 tỷ USD. Ba hạ nghị sĩ Mỹ thuộc cả hai đảng đã gửi thư chất vấn, yêu cầu FIFA giải trình chậm nhất vào ngày 28 tháng 12. Họ muốn các trận quan trọng, gồm mọi trận của tuyển Mỹ, bán kết và chung kết, được phát miễn phí. Thị trưởng New York Zohran Mamdani và hiệp hội các nhà phát thanh, truyền hình Mỹ cũng lên tiếng phản đối.",
+  "category": "the-thao",
+  "keywords": [
+   "FIFA",
+   "Netflix",
+   "World Cup",
+   "bản quyền truyền hình",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5bdede5f5a32a2ed",
+  "url": "https://thanhnien.vn/ha-noi-tim-nha-dau-tu-cho-loat-du-an-nha-o-cho-thue-185261222120724233.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T05:23:00+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Hà Nội tìm nhà đầu tư cho loạt dự án nhà ở cho thuê",
+  "title_vi": "Hà Nội tìm nhà đầu tư cho loạt dự án nhà ở cho thuê",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Sở Xây dựng Hà Nội đề xuất loạt dự án nhà ở cho thuê tại phường Thanh Liệt và các xã Tây Phương, Vĩnh Thanh. Dự án tại phường Thanh Liệt rộng khoảng 1,1 héc ta, dành tối thiểu một nửa số căn để cho thuê. Trước đó, giữa tháng 12, Sở cũng công bố hai dự án rộng khoảng 14,6 héc ta và 9,9 héc ta. Nhà đầu tư được hưởng chính sách ưu đãi, hỗ trợ theo nghị quyết của Hội đồng nhân dân thành phố.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "nhà ở cho thuê",
+   "Sở Xây dựng",
+   "nhà đầu tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1bebf9ce0290ebf1",
+  "url": "https://en.yna.co.kr/view/AEN20261222004800315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T05:18:05+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "S. Korea, U.S. reach consensus on announcing target year for OPCON transition at next security talks: Seoul",
+  "title_vi": "Hàn Quốc, Mỹ nhất trí sẽ công bố năm chuyển giao quyền chỉ huy thời chiến tại đối thoại an ninh tới",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, một quan chức Bộ Quốc phòng Hàn Quốc cho biết Seoul và Washington đã nhất trí về năm mục tiêu chuyển giao quyền chỉ huy tác chiến thời chiến từ Mỹ sang Hàn Quốc. Năm cụ thể sẽ được công bố chính thức tại Hội nghị Tham vấn An ninh đầu năm tới. Sự đồng thuận đạt được tại cuộc hội đàm ngày 15 tháng 12 (giờ Mỹ) ở Washington giữa Bộ trưởng Quốc phòng Hàn Quốc Kang Shin-chul và người đồng cấp Mỹ Pete Hegseth. Seoul muốn hoàn tất việc chuyển giao trước khi nhiệm kỳ của chính quyền Tổng thống Lee Jae Myung kết thúc năm 2030.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "quyền chỉ huy thời chiến",
+   "Pete Hegseth",
+   "Lee Jae Myung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null
+ },
+ {
+  "id": "2cfde93be741907c",
+  "url": "https://thanhnien.vn/tranh-cai-quyet-dinh-ban-tru-so-hoi-chu-thap-do-my-cho-quy-cua-ong-trump-185261222121019515.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T05:15:00+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Tranh cãi quyết định bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ của ông Trump",
+  "title_vi": "Tranh cãi việc bán trụ sở Hội Chữ thập đỏ Mỹ cho quỹ của ông Trump",
+  "summary_vi": "Ngày 21 tháng 12, báo The Washington Post đưa tin chính quyền Mỹ đã đạt thỏa thuận bán khu trụ sở Hội Chữ thập đỏ Mỹ gần Nhà Trắng cho quỹ thư viện của Tổng thống Donald Trump. Giá bán là 25 triệu USD, chưa bằng một phần tư giá trị định giá. Lãnh đạo Hội Chữ thập đỏ Mỹ cho biết chưa được trao đổi về thương vụ. Các nghị sĩ đảng Dân chủ tuyên bố sẽ tìm cách ngăn chặn, còn Cơ quan Quản lý dịch vụ tổng hợp Mỹ khẳng định thỏa thuận đúng luật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Hội Chữ thập đỏ Mỹ",
+   "Nhà Trắng",
+   "đảng Dân chủ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+    "title_orig": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOEZVWHhQbnEyUUhkVkV6WXlBQk50YkNqUU1SRlRQM0tkN3dtZVA5THUtd3lWRHFNV00tNlVLWmVQdTMtYkVwLXY0NU1yLWt6ZE83U3ktc2lFUUw3c1JlRjJKSVdMT0xrYzdaX2ZySHVOazloSGdzUFhpdldPYlpQTUNlTQ?oc=5",
+    "title_orig": "Top Democrats vow to stop reported plans to sell historic Red Cross HQ to Trump’s library foundation"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Thanh Niên (Việt Nam) gọi đây là quyết định gây tranh cãi và trình bày cả phản ứng của Hội Chữ thập đỏ, đảng Dân chủ lẫn giải thích của Cơ quan Quản lý dịch vụ tổng hợp Mỹ. Tiêu đề của Reuters (Anh) nhấn mạnh việc đảng Dân chủ chỉ trích thương vụ được đưa tin. Tiêu đề của CNN (Mỹ) nhấn mạnh cam kết ngăn chặn của các lãnh đạo Dân chủ và gọi trụ sở này là công trình lịch sử. Cả Reuters và CNN đều dùng cách nói thận trọng rằng đây là thương vụ theo thông tin được đưa ra."
+ },
+ {
+  "id": "c78fc05a90ebf75f",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-bien-tri-thuc-va-cong-nghe-thanh-nhung-gia-tri-kinh-te-xa-hoi-cu-the-post1156092.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T05:09:41+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Biến tri thức và công nghệ thành những giá trị kinh tế-xã hội cụ thể",
+  "title_vi": "Thủ tướng Lê Minh Hưng: Biến tri thức và công nghệ thành giá trị kinh tế - xã hội cụ thể",
+  "summary_vi": "Sáng 22 tháng 12 năm 2026, tại Hà Nội, Thủ tướng Lê Minh Hưng dự hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027 của Bộ Khoa học và Công nghệ. Thủ tướng yêu cầu trong năm 2027, một số công nghệ lõi, sản phẩm chiến lược đã giao cho các bộ, ngành và địa phương phải có sản phẩm, kết quả để ứng dụng trong điều hành. Theo báo cáo tại hội nghị, năm 2026 Việt Nam xếp thứ 43 trên 139 quốc gia về Chỉ số đổi mới sáng tạo toàn cầu. Tỷ lệ dân số được phủ sóng 5G đạt 93,4%.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Bộ Khoa học và Công nghệ",
+   "công nghệ chiến lược",
+   "chuyển đổi số"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/khoa-hoc/bo-nganh-dia-phuong-la-khach-hang-dau-tien-cua-cong-nghe-viet-20261222113434206.htm",
+    "title_orig": "Bộ, ngành, địa phương là khách hàng đầu tiên của công nghệ Việt"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "980374998e65c035",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcEFzZExCQnZMemw3OUVfLTNDZG9SOU9FcERKdXZJVFNqbGZjMEpteFEzR2d5dG15bEtnclpHM3lEUkpHUEFnNTRacnBvaXhrUjFtelhBN0pWV2pvME9mRjgxcmx1M3VfR1BwRXBMam1hZUNDX24tbUlYS05rOG41WGZycnhydkotNW9EYjhWd1BFX3paaFdYQ3RzZXplREdUYTdNbVpiemM1VnB3blNhQS1pbEg3RkJwMXhEMWE5YmFrSW5rYXl3S2Z0a1RBc1J3N29ONTRvR1l0VHpHWlU2LXBDYWlVdjBQQ2RTYXFibGNXalp3SG9scWtfb29ES0l1NnJpcVBrU1laRm13SEZ4dHAzUmJuZw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T05:07:47+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Giá xăng dầu trưa hôm nay 22/12/2026: Xăng E10 giảm 1.010 đồng/lít, dầu diesel còn hơn 22.000 đồng/lít sau 3 kỳ điều hành",
+  "title_vi": "Giá xăng dầu trưa 22/12: Xăng E10 giảm 1.010 đồng/lít, dầu diesel còn hơn 22.000 đồng/lít",
+  "summary_vi": "Theo tin đăng trưa ngày 22 tháng 12 năm 2026, sau 3 kỳ điều hành, xăng E10 giảm 1.010 đồng mỗi lít. Giá dầu diesel còn hơn 22.000 đồng mỗi lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e388b94b53690898",
+  "url": "https://en.yna.co.kr/view/AEN20261222004351315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T05:06:19+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "(LEAD) Lee rejects criticism of receiving 'unjust demands' at summit with Trump",
+  "title_vi": "Tổng thống Hàn Quốc bác chỉ trích nhận \"yêu sách bất công\" khi hội đàm với ông Trump",
+  "summary_vi": "Ngày 22 tháng 12, tại cuộc họp nội các, Tổng thống Hàn Quốc Lee Jae Myung nói việc công kích chính phủ vì nhận \"yêu sách bất công\" từ nước ngoài không phục vụ lợi ích quốc gia. Phát biểu dường như nhằm đáp lại chỉ trích của báo giới và phe đối lập sau cuộc hội đàm với Tổng thống Mỹ Donald Trump tại Florida tuần giữa tháng 12. Trước cuộc gặp, ông Trump cho rằng quan hệ thương mại với Hàn Quốc là không công bằng và cảnh báo quân đội Mỹ có thể rời đi nếu vấn đề không được giải quyết. Ông Lee kêu gọi thống nhất tiếng nói về ngoại giao.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Donald Trump",
+   "Hàn Quốc",
+   "thâm hụt thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null
+ },
+ {
+  "id": "4addd4cb6021ebbc",
+  "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T05:06:16+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "NASA chief urges Space Force protection amid ‘threatening assets’",
+  "title_vi": "Giám đốc NASA kêu gọi Lực lượng Vũ trụ Mỹ bảo vệ các sứ mệnh Mặt Trăng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Giám đốc Cơ quan Hàng không Vũ trụ Mỹ (NASA) Jared Isaacman kêu gọi Lực lượng Vũ trụ Mỹ bảo vệ các sứ mệnh Mặt Trăng. Lời kêu gọi được đưa ra trong bối cảnh ghi nhận những \"điều đáng lo ngại\" trong không gian.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "NASA",
+   "Jared Isaacman",
+   "Lực lượng Vũ trụ Mỹ",
+   "Mặt Trăng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e008bb46ad032d7",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU3BMWWVBOFNQTzV0QjJIWnl0a190bVMxdG1QZFdkS0pBaXdXTHhFbFpOQnplSmxpZlpDYm1HMWVSZEdnaU9mc1FnQ3hqNmF6cXhhR1JETWtOSmlIUXVzWU9SV3JKcVNZblhKbjNYRTNBOXpZR3JfOXd6QnphSTRwUVlySmdzS3F6c2djRVpfalJvTjkxUGI3SjZvbmIyMkpLVFFvVHE2Q3ZMbVRYNGFzR1ViMXA5bzlfbW9GeGx3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T05:06:01+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Giá xăng dầu ngày 22/12: Thế giới quay đầu giảm, trong nước chờ điều chỉnh",
+  "title_vi": "Giá xăng dầu ngày 22/12: Thế giới quay đầu giảm, trong nước chờ điều chỉnh",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, giá xăng dầu thế giới đã quay đầu giảm. Giá trong nước đang chờ được điều chỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới",
+   "điều hành giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "037d31d48c6b88a3",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T05:05:02+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Death toll rises to 19 as search for Ecuador flood victims continues",
+  "title_vi": "Lũ quét tại Ecuador: Số người chết tăng lên 19",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, số người chết do lũ quét ở Ecuador đã tăng hơn gấp đôi, lên 19 người. Công tác tìm kiếm nạn nhân vẫn đang tiếp diễn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "lũ quét",
+   "thiên tai"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Lũ quét Ecuador",
+  "perspectives": null
+ },
+ {
+  "id": "e757b06d2f7b473a",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/cuba-exsangue-economiquement-vit-sous-la-menace-d-une-intervention-militaire-americaine_6824405_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-22T05:00:09+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Cuba, exsangue économiquement, vit sous la menace d’une intervention militaire américaine",
+  "title_vi": "Cuba kiệt quệ kinh tế, sống dưới mối đe dọa Mỹ can thiệp quân sự",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của báo Le Monde, Cuba đang đối mặt với thiếu lương thực và khủng hoảng năng lượng trong khuôn khổ lệnh phong tỏa do Washington áp đặt. Tổng thống Mỹ Donald Trump vẫn để ngỏ, không nói rõ về tương lai của đảo quốc này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Donald Trump",
+   "phong tỏa",
+   "khủng hoảng năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "d445cf54586ef262",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRTN5LXpRRjNNaTFVd0wxanhnMTh1el9NNlVDdy0wSmNONldQaXNKU2VJOXJLMF9RRWMxbUxhQkpfOUdOOGFFTkJzemF0VkZFakxkUjI2TzNsekk1cHZXTVM4YzRxU1NSMklDeGlfWFd4VnZUTW55WHFWaGhFd3RWZWZDYWpRLWN5blVIUllFMTR6eGs2YUJoRXZVMkFSOUp6OS05aGpn?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T05:00:00+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Chủ tịch Hiệp hội Xăng dầu Bùi Ngọc Bảo làm Chủ tịch PITCO",
+  "title_vi": "Chủ tịch Hiệp hội Xăng dầu Bùi Ngọc Bảo làm Chủ tịch PITCO",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, ông Bùi Ngọc Bảo, Chủ tịch Hiệp hội Xăng dầu, làm Chủ tịch công ty PITCO.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bùi Ngọc Bảo",
+   "PITCO",
+   "Hiệp hội Xăng dầu"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fcb206758b42bf37",
+  "url": "https://www.vietnamplus.vn/ha-vien-my-thong-qua-lenh-cam-ca-cuoc-ve-chien-tranh-va-khung-bo-post1156088.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T04:52:02+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Hạ viện Mỹ thông qua lệnh cấm cá cược về chiến tranh và khủng bố",
+  "title_vi": "Hạ viện Mỹ thông qua lệnh cấm cá cược về chiến tranh và khủng bố",
+  "summary_vi": "Ngày 21 tháng 12, Hạ viện Mỹ thông qua dự luật cấm các sàn giao dịch cho đặt cược vào khủng bố, ám sát, chiến tranh và các chiến dịch quân sự của Mỹ. Thượng viện đã thông qua dự luật này từ tháng 11, và văn bản còn chờ được ký ban hành thành luật. Lệnh cấm không đề cập đến cá cược thể thao. Trước đó, ngày 18 tháng 12, một binh sĩ đặc nhiệm Mỹ bị kết tội lừa đảo qua mạng, sau khi thắng hơn 400.000 USD nhờ đặt cược vào việc Mỹ bắt giữ nhà lãnh đạo Venezuela Nicolas Maduro.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hạ viện Mỹ",
+   "cá cược",
+   "Polymarket",
+   "an ninh quốc gia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4c0fb0c17038eafb",
+  "url": "https://www.scmp.com/week-asia/politics/article/3378944/indonesia-and-philippines-vp-downfalls-expose-perils-electoral-supertickets",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T04:51:19+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "In Indonesia and the Philippines, VP downfalls expose perils of electoral ‘supertickets’",
+  "title_vi": "Phó tổng thống Indonesia, Philippines mất chức, lộ rủi ro của các liên danh tranh cử quyền lực",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của báo South China Morning Post, chỉ trong vòng năm tuần, Philippines và Indonesia, hai nền dân chủ lớn nhất Đông Nam Á, đều mất phó tổng thống. Đó là bà Sara Duterte-Carpio và ông Gibran Rakabuming Raka, ra đi trong những hoàn cảnh rất khác nhau. Theo báo này, việc đó cho thấy sự mong manh của các liên minh tranh cử giữa những gia tộc chính trị hùng mạnh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sara Duterte-Carpio",
+   "Gibran Rakabuming Raka",
+   "Philippines",
+   "Indonesia",
+   "phó tổng thống"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Philippines",
+  "perspectives": null
+ },
+ {
+  "id": "3363a7bc9e1e8eba",
+  "url": "https://www.vietnamplus.vn/mien-bac-sap-don-dot-ret-dam-moi-sau-dem-giang-sinh-post1156082.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T04:50:53+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Miền Bắc sắp đón đợt rét đậm mới sau đêm Giáng sinh",
+  "title_vi": "Miền Bắc sắp đón đợt rét đậm mới sau đêm Giáng sinh",
+  "summary_vi": "Theo bản tin ngày 22 tháng 12, từ ngày 22 đến 24 tháng 12, miền Bắc tiếp tục rét nhưng nhiệt độ tăng dần, rét đậm, rét hại chủ yếu còn ở vùng núi. Sau đêm Giáng sinh, khu vực này sắp đón một đợt rét đậm mới.",
+  "category": "thoi-su",
+  "keywords": [
+   "miền Bắc",
+   "rét đậm",
+   "thời tiết",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "940455ac87905bd2",
+  "url": "https://dantri.com.vn/kinh-doanh/dua-ha-tang-ai-meta-tinh-lui-net-zero-openai-dinh-khieu-nai-khi-thai-20261222040112487.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T04:47:08+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Đua hạ tầng AI: Meta tính lùi Net Zero, OpenAI dính khiếu nại khí thải",
+  "title_vi": "Đua hạ tầng AI: Meta tính lùi Net Zero, OpenAI bị khiếu nại về khí thải",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12, việc mở rộng hạ tầng trí tuệ nhân tạo đang khiến lượng khí thải của các tập đoàn công nghệ tăng mạnh. Báo cáo của Meta cho thấy phát thải ròng năm 2025 tăng 45%, lên 11,8 triệu tấn CO2 tương đương. Tổ chức Leitmotiv ước tính phát thải của OpenAI có thể tăng thêm 115,78 triệu tấn trong giai đoạn 2026 đến 2030.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "Meta",
+   "OpenAI",
+   "khí thải",
+   "Net Zero"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "99723ac4a88d9d5a",
+  "url": "https://thanhnien.vn/cuoc-dua-kinh-te-concert-o-dong-nam-a-185261222114757887.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T04:47:00+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Cuộc đua kinh tế concert ở Đông Nam Á",
+  "title_vi": "Cuộc đua kinh tế concert ở Đông Nam Á",
+  "summary_vi": "Từ ngày 17 đến 22 tháng 12, nhóm nhạc Hàn Quốc BTS tổ chức bốn đêm diễn tại Singapore. Một chuyên gia của công ty chứng khoán UOB Kay Hian dự báo sự kiện có thể mang về cho nước này từ 200 đến 300 triệu đô la Singapore doanh thu du lịch. Singapore tổ chức nhiều hoạt động theo chủ đề BTS trên toàn thành phố để khán giả ở lại lâu hơn và chi tiêu nhiều hơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "BTS",
+   "Singapore",
+   "kinh tế concert",
+   "du lịch",
+   "Đông Nam Á"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e872dbf4503b7272",
+  "url": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T04:45:01+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
+  "title_vi": "Tây Ban Nha gánh gần một phần ba chi tiêu tài khóa của châu Âu để chống khủng hoảng năng lượng năm 2026",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của báo El País, Tây Ban Nha chiếm gần một phần ba toàn bộ chi tiêu tài khóa của châu Âu nhằm đối phó khủng hoảng năng lượng trong năm 2026. Khoản chi để giảm bớt tác động của chiến tranh tương đương 0,7% tổng sản phẩm quốc nội, tỷ lệ cao nhất trong Liên minh châu Âu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tây Ban Nha",
+   "khủng hoảng năng lượng",
+   "chi tiêu tài khóa",
+   "Liên minh châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1fbe96cc1a982bad",
+  "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/lo-que-hay-detras-del-indulto-al-ex-fiscal.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T04:45:01+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Lo que hay detrás del indulto a Álvaro García Ortiz",
+  "title_vi": "Phân tích phía sau việc ân xá cho ông Álvaro García Ortiz",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, báo El País của Tây Ban Nha giới thiệu phần phân tích của José María Brunet và Reyes Rincón về việc ân xá cho ông Álvaro García Ortiz, cựu công tố viên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "Álvaro García Ortiz",
+   "ân xá"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ad8e7850bf88b29b",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/course-a-la-maison-blanche-marco-rubio-laisse-planer-le-doute-sur-sa-candidature-a-l-investiture-republicaine-pour-2028_6824338_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-22T04:31:55+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Course à la Maison Blanche : Marco Rubio laisse planer le doute sur sa candidature à l’investiture républicaine pour 2028",
+  "title_vi": "Ngoại trưởng Mỹ Marco Rubio để ngỏ khả năng tranh cử tổng thống năm 2028",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của báo Le Monde, Ngoại trưởng Mỹ Marco Rubio chưa nói rõ có tranh đề cử của Đảng Cộng hòa cho cuộc bầu cử tổng thống năm 2028 hay không. Ông hiện ngang điểm với Phó Tổng thống J. D. Vance trong các cuộc thăm dò, và được cho là có cơ hội tốt hơn khi đối đầu ứng viên Đảng Dân chủ. Tuy nhiên, ông có nguy cơ bị gắn với những gì chính quyền Donald Trump đã làm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marco Rubio",
+   "J. D. Vance",
+   "Đảng Cộng hòa",
+   "bầu cử Mỹ 2028"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fbb44e678b638975",
+  "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T04:30:01+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
+  "title_vi": "Anthropic kêu gọi nhà khoa học kiểm chứng giả thuyết của AI, kèm khoản 100 triệu USD",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của báo El País, công ty trí tuệ nhân tạo Anthropic kêu gọi các nhà khoa học kiểm chứng những \"Giả thuyết của Claude\", đổi lại là tiền mặt và thời gian sử dụng máy tính. Bài báo nhắc đến con số 100 triệu USD. Một số chuyên gia cảnh báo nguy cơ một doanh nghiệp chi phối hướng nghiên cứu và làm mất đi sự sáng tạo của con người.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "trí tuệ nhân tạo",
+   "nghiên cứu khoa học"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fecce42fb9bdc4f3",
+  "url": "https://www.vietnamplus.vn/chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-roi-ha-noi-ket-thuc-chuyen-tham-va-lam-viec-tai-viet-nam-post1156078.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T04:26:15+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Chủ tịch Chính hiệp toàn quốc Trung Quốc Vương Hộ Ninh rời Hà Nội, kết thúc chuyến thăm và làm việc tại Việt Nam",
+  "title_vi": "Ông Vương Hộ Ninh kết thúc chuyến thăm Việt Nam",
+  "summary_vi": "Sáng 22 tháng 12, ông Vương Hộ Ninh, Chủ tịch Chính hiệp toàn quốc Trung Quốc, rời Hà Nội, kết thúc chuyến thăm Việt Nam từ ngày 20 đến 22 tháng 12. Ông đã được Tổng Bí thư, Chủ tịch nước Tô Lâm cùng các lãnh đạo chủ chốt Việt Nam tiếp. Phía Việt Nam đề nghị duy trì trao đổi cấp cao, thúc đẩy thương mại cân bằng hơn, tạo thuận lợi cho nông sản Việt Nam và đẩy nhanh các dự án hạ tầng kết nối hai nước.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vương Hộ Ninh",
+   "Trung Quốc",
+   "Tô Lâm",
+   "quan hệ Việt – Trung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b08e4e81e35cef06",
+  "url": "https://www.scmp.com/week-asia/politics/article/3378938/malaysian-deputy-pm-khaled-nordin-skips-swearing-anwar-umno-rift-widens",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T04:09:50+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Malaysian deputy PM pick Khaled skips swearing-in as Anwar-Umno rift widens",
+  "title_vi": "Malaysia: Người được chọn làm Phó Thủ tướng vắng mặt tại lễ tuyên thệ",
+  "summary_vi": "Ngày 22 tháng 12, ông Mohamed Khaled Nordin, người được Thủ tướng Malaysia Anwar Ibrahim chọn làm Phó Thủ tướng, đã không đến dự lễ tuyên thệ. Vài giờ trước đó, đảng Umno của ông nhất trí từ chối mọi vị trí trong nội các để thúc đẩy bầu cử sớm. Giới phân tích cho rằng việc thuyết phục ông Anwar tổ chức bầu cử sớm có thể khó hơn nhiều so với việc yêu cầu các bộ trưởng Umno rời ghế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Anwar Ibrahim",
+   "Umno",
+   "Khaled Nordin",
+   "bầu cử sớm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Malaysia",
+  "perspectives": null
+ },
+ {
+  "id": "1f9757e3c2395117",
+  "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQa204dTRmN3hUTFdKR01sbUNUMDFtajdHWXBWZVlUY2RTNHNjSkxUVU1BS3NIYVlLRm5IcEdVNG1xSnBXVHIwSzY5bDgzX1ctNlJiZTN3UW9yWk5aU2FjVkZLVUlzOFFLdFZ6NnNFd1BpVHJtYW9nYTdyT0d0Z0NyMjN0a3k4Y0djQ2hQRWRhOW5xclg5T1ZBRGdza29kUTdhMDVxeUc3aUJCbHhwS3oyNm1CUGc4elJqNkJDVDBVMFktRkhJdXJvdGdkaVozYmNBLVFCVW5EcGJObDVPaXRrdUYwdld1Q0lfYTNONTRxV0JUSnVJVF9Oc0xNSG9PQXBmRlNIOS1pS1Y1MDVuNUtSTVkxNDliU2toOENqOTd0bFFoWGU2b2NJMUNuSHBIQTFoMGFMZWFn?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T04:02:00+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Một đại gia xăng dầu trên sàn chứng khoán bị ngân hàng siết nợ: Vay hàng nghìn tỷ tại Agribank và BIDV, có hàng chục cửa hàng và hơn 500 đại lý, từng đạt doanh thu vạn tỷ/năm",
+  "title_vi": "Một đại gia xăng dầu trên sàn chứng khoán bị ngân hàng siết nợ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, một doanh nghiệp xăng dầu lớn trên sàn chứng khoán bị ngân hàng siết nợ. Doanh nghiệp này vay hàng nghìn tỷ đồng tại Agribank và BIDV, có hàng chục cửa hàng cùng hơn 500 đại lý, từng đạt doanh thu vạn tỷ đồng mỗi năm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "doanh nghiệp xăng dầu",
+   "siết nợ",
+   "Agribank",
+   "BIDV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5888aa757e70d45e",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T04:00:24+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Indian shares open lower as consolidation continues with oil above $90",
+  "title_vi": "Chứng khoán Ấn Độ mở cửa giảm khi giá dầu trên 90 USD",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của hãng Reuters, cổ phiếu Ấn Độ mở cửa giảm điểm, tiếp tục đà tích lũy, trong khi giá dầu ở trên mức 90 USD.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Ấn Độ",
+   "giá dầu",
+   "thị trường"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1923bbcb1388492b",
   "url": "https://vtv.vn/canh-bao-nang-nong-cuc-doan-dau-nam-2027-do-el-nino-manh-100261222104725131.htm",
   "source_id": "vtv",
@@ -113,6 +793,29 @@
   "perspectives": null
  },
  {
+  "id": "a1070f80637ed4f6",
+  "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T03:40:06+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "New York mass shooter convicted of hate crimes, may face death penalty",
+  "title_vi": "Kẻ xả súng hàng loạt ở New York bị kết tội thù ghét, có thể đối mặt án tử hình",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, bồi thẩm đoàn Mỹ kết luận Payton Gendron có tội trong vụ giết 10 người da đen tại một siêu thị ở Buffalo, bang New York, năm 2022. Người này bị kết tội thù ghét và có thể đối mặt án tử hình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Payton Gendron",
+   "Buffalo",
+   "xả súng",
+   "tội thù ghét",
+   "án tử hình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0886d31c9e7a53ee",
   "url": "https://www.vietnamplus.vn/nhieu-to-chuc-toan-cau-nang-du-bao-tang-truong-kinh-te-cua-trung-quoc-post1156061.vnp",
   "source_id": "vietnamplus",
@@ -200,6 +903,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ?oc=5",
     "title_orig": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+    "title_orig": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Australia says 'offshore', 'opportunistic' criminals behind hacks"
    }
   ],
   "focus": false,
@@ -1425,6 +2138,27 @@
   "perspectives": null
  },
  {
+  "id": "80870275450ad3ef",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T01:07:30+00:00",
+  "fetched_at": "2026-12-22T05:27:33.992676+00:00",
+  "title_orig": "Dollar holds ground ahead of key US inflation reading",
+  "title_vi": "Đồng USD giữ giá trước số liệu lạm phát quan trọng của Mỹ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của hãng Reuters, đồng đô la Mỹ giữ vững giá trước khi Mỹ công bố một số liệu lạm phát quan trọng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng USD",
+   "lạm phát Mỹ",
+   "tỷ giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5063794cd76db078",
   "url": "https://dantri.com.vn/noi-vu/hon-35-trieu-nguoi-huong-luong-huu-binh-quan-cham-muc-746-trieu-dong-20261222074241763.htm",
   "source_id": "dantri",
@@ -1834,7 +2568,13 @@
    "Kim Jong Un"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mX0ROMHdlcGRTM2ZJR1kwYUktbjdiT0VOc0ZMVFl2OXJWd2NrRWR5bDE0REQ3MklHMlRsZjg2blVfZDA5TnY2MVlOck5jZ3lKWmxlM093bUQ5QQ?oc=5",
+    "title_orig": "U.S. Congress moves to tighten exports of AI chips, chip-making equipment"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2412,6 +3152,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
     "title_orig": "Kuwait responds to missile and drone attack as Iran targets US Patriot system"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/iran-tuyen-bo-tan-cong-he-thong-phong-thu-ten-lua-patriot-my-18526122211245749.htm",
+    "title_orig": "Iran tuyên bố tấn công hệ thống phòng thủ tên lửa Patriot Mỹ"
    }
   ],
   "focus": false,
@@ -2750,6 +3495,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
     "title_orig": "UN Security Council recommends Catherine Pollard as interim chief"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+    "title_orig": "UN Security Council backs interim secretary-general"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/article/3378936/un-security-council-picks-caretaker-leader-guterres-successor-search-stalls",
+    "title_orig": "UN Security Council recommends caretaker leader as Guterres successor search stalls"
    }
   ],
   "focus": false,
