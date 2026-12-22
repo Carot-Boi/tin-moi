@@ -1,5 +1,504 @@
 [
  {
+  "id": "0a473aec3b0d1031",
+  "url": "https://vtv.vn/nam-apec-2027-tao-dong-luc-phat-trien-cho-doanh-nghiep-nho-va-vua-100261222202509126.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T15:27:55.146231+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Năm APEC 2027: Tạo động lực phát triển cho doanh nghiệp nhỏ và vừa",
+  "title_vi": "Năm APEC 2027: Tạo động lực phát triển cho doanh nghiệp nhỏ và vừa",
+  "summary_vi": "Chiều 22 tháng 12, Bộ Tài chính tổ chức tọa đàm và họp báo về việc tài chính Việt Nam hướng tới Năm APEC 2027. Thứ trưởng Trần Quốc Phương cho biết Bộ được phân công chủ trì nhiều kênh hợp tác chuyên ngành, từ hải quan, phát triển doanh nghiệp nhỏ và vừa đến kết nối đầu tư và cải cách cơ cấu. Bộ cũng đã thành lập Ban Chỉ đạo Năm APEC 2027 để chuẩn bị.",
+  "category": "kinh-te",
+  "keywords": [
+   "APEC 2027",
+   "Bộ Tài chính",
+   "Trần Quốc Phương",
+   "doanh nghiệp nhỏ và vừa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d6eafcc0c5c805cd",
+  "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+  "source_id": "theverge",
+  "published_at": "2026-12-22T15:19:40+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "FTC sues Roblox for allegedly misleading parents about child safety",
+  "title_vi": "Mỹ kiện Roblox vì cáo buộc gây hiểu lầm cho phụ huynh về an toàn trẻ em",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), Ủy ban Thương mại Liên bang Mỹ cùng hai bang Pennsylvania và Utah kiện nền tảng trò chơi Roblox và giám đốc điều hành David Baszucki. Đơn kiện cáo buộc công ty lừa dối phụ huynh về các tính năng an toàn và không bảo vệ thông tin cá nhân của trẻ em và thanh thiếu niên. Theo cáo buộc, Roblox đã ưu tiên tương tác người dùng và doanh thu hơn sự an toàn của trẻ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Roblox",
+   "Ủy ban Thương mại Liên bang Mỹ",
+   "an toàn trẻ em",
+   "David Baszucki"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f14d5f82e0080d64",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcElINW43aFFMdzhqSmx5RkRDYjVFZkpUUmNSR0dvQndPcXlfZ05mYnY3V0NaeWROZW9sUVVEeGozdkUzWENGYTk1TDRlQzhCLWNDSFR4OTRLdkhwbFM4WGhieHJ6RHl5NmdoYkE3Tnp2LWhacFh1SnBHcUxFUHItdmktb2liZS1yb0E?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T15:19:02+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Giá trần xăng dầu tại Séc tiếp tục tăng ngày thứ ba liên tiếp",
+  "title_vi": "Giá trần xăng dầu tại Séc tăng ngày thứ ba liên tiếp",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, giá trần xăng dầu tại Cộng hòa Séc tiếp tục tăng, đánh dấu ngày tăng thứ ba liên tiếp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cộng hòa Séc",
+   "giá trần",
+   "xăng dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fdadf04823cd3b40",
+  "url": "https://elpais.com/economia/2026-12-22/bruselas-descuenta-1555-millones-de-euros-del-ultimo-pago-del-plan-de-recuperacion-a-espana.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T15:15:11+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Bruselas descuenta 1.555 millones de euros del último pago del plan de recuperación a España",
+  "title_vi": "EU giữ lại 1,555 tỷ euro trong đợt giải ngân phục hồi cuối cho Tây Ban Nha",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Liên minh châu Âu trừ 1,555 tỷ euro khỏi đợt thanh toán cuối cùng của kế hoạch phục hồi dành cho Tây Ban Nha. Chính phủ Tây Ban Nha có hai tháng để bổ sung hồ sơ và lấy lại khoản bị giữ. Đến nay, nước này đã hoàn thành 97,7% toàn bộ kế hoạch.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh châu Âu",
+   "Tây Ban Nha",
+   "quỹ phục hồi",
+   "giải ngân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5678221c4176bdf3",
+  "url": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-22T15:12:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Ukraine – Wolodymyr Selenskyj: Andrij Janewskyj ersetzt Walerij Saluschnyj als Botschafter in London",
+  "title_vi": "Ukraine có đại sứ mới tại Anh thay ông Zaluzhnyi",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, ông Andrij Janewskyj được chọn làm đại sứ mới của Ukraine tại London, thay ông Valerii Zaluzhnyi, người đã bất ngờ từ chức. Tổng thống Volodymyr Zelensky tỏ ra ngạc nhiên về cách hành xử của ông Zaluzhnyi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Zelensky",
+   "Zaluzhnyi",
+   "đại sứ tại Anh"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUs5UlFnZkVnZjVLSTNGSjJBbzFSNzdZTXlsRFo0N0EybExtRHAxcDBWV3FWQm9ZdTR0ZngtYldIUmY3V016SXlEUE1mSFRXaUhndkpzdWZtai16bVVSQ1p0TUJCeWdfeGNCTTJSaldrVnpaWWNrWHktNEp5ZUNRVE5XcEZxUjM2SWRGYXpUM3NDMHJLV05xbTFfQXV6TTY1QjlaSHlialA4NnVyd3F5MTFSNXc1SHdCeDVVcE9R?oc=5",
+    "title_orig": "Zelenskiy names new ambassadors in major diplomatic reshuffle"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "abfb874ed17cbffa",
+  "url": "https://oilprice.com/Geopolitics/Europe/US-Intelligence-Links-Russia-to-Deadly-Blasts-at-Major-European-TNT-Plant.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T15:00:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant",
+  "title_vi": "Tình báo Mỹ cho rằng Nga đứng sau vụ nổ nhà máy thuốc nổ ở Serbia",
+  "summary_vi": "Ngày 19 tháng 12, hai quan chức tình báo cấp cao Mỹ xác nhận với đài RFE/RL đánh giá sơ bộ rằng cơ quan tình báo quân đội Nga GRU đứng sau các vụ nổ ở Serbia, vốn được báo New York Times đưa tin. Các vụ nổ ngày 12 tháng 12 tại nhà máy Prva Iskra làm 14 người chết, hơn 1.700 người bị thương và hơn 6.000 cư dân phải di dời. Đây là một trong những cơ sở sản xuất thuốc nổ TNT lớn nhất châu Âu. Đại sứ Nga tại Serbia trước đó gọi mọi suy đoán về sự dính líu của Nga là lời dối trá hoàn toàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Nga",
+   "GRU",
+   "Prva Iskra",
+   "tình báo Mỹ"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ nhà máy Serbia",
+  "perspectives": null
+ },
+ {
+  "id": "520c04e3cccbb486",
+  "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-22T15:00:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Are we in the middle of the next crypto war?",
+  "title_vi": "Giới mật mã Mỹ phản ứng việc các hãng AI hạn chế công cụ phá mã",
+  "summary_vi": "Ngày 8 tháng 12, hai hãng trí tuệ nhân tạo Anthropic và OpenAI cho biết đã đặt rào chắn hạn chế dùng mô hình của mình để phân tích, phá mã. Trước đó, ngày 5 tháng 12, họ thông báo AI đã giúp phát hiện điểm yếu toán học chưa từng biết trong một dạng mã hóa phổ biến trên internet, sau này được xác định là mã hóa đường cong elliptic, loại Bitcoin đang dùng. Cơ quan An ninh Quốc gia Mỹ được cho là đã gây sức ép để có hạn chế này. Nhiều người trong giới mật mã cáo buộc chính phủ muốn giành phần lớn năng lực phá mã bằng AI cho riêng mình.",
+  "category": "cong-nghe",
+  "keywords": [
+   "mã hóa",
+   "trí tuệ nhân tạo",
+   "OpenAI",
+   "Anthropic",
+   "Cơ quan An ninh Quốc gia Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40ac81778e743abf",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-22T14:59:52+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise d’avoir « bradé le sang des victimes »",
+  "title_vi": "Vụ nổ cảng Beirut: Cựu Tổng thống Aoun cáo buộc tư pháp Liban “bán rẻ máu nạn nhân”",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của báo Le Monde, cựu Tổng thống Liban Michel Aoun cáo buộc ngành tư pháp nước này đã “bán rẻ máu của các nạn nhân”. Ông đang đối mặt với một thủ tục pháp lý chưa từng có, liên quan đến trách nhiệm bị cáo buộc trong vụ nổ cảng Beirut tháng 8 năm 2020. Ông Aoun cho rằng quyết định này che đậy một sự dàn xếp gây thiệt hại cho các nạn nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Michel Aoun",
+   "Liban",
+   "cảng Beirut",
+   "tư pháp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ cảng Beirut",
+  "perspectives": null
+ },
+ {
+  "id": "8fb7f1b5d0ab7eca",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T14:58:17+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Grieving families receive bodies of miners killed in India blast",
+  "title_vi": "Ấn Độ: Gia đình nhận thi thể thợ mỏ thiệt mạng trong vụ nổ mỏ than",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các gia đình đang nhận thi thể những thợ mỏ than thiệt mạng trong vụ nổ tại mỏ Chinakuri ở Ấn Độ hôm 13 tháng 12. Báo Le Monde của Pháp cho biết vụ nổ chết người này làm dấy lại tranh cãi về an toàn khai thác mỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "mỏ than Chinakuri",
+   "nổ mỏ",
+   "an toàn lao động"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/en-inde-l-explosion-meurtriere-d-une-mine-de-charbon-ravive-la-polemique-sur-la-securite-des-exploitations_6824519_3210.html",
+    "title_orig": "En Inde, l’explosion meurtrière d’une mine de charbon ravive la polémique sur la sécurité des exploitations"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d650adc0280595f",
+  "url": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-22T14:55:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Israel-Gaza-Krieg: Wie die Hamas ihre Macht wieder gefestigt hat",
+  "title_vi": "Chiến tranh Israel – Gaza: Hamas đã củng cố lại quyền lực",
+  "summary_vi": "Ngày 22 tháng 12, Thủ tướng mới của Israel Gadi Eisenkot, người muốn đập tan Hamas trong vòng 18 tháng, bàn về kế hoạch này với ông Donald Trump. Tuy nhiên, theo báo Der Spiegel của Đức, lực lượng Hồi giáo này đã củng cố lại quyền lực ở Gaza, một phần nhờ chính sách của ông Benjamin Netanyahu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hamas",
+   "Gaza",
+   "Gadi Eisenkot",
+   "Donald Trump",
+   "Israel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "a5f7ad2767bed3c7",
+  "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T14:54:23+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+  "title_vi": "Tòa Tối cao Tây Ban Nha giữ nguyên bản án vụ “nụ hôn” của cựu chủ tịch bóng đá Rubiales",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Tòa án Tối cao Tây Ban Nha đã giữ nguyên bản án đối với ông Luis Rubiales, cựu lãnh đạo bóng đá nước này. Ông bị kết tội tấn công tình dục vì hôn lên môi nữ cầu thủ Jenni Hermoso mà không được đồng ý tại World Cup 2023.",
+  "category": "the-thao",
+  "keywords": [
+   "Luis Rubiales",
+   "Jenni Hermoso",
+   "Tây Ban Nha",
+   "Tòa án Tối cao"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7bb9b89ea277ac83",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTZiZk8tTXVnMkF5cDJ0UElVTjFQMThXUUNEYlpEOEdRRjhJa2dOUzVQMUpRNzRSZThKaGJZZ08xRjB6Zk5YTmVDV0hKSDVsS3R6NHJGMFI0R0EtZE10Wjl3cHFtT2xKMjFZQ2ktSjktSUVFdnhRdUF6WjM3VGt5cW9fY2dMRjUyNE84?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-22T14:54:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Jensen Huang says he’s ‘humbled’ and ‘ashamed’ by his scandal",
+  "title_vi": "Jensen Huang nói ông thấy “hổ thẹn” vì bê bối của mình",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của đài CNN, ông Jensen Huang nói rằng bê bối của mình khiến ông cảm thấy khiêm nhường và hổ thẹn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Jensen Huang",
+   "bê bối",
+   "CNN"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "75b2ca1ae9c9e370",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-xay-dung-doi-ngu-thanh-tra-liem-chinh-ban-linh-chuyen-nghiep-post1156228.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T14:53:03+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Xây dựng đội ngũ thanh tra liêm chính, bản lĩnh, chuyên nghiệp",
+  "title_vi": "Thủ tướng Lê Minh Hưng dự hội nghị triển khai nhiệm vụ năm 2027 của ngành Thanh tra",
+  "summary_vi": "Chiều 22 tháng 12, Thủ tướng Lê Minh Hưng dự hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của ngành Thanh tra. Hội nghị được tổ chức trực tiếp tại trụ sở Thanh tra Chính phủ, kết nối trực tuyến với các tỉnh, thành phố trên cả nước.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "ngành Thanh tra",
+   "Thanh tra Chính phủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f78a4ea83a1d6721",
+  "url": "https://www.vietnamplus.vn/khong-de-truong-hop-ca-biet-phu-nhan-chu-truong-dung-ve-nghia-vu-thue-post1156227.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T14:49:40+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Không để trường hợp cá biệt phủ nhận chủ trương đúng về nghĩa vụ thuế",
+  "title_vi": "Không để trường hợp cá biệt phủ nhận chủ trương đúng về nghĩa vụ thuế",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 của VietnamPlus, việc làm sạch mã số thuế là yêu cầu khách quan để quản lý chính xác và bảo đảm công bằng, dù một số người Việt ở nước ngoài gặp vướng mắc, thậm chí bị tạm hoãn xuất cảnh. Phó Thủ tướng Nguyễn Văn Thắng đã chỉ đạo nghiên cứu phương án tạm dừng biện pháp tạm hoãn xuất cảnh đến hết tháng 6 năm 2028. Bài viết cho rằng những vướng mắc là có thật và đang được xử lý, nhưng không thể vì thế mà phủ nhận chủ trương chuẩn hóa dữ liệu thuế.",
+  "category": "tai-chinh",
+  "keywords": [
+   "mã số thuế",
+   "tạm hoãn xuất cảnh",
+   "kiều bào",
+   "Nguyễn Văn Thắng",
+   "ngành thuế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a0556d9fe956890",
+  "url": "https://en.yna.co.kr/view/AEN20261222009600315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T14:46:03+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Senior election official arrested over alleged alteration of voting records",
+  "title_vi": "Hàn Quốc bắt quan chức bầu cử cấp cao vì nghi sửa hồ sơ bỏ phiếu",
+  "summary_vi": "Ngày 22 tháng 12, một quan chức cấp cao họ Yoon của Ủy ban Bầu cử Quốc gia Hàn Quốc bị bắt với cáo buộc sửa hồ sơ bỏ phiếu trong cuộc bầu cử địa phương ngày 3 tháng 6. Tòa án Quận Trung tâm Seoul ra lệnh bắt vì lo ngại người này có thể tiêu hủy chứng cứ. Tòa bác yêu cầu bắt hai quan chức bầu cử khác bị nêu cùng cáo buộc. Nhóm công tố đặc biệt cho biết tôn trọng quyết định này và sẽ tiếp tục điều tra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Ủy ban Bầu cử Quốc gia",
+   "bầu cử địa phương",
+   "công tố đặc biệt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "f24789a17bf7c571",
+  "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSXp6djlFLWZVZ2V4LTVGNXJobzk5NldEQ1IxaHN3YzBIUFRSZTJ1NW1ibWdBSnlEOUFIYWR2QnczU0FlNEJFMTVxT2MtSmUzY0ZwUEpLamVHRXAyX1UyaHhWVTdYY0o1dkcyTU5UUVJBZzJFTlR3aGlSSkF1QnZzQ1I3TG1tdEdoM2JtT2p2MW1iZzI4bXFwdXU1cHMtclNTNFc4Z0ZjZm9XRzVKTy0xMmQtckY5M3VJMzVPY3QycG1rUVQxMUx2QzI4bDgzLThXNnhLcmI1T1hKX1dZUnMyQWhPYUVYOFBBSzNOc052d0gzRjJuREFucEczZll5b2EtMEZ3aGswNlJRLUxMOTlSR1FuSDl0ZFg0aUE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T14:43:30+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Một đại gia xăng dầu bị ngân hàng siết nợ: Vay hàng nghìn tỷ tại Agribank và BIDV, có hàng chục cửa hàng và hơn 500 đại lý, từng đạt doanh thu vạn tỷ/năm",
+  "title_vi": "Một doanh nghiệp xăng dầu lớn bị ngân hàng siết nợ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, một đại gia xăng dầu vay hàng nghìn tỷ đồng tại Agribank và BIDV đã bị ngân hàng siết nợ. Doanh nghiệp này có hàng chục cửa hàng, hơn 500 đại lý và từng đạt doanh thu vạn tỷ đồng mỗi năm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "xăng dầu",
+   "siết nợ",
+   "Agribank",
+   "BIDV"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4b3c4539978ca1a4",
+  "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+  "source_id": "npr",
+  "published_at": "2026-12-22T14:43:21+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "As famine looms, the people of the world's youngest nation are losing hope",
+  "title_vi": "Nạn đói cận kề, người dân Nam Sudan dần mất hy vọng",
+  "summary_vi": "Ngày 22 tháng 12, Ủy ban Đánh giá Nạn đói, một nhóm chuyên gia quốc tế về an ninh lương thực, cho biết nạn đói dự kiến xảy ra ở một số vùng của Nam Sudan từ nay đến cuối tháng 3 năm 2027. Một đánh giá được Liên Hợp Quốc hậu thuẫn cảnh báo 8,7 triệu người, hơn hai phần ba dân số, đang đói nghiêm trọng. Nguyên nhân gồm xung đột leo thang, cắt giảm mạnh viện trợ và hạn hán đặc biệt nặng do El Nino làm trầm trọng thêm. Hệ thống y tế bên bờ sụp đổ, nhiều bệnh viện thiếu cả thuốc và vật tư cơ bản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "nạn đói",
+   "viện trợ nhân đạo",
+   "hạn hán",
+   "El Nino"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cd97f39e34291eec",
+  "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T14:39:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Iran-US conflict: Will tensions escalate again in 2027?",
+  "title_vi": "Xung đột Iran – Mỹ: Căng thẳng có leo thang trở lại trong năm 2027?",
+  "summary_vi": "Ngày 22 tháng 12, Iran cáo buộc Mỹ tiến hành vụ tấn công bằng máy bay không người lái một ngày trước đó ở tỉnh Dhi Qar, miền nam Iraq, làm ba người Iran thiệt mạng. Giới chức an ninh Iran thề sẽ trả thù. Mỹ hiện vẫn phong tỏa hải quân các cảng của Iran và hộ tống tàu hàng qua eo biển Hormuz. Theo chuyên gia Arman Mahmoudian được đài DW của Đức dẫn lời, chính quyền Iran nhiều khả năng vẫn trụ được trong năm 2027 nhờ lực lượng an ninh còn nguyên vẹn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "phong tỏa hải quân",
+   "eo biển Hormuz"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "1a4c9256633291bd",
+  "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T14:39:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Can West fend off North Korea's cryptocurrency hackers?",
+  "title_vi": "Tin tặc Triều Tiên đánh cắp lượng tiền mã hóa kỷ lục trong năm 2026",
+  "summary_vi": "Theo báo cáo công bố giữa tháng 12 năm 2026 của công ty phân tích blockchain TRM Labs (Mỹ), tin tặc Triều Tiên đã đánh cắp kỷ lục 7,41 tỷ USD tiền mã hóa từ đầu năm. Con số này chiếm 83% tổng số tiền mã hóa bị đánh cắp trên thế giới. Riêng vụ tấn công sàn Binance hồi tháng 10 đã lấy đi 6,36 tỷ USD. Triều Tiên bác bỏ các cáo buộc tội phạm mạng, gọi đó là sự vu khống vô lý.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Triều Tiên",
+   "tin tặc",
+   "tiền mã hóa",
+   "TRM Labs",
+   "Binance"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f470d0da8646107b",
+  "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T14:37:56+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+  "title_vi": "Ông Eisenkot kế thừa đồng thuận của Israel về kẻ thù, nhưng không phải về bạn bè",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 của Al Jazeera, một nghiên cứu mới về các cuộc tranh luận tại Quốc hội Israel cho thấy yếu tố chính trị trong nước đằng sau chiến dịch ngoại giao của ông Eisenkot.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Quốc hội Israel",
+   "ngoại giao"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": null
+ },
+ {
+  "id": "00dc41c4c3a53901",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Redraws-Fukushima-Cleanup-Plan-as-2051-Deadline-Wobbles.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T14:30:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles",
+  "title_vi": "Nhật Bản sẽ sửa lộ trình tháo dỡ nhà máy điện hạt nhân Fukushima",
+  "summary_vi": "Ngày 22 tháng 12, hãng tin Kyodo cho biết Nhật Bản sẽ sửa lộ trình tháo dỡ nhà máy điện hạt nhân Fukushima vào mùa hè năm sau, do việc lấy mảnh vụn nóng chảy bị chậm. Mục tiêu hoàn tất vào năm 2051 có thể không đạt được. Tuy vậy, Chủ tịch công ty điện lực Tokyo, ông Tomoaki Kobayakawa, nói công ty vẫn nỗ lực đáp ứng thời hạn này. Ước tính còn khoảng 880 tấn mảnh vụn nóng chảy tại hiện trường.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Fukushima",
+   "điện hạt nhân",
+   "TEPCO"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0cc0abb867cce92",
+  "url": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T14:29:47+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
+  "title_vi": "Ông Trump mua trụ sở Hội Chữ thập đỏ từ chính phủ do ông đứng đầu cho quỹ cá nhân",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của báo El País, Tổng thống Mỹ Donald Trump mua trụ sở của Hội Chữ thập đỏ từ chính chính phủ do ông lãnh đạo, để dành cho quỹ cá nhân của mình. Tổ chức này cho biết chỉ biết qua báo chí rằng tòa nhà lịch sử được bán với giá bằng một phần tư giá trị, và đã đề nghị được họp tại Nhà Trắng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Hội Chữ thập đỏ",
+   "Nhà Trắng",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "2227b6ea38eb5cb2",
   "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-viec-gi-can-tro-phat-trien-gay-buc-xuc-thi-phai-uu-tien-thanh-tra-truoc-100261222195300481.htm",
   "source_id": "tuoitre",
@@ -47,6 +546,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-quan-doi-hien-dai-phai-co-con-nguoi-hien-dai-20261222200005926.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước: \"Quân đội hiện đại phải có con người hiện đại\""
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-trung-thanh-tinh-thong-tien-phong-la-phuong-cham-ren-luyen-cua-tuoi-tre-quan-doi-post1156226.vnp",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Trung thành, tinh thông, tiên phong là phương châm rèn luyện của tuổi trẻ Quân đội"
    }
   ],
   "focus": false,
@@ -75,6 +579,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/de-xuat-mot-hoc-sinh-duoc-hoc-2-mon-chuyen-ap-dung-tu-nam-hoc-2028-2029-185261222202607893.htm",
     "title_orig": "Đề xuất một học sinh được học 2 môn chuyên, áp dụng từ năm học 2028 - 2029"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/dieu-chinh-lo-trinh-doi-moi-truong-chuyen-bao-dam-quyen-loi-hoc-sinh-post1156223.vnp",
+    "title_orig": "Điều chỉnh lộ trình đổi mới trường chuyên: Bảo đảm quyền lợi học sinh"
    }
   ],
   "focus": false,
@@ -105,6 +614,29 @@
     "title_orig": "Chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh về Văn phòng Chính phủ quản lý"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31282121366a3a1d",
+  "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-don-them-dot-khong-khi-lanh-cuong-do-manh-20261222205533552.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T14:26:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Miền Bắc sắp đón thêm đợt không khí lạnh cường độ mạnh",
+  "title_vi": "Miền Bắc sắp đón đợt không khí lạnh mạnh từ ngày 25/12",
+  "summary_vi": "Theo dự báo công bố ngày 22 tháng 12, miền Bắc sẽ chịu ảnh hưởng của một đợt không khí lạnh cường độ mạnh từ ngày 25 tháng 12. Khu vực này có mưa trong sáng và trưa 25, sau đó chuyển rét đậm trong hai ngày 26 và 27 tháng 12. Miền Trung sẽ có mưa trong các ngày 25 và 26. Từ đêm 25, khu vực từ Quảng Trị đến Khánh Hòa có thể có mưa to và dông mạnh.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "miền Bắc",
+   "rét đậm",
+   "miền Trung",
+   "dự báo thời tiết"
+  ],
+  "importance": 7,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -151,6 +683,27 @@
   "related": [],
   "focus": false,
   "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "af0e885cbe465983",
+  "url": "https://dantri.com.vn/dt360/vi-sao-loat-ong-lon-xang-dau-ban-le-som-ve-dich-kinh-doanh-2026-20261222152538603.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T14:21:41+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Vì sao loạt “ông lớn” xăng dầu, bán lẻ sớm về đích kinh doanh 2026?",
+  "title_vi": "Nhiều doanh nghiệp lớn ngành xăng dầu, bán lẻ sớm về đích kế hoạch năm 2026",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, nhiều doanh nghiệp lớn trong ngành năng lượng, xăng dầu và bán lẻ đã sớm hoàn thành, thậm chí vượt xa kế hoạch kinh doanh cả năm 2026. Kết quả này đạt được khi mới qua 9 đến 11 tháng.",
+  "category": "kinh-te",
+  "keywords": [
+   "doanh nghiệp xăng dầu",
+   "bán lẻ",
+   "kế hoạch kinh doanh 2026"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
   "perspectives": null
  },
  {
@@ -201,6 +754,27 @@
   "related": [],
   "focus": false,
   "story": "Chính trường Israel",
+  "perspectives": null
+ },
+ {
+  "id": "50f37a34a13840f1",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEZWeDBUZlQ4WmpjWWtLT1BDVkI5dy1GWTBIdzY5S0owbkNXOUlDU0hod1dIOHlxYUhaQk5EM24xbXEwWUwwOU02eGx3cDVrM01tc0FWc0N0Z1BwaGViWjkxOGNIbkVwZUpRaGthSTFPbE4wUm8wb09WN0k5RVhfZzhzVXpsVnRVNnFwU01hSWpKNGREUGtTLVFud21FdmVJV2tqRE5fWlJWWmN5dm5XMG9QanVubUhKYUVzQldR?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T14:13:43+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "White House AI task force says US already has laws to protect Americans",
+  "title_vi": "Nhóm đặc trách AI của Nhà Trắng: Mỹ đã có luật bảo vệ người dân",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, nhóm đặc trách về trí tuệ nhân tạo của Nhà Trắng cho rằng Mỹ đã có sẵn các luật để bảo vệ người dân.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhà Trắng",
+   "trí tuệ nhân tạo",
+   "pháp luật Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -284,6 +858,28 @@
    "Đồng Nai",
    "Bộ Xây dựng",
    "hàng không"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ac86770de1b86598",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T14:00:36+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Gilead shares rise as FDA approves new CAR-T therapy for blood cancer",
+  "title_vi": "Cổ phiếu Gilead tăng khi Mỹ phê duyệt liệu pháp CAR-T mới trị ung thư máu",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, cổ phiếu hãng dược Gilead tăng khi Cục Quản lý Thực phẩm và Dược phẩm Mỹ phê duyệt một liệu pháp tế bào CAR-T mới để điều trị ung thư máu.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Gilead",
+   "liệu pháp CAR-T",
+   "ung thư máu",
+   "FDA"
   ],
   "importance": 5,
   "related": [],
@@ -1533,6 +2129,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
     "title_orig": "Le bilan de l’explosion d’une usine de produits explosifs en Serbie passe à 20 morts"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/serbia-cap-nhat-so-nguoi-thiet-mang-trong-vu-no-tai-nha-may-quoc-phong-post1156230.vnp",
+    "title_orig": "Serbia cập nhật số người thiệt mạng trong vụ nổ tại nhà máy quốc phòng"
    }
   ],
   "focus": false,
@@ -2440,6 +3041,28 @@
   "perspectives": null
  },
  {
+  "id": "9b4d2a2847638312",
+  "url": "https://vnexpress.net/diem-tin-17h-ha-noi-cam-xe-om-cong-nghe-chay-xang-vao-vung-phat-thai-thap-tp-hcm-du-kien-khong-bat-buoc-doi-xe-xang-dat-chuan-5159020.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-22T10:14:09+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Điểm tin 17h: Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp | TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn",
+  "title_vi": "Điểm tin 17h: Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
+  "summary_vi": "Theo bản điểm tin ngày 22 tháng 12, Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp, còn TP HCM dự kiến không bắt buộc đổi xe xăng đạt chuẩn. Bản tin cũng cho biết làn sóng vay nợ toàn cầu có thể đạt 22.000 tỷ USD vào năm sau. Chỉ số VN-Index lần đầu xuống dưới 1.600 điểm sau 9 tháng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "vùng phát thải thấp",
+   "TP HCM",
+   "VN-Index"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Vùng phát thải thấp Hà Nội",
+  "perspectives": null
+ },
+ {
   "id": "e344adee55a4a2d8",
   "url": "https://www.vietnamplus.vn/nha-bao-le-quoc-minh-dac-cu-chu-tich-hoi-nha-bao-viet-nam-nhiem-ky-2026-2031-post1156170.vnp",
   "source_id": "vietnamplus",
@@ -2479,6 +3102,28 @@
    "Kim Sang-sik"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "72e85580778f6bd0",
+  "url": "https://vnexpress.net/cuu-csgt-khong-cuu-giup-nam-sinh-gap-nan-bi-phat-3-nam-tu-5158997.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-22T10:07:56+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Cựu CSGT không cứu giúp nam sinh gặp nạn bị phạt 3 năm tù",
+  "title_vi": "Cựu CSGT không cứu giúp nam sinh gặp nạn bị phạt 3 năm tù",
+  "summary_vi": "Chiều 22 tháng 12, Tòa án nhân dân khu vực 8 tỉnh Đăk Lăk tuyên phạt Nguyễn Quang Hoàng, cựu thiếu tá cảnh sát giao thông, 3 năm tù về tội không cứu giúp người đang nguy hiểm đến tính mạng. Theo cáo trạng, ngày 15 tháng 4, Hoàng truy đuổi nam sinh Võ Đình Quang, 18 tuổi, khoảng 6,3 km, sau đó nam sinh mất lái và ngã. Tòa kết luận bị cáo đã thấy tai nạn nhưng bỏ đi, khiến nạn nhân mất cơ hội sống sót, dù Hoàng không nhận tội.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nguyễn Quang Hoàng",
+   "cảnh sát giao thông",
+   "Đăk Lăk",
+   "không cứu giúp người"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -2787,6 +3432,29 @@
   "perspectives": null
  },
  {
+  "id": "c4cc6980b89d3771",
+  "url": "https://vnexpress.net/cuoc-dua-mo-rong-thi-phan-chuoi-ban-le-nam-2027-5158806.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-22T09:45:00+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Cuộc đua mở rộng thị phần chuỗi bán lẻ năm 2027",
+  "title_vi": "Cuộc đua mở rộng thị phần của các chuỗi bán lẻ năm 2027",
+  "summary_vi": "Trong báo cáo công bố ngày 15 tháng 12, công ty nghiên cứu MBS Research dự báo năm 2027 các chuỗi bán lẻ hiện đại tiếp tục là điểm sáng, với mức tăng trưởng cao nhất trên 20%. Bách Hóa Xanh được dự báo mở thêm khoảng 1.200 cửa hàng, còn WinCommerce khoảng 1.000 cửa hàng. Chuỗi nhà thuốc Long Châu có thể tăng từ 2.817 cửa hàng năm 2026 lên 3.167 cửa hàng vào năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "bán lẻ",
+   "Bách Hóa Xanh",
+   "WinCommerce",
+   "Long Châu",
+   "MBS Research"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ec88549282e86aed",
   "url": "https://www.vietnamplus.vn/ha-noi-se-han-che-xe-om-cong-nghe-chay-xang-trong-vung-phat-thai-thap-post1156160.vnp",
   "source_id": "vietnamplus",
@@ -2913,6 +3581,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
     "title_orig": "China warns of countermeasures if U.S. enacts Congress' AI export controls"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU042ZWpGOFBkYzZhbHBhYTFkNGxsQ1JlYmxzR2JhYkZhcXJJSFJWZUNJNGRlVVBTT1ppUFU4cGVQLTRSSVhXcTJWa0VraTlMWVRXT3dJUHdvclVZcDZZbUx4Nk5TZzJyOXpNeENTS2lrNzZKV253dzBxNlJYVXdNS3VhSGhyQmFLVmFxWmdkQ0pxVWNCb0E?oc=5",
+    "title_orig": "PODCAST: US chip bill angers allies"
    }
   ],
   "focus": false,
@@ -3022,6 +3695,29 @@
   ],
   "focus": false,
   "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "6c235916e3aa22a2",
+  "url": "https://vnexpress.net/dac-phai-vien-my-ra-toi-hau-thu-voi-chau-au-ve-nga-5158941.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-22T09:25:58+00:00",
+  "fetched_at": "2026-12-22T15:27:54.394389+00:00",
+  "title_orig": "Đặc phái viên Mỹ ra tối hậu thư với châu Âu về Nga",
+  "title_vi": "Đặc phái viên Mỹ ra điều kiện với châu Âu về bảo đảm an ninh cho Ukraine",
+  "summary_vi": "Ngày 21 tháng 12, báo Politico dẫn tuyên bố của đặc phái viên Mỹ Jared Kushner về việc bảo đảm an ninh cho Ukraine sau chiến tranh. Ông cho biết Washington chỉ có thể quyết định sau khi Nga và châu Âu đạt được một khuôn khổ mới nhằm ngăn xung đột trong tương lai. Tuyên bố này nhằm phản hồi quan chức Thụy Điển và Litva, những người không muốn bàn về thỏa thuận an ninh tương lai khi chiến sự chưa kết thúc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jared Kushner",
+   "Ukraine",
+   "Nga",
+   "châu Âu",
+   "bảo đảm an ninh"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -5300,6 +5996,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/my-duyet-thuong-vu-quoc-phong-tri-gia-12-ty-usd-cho-a-rap-xe-ut-20261222150446191.htm",
     "title_orig": "Mỹ duyệt thương vụ quốc phòng trị giá 12 tỷ USD cho Ả rập Xê út"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+    "title_orig": "US approves $12bn ballistic warning system sale to Saudi Arabia"
    }
   ],
   "focus": false,
