@@ -1,5 +1,187 @@
 [
  {
+  "id": "ceb31d577b629e7a",
+  "url": "https://asia.nikkei.com/business/finance/japan-weighs-easing-firewall-regulations-on-bank-securities-operations",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T19:14:53.011021+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Japan weighs easing firewall regulations on bank, securities operations",
+  "title_vi": "Nhật Bản cân nhắc nới quy định tường lửa giữa ngân hàng và chứng khoán",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Nhật Bản đang cân nhắc nới lỏng các quy định ngăn cách, còn gọi là tường lửa, giữa hoạt động ngân hàng và chứng khoán.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "ngân hàng",
+   "chứng khoán",
+   "quy định tường lửa"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "71e88b3c2b480745",
+  "url": "https://tass.com/economy/2239645",
+  "source_id": "tass",
+  "published_at": "2026-12-22T19:00:17+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Gazprom expects record EBITDA of $48.39 bln in 2026",
+  "title_vi": "Gazprom dự báo lợi nhuận EBITDA kỷ lục 48,39 tỷ USD trong năm 2026",
+  "summary_vi": "Ngày 22 tháng 12, Chủ tịch hội đồng quản trị Gazprom Viktor Zubkov cho biết lợi nhuận trước lãi vay, thuế và khấu hao của tập đoàn năm 2026 dự kiến đạt mức cao nhất từ trước đến nay. Con số này là 4.000 tỷ rúp, tương đương 48,39 tỷ USD, theo kịch bản thận trọng. Ông cho rằng kết quả đến từ việc tăng cung khí đốt trong nước, tăng xuất khẩu sang Trung Quốc và các nước láng giềng, cùng diễn biến thị trường năng lượng toàn cầu. Năm 2027, chỉ số này được dự báo đạt ít nhất 3.500 tỷ rúp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Gazprom",
+   "Nga",
+   "khí đốt",
+   "Viktor Zubkov",
+   "lợi nhuận"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "16b9a9a35e13bfd6",
+  "url": "https://tass.com/politics/2239641",
+  "source_id": "tass",
+  "published_at": "2026-12-22T18:57:05+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Another round of trilateral talks on Ukraine to follow New Year celebrations — Kremlin",
+  "title_vi": "Điện Kremlin: Hy vọng đàm phán ba bên về Ukraine tiếp diễn sau kỳ nghỉ năm mới",
+  "summary_vi": "Ngày 22 tháng 12, người phát ngôn Điện Kremlin Dmitry Peskov cho biết Nga hy vọng sẽ có thêm một vòng đàm phán ba bên Nga, Mỹ, Ukraine sau kỳ nghỉ năm mới. Ông nói ít nhất phía Nga để ngỏ khả năng này. Trước đó, ba bên đã đàm phán tại Abu Dhabi trong hai ngày 10 và 11 tháng 11.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Mỹ",
+   "Dmitry Peskov",
+   "đàm phán ba bên"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "62da09bc60dc3812",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T18:47:40+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+  "title_vi": "S&P hạ một bậc tín nhiệm của Nvidia vì lo ngại quản trị và giám sát xuất khẩu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, tổ chức xếp hạng tín nhiệm S&P đã hạ một bậc xếp hạng của Nvidia. Lý do được nêu là các lo ngại về quản trị doanh nghiệp và việc hoạt động xuất khẩu bị giám sát.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nvidia",
+   "S&P",
+   "xếp hạng tín nhiệm",
+   "quản trị doanh nghiệp",
+   "xuất khẩu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "91eba5df3fc92104",
+  "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T18:38:08+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+  "title_vi": "Cựu Thủ tướng Serbia bị bắt vì cáo buộc tham nhũng, ông Vucic nói mình cũng có thể bị bắt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, một cựu Thủ tướng Serbia đã bị bắt vì cáo buộc tham nhũng. Sau khi nhiều đồng minh bị tạm giữ, cựu Tổng thống Vucic cho rằng ông cũng có thể bị bắt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Vucic",
+   "tham nhũng",
+   "bắt giữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "331eb37f0cad83a8",
+  "url": "https://tass.com/politics/2239633",
+  "source_id": "tass",
+  "published_at": "2026-12-22T18:35:00+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Putin holds talks with Tokayev",
+  "title_vi": "Tổng thống Nga Putin hội đàm với Tổng thống Kazakhstan Tokayev",
+  "summary_vi": "Ngày 22 tháng 12, Tổng thống Nga Vladimir Putin hội đàm với Tổng thống Kazakhstan Kassym-Jomart Tokayev bên lề hội nghị thượng đỉnh Liên minh Kinh tế Á - Âu tại Saint Petersburg. Ông Putin đánh giá quan hệ song phương đang phát triển tốt ở hầu hết lĩnh vực. Ông Tokayev cho biết kim ngạch thương mại hai nước năm nay sẽ đạt 30 tỷ USD, thậm chí có thể cao hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Putin",
+   "Tokayev",
+   "Nga",
+   "Kazakhstan",
+   "Liên minh Kinh tế Á - Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c19afeb488292d37",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Bets-25-Billion-on-Turning-Wasted-Gas-Into-Exports.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T18:30:00+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Nigeria Bets $2.5 Billion on Turning Wasted Gas Into Exports",
+  "title_vi": "Nigeria đầu tư 2,5 tỷ USD để biến khí đốt bỏ phí thành hàng xuất khẩu",
+  "summary_vi": "Ngày 22 tháng 12, công ty dầu khí quốc gia Nigeria, công ty UTM FLNG và chính quyền bang Delta chốt quyết định đầu tư cơ sở khí hóa lỏng nổi đầu tiên của nước này, trị giá 2,5 tỷ USD. Dự án dự kiến mỗi năm sản xuất 1,5 triệu tấn khí thiên nhiên hóa lỏng và 300.000 tấn chất lỏng từ khí. PetroChina International đồng ý mua 80% lượng khí hóa lỏng trong 15 năm, nhưng hợp đồng mua bán chính thức chưa được ký. Dòng khí đầu tiên dự kiến có vào quý 2 năm 2031, giúp khai thác lượng khí vốn bị đốt bỏ tại các mỏ dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nigeria",
+   "khí hóa lỏng",
+   "NNPC",
+   "PetroChina",
+   "đầu tư năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "08029fd81aaa9099",
+  "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T18:29:48+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "France’s Macron proposes new multinational force in Lebanon",
+  "title_vi": "Tổng thống Pháp Macron đề xuất lực lượng đa quốc gia mới tại Liban",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Tổng thống Pháp Macron đề xuất lập một lực lượng đa quốc gia mới tại Liban. Ông kêu gọi Israel rút khỏi miền nam Liban và cam kết hỗ trợ Beirut khi sứ mệnh gìn giữ hòa bình của Liên Hợp Quốc sắp kết thúc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Macron",
+   "Liban",
+   "Israel",
+   "UNIFIL",
+   "lực lượng đa quốc gia"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "UNIFIL rút khỏi Liban",
+  "perspectives": null
+ },
+ {
   "id": "3d96d0379a6686b5",
   "url": "https://tuoitre.vn/bo-truong-chien-tranh-my-bi-yeu-cau-dieu-tran-ve-cuoc-chien-chong-iran-100261222230907662.htm",
   "source_id": "tuoitre",
@@ -21,6 +203,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczlJenZHWk9xa3B4NjRxNlBQNG5KRWtnZU9ZTGt5a3NwVU41Nldha3FfWXBVRlB1RUg5X0ZPVGNvTDdrZWR3NU5GNUFaQWVnaXZLYXNOcklUNFpLX2UzZU91QjF3WFViUVY4cXdaUnd5T1oxemJYOVNhaExhbUppdUVCTEt1b3NTSEw2bFRXWHpIbkRLS000d3MxSQ?oc=5",
     "title_orig": "Hegseth summoned to testify before Congress on Iran war"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2239643",
+    "title_orig": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT"
    }
   ],
   "focus": false,
@@ -577,6 +764,28 @@
   "importance": 5,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a3850301672b7dc3",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW54SEp6S1dUVWhKNkdHZm0xem45cEJzUVltVW1pbVFCcmN4WjBHYzhsSFhCYTJONDRJaHJUdlpEWUFUcWo5NzJFWjBQNW1IUzY0QXNiQmRVekUwOTZoYXRxcFRiNjF6T1Zfd1BDbXlMTlpfOVhVb0lCV0ZLbzBqWnAzdnBYcDlTZHNsVTFDellneFRua29IcGJVcGVDOW1aT1lQYk1zZ0RkcmRkQjlsem1sXzhmM3lD?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T16:13:44+00:00",
+  "fetched_at": "2026-12-22T19:14:53.011021+00:00",
+  "title_orig": "Italy's Conte plots return to power with opposition to Ukraine military aid",
+  "title_vi": "Ông Conte của Italy tính đường trở lại nắm quyền, phản đối viện trợ quân sự cho Ukraine",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, chính trị gia Italy Conte đang tính toán con đường trở lại nắm quyền, với lập trường phản đối viện trợ quân sự cho Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Italy",
+   "Conte",
+   "Ukraine",
+   "viện trợ quân sự"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
