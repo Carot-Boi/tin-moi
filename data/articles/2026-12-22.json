@@ -1,5 +1,532 @@
 [
  {
+  "id": "8872136278b05628",
+  "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T10:27:31.986731+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
+  "title_vi": "Nhật Bản sẽ phóng vệ tinh giám sát “vệ tinh sát thủ” của Trung Quốc, Nga",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Nhật Bản sẽ phóng một vệ tinh để giám sát các “vệ tinh sát thủ” của Trung Quốc và Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "vệ tinh",
+   "Trung Quốc",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b54031e87110b76e",
+  "url": "https://tuoitre.vn/chua-den-1-dan-so-the-gioi-an-du-trai-cay-moi-ngay-100261222142316679.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T10:27:31.986731+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Chưa đến 1% dân số thế giới ăn đủ trái cây mỗi ngày",
+  "title_vi": "Chưa đến 1% dân số thế giới ăn đủ trái cây mỗi ngày",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, một nghiên cứu trên tạp chí The Lancet Public Health cho thấy ăn uống không lành mạnh liên quan đến 7,34 triệu ca tử vong toàn cầu trong năm 2023, gần 14% số ca tử vong ở người trưởng thành. Ba nguy cơ hàng đầu là ăn thiếu trái cây, thừa natri, chủ yếu từ muối, và thiếu ngũ cốc nguyên hạt. Chưa đến 1% dân số thế giới ăn đủ lượng trái cây khuyến nghị, khoảng 345 gam mỗi ngày. Các nhà khoa học đề xuất trợ giá rau quả, đánh thuế đồ uống có đường và giảm muối trong thực phẩm chế biến.",
+  "category": "suc-khoe",
+  "keywords": [
+   "dinh dưỡng",
+   "trái cây",
+   "The Lancet",
+   "muối",
+   "tử vong"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7a88c54079078088",
+  "url": "https://tuoitre.vn/chung-khoan-2026-co-phieu-duoc-16-cong-ty-chung-khoan-khuyen-nghi-giam-manh-hon-vn-index-10026122215333622.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T10:27:31.986731+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Chứng khoán 2026: Cổ phiếu được 16 công ty chứng khoán khuyến nghị giảm mạnh hơn VN-Index",
+  "title_vi": "Cổ phiếu được 16 công ty chứng khoán khuyến nghị giảm mạnh hơn VN-Index",
+  "summary_vi": "Từ ngày 3 tháng 3 đến ngày 18 tháng 12 năm 2026, danh mục cổ phiếu do 16 công ty chứng khoán khuyến nghị đầu năm giảm bình quân 22,61%, trong khi VN-Index giảm 9,37%. Cả 16 danh mục đều thua chỉ số, mức giảm sâu nhất lên tới 29,82%. Trong 79 mã được khuyến nghị, có tới 73 mã giảm giá. Kết phiên 18 tháng 12, VN-Index ở mức 1.643,33 điểm, cách xa mốc 2.000 điểm mà nhiều công ty từng kỳ vọng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "VN-Index",
+   "công ty chứng khoán",
+   "cổ phiếu khuyến nghị"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "89a89036fab507d6",
+  "url": "https://tuoitre.vn/vn-index-gay-suc-ep-len-chien-luoc-dau-tu-cua-dragon-capital-100261222150342463.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T10:27:31.986731+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "VN-Index gây sức ép lên chiến lược đầu tư của Dragon Capital",
+  "title_vi": "Quỹ VEIL của Dragon Capital đổi chiến lược trước sức ép từ VN-Index",
+  "summary_vi": "Ngày 21 tháng 12, quỹ VEIL do Dragon Capital quản lý, niêm yết tại London, công bố điều chỉnh chiến lược đầu tư sau khi tham vấn cổ đông. Quỹ sẽ chú trọng triển vọng sinh lời dài hạn của từng doanh nghiệp thay vì bám sát cơ cấu VN-Index. Trong 11 tháng đầu năm, lợi suất của quỹ là âm 14%, so với mức giảm 4% của VN-Index, cùng tính bằng đô la Mỹ. Một nguyên nhân là quỹ nắm cổ phiếu Vingroup với tỷ trọng thấp hơn chỉ số, trong khi mã này tăng mạnh.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Dragon Capital",
+   "VEIL",
+   "VN-Index",
+   "Vingroup"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4e4ea23ae7738719",
+  "url": "https://tass.com/economy/2239255",
+  "source_id": "tass",
+  "published_at": "2026-12-22T10:20:29+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Switzerland adds 125 more companies to Russia-related sanctions lists",
+  "title_vi": "Thụy Sĩ thêm 125 thực thể vào danh sách trừng phạt liên quan đến Nga",
+  "summary_vi": "Ngày 22 tháng 12, Thụy Sĩ công bố bổ sung 125 thực thể vào danh sách trừng phạt liên quan đến tình hình Ukraine, theo bước đi của Liên minh châu Âu. Danh sách có các công ty lọc, buôn bán và vận chuyển dầu Nga, cùng một số ngân hàng, doanh nghiệp công nghiệp và viện nghiên cứu. Các hạn chế có hiệu lực từ 23 giờ cùng ngày theo giờ Thụy Sĩ, gồm phong tỏa tài sản với một số thực thể và hạn chế cung cấp hàng hóa với các đơn vị khác.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thụy Sĩ",
+   "Nga",
+   "trừng phạt",
+   "dầu mỏ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "e344adee55a4a2d8",
+  "url": "https://www.vietnamplus.vn/nha-bao-le-quoc-minh-dac-cu-chu-tich-hoi-nha-bao-viet-nam-nhiem-ky-2026-2031-post1156170.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T10:14:05+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Nhà báo Lê Quốc Minh đắc cử Chủ tịch Hội Nhà báo Việt Nam nhiệm kỳ 2026-2031",
+  "title_vi": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+  "summary_vi": "Ngày 22 tháng 12, Ban Chấp hành Hội Nhà báo Việt Nam khóa 12 đã bầu ông Lê Quốc Minh tiếp tục giữ chức Chủ tịch Hội nhiệm kỳ 2026 – 2031. Ông là Ủy viên Trung ương Đảng, Tổng Biên tập Báo Nhân Dân, Phó Trưởng Ban Tuyên giáo Trung ương. Ba Phó Chủ tịch Hội khóa mới là các ông Nguyễn Đức Lợi, Trần Trọng Dũng và Nguyễn Ngọc Hiển.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Quốc Minh",
+   "Hội Nhà báo Việt Nam",
+   "đại hội",
+   "báo chí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3abb9b507472b973",
+  "url": "https://thanhnien.vn/doi-tuyen-viet-nam-tang-diem-cao-nhat-chau-a-nam-2026-afc-khen-ngoi-thanh-tich-hoan-hao-185261222170815645.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T10:13:00+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Đội tuyển Việt Nam tăng điểm cao nhất châu Á năm 2026, AFC khen ngợi thành tích hoàn hảo",
+  "title_vi": "Đội tuyển Việt Nam tăng điểm FIFA cao nhất châu Á năm 2026",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Liên đoàn Bóng đá châu Á đã khen ngợi đội tuyển Việt Nam trong bài tổng kết năm 2026. Đội khép lại năm ở vị trí thứ 99 thế giới, tăng 38,83 điểm, mức tăng cao nhất châu Á. Đội cũng toàn thắng cả 6 trận vòng loại và giành vé dự Asian Cup 2027 tại Ả Rập Xê Út. Tại vòng chung kết, Việt Nam nằm ở bảng E cùng Hàn Quốc, Các Tiểu vương quốc Ả Rập Thống nhất và Yemen.",
+  "category": "the-thao",
+  "keywords": [
+   "đội tuyển Việt Nam",
+   "AFC",
+   "bảng xếp hạng FIFA",
+   "Asian Cup 2027",
+   "Kim Sang-sik"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e45b6970e56e25d1",
+  "url": "https://thanhnien.vn/truong-hoc-tphcm-chinh-thuc-dang-lich-nghi-tet-2027-12-ngay-tinh-ca-cuoi-tuan-185261222153004232.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T10:03:00+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Trường học TP.HCM chính thức đăng lịch nghỉ tết 2027: 12 ngày, tính cả cuối tuần",
+  "title_vi": "Học sinh tiểu học TP.HCM được nghỉ Tết 2027 tổng cộng 12 ngày",
+  "summary_vi": "Tính đến ngày 22 tháng 12, các trường tiểu học ở TP.HCM lần lượt đăng lịch nghỉ Tết Nguyên đán Đinh Mùi 2027. Học sinh nghỉ từ ngày 1 đến hết ngày 10 tháng 2 năm 2027, tức từ 25 tháng Chạp đến mùng 5 tháng Giêng. Tính cả thứ bảy và chủ nhật liền trước, kỳ nghỉ kéo dài 12 ngày.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "nghỉ Tết 2027",
+   "học sinh tiểu học"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ce1d21a864bb1ac4",
+  "url": "https://www.vietnamplus.vn/chung-khoan-hoi-phuc-sau-5-phien-giam-lien-tiep-co-phieu-chung-khoan-khoi-sac-post1156167.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T10:01:38+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Chứng khoán hồi phục sau 5 phiên giảm liên tiếp, cổ phiếu chứng khoán khởi sắc",
+  "title_vi": "Chứng khoán hồi phục sau 5 phiên giảm, cổ phiếu chứng khoán khởi sắc",
+  "summary_vi": "Ngày 22 tháng 12, chỉ số VN-Index tăng 0,93 điểm lên 1.619,59 điểm, chấm dứt chuỗi 5 phiên giảm liên tiếp. Trong phiên, có lúc chỉ số xuống dưới 1.595 điểm trước khi phục hồi. Nhóm cổ phiếu chứng khoán đồng loạt khởi sắc và khối ngoại quay lại mua ròng hơn 385 tỷ đồng. Trên sàn Hà Nội, HNX-Index tăng mạnh 2,33% lên 244,24 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "khối ngoại",
+   "HNX-Index"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "841435c16bb6a1e5",
+  "url": "https://www.vietnamplus.vn/du-bao-the-gioi-2027-ngan-hang-trung-uong-truoc-suc-ep-lam-phat-ai-va-no-cong-post1156166.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T10:01:31+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Dự báo thế giới 2027: Ngân hàng trung ương trước sức ép lạm phát, AI và nợ công",
+  "title_vi": "Dự báo 2027: Ngân hàng trung ương trước sức ép lạm phát, AI và nợ công",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các ngân hàng trung ương lớn sẽ bước vào năm 2027 với nhiều thách thức: lạm phát kéo dài do xung đột liên quan đến Iran, rủi ro từ làn sóng đầu tư trí tuệ nhân tạo và sức ép chính trị đòi nới lỏng tiền tệ. Thị trường dự báo các ngân hàng trung ương lớn sẽ có ít nhất một đợt tăng lãi suất vào tháng 6 năm 2027. Giới đầu tư cũng ngày càng hoài nghi về khả năng sinh lời của các khoản chi khổng lồ cho trí tuệ nhân tạo.",
+  "category": "kinh-te",
+  "keywords": [
+   "ngân hàng trung ương",
+   "lạm phát",
+   "lãi suất",
+   "trí tuệ nhân tạo",
+   "nợ công"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "80c61e03e45c54a8",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378971/could-better-us-china-ties-also-bring-stability-beijing-and-tokyo",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T10:00:18+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Could better US-China ties also bring stability for Beijing and Tokyo?",
+  "title_vi": "Học giả Trung Quốc: Quan hệ Mỹ – Trung ổn định có thể giúp ổn định quan hệ Trung – Nhật",
+  "summary_vi": "Ngày 19 tháng 12, tại một diễn đàn ở Thâm Quyến, học giả Trung Quốc Guo Hai nhận định các tương tác gần đây giữa lãnh đạo Bắc Kinh và Tokyo cho thấy quan hệ hai bên đang ấm lên đôi chút. Theo báo South China Morning Post, quan hệ Mỹ – Trung ổn định hơn, cùng hợp tác kinh tế cân bằng và giao lưu nhân dân mở rộng, có thể giúp ổn định quan hệ Trung – Nhật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "Mỹ",
+   "Guo Hai"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Nhật – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "cdc93e3985817ee0",
+  "url": "https://dantri.com.vn/phap-luat/tuyen-an-cuu-thieu-ta-csgt-khong-cuu-giup-nam-sinh-gap-nan-20261222163646041.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T09:58:31+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Tuyên án cựu Thiếu tá CSGT không cứu giúp nam sinh gặp nạn",
+  "title_vi": "Cựu Thiếu tá cảnh sát giao thông không cứu nam sinh gặp nạn lĩnh 3 năm tù",
+  "summary_vi": "Ngày 22 tháng 12, Tòa án nhân dân khu vực 8 tỉnh Đắk Lắk tuyên phạt Nguyễn Quang Hoàng, cựu Thiếu tá cảnh sát giao thông, 3 năm tù về tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng. Vụ việc xảy ra ngày 15 tháng 4, khiến một nam sinh lớp 12 tử vong. Bị cáo khai không chứng kiến tai nạn, còn Viện kiểm sát dựa vào camera an ninh, nhận định bị cáo đã thấy nhưng vẫn rời đi.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "cảnh sát giao thông",
+   "Nguyễn Quang Hoàng",
+   "không cứu giúp người",
+   "xét xử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9dcbd4168138bb42",
+  "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T09:56:59+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+  "title_vi": "Tòa Argentina sắp tuyên án vụ Maradona qua đời năm 2020",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, tòa án Argentina sắp công bố phán quyết trong phiên xử kéo dài sáu tháng về cái chết của Maradona năm 2020. Các bị cáo đang chờ phán quyết gồm ba bác sĩ, hai y tá và một chuyên gia tâm lý.",
+  "category": "the-thao",
+  "keywords": [
+   "Maradona",
+   "Argentina",
+   "phiên tòa",
+   "bác sĩ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "71baada5e8ce3d82",
+  "url": "https://thanhnien.vn/bai-bo-co-che-tai-chinh-dac-thu-cua-thue-hai-quan-265-ti-con-lai-xu-ly-the-nao-185261221215632954.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T09:55:00+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Bãi bỏ cơ chế tài chính đặc thù của thuế, hải quan: 265 tỉ còn lại xử lý thế nào?",
+  "title_vi": "Bỏ cơ chế tài chính đặc thù của thuế, hải quan: Đề xuất xử lý 265 tỷ đồng còn lại",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Bộ Tài chính đang lấy ý kiến dự thảo bãi bỏ cơ chế tài chính và biên chế đặc thù của ngành thuế, hải quan và kho bạc. Bộ đề xuất chỉ dùng khoảng 265 tỷ đồng còn lại trong dự toán năm 2026 cho một số nhiệm vụ chuyên môn đặc thù. Số tiền này không được dùng để bổ sung thu nhập cho công chức, viên chức và người lao động. Trước đó, ngày 25 tháng 11, Ủy ban Thường vụ Quốc hội đã ra nghị quyết bãi bỏ cơ chế này.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Tài chính",
+   "cơ chế đặc thù",
+   "thuế",
+   "hải quan",
+   "kho bạc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4571b06ec876f781",
+  "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T09:51:07+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+  "title_vi": "Công ty Canada tuyên bố bất khả kháng tại mỏ ở Pakistan sau vụ tấn công chết người",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, công ty Barrick của Canada đã tuyên bố bất khả kháng và đình chỉ hoạt động tại một dự án đồng và vàng trọng điểm ở Pakistan sau một vụ tấn công gây chết người. Pakistan tuyên bố có bằng chứng chống lại Ấn Độ và Afghanistan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Barrick",
+   "Pakistan",
+   "mỏ đồng vàng",
+   "Ấn Độ",
+   "Afghanistan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9cd99bc93eff0b6c",
+  "url": "https://thanhnien.vn/nga-tuyen-bo-co-bang-chung-chau-au-chuan-bi-cho-xung-dot-quan-su-nam-2030-18526122216390969.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T09:50:00+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Nga tuyên bố có bằng chứng châu Âu chuẩn bị cho xung đột quân sự năm 2030",
+  "title_vi": "Nga nói châu Âu đang chuẩn bị cho xung đột quân sự vào năm 2030",
+  "summary_vi": "Ngày 21 tháng 12, tại Moscow, Giám đốc Cơ quan Tình báo đối ngoại Nga Sergey Naryshkin cho rằng giới tinh hoa châu Âu tính toán cần sẵn sàng cho một cuộc xung đột quy mô lớn với Nga vào năm 2030. Ông dẫn các kế hoạch tái vũ trang của Liên minh châu Âu và thay đổi trong chính sách quốc phòng của Anh. Liên minh châu Âu chưa phản hồi trực tiếp. Giới chức Nga nhiều lần khẳng định không có ý định tấn công châu Âu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "châu Âu",
+   "Sergey Naryshkin",
+   "tái vũ trang",
+   "tình báo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "da0d38d87d6a4ef6",
+  "url": "https://www.france24.com/en/archaeologists-in-egypt-unearth-new-burial-shaft-linked-to-king-ramses-ii-s-son",
+  "source_id": "france24",
+  "published_at": "2026-12-22T09:45:42+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Archaeologists in Egypt unearth new burial shaft linked to King Ramses II’s son",
+  "title_vi": "Ai Cập phát hiện giếng mộ mới liên quan đến con trai vua Ramses II",
+  "summary_vi": "Ngày 21 tháng 12, Ai Cập công bố một giếng mộ mới tại khu nghĩa địa cổ Saqqara, phía nam Cairo. Theo Thủ tướng Mostafa Madbouly, giếng mộ thuộc về Hoàng tử Khaemwaset, con trai vua Ramses II. Giếng sâu 11 mét, có một buồng chứa ba quan tài đá, gồm một của Hoàng hậu Isetnofret và hai của Khaemwaset. Nhiều cổ vật và đồ tùy táng cũng được tìm thấy.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Ai Cập",
+   "Saqqara",
+   "Ramses II",
+   "Khaemwaset",
+   "khảo cổ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss",
+    "title_orig": "Ägypten: Offenbar Grab der Familie von Ramses II. entdeckt"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bfe132d6736a08a7",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T09:45:00+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+  "title_vi": "Iran tuyên bố thêm hai tàu chở dầu trúng thủy lôi ở eo biển Hormuz",
+  "summary_vi": "Ngày 22 tháng 12, Hải quân Lực lượng Vệ binh Cách mạng Hồi giáo Iran cho biết thêm hai tàu chở dầu đã trúng thủy lôi ở eo biển Hormuz khi đi theo tuyến không được Iran cho phép. Theo phía Iran, một tàu bốc cháy dữ dội ở phía đông eo biển, tàu còn lại phát nổ ở phía tây. Bộ Chỉ huy Trung tâm Mỹ thường bác bỏ các tuyên bố kiểu này của Iran. Tuy vậy, cơ quan điều phối thương mại hàng hải Anh cũng nhận được thêm nhiều báo cáo độc lập về các vụ tấn công tàu dầu trong khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "tàu chở dầu",
+   "thủy lôi"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "ec88549282e86aed",
+  "url": "https://www.vietnamplus.vn/ha-noi-se-han-che-xe-om-cong-nghe-chay-xang-trong-vung-phat-thai-thap-post1156160.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T09:43:12+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Hà Nội sẽ hạn chế xe ôm công nghệ chạy xăng trong vùng phát thải thấp",
+  "title_vi": "Hà Nội sẽ hạn chế xe ôm công nghệ chạy xăng trong vùng phát thải thấp",
+  "summary_vi": "Ngày 22 tháng 12, tại một hội nghị của Sở Nông nghiệp và Môi trường Hà Nội, lộ trình mở rộng vùng phát thải thấp trong Vành đai 1 được công bố. Từ ngày 1 tháng 1 năm 2027, phạm vi thí điểm mở rộng tại hai phường Hoàn Kiếm và Cửa Nam. Xe máy chạy xăng kinh doanh qua ứng dụng gọi xe sẽ bị hạn chế lưu thông trong vùng này. Ô tô chạy xăng dầu không đạt chuẩn khí thải mức 4 cũng không được đi vào. Trong hai năm 2028 và 2029, vùng phát thải thấp sẽ mở rộng ra toàn bộ khu vực Vành đai 1.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "vùng phát thải thấp",
+   "xe ôm công nghệ",
+   "Vành đai 1"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Vùng phát thải thấp Hà Nội",
+  "perspectives": null
+ },
+ {
+  "id": "2535fcd64c4263fb",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T09:39:08+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+  "title_vi": "WhatsApp bị Ấn Độ xem xét chống độc quyền vì chặn trợ lý AI đối thủ",
+  "summary_vi": "Theo tin độc quyền của hãng Reuters đăng ngày 22 tháng 12, WhatsApp đang bị Ấn Độ xem xét về chống độc quyền do chặn các tác nhân trí tuệ nhân tạo của đối thủ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "WhatsApp",
+   "Ấn Độ",
+   "chống độc quyền",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4ddfccc87a9f3520",
+  "url": "https://dantri.com.vn/o-to-xe-may/bo-tem-kiem-dinh-tren-kinh-lai-va-nhung-quy-dinh-tu-12027-chu-xe-can-biet-20261222152930539.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T09:34:46+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Bỏ tem kiểm định trên kính lái và những quy định từ 1/2027 chủ xe cần biết",
+  "title_vi": "Bỏ tem kiểm định trên kính lái và những quy định chủ xe cần biết từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, từ ngày 1 tháng 1 năm 2027, ô tô không còn phải dán tem kiểm định trên kính lái, nhưng vẫn phải đăng kiểm định kỳ. Ô tô sản xuất từ năm 2017 đến 2021 lưu thông tại Hà Nội và TP.HCM phải đạt chuẩn khí thải mức 4. Xe còn hạn kiểm định được đi bình thường đến kỳ đăng kiểm tiếp theo. Cũng từ năm 2027, thuế tiêu thụ đặc biệt với xe bán tải tăng thêm 3%, và Hà Nội mở rộng vùng phát thải thấp.",
+  "category": "thoi-su",
+  "keywords": [
+   "đăng kiểm",
+   "tem kiểm định",
+   "khí thải mức 4",
+   "xe bán tải",
+   "Hà Nội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "55990c62c1ccc38e",
+  "url": "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention",
+  "source_id": "france24",
+  "published_at": "2026-12-22T09:34:01+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "China: 'Dune: Part Three' cancellations over Dalai Lama mention",
+  "title_vi": "Trung Quốc hủy công chiếu 'Dune: Phần ba' sau phát biểu nhắc đến Đạt Lai Lạt Ma",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của đài France 24, buổi công chiếu phim 'Dune: Phần ba' tại Trung Quốc đã bị hủy. Việc này diễn ra sau khi nhà thiết kế phục trang của phim cho biết một bộ trang phục của nhân vật do Timothée Chalamet đóng lấy cảm hứng từ Đạt Lai Lạt Ma.",
+  "category": "giai-tri",
+  "keywords": [
+   "Dune",
+   "Trung Quốc",
+   "Đạt Lai Lạt Ma",
+   "Timothée Chalamet"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "37324b4be1714316",
+  "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
+  "source_id": "france24",
+  "published_at": "2026-12-22T09:27:49+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
+  "title_vi": "EU lấy làm tiếc về hạn chế xuất khẩu chip mới của Mỹ, Trung Quốc dọa đáp trả",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Quốc hội Mỹ đã thông qua dự luật siết thêm việc xuất khẩu chip trí tuệ nhân tạo. Trung Quốc gọi động thái này có tính chất nghiêm trọng, tồi tệ và tuyên bố sẽ có biện pháp đáp trả. Liên minh châu Âu bày tỏ lấy làm tiếc, vì quy định có thể ảnh hưởng tới các nhà sản xuất thiết bị làm chip của khối, như hãng ASML.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "Liên minh châu Âu",
+   "chip AI",
+   "ASML"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
+    "title_orig": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute"
+   }
+  ],
+  "focus": false,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": null
+ },
+ {
   "id": "69746967fb3b7124",
   "url": "https://vtv.vn/mexico-phan-doi-can-thiep-quan-su-vao-cuba-100261222103723483.htm",
   "source_id": "vtv",
@@ -19,6 +546,73 @@
   "related": [],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "74e1f056d0830e37",
+  "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
+  "source_id": "france24",
+  "published_at": "2026-12-22T09:26:53+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Prominent arrests over 2020 Beirut blast",
+  "title_vi": "Liban bắt nhiều cựu quan chức liên quan vụ nổ cảng Beirut năm 2020",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, nhà chức trách Liban đã bắt 9 cựu quan chức quân đội và an ninh liên quan đến vụ nổ cảng Beirut năm 2020. Đây là một trong những vụ nổ phi hạt nhân lớn nhất thế giới, khiến nhiều người chết và bị thương. Dù lãnh đạo cấp cao từng được cảnh báo về lượng phân bón nguy hiểm tích trữ tại cảng, đến nay chưa ai bị quy trách nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liban",
+   "cảng Beirut",
+   "vụ nổ",
+   "bắt giữ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ cảng Beirut",
+  "perspectives": null
+ },
+ {
+  "id": "2c85de9fd21be520",
+  "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T09:26:52+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+  "title_vi": "Bão tuyết khiến hàng trăm chuyến bay ở Mỹ bị hủy trước Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, bão đã làm gián đoạn việc đi lại trước Giáng sinh ở Mỹ, khiến hàng trăm chuyến bay bị hủy. Tuyết rơi dày ở vùng Tây Bắc Thái Bình Dương cũng làm hàng trăm nghìn người ở Seattle mất điện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "bão tuyết",
+   "Seattle",
+   "hủy chuyến bay",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "222bd1e0eed0ff38",
+  "url": "https://tass.com/world/2239197",
+  "source_id": "tass",
+  "published_at": "2026-12-22T09:26:33+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Tehran blames US for killing of three Iranians in car attack in Iraq",
+  "title_vi": "Iran cáo buộc Mỹ tấn công ô tô ở Iraq, khiến ba công dân Iran thiệt mạng",
+  "summary_vi": "Tối 21 tháng 12, một ô tô bị tấn công trên đường cao tốc Basra – Baghdad ở miền nam Iraq, khiến ba người Iran và một người Iraq thiệt mạng. Bộ Ngoại giao Iran cáo buộc Mỹ gây ra vụ việc, gọi đây là hành động khủng bố và vi phạm chủ quyền Iraq. Tehran tuyên bố sẽ dùng mọi công cụ để bảo vệ công dân, đồng thời yêu cầu Iraq điều tra ngay. Thông tin được hãng thông tấn TASS của Nga đăng tải.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Iraq",
+   "tấn công ô tô"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -144,6 +738,51 @@
   ],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b5f1173cce644443",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEI0MmpLMElQVHRyejkxS0NpZ0liYURUSW92cUJtNXAxZ3lEV0Rid1c0WUVhSEVYSi1XSDhPa2ZqV0xBMUg0STRVRDBSUjNTSWx0ZlZRdmtCTy1xZEVUWUJ2VkR6ckF4N1loV0hDc2RxZmN4bnJZR0pTcTJzRnl4a3V1ekhyY3AzblJwd0RIZ3RhMUhMVzIyTlN2Wkppc2p0QUtFdg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T09:13:51+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "UK economic growth revised down in Q3 as slowdown signs mount",
+  "title_vi": "Anh hạ số liệu tăng trưởng quý 3 khi dấu hiệu giảm tốc gia tăng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, số liệu tăng trưởng kinh tế quý 3 của Anh đã được điều chỉnh giảm, trong bối cảnh các dấu hiệu giảm tốc ngày càng nhiều.",
+  "category": "kinh-te",
+  "keywords": [
+   "Anh",
+   "tăng trưởng kinh tế",
+   "quý 3",
+   "giảm tốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "32aa3718b6065e7c",
+  "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T09:13:47+00:00",
+  "fetched_at": "2026-12-22T10:27:31.986731+00:00",
+  "title_orig": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+  "title_vi": "Nigeria đóng một số cửa khẩu sau làn sóng người Ả Rập bị Niger trục xuất",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Nigeria đã lệnh đóng một số cửa khẩu với Niger sau khi hàng nghìn người bị chính quyền quân sự nước này trục xuất tràn sang. Chính phủ Nigeria đang cân nhắc chuyển gần 13.000 người, phần lớn thuộc cộng đồng Ả Rập Mahamid, sang Chad và đang đàm phán với Niger, Chad. Người Mahamid được yêu cầu rời Niger trước ngày 31 tháng 12 do bị cáo buộc liên hệ với các nhóm Hồi giáo vũ trang, điều mà đại diện cộng đồng này bác bỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "Niger",
+   "Chad",
+   "người Mahamid",
+   "di cư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Niger trục xuất người Ả Rập",
   "perspectives": null
  },
  {
@@ -1382,7 +2021,13 @@
    "Gaza"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+    "title_orig": "Gadi Eisenkot to meet with Trump in Florida"
+   }
+  ],
   "focus": true,
   "story": "Chính trường Israel",
   "perspectives": null
@@ -3368,6 +4013,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Australia says 'offshore', 'opportunistic' criminals behind hacks"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdnaTdKeVpTZllJaWU3aEcyOUdPdVB0T1hIakFPQUlkbzR4UDI2OFpMY2ZZcmdtbnduTTFoc0JKNV9TY0hHNF9iOHBLcm5YbGgzRXQzMlp2dzVZODV5ZGgxR09pUTlHcG5hdGRmU2lROEMwbkRKNXA3SnByYWg4dGhmZFNjNkV2RkZfU3E5UUR2ZG5fSGVudlRpb3pzelQxZnR5a2hsQnprZ211OFBTem8xWFNBYUhnWS1mbV91WQ?oc=5",
+    "title_orig": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
    }
   ],
   "focus": false,
@@ -6663,6 +7313,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/nha-lanh-dao-trieu-tien-khang-dinh-cung-co-nang-luc-phong-ve-la-uu-tien-hang-dau-post1156102.vnp",
     "title_orig": "Nhà lãnh đạo Triều Tiên khẳng định củng cố năng lực phòng vệ là ưu tiên hàng đầu"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/trieu-tien-tuyen-bo-tang-cuong-nang-luc-hat-nhan-100261222140137178.htm",
+    "title_orig": "Triều Tiên tuyên bố tăng cường năng lực hạt nhân"
    }
   ],
   "focus": false,
@@ -7329,7 +7984,13 @@
    "tấn công tầm xa"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/chien-su-ukraine-ong-zelensky-phe-duyet-tan-cong-tam-xa-vao-nga-matxcova-tap-kich-zaporizhzhia-756-lan-100261222150051112.htm",
+    "title_orig": "Chiến sự Ukraine: Ông Zelensky phê duyệt tấn công tầm xa vào Nga; Matxcơva tập kích Zaporizhzhia 756 lần"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
