@@ -2078,7 +2078,13 @@
    "dịch bệnh"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+    "title_orig": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -6828,6 +6834,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2239179",
     "title_orig": "US military conducts training near Cuba — TV"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/washington-annonce-mener-des-exercices-militaires-pres-de-cuba-sur-fond-de-tensions-accrues-entre-les-deux-etats_6824554_3210.html",
+    "title_orig": "Washington annonce mener des exercices militaires près de Cuba sur fond de tensions accrues entre les deux Etats"
    }
   ],
   "focus": false,
