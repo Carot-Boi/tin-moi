@@ -1,5 +1,167 @@
 [
  {
+  "id": "5740cc47598d09ea",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T22:27:30.060171+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "LG, SK vie to lead South Korea's homegrown AI effort",
+  "title_vi": "LG và SK cạnh tranh dẫn đầu nỗ lực phát triển AI nội địa của Hàn Quốc",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, hai tập đoàn LG và SK đang cạnh tranh để dẫn đầu nỗ lực phát triển trí tuệ nhân tạo nội địa của Hàn Quốc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "LG",
+   "SK",
+   "Hàn Quốc",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f069c193f24c9716",
+  "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T22:06:12+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "More than 70 quarantined in Swiss border city after measles outbreak",
+  "title_vi": "Hơn 70 người bị cách ly tại thành phố biên giới Thụy Sĩ do bệnh sởi",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, hơn 70 người đã bị cách ly tại thành phố Basel của Thụy Sĩ sau khi bùng phát bệnh sởi. Hơn 350 người ở Thụy Sĩ, Pháp và Đức đã được truy vết. Trước đó, ba ca bệnh được phát hiện tại Basel trong tuần bắt đầu từ ngày 14 tháng 12.",
+  "category": "suc-khoe",
+  "keywords": [
+   "bệnh sởi",
+   "Basel",
+   "Thụy Sĩ",
+   "cách ly"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a8a6ef62a60cf9e9",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T22:00:13+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+  "title_vi": "Hồng Kông bị tấn công mạng dồn dập trong làn sóng tấn công có AI hỗ trợ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Hồng Kông đang hứng chịu khoảng 17 cuộc tấn công mạng mỗi giây, tương đương khoảng 45 triệu lượt trong 30 ngày. Ước tính này dựa trên dữ liệu của công ty an ninh mạng Mỹ Fortinet. Thành phố là một trong những mục tiêu bị tấn công nặng nhất châu Á trong làn sóng tấn công có trí tuệ nhân tạo hỗ trợ cuối năm 2026. Sự phát triển nhanh của AI buộc doanh nghiệp toàn cầu phải gấp rút gia cố mã hóa.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hồng Kông",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "Fortinet"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3417117d3faf002c",
+  "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T21:59:00+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+  "title_vi": "Nga tập kích Kyiv bằng tên lửa đạn đạo trước lệnh ngừng bắn Giáng sinh",
+  "summary_vi": "Ngày 22 tháng 12 (giờ địa phương), Nga tấn công thủ đô Kyiv của Ukraine bằng tên lửa đạn đạo, theo Thị trưởng Vitaliy Klitschko. Vụ tấn công diễn ra chưa đầy hai ngày trước lệnh ngừng bắn Giáng sinh đã được lên lịch. Ông Klitschko cho biết một mục tiêu hạ tầng ở phía đông sông Dnipro đã bị đánh trúng. Phóng viên đài DW của Đức nghe thấy nhiều tiếng nổ liên tiếp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kyiv",
+   "tên lửa đạn đạo",
+   "ngừng bắn Giáng sinh"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "44d64a081d4b639d",
+  "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+  "source_id": "france24",
+  "published_at": "2026-12-22T21:45:24+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Nigeria partially shuts Niger border over refugee influx",
+  "title_vi": "Nigeria đóng một phần biên giới với Niger do dòng người tị nạn",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của đài France 24, Nigeria đã đóng các cửa khẩu biên giới quan trọng với Niger. Động thái được đưa ra sau khi gần 13.000 người du mục Ả Rập chạy qua biên giới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "Niger",
+   "biên giới",
+   "người tị nạn",
+   "người Ả Rập"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Niger trục xuất người Ả Rập",
+  "perspectives": null
+ },
+ {
+  "id": "8d174482e5a6e34a",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T21:34:26+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Maradona’s medical team sentenced over football legend’s death",
+  "title_vi": "Argentina tuyên án tù ê-kíp y tế vì cái chết của huyền thoại Maradona",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, một tòa án ở Argentina đã tuyên án tù ba thành viên ê-kíp y tế của Diego Maradona vì cái chết của huyền thoại bóng đá này năm 2020. Hãng tin AP của Mỹ cho biết các bác sĩ và người chăm sóc ông nhận mức án từ 3 đến 10 năm tù.",
+  "category": "the-gioi",
+  "keywords": [
+   "Diego Maradona",
+   "Argentina",
+   "tòa án",
+   "ê-kíp y tế"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5",
+    "title_orig": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death"
+   }
+  ],
+  "focus": false,
+  "story": "Vụ án cái chết Maradona",
+  "perspectives": null
+ },
+ {
+  "id": "206e43bfb8c105ed",
+  "url": "https://en.yna.co.kr/view/AEN20261223000300315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T21:30:49+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Magnitude 3.6 earthquake hits western South Korea, triggering emergency response",
+  "title_vi": "Động đất 3,6 độ ở miền tây Hàn Quốc, chính phủ kích hoạt ứng phó khẩn cấp",
+  "summary_vi": "Theo tin của hãng Yonhap đăng ngày 23 tháng 12, một trận động đất 3,6 độ xảy ra lúc 23 giờ 58 phút giờ Hàn Quốc, cách Seocheon, tỉnh Nam Chungcheong, khoảng 9 km về phía đông. Chính phủ đã kích hoạt hệ thống ứng phó khẩn cấp cấp độ 1. Chưa có báo cáo thương vong, trong khi nhà chức trách nhận được 52 phản ánh về rung chấn. Bộ trưởng Nội vụ Han Jun-ho yêu cầu sẵn sàng ứng phó dư chấn và kiểm tra các công trình hạ tầng lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "động đất",
+   "Hàn Quốc",
+   "Seocheon",
+   "ứng phó khẩn cấp"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ab2338d5d1d55755",
   "url": "https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround",
   "source_id": "nikkei",
@@ -16,6 +178,49 @@
    "bán lẻ"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1966da3f2998bf47",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T21:26:19+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Are Hezbollah protests an existential fight?",
+  "title_vi": "Căng thẳng giữa Hezbollah và nhà nước Liban lại leo thang",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của đài Al Jazeera, căng thẳng giữa phong trào Hezbollah và nhà nước Liban đang leo thang trở lại. Bài viết đặt câu hỏi liệu các cuộc biểu tình của Hezbollah có phải là cuộc đấu tranh sống còn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hezbollah",
+   "Liban",
+   "biểu tình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Giải giáp Hezbollah",
+  "perspectives": null
+ },
+ {
+  "id": "0a1eb6bd0418b375",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T21:19:02+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+  "title_vi": "Ethiopia đòi Ai Cập bồi thường hơn 22,5 tỷ USD liên quan các dự án trên sông Nile",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Ethiopia đang yêu cầu Ai Cập bồi thường hơn 22,5 tỷ USD. Ethiopia cáo buộc Cairo cản trở hơn 23 dự án về nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ethiopia",
+   "Ai Cập",
+   "sông Nile",
+   "bồi thường"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -206,6 +411,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b07e40f83b9d4592",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzJNRzdIOWpJTUNBZHg4ZlVVazNEaTI0MU5POFNIUjN1S3ZnNzZ5Wl9nbHdMOVM0N1FMSUdDMEFwbGNDckRXYnJHRkUzdlZfMmZRVTZSbWdSMVNXUTJWQXRZcUY3UFg5XzR1N1RjZDA0MFN5UDViV0VBVEpIbWdzMFR3Z3NRS2RXNUI1ajFxR0pVdmxJdUZsMU1nbEctbDNRSy1Lbm9CV2ZBNnlfMDFB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T20:29:19+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "Beirut blast indictment accuses former PM Diab, over 50 officials of murder",
+  "title_vi": "Vụ nổ cảng Beirut: Cáo trạng buộc tội giết người với cựu Thủ tướng Diab và hơn 50 quan chức",
+  "summary_vi": "Theo tin của hãng Reuters đăng ngày 23 tháng 12, cáo trạng về vụ nổ ở Beirut cáo buộc cựu Thủ tướng Liban Diab và hơn 50 quan chức tội giết người.",
+  "category": "the-gioi",
+  "keywords": [
+   "vụ nổ Beirut",
+   "Liban",
+   "Diab",
+   "cáo trạng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ cảng Beirut",
   "perspectives": null
  },
  {
@@ -951,6 +1178,27 @@
   "perspectives": null
  },
  {
+  "id": "32f9d0b40ba6c581",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-22T17:56:58+00:00",
+  "fetched_at": "2026-12-22T22:27:30.060171+00:00",
+  "title_orig": "European shares extend winning streak to four sessions as autos offset tech drag",
+  "title_vi": "Chứng khoán châu Âu tăng phiên thứ tư liên tiếp nhờ cổ phiếu ô tô",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 (giờ Việt Nam), chứng khoán châu Âu đã nối dài chuỗi tăng lên bốn phiên liên tiếp. Đà tăng của cổ phiếu ngành ô tô bù đắp sức kéo giảm từ nhóm công nghệ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Âu",
+   "cổ phiếu ô tô",
+   "cổ phiếu công nghệ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "4247a43aaef0e704",
   "url": "https://tass.com/politics/2239617",
   "source_id": "tass",
@@ -1020,6 +1268,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
     "title_orig": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "SpaceX makes historic double catch of Starship rocket"
    }
   ],
   "focus": false,

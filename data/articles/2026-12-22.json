@@ -708,7 +708,13 @@
    "tình báo Mỹ"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/explosionskatastrophe-in-serbien-laut-new-york-times-koennten-russische-drohnen-detonation-in-munitionsfabrik-ausgeloest-haben-a-0bf3e86b-5cca-49e2-ae89-f7f6b5e25e7e#ref=rss",
+    "title_orig": "Explosionskatastrophe in Serbien: Laut »New York Times« könnten russische Drohnen Detonation in Munitionsfabrik ausgelöst haben"
+   }
+  ],
   "focus": false,
   "story": "Vụ nổ nhà máy Serbia",
   "perspectives": null
@@ -4999,7 +5005,13 @@
    "lỗ hổng bảo mật"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlpjRlZtVHI1cm9MQXhpZnY5OWRGTzVRbnRBVE1UZy1kRHRiMlBzX1NjM001NWg0ZmV3MGt5LTVIWVlPUDBMOWhORWx4VHdTa2x4LUtMMjBXZ1l5THo4OHRnX1Z1UlZKWmFPMVN4R1VTcm1kSGZ3N1VaUWV3bTg4a05zdWV0TEFyYldHV1R6OWIxSVNkb2VzRktDYndkamsydno1b3UtY1A0YXMtelh0SXNB?oc=5",
+    "title_orig": "Apple says security flaw exploited in 'extremely sophisticated attack'"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -6044,6 +6056,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
     "title_orig": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "US: Trump meets new Israeli PM Eisenkot for first time"
    }
   ],
   "focus": true,
@@ -10821,6 +10838,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
     "title_orig": "UN appoints first interim secretary-general in 65 years"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/hoi-dong-bao-an-lien-hiep-quoc-bau-tong-thu-ky-tam-quyen-185261222211917783.htm",
+    "title_orig": "Hội đồng Bảo an Liên Hiệp Quốc bầu Tổng thư ký tạm quyền"
    }
   ],
   "focus": false,
