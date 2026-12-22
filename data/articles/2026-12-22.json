@@ -1,5 +1,536 @@
 [
  {
+  "id": "d675c79244ecf515",
+  "url": "https://vtv.vn/trung-quoc-sap-don-dot-ret-manh-tren-dien-rong-100261222205138438.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T16:27:32.517365+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Trung Quốc sắp đón đợt rét mạnh trên diện rộng",
+  "title_vi": "Trung Quốc sắp đón đợt rét mạnh trên diện rộng",
+  "summary_vi": "Từ ngày 23 tháng 12 đến cuối tuần kết thúc vào ngày 27 tháng 12, Trung Quốc sẽ đón một đợt không khí lạnh mạnh, bắt đầu từ Tân Cương rồi lan ra phần lớn miền Trung và miền Đông. Nhiệt độ dự kiến giảm phổ biến 6 đến 8 độ C, có nơi giảm hơn 12 độ. Một số nơi ở Đông Bắc có thể xuống âm 19 độ C. Cơ quan khí tượng cảnh báo giá rét, tuyết và gió mạnh có thể ảnh hưởng đến giao thông và đời sống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "không khí lạnh",
+   "Tân Cương",
+   "thời tiết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "12c71d392132c564",
+  "url": "https://tuoitre.vn/tong-thong-zelensky-cai-to-ngoai-giao-quy-mo-lon-chon-dai-su-moi-tai-my-100261222195542508.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T16:27:30.943492+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Tổng thống Zelensky cải tổ ngoại giao quy mô lớn, chọn đại sứ mới tại Mỹ",
+  "title_vi": "Tổng thống Zelensky cải tổ ngoại giao quy mô lớn, chọn đại sứ mới tại Mỹ",
+  "summary_vi": "Ngày 22 tháng 12, Hãng tin Reuters đưa tin Tổng thống Ukraine Volodymyr Zelensky sẽ đề nghị ông Oleksii Havrysh, Đại sứ tại Na Uy, làm Đại sứ tại Mỹ. Ukraine không có đại sứ chính thức ở Mỹ từ tháng 8, sau khi bà Olha Stefanishyna bị miễn nhiệm vì liên đới một cuộc điều tra tham nhũng. Ông Andrii Yanevskyi được đề cử làm đại sứ tại Anh, thay ông Valerii Zaluzhnyi vừa tuyên bố từ chức. Cựu Ngoại trưởng Pavlo Klimkin được chọn làm đại sứ tại Pháp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Ukraine",
+   "đại sứ",
+   "Mỹ",
+   "Zaluzhnyi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "3ebd2e71001af10a",
+  "url": "https://tuoitre.vn/tphcm-san-sang-tang-2-3-lan-luong-hang-phuc-vu-tet-siet-chat-luong-hang-sieu-thi-cho-10026122221111505.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T16:27:30.943492+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "TP.HCM sẵn sàng tăng 2-3 lần lượng hàng phục vụ Tết, siết chất lượng hàng siêu thị, chợ...",
+  "title_vi": "TP.HCM sẵn sàng tăng 2-3 lần lượng hàng bình ổn phục vụ Tết, siết kiểm tra thị trường",
+  "summary_vi": "Ngày 22 tháng 12, Sở Công Thương TP.HCM cho biết doanh nghiệp đã chuẩn bị gần 30.000 tỉ đồng hàng hóa cho Tết Đinh Mùi 2027, tăng khoảng 15% so với Tết trước. Trong đó, hơn 10.000 tỉ đồng là hàng bình ổn, và doanh nghiệp sẵn sàng tăng lượng hàng này gấp 2 đến 3 lần ngày thường. Thành phố cũng đang mở đợt cao điểm kiểm tra chợ, siêu thị, kho hàng, kéo dài đến ngày 7 tháng 3 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Tết Đinh Mùi",
+   "hàng bình ổn",
+   "quản lý thị trường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0f4374cd38f709ae",
+  "url": "https://tuoitre.vn/de-an-phat-trien-du-lich-y-te-co-8-tinh-thanh-trong-diem-thu-hut-nguoi-nuoc-ngoai-den-kham-chua-benh-100261222184127778.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T16:27:30.943492+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Đề án phát triển du lịch y tế: Có 8 tỉnh thành trọng điểm thu hút người nước ngoài đến khám chữa bệnh",
+  "title_vi": "Phát triển du lịch y tế: 8 tỉnh, thành trọng điểm thu hút người nước ngoài đến khám chữa bệnh",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Chính phủ vừa phê duyệt Đề án phát triển du lịch y tế giai đoạn 2026 đến 2030. Các điểm đến trọng điểm sẽ được phát triển tại 8 địa phương: Hà Nội, TP.HCM, Hải Phòng, Quảng Ninh, Đà Nẵng, Huế, Khánh Hòa và An Giang (Phú Quốc), cùng một số nơi có tiềm năng khác. Mục tiêu đến năm 2030 có ít nhất 20 bệnh viện đạt chứng nhận chất lượng quốc tế, trong đó tối thiểu 5 bệnh viện công.",
+  "category": "suc-khoe",
+  "keywords": [
+   "du lịch y tế",
+   "Bộ Y tế",
+   "bệnh viện quốc tế",
+   "Phú Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "67e9b1ced4f1ca89",
+  "url": "https://tuoitre.vn/doi-thu-chinh-tri-lon-nhat-cua-tong-thong-tho-nhi-ky-doi-mat-an-tu-den-377-nam-100261222210158021.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T16:27:30.943492+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Đối thủ chính trị lớn nhất của Tổng thống Thổ Nhĩ Kỳ đối mặt án tù đến... 377 năm",
+  "title_vi": "Đối thủ lớn nhất của Tổng thống Thổ Nhĩ Kỳ bị đề nghị mức án tới 377 năm tù",
+  "summary_vi": "Ngày 22 tháng 12, Hãng tin Reuters đưa tin công tố viên Thổ Nhĩ Kỳ đề nghị phạt Thị trưởng Istanbul Ekrem Imamoglu từ hơn 126 năm đến hơn 377 năm tù. Ông bị đề nghị kết tội với 136 hành vi, trong đó có nhận hối lộ, rửa tiền và gian lận đấu thầu. Ông Imamoglu, người được đảng đối lập chính chọn làm ứng viên tổng thống, bác bỏ toàn bộ cáo buộc. Các bị cáo dự kiến bắt đầu bào chữa cuối cùng từ ngày 4 tháng 1 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thổ Nhĩ Kỳ",
+   "Ekrem Imamoglu",
+   "Istanbul",
+   "Erdoğan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Imamoglu",
+  "perspectives": null
+ },
+ {
+  "id": "d45b36762227ae06",
+  "url": "https://asia.nikkei.com/editor-s-picks/interview/palau-president-supports-japan-defense-buildup-as-peace-through-strength",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T16:27:30.943492+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Palau president supports Japan defense buildup as 'peace through strength'",
+  "title_vi": "Tổng thống Palau ủng hộ Nhật Bản tăng cường quốc phòng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Tổng thống Palau bày tỏ ủng hộ việc Nhật Bản tăng cường năng lực quốc phòng, coi đó là \"hòa bình thông qua sức mạnh\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Palau",
+   "Nhật Bản",
+   "quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f12cc8b76ba9656b",
+  "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T16:22:21+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Six members of Maradona's medical team guilty of contributing to his death",
+  "title_vi": "Sáu người trong ê-kíp y tế của Maradona bị kết tội liên quan cái chết của ông",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, một tòa án Argentina đã kết luận sáu thành viên ê-kíp y tế chịu trách nhiệm hình sự về cái chết của huyền thoại bóng đá Diego Maradona năm 2020. Họ bị cáo buộc không chăm sóc y tế đúng mức khi ông hồi phục tại nhà sau ca phẫu thuật não. Các mức án từ 3 đến 10 năm tù, trong đó bác sĩ riêng Leopoldo Luque lĩnh 10 năm. Các bị cáo vẫn có quyền kháng cáo.",
+  "category": "the-thao",
+  "keywords": [
+   "Diego Maradona",
+   "Argentina",
+   "Leopoldo Luque",
+   "tòa án"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html",
+    "title_orig": "Procès de la mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
+    "title_orig": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/sport/fussball/urteil-im-maradona-prozess-langjaehrige-haftstrafen-gegen-die-drei-hauptangeklagten-a-d624a477-41c8-4633-b66f-4a5902d54141#ref=rss",
+    "title_orig": "Urteil im Maradona-Prozess: Langjährige Haftstrafen gegen die drei Hauptangeklagten"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WZ19ITUdwVnRtZGp4aXZnY0JoeVJPbHFqYWlyT2NBR1BRZW5UN3ZYQ0FrcW5Dbl9fMk1mMG55ZzZQS3VSQWk4X1lkV1RHdzY3M01ma0Y2QTB6Q3hPNEJZMWp0LTJOYWtmWGVKNi1Wb3pqMmR6YmFGTjdkZXA?oc=5",
+    "title_orig": "Diego Maradona’s doctor sentenced to 10 years in prison"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "BBC (Anh) nhấn mạnh cả sáu người trong ê-kíp y tế bị kết tội góp phần gây ra cái chết của Maradona. Le Monde (Pháp) và Der Spiegel (Đức) tập trung vào án tù dài của ba bị cáo chính, trong đó Le Monde nêu rõ các mức 10, 9 và 8 năm. El País (Tây Ban Nha) gọi đây là án về tội giết người, với mức phạt đến 10 năm, còn CNN (Mỹ) làm nổi bật bản án 10 năm của bác sĩ riêng."
+ },
+ {
+  "id": "03f8e4a39a8ec9c4",
+  "url": "https://elpais.com/tecnologia/2026-12-22/xbox-live-sufre-una-caida-global-que-impide-a-los-usuarios-iniciar-sesion.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-22T16:12:32+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Xbox Live sufre una caída global que impide a los usuarios iniciar sesión",
+  "title_vi": "Xbox Live gặp sự cố toàn cầu, người dùng không đăng nhập được",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, dịch vụ Xbox Live bị gián đoạn trên toàn cầu, khiến người dùng không thể đăng nhập. Các nền tảng khác như Microsoft Store, EA, Roblox, Minecraft, Fortnite hay GTA cũng đang gặp trục trặc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Xbox Live",
+   "Microsoft",
+   "sự cố mạng",
+   "trò chơi điện tử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8ad8e61fcb763efa",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T16:00:00+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+  "title_vi": "Sản lượng dầu thô Na Uy giảm gần 9% khi châu Âu bước vào cao điểm mùa đông",
+  "summary_vi": "Ngày 22 tháng 12, Cục Quản lý Ngoài khơi Na Uy công bố số liệu sơ bộ cho thấy sản lượng dầu thô tháng 11 giảm 8,7% so với cùng kỳ năm 2025, còn khoảng 1,71 triệu thùng mỗi ngày. Lượng khí đốt bán ra trung bình mỗi ngày cũng giảm 3,1%, và cả hai đều thấp hơn dự báo. Na Uy là nhà cung cấp khí đốt qua đường ống lớn nhất cho châu Âu, nơi nhu cầu thường lên đỉnh vào mùa đông. Dù vậy, tính 11 tháng, tổng sản lượng dầu khí của nước này vẫn tăng 1,7%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Na Uy",
+   "dầu thô",
+   "khí đốt",
+   "châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c4f0690dd3e5433f",
+  "url": "https://www.vietnamplus.vn/duc-bat-giu-hai-nguoi-am-muu-phong-hoa-doanh-nghiep-san-xuat-linh-kien-uav-post1156237.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T15:57:41+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Đức bắt giữ hai người âm mưu phóng hỏa doanh nghiệp sản xuất linh kiện UAV",
+  "title_vi": "Đức bắt hai người âm mưu phóng hỏa doanh nghiệp sản xuất linh kiện UAV",
+  "summary_vi": "Ngày 22 tháng 12, cơ quan công tố Đức thông báo đã bắt hai công dân Latvia, 26 và 34 tuổi, với cáo buộc lên kế hoạch phóng hỏa một doanh nghiệp ở miền Nam nước này. Hai người bị bắt ngày 20 tháng 12 và bị nghi đã cất giấu vật liệu chế tạo bom xăng. Doanh nghiệp bị nhắm tới sản xuất linh kiện cho máy bay không người lái được lắp ráp tại Ukraine. Nhà chức trách đang làm rõ những người đứng sau vụ việc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Latvia",
+   "máy bay không người lái",
+   "Ukraine",
+   "phóng hỏa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "7023e763f70102bb",
+  "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T15:55:13+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "India’s coal mine disaster: Families clash with government over delays",
+  "title_vi": "Thảm họa mỏ than Ấn Độ: Gia đình nạn nhân phản đối chính quyền vì chậm trễ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, gia đình các nạn nhân trong vụ nổ mỏ than ở Ấn Độ đã xung đột với chính quyền vì sự chậm trễ. Chính phủ xác nhận 58 người mất tích và đã tìm thấy 36 thi thể. Vụ nổ cũng làm dấy lên lời kêu gọi chấm dứt sự tham gia của khu vực tư nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "mỏ than",
+   "vụ nổ",
+   "mất tích"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ mỏ than Ấn Độ",
+  "perspectives": null
+ },
+ {
+  "id": "bdddfcffe718ca70",
+  "url": "https://tass.com/economy/2239567",
+  "source_id": "tass",
+  "published_at": "2026-12-22T15:51:03+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "EAEU, Pakistan to begin negotiations on concluding free trade deal — EEC",
+  "title_vi": "Liên minh Kinh tế Á - Âu sẽ đàm phán thương mại tự do với Pakistan",
+  "summary_vi": "Ngày 22 tháng 12, tại cuộc họp ở St. Petersburg, Hội đồng Kinh tế Á - Âu Tối cao quyết định bắt đầu đàm phán hiệp định thương mại tự do với Pakistan. Theo Bộ trưởng phụ trách thương mại của Ủy ban Kinh tế Á - Âu Andrey Slepnev, khu vực thương mại tự do có thể giúp kim ngạch hai chiều tăng thêm từ 1 đến 2 tỷ USD, tùy điều khoản. Dòng chảy hàng nông sản và công nghiệp giữa hai bên được kỳ vọng tăng đáng kể.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh Kinh tế Á - Âu",
+   "Pakistan",
+   "thương mại tự do",
+   "Andrey Slepnev"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "57112982db93db36",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T15:50:33+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+  "title_vi": "Thêm một trẻ sơ sinh ở Gaza tử vong vì lạnh giữa lúc Israel hạn chế viện trợ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của đài Al Jazeera, một em bé thứ năm ở Gaza đã tử vong vì hạ thân nhiệt. Như vậy, có năm trẻ sơ sinh chết vì lạnh chỉ trong sáu tuần, trong khi Israel tiếp tục hạn chế viện trợ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "viện trợ",
+   "trẻ sơ sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "3eb59a9548847ce0",
+  "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+  "source_id": "france24",
+  "published_at": "2026-12-22T15:48:05+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+  "title_vi": "Nga tấn công phá hủy ba con tàu thế kỷ 18 tại bảo tàng Ukraine",
+  "summary_vi": "Ngày 13 tháng 12, máy bay không người lái của Nga đã tấn công bảo tàng hàng hải trên đảo Khortytsia, đông nam Ukraine, phá hủy ba con tàu từ thế kỷ 18. Một quan chức bảo tồn cho rằng các cuộc tấn công này nhằm hủy hoại ký ức và bản sắc Ukraine. Tổ chức Giáo dục, Khoa học và Văn hóa Liên Hợp Quốc (UNESCO) đã lên án vụ tấn công.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "đảo Khortytsia",
+   "di sản văn hóa",
+   "UNESCO"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "5210374b6b5bbb0e",
+  "url": "https://www.vietnamplus.vn/malaysia-thu-tuong-anwar-ibrahim-bac-yeu-cau-giai-tan-quoc-hoi-post1156235.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T15:45:11+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Malaysia: Thủ tướng Anwar Ibrahim bác yêu cầu giải tán Quốc hội",
+  "title_vi": "Thủ tướng Malaysia Anwar Ibrahim bác yêu cầu giải tán Quốc hội",
+  "summary_vi": "Ngày 22 tháng 12, Thủ tướng Malaysia Anwar Ibrahim bác yêu cầu giải tán Quốc hội để bầu cử sớm. Một ngày trước đó, đảng UMNO và liên minh Mặt trận Quốc gia tuyên bố không còn ủng hộ chính phủ của ông. Ông Anwar khẳng định vẫn được 126 trên 218 nghị sĩ đương nhiệm ủng hộ, đủ giữ đa số. Cùng ngày 22 tháng 12, các thành viên nội các mới đã tuyên thệ nhậm chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Anwar Ibrahim",
+   "UMNO",
+   "Quốc hội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Malaysia",
+  "perspectives": null
+ },
+ {
+  "id": "4a5db817d4889050",
+  "url": "http://www.asahi.com/articles/ASVDQ53DVVDQUHBI01XM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-22T15:45:00+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "ICCの米制裁撤回を求める協議グループに11カ国、日本も参加決定",
+  "title_vi": "Nhật Bản tham gia nhóm 11 nước yêu cầu Mỹ rút lệnh trừng phạt ICC",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Nhật Bản đã quyết định tham gia một nhóm tham vấn gồm 11 nước nhằm yêu cầu Mỹ rút các lệnh trừng phạt đối với Tòa án Hình sự Quốc tế, viết tắt là ICC.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Tòa án Hình sự Quốc tế",
+   "Mỹ",
+   "trừng phạt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6af0ae6f06a0eb82",
+  "url": "https://tass.com/politics/2239553",
+  "source_id": "tass",
+  "published_at": "2026-12-22T15:44:38+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Moscow, Kiev working on prisoner swap — Kremlin",
+  "title_vi": "Điện Kremlin: Nga và Ukraine đang chuẩn bị trao đổi tù binh",
+  "summary_vi": "Ngày 22 tháng 12, người phát ngôn Điện Kremlin Dmitry Peskov cho biết Nga và Ukraine đang chuẩn bị cho một đợt trao đổi tù binh. Theo ông, việc lập và đối chiếu danh sách là một quá trình phức tạp. Cuộc trao đổi sẽ diễn ra ngay khi công tác này hoàn tất.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "trao đổi tù binh",
+   "Dmitry Peskov"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "893691f18b6d4900",
+  "url": "https://www.spiegel.de/politik/deutschland/umgang-mit-der-afd-mit-seiner-unprofessionalitaet-staerkt-merz-die-afd-a-27758b82-8c59-4fec-93da-e90382e0519f#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-22T15:37:00+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Umgang mit der AfD: Mit seiner Unprofessionalität stärkt Merz die AfD",
+  "title_vi": "Der Spiegel: Cách xử lý của Thủ tướng Merz đang làm đảng AfD mạnh thêm",
+  "summary_vi": "Theo bài bình luận đăng ngày 22 tháng 12 của tạp chí Đức Der Spiegel, Thủ tướng Friedrich Merz không muốn xem xét khả năng cấm đảng AfD, dù chính người của ông tại Hội đồng Liên bang đã quyết định việc này. AfD là đảng Sự lựa chọn vì nước Đức. Tạp chí cho rằng việc ông Merz ra quyết định áp đặt chỉ khiến tình hình tệ hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Friedrich Merz",
+   "đảng AfD",
+   "Hội đồng Liên bang"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "164132917573bb88",
+  "url": "https://www.vietnamplus.vn/trung-quoc-cong-bo-ket-luan-dieu-tra-vu-no-nha-may-phao-hoa-post1156233.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T15:33:46+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Trung Quốc công bố kết luận điều tra vụ nổ nhà máy pháo hoa",
+  "title_vi": "Trung Quốc công bố kết luận điều tra vụ nổ nhà máy pháo hoa làm 38 người chết",
+  "summary_vi": "Ngày 22 tháng 12, Trung Quốc công bố báo cáo điều tra vụ nổ nhà máy pháo hoa xảy ra ngày 4 tháng 5 tại Lưu Dương, tỉnh Hồ Nam, khiến 38 người thiệt mạng. Nguyên nhân là va đập và ma sát giữa bán thành phẩm pháo hoa với thuốc pháo còn sót trên bàn làm việc, trong khi quy trình an toàn không được tuân thủ. Báo cáo cũng chỉ ra doanh nghiệp vi phạm kéo dài và công tác giám sát lỏng lẻo. Cơ quan chức năng đã điều tra hình sự 37 người và xử lý trách nhiệm 73 cán bộ địa phương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Hồ Nam",
+   "nổ nhà máy pháo hoa",
+   "an toàn lao động"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d4e2550f8ba8e573",
+  "url": "https://www.vietnamplus.vn/mang-xa-hoi-x-siet-dieu-khoan-su-dung-tang-trach-nhiem-nguoi-dung-tu-2027-post1156232.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T15:32:34+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Mạng xã hội X siết điều khoản sử dụng, tăng trách nhiệm người dùng từ 2027",
+  "title_vi": "Mạng xã hội X siết điều khoản, tăng trách nhiệm người dùng từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, mạng xã hội X của tỷ phú Elon Musk sẽ áp dụng điều khoản sử dụng mới theo hai giai đoạn, từ ngày 1 và ngày 17 tháng 1 năm 2027. Người dùng phải chịu trách nhiệm rộng hơn, kể cả với nội dung được dẫn chiếu trong bài viết và nội dung tạo bằng trí tuệ nhân tạo. Quy trình giải quyết tranh chấp với nền tảng cũng bị siết chặt. Thay đổi này không giúp X thoát khỏi các nghĩa vụ theo luật của Liên minh châu Âu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "mạng xã hội X",
+   "Elon Musk",
+   "điều khoản sử dụng",
+   "Liên minh châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d220f024b6b72cb",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/22/forte-de-ses-gisements-immenses-la-guinee-s-impose-comme-un-acteur-incontournable-du-grand-jeu-minier_6824527_3212.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-22T15:30:04+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "La Guinée, forte de ses gisements immenses d’or, de fer et de bauxite, s’impose comme un acteur incontournable du grand jeu minier",
+  "title_vi": "Guinea nổi lên thành tay chơi quan trọng trong cuộc đua khoáng sản",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 của báo Pháp Le Monde, Guinea đang trở thành một nhân tố không thể bỏ qua trong ngành khai khoáng nhờ trữ lượng lớn vàng, sắt và bô-xít. Sự tập trung các mỏ kim loại này thu hút sự quan tâm của các đối tác nước ngoài. Le Monde cho biết đã được tiếp cận nhà máy tinh luyện vàng đầu tiên của nước này, đặt tại thủ đô.",
+  "category": "kinh-te",
+  "keywords": [
+   "Guinea",
+   "khoáng sản",
+   "vàng",
+   "bô-xít",
+   "quặng sắt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "85b03efe5cb0aef2",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Big-Tech-Emissions-Soar-on-Growing-AI-Demand.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T15:30:00+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Big Tech Emissions Soar on Growing AI Demand",
+  "title_vi": "Phát thải của các tập đoàn công nghệ lớn tăng mạnh do nhu cầu AI",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của trang OilPrice, báo Financial Times phân tích rằng phát thải từ sử dụng năng lượng của các tập đoàn điện toán đám mây lớn nhất thế giới đã tăng một phần năm trong năm 2025. Nguyên nhân là các công ty điện tăng phát điện bằng khí đốt và hoãn đóng nhà máy than để đáp ứng nhu cầu của họ. Trong bốn công ty Amazon, Google, Meta và Microsoft, Google tăng mạnh nhất với 37%. Amazon phát thải nhiều nhất, tương đương 21,8 triệu tấn CO2, tính theo số liệu chưa điều chỉnh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "phát thải",
+   "Google",
+   "Amazon",
+   "trung tâm dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "121e7f63dfc8777c",
+  "url": "https://tass.com/economy/2239513",
+  "source_id": "tass",
+  "published_at": "2026-12-22T15:28:41+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Development plan for common gas market to be adopted at Tuesday’s EAEU summit — Putin",
+  "title_vi": "Ông Putin: Liên minh Kinh tế Á – Âu sẽ thông qua kế hoạch thị trường khí đốt chung",
+  "summary_vi": "Ngày 22 tháng 12, Tổng thống Nga Vladimir Putin cho biết hội nghị thượng đỉnh Liên minh Kinh tế Á – Âu sẽ thông qua kế hoạch phát triển thị trường khí đốt chung đến năm 2030. Ông cho rằng các điều kiện tiếp cận năng lượng thuận lợi, cạnh tranh trong khối mang lại lợi thế lớn cho kinh tế các nước thành viên. Ông cũng nhắc đến các quyết định thúc đẩy việc lập thị trường chung về dầu mỏ và sản phẩm dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Putin",
+   "Liên minh Kinh tế Á – Âu",
+   "khí đốt",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "0a473aec3b0d1031",
   "url": "https://vtv.vn/nam-apec-2027-tao-dong-luc-phat-trien-cho-doanh-nghiep-nho-va-vua-100261222202509126.htm",
   "source_id": "vtv",
@@ -14,6 +545,28 @@
    "Bộ Tài chính",
    "Trần Quốc Phương",
    "doanh nghiệp nhỏ và vừa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a4af57d84cdc3e62",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T15:22:51+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+  "title_vi": "Senegal được IMF cứu trợ 2 tỷ USD giữa khủng hoảng nợ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Senegal đã được Quỹ Tiền tệ Quốc tế cấp gói cứu trợ 2 tỷ USD trong lúc đang vật lộn với khủng hoảng nợ. Tiêu đề bài báo cũng nhắc đến tình trạng nợ lương liên quan đến Olympic.",
+  "category": "kinh-te",
+  "keywords": [
+   "Senegal",
+   "IMF",
+   "khủng hoảng nợ",
+   "cứu trợ"
   ],
   "importance": 5,
   "related": [],
@@ -62,6 +615,29 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b2c6af96c7878b0c",
+  "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T15:18:27+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+  "title_vi": "Nga và Ukraine tăng cường đánh cầu trước đợt ngừng bắn Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Nga và Ukraine đang tăng cường tấn công các cây cầu trước đợt ngừng bắn 48 giờ đầu tiên, dự kiến bắt đầu lúc 23 giờ ngày 24 tháng 12. Một cây cầu nối vùng đất Ukraine bị Nga chiếm đóng với Crimea đã tạm dừng lưu thông sau khi trúng máy bay không người lái. Tại Zaporizhzhia, giới chức cảnh báo ô tô và phương tiện công cộng có thể không còn qua cầu được, còn Tổng thống Zelensky nói Nga muốn phá hủy mọi cây cầu. Ngày 22 tháng 12, ông Zelensky cũng cho biết Ukraine đã dùng tên lửa đạn đạo FP-7 tự sản xuất đánh trúng một căn cứ Nga ở vùng Kherson.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Zaporizhzhia",
+   "tên lửa FP-7"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -816,6 +1392,27 @@
    "ứng dụng di động"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1903253a0f9c30c6",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVJuZ1dnejJlT1NvU2RMZ25COFFPcmpTcGJrRWR3cE9WbS1fcjRxd2FOTmdacGVlaEJBb3QzajFXQWxEbUxoOVlta0tialF5aWN6NVBUU2lnaTJuSzh1VlBVdXpGYXM2QWhXZ2hHUV9wT2R2Qm8zRUl1QWduNm56TzhLLWxBbkpHQVNPS1U2Skd2T0hyQy1uck1lZFhlZzByamhLbmtmUVpZUnZKQlYydQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T14:11:37+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "China's foreign minister urges EU to view Beijing as partner, not rival",
+  "title_vi": "Ngoại trưởng Trung Quốc kêu gọi EU coi Bắc Kinh là đối tác, không phải đối thủ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Ngoại trưởng Trung Quốc kêu gọi Liên minh châu Âu nhìn nhận Bắc Kinh như một đối tác chứ không phải đối thủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Liên minh châu Âu",
+   "ngoại giao"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -2559,6 +3156,16 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
     "title_orig": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+    "title_orig": "Ukraine claims first successful FP-7 ballistic missile strike"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+    "title_orig": "Zelensky claims first successful strike on Russia using Ukrainian-made missile"
    }
   ],
   "focus": false,
@@ -3862,7 +4469,13 @@
    "an ninh hàng hải"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/xung-dot-tai-trung-dong-nhieu-tau-cho-dau-bi-tan-cong-tai-vung-vinh-post1156234.vnp",
+    "title_orig": "Xung đột tại Trung Đông: Nhiều tàu chở dầu bị tấn công tại Vùng Vịnh"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -4328,6 +4941,29 @@
    "lỗ hổng bảo mật"
   ],
   "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9458b933aa493201",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaER5TFRWaFdSbEZJMXVqVllicVZNR192TGZxeVR4MW5laGpzUDhJZGt5bFZJZzF2OU16OE5JWHRFd1hDLXVwLWhNakExeWhYR2tPWHNGaDN1RThTelg0UThOWFlXT1JiaUFTVENjNTdsUTdjRTRzNjFTZktuRFVYcE9yUWVXYlBHZ1NyMTc0SVBHLUJhMHFRQjZTNko?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T08:33:33+00:00",
+  "fetched_at": "2026-12-22T16:27:30.943492+00:00",
+  "title_orig": "In the lands of Hitler, Mussolini and Franco, the far right is rising again",
+  "title_vi": "Phe cực hữu trỗi dậy trở lại ở quê hương của Hitler, Mussolini và Franco",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 của hãng tin AP, phe cực hữu đang trỗi dậy trở lại tại những vùng đất của Hitler, Mussolini và Franco.",
+  "category": "the-gioi",
+  "keywords": [
+   "cực hữu",
+   "châu Âu",
+   "Đức",
+   "Italy",
+   "Tây Ban Nha"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -4823,6 +5459,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
     "title_orig": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nghich-ly-nganh-chip-my-nvidia-gap-kho-intel-nhieu-kha-nang-huong-loi-chuc-ti-usd-o-trung-quoc-100261222204723004.htm",
+    "title_orig": "Nghịch lý ngành chip Mỹ: Nvidia gặp khó, Intel nhiều khả năng hưởng lợi chục tỉ USD ở Trung Quốc"
    }
   ],
   "focus": false,
@@ -5329,6 +5970,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
     "title_orig": "Trump y el primer ministro israelí hablarán de Gaza y la guerra de Irán en su reunión en Florida"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
+    "title_orig": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis"
    }
   ],
   "focus": true,
@@ -6111,6 +6757,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDl5NHFLLVVXOWhSclRDTWVPM1ZJdVJKSjQ3dlE3eG9HUy1HOWs4V1dMa2FQbXFIOGprb0pGeEFlVXhfSW9fT0JDQUJoVXJSdFpoRzFxaW9WZXZKdlRldmdlYjk5M3d2N3hjNV9JYVR4MGlhNjVjVm5JT0pSR1NJUG5pU3p0S01zeWNhNjBvMEdZM2R1S2ZoQnBmaDVPRGYyVmdHSFBhRFo2eHZMYTFRc3VUd1huTG9EcnFLSXJrV2dZWXRRZUJTejE2Qm0?oc=5",
     "title_orig": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/cuu-thu-tuong-netanyahu-tung-muon-tan-cong-iran-ngay-truoc-khi-mat-quyen-100261222215447058.htm",
+    "title_orig": "Cựu Thủ tướng Netanyahu từng muốn tấn công Iran ngay trước khi mất quyền"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+    "title_orig": "Knesset to probe claims of Iran strike"
    }
   ],
   "focus": true,
@@ -10071,6 +10727,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdDR5NnczUkpOR21fWS1fNjRIYzZWRXlleWJudlg3TmJMbldaZUIwV0I2WHE2SXpoSllLLTlxZlpQcEQ3MTd2QWd5eW9oX0ZNRmY4eFFjczNSVkFra202aTlXdjNqWWpGTEJiUDNUMXNnblRFeTBPckljbUsxcGFDUWwtakhVTjFQR2NVYmp4Z09RbVVp?oc=5",
     "title_orig": "UN set for first caretaker secretary-general in 65 years after failing to agree on permanent leader"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/un-appoints-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "UN appoints first interim secretary-general in 65 years"
    }
   ],
   "focus": false,
