@@ -1,0 +1,422 @@
+[
+ {
+  "id": "d2d7ef65b044bdd3",
+  "url": "https://asia.nikkei.com/business/automobiles/honda-s-gm-projects-wind-down-as-need-for-new-alliances-grows",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T17:27:32.135176+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Honda's GM projects wind down as need for new alliances grows",
+  "title_vi": "Các dự án của Honda với GM dần khép lại, nhu cầu liên minh mới tăng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của Nikkei Asia, các dự án của hãng xe Nhật Bản Honda với hãng General Motors của Mỹ đang dần kết thúc. Trong khi đó, nhu cầu tìm kiếm liên minh mới của Honda ngày càng lớn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Honda",
+   "General Motors",
+   "ô tô",
+   "liên minh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4686ec22eba6b8f5",
+  "url": "https://tass.com/politics/2239615",
+  "source_id": "tass",
+  "published_at": "2026-12-22T17:25:38+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Combating gray imports, developing EAEU common gas market — Putin’s statements",
+  "title_vi": "Ông Putin nêu kế hoạch thị trường khí đốt chung và chống nhập khẩu lậu trong Liên minh Kinh tế Á – Âu",
+  "summary_vi": "Ngày 22 tháng 12, tại hội nghị cấp cao Liên minh Kinh tế Á – Âu ở St. Petersburg, Tổng thống Nga Vladimir Putin cho biết thương mại nội khối tăng 11,3% trong 9 tháng đầu năm. Ông dự kiến kim ngạch sẽ vượt 100 tỷ USD vào cuối năm. Ông cho biết kế hoạch phát triển thị trường khí đốt chung sẽ được thông qua tại hội nghị trong ngày. Theo ông, quy định mới về phối hợp xử lý chứng nhận giả sẽ giúp chống các đường dây nhập khẩu bất hợp pháp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vladimir Putin",
+   "Liên minh Kinh tế Á – Âu",
+   "khí đốt",
+   "thương mại",
+   "St. Petersburg"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "75e8643f4ca982dc",
+  "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-22T17:21:13+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Uber and WeRide expand self-driving vehicle partnership to London",
+  "title_vi": "Uber và WeRide mở rộng hợp tác xe tự lái sang London",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Uber cho biết WeRide, công ty phát triển xe tự lái của Trung Quốc, sẽ bắt đầu lập bản đồ và thử nghiệm xe tự lái tại London. Mẫu xe GXR của WeRide dự kiến được đưa tới thành phố này trong vài tuần tới. Đợt thí điểm nằm trong kế hoạch thử nghiệm xe tự lái của chính phủ Anh. London hiện chưa có dịch vụ taxi tự lái thương mại.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Uber",
+   "WeRide",
+   "xe tự lái",
+   "London",
+   "taxi tự lái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "34233339fa0726bb",
+  "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T17:11:51+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Houthis and Yemen government trade blame after strike kills 17",
+  "title_vi": "Không kích ở thủ đô Yemen làm 17 người chết, Houthi và chính phủ đổ lỗi cho nhau",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Yemen), Bộ Y tế do lực lượng Houthi điều hành cho biết một cuộc tấn công tại thủ đô Sanaa làm ít nhất 17 người chết, trong đó có trẻ em, và 30 người bị thương. Houthi cáo buộc máy bay Saudi Arabia ném bom một khu trại dân thường của cộng đồng người Yemen da đen nghèo khó. Chính phủ Yemen được Saudi Arabia hậu thuẫn lại nói một tên lửa đạn đạo của Houthi đã rơi xuống khu vực này. Houthi cho biết đã đáp trả bằng ba đợt tấn công vào các mục tiêu tại Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yemen",
+   "Houthi",
+   "Saudi Arabia",
+   "Sanaa",
+   "không kích"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2239611",
+    "title_orig": "Saudi-led coalition airstrikes kill at least 17 in Yemen’s Sanaa — TV"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": null
+ },
+ {
+  "id": "225862ee678e4ee5",
+  "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T17:11:00+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+  "title_vi": "Hezbollah gia tăng biểu tình khi Liban và Israel thúc ép giải giáp",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Hezbollah đang gia tăng biểu tình và kêu gọi Thủ tướng cùng Tổng thống Liban từ chức. Sau cuộc tuần hành hơn 150.000 người ủng hộ tại Beirut, một tay súng đã nổ súng làm một người chết và nhiều người bị thương, theo giới chức y tế Liban công bố ngày 20 tháng 12. Làn sóng phản đối bắt đầu sau khi chính phủ quyết định truy tố 13 người, trong đó có thành viên Hezbollah, vì nghi buôn lậu gần 800 kg chất nổ. Nhóm được Iran hậu thuẫn này tiếp tục bác bỏ việc giải giáp khi quân Israel còn ở Liban.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hezbollah",
+   "Liban",
+   "Israel",
+   "Beirut",
+   "giải giáp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Giải giáp Hezbollah",
+  "perspectives": null
+ },
+ {
+  "id": "36e9c5073fff6d22",
+  "url": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
+  "source_id": "france24",
+  "published_at": "2026-12-22T16:46:12+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Macron pledges support for Lebanese reconstruction",
+  "title_vi": "Tổng thống Pháp Macron cam kết hỗ trợ Liban tái thiết",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Tổng thống Pháp Emmanuel Macron khẳng định ủng hộ chủ quyền và công cuộc tái thiết của Liban. Phát biểu được đưa ra khi ông kết thúc chuyến thăm Liban kéo dài hai ngày. Chuyến đi có hoạt động thăm lính gìn giữ hòa bình Pháp thuộc UNIFIL, lực lượng của Liên Hợp Quốc tại Liban, có nhiệm kỳ dự kiến hết hạn vào năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Emmanuel Macron",
+   "Pháp",
+   "Liban",
+   "UNIFIL",
+   "tái thiết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "UNIFIL rút khỏi Liban",
+  "perspectives": null
+ },
+ {
+  "id": "59fb3cfea0ce06a2",
+  "url": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T16:46:00+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Maradona death trial: Doctor sentenced to 10 years prison",
+  "title_vi": "Vụ Maradona qua đời: Bác sĩ riêng bị tuyên 10 năm tù",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Argentina), một tòa án Argentina kết tội các thành viên ê-kíp y tế của Diego Maradona vì trách nhiệm trong cái chết của ông năm 2020. Bác sĩ riêng Leopoldo Luque chịu mức án nặng nhất là 10 năm tù và bị cấm hành nghề 10 năm. Bác sĩ tâm thần Agustina Cosachov và điều phối viên y tế Nancy Forlini cũng bị kết tội. Các bị cáo chưa bị giam ngay và có quyền kháng cáo.",
+  "category": "the-thao",
+  "keywords": [
+   "Diego Maradona",
+   "Argentina",
+   "Leopoldo Luque",
+   "phiên tòa"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+    "title_orig": "Maradona doctors given prison terms of up to 10 years over his death"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+    "title_orig": "Maradona doctors given prison terms of up to 10 years over football legend’s death"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXByLWtRc251cWFkSnQydHVTOU1nYU1zb096Nml3M2tXMXdpbERKM3d2dkFyZF9nTDl3S2xFczJIZEo4aWNsaVRrUmMyYUFxYzhiLTEyN3U4Y0VzR09tcDNmNlBKTmFRQjRtVml0UTBwdW1JejFmSEhMUVduNXl1NUxybERoVDBWZld1bjI5WTJkQlVES2FpeFVUTXhsalBhRFNmNjdhdnA?oc=5",
+    "title_orig": "Argentine court to deliver verdict in Maradona homicide trial"
+   }
+  ],
+  "focus": false,
+  "story": "Vụ án cái chết Maradona",
+  "perspectives": "DW, Al Jazeera và South China Morning Post đưa tin tương đồng, nhấn mạnh các bản án tù, trong đó mức cao nhất là 10 năm. South China Morning Post gọi Maradona là huyền thoại bóng đá, còn DW chú ý thêm phản ứng hoan nghênh của gia đình ông. Tiêu đề của Reuters phản ánh thời điểm trước đó, khi tòa án Argentina còn chuẩn bị tuyên án vụ giết người này."
+ },
+ {
+  "id": "445730accffeecde",
+  "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T16:42:00+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+  "title_vi": "Sudan và Ethiopia: Nguy cơ chiến tranh lan rộng ở vùng Sừng châu Phi",
+  "summary_vi": "Ngày 16 tháng 12, nhiều tiếng nổ làm rung chuyển thành phố Gedaref của Sudan, gần biên giới Ethiopia, và phòng không Sudan đã đáp trả một vụ được cho là tấn công bằng máy bay không người lái. Thống đốc thành phố đổ lỗi cho Lực lượng Hỗ trợ Nhanh, nhóm bán quân sự đang giao chiến với quân đội Sudan. Sudan cáo buộc nhóm này tập trung trên đất Ethiopia và máy bay không người lái được phóng từ đó, nhưng các cáo buộc chưa được kiểm chứng độc lập. Diễn biến này làm dấy lên lo ngại về đối đầu quân sự giữa Sudan và Ethiopia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "Sừng châu Phi",
+   "Lực lượng Hỗ trợ Nhanh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null
+ },
+ {
+  "id": "0573e50387a21203",
+  "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-22T16:36:21+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "FTC sues Roblox for allegedly deceiving parents about child safety",
+  "title_vi": "Mỹ kiện Roblox với cáo buộc lừa dối phụ huynh về an toàn trẻ em",
+  "summary_vi": "Ngày 21 tháng 12 năm 2026 (giờ Mỹ), Ủy ban Thương mại Liên bang Mỹ cùng hai bang Pennsylvania và Utah nộp đơn kiện nền tảng trò chơi Roblox và giám đốc điều hành David Baszucki lên tòa liên bang tại Utah. Bên kiện cáo buộc công ty không bảo vệ trẻ em trước những kẻ săn mồi tình dục và lừa dối phụ huynh về các biện pháp an toàn. Theo đơn kiện, tin nhắn văn bản không được lọc ở nhiều nơi trên nền tảng, còn trò chuyện thoại không được lọc. Roblox cho biết không đồng tình với các cáo buộc mà hãng cho là sai sót.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Roblox",
+   "Ủy ban Thương mại Liên bang Mỹ",
+   "an toàn trẻ em",
+   "kiện tụng",
+   "David Baszucki"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "78f4088dcf967d02",
+  "url": "https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-22T16:32:00+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Brasilien – Flávio Bolsonaro: Büro des Präsidentschaftskandidaten durchsucht",
+  "title_vi": "Brazil: Khám xét văn phòng của ứng viên tổng thống Flávio Bolsonaro",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, tư pháp Brazil đang hành động đối với ông Flávio Bolsonaro vì nghi ngờ tham nhũng và rửa tiền, và văn phòng của ông đã bị khám xét. Ông là người thua trong cuộc bầu cử tổng thống và được cho là hiện đã trốn sang Mỹ. Theo báo Der Spiegel của Đức, ông bị cho là một phần của cả một hệ thống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Flávio Bolsonaro",
+   "Brazil",
+   "tham nhũng",
+   "rửa tiền"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Brazil",
+  "perspectives": null
+ },
+ {
+  "id": "f7a54ab96314ff74",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T16:30:00+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "France Urges Fuel Retailers to Maintain Discounts until End of February",
+  "title_vi": "Pháp kêu gọi các hãng bán lẻ giữ giảm giá nhiên liệu đến hết tháng 2",
+  "summary_vi": "Ngày 22 tháng 12, người phát ngôn Chính phủ Pháp Mathieu Lefevre kêu gọi các nhà bán lẻ nhiên liệu duy trì mức giảm giá hiện tại đến hết tháng 2. Năm nay, các nhà bán lẻ, gồm tập đoàn TotalEnergies, đã áp trần giá xăng và dầu diesel để bảo vệ người tiêu dùng trước biến động thị trường từ khi chiến tranh ở Trung Đông nổ ra. Pháp cũng đang xả 10 triệu thùng dầu diesel từ kho dự trữ chiến lược, kéo dài đến cuối tháng 1. Chính phủ sẽ họp lại với các nhà bán lẻ vào đầu tháng 1.",
+  "category": "kinh-te",
+  "keywords": [
+   "Pháp",
+   "giá nhiên liệu",
+   "TotalEnergies",
+   "dự trữ dầu diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "38d7665680ae82ca",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T16:03:20+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says",
+  "title_vi": "Quan chức Tòa án Hình sự Quốc tế: Các nước phải hành động ngay để bảo vệ tòa trước trừng phạt của Mỹ",
+  "summary_vi": "Theo tin độc quyền của Reuters đăng ngày 22 tháng 12, một quan chức của Tòa án Hình sự Quốc tế cho rằng các quốc gia phải hành động ngay lập tức để bảo vệ tòa trước các lệnh trừng phạt của Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tòa án Hình sự Quốc tế",
+   "Mỹ",
+   "trừng phạt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9dbddf5ce27d7d50",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBta3NIYmctamFfcVl6cGdLN2FITkpVZzN2cmFDU3NBQ0F4aXNBaGJiUHQ1cnQzTTdSTmxEUnlvQWxrNm9VbFl6aXRMSzJ3TEZrU2RRMW00OVMtTi04ZVkwNGhUNUZkTUlNQlhyc25nNA?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-22T16:00:05+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "CDC estimates it will take three to seven years for US to regain measles elimination status",
+  "title_vi": "Mỹ có thể mất 3 đến 7 năm để lấy lại trạng thái loại trừ bệnh sởi",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của CNN, Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Mỹ ước tính nước này sẽ mất từ 3 đến 7 năm để giành lại trạng thái đã loại trừ bệnh sởi.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Mỹ",
+   "bệnh sởi",
+   "CDC",
+   "dịch bệnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "419061c8792fc67e",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjBFRW9RQVFrYmtfTnp4WE5QTjNrdXVibkVYTnpkSDVBOEdyQUc0bE14bktsVnRwanBONkRkdVVMNkRELWRUZEtmLVZ5OFJvazNXX1ViSWplM2lxVUZXS2FLZTFrbTJ4TVUxZG9mOFZPS0tyNVpENEdDZzVOMnNOOWxwbk5wUWgxaks1clFLTjV4TUF2UVA3V2djMzVTRWF2S2k5dDlwbUdGYzU0NWNSTnZnMEZJb0k?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T15:49:32+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Chile files criminal complaint against Anglo American for environmental damage",
+  "title_vi": "Chile kiện hình sự tập đoàn Anglo American vì gây hại môi trường",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của Reuters, Chile đã nộp đơn tố cáo hình sự đối với tập đoàn khai khoáng Anglo American với cáo buộc gây thiệt hại môi trường.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chile",
+   "Anglo American",
+   "môi trường",
+   "khai khoáng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ad3f1c58e3bdb5f5",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T15:44:33+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "US consumer confidence falls in December amid stock market selloff",
+  "title_vi": "Niềm tin người tiêu dùng Mỹ giảm trong tháng 12",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của Reuters, niềm tin người tiêu dùng Mỹ giảm trong tháng 12, giữa lúc thị trường chứng khoán bị bán tháo.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "niềm tin người tiêu dùng",
+   "chứng khoán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3f4eeea4834290c0",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbENZeTFqaEFtMkxibGZRVFFmNFl5cWNCc2RZV1pCNGZoUzNZWlpQQkxUM0l1ckhKbjlsVk9OUDNOSmJaQXBKcjdjTmZ3WVRabkN5dTdSR3cyVW41VVJvc0l6NTcwcm41akNpekNIeVEyQXJnOWVLTy1IYWtOY00ycGgwVFlERkVQcnNF?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T15:42:00+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Holiday shoppers step up spending at a surprising pace despite some economic pressures",
+  "title_vi": "Người mua sắm Mỹ tăng chi tiêu mùa lễ nhanh đáng ngạc nhiên",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của hãng tin AP, người mua sắm trong mùa lễ cuối năm đang tăng chi tiêu với tốc độ đáng ngạc nhiên, dù chịu một số áp lực kinh tế.",
+  "category": "kinh-te",
+  "keywords": [
+   "mua sắm mùa lễ",
+   "chi tiêu tiêu dùng",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3701f74adacf054",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T15:37:41+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+  "title_vi": "CEO Nvidia Jensen Huang công bố chi tiết cải tổ tuân thủ để lấy lại niềm tin, ngăn rò rỉ hàng xuất khẩu",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Giám đốc điều hành Nvidia Jensen Huang đã nêu chi tiết kế hoạch cải tổ công tác tuân thủ. Mục tiêu là xây dựng lại niềm tin và hạn chế rò rỉ hàng xuất khẩu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "kiểm soát xuất khẩu",
+   "tuân thủ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "ba4dcfa72da29876",
+  "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNbjNndnRES2tQbE1DejBWOVhpbDVyME5PUE1BNVBCRWZLZEx3S0lpbUhVLThFYi01Xzd1bEc1cGxWVFRVYXYxa2VPbkgzbUdnUllLTmNveWFTX25TUkkyRHJVa2dWSUpEY25fbTRtOUE2M3Axd00tVHExMkxNTGI3LXB6TS1qQ0MwZFpZQXlsbjdxQWVOblJGVmdzV2RQNmxRZ2ZGZmhPTEY1R01TUEh4d2d1b1YyX0JuZjNvUEdySl8xRU0zZGMtYm4zamxPTnBoeUVqV1JOUC0yYjI5UWtLejlqT2tNR01MUzk1Wk9aQnRES3Z2ZFcydGpmSWFkbmFYQ1lReHBIME1lS19mWkxSSmtxa3hkWW40bkEyNHVzLUNQcVVGaEJsNjlCYXJ4US05SGVXeUxlVloxWEM1ZWlLb1VmWGVfYVdLcGRUdmp6eVVuUS1IT2xrVw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T11:01:50+00:00",
+  "fetched_at": "2026-12-22T17:27:32.135176+00:00",
+  "title_orig": "Liên Âu bất đồng về nới lỏng lệnh cấm bán xe chạy xăng dầu kể từ năm 2035",
+  "title_vi": "Liên Âu bất đồng về nới lỏng lệnh cấm bán xe chạy xăng dầu từ năm 2035",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Liên minh châu Âu đang bất đồng về việc nới lỏng lệnh cấm bán xe chạy xăng dầu kể từ năm 2035.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh châu Âu",
+   "xe xăng dầu",
+   "lệnh cấm 2035"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ }
+]

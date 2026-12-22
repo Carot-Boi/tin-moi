@@ -1160,6 +1160,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/dieu-chinh-lo-trinh-doi-moi-truong-chuyen-bao-dam-quyen-loi-hoc-sinh-post1156223.vnp",
     "title_orig": "Điều chỉnh lộ trình đổi mới trường chuyên: Bảo đảm quyền lợi học sinh"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tuyen-sinh-lop-10-chuyen-du-kien-thay-doi-tu-nam-2028-10026122223403818.htm",
+    "title_orig": "Tuyển sinh lớp 10 chuyên dự kiến thay đổi từ năm 2028"
    }
   ],
   "focus": false,
@@ -1523,7 +1528,13 @@
    "biến đổi khí hậu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un",
+    "title_orig": "El Nino to peak in January, then stay strong: UN"
+   }
+  ],
   "focus": false,
   "story": "Hiện tượng El Nino",
   "perspectives": null
@@ -1568,7 +1579,13 @@
    "sàn ICE"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+    "title_orig": "Brent Surges to $94 in Pre-Christmas Rally"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
@@ -4986,7 +5003,13 @@
    "phi hành đoàn"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/science/2239609",
+    "title_orig": "Spacewalk under consideration following malfunction of one of ISS’s systems — Roscosmos"
+   }
+  ],
   "focus": false,
   "story": "Sự cố trạm ISS",
   "perspectives": null
@@ -8025,6 +8048,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
     "title_orig": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
+    "title_orig": "L’Australie, cible d’une vague de cyberattaques d’une ampleur inédite"
    }
   ],
   "focus": false,
