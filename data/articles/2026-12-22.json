@@ -1,5 +1,560 @@
 [
  {
+  "id": "1432f317612e9a2a",
+  "url": "https://vtv.vn/trien-khai-cac-goi-vay-uu-dai-cho-nha-o-xa-hoi-100261222181336774.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T13:27:30.306952+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Triển khai các gói vay ưu đãi cho nhà ở xã hội",
+  "title_vi": "Chuẩn bị triển khai các gói vay ưu đãi mua nhà ở xã hội",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các gói vay ưu đãi cho nhà ở xã hội đang được chuẩn bị triển khai. Ngân hàng Chính sách xã hội cho biết nhu cầu vay năm 2027 khoảng 9.000 tỷ đồng và dự kiến đáp ứng được khoảng 50%, với lãi suất 5,4% một năm. Người mua cũng có thể vay tại 11 ngân hàng thương mại với lãi suất 6,5% một năm, thời gian ưu đãi 5 năm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "nhà ở xã hội",
+   "vay ưu đãi",
+   "Ngân hàng Chính sách xã hội",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "01a43e9a9a8aa9df",
+  "url": "https://vtv.vn/doanh-nghiep-tang-du-tru-hang-hoa-giu-gia-ban-dip-tet-dinh-mui-2027-10026122215032855.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T13:27:30.306952+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Doanh nghiệp tăng dự trữ hàng hóa, giữ giá bán dịp Tết Đinh Mùi 2027",
+  "title_vi": "Doanh nghiệp tăng dự trữ hàng hóa, giữ giá bán dịp Tết Đinh Mùi 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, nhiều doanh nghiệp thực phẩm chuẩn bị tăng lượng hàng Tết Đinh Mùi 2027, đồng thời khuyến mãi và tiết giảm chi phí để kích cầu. Công ty VISSAN dành khoảng 550 tỷ đồng để dự trữ hàng, tăng 10%. Công ty Vĩnh Thành Đạt dự kiến tăng sản lượng trứng 15 đến 20% và đề xuất giảm giá bình ổn trứng gà, trứng vịt 1.000 đồng mỗi vỉ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tết Đinh Mùi 2027",
+   "hàng Tết",
+   "VISSAN",
+   "bình ổn giá"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3efdc81f1fcea09d",
+  "url": "https://vtv.vn/vn-index-cham-dut-chuoi-5-phien-giam-lien-tiep-10026122218314639.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T13:27:30.306952+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "VN-Index chấm dứt chuỗi 5 phiên giảm liên tiếp",
+  "title_vi": "VN-Index chấm dứt chuỗi 5 phiên giảm liên tiếp",
+  "summary_vi": "Phiên ngày 22 tháng 12 năm 2026, VN-Index tăng nhẹ 0,93 điểm lên 1.619,59 điểm, chấm dứt chuỗi 5 phiên giảm liên tiếp. Trong phiên, có lúc chỉ số xuống dưới 1.595 điểm trước khi phục hồi. Nhóm cổ phiếu chứng khoán là điểm sáng. Trên sàn Hà Nội, HNX-Index tăng mạnh 2,33% lên 244,24 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "HNX-Index",
+   "cổ phiếu chứng khoán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4f1781f0ccba0930",
+  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "source_id": "theverge",
+  "published_at": "2026-12-22T13:27:18+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "title_vi": "Google thừa nhận tìm kiếm AI khiến “ít người hơn hẳn” truy cập các trang web",
+  "summary_vi": "Trong một bài blog đăng ngày 15 tháng 12 năm 2026 và nay đã bị xóa, đại diện Google Cloud thừa nhận “ít người hơn hẳn” bấm vào nguồn được các công cụ trả lời bằng AI trích dẫn. Bài viết cho rằng thỏa thuận ngầm giữa các trang web và công cụ thu thập dữ liệu đang bị phá vỡ. Điều này trái với các phát biểu trước đó của lãnh đạo Google, trong đó Giám đốc điều hành Sundar Pichai không đồng ý rằng tìm kiếm AI đang lấy hết lượt truy cập của các trang web.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "tìm kiếm AI",
+   "lượt truy cập web",
+   "Sundar Pichai",
+   "nhà xuất bản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9334e0cab6bb3ef2",
+  "url": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
+  "source_id": "france24",
+  "published_at": "2026-12-22T13:18:12+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "US pacific northwest hit by snowstorm",
+  "title_vi": "Bão tuyết bất thường tấn công vùng Tây Bắc nước Mỹ",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, thành phố Seattle của Mỹ hứng một trận bão tuyết dữ dội bất thường, với lượng tuyết gần bằng cả năm rơi chỉ trong một ngày. Hơn 500 chuyến bay tại sân bay thành phố bị hủy hoặc hoãn. Có thời điểm khoảng 470.000 hộ gia đình và doanh nghiệp ở bang Washington bị mất điện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Seattle",
+   "bão tuyết",
+   "bang Washington",
+   "mất điện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5142f0e4791a5868",
+  "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-tiep-dai-su-cong-hoa-belarus-tai-viet-nam-post1156210.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T13:15:56+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Đại sứ Cộng hòa Belarus tại Việt Nam",
+  "title_vi": "Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Đại sứ Belarus tại Việt Nam",
+  "summary_vi": "Chiều 22 tháng 12 năm 2026, tại Nhà Quốc hội, Chủ tịch Quốc hội Trần Thanh Mẫn tiếp Đại sứ Belarus Uladzimir Baravikou đến chào xã giao. Chủ tịch Quốc hội đề nghị hai bên triển khai tốt các thỏa thuận cấp cao, hướng tới kỷ niệm 35 năm thiết lập quan hệ ngoại giao vào năm 2027. Ông cũng mong muốn duy trì trao đổi đoàn và hợp tác nghị viện giữa hai nước.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Belarus",
+   "Quốc hội",
+   "đối ngoại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bd32d6cfeaa91a43",
+  "url": "https://tass.com/world/2239387",
+  "source_id": "tass",
+  "published_at": "2026-12-22T13:13:26+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Zelensky expects to discuss air defense missile shortfall with Trump on Wednesday",
+  "title_vi": "Ông Zelensky dự kiến bàn với ông Trump về thiếu tên lửa phòng không",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, hãng tin Nga TASS đưa tin Tổng thống Ukraine Vladimir Zelensky cho biết sẽ cố gắng điện đàm với Tổng thống Mỹ Donald Trump vào ngày 23 tháng 12. Nội dung dự kiến có việc cung cấp tên lửa phòng không. TASS cũng cho biết gần đây ông Zelensky nhiều lần chỉ trích chính quyền Mỹ và cá nhân ông Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Donald Trump",
+   "tên lửa phòng không",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "1cb7f8615f003dbc",
+  "url": "https://tass.com/world/2239389",
+  "source_id": "tass",
+  "published_at": "2026-12-22T13:13:21+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Maritime security firm says US military operation against Cuba growing more likely",
+  "title_vi": "Công ty an ninh hàng hải: Khả năng Mỹ mở chiến dịch quân sự chống Cuba ngày càng cao",
+  "summary_vi": "Ngày 22 tháng 12, công ty an ninh hàng hải Ambrey của Anh nói với hãng tin TASS rằng khả năng Mỹ mở chiến dịch quân sự chống Cuba ngày càng cao. Công ty cho biết Washington đã tăng sức ép qua trừng phạt kinh tế, hạn chế nguồn cung năng lượng và đẩy mạnh giám sát quân sự. Theo Ambrey, một chiến dịch hạn chế có thể tạm thời cản trở vận tải biển và làm gián đoạn hoạt động tại các cảng Cuba. Nguy cơ trước mắt đối với tàu buôn đi qua khu vực hiện vẫn hạn chế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Ambrey",
+   "Caribe",
+   "quân sự"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "4f927c4ff7fedc3e",
+  "url": "https://thanhnien.vn/thu-tuong-giai-quyet-ngay-tu-co-so-khong-chuyen-don-long-vong-185261222190930596.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T13:11:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Thủ tướng: Giải quyết ngay từ cơ sở, không chuyển đơn lòng vòng",
+  "title_vi": "Thủ tướng: Giải quyết khiếu nại ngay từ cơ sở, không chuyển đơn lòng vòng",
+  "summary_vi": "Chiều 22 tháng 12, Thủ tướng Lê Minh Hưng phát biểu chỉ đạo tại hội nghị tổng kết công tác ngành thanh tra năm 2026. Ông yêu cầu người đứng đầu phải tiếp dân, đối thoại, giải quyết ngay từ cơ sở các vụ việc mới phát sinh, không chuyển đơn lòng vòng. Thủ tướng cũng lưu ý thanh tra cần tập trung vào những vấn đề người dân và doanh nghiệp quan tâm, tránh chồng chéo, và chủ động phát hiện, xử lý hành vi gây lãng phí.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thủ tướng Lê Minh Hưng",
+   "Thanh tra Chính phủ",
+   "khiếu nại tố cáo"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/thu-tuong-uu-tien-thanh-tra-viec-can-tro-phat-trien-gay-buc-xuc-trong-dan-20261222194830940.htm",
+    "title_orig": "Thủ tướng: Ưu tiên thanh tra việc cản trở phát triển, gây bức xúc trong dân"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "012a3412255553ce",
+  "url": "https://dantri.com.vn/giao-duc/du-kien-lui-thoi-diem-ap-dung-quy-dinh-tuyen-sinh-lop-10-truong-chuyen-moi-20261222195952915.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T13:06:05+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Dự kiến lùi thời điểm áp dụng quy định tuyển sinh lớp 10 trường chuyên mới",
+  "title_vi": "Dự kiến lùi áp dụng cách tuyển sinh mới vào lớp 10 chuyên",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Bộ Giáo dục và Đào tạo đang lấy ý kiến lần thứ 4 về dự thảo quy chế trường trung học phổ thông chuyên. Cách tuyển sinh mới vào lớp 10 chuyên dự kiến áp dụng từ năm học 2028-2029, thay vì ngay trong năm 2027 như trước. Dự thảo cũng dự kiến tổ chức lớp theo môn chuyên ngay từ lớp 10, thay vì theo khối chuyên.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "tuyển sinh lớp 10",
+   "trường chuyên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c2f5d7cac87b63e4",
+  "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T13:00:55+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+  "title_vi": "Israel gia tăng tấn công đẫm máu ở Gaza trước cuộc gặp giữa ông Eisenkot và ông Trump",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các cuộc tấn công gây chết người của Israel tại Gaza gia tăng, số người thiệt mạng hằng ngày đang tăng lên. Thủ tướng mới của Israel Eisenkot từ chối ngừng tấn công trước cuộc hội đàm với Tổng thống Mỹ Donald Trump tại bang Florida.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "Eisenkot",
+   "Donald Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "dc7c94cb08ec12e4",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378979/china-and-central-asian-nations-vow-boost-mineral-supply-chain-links",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T13:00:10+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "China and Central Asian nations vow to boost mineral supply chain links",
+  "title_vi": "Trung Quốc và 5 nước Trung Á cam kết tăng liên kết chuỗi cung ứng khoáng sản",
+  "summary_vi": "Ngày 21 tháng 12, ngoại trưởng Trung Quốc và 5 nước Trung Á họp tại thành phố ven biển Tuyền Châu, cam kết hỗ trợ lẫn nhau và hợp tác sâu hơn trên toàn chuỗi cung ứng khoáng sản. Năm nước gồm Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan và Uzbekistan. Cuộc họp đặt nền móng cho Hội nghị thượng đỉnh Trung Quốc – Trung Á lần thứ ba do Trung Quốc đăng cai vào năm sau.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Trung Á",
+   "khoáng sản",
+   "chuỗi cung ứng",
+   "Tuyền Châu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "40324f5d81f36e61",
+  "url": "https://thanhnien.vn/xem-nhanh-20h-ngay-2212-tphcm-ho-tro-toi-20-trieu-dong-doi-xe-dien-chang-trai-12-nam-dap-xe-lam-ong-gia-noel-185261222194907959.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T13:00:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Xem nhanh 20h ngày 22.12: TP.HCM hỗ trợ tới 20 triệu đồng đổi xe điện? | Chàng trai 12 năm đạp xe làm ông già Noel",
+  "title_vi": "TP.HCM dự kiến hỗ trợ người dân tới 20 triệu đồng đổi xe điện",
+  "summary_vi": "Theo bản tin ngày 22 tháng 12 năm 2026, TP.HCM dự kiến hỗ trợ người dân tới 20 triệu đồng để đổi sang xe điện. Dự thảo nghị quyết mới nhất khẳng định không bắt buộc người dân và doanh nghiệp ngoài khu vực công phải chuyển đổi khi xe hiện có vẫn đạt chuẩn khí thải và an toàn. Ngoài vùng phát thải thấp thí điểm tại đặc khu Côn Đảo, các khu vực còn lại không hạn chế khung giờ và không thu phí theo khu vực đối với xe đạt chuẩn.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "xe điện",
+   "hỗ trợ chuyển đổi",
+   "khí thải",
+   "Côn Đảo"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tp-ho-chi-minh-ho-tro-nguoi-dan-toi-20-trieu-doi-xe-dien-100261222134311198.htm",
+    "title_orig": "TP Hồ Chí Minh hỗ trợ người dân tới 20 triệu đổi xe điện"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4248cee97849c130",
+  "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-185261222192840241.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T13:00:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp mặt thanh niên quân đội tiêu biểu",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm gặp mặt thanh niên quân đội tiêu biểu",
+  "summary_vi": "Chiều 22 tháng 12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm, Bí thư Quân ủy Trung ương, gặp mặt thanh niên quân đội tiêu biểu năm 2026. Ông mong muốn tuổi trẻ quân đội rèn luyện theo ba phương châm: trung thành, tinh thông và tiên phong. Ông cũng đề nghị phát hiện sớm, coi thu hút và bồi dưỡng nhân tài là nhiệm vụ chiến lược.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "thanh niên quân đội",
+   "Quân đội nhân dân Việt Nam"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-gui-gam-3-yeu-cau-toi-tuoi-tre-quan-doi-trung-thanh-tinh-thong-tien-phong-100261222193058489.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm gửi gắm 3 yêu cầu tới tuổi trẻ Quân đội: Trung thành, tinh thông, tiên phong"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2af64f3674a5375a",
+  "url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-22T12:59:24+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Affaire du baiser forcé : la Cour suprême espagnole confirme la condamnation de Luis Rubiales pour agression sexuelle sur Jenni Hermoso",
+  "title_vi": "Tòa án Tối cao Tây Ban Nha giữ nguyên bản án Luis Rubiales trong vụ cưỡng hôn",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, Tòa án Tối cao Tây Ban Nha đã giữ nguyên bản án tấn công tình dục đối với cựu Chủ tịch Liên đoàn Bóng đá Luis Rubiales, liên quan nụ hôn ép buộc với nữ cầu thủ Jenni Hermoso tại World Cup nữ 2023. Phán quyết này khép lại quá trình tố tụng của vụ việc.",
+  "category": "the-thao",
+  "keywords": [
+   "Luis Rubiales",
+   "Jenni Hermoso",
+   "Tây Ban Nha",
+   "Tòa án Tối cao"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ffb31d3352b82ecb",
+  "url": "https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-22T12:50:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Mers: China meldet neue Fälle – Experten sehen keine akute Pandemiegefahr",
+  "title_vi": "Trung Quốc báo cáo ca mắc MERS, chuyên gia chưa thấy nguy cơ đại dịch trước mắt",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Trung Quốc thông báo có ba trường hợp nhiễm MERS, một loại virus corona trước đây chủ yếu xuất hiện ở Trung Đông. Các chuyên gia cho rằng chưa có nguy cơ đại dịch trước mắt.",
+  "category": "suc-khoe",
+  "keywords": [
+   "MERS",
+   "Trung Quốc",
+   "virus corona",
+   "dịch bệnh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "946cf72d9685d5c0",
+  "url": "https://thanhnien.vn/lich-nghi-tet-nguyen-dan-2027-sinh-vien-1-truong-duoc-ve-nha-don-tet-44-ngay-185261222191926849.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T12:45:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Lịch nghỉ Tết Nguyên đán 2027: Sinh viên 1 trường được về nhà đón tết 44 ngày",
+  "title_vi": "Sinh viên Trường ĐH Luật TP.HCM có thể về quê đón Tết 2027 tới 44 ngày",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, Trường Đại học Luật Thành phố Hồ Chí Minh cho sinh viên nghỉ Tết Đinh Mùi 4 tuần, từ ngày 23 tháng 1 đến ngày 21 tháng 2 năm 2027. Trường còn bố trí học trực tuyến một tuần trước và một tuần sau Tết. Tính cả cuối tuần, sinh viên không phải đến trường từ ngày 16 tháng 1 đến hết ngày 28 tháng 2, tương đương 44 ngày, dài nhất trong các trường tính đến nay.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tết Nguyên đán 2027",
+   "ĐH Luật TP.HCM",
+   "sinh viên",
+   "lịch nghỉ Tết"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2211e9137ef7f01b",
+  "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T12:44:31+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Major Xbox outage stops some gamers from logging in and playing games",
+  "title_vi": "Xbox gặp sự cố lớn, nhiều người chơi không thể đăng nhập",
+  "summary_vi": "Ngày 22 tháng 12, dịch vụ Xbox gặp sự cố lớn khiến nhiều người chơi không thể đăng nhập tài khoản và mở trò chơi bản kỹ thuật số ngay trước Giáng sinh. Theo trang theo dõi Downdetector, hàng nghìn người báo lỗi từ khoảng 17 giờ 30 cùng ngày, giờ Việt Nam. Xbox cho biết đang điều tra và khắc phục, còn nguyên nhân chưa được làm rõ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Xbox",
+   "sự cố dịch vụ",
+   "trò chơi điện tử",
+   "Downdetector"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+    "title_orig": "Xbox is down, stopping users from signing in and playing games"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "255646dc8b49282b",
+  "url": "https://www.vietnamplus.vn/tuyen-phat-cuu-can-bo-csgt-3-nam-tu-vi-khong-cuu-giup-nam-sinh-gap-nan-post1156202.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T12:44:27+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Tuyên phạt cựu cán bộ CSGT 3 năm tù vì không cứu giúp nam sinh gặp nạn",
+  "title_vi": "Cựu cán bộ cảnh sát giao thông lĩnh 3 năm tù vì không cứu giúp nam sinh gặp nạn",
+  "summary_vi": "Ngày 22 tháng 12, Tòa án Nhân dân khu vực 8 tỉnh Đắk Lắk xét xử sơ thẩm Nguyễn Quang Hoàng, cựu cán bộ cảnh sát giao thông, về tội không cứu giúp người đang nguy hiểm đến tính mạng, và tuyên phạt 3 năm tù. Theo cáo trạng, ngày 15 tháng 4 năm 2026, Hoàng tự ý truy đuổi một nam sinh đi xe gắn máy khoảng 6,3 km, khiến em hoảng sợ và lao xuống mương. Thấy nạn nhân bị thương nặng, Hoàng quay xe bỏ về chốt. Nam sinh sau đó tử vong trên đường cấp cứu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "cảnh sát giao thông",
+   "Nguyễn Quang Hoàng",
+   "không cứu giúp người",
+   "xét xử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e03e984b84785f8a",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T12:32:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+  "title_vi": "Lo ngại về AI, nhóm đặc nhiệm của ông Trump nói sẽ thực thi luật để bảo vệ người dân",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, trước những lo ngại về trí tuệ nhân tạo, một nhóm đặc nhiệm của Tổng thống Mỹ Donald Trump nêu trong bản ghi nhớ mới rằng sẽ thực thi luật pháp để bảo vệ người Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Donald Trump",
+   "trí tuệ nhân tạo",
+   "nhóm đặc nhiệm",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "de4456d6e0b81f48",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379011/china-accuses-us-intimidation-tactics-latin-american-caribbean-visa-row",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T12:30:08+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "China accuses US of intimidation tactics in Latin American, Caribbean visa row",
+  "title_vi": "Trung Quốc cáo buộc Mỹ dùng thị thực để đe dọa các nước Mỹ Latinh, Caribe",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Trung Quốc cáo buộc Mỹ biến thị thực thành vũ khí và dùng thủ đoạn đe dọa để phá hoại quan hệ giữa Bắc Kinh với các nước Mỹ Latinh và Caribe. Trước đó một ngày, Washington thu hồi thị thực của 9 người vì bị cho là có liên hệ với Bắc Kinh. Người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Khôn nói Bắc Kinh kiên quyết phản đối việc Mỹ viện cớ an ninh quốc gia để cáo buộc vô căn cứ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Mỹ",
+   "thị thực",
+   "Mỹ Latinh",
+   "Quách Gia Khôn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "46544ada0c3c9198",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T12:30:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
+  "title_vi": "QatarEnergy ký thỏa thuận cung cấp khí hóa lỏng cho KOGAS của Hàn Quốc",
+  "summary_vi": "Ngày 22 tháng 12, tập đoàn năng lượng nhà nước QatarEnergy cho biết sẽ cung cấp cho công ty KOGAS của Hàn Quốc tối đa 2 triệu tấn khí tự nhiên hóa lỏng mỗi năm. Thỏa thuận kéo dài ba năm, bắt đầu từ năm 2028, với nguồn khí lấy từ danh mục toàn cầu của công ty kinh doanh QatarEnergy Trading. Qatar đang tìm cách thúc đẩy doanh số tương lai bất chấp khủng hoảng eo biển Hormuz.",
+  "category": "kinh-te",
+  "keywords": [
+   "QatarEnergy",
+   "KOGAS",
+   "khí hóa lỏng",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8680da8b09209f8c",
+  "url": "https://www.vietnamplus.vn/nhieu-diem-nghen-khu-tai-dinh-cu-dien-hat-nhan-ninh-thuan-2-cham-tien-do-post1156198.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T12:29:36+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Nhiều điểm nghẽn, Khu tái định cư điện hạt nhân Ninh Thuận 2 chậm tiến độ",
+  "title_vi": "Khu tái định cư điện hạt nhân Ninh Thuận 2 chậm tiến độ vì nhiều điểm nghẽn",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, dự án khu tái định cư phục vụ Nhà máy điện hạt nhân Ninh Thuận 2 tại xã Vĩnh Hải, tỉnh Khánh Hòa, chưa đáp ứng tiến độ. Một số vướng mắc như giải phóng mặt bằng và xác minh nguồn gốc đất chưa được tháo gỡ dứt điểm. Đến nay, 101 trường hợp bị thu hồi đất đã nhận bồi thường 232,5 tỷ đồng. Chậm nhất là ở gói thầu hạ tầng kỹ thuật trị giá gần 357 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "điện hạt nhân Ninh Thuận 2",
+   "tái định cư",
+   "Khánh Hòa",
+   "giải phóng mặt bằng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7f8aec35466e885c",
+  "url": "https://www.vietnamplus.vn/kinh-te-vung-vinh-nam-2026-phep-thu-khac-nghiet-tu-cu-soc-dia-chinh-tri-post1156196.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T12:28:55+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Kinh tế vùng Vịnh năm 2026: Phép thử khắc nghiệt từ cú sốc địa chính trị",
+  "title_vi": "Kinh tế vùng Vịnh năm 2026: Phép thử khắc nghiệt từ cú sốc địa chính trị",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12 năm 2026, xung đột khu vực và gián đoạn qua eo biển Hormuz trong năm nay đã giáng đòn mạnh vào xuất khẩu năng lượng, thương mại và vận tải của các nước vùng Vịnh. Cơ quan Năng lượng Quốc tế đánh giá đây là cú sốc nguồn cung lớn nhất thế giới từng đối mặt, với lượng dầu mất lũy kế tính đến tháng 11 khoảng 2,8 tỷ thùng. Bahrain, Kuwait và Qatar chịu sức ép nặng hơn do phụ thuộc nhiều vào eo biển này. Ngân hàng Thế giới dự báo tổng sản phẩm quốc nội của sáu nước Hội đồng Hợp tác vùng Vịnh giảm 4,3% trong năm nay.",
+  "category": "kinh-te",
+  "keywords": [
+   "vùng Vịnh",
+   "eo biển Hormuz",
+   "năng lượng",
+   "Ngân hàng Thế giới"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "a2494440ac441c68",
   "url": "https://tuoitre.vn/xuat-khau-sau-rieng-du-kien-dat-moc-chua-tung-co-nganh-rau-qua-dai-thang-voi-kim-ngach-ky-luc-100261222170925623.htm",
   "source_id": "tuoitre",
@@ -64,6 +619,35 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e0062f61b4453335",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-ukraine-thay-loat-dai-su-20261222191608818.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T12:24:00+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Tổng thống Ukraine thay loạt đại sứ",
+  "title_vi": "Tổng thống Ukraine thay loạt đại sứ",
+  "summary_vi": "Ngày 22 tháng 12, Tổng thống Ukraine Volodymyr Zelensky tiến hành một đợt cải tổ ngoại giao lớn, nhằm thúc đẩy đàm phán chấm dứt xung đột với Nga. Ông đề cử Đại sứ tại Na Uy Oleksii Havrysh làm đại sứ tại Mỹ và ông Andrii Yanevskyi sang Anh, thay ông Valerii Zaluzhnyi đã tuyên bố từ chức. Cựu Ngoại trưởng Pavlo Klimkin được đề cử làm đại sứ tại Pháp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Volodymyr Zelensky",
+   "đại sứ",
+   "Valerii Zaluzhnyi",
+   "cải tổ ngoại giao"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2239363",
+    "title_orig": "Ukraine appoints new envoys to UK, US, France in major diplomatic reshuffle"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -312,6 +896,28 @@
   "perspectives": null
  },
  {
+  "id": "c244b57e84c96ef0",
+  "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T11:56:42+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+  "title_vi": "Ủy ban Thương mại Liên bang Mỹ kiện Roblox về an toàn trẻ em",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Ủy ban Thương mại Liên bang Mỹ kiện nền tảng trò chơi Roblox và giám đốc điều hành David Baszucki. Cơ quan này cáo buộc công ty đặt doanh thu và tương tác người dùng lên trên an toàn trẻ em, đồng thời vi phạm luật bảo vệ quyền riêng tư của trẻ em trên mạng. Roblox bác bỏ, cho rằng các cáo buộc là sai lầm. Nền tảng này hiện còn đối mặt hơn 200 vụ kiện khác tại Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Roblox",
+   "Ủy ban Thương mại Liên bang Mỹ",
+   "an toàn trẻ em",
+   "David Baszucki"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "20cd143c61938aa9",
   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
   "source_id": "aljazeera",
@@ -360,6 +966,21 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3hLdlJuOWtJdWMyX01wTEQtZXVVUlptZm90eWxNTm9ENE1KSmJsdjV5dWQ4X1V4T3pZZ2hTLUQtd2xtYngtbjlOZktHbGdhc0xrWWRHWXpsaU81cUJBM2ppRkxJbWlESVh0Z0c3TldFd242c0RCM0JvX2pXVUlsUjIzblZIYld6UG1fNkxVR2xfSUhqQm5VcGFKQU43VkEtRDM3Mg?oc=5",
     "title_orig": "Death toll from Serbia’s explosives factory blasts climbs to 20"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Serbia blast death toll rises to 20 as Russia denies involvement"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
+    "title_orig": "Death toll from Serbia’s explosives factory blasts climbs to 20"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+    "title_orig": "Death toll in Serbia blasts rises to 20 as Russia denies involvement"
    }
   ],
   "focus": false,
@@ -545,6 +1166,27 @@
   "perspectives": null
  },
  {
+  "id": "7aea7e27d8c57473",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYi1iM1VhcEN5TmUxaDlrb0R4VHNKOUZUcjlOSHpsVVNYN1dhSDRIZDNJQVU0S25ydHlxQURFeUh6dm1fdDFLT3k0QlZIQk5JOXFad3ZlUWc4RTQ5UXoxaVVfTncwdGNrazhjMXZyTVRxUWZwTWZxZDhjdS1lSTc5OU5FSWk0dXM?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T11:19:31+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "EU transfers nearly €10 billion to Ukraine",
+  "title_vi": "EU chuyển gần 10 tỷ euro cho Ukraine",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Liên minh châu Âu chuyển gần 10 tỷ euro cho Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên minh châu Âu",
+   "Ukraine",
+   "viện trợ tài chính"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "a12b708ff3482b0d",
   "url": "https://www.vietnamplus.vn/chuyen-giao-khu-di-tich-chu-tich-ho-chi-minh-ve-van-phong-chinh-phu-quan-ly-post1156182.vnp",
   "source_id": "vietnamplus",
@@ -603,6 +1245,28 @@
    "trường chuyên",
    "thi lớp 10",
    "tuyển sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5c4778005a39d137",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzhVZzJVSTZ5ZXZYelRkOFZ5bUJ1ZHhpdGkwM2txRXhKU0s0MmZyREFLMHpOTTc4X2hiQjJJZmhYdnd5RlB1Z3Z2dGhRTUgyZWRGdmhJbWU3RjBWR2lhNks5UzExYldvRV9hTlE4WGs3Zy1aN0NQTUhlbENobmc1RVU5V25HQkhxTE5aaG5lc091WDhja0EwYy1zakVvZ0RnQzUycUE3elVRS0w5aU9iUlh3UjNVcE1Q?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T11:10:14+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+  "title_vi": "Các ông lớn AI tìm cách định hình quy định Mỹ trước khi đảng Dân chủ nắm Quốc hội",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12 năm 2026, các tập đoàn trí tuệ nhân tạo lớn đang tìm cách tác động đến việc xây dựng quy định tại Mỹ trước khi đảng Dân chủ tiếp quản Quốc hội.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "Quốc hội Mỹ",
+   "đảng Dân chủ",
+   "quy định AI"
   ],
   "importance": 6,
   "related": [],
@@ -694,7 +1358,13 @@
    "Zelensky"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+    "title_orig": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -1631,6 +2301,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
     "title_orig": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+    "title_orig": "China warns of countermeasures if U.S. enacts Congress' AI export controls"
    }
   ],
   "focus": false,
@@ -1726,6 +2401,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
     "title_orig": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+    "title_orig": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Iran blames US for deadly drone strike in Iraq"
    }
   ],
   "focus": false,
@@ -1854,6 +2539,28 @@
    }
   ],
   "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "52cc92a21affc89a",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-22T09:14:32+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "UKMTO says tanker hit off Iraq on Monday, Iraq says oil tanker struck by projectile",
+  "title_vi": "Tàu chở dầu bị trúng đạn ngoài khơi Iraq",
+  "summary_vi": "Ngày 21 tháng 12, một tàu chở dầu bị đánh trúng ngoài khơi Iraq, theo Cơ quan Điều hành Thương mại Hàng hải Anh. Phía Iraq cho biết tàu chở dầu này bị một vật thể phóng tới đánh trúng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "tàu chở dầu",
+   "UKMTO",
+   "an ninh hàng hải"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null
  },
@@ -2757,7 +3464,13 @@
    "đơn hàng 2027"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/det-may-viet-nam-huong-toi-xuat-khau-50-ty-usd-100261222133749805.htm",
+    "title_orig": "Dệt may Việt Nam hướng tới xuất khẩu 50 tỷ USD"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -2943,6 +3656,28 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b29b0dfed862906b",
+  "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-22T07:35:32+00:00",
+  "fetched_at": "2026-12-22T13:27:29.168550+00:00",
+  "title_orig": "Inside the fight to stop Ebola spreading in DR Congo",
+  "title_vi": "Cuộc chiến ngăn Ebola lây lan tại CHDC Congo",
+  "summary_vi": "Theo BBC đăng ngày 22 tháng 12, đợt bùng phát Ebola được công bố hồi tháng 5 năm nay tại Cộng hòa Dân chủ Congo và Uganda đã khiến hơn 6.000 người tử vong. Chủng virus Bundibugyo gây dịch chưa có vaccine được phê duyệt và chưa có phương pháp điều trị ngoài chăm sóc y tế. Xung đột vũ trang làm gián đoạn công tác ứng phó và khiến dịch lan rộng hơn. Bác sĩ người Anh Geraldine O'Hara, chuyên gia bệnh truyền nhiễm, vừa trở về từ tuyến đầu chống dịch tại đây.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "CHDC Congo",
+   "Uganda",
+   "Bundibugyo"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Dịch Ebola tại Congo",
   "perspectives": null
  },
  {
@@ -3193,6 +3928,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
     "title_orig": "Gadi Eisenkot to meet with Trump in Florida"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda"
    }
   ],
   "focus": true,
@@ -5222,6 +5962,11 @@
    {
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdnaTdKeVpTZllJaWU3aEcyOUdPdVB0T1hIakFPQUlkbzR4UDI2OFpMY2ZZcmdtbnduTTFoc0JKNV9TY0hHNF9iOHBLcm5YbGgzRXQzMlp2dzVZODV5ZGgxR09pUTlHcG5hdGRmU2lROEMwbkRKNXA3SnByYWg4dGhmZFNjNkV2RkZfU3E5UUR2ZG5fSGVudlRpb3pzelQxZnR5a2hsQnprZ211OFBTem8xWFNBYUhnWS1mbV91WQ?oc=5",
+    "title_orig": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
     "title_orig": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
    }
   ],
@@ -8538,6 +9283,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/trieu-tien-tuyen-bo-tang-cuong-nang-luc-hat-nhan-100261222140137178.htm",
     "title_orig": "Triều Tiên tuyên bố tăng cường năng lực hạt nhân"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "title_orig": "North Korean leader Kim calls for further expansion of nuclear forces in 2027"
    }
   ],
   "focus": false,
