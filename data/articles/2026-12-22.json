@@ -1,5 +1,535 @@
 [
  {
+  "id": "e8c4a9a09eaf6ad7",
+  "url": "https://vtv.vn/chung-khoan-my-phuc-hoi-truoc-ky-nghi-giang-sinh-100261222092726515.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T06:27:32.013511+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Chứng khoán Mỹ phục hồi trước kỳ nghỉ Giáng sinh",
+  "title_vi": "Chứng khoán Mỹ phục hồi trước kỳ nghỉ Giáng sinh",
+  "summary_vi": "Tính đến phiên ngày 21 tháng 12 (giờ Mỹ), chỉ số S&P 500 đã tăng bốn phiên liên tiếp, thu hẹp đáng kể mức giảm trong tháng 12. Ngân hàng Goldman Sachs nhận định tâm lý nhà đầu tư đang cải thiện và dòng tiền đứng ngoài có dấu hiệu quay lại. Tuy vậy, đà tăng chủ yếu do một số cổ phiếu công nghệ lớn dẫn dắt. Lợi suất trái phiếu Chính phủ Mỹ kỳ hạn 10 năm vẫn quanh mức 5%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Mỹ",
+   "S&P 500",
+   "Phố Wall",
+   "Goldman Sachs",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "49a3d833fb71ad7f",
+  "url": "https://vtv.vn/quy-mo-thi-truong-thuong-mai-dien-tu-viet-nam-dat-375-ty-usd-100261222093723359.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T06:27:32.013511+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Quy mô thị trường thương mại điện tử Việt Nam đạt 37,5 tỷ USD",
+  "title_vi": "Thị trường thương mại điện tử Việt Nam đạt 37,5 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, quy mô thương mại điện tử Việt Nam năm 2026 ước đạt 37,5 tỷ USD, tăng 21% so với năm trước. Đây là năm thứ 10 liên tiếp thị trường duy trì đà tăng trưởng. Trong năm, hơn 118.000 sản phẩm vi phạm bị gỡ bỏ và hơn 31.000 gian hàng bị chặn. Theo Bộ Công Thương, các nền tảng nước ngoài vẫn đang chi phối lớn thị trường.",
+  "category": "kinh-te",
+  "keywords": [
+   "thương mại điện tử",
+   "Việt Nam",
+   "Bộ Công Thương",
+   "nền tảng nước ngoài"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8f82bfae2b21a27d",
+  "url": "https://vtv.vn/chau-au-tien-gan-hon-toi-dong-euro-ky-thuat-so-100261222095026618.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T06:27:32.013511+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Châu Âu tiến gần hơn tới đồng Euro kỹ thuật số",
+  "title_vi": "Châu Âu tiến gần hơn tới đồng Euro kỹ thuật số",
+  "summary_vi": "Ngày 10 tháng 12, Hội đồng Liên minh châu Âu và Nghị viện châu Âu đã đạt thỏa thuận thiết lập đồng Euro kỹ thuật số. Chương trình thử nghiệm dự kiến bắt đầu vào nửa cuối năm 2027 với 36 nhà cung cấp dịch vụ thanh toán, hướng tới phát hành vào năm 2029. Đây là tiền do ngân hàng trung ương phát hành, được nắm giữ trên thiết bị điện tử và có thể thanh toán cả khi không có Internet.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Euro kỹ thuật số",
+   "Liên minh châu Âu",
+   "Ngân hàng Trung ương châu Âu",
+   "thanh toán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "55659966a9b319ee",
+  "url": "https://vtv.vn/thu-nhap-nguoi-lao-dong-huong-luong-vuot-moc-10-trieu-dong-thang-100261222101014544.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T06:27:32.013511+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Thu nhập người lao động hưởng lương vượt mốc 10 triệu đồng/tháng",
+  "title_vi": "Thu nhập người lao động hưởng lương vượt mốc 10 triệu đồng/tháng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, thu nhập bình quân của lao động làm công hưởng lương trong năm 2026 đạt 10,1 triệu đồng mỗi tháng, tăng 7,9% so với năm trước. Đây là lần đầu con số này vượt mốc 10 triệu đồng, theo báo cáo tổng kết năm của Bộ Nội vụ. Khu vực thành thị đạt 11,2 triệu đồng, còn nông thôn đạt 9,2 triệu đồng. Năm 2027, Bộ sẽ tiếp tục hoàn thiện chính sách tiền lương, bảo hiểm xã hội và phát triển thị trường lao động.",
+  "category": "thoi-su",
+  "keywords": [
+   "thu nhập người lao động",
+   "tiền lương",
+   "Bộ Nội vụ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8cc5a92e77149bc5",
+  "url": "https://tuoitre.vn/hon-55-trieu-nguoi-duoc-tang-luong-huu-tro-cap-luong-co-so-chi-tiet-ra-sao-100261222110153225.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T06:27:30.852209+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Hơn 5,5 triệu người được tăng lương hưu, trợ cấp, lương cơ sở: Chi tiết ra sao?",
+  "title_vi": "Hơn 5,5 triệu người được tăng lương cơ sở, lương hưu và trợ cấp",
+  "summary_vi": "Ngày 21 tháng 12, Bộ Nội vụ báo cáo tổng kết năm 2026, trong đó nêu các chính sách tăng lương đã ban hành. Từ ngày 1 tháng 7 năm 2026, lương cơ sở tăng từ 2,34 triệu lên 2,53 triệu đồng một tháng, áp dụng với hơn 2 triệu người. Cùng thời điểm, lương hưu và trợ cấp tăng 8% cho khoảng 3,53 triệu người. Lương tối thiểu theo hợp đồng lao động sẽ tăng 7,8% từ ngày 1 tháng 1 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Nội vụ",
+   "lương cơ sở",
+   "lương hưu",
+   "lương tối thiểu"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "295b81c504676631",
+  "url": "https://tuoitre.vn/muon-xin-nhap-quoc-tich-my-phai-khai-tai-khoan-mang-xa-hoi-tren-27-nen-tang-100261222111401163.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T06:27:30.852209+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Muốn xin nhập quốc tịch Mỹ phải khai tài khoản mạng xã hội trên 27 nền tảng",
+  "title_vi": "Xin nhập quốc tịch Mỹ phải khai tài khoản mạng xã hội trên 27 nền tảng",
+  "summary_vi": "Ngày 17 tháng 12, Sở Di trú và Nhập tịch Mỹ công bố mẫu đơn xin nhập quốc tịch mới, yêu cầu người nộp đơn kê khai tài khoản mạng xã hội đã dùng trong 5 năm qua. Danh sách gồm 27 nền tảng, trong đó có Facebook, TikTok, YouTube và Telegram. Người nộp đơn cũng phải khai số điện thoại dùng trong 5 năm và địa chỉ email dùng trong 10 năm. Từ ngày 19 tháng 1 năm 2027, cơ quan này chỉ tiếp nhận mẫu đơn mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "nhập quốc tịch",
+   "mạng xã hội",
+   "USCIS"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0c2f1c7ea33788d8",
+  "url": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T06:27:30.852209+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Thiết bị 5G Việt Nam phủ 2.800 trạm, nhận đơn hàng từ Mỹ, Ấn Độ, UAE",
+  "title_vi": "Thiết bị 5G Việt Nam phủ 2.800 trạm, có đơn hàng từ Mỹ, Ấn Độ, UAE",
+  "summary_vi": "Sáng 22 tháng 12, Bộ Khoa học và Công nghệ tổ chức hội nghị tổng kết công tác năm 2026. Thiết bị 5G kiến trúc mở do doanh nghiệp Việt Nam phát triển đã được khai thác tại 2.800 trạm gốc và có đơn hàng từ Ấn Độ, Mỹ và Các Tiểu vương quốc Ả Rập Thống nhất. Mạng 5G trong nước hiện phủ sóng 93,4% dân số.",
+  "category": "cong-nghe",
+  "keywords": [
+   "5G",
+   "Bộ Khoa học và Công nghệ",
+   "xuất khẩu công nghệ",
+   "Việt Nam"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "58ffc71dd6d695ba",
+  "url": "https://tuoitre.vn/ong-le-quoc-minh-tai-dac-cu-chu-tich-hoi-nha-bao-viet-nam-100261222122452385.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T06:27:30.852209+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Ông Lê Quốc Minh tái đắc cử chủ tịch Hội Nhà báo Việt Nam",
+  "title_vi": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+  "summary_vi": "Trưa 22 tháng 12, Ban Chấp hành Hội Nhà báo Việt Nam khóa 12 đã bầu ông Lê Quốc Minh tiếp tục giữ chức Chủ tịch Hội. Ông Minh là Ủy viên Trung ương Đảng, Tổng Biên tập báo Nhân Dân và Phó Trưởng Ban Tuyên giáo Trung ương. Ba Phó Chủ tịch được bầu là ông Nguyễn Đức Lợi, ông Trần Trọng Dũng và ông Nguyễn Ngọc Hiển. Đại hội sẽ họp phiên chính thức vào ngày 23 tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Quốc Minh",
+   "Hội Nhà báo Việt Nam",
+   "đại hội",
+   "báo chí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ebfbeed690f21ba8",
+  "url": "https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T06:27:30.852209+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Vietnam's Volvo distributor acquires Google search rival Coc Coc",
+  "title_vi": "Nhà phân phối Volvo tại Việt Nam mua lại Cốc Cốc",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, nhà phân phối xe Volvo tại Việt Nam đã mua lại Cốc Cốc, đối thủ của Google trong mảng tìm kiếm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Cốc Cốc",
+   "Volvo",
+   "Google",
+   "mua lại",
+   "công cụ tìm kiếm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ae71eb6e4b8a66c5",
+  "url": "https://asia.nikkei.com/politics/beijing-and-hong-kong-turn-to-pivotal-2027-as-xi-gives-lee-passing-grade",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T06:27:30.852209+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade",
+  "title_vi": "Bắc Kinh và Hong Kong hướng tới năm 2027 then chốt, ông Tập đánh giá ông Lý Gia Siêu đạt yêu cầu",
+  "summary_vi": "Theo tin của Nikkei Asia đăng ngày 22 tháng 12 năm 2026, Bắc Kinh và Hong Kong đang hướng tới năm 2027 được xem là then chốt. Chủ tịch Trung Quốc Tập Cận Bình đã đánh giá đạt yêu cầu đối với Trưởng đặc khu Hong Kong Lý Gia Siêu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tập Cận Bình",
+   "Lý Gia Siêu",
+   "Hong Kong",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8699167f9125d937",
+  "url": "https://thanhnien.vn/xet-xu-vu-nam-sinh-lop-12-tu-vong-o-dak-lak-cuu-can-bo-csgt-bi-de-nghi-2-25-nam-tu-185261222124619691.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T06:24:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Xét xử vụ nam sinh lớp 12 tử vong ở Đắk Lắk: Cựu cán bộ CSGT bị đề nghị 2 - 2,5 năm tù",
+  "title_vi": "Vụ nam sinh tử vong ở Đắk Lắk: Cựu cảnh sát giao thông bị đề nghị 2 - 2,5 năm tù",
+  "summary_vi": "Ngày 22 tháng 12, Viện Kiểm sát đề nghị tòa phạt Nguyễn Quang Hoàng, cựu cán bộ cảnh sát giao thông, từ 2 năm đến 2 năm 6 tháng tù về tội không cứu giúp người đang nguy hiểm đến tính mạng. Theo cáo trạng, ngày 15 tháng 4 năm 2026, bị cáo đuổi theo một nam sinh lớp 12 đi xe gắn máy, khiến em hoảng sợ và tông vào mương thoát nước. Bị cáo sau đó quay xe bỏ đi, còn nam sinh tử vong trên đường được người dân đưa đi cấp cứu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đắk Lắk",
+   "cảnh sát giao thông",
+   "Nguyễn Quang Hoàng",
+   "xét xử"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/xet-xu-cuu-csgt-khong-cuu-giup-nam-sinh-gap-nan-20261222115844973.htm",
+    "title_orig": "Xét xử cựu CSGT không cứu giúp nam sinh gặp nạn"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca0c143f14b5120b",
+  "url": "https://www.vietnamplus.vn/cang-thang-thuong-mai-lien-minh-chau-au-trung-quoc-gia-tang-post1156105.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T06:20:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Căng thẳng thương mại Liên minh châu Âu-Trung Quốc gia tăng",
+  "title_vi": "EU khiếu nại Trung Quốc lên WTO về thuế đối với sản phẩm sữa",
+  "summary_vi": "Ngày 21 tháng 12, Ủy ban châu Âu thông báo đã gửi yêu cầu tham vấn lên Tổ chức Thương mại Thế giới để phản đối thuế chống trợ cấp của Trung Quốc đối với một số sản phẩm sữa của Liên minh châu Âu. Mức thuế từ 7,4% đến 11,7%, có hiệu lực từ ngày 13 tháng 2 năm 2026, chủ yếu áp lên phô mai và một số loại kem sữa. Hai bên có tối đa 2 tháng để tìm giải pháp. Nếu không đạt kết quả, EU có thể yêu cầu lập ban hội thẩm để xem xét vụ việc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh châu Âu",
+   "Trung Quốc",
+   "WTO",
+   "thuế sữa"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Thương mại EU – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "b8bb725b0ff43996",
+  "url": "https://www.vietnamplus.vn/my-duyet-ban-goi-quoc-phong-12-ty-usd-cho-saudi-arabia-post1156104.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T06:14:11+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Mỹ duyệt bán gói quốc phòng 12 tỷ USD cho Saudi Arabia",
+  "title_vi": "Mỹ duyệt khả năng bán gói quốc phòng 12 tỷ USD cho Saudi Arabia",
+  "summary_vi": "Ngày 21 tháng 12, Bộ Ngoại giao Mỹ thông báo đã phê duyệt khả năng bán cho Saudi Arabia gói thiết bị quốc phòng và công nghệ vệ tinh trị giá khoảng 12 tỷ USD. Saudi Arabia đề nghị mua vệ tinh cảnh báo tên lửa đạn đạo, trạm điều khiển mặt đất và thiết bị liên quan. Động thái này diễn ra khi lực lượng Houthi ở Yemen liên tiếp tấn công các mục tiêu tại Saudi Arabia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Saudi Arabia",
+   "Houthi",
+   "bán vũ khí"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": null
+ },
+ {
+  "id": "0ea7ee0a1351e27f",
+  "url": "https://thanhnien.vn/he-lo-dien-mao-2-sieu-nut-giao-4-tang-giup-dan-khu-nam-tphcm-thoat-ket-xe-185261222115601862.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T06:14:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Hé lộ diện mạo 2 'siêu' nút giao 4 tầng giúp dân khu Nam TP.HCM thoát kẹt xe",
+  "title_vi": "Lộ diện phương án 2 nút giao 4 tầng giúp giảm kẹt xe khu Nam TP.HCM",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, TP.HCM đang triển khai việc nâng cấp đường Nguyễn Hữu Thọ, trong đó có xây hai nút giao 4 tầng ở đầu và cuối tuyến. Một nút nằm tại đại lộ Nguyễn Văn Linh, nút còn lại kết nối với cao tốc Bến Lức - Long Thành. Đoạn nối giữa hai nút là dự án đầu tư theo hình thức BOT, tổng vốn gần 6.928 tỷ đồng. Công trình này dự kiến hoàn thành vào cuối năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "nút giao 4 tầng",
+   "đường Nguyễn Hữu Thọ",
+   "kẹt xe"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6950ab2dc69ef3b",
+  "url": "https://thanhnien.vn/tphcm-gap-mat-can-bo-quan-doi-nghi-huu-nhan-ngay-2212-185261222123946295.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T06:07:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "TP.HCM gặp mặt cán bộ quân đội nghỉ hưu nhân ngày 22.12",
+  "title_vi": "TP.HCM gặp mặt cán bộ quân đội nghỉ hưu nhân ngày 22.12",
+  "summary_vi": "Sáng 22 tháng 12, TP.HCM gặp mặt các Anh hùng Lực lượng vũ trang nhân dân, tướng lĩnh và cán bộ quân đội nghỉ hưu, nhân kỷ niệm 82 năm Ngày thành lập Quân đội nhân dân Việt Nam. Thiếu tướng Nguyễn Thành Trung, Chính ủy Bộ Tư lệnh TP.HCM, mong các cán bộ nghỉ hưu sống vui khỏe, thẳng thắn góp ý và cùng giáo dục truyền thống cho thế hệ trẻ. Ông cũng cho biết năm 2026 thành phố đạt 100% chỉ tiêu giao quân với 7.300 công dân.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Quân đội nhân dân Việt Nam",
+   "cán bộ nghỉ hưu",
+   "ngày 22.12"
+  ],
+  "importance": 4,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/dai-tuong-phan-van-giang-gap-mat-cac-can-bo-quan-doi-nghi-huu-nghi-cong-tac-khu-vuc-phia-bac-100261221142927436.htm",
+    "title_orig": "Đại tướng Phan Văn Giang gặp mặt các cán bộ quân đội nghỉ hưu, nghỉ công tác khu vực phía Bắc"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/dai-tuong-phan-van-giang-gap-mat-dai-bieu-can-bo-cao-cap-quan-doi-nghi-huu-khu-vuc-phia-bac-post1156101.vnp",
+    "title_orig": "Đại tướng Phan Văn Giang gặp mặt đại biểu cán bộ cao cấp Quân đội nghỉ hưu khu vực phía Bắc"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/dai-tuong-phan-van-giang-gap-mat-dai-bieu-can-bo-cao-cap-quan-doi-nghi-huu-20261222115524372.htm",
+    "title_orig": "Đại tướng Phan Văn Giang gặp mặt đại biểu cán bộ cao cấp Quân đội nghỉ hưu"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "db35ec85bb693c10",
+  "url": "https://en.yna.co.kr/view/AEN20261222005200320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T06:05:59+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Samsung chip division employees to receive 100 pct bonus in H2",
+  "title_vi": "Nhân viên mảng chip của Samsung nhận thưởng tới 100% lương cơ bản cho nửa cuối năm",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Samsung Electronics cho biết nhân viên mảng bán dẫn sẽ nhận thưởng hiệu suất nửa cuối năm ở mức tối đa, bằng 100% lương cơ bản. Tiền thưởng được chi trả ngày 24 tháng 12. Ngành chip đang hưởng lợi từ chu kỳ bùng nổ trí tuệ nhân tạo, riêng mảng bộ nhớ của Samsung lãi hoạt động 106.500 tỷ won, khoảng 79,5 tỷ USD, trong quý 3. Trong khi đó, bộ phận phụ trách điện thoại thông minh được thưởng 25%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Samsung",
+   "chip bán dẫn",
+   "tiền thưởng",
+   "Hàn Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d7d528e10c62c617",
+  "url": "https://www.vietnamplus.vn/bo-truong-quoc-phong-israel-huy-lenh-tan-cong-iran-cua-cuu-thu-tuong-netanyahu-post1156071.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T06:02:10+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Bộ trưởng Quốc phòng Israel hủy lệnh tấn công Iran của cựu Thủ tướng Netanyahu",
+  "title_vi": "Bộ trưởng Quốc phòng Israel hủy lệnh tấn công Iran của cựu Thủ tướng Netanyahu",
+  "summary_vi": "Ngày 21 tháng 12, Bộ trưởng Quốc phòng Israel Avigdor Liberman cáo buộc cựu Thủ tướng Benjamin Netanyahu từng ra lệnh tấn công Iran \"rõ ràng là trái pháp luật\". Theo ông Liberman, lệnh này nhằm ngăn chính phủ mới được thành lập. Theo tiêu đề bài đăng, lệnh tấn công đã bị Bộ trưởng Quốc phòng hủy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Iran",
+   "Avigdor Liberman",
+   "Benjamin Netanyahu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Chính trường Israel",
+  "perspectives": null
+ },
+ {
+  "id": "c92460021847203b",
+  "url": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T06:00:16+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say",
+  "title_vi": "Nhân viên tài chính Hong Kong hủy nghỉ Giáng sinh vì lo tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, một số nhân viên tại các công ty tài chính ở Hong Kong đang hủy kỳ nghỉ Giáng sinh để giám sát hệ thống máy tính, đề phòng tấn công mạng. Theo nhiều nguồn tin, làn sóng tấn công của tin tặc đã khiến ngành này phải cảnh giác cao độ. Một nguồn tin làm công nghệ thông tin tại một công ty chứng khoán lớn cho rằng kỳ nghỉ lễ là giai đoạn rủi ro cao.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hong Kong",
+   "tấn công mạng",
+   "tài chính",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "69017b8a4c5cfa50",
+  "url": "https://www.scmp.com/week-asia/people/article/3378939/migrant-ransom-camps-return-haunt-southern-thailand-never-uprooted",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T06:00:13+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Migrant ransom camps return to haunt southern Thailand: ‘never uprooted’",
+  "title_vi": "Trại giam giữ người di cư đòi tiền chuộc tái xuất ở miền nam Thái Lan",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026 của báo South China Morning Post, Thái Lan lại xuất hiện nạn buôn người, với các trại rào tre trong rừng sâu. Tại đây, các băng nhóm đòi tiền chuộc để đưa người di cư đi tiếp sang Malaysia. Vụ bê bối tương tự gần nhất xảy ra năm 2015, khi một đường dây dụ dỗ người từ vùng Cox's Bazar của Bangladesh bị phanh phui.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "buôn người",
+   "người di cư",
+   "Malaysia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "676f6f3d347ebe27",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T05:50:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+  "title_vi": "Giá dầu giảm khi xuất khẩu dầu thô của Saudi Arabia cao nhất 8 tháng",
+  "summary_vi": "Ngày 22 tháng 12, giá dầu thô giảm, với dầu Brent ở mức 90,39 USD một thùng và dầu WTI của Mỹ ở mức 81,43 USD tại thời điểm bài được viết. Nguyên nhân là tin Saudi Arabia xuất khẩu 6,27 triệu thùng mỗi ngày trong tháng 10, cao nhất 8 tháng và tăng 16,5% so với tháng 9. Sản lượng của nước này cũng tăng lên 10,56 triệu thùng mỗi ngày. Các vụ tấn công tàu chở dầu ở vùng Vịnh vẫn tiếp diễn, khiến đà phục hồi này bị nghi ngờ về tính bền vững.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Saudi Arabia",
+   "dầu Brent",
+   "vùng Vịnh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "14f9c59e911f3fc7",
+  "url": "https://www.vietnamplus.vn/israel-va-hoi-dong-hoa-binh-thao-luan-ve-phi-quan-su-hoa-dai-gaza-post1156096.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T05:38:07+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Israel và Hội đồng Hòa bình thảo luận về phi quân sự hóa Dải Gaza",
+  "title_vi": "Israel và Hội đồng Hòa bình thảo luận về phi quân sự hóa Dải Gaza",
+  "summary_vi": "Ngày 21 tháng 12, Thủ tướng Israel Gadi Eisenkot hội đàm với đại diện Hội đồng Hòa bình về Gaza, trong đó có cựu Thủ tướng Anh Tony Blair, về việc phi quân sự hóa Dải Gaza. Hội đồng nhấn mạnh việc tái thiết Gaza và rút quân Israel sẽ phụ thuộc vào kết quả phi quân sự hóa đã được kiểm chứng. Ông Eisenkot cho biết nếu phong trào Hamas không tuân thủ thỏa thuận, Israel sẽ có hành động thích hợp để bảo đảm lực lượng này bị giải giáp hoàn toàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Dải Gaza",
+   "Gadi Eisenkot",
+   "Hội đồng Hòa bình",
+   "Hamas"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "8b96f3eec0e1ad3b",
+  "url": "https://dantri.com.vn/kinh-doanh/uob-99-doanh-nghiep-viet-nam-du-bao-kinh-doanh-cai-thien-trong-nam-2027-20261222115537712.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T05:35:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "UOB: 99% doanh nghiệp Việt Nam dự báo kinh doanh cải thiện trong năm 2027",
+  "title_vi": "UOB: 99% doanh nghiệp Việt Nam kỳ vọng kinh doanh cải thiện từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 năm 2026, khảo sát nửa cuối năm của ngân hàng UOB cho thấy 99% doanh nghiệp Việt Nam kỳ vọng kết quả kinh doanh sẽ cải thiện. Có 93% doanh nghiệp tin tưởng vào môi trường kinh doanh hiện tại, tăng so với 85% hồi nửa đầu năm. Chi phí đầu vào, địa chính trị và biến động năng lượng vẫn là những mối lo hàng đầu. UOB dự báo kinh tế Việt Nam tăng trưởng 8,8% trong năm 2027. Doanh nghiệp cũng đang đưa trí tuệ nhân tạo từ thử nghiệm sang ứng dụng trên quy mô rộng.",
+  "category": "kinh-te",
+  "keywords": [
+   "UOB",
+   "doanh nghiệp Việt Nam",
+   "tăng trưởng kinh tế",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3264c90cecc0e776",
+  "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T05:30:27+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+  "title_vi": "Chính phủ mới của Israel nói về thay đổi nhưng các cuộc tấn công vẫn tiếp diễn",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 của đài Al Jazeera, trong tuần làm việc trọn vẹn đầu tiên, chính phủ mới của Israel cam kết kiềm chế. Tuy nhiên, các vụ bắt giữ, phê duyệt khu định cư và giết người vẫn tiếp diễn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Palestine",
+   "khu định cư",
+   "chính phủ mới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
   "id": "528a0db79d9e8578",
   "url": "https://vtv.vn/540-dai-bieu-tham-du-phien-thu-nhat-dai-hoi-xii-hoi-nha-bao-viet-nam-100261222114220455.htm",
   "source_id": "vtv",
@@ -135,6 +665,26 @@
   "perspectives": null
  },
  {
+  "id": "9e1d83b492aa4b54",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTFFZOTZoMUlMakpwR244M3cyRFEzMFRJVWRlQ25jNjFVV2dUOTlSbUMxV2IzZE4zX3hVWUl2eWg0ODdSUEVMQkhMYmZEemFPQUtHb3RqVXJ5RGdna1RHQTl2OVFqWk9XS3NIdkRPUklFS3lqX0lKZjUzUlljS2ZrMkhoVE1sdEdLbkE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T05:26:36+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 22.12: Đồng loạt giảm",
+  "title_vi": "Giá xăng dầu ngày 22.12: Đồng loạt giảm",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, giá xăng dầu đồng loạt giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giảm giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "5bdede5f5a32a2ed",
   "url": "https://thanhnien.vn/ha-noi-tim-nha-dau-tu-cho-loat-du-an-nha-o-cho-thue-185261222120724233.htm",
   "source_id": "thanhnien",
@@ -177,6 +727,27 @@
   "related": [],
   "focus": false,
   "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null
+ },
+ {
+  "id": "844543eb70987093",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T05:18:04+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Megadeals to drive global M&A surge into 2027, bankers say",
+  "title_vi": "Giới ngân hàng: Các thương vụ khổng lồ sẽ thúc đẩy làn sóng mua bán, sáp nhập toàn cầu sang năm 2027",
+  "summary_vi": "Theo tin của hãng Reuters đăng ngày 22 tháng 12 năm 2026, giới ngân hàng nhận định các thương vụ quy mô rất lớn sẽ thúc đẩy đà tăng của hoạt động mua bán, sáp nhập trên toàn cầu kéo sang năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "mua bán và sáp nhập",
+   "thương vụ lớn",
+   "ngân hàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -345,6 +916,50 @@
   "related": [],
   "focus": false,
   "story": "Lũ quét Ecuador",
+  "perspectives": null
+ },
+ {
+  "id": "dc12c4e6657c5777",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOXlwTExLX1JnbXNaVTJLU1dpOGlPa3Y4ai1rZmxjMjJFOWc2eUZkSXk2M2lUSUY2bmtNUTFBWWg5QnhHWTZrZVZ6UDhtSHJYOGVWc3cwR2dzUXpZUFdOMEFrejk0QnJGRVk1eWpsMEhtelhIRUlsSlJidHNrSEYzd3NSZlVtNzVxbW5USlVYNXpieGlPeG9QTDVndDl4LUNtQnltNFJvYzZNcHZtNlV1Y1JKdEVvdFNraEJBVkNtVjBZR0xOcXJPRkRKQXpJY2l6XzhTSU5LY3dkVVl0MXFZMEpTOVNTRTBGTF9qZ193Y9IB9AFBVV95cUxNbk5LVFVaVWh1dENla2hFRW5ZOGtERWJwejZqTElNbzNlNUExallBQjkzZHVLcUxOTlJYTjMzZlpOMHJhY3hIZW5qU0NQVG9pYjVldkJkYmVVT1pIX01Ja0E3azJBT2VjMEM4bkEwdzVGN09MaXB3dWJLb1h3VkF5aFFrdDZ3S0wzWnEwUmxaMndPMTBsSVVISF9GelFrZUQwM2Z6cEpJSjBVejV3R05idDc0ZjFxa0pnZEROcTk5a01XMVY4UlpLR1VDaWw5cWlQc3FRaVdLMmJRbGJrMVkydWtJUGNmWEFRQTZXRTduZHE0Z2VS?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T05:05:00+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "ĐBQH: Cần có lộ trình để đảm bảo giá xăng dầu được điều chỉnh hợp lý theo giá thị trường, có sự điều tiết của Nhà nước",
+  "title_vi": "Đại biểu Quốc hội: Cần lộ trình để giá xăng dầu theo thị trường, có Nhà nước điều tiết",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, ý kiến đại biểu Quốc hội cho rằng cần có lộ trình để giá xăng dầu được điều chỉnh hợp lý theo giá thị trường, có sự điều tiết của Nhà nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "đại biểu Quốc hội",
+   "giá xăng dầu",
+   "giá thị trường"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "e607bf76b68eb95c",
+  "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-2212-buoc-ngoat-moi-o-kupyansk-20261222103319662.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T05:04:37+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Chiến sự Ukraine 22/12: Bước ngoặt mới ở Kupyansk",
+  "title_vi": "Chiến sự Ukraine 22/12: Bước ngoặt mới ở Kupyansk",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, tình thế của quân đội Ukraine tại thành phố Kupyansk đã xấu đi đáng kể trong vài tuần qua, khi Nga đẩy mạnh tấn công vào bên trong thành phố. Trang tin Rybar cho biết Nga tiếp tục không kích các cây cầu bắc qua sông Dnieper ở Zaporizhia, còn Ukraine tập kích một cơ sở tại Mozdok thuộc Bắc Ossetia-Alania. Kênh Military Summary đưa tin Ukraine tấn công cầu Crimea bốn đợt liên tiếp nhưng chỉ gây hư hại hạn chế, và tàu hỏa đã chạy lại từ ngày 21 tháng 12. Bài báo cũng cho rằng Nga đang chuẩn bị một đợt tấn công tên lửa quy mô lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kupyansk",
+   "Zaporizhia",
+   "cầu Crimea"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -1787,6 +2402,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/gia-vang-dong-loat-giam-thuong-hieu-sjc-xuong-nguong-1345-trieu-dong-post1156045.vnp",
     "title_orig": "Giá vàng đồng loạt giảm, thương hiệu SJC xuống ngưỡng 134,5 triệu đồng"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gia-vang-giam-1-trieu-dong-luong-100261222093031559.htm",
+    "title_orig": "Giá vàng giảm 1 triệu đồng/lượng"
    }
   ],
   "focus": false,
@@ -2573,6 +3193,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mX0ROMHdlcGRTM2ZJR1kwYUktbjdiT0VOc0ZMVFl2OXJWd2NrRWR5bDE0REQ3MklHMlRsZjg2blVfZDA5TnY2MVlOck5jZ3lKWmxlM093bUQ5QQ?oc=5",
     "title_orig": "U.S. Congress moves to tighten exports of AI chips, chip-making equipment"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "US Congress approves restrictions on chip exports"
    }
   ],
   "focus": false,
@@ -3193,6 +3818,27 @@
   "perspectives": null
  },
  {
+  "id": "e75fdf9547c5de2c",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTS1ENWRpWm1fUHlfQkZNaHV5UHZZWkxEdnJHY1pieTJOZko4dWRkQVJFVVNZZTlYX0wwSUpVRk1ZSlV4b3lIWHV3TTY1aFMyUkxaQl9vSEVkRkRGZFZqSkl1X3l2WUl1T2tfZUJNb2JhSFRNR21xNXhZZlY5TFo2dHlFaE5aemE1WlhRQkxDclNTXzhPNVExS0JRNk9VWmVwclU1OXc5NTVtbjRTX2hQOGNzN1lyQmlVQy05ckt3VUlhMlE?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-21T23:07:26+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "COMMENTARY: Critical minerals are still China's trump card with Trump",
+  "title_vi": "Bình luận: Khoáng sản quan trọng vẫn là át chủ bài của Trung Quốc trước ông Trump",
+  "summary_vi": "Theo một bài bình luận của Reuters đăng ngày 22 tháng 12 năm 2026, khoáng sản quan trọng vẫn là con át chủ bài của Trung Quốc trong quan hệ với Tổng thống Mỹ Donald Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Donald Trump",
+   "khoáng sản quan trọng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": null
+ },
+ {
   "id": "3b2a80ee2e91e0e9",
   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc",
@@ -3599,6 +4245,27 @@
   "related": [],
   "focus": false,
   "story": "Gia hạn luật giám sát FISA",
+  "perspectives": null
+ },
+ {
+  "id": "eda4eb571a931565",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2tvUmlLLUUwbDBQd01lNVdXemVhUHhzWURyWFRvczNpZWFJUGVBallLb0tFQnV1dW9OYkhldzJNSXBvRmRUTkFvQWppeF9DTTdjbFpsWUVfMDE0enFXbnVBY1VVZUwxdHhKbHljMG4yR2lNc3BoUE5RNnRFUXcxb2hyclg1MVRHU1lMSk9pcnRCY1BmRXpURDlTd0Npc2RZV2pDdVZabXJfRjNzdE5aWFc0bDRwb0NJQnhXVmhEUy0?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-21T22:32:25+00:00",
+  "fetched_at": "2026-12-22T06:27:30.852209+00:00",
+  "title_orig": "Top Google A.I. researcher on why he resigned: ‘A.I. Is going way too fast’",
+  "title_vi": "Nhà nghiên cứu AI hàng đầu của Google nói lý do từ chức: AI đang phát triển quá nhanh",
+  "summary_vi": "Theo tin của đài CNN đăng ngày 22 tháng 12 năm 2026 (giờ Việt Nam), một nhà nghiên cứu hàng đầu về trí tuệ nhân tạo của Google đã nói về lý do mình từ chức. Người này cho rằng trí tuệ nhân tạo đang phát triển quá nhanh.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "trí tuệ nhân tạo",
+   "từ chức"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -4087,6 +4754,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/trieu-tien-ap-dung-bien-phap-moi-de-mo-rong-luc-luong-hat-nhan-20261222081140453.htm",
     "title_orig": "Triều Tiên áp dụng biện pháp mới để mở rộng lực lượng hạt nhân"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nha-lanh-dao-trieu-tien-khang-dinh-cung-co-nang-luc-phong-ve-la-uu-tien-hang-dau-post1156102.vnp",
+    "title_orig": "Nhà lãnh đạo Triều Tiên khẳng định củng cố năng lực phòng vệ là ưu tiên hàng đầu"
    }
   ],
   "focus": false,
@@ -5625,7 +6297,18 @@
    "Việt Nam"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/phe-duyet-chien-luoc-du-tru-nang-luong-quoc-gia-den-nam-2030-tam-nhin-den-nam-2045-100261222075222468.htm",
+    "title_orig": "Phê duyệt Chiến lược dự trữ năng lượng quốc gia đến năm 2030, tầm nhìn đến năm 2045"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kbjgxRERrWm13S290VS1wYmh1UTJsVjU1LUwtQ05uRU5OVUpyVmxuS2dwaFRJWDNGSjZJRlZOXzB3aTBHTGZpTXpDTnBGS1AzSXVOLUJlQXhNQQ?oc=5",
+    "title_orig": "Vietnam targets 90 days of oil reserves by 2030 under new energy security strategy"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
