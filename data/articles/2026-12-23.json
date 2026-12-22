@@ -1,5 +1,214 @@
 [
  {
+  "id": "ab2338d5d1d55755",
+  "url": "https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround",
+  "source_id": "nikkei",
+  "published_at": "2026-12-22T21:27:54.334504+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "7-Eleven's Japanese owner bets big on North American turnaround",
+  "title_vi": "Chủ sở hữu Nhật Bản của 7-Eleven đặt cược lớn vào phục hồi ở Bắc Mỹ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Nikkei Asia, công ty Nhật Bản sở hữu chuỗi cửa hàng tiện lợi 7-Eleven đang đặt cược lớn vào việc xoay chuyển tình hình kinh doanh tại Bắc Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "7-Eleven",
+   "Nhật Bản",
+   "Bắc Mỹ",
+   "bán lẻ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "168131cf45f29afe",
+  "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T21:09:30+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+  "title_vi": "Liên Hợp Quốc tăng mức kêu gọi viện trợ cho người Palestine lên 4,6 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Liên Hợp Quốc nâng mức kêu gọi viện trợ năm 2027 cho Bờ Tây bị chiếm đóng và Dải Gaza lên 4,6 tỷ USD. Nguyên nhân là các hạn chế của Israel làm chi phí cứu trợ tăng cao.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Palestine",
+   "Gaza",
+   "Bờ Tây",
+   "viện trợ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "1d0465f9b3efad66",
+  "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-22T21:05:35+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+  "title_vi": "Peru: Lở bùn do mưa lớn làm ít nhất 23 người chết",
+  "summary_vi": "Tối 21 tháng 12 (giờ Peru), một trận lở bùn xảy ra tại San Gaban, vùng Puno, làm ít nhất 23 người thiệt mạng. Địa phương này cách thủ đô Lima 1.400 km về phía đông nam. Thảm họa xảy ra sau những trận mưa xối xả mà nhà chức trách cho là do hiện tượng El Nino.",
+  "category": "the-gioi",
+  "keywords": [
+   "Peru",
+   "lở bùn",
+   "Puno",
+   "El Nino"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc?oc=5",
+    "title_orig": "Latest landslide in southern Peru kills at least 23 people"
+   }
+  ],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null
+ },
+ {
+  "id": "9f991fe628a38e56",
+  "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-22T21:00:00+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "OPEC Loses Its Grip on Oil Markets After Iran War",
+  "title_vi": "OPEC suy giảm ảnh hưởng trên thị trường dầu sau chiến sự Iran",
+  "summary_vi": "Theo bài phân tích của OilPrice.com đăng ngày 23 tháng 12, chiến sự Iran nổ ra từ cuối tháng 2 năm 2026 đã làm suy giảm khả năng chi phối nguồn cung dầu của OPEC, tổ chức các nước xuất khẩu dầu mỏ. Eo biển Hormuz bị đóng nhiều tháng khiến các thành viên chủ chốt ở vùng Vịnh buộc phải cắt giảm sản lượng. Các Tiểu vương quốc Ả Rập Thống nhất đã rời OPEC từ ngày 1 tháng 5. Dù còn bất đồng nội bộ, OPEC vẫn đang nỗ lực giành lại thị phần và ảnh hưởng.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC",
+   "giá dầu",
+   "Iran",
+   "eo biển Hormuz",
+   "UAE"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "188ad00dea9c8595",
+  "url": "http://www.asahi.com/articles/ASVDQ4DKVVDQUTFK00PM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-22T21:00:00+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "定数削減法案、23日に成立の公算 審議2日間で自民などは採決方針",
+  "title_vi": "Nhật Bản: Dự luật cắt giảm số ghế nghị sĩ nhiều khả năng được thông qua ngày 23/12",
+  "summary_vi": "Ngày 23 tháng 12, dự luật cắt giảm số ghế nghị sĩ của Nhật Bản nhiều khả năng sẽ được thông qua, theo báo Asahi. Đảng Dân chủ Tự do cầm quyền và các bên ủng hộ dự định đưa ra biểu quyết sau hai ngày thảo luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Quốc hội",
+   "cắt giảm ghế nghị sĩ",
+   "Đảng Dân chủ Tự do"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fb0d4c75c596fd0f",
+  "url": "http://www.asahi.com/articles/ASVDJ3RRTVDJULFA023M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-22T21:00:00+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "「日銀は後手に回り気味」元理事が見通す終着点「すでに7～8合目」",
+  "title_vi": "Cựu giám đốc Ngân hàng Trung ương Nhật: BOJ có phần chậm chân",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của báo Asahi Shimbun, một cựu giám đốc của Ngân hàng Trung ương Nhật Bản nhận định ngân hàng này đang có phần đi sau tình hình. Khi nói về điểm đến cuối cùng, người này cho rằng chặng đường đã đi được khoảng bảy đến tám phần.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nhật Bản",
+   "BOJ",
+   "chính sách tiền tệ",
+   "Nhật Bản"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "865cb515e6c8290c",
+  "url": "https://tass.com/world/2239669",
+  "source_id": "tass",
+  "published_at": "2026-12-22T20:51:53+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "Last bridge across Dnieper in Kiev-controlled Zaporozhye impassable to vehicles — media",
+  "title_vi": "Truyền thông: Cầu cuối cùng qua sông Dnieper ở Zaporizhzhia không còn cho xe đi được",
+  "summary_vi": "Ngày 22 tháng 12, hãng tin TASS của Nga dẫn trang Strana cho biết cây cầu cuối cùng còn thông xe qua sông Dnieper ở thành phố Zaporizhzhia, do Ukraine kiểm soát, nay không còn cho phương tiện đi qua. Theo tin này, phần đường sắt của cây cầu hai tầng đã sập. Trước đó, Bộ Quốc phòng Nga cho biết đã tập kích cầu Preobrazhensky trong đêm. Quyền lãnh đạo chính quyền vùng do Kyiv bổ nhiệm cho biết các cầu trong thành phố có thể sớm chỉ còn dành cho người đi bộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zaporizhzhia",
+   "sông Dnieper",
+   "Nga",
+   "Ukraine",
+   "cầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "2dfa8a76c269040a",
+  "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-22T20:38:00+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+  "title_vi": "Lệnh ngừng bắn dịp Giáng sinh có mở đường cho hòa hoãn lâu dài Nga – Ukraine?",
+  "summary_vi": "Theo bài của đài DW đăng ngày 23 tháng 12, Nga và Ukraine chuẩn bị ngừng bắn ba đợt, mỗi đợt 48 giờ, do Mỹ làm trung gian. Ba đợt diễn ra từ ngày 24 đến 26 tháng 12, từ ngày 31 tháng 12 đến 2 tháng 1, và từ ngày 6 đến 8 tháng 1. Tổng thống Ukraine Zelensky cho biết đã bàn với Tổng thống Mỹ Donald Trump về việc kéo dài lệnh này, còn Điện Kremlin tỏ ý không mặn mà. Kỳ vọng của cả hai bên đều thấp, và Thủ tướng Đức Friedrich Merz cảnh báo Nga có thể tranh thủ điều thêm lực lượng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Zelensky",
+   "Giáng sinh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "32d62820e33cce9c",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T20:37:46+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "China’s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival",
+  "title_vi": "Ngoại trưởng Trung Quốc Vương Nghị đề nghị EU coi Bắc Kinh là đối tác",
+  "summary_vi": "Ngày 22 tháng 12, Ngoại trưởng Trung Quốc Vương Nghị điện đàm với bà Kaja Kallas, người phụ trách đối ngoại của Liên minh châu Âu. Theo thông tin từ hai phía, họ trao đổi về các cuộc tấn công của Nga ở Biển Đen, việc khôi phục tự do hàng hải, tăng cường liên lạc chiến lược và thúc đẩy ổn định toàn cầu. Ông Vương Nghị nhấn mạnh Trung Quốc là đối tác chứ không phải đối thủ. Cả hai bên đều mô tả cuộc trao đổi mang tính xây dựng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vương Nghị",
+   "Kaja Kallas",
+   "Trung Quốc",
+   "Liên minh châu Âu",
+   "Biển Đen"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c1f396ee57a29e43",
   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-23-12-bac-bo-ret-nam-bo-nang-tu-khanh-hoa-den-ca-mau-bien-dong-100261222173524106.htm",
   "source_id": "tuoitre",
@@ -82,6 +291,51 @@
    "kho hàng"
   ],
   "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a006aa84ad5ba830",
+  "url": "https://tass.com/world/2239665",
+  "source_id": "tass",
+  "published_at": "2026-12-22T20:26:01+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "Qatari LNG carrier Al Shamal comes under attack in Persian Gulf",
+  "title_vi": "Tàu chở khí hóa lỏng Al Shamal của Qatar bị tấn công ở Vịnh Ba Tư",
+  "summary_vi": "Ngày 22 tháng 12, tàu chở khí thiên nhiên hóa lỏng Al Shamal của Qatar bị hư hại do tấn công ở Vịnh Ba Tư. Công ty vận tải khí Qatar Nakilat, đồng sở hữu con tàu, cho biết tàu bị một vật thể không xác định đánh trúng. Không có thuyền viên nào bị thương. Mức độ thiệt hại và nguy cơ ảnh hưởng đến môi trường đang được đánh giá.",
+  "category": "the-gioi",
+  "keywords": [
+   "Qatar",
+   "tàu chở LNG",
+   "Al Shamal",
+   "Vịnh Ba Tư",
+   "Nakilat"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "95430d570cc0b2dd",
+  "url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
+  "source_id": "france24",
+  "published_at": "2026-12-22T20:21:40+00:00",
+  "fetched_at": "2026-12-22T21:27:54.334504+00:00",
+  "title_orig": "France faces drug 'crisis' amid record cocaine seizures",
+  "title_vi": "Pháp đối mặt khủng hoảng ma túy khi lượng cocaine bị thu giữ cao kỷ lục",
+  "summary_vi": "Ngày 22 tháng 12, cơ quan phòng chống ma túy Pháp cho biết trong năm 2025 đã thu giữ kỷ lục 84 tấn cocaine, so với 54 tấn của năm trước đó. Người đứng đầu cơ quan này, ông Dimitri Zoulas, gọi đây là một cuộc khủng hoảng. Số người dùng cocaine ở Pháp đã tăng từ 600.000 người năm 2017 lên 1,1 triệu người năm 2023. Cơ quan này cảnh báo thị trường ma túy trong nước có thể tăng gấp đôi vào năm 2030.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "cocaine",
+   "ma túy",
+   "buôn lậu"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -568,6 +822,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2239643",
     "title_orig": "Pentagon chief summoned by special Senate committee to testify about Iran — NYT"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+    "title_orig": "Hegseth summoned to answer for Iran war when Democrats take Senate control"
    }
   ],
   "focus": false,
@@ -741,6 +1000,26 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
     "title_orig": "🔴 SpaceX completes historic Starship double-catch in major breakthrough"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "SpaceX achieves historic milestone in bid for fully reusable rockets"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+    "title_orig": "SpaceX scores historic Starship double catch in drive for full rocket reusability"
+   },
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+    "title_orig": "SpaceX recovered Starship and its booster together for the first time"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+    "title_orig": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables"
    }
   ],
   "focus": false,
