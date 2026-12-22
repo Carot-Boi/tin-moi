@@ -1,5 +1,492 @@
 [
  {
+  "id": "146741b6bce0547d",
+  "url": "https://vtv.vn/de-xuat-tach-mon-lich-su-dia-ly-giam-tai-khoa-hoc-tu-nhien-100261222000056772.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-22T02:27:40.394248+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Đề xuất tách môn Lịch sử - Địa lý, giảm tải Khoa học tự nhiên",
+  "title_vi": "Đề xuất tách môn Lịch sử - Địa lý, giảm tải Khoa học tự nhiên",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Bộ Giáo dục và Đào tạo đề xuất tách Lịch sử và Địa lý thành hai môn riêng. Môn Khoa học tự nhiên vẫn dạy tích hợp ở lớp 6 và lớp 7, còn lớp 8 và lớp 9 sẽ phân thành ba mạch Hóa học, Vật lý và Sinh học. Đề xuất nhằm khắc phục bất cập sau 5 năm triển khai chương trình phổ thông 2018, như khó khăn về giáo viên và nội dung tích hợp.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "môn tích hợp",
+   "Lịch sử - Địa lý",
+   "Khoa học tự nhiên",
+   "chương trình phổ thông 2018"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "553f55f531ca6ebf",
+  "url": "https://tuoitre.vn/chua-het-nam-thu-ngan-sach-da-dat-hon-28-trieu-ti-dong-10026122208024761.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T02:27:39.448456+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Chưa hết năm, thu ngân sách đã đạt hơn 2,8 triệu tỉ đồng",
+  "title_vi": "Chưa hết năm, thu ngân sách đã đạt hơn 2,8 triệu tỉ đồng",
+  "summary_vi": "Tính đến ngày 15 tháng 12 năm 2026, tổng thu ngân sách nhà nước đạt hơn 2,8 triệu tỉ đồng, bằng 111,7% dự toán Quốc hội giao, theo Bộ Tài chính. Đây là lần đầu tiên số thu vượt mốc này, và đã cao hơn 4,7% so với cả năm 2025. Tổng chi ngân sách cùng thời điểm đạt hơn 2,48 triệu tỉ đồng, bằng 78,5% dự toán cả năm. Trong đó, chi đầu tư phát triển đạt hơn 864.000 tỉ đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "ngân sách nhà nước",
+   "Bộ Tài chính",
+   "thu ngân sách",
+   "đầu tư phát triển"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "471116348b9fc978",
+  "url": "https://tuoitre.vn/chung-khoan-22-12-vn-index-co-the-lui-ve-1580-diem-100261222081809363.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T02:27:39.448456+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Chứng khoán 22-12: VN-Index có thể lùi về 1.580 điểm?",
+  "title_vi": "Chứng khoán 22/12: VN-Index có thể lùi về 1.580 điểm?",
+  "summary_vi": "Phiên 21 tháng 12, VN-Index giảm 24,67 điểm, tương đương 1,5%, còn 1.618,66 điểm. Nhiều công ty chứng khoán cho rằng xu hướng ngắn hạn vẫn tiêu cực, và một số dự báo chỉ số có thể lùi về vùng 1.580 đến 1.600 điểm. Các chuyên gia khuyến nghị nhà đầu tư chưa nên vội bắt đáy, ưu tiên quản trị rủi ro và hạn chế vay ký quỹ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "cổ phiếu",
+   "nhà đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6d4f0bb807246618",
+  "url": "https://tuoitre.vn/troi-ret-nguy-co-dot-quy-gia-tang-100261221192804392.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T02:27:39.448456+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Trời rét, nguy cơ đột quỵ gia tăng",
+  "title_vi": "Trời rét, nguy cơ đột quỵ gia tăng",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, các bác sĩ Bệnh viện Bạch Mai cảnh báo trời rét, nhiệt độ giảm sâu có thể làm tăng nguy cơ đột quỵ não. Người cao tuổi, người mắc tăng huyết áp, đái tháo đường, rối loạn mỡ máu hoặc bệnh tim mạch cần đặc biệt thận trọng. Người dân nên giữ ấm, kiểm soát bệnh nền và nhận biết sớm dấu hiệu như mất thăng bằng, nhìn mờ hay méo mặt để kịp đi cấp cứu.",
+  "category": "suc-khoe",
+  "keywords": [
+   "đột quỵ",
+   "trời rét",
+   "Bệnh viện Bạch Mai",
+   "người cao tuổi"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nhiet-do-giam-sau-lam-gia-tang-nguy-co-dot-quy-nao-dac-biet-o-nguoi-cao-tuoi-post1156037.vnp",
+    "title_orig": "Nhiệt độ giảm sâu làm gia tăng nguy cơ đột quỵ não, đặc biệt ở người cao tuổi"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "18cdd04d11f26dae",
+  "url": "https://tuoitre.vn/thuong-tuong-nguyen-huy-hieu-nhieu-khi-tai-viet-nam-san-xuat-khong-thua-kem-cac-nuoc-tien-tien-100261216125915796.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-22T02:27:39.448456+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Thượng tướng Nguyễn Huy Hiệu: Nhiều khí tài Việt Nam sản xuất không thua kém các nước tiên tiến",
+  "title_vi": "Thượng tướng Nguyễn Huy Hiệu: Nhiều khí tài Việt Nam sản xuất không thua kém các nước tiên tiến",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12, nhân kỷ niệm 82 năm thành lập Quân đội nhân dân Việt Nam, Thượng tướng Nguyễn Huy Hiệu, nguyên Thứ trưởng Bộ Quốc phòng, đã nói về công nghiệp quốc phòng. Ông khẳng định nhiều sản phẩm do Việt Nam chế tạo không thua kém các nước tiên tiến. Theo ông, ngành này đã đi từ cải tiến vũ khí viện trợ đến tự nghiên cứu, sản xuất tên lửa, đóng tàu chiến và phát triển máy bay không người lái.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nguyễn Huy Hiệu",
+   "công nghiệp quốc phòng",
+   "khí tài",
+   "Quân đội nhân dân Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0f80c4f4ee5dd57c",
+  "url": "https://www.vietnamplus.vn/dai-hoi-dai-bieu-toan-quoc-hoi-nha-bao-viet-nam-lan-thu-xii-nhiem-ky-2026-2031-post1156043.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T02:18:15+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026-2031",
+  "title_vi": "Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII",
+  "summary_vi": "Ngày 22 tháng 12, tại Hà Nội, Hội Nhà báo Việt Nam tổ chức Đại hội đại biểu toàn quốc lần thứ XII, nhiệm kỳ 2026 đến 2031.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hội Nhà báo Việt Nam",
+   "đại hội",
+   "Hà Nội",
+   "báo chí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d472a7c01335d279",
+  "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T02:17:27+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+  "title_vi": "Phiến quân do ông Kabila lãnh đạo được cho là chiếm thị trấn trọng yếu ở CHDC Congo",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, phiến quân do ông Kabila lãnh đạo được cho là đã chiếm một thị trấn quan trọng gần Uvira, Cộng hòa Dân chủ Congo. Chính quyền tỉnh Nam Kivu bác bỏ thông tin này. Giao tranh tái diễn khiến dân thường chạy sang Burundi.",
+  "category": "the-gioi",
+  "keywords": [
+   "CHDC Congo",
+   "Uvira",
+   "Kabila",
+   "Nam Kivu",
+   "Burundi"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột CHDC Congo",
+  "perspectives": null
+ },
+ {
+  "id": "1963d6d21279cb3a",
+  "url": "https://thanhnien.vn/lanh-dao-greenland-tiet-lo-tung-chuan-bi-tinh-huong-bi-my-bat-giu-18526122208200098.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T02:12:00+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Lãnh đạo Greenland tiết lộ từng chuẩn bị tình huống bị Mỹ bắt giữ",
+  "title_vi": "Thủ hiến Greenland tiết lộ từng chuẩn bị cho tình huống bị Mỹ bắt giữ",
+  "summary_vi": "Ngày 21 tháng 12, Thủ hiến Greenland Jens-Frederik Nielsen nói trên đài DR của Đan Mạch rằng chính quyền từng tính đến khả năng ông bị Mỹ bắt giữ. Kịch bản này được cân nhắc sau khi Mỹ bắt cựu Tổng thống Venezuela Nicolas Maduro hồi tháng 1. Căng thẳng sau đó dịu dần, và đến tháng 9, Mỹ, Đan Mạch và Greenland đã ký thỏa thuận tăng cường an ninh tại Bắc Cực và Bắc Đại Tây Dương. Theo hãng tin AP, một quan chức Mỹ đã bác bỏ những lo ngại của ông Nielsen.",
+  "category": "the-gioi",
+  "keywords": [
+   "Greenland",
+   "Jens-Frederik Nielsen",
+   "Mỹ",
+   "Đan Mạch",
+   "Bắc Cực"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vấn đề Greenland",
+  "perspectives": null
+ },
+ {
+  "id": "60a428fc41d39258",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2lzbWcwNDdEd0l3MkdEM0dHRl9UZ2lzYjR2Ri1ldUpjWTE5YjNZQ3VaQUx0TklTWkV0U2h6WEZZV3BHeVpHcjgteWpLdVYxQ3ZJYlJCOWhHWWVIWUJ3LVNFS2dYUmgtdUgwOXNRSEo2c1Z2cW5aNXFJdWZmSU9tOQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-22T02:11:28+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Đảm bảo nguồn cung xăng dầu",
+  "title_vi": "Đảm bảo nguồn cung xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, có bài viết đề cập việc đảm bảo nguồn cung xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "nguồn cung"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "77ca22a86ca20d14",
+  "url": "https://www.vietnamplus.vn/chinh-phu-my-ap-thue-100-doi-voi-than-antraxit-nhap-khau-post1156039.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T02:01:32+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Chính phủ Mỹ áp thuế 100% đối với than antraxit nhập khẩu",
+  "title_vi": "Mỹ áp thuế 100% đối với than antraxit nhập khẩu",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), Mỹ áp thuế nhập khẩu 100% đối với than antraxit, với lý do lượng than nhập khẩu đang đe dọa an ninh quốc gia. Một số nền kinh tế đã ký thỏa thuận thương mại với Mỹ được áp mức trần thấp hơn. Cụ thể, Anh tối đa 10%, còn Nhật Bản, Hàn Quốc, Đài Loan, Thụy Sĩ, Liechtenstein và Liên minh châu Âu tối đa 15%. Năm 2025, Mỹ nhập khoảng 42,6 triệu USD loại than này, chủ yếu từ Peru.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "thuế nhập khẩu",
+   "than antraxit",
+   "Donald Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "282361975453102f",
+  "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T02:00:14+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+  "title_vi": "Nhà báo Azerbaijan tử vong khi đang bị giam, công tố viên mở điều tra",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, một nhà báo Azerbaijan đang bị giam giữ đã qua đời và cơ quan công tố mở cuộc điều tra. Bộ Tư pháp cho biết nguyên nhân sơ bộ là suy tim mạch cấp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Azerbaijan",
+   "nhà báo",
+   "tử vong khi bị giam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "294ff00d5d5245a3",
+  "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run",
+  "source_id": "scmp",
+  "published_at": "2026-12-22T02:00:12+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+  "title_vi": "Trung Quốc dường như đang chạy thử tàu tiếp tế hải quân cỡ lớn",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, tàu tiếp tế mới nhất của hải quân Trung Quốc, có thể lớn nhất thế giới, dường như đã bắt đầu chạy thử trên biển. Con tàu được cho là sẽ tiếp tế cho tàu sân bay Type 004 sắp tới. Việc chạy thử trùng với thời điểm nhóm tàu sân bay Liêu Ninh trở về ngày 21 tháng 12, sau đợt triển khai kỷ lục hơn hai tháng không ghé cảng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "tàu tiếp tế",
+   "tàu sân bay Liêu Ninh",
+   "Type 004",
+   "hải quân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "422628b25d051a21",
+  "url": "https://thanhnien.vn/gia-vang-hom-nay-22122026-vang-nhan-pnj-xuong-duoi-130-trieu-dong-luong-185261222084624872.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T01:55:00+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Giá vàng hôm nay 22.12.2026: Vàng nhẫn PNJ xuống dưới 130 triệu đồng/lượng",
+  "title_vi": "Giá vàng ngày 22/12: Vàng nhẫn PNJ xuống dưới 130 triệu đồng một lượng",
+  "summary_vi": "Ngày 22 tháng 12, giá vàng trong nước giảm theo giá thế giới. Công ty vàng bạc đá quý Sài Gòn SJC giảm 1 triệu đồng, mua vào 130,5 triệu và bán ra 134,5 triệu đồng một lượng. Vàng nhẫn của PNJ còn 124,5 triệu đồng chiều mua và 129 triệu đồng chiều bán. Giá vàng thế giới còn 3.608 USD một ounce, chịu sức ép từ lợi suất trái phiếu Mỹ tăng và kỳ vọng Cục Dự trữ Liên bang Mỹ tiếp tục tăng lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "PNJ",
+   "vàng nhẫn",
+   "Fed"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/gia-vang-dong-loat-giam-thuong-hieu-sjc-xuong-nguong-1345-trieu-dong-post1156045.vnp",
+    "title_orig": "Giá vàng đồng loạt giảm, thương hiệu SJC xuống ngưỡng 134,5 triệu đồng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6088577f6783e7e9",
+  "url": "https://www.vietnamplus.vn/australia-bat-ngo-ban-gan-mot-nua-luong-vang-du-tru-sau-gan-30-nam-post1156024.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T01:49:16+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Australia bất ngờ bán gần một nửa lượng vàng dự trữ sau gần 30 năm",
+  "title_vi": "Australia bán gần một nửa lượng vàng dự trữ, lần đầu sau gần 30 năm",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Ngân hàng Dự trữ Australia tiết lộ đã cắt giảm gần một nửa lượng vàng dự trữ. Ngân hàng này bắt đầu bán từ tháng 9 năm 2026 với giá trung bình 4.140 USD một ounce, nhằm tăng dự trữ ngoại tệ. Ngân hàng trung ương Kazakhstan cũng bán 14 tấn vàng trong hai tháng. Điều này làm dấy lên lo ngại các ngân hàng trung ương khác có thể làm theo, trong khi giá vàng đã mất khoảng một phần ba so với đỉnh hồi tháng 1.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Australia",
+   "Ngân hàng Dự trữ Australia",
+   "Kazakhstan",
+   "vàng dự trữ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "23aa2a3dfe96ded4",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-post1156038.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T01:49:09+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng dự Hội nghị triển khai nhiệm vụ năm 2027 của Bộ Khoa học và Công nghệ",
+  "title_vi": "Thủ tướng Lê Minh Hưng dự hội nghị triển khai nhiệm vụ năm 2027 của Bộ Khoa học và Công nghệ",
+  "summary_vi": "Sáng 22 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của Bộ Khoa học và Công nghệ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Bộ Khoa học và Công nghệ",
+   "nhiệm vụ 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50f1b888f0f20bf8",
+  "url": "https://dantri.com.vn/the-gioi/nga-canh-bao-kich-ban-chau-au-san-sang-xung-dot-quan-su-20261222084111970.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T01:41:24+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Nga cảnh báo kịch bản châu Âu sẵn sàng xung đột quân sự",
+  "title_vi": "Nga cảnh báo châu Âu chuẩn bị cho xung đột quân sự toàn diện vào năm 2030",
+  "summary_vi": "Ngày 21 tháng 12, tại Moscow, Giám đốc Cơ quan Tình báo Đối ngoại Nga Sergey Naryshkin nói giới chức châu Âu dự kiến hoàn tất chuẩn bị cho xung đột quân sự toàn diện với Nga vào năm 2030. Ông dẫn các chương trình tái vũ trang quy mô lớn, việc mở rộng sản xuất quân sự và tăng quy mô quân đội. Trước đó một ngày, đại diện Nga tại Tổ chức An ninh và Hợp tác châu Âu cũng cảnh báo nguy cơ chiến tranh ở châu Âu đang cao hơn phần lớn thời Chiến tranh Lạnh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "châu Âu",
+   "Sergey Naryshkin",
+   "NATO",
+   "tái vũ trang"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8bfcbca557b08984",
+  "url": "https://thanhnien.vn/gia-usd-hom-nay-22122026-do-tu-do-bat-tang-185261222074103048.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T01:35:00+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Giá USD hôm nay 22.12.2026: Đô tự do bật tăng",
+  "title_vi": "Giá USD ngày 22 tháng 12: Đô la trong nước đồng loạt bật tăng",
+  "summary_vi": "Sáng 22 tháng 12, Ngân hàng Nhà nước công bố tỷ giá trung tâm 25.722 đồng một USD, tăng 2 đồng. Vietcombank tăng 80 đồng, bán ra ở mức 26.234 đồng, còn ACB bán ra 26.320 đồng. Trên thị trường tự do, USD được mua vào 26.200 đồng và bán ra 26.300 đồng. Trên thế giới, chỉ số đo sức mạnh đồng USD vẫn neo ở vùng cao, quanh 106,20 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá USD",
+   "tỷ giá",
+   "Ngân hàng Nhà nước",
+   "Vietcombank",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3d0bc32d47b5a20f",
+  "url": "https://tass.com/world/2239093",
+  "source_id": "tass",
+  "published_at": "2026-12-22T01:32:03+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "European Commission insists on ceasefire in Ukraine before talks — Politico",
+  "title_vi": "Ủy ban châu Âu giữ điều kiện ngừng bắn ở Ukraine trước khi đàm phán",
+  "summary_vi": "Theo hãng tin TASS của Nga ngày 22 tháng 12, Ủy ban châu Âu tiếp tục coi ngừng bắn là điều kiện để đàm phán về Ukraine, dù Mỹ yêu cầu bắt đầu bàn về một hệ thống an ninh châu Âu mới. Người phát ngôn Arianna Podesta nói với báo Politico rằng mọi thảo luận thực chất về khuôn khổ an ninh châu Âu chỉ có thể diễn ra sau khi đạt được ngừng bắn. Liên minh châu Âu dự kiến bàn việc này cùng các đồng minh NATO và phối hợp chặt chẽ với Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ủy ban châu Âu",
+   "Ukraine",
+   "ngừng bắn",
+   "Mỹ",
+   "NATO"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "31a51e346481887c",
+  "url": "https://en.yna.co.kr/view/AEN20261222001300320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-22T01:31:36+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "(News Focus) S. Korea seeks to narrow economic divide in 2027 amid AI boom",
+  "title_vi": "Hàn Quốc tìm cách thu hẹp chênh lệch kinh tế trong năm 2027 giữa cơn sốt AI",
+  "summary_vi": "Ngày 22 tháng 12, Bộ Tài chính và Kinh tế Hàn Quốc công bố báo cáo định hướng chính sách kinh tế năm 2027, chuyển trọng tâm sang đời sống người dân. Nhu cầu chip bán dẫn tăng mạnh đã đưa xuất khẩu năm nay vượt 1.000 tỷ USD, nhưng chính phủ lo ngại lợi ích chưa được chia sẻ rộng rãi. Giá dầu cao và lãi suất tăng vẫn đè nặng lên các nhóm dễ tổn thương. Chính phủ dự báo kinh tế tăng 3,9% trong năm 2027, sau mức ước đạt 3,8% của năm 2026.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "bán dẫn",
+   "trí tuệ nhân tạo",
+   "chênh lệch kinh tế",
+   "xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ef0e18c856da48ba",
+  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-22122026-xang-tang-truoc-them-giang-sinh-18526122208232785.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T01:31:00+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 22.12.2026: Xăng tăng trước thềm Giáng sinh",
+  "title_vi": "Giá dầu thế giới tăng, xăng dầu trong nước được dự báo tăng ngày 24/12",
+  "summary_vi": "Sáng 22 tháng 12, giá dầu thế giới tiếp tục tăng, dầu Brent lên 90,61 USD một thùng và dầu WTI của Mỹ lên 81,94 USD một thùng. Nguyên nhân là các cuộc tấn công vào tàu chở dầu tại Trung Đông và hạ tầng dầu khí của Ả Rập Xê Út đã lấn át lo ngại dư cung. Tại Việt Nam, dự báo ở kỳ điều hành ngày 24 tháng 12, giá xăng dầu có thể tăng đồng loạt khoảng 350 đến 600 đồng một lít. Dự báo này chưa tính đến Quỹ bình ổn giá xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "dầu Brent",
+   "Trung Đông",
+   "Ả Rập Xê Út",
+   "kỳ điều hành"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeGQ5UVl0TTZoVndPMW9Ya05sbzhWNVloSzVsMk96dkdkdXcxWWhFa3VLVnkyWGdUN3VUWTdBV3V5WmdmQmV0LUJCR09fUDlzYzhpS2ZLczRNeHpkYmwzZGREdjVOZXNFdmduOENwN0toVHRuclpWRFZXNWV6OVczai1IN0R6LThSVENrMTBfTEhBel9ZdTJQUlhJVVFkTzJFY1RUR3JqTkg3MVYxeXAyVFYzQWdkQzFPSHlpMWlsaUhBY0FCVHJjWV8zMA?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay 22/12: Dầu đồng loạt đi lên, giá xăng trong nước sắp có biến động?"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "af9da70b052d8fb0",
+  "url": "http://www.asahi.com/articles/ASVDL42Z8VDLUHBI01HM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-22T01:30:00+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "ホルムズ海峡の事態打開「日本の役割期待」 イラン次期駐日大使",
+  "title_vi": "Đại sứ tiếp theo của Iran tại Nhật: Kỳ vọng Nhật góp phần tháo gỡ tình hình eo biển Hormuz",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, người sắp giữ chức đại sứ Iran tại Nhật Bản cho biết kỳ vọng Nhật Bản đóng vai trò trong việc tháo gỡ tình hình tại eo biển Hormuz.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Nhật Bản",
+   "eo biển Hormuz",
+   "đại sứ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "e9c07b158b3cd90e",
   "url": "https://vtv.vn/giang-sinh-thoi-dat-do-100261221205727797.htm",
   "source_id": "vtv",
@@ -17,6 +504,28 @@
    "giá năng lượng"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dc7d1b44d11f91a7",
+  "url": "https://dantri.com.vn/thoi-su/quan-doi-nhan-dan-viet-nam-doi-moi-toan-dien-nang-cao-suc-manh-chien-dau-20261222082714788.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T01:27:29+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Quân đội nhân dân Việt Nam đổi mới toàn diện, nâng cao sức mạnh chiến đấu",
+  "title_vi": "Quân đội nhân dân Việt Nam đổi mới toàn diện, nâng cao sức mạnh chiến đấu",
+  "summary_vi": "Theo bài đăng ngày 22 tháng 12, Quân đội nhân dân Việt Nam, với truyền thống 82 năm, đang tập trung đổi mới tổ chức và nâng cao chất lượng tổng hợp. Quân đội cũng chú trọng phát triển khoa học công nghệ và công nghiệp quốc phòng. Mục tiêu là đáp ứng yêu cầu bảo vệ Tổ quốc trong tình hình mới, chủ động ngăn ngừa nguy cơ từ sớm, từ xa.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quân đội nhân dân Việt Nam",
+   "quốc phòng",
+   "bảo vệ Tổ quốc",
+   "công nghiệp quốc phòng"
+  ],
+  "importance": 4,
   "related": [],
   "focus": false,
   "story": null,
@@ -64,6 +573,29 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9078564cc6b5b12",
+  "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-22T01:12:23+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Poland detains four suspected of Russia-linked arson plots",
+  "title_vi": "Ba Lan bắt bốn nghi phạm âm mưu đốt phá có liên hệ với Nga",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12, Ba Lan đã tạm giữ bốn người bị nghi liên quan đến các âm mưu đốt phá có liên hệ với Nga. Nước này đã ngăn chặn âm mưu phóng hỏa một kho hàng viện trợ cho Ukraine và bắt các nghi phạm trong một cuộc phục kích được chuẩn bị sẵn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ba Lan",
+   "Nga",
+   "Ukraine",
+   "đốt phá",
+   "bắt giữ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -222,6 +754,28 @@
   "perspectives": null
  },
  {
+  "id": "d0514849684acf9a",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T00:51:14+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "FTC sues Roblox, CEO over child safety and privacy",
+  "title_vi": "Mỹ kiện Roblox và giám đốc điều hành về an toàn, quyền riêng tư trẻ em",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 (giờ Việt Nam), Ủy ban Thương mại Liên bang Mỹ (FTC) đã kiện Roblox và giám đốc điều hành của công ty. Vụ kiện liên quan đến an toàn và quyền riêng tư của trẻ em.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Roblox",
+   "Ủy ban Thương mại Liên bang Mỹ",
+   "an toàn trẻ em",
+   "quyền riêng tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "aaa447b3840c9c78",
   "url": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
   "source_id": "scmp",
@@ -258,6 +812,27 @@
    "Aston Villa",
    "Ngoại hạng Anh",
    "Alysson"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "45bd055fa15d658f",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T00:40:58+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "Crypto exchange Binance reports $3 billion profit in 2025",
+  "title_vi": "Sàn tiền số Binance báo lãi 3 tỷ USD trong năm 2025",
+  "summary_vi": "Theo tin của Reuters đăng ngày 22 tháng 12 (giờ Việt Nam), sàn giao dịch tiền mã hóa Binance báo cáo lợi nhuận 3 tỷ USD trong năm 2025.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Binance",
+   "tiền mã hóa",
+   "lợi nhuận"
   ],
   "importance": 5,
   "related": [],
@@ -377,6 +952,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/gia-vang-xuong-day-gan-3-tuan-mat-hon-17-tu-dau-nam-20261222045519441.htm",
     "title_orig": "Giá vàng xuống đáy gần 3 tuần, mất hơn 17% từ đầu năm"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-roi-gan-xuong-day-gan-ba-tuan-do-loi-suat-trai-phieu-my-tang-post1156033.vnp",
+    "title_orig": "Giá vàng thế giới rơi gần xuống đáy gần ba tuần do lợi suất trái phiếu Mỹ tăng"
    }
   ],
   "focus": false,
@@ -628,6 +1208,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "179104282bacea3d",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTDZlemJONFA2NEpIdExkMFlITm9uTVlrWmpSdmhsS2xocXI5MXozY1d3blJVNklaNXRuenJvem9oTFlUSklONmVtLVJzNzl2WUJnZEF2bUo0Wm1sU25QR2dFWnhJZFZLN19JS0hqMGxvSFNjcC1wUTdoZXQ2OW8xejRDWFNSQXRnVnZkR1RxQ3VmdmNxcDNoZ1lwdUNXMzhwT3RSdG5XMVh4MjhKQ3dzTnptZkRnMjczNXNwVTkzOGVPUnFuOEpWSA?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-21T23:53:12+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "House Foreign Relations Chair on whether the U.S. faces an imminent threat from Cuba",
+  "title_vi": "Chủ tịch ủy ban đối ngoại Hạ viện Mỹ bàn về mối đe dọa từ Cuba",
+  "summary_vi": "Theo tin của CNN đăng ngày 22 tháng 12 (giờ Việt Nam), Chủ tịch ủy ban đối ngoại Hạ viện Mỹ đã bàn về câu hỏi liệu nước Mỹ có đang đối mặt với mối đe dọa cận kề từ Cuba hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Hạ viện Mỹ",
+   "an ninh"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null
  },
  {
@@ -1722,6 +2324,16 @@
     "source_id": "tass",
     "url": "https://tass.com/science/2239085",
     "title_orig": "SpaceX implemented 16th test launch of Starship"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/spacex-phong-starship-len-quy-dao-tien-sat-muc-tieu-thu-hoi-tron-ven-ten-lua-185261222075405663.htm",
+    "title_orig": "SpaceX phóng Starship lên quỹ đạo, tiến sát mục tiêu thu hồi trọn vẹn tên lửa"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+    "title_orig": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft"
    }
   ],
   "focus": false,
@@ -1787,6 +2399,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
     "title_orig": "North Korea adopts new measures to bolster nuclear forces, Kim says"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/trieu-tien-ap-dung-bien-phap-moi-de-mo-rong-luc-luong-hat-nhan-20261222081140453.htm",
+    "title_orig": "Triều Tiên áp dụng biện pháp mới để mở rộng lực lượng hạt nhân"
    }
   ],
   "focus": false,
@@ -1813,6 +2430,28 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "73a9f5cd764f0cab",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-21T21:12:00+00:00",
+  "fetched_at": "2026-12-22T02:27:39.448456+00:00",
+  "title_orig": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+  "title_vi": "Mỹ tính đưa thêm quân nhân đến vịnh Guantanamo giữa nhiều câu hỏi về Cuba",
+  "summary_vi": "Theo tin đăng ngày 22 tháng 12 (giờ Việt Nam), Mỹ có kế hoạch đưa thêm quân nhân đến vịnh Guantanamo. Động thái này diễn ra khi đang có nhiều câu hỏi xoay quanh Cuba.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Guantanamo",
+   "quân đội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null
  },
  {
@@ -2552,6 +3191,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Iraq: Kataib Hezbollah commander killed in drone strike — reports"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150#ref=rss",
+    "title_orig": "Irak: Bagdad kritisiert angeblichen US-Angriff mit Drohne auf eigenem Boden"
    }
   ],
   "focus": true,
