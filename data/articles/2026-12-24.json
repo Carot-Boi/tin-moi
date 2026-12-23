@@ -1,5 +1,163 @@
 [
  {
+  "id": "01bbcf162a1ae631",
+  "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+  "source_id": "theverge",
+  "published_at": "2026-12-23T21:09:22+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+  "title_vi": "Tesla giao chiếc Cybercab không vô lăng đầu tiên cho khách mua tư nhân",
+  "summary_vi": "Ngày 23 tháng 12 (giờ Mỹ), một chiếc Tesla Cybercab đã tự chạy từ nhà máy đến nhà ông Matt Holm, một người môi giới bất động sản ở Austin, bang Texas. Tesla gọi đây là lần đầu giao một xe hoàn toàn không người lái cho khách tư nhân, với giá 29.995 USD. Xe hai chỗ này không chạy được ngoài khu vực dịch vụ taxi tự lái của hãng và cần gói thuê bao tự lái 299 USD mỗi tháng. Xe cũng không được dùng cho mục đích thương mại hay bán lại.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla",
+   "Cybercab",
+   "xe tự lái",
+   "Elon Musk",
+   "Austin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa5c457bbdcd7728",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T21:02:47+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "Warnings of cyber disruptions spur demand for small bills at Canadian ATMs",
+  "title_vi": "Người Canada tăng rút tiền mệnh giá nhỏ trước cảnh báo gián đoạn mạng",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, các cảnh báo về nguy cơ gián đoạn do sự cố mạng đang làm tăng nhu cầu rút tiền mệnh giá nhỏ tại các máy ATM ở Canada.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "an ninh mạng",
+   "ATM",
+   "tiền mặt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e3ad175b7a10dc73",
+  "url": "https://en.yna.co.kr/view/AEN20261223006800320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-23T21:00:09+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "Consumer sentiment falls for 3rd month in Nov. on sluggish stock market, AI woes",
+  "title_vi": "Niềm tin tiêu dùng Hàn Quốc giảm do chứng khoán ảm đạm và lo ngại về AI",
+  "summary_vi": "Ngày 24 tháng 12, Ngân hàng Trung ương Hàn Quốc cho biết chỉ số niềm tin tiêu dùng tháng 12 đạt 102 điểm, giảm 1,1 điểm so với tháng 11. Nguyên nhân là thị trường chứng khoán điều chỉnh và những bất định ngày càng tăng quanh ngành bán dẫn, trí tuệ nhân tạo. Chỉ số trên 100 vẫn cho thấy người lạc quan nhiều hơn người bi quan.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "niềm tin tiêu dùng",
+   "chứng khoán",
+   "trí tuệ nhân tạo",
+   "bán dẫn"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "871e9abedbfd7083",
+  "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-23T21:00:00+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+  "title_vi": "Xuất khẩu của Qatar gián đoạn, dư cung khí hóa lỏng toàn cầu bị đẩy lùi",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, xung đột Trung Đông khiến triển vọng dư cung khí thiên nhiên hóa lỏng toàn cầu bị lùi lại, do xuất khẩu qua eo biển Hormuz còn bị hạn chế nặng. Lượng khí hóa lỏng qua eo biển chỉ đạt gần một nửa mức trước chiến tranh Iran, còn giá tại châu Âu và châu Á đã tăng gấp đôi so với năm ngoái. Phần lớn chuyên gia cho rằng năm 2027 vẫn chưa phải là lúc bắt đầu dư cung. Châu Âu sẽ phải mua nhiều khí hơn để bù kho dự trữ xuống thấp, trong khi lệnh cấm nhập khí hóa lỏng của Nga có hiệu lực từ ngày 1 tháng 1.",
+  "category": "kinh-te",
+  "keywords": [
+   "khí hóa lỏng",
+   "Qatar",
+   "eo biển Hormuz",
+   "châu Âu",
+   "năng lượng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "681f75328461c65b",
+  "url": "http://www.asahi.com/articles/ASVDQ0BF9VDQULFA02VM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T21:00:00+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "漏洩後に姿見せない楽天・三木谷氏 公表4日前「最先端の防御」誇示",
+  "title_vi": "Ông chủ Rakuten Mikitani vắng bóng sau vụ rò rỉ dữ liệu",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, ông Mikitani của tập đoàn Rakuten không xuất hiện sau vụ rò rỉ thông tin. Báo Asahi cho biết bốn ngày trước khi vụ việc được công bố, ông còn phô trương hệ thống phòng vệ tối tân.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Rakuten",
+   "Mikitani",
+   "rò rỉ dữ liệu",
+   "Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6330c87f5c1d0af",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMUU4V2FLZ1cwVUpkOWY1SGlxZkw3eFJyMHprajBRbDVzdG5BdTAzWFhPUUJob2lyaG5DVXprNnlWZkQ1cDRGc0V0dUx2VVo4dEtKaDIyRmhJM09FUzhORW9zaVVhejBwampNVi1BMzVyTFlDRkRHdXEtaHhINmZjdWR5ZGFMb2ZPMnJKZUduSHFDWXhiTjQ0RlVEVmxIUWMtWWVwWXNvNGZvM3lEOXRYTzdGUlNGbVEzUURrMGZIREkwUFQweVM4Sjh2VHJ6U1BZdkpNU19hRm1TY3hjNUxqNzhRQTdXZ2M?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T20:54:14+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 24/12: Xăng E10, E5 và Diesel neo mức thấp, dự báo giá chiều nay, iPhone 17 Pro giảm sâu",
+  "title_vi": "Giá xăng dầu ngày 24/12: Xăng E10, E5 và dầu diesel ở mức thấp",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, giá xăng E10, E5 và dầu diesel đang duy trì ở mức thấp. Bài viết cũng đề cập dự báo giá trong chiều 24 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "13e1fd402bc6e96a",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T20:29:35+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "Is Iran’s influence in the Middle East waning?",
+  "title_vi": "Ảnh hưởng của Iran ở Trung Đông có đang suy giảm?",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một cuộc tấn công bằng máy bay không người lái gần Baghdad đã làm thiệt mạng chỉ huy một nhóm vũ trang Iraq thân Iran. Đài Al Jazeera đặt câu hỏi liệu ảnh hưởng của Iran ở Trung Đông có đang suy giảm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Iraq",
+   "Baghdad",
+   "máy bay không người lái",
+   "Trung Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "aef8b1077253da8b",
   "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai",
   "source_id": "nikkei",
@@ -83,7 +241,23 @@
    "quyền Tổng thư ký"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+    "title_orig": "UN gives final approval to Catherine Pollard as caretaker secretary-general"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/onu-la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-par-interim_6824924_3210.html",
+    "title_orig": "ONU : la diplomate guyanienne Catherine Pollard nommée secrétaire générale par intérim"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDR6R5RVDRUHBI01GM.html?ref=rss",
+    "title_orig": "国連、異例の暫定事務総長を任命 ポラード氏「例外的状況を理解」"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -128,6 +302,29 @@
    "người tị nạn Somalia"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9c8b95998ca2e4e0",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTEZLVkx4aE9VVmN1VzBWcTNkb1lrMHZOX2FlSGNSRXpYeURTVjJSenQ1ejg1SElaOENuOV9wc1ZMWmp6NFdod1R2aFJ5UU9HakZic3hXNWlrUnhxTktuR0hjZklpQmNtUTJfNU1kRlJLQzMtSXVXd1lZWGxZYS1kdU5GcnJJLUNlOElITFlmX2U?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-23T19:37:56+00:00",
+  "fetched_at": "2026-12-23T21:16:52.736745+00:00",
+  "title_orig": "Judge temporarily blocks Trump administration plan to remove Somali refugees from US",
+  "title_vi": "Thẩm phán Mỹ tạm chặn kế hoạch trục xuất người tị nạn Somalia",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 (giờ Việt Nam), một thẩm phán Mỹ đã tạm thời chặn kế hoạch của chính quyền Tổng thống Trump nhằm đưa người tị nạn Somalia ra khỏi nước Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Donald Trump",
+   "người tị nạn Somalia",
+   "tòa án",
+   "nhập cư"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -805,6 +1002,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/extremwetter-in-suedamerika-el-nino-fordert-immer-mehr-tote-a-b6a0afa9-ffb2-4c8a-87e5-3736800c761d#ref=rss",
     "title_orig": "Extremwetter in Südamerika: El Niño fordert immer mehr Tote"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "El Nino fueled mudslides kill dozens in Peru"
    }
   ],
   "focus": false,
@@ -1238,6 +1440,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
     "title_orig": "SpaceX says Starlink was extensively used by unauthorized drones in Ukraine"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg?oc=5",
+    "title_orig": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia"
    }
   ],
   "focus": false,
