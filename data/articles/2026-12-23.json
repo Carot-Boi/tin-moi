@@ -1,5 +1,282 @@
 [
  {
+  "id": "c585e0d2f3a5c398",
+  "url": "https://vtv.vn/han-quoc-cai-cach-che-do-nghia-vu-quan-su-100261222203500164.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T00:25:00.515164+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Hàn Quốc cải cách chế độ nghĩa vụ quân sự",
+  "title_vi": "Hàn Quốc cải cách chế độ nghĩa vụ quân sự",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Hàn Quốc sẽ triển khai hình thức nghĩa vụ quân sự mới từ nửa cuối năm 2027. Thanh niên có thể chọn phục vụ thông thường hoặc phục vụ 3 năm với vai trò hạ sĩ quan chuyên trách công nghệ, hưởng lương trước thuế trung bình tương đương 75 triệu đồng một tháng. Chính sách nhằm bổ sung nhân lực khi nguồn tuyển quân dự kiến giảm hơn 50% vào năm 2043.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "nghĩa vụ quân sự",
+   "quân đội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "31a1e01cec2abd35",
+  "url": "https://tuoitre.vn/tin-tuc-the-gioi-23-12-tan-thu-tuong-israel-gap-tong-thong-trump-nga-ukraine-ngung-ban-vao-giang-sinh-100261223053405921.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T00:24:59.218895+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Tin tức thế giới 23-12: Tân Thủ tướng Israel gặp Tổng thống Trump; Nga - Ukraine ngừng bắn vào Giáng sinh",
+  "title_vi": "Thủ tướng Israel gặp ông Trump; ông Zelensky đề cập ngừng bắn dịp lễ với Nga",
+  "summary_vi": "Ngày 22 tháng 12, tân Thủ tướng Israel Gadi Eisenkot có cuộc gặp đầu tiên với Tổng thống Mỹ Donald Trump tại bang Florida. Cùng ngày, Tổng thống Ukraine Volodymyr Zelensky cho biết đã điện đàm với ông Trump. Ông Zelensky đề cập các thỏa thuận ngừng bắn tạm thời với Nga trong dịp Giáng sinh, Tết dương lịch và Giáng sinh Chính thống giáo. Điện Kremlin cho biết Nga mong nối lại đàm phán ba bên với Mỹ và Ukraine sau kỳ nghỉ năm mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Gadi Eisenkot",
+   "Zelensky",
+   "Nga",
+   "ngừng bắn"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "89ad545e61fc6685",
+  "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-cham-day-3-tuan-truoc-ap-luc-tu-gia-dau-post1156254.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T00:23:56+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Giá vàng thế giới chạm đáy 3 tuần trước áp lực từ giá dầu",
+  "title_vi": "Giá vàng thế giới xuống đáy hơn 3 tuần do áp lực từ giá dầu",
+  "summary_vi": "Phiên ngày 22 tháng 12 theo giờ quốc tế, giá vàng thế giới giảm phiên thứ ba liên tiếp, có lúc xuống 3.567,71 USD một ounce, thấp nhất kể từ ngày 27 tháng 11. Nguyên nhân chủ yếu là giá năng lượng tăng làm dấy lên kỳ vọng Cục Dự trữ Liên bang Mỹ sẽ tiếp tục nâng lãi suất trong năm 2027. Giá dầu tăng hơn 3% do các cuộc tấn công liên tục vào tàu vận tải tại eo biển Hormuz. Đầu giờ sáng 23 tháng 12, vàng SJC tại Hà Nội được niêm yết ở mức 130,5 đến 134,5 triệu đồng một lượng, mua vào và bán ra.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "giá dầu",
+   "eo biển Hormuz",
+   "vàng SJC"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "29798f425d5cedd6",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-23T00:00:00+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+  "title_vi": "Dầu Iran được cho là vẫn lọt ra thị trường qua Iraq bất chấp Mỹ phong tỏa",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, dầu thô Iran được cho là vẫn đang lọt ra ngoài qua Iraq, dù Mỹ phong tỏa bằng hải quân. Đầu tháng 11, ông Fereidun Fesharaki của hãng tư vấn năng lượng FGE NexantECA cho biết mỗi ngày có 200.000 đến 300.000 thùng dầu Iran ra thị trường qua đường này. Ngày 19 tháng 12, Ngoại trưởng Mỹ Marco Rubio khẳng định Iran không xuất được chút dầu nào. Hãng dữ liệu Kpler cũng cho rằng gần như không thể xuất khẩu đáng kể qua Iraq.",
+  "category": "kinh-te",
+  "keywords": [
+   "Iran",
+   "Iraq",
+   "dầu thô",
+   "Mỹ phong tỏa",
+   "FGE"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "26a222d67d53744e",
+  "url": "http://www.asahi.com/articles/ASVDP5FLNVDPUHBI01PM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T00:00:00+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "トランプ政権の政策見直しで細る援助 しわ寄せ受けるロヒンギャ難民",
+  "title_vi": "Viện trợ thu hẹp do Mỹ rà soát chính sách, người tị nạn Rohingya chịu thiệt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của báo Nhật Asahi Shimbun, viện trợ đang thu hẹp do chính quyền Tổng thống Mỹ Donald Trump xem xét lại chính sách. Người tị nạn Rohingya là nhóm phải gánh chịu tác động.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rohingya",
+   "người tị nạn",
+   "viện trợ",
+   "chính quyền Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "90781436adbe0458",
+  "url": "https://www.vietnamplus.vn/hiep-dinh-art-co-hoi-thuong-mai-va-bai-toan-canh-tranh-post1156253.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T23:59:02+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Hiệp định ART: Cơ hội thương mại và bài toán cạnh tranh",
+  "title_vi": "Hiệp định ART Việt – Mỹ: Cơ hội thương mại đi kèm bài toán cạnh tranh",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, việc Việt Nam và Mỹ kết thúc đàm phán Hiệp định Thương mại đối ứng, gọi tắt là ART, được kỳ vọng tạo thêm ổn định cho xuất khẩu và đầu tư. Tuy nhiên, hiệp định cũng đặt ra thách thức về năng lực cạnh tranh, quy tắc xuất xứ và chi phí sản xuất. Ông Noel Clehane, Phó Chủ tịch Hội đồng Kinh doanh EU – ASEAN, cho rằng doanh nghiệp châu Âu và trong nước có thể chịu thêm sức ép cạnh tranh từ doanh nghiệp Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp định ART",
+   "Việt Nam",
+   "Mỹ",
+   "xuất khẩu",
+   "EU-ABC"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thuế quan Mỹ",
+  "perspectives": null
+ },
+ {
+  "id": "79f6d13aa34f53ba",
+  "url": "https://www.vietnamplus.vn/argentina-tuyen-an-tu-6-nguoi-lien-quan-cai-chet-cua-huyen-thoai-diego-maradona-post1156252.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-22T23:40:16+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Argentina tuyên án tù 6 người liên quan cái chết của huyền thoại Diego Maradona",
+  "title_vi": "Argentina kết tội 6 nhân viên y tế liên quan cái chết của Maradona",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Argentina), tòa án tại San Isidro kết tội cả 6 nhân viên y tế liên quan đến cái chết của huyền thoại bóng đá Diego Maradona hồi tháng 11 năm 2020. Bác sĩ phẫu thuật thần kinh Leopoldo Luque chịu mức án nặng nhất là 10 năm tù. Các bị cáo khác nhận từ 3 năm tù treo đến 9 năm tù. Tòa không ra lệnh bắt giam ngay, và phía bào chữa tuyên bố sẽ kháng cáo.",
+  "category": "the-thao",
+  "keywords": [
+   "Maradona",
+   "Argentina",
+   "Leopoldo Luque",
+   "tòa án"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án cái chết Maradona",
+  "perspectives": null
+ },
+ {
+  "id": "44d2b1b7a49e44a3",
+  "url": "https://thanhnien.vn/tin-tuc-quoc-te-ngay-2312-thu-tuong-israel-eisenkot-toi-my-gap-tong-thong-trump-185261223062958403.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-22T23:39:00+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Tin tức quốc tế ngày 23.12: Thủ tướng Israel Eisenkot tới Mỹ gặp Tổng thống Trump",
+  "title_vi": "Thủ tướng Israel gặp ông Trump; sạt lở đất ở Peru làm 23 người chết",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Washington), tân Thủ tướng Israel Gadi Eisenkot gặp Tổng thống Mỹ Donald Trump lần đầu tại Mar-a-Lago, bang Florida. Sau cuộc gặp, ông Trump cho biết không có kế hoạch ngay lập tức nào đối với Iran. Tại Peru, vụ sạt lở đất tối 21 tháng 12 (giờ địa phương) ở vùng Puno đã làm ít nhất 23 người thiệt mạng. Vụ sạt lở xảy ra sau những trận mưa lớn được cho là liên quan đến hiện tượng El Nino.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gadi Eisenkot",
+   "Donald Trump",
+   "Israel",
+   "Peru",
+   "sạt lở đất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": null
+ },
+ {
+  "id": "43dc9ce9df0c5ec3",
+  "url": "https://dantri.com.vn/the-gioi/nga-gui-thong-diep-toi-chau-au-canh-bao-hau-qua-cua-chien-tranh-hat-nhan-20261223063408412.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:37:36+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Nga gửi thông điệp tới châu Âu, cảnh báo hậu quả của chiến tranh hạt nhân",
+  "title_vi": "Nga cảnh báo châu Âu về hậu quả của chiến tranh hạt nhân",
+  "summary_vi": "Ngày 22 tháng 12, Chủ tịch Hạ viện Nga Vyacheslav Volodin tuyên bố chiến tranh hạt nhân sẽ là thảm kịch cho toàn thế giới và phải được ngăn chặn bằng mọi giá. Ông phát biểu khi bình luận về bản ghi mà phía Nga cho là cuộc điện đàm ngày 16 tháng 10 giữa Tổng thống Pháp Emmanuel Macron và Thủ tướng Anh Andy Burnham. Cả Anh và Pháp đều bác bỏ, khẳng định đây là thông tin giả mạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Volodin",
+   "chiến tranh hạt nhân",
+   "Anh",
+   "Pháp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d6a567013e89af35",
+  "url": "https://dantri.com.vn/suc-khoe/viet-nam-muon-hut-khach-nuoc-ngoai-den-lam-rang-chua-vo-sinh-kham-benh-20261222112652572.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:36:00+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Việt Nam muốn hút khách nước ngoài đến làm răng, chữa vô sinh, khám bệnh",
+  "title_vi": "Việt Nam muốn hút khách nước ngoài đến làm răng, chữa vô sinh, khám bệnh",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Thủ tướng Chính phủ vừa phê duyệt Đề án Phát triển du lịch y tế giai đoạn 2026-2030. Việt Nam định hướng thu hút khách quốc tế bằng các dịch vụ như tầm soát bệnh, nha khoa, hỗ trợ sinh sản, y học cổ truyền và phục hồi chức năng. Đề án đặt mục tiêu đến năm 2030 có ít nhất 20 bệnh viện đạt chứng nhận chất lượng quốc tế, trong đó tối thiểu 5 bệnh viện công lập.",
+  "category": "suc-khoe",
+  "keywords": [
+   "du lịch y tế",
+   "khách quốc tế",
+   "bệnh viện",
+   "Thủ tướng Chính phủ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e7f794ca38fc5e7d",
+  "url": "https://dantri.com.vn/the-gioi/phat-hien-bat-thuong-ben-trong-uav-iran-dung-tap-kich-luc-luong-my-20261223062323572.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:32:44+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Phát hiện bất thường bên trong UAV Iran dùng tập kích lực lượng Mỹ",
+  "title_vi": "Phát hiện chip Mỹ trong máy bay không người lái Iran dùng tấn công lực lượng Mỹ",
+  "summary_vi": "Ngày 22 tháng 12, báo New York Times dẫn nguồn thạo tin cho biết tình báo Mỹ phát hiện chip do Mỹ sản xuất bên trong các máy bay không người lái Iran bị đánh chặn ở Trung Đông. Các linh kiện được lần ra qua những mạng lưới trung gian tuồn chip từ Mỹ sang Iran trong năm nay, dù Mỹ cấm bán chip cho nước này từ năm 1995. Khi được hỏi về khả năng có chip Nvidia trong các thiết bị này, tập đoàn Nvidia nói họ phản đối việc bất kỳ lực lượng quân sự đối địch nào sử dụng sản phẩm của mình.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Iran",
+   "máy bay không người lái",
+   "chip Mỹ",
+   "Nvidia",
+   "buôn lậu chip"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-ont-decouvert-des-puces-nvidia-dans-des-drones-iraniens-visant-leurs-forces-au-moyen-orient-selon-le-new-york-times_6824635_3210.html",
+    "title_orig": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon le « New York Times »"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "04836bf2296bd32c",
+  "url": "https://dantri.com.vn/phap-luat/sat-hai-dong-huong-tai-tphcm-2-nguoi-han-quoc-tim-duong-tron-khoi-viet-nam-20261222194717886.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-22T23:30:00+00:00",
+  "fetched_at": "2026-12-23T00:24:59.218895+00:00",
+  "title_orig": "Sát hại đồng hương tại TPHCM, 2 người Hàn Quốc tìm đường trốn khỏi Việt Nam",
+  "title_vi": "Hai người Hàn Quốc bị cáo buộc sát hại đồng hương tại TPHCM rồi tìm đường bỏ trốn",
+  "summary_vi": "Theo cáo trạng của Viện Kiểm sát nhân dân TPHCM, ngày 23 tháng 11 năm 2025, hai người Hàn Quốc là Hong Dongjin và Jo Juhyeon đã sát hại đồng hương Park Junsu tại một căn hộ ở phường Thạnh Mỹ Tây để chiếm đoạt tài sản. Hai người sau đó tìm cách phi tang thi thể và bị bảo vệ phát hiện. Họ cướp taxi, đổi nhiều phương tiện để đến cửa khẩu Mộc Bài nhưng bị công an bắt khi đang trên đường trốn sang Campuchia.",
+  "category": "thoi-su",
+  "keywords": [
+   "TPHCM",
+   "người Hàn Quốc",
+   "giết người",
+   "cáo trạng",
+   "Mộc Bài"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f32d4a39293f4daf",
   "url": "https://vtv.vn/australia-lo-ngai-lan-song-tan-cong-mang-tiep-dien-100261222204624654.htm",
   "source_id": "vtv",
@@ -109,6 +386,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDQ7JMYVDQUHBI00FM.html?ref=rss",
     "title_orig": "北朝鮮、日本の安保3文書を批判 「列島全体を標的に」と警告"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/trieu-tien-canh-bao-toan-bo-lanh-tho-nhat-ban-co-the-tro-thanh-muc-tieu-100261223063122937.htm",
+    "title_orig": "Triều Tiên cảnh báo 'toàn bộ lãnh thổ Nhật Bản có thể trở thành mục tiêu'"
    }
   ],
   "focus": false,
@@ -620,6 +902,16 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
     "title_orig": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure, homes"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nhieu-tieng-no-vang-ren-khap-kiev-cat-dien-khan-cap-100261223062152534.htm",
+    "title_orig": "Nhiều tiếng nổ vang rền khắp Kiev, cắt điện khẩn cấp"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques"
    }
   ],
   "focus": false,
