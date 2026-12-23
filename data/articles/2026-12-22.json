@@ -1539,6 +1539,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un",
     "title_orig": "El Nino to peak in January, then stay strong: UN"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/sieu-el-nino-dat-cuc-dai-37c-thang-12027-tac-dong-keo-dai-ca-nam-185261223091718462.htm",
+    "title_orig": "Siêu El Nino đạt cực đại 3,7°C tháng 1.2027, tác động kéo dài cả năm"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+    "title_orig": "UN says ‘exceptional’ El Nino will peak in January, then remain strong"
    }
   ],
   "focus": false,
@@ -4268,6 +4278,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf",
     "title_orig": "EU pushes back against new US export controls on AI chips"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/eu-can-nhac-moi-lua-chon-truoc-luat-siet-xuat-khau-chip-cua-my-post1156299.vnp",
+    "title_orig": "EU cân nhắc mọi lựa chọn trước luật siết xuất khẩu chip của Mỹ"
    }
   ],
   "focus": false,
