@@ -1,5 +1,583 @@
 [
  {
+  "id": "f4d5626f8e9f0c01",
+  "url": "https://vtv.vn/tp-ho-chi-minh-phat-hien-3-duong-day-do-trom-gan-4600-tan-chat-thai-xay-dung-100261223151546566.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T09:27:41.873772+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "TP Hồ Chí Minh: Phát hiện 3 đường dây đổ trộm gần 4.600 tấn chất thải xây dựng",
+  "title_vi": "TP Hồ Chí Minh phát hiện 3 đường dây đổ trộm gần 4.600 tấn chất thải xây dựng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Công an TP Hồ Chí Minh đã khởi tố 3 vụ án, 7 bị can liên quan việc đổ, chôn lấp trái phép chất thải xây dựng chưa qua xử lý. Tổng khối lượng được xác định là gần 4.600 tấn. Theo điều tra ban đầu, các đối tượng lợi dụng pháp nhân doanh nghiệp phá dỡ công trình, rồi đổ chất thải vào các khu đất không được cấp phép để giảm chi phí và thu lợi bất chính.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP Hồ Chí Minh",
+   "chất thải xây dựng",
+   "đổ trộm",
+   "khởi tố",
+   "môi trường"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4a6fce5e2516af0",
+  "url": "https://asia.nikkei.com/business/automobiles/thailand-auto-sales-rise-17-on-year-in-november-on-strong-ev-demand",
+  "source_id": "nikkei",
+  "published_at": "2026-12-23T09:27:40.914076+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Thailand auto sales rise 17% on year in November on strong EV demand",
+  "title_vi": "Doanh số ô tô Thái Lan tháng 11 tăng 17% nhờ nhu cầu xe điện mạnh",
+  "summary_vi": "Theo tin của Nikkei Asia đăng ngày 23 tháng 12, doanh số ô tô tại Thái Lan trong tháng 11 tăng 17% so với cùng kỳ năm trước. Động lực là nhu cầu xe điện mạnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Thái Lan",
+   "doanh số ô tô",
+   "xe điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea0611a23f477db9",
+  "url": "https://en.yna.co.kr/view/AEN20261223009100320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-23T09:19:40+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "University students gather in western Seoul in protest of impeachment of chief justice",
+  "title_vi": "Sinh viên Hàn Quốc tập trung tại Seoul phản đối việc luận tội Chánh án Tòa án Tối cao",
+  "summary_vi": "Tối 23 tháng 12, hàng nghìn sinh viên đại học tập trung ở phía tây Seoul, chuẩn bị tuần hành đến Quốc hội để phản đối việc luận tội Chánh án Jo Hee-de. Tính đến 17 giờ 30 giờ địa phương, ban tổ chức cho biết có khoảng 2.500 người tham gia, và dự kiến con số lên khoảng 5.000. Đến nay đã có 24 trường cam kết tham gia. Cảnh sát triển khai khoảng 500 nhân viên để bảo đảm an toàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "sinh viên biểu tình",
+   "Jo Hee-de",
+   "luận tội",
+   "Seoul"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "ba01c4f0d9f30ba2",
+  "url": "https://tass.com/economy/2239797",
+  "source_id": "tass",
+  "published_at": "2026-12-23T09:18:01+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Venezuela signs hydrocarbon agreements with Shell and Eneva",
+  "title_vi": "Venezuela ký các thỏa thuận dầu khí với Shell và Eneva",
+  "summary_vi": "Theo tin của hãng TASS đăng ngày 23 tháng 12, Venezuela đã ký các thỏa thuận hợp tác dầu khí với công ty Shell của Anh và Eneva của Brazil, với sự tham dự của quyền Tổng thống Delcy Rodriguez. Shell sẽ được cấp phép thăm dò và khai thác khí tự nhiên ngoài khơi tại khu vực Plataforma Deltana. Tập đoàn dầu khí nhà nước Venezuela cũng ký thỏa thuận góp vốn khai thác hydrocarbon với Eneva. Chính quyền cho biết mục tiêu là thu hút đầu tư, khôi phục hạ tầng và tăng cường an ninh năng lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Venezuela",
+   "Shell",
+   "Eneva",
+   "Delcy Rodriguez",
+   "dầu khí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cd10da7cdfee13f7",
+  "url": "https://thanhnien.vn/viet-nam-va-nhat-ban-doi-thoai-chinh-sach-quoc-phong-tai-tphcm-185261223154602812.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T09:10:00+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Việt Nam và Nhật Bản đối thoại chính sách quốc phòng tại TP.HCM",
+  "title_vi": "Việt Nam và Nhật Bản đối thoại chính sách quốc phòng tại TP.HCM",
+  "summary_vi": "Chiều 23 tháng 12, tại TP.HCM, Việt Nam và Nhật Bản tổ chức Đối thoại chính sách quốc phòng lần thứ 12. Thượng tướng Nguyễn Trường Thắng và Thứ trưởng Bộ Quốc phòng Nhật Bản Ando Atsushi đồng chủ trì. Phía Việt Nam đề nghị đẩy mạnh hợp tác về công nghiệp quốc phòng, đào tạo và gìn giữ hòa bình Liên Hợp Quốc. Ông Thắng cũng khẳng định Việt Nam kiên trì giải quyết các vấn đề trên biển bằng biện pháp hòa bình, tôn trọng luật pháp quốc tế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "Nhật Bản",
+   "đối thoại quốc phòng",
+   "Nguyễn Trường Thắng",
+   "Biển Đông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "93e98b7d0424b0a6",
+  "url": "https://tass.com/economy/2239793",
+  "source_id": "tass",
+  "published_at": "2026-12-23T09:07:55+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Europe withdraws 43% of gas volumes injected into storage facilities over summer",
+  "title_vi": "Châu Âu đã rút 43% lượng khí đốt bơm vào kho trong mùa hè",
+  "summary_vi": "Theo tính toán của hãng TASS công bố ngày 23 tháng 12, châu Âu đã tiêu thụ 43% lượng khí đốt bơm vào kho trong mùa hè, dù tốc độ rút khí giảm mạnh vào giữa tháng 12 nhờ thời tiết ấm hơn. Lượng rút ròng trong 55 ngày của mùa thu đông vượt 22 tỷ mét khối, cao hơn 36% so với trung bình 5 năm. Tính đến ngày 20 tháng 12, các kho chỉ còn đầy 55,24%, mức thấp nhất vào thời điểm này kể từ khi có số liệu năm 2011.",
+  "category": "kinh-te",
+  "keywords": [
+   "châu Âu",
+   "khí đốt",
+   "kho dự trữ",
+   "năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d7a7c9bede1b7cc9",
+  "url": "https://thanhnien.vn/hanh-trinh-giam-rac-thai-nhua-tu-epr-den-muc-tieu-giam-75-rac-nhua-dai-duong-18526122316071979.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T09:07:00+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Hành trình giảm rác thải nhựa: Từ EPR đến mục tiêu giảm 75% rác nhựa đại dương",
+  "title_vi": "Giảm rác thải nhựa: Từ EPR đến mục tiêu giảm 75% rác nhựa đại dương",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Việt Nam đang bước vào giai đoạn nước rút để giảm 75% rác thải nhựa đại dương vào năm 2030. Hành trình này đi từ cơ chế EPR, tức trách nhiệm mở rộng của nhà sản xuất, đến Luật Bảo vệ môi trường sửa đổi.",
+  "category": "thoi-su",
+  "keywords": [
+   "rác thải nhựa",
+   "EPR",
+   "Luật Bảo vệ môi trường",
+   "đại dương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "26231008b8a2bac1",
+  "url": "https://tass.com/politics/2239791",
+  "source_id": "tass",
+  "published_at": "2026-12-23T09:02:54+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Russian army has contained Ukraine’s Vivaldi operation near Krasny Liman, says DPR head",
+  "title_vi": "Lãnh đạo Donetsk: Nga đã chặn chiến dịch Vivaldi của Ukraine gần Krasny Liman",
+  "summary_vi": "Theo hãng tin TASS ngày 23 tháng 12, ông Denis Pushilin, người đứng đầu Cộng hòa Nhân dân Donetsk, cho biết lực lượng Nga đã kiềm chế được chiến dịch Vivaldi của Ukraine gần Krasny Liman. Ông mô tả giao tranh tại đoạn mặt trận này rất ác liệt. Theo ông, Ukraine đã triển khai các đơn vị được huấn luyện đặc biệt và nhiều máy bay không người lái.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Donetsk",
+   "Krasny Liman",
+   "Denis Pushilin"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "bc4a0218bcccd0c8",
+  "url": "https://www.vietnamplus.vn/ngay-le-giang-sinh-bac-bo-troi-ret-nam-bo-nang-nong-post1156372.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T09:01:38+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Ngày lễ Giáng sinh: Bắc Bộ trời rét, Nam Bộ nắng nóng",
+  "title_vi": "Lễ Giáng sinh: Bắc Bộ trời rét, Nam Bộ ngày nắng",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Bắc Bộ được dự báo trời rét, đêm có thể mưa nhỏ, nhiệt độ thấp nhất từ 14 đến 17 độ C, riêng Hà Nội từ 15 đến 17 độ. Từ Thanh Hóa đến Huế có mưa, trời rét, còn từ Đà Nẵng đến phía đông Lâm Đồng có mưa gián đoạn. Cao nguyên Trung Bộ và Nam Bộ ngày nắng cục bộ, đêm mát, TP.HCM đêm không mưa. Người dân miền Bắc đi chơi đêm Noel nên mang theo áo ấm, khăn quàng.",
+  "category": "thoi-su",
+  "keywords": [
+   "thời tiết",
+   "Giáng sinh",
+   "Bắc Bộ",
+   "không khí lạnh",
+   "Nam Bộ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/mien-bac-ret-dam-dip-le-giang-sinh-nhiet-do-thap-nhat-bao-nhieu-100261223161436011.htm",
+    "title_orig": "Miền Bắc rét đậm dịp Lễ Giáng sinh, nhiệt độ thấp nhất bao nhiêu?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6a16e5104cf08e37",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379100/no-sara-duterte-no-clear-heir-battle-philippines-2028-presidency",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T09:00:10+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "No Sara Duterte, no clear heir: the battle for the Philippines’ 2028 presidency",
+  "title_vi": "Sara Duterte bị bãi nhiệm, cuộc đua tổng thống Philippines 2028 rộng mở",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, việc bà Sara Duterte-Carpio bị bãi nhiệm đã khiến cuộc đua tổng thống Philippines năm 2028 trở nên rộng mở. Giới phân tích cho rằng ngay cả em trai bà, ông Sebastian \"Baste\" Duterte, cũng có thể phải cạnh tranh sít sao. Trong khảo sát tháng 11, bà Sara dẫn trước bà Leni Robredo 15 điểm phần trăm. Còn ông Baste gần như ngang ngửa với bà Robredo và Thượng nghị sĩ Raffy Tulfo trong các giả định riêng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Philippines",
+   "Sara Duterte",
+   "Baste Duterte",
+   "bầu cử 2028",
+   "Leni Robredo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Philippines",
+  "perspectives": null
+ },
+ {
+  "id": "99c7a46075d7e84f",
+  "url": "http://www.asahi.com/articles/ASVDR2S6LVDRUTFL01GM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T09:00:00+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "浜岡原発の審査「拒否」を正式決定 規制委 中部電に長期の追加検査",
+  "title_vi": "Nhật Bản chính thức bác hồ sơ thẩm định nhà máy điện hạt nhân Hamaoka",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Ủy ban Quản lý Hạt nhân Nhật Bản đã chính thức quyết định bác hồ sơ thẩm định nhà máy điện hạt nhân Hamaoka. Công ty Điện lực Chubu cũng sẽ phải chịu đợt kiểm tra bổ sung kéo dài.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "điện hạt nhân Hamaoka",
+   "Điện lực Chubu",
+   "Ủy ban Quản lý Hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0aa57de0d8e7be6c",
+  "url": "https://dantri.com.vn/thoi-su/tau-hang-trong-tai-gan-4000-tan-gay-doi-15-tan-dau-do-chim-ngoai-khoi-20261223152928563.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T08:59:50+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Tàu hàng trọng tải gần 4.000 tấn gãy đôi, 1,5 tấn dầu DO chìm ngoài khơi",
+  "title_vi": "Tàu hàng gãy đôi, chìm ngoài khơi Lâm Đồng cùng khoảng 1,5 tấn dầu",
+  "summary_vi": "Ngày 23 tháng 12, Cảng vụ Hàng hải Bình Thuận cho biết cơ quan chức năng Lâm Đồng đang triển khai xử lý, trục vớt tàu Hưng An 369. Tàu chở 3.602 tấn đá xây dựng đã gãy đôi và chìm ngoài khơi ngày 4 tháng 12, trên tàu còn khoảng 1,5 tấn dầu DO, cả 6 thuyền viên được ngư dân cứu sống. Xác tàu nằm ở khu vực nhiều tàu cá qua lại, có nguy cơ gây tai nạn và rò rỉ dầu. Chủ tàu được yêu cầu lắp báo hiệu, giám sát hiện trường và khẩn trương trục vớt.",
+  "category": "thoi-su",
+  "keywords": [
+   "tàu Hưng An 369",
+   "Lâm Đồng",
+   "tràn dầu",
+   "chìm tàu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5220021b055b9ace",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T08:57:58+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Europe bets on factory know-how in AI robot race against US, China",
+  "title_vi": "Châu Âu đặt cược vào kinh nghiệm nhà máy trong cuộc đua robot AI với Mỹ, Trung",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của hãng Reuters, châu Âu đang đặt cược vào bí quyết sản xuất tại nhà máy trong cuộc đua robot trí tuệ nhân tạo với Mỹ và Trung Quốc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "châu Âu",
+   "robot",
+   "trí tuệ nhân tạo",
+   "Mỹ",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "093c483c38f0b7d0",
+  "url": "https://thanhnien.vn/mot-quan-chuc-bavet-bi-bat-vi-nghi-cho-nhom-lua-dao-truc-tuyen-thue-biet-thu-185261223154608875.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T08:57:00+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Một quan chức Bavet bị bắt vì nghi cho nhóm lừa đảo trực tuyến thuê biệt thự",
+  "title_vi": "Phó thị trưởng Bavet bị bắt vì nghi cho nhóm lừa đảo trực tuyến thuê biệt thự",
+  "summary_vi": "Ngày 23 tháng 12, tờ Khmer Times đưa tin Cơ quan Chống tham nhũng Campuchia đã bắt Phó thị trưởng thành phố Bavet, bà Chuon Sovannary, cùng chồng. Hai người bị cáo buộc cho người nước ngoài liên quan hoạt động lừa đảo trực tuyến thuê một căn biệt thự. Khi đột kích căn nhà hôm 10 tháng 12, lực lượng chức năng phát hiện 7 người nước ngoài và một số máy tính xách tay bị giấu kín. Vợ chồng bà đối mặt các cáo buộc lạm quyền, rửa tiền và tiếp tay cho tội phạm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Campuchia",
+   "Bavet",
+   "lừa đảo trực tuyến",
+   "Chuon Sovannary",
+   "chống tham nhũng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3493258193474a4",
+  "url": "https://dantri.com.vn/kinh-doanh/nguoi-mua-vang-lo-13-tu-dinh-kich-ban-gia-nao-cho-nam-2027-20261223150256081.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T08:55:01+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Người mua vàng lỗ 1/3 từ đỉnh: Kịch bản giá nào cho năm 2027?",
+  "title_vi": "Người mua vàng ở đỉnh lỗ khoảng 1/3, giá vàng năm 2027 ra sao?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá vàng thế giới giảm 16,4% trong 11 tháng đầu năm 2026, khiến người mua gần đỉnh lỗ khoảng một phần ba. Vàng chịu sức ép khi Cục Dự trữ Liên bang Mỹ nâng lãi suất ngày 9 tháng 12 và đồng USD mạnh lên. Các ngân hàng trung ương vẫn mua 675 tấn vàng trong ba quý đầu năm. Cho năm 2027, Citi Research dự báo giá đạt 4.500 USD/ounce vào cuối năm, còn JPMorgan kỳ vọng 4.600 USD/ounce.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "lãi suất",
+   "Hội đồng Vàng Thế giới",
+   "dự báo 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9e64ac5a86fdfcb9",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T08:49:57+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+  "title_vi": "Độc quyền Reuters: Trung Quốc cân nhắc mở rộng hạn chế xuất khẩu đất hiếm vì dự luật chip của Mỹ",
+  "summary_vi": "Theo tin độc quyền của hãng Reuters đăng ngày 23 tháng 12, Trung Quốc đang cân nhắc mở rộng các biện pháp hạn chế xuất khẩu đất hiếm. Các nguồn tin cho biết động thái này nằm trong cuộc đối đầu liên quan đến một dự luật về chip của Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "đất hiếm",
+   "Mỹ",
+   "dự luật chip",
+   "kiểm soát xuất khẩu"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "0fae0b798b3d0bd7",
+  "url": "https://thanhnien.vn/cong-an-tphcm-bat-chu-kenh-tiktok-tam-hoang-phong-sat-185261223153523891.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T08:47:00+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Công an TP.HCM bắt chủ kênh TikTok Tam Hoàng (Phong Sát)",
+  "title_vi": "Công an TP.HCM bắt chủ kênh TikTok Tam Hoàng (Phong Sát)",
+  "summary_vi": "Ngày 23 tháng 12, Công an TP.HCM cho biết đã khởi tố, bắt tạm giam Phạm Hồng Phong, 47 tuổi, chủ tài khoản TikTok Tam Hoàng (Phong Sát). Ông này bị điều tra về hành vi đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông. Theo công an, kênh thường đăng video xây dựng hình tượng \"đại ca giang hồ\", cổ xúy bạo lực và đã có hơn 22.400 người theo dõi.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công an TP.HCM",
+   "TikTok",
+   "giang hồ mạng",
+   "Phạm Hồng Phong"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/khoi-to-chu-tai-khoan-tam-hoang-phong-sat-xay-dung-hinh-tuong-dai-ca-giang-ho-tren-tiktok-post1156371.vnp",
+    "title_orig": "Khởi tố chủ tài khoản Tam Hoàng - Phong Sát xây dựng hình tượng “đại ca giang hồ” trên TikTok"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/khoi-to-bat-giam-tiktoker-tam-hoang-phong-sat-20261223154440702.htm",
+    "title_orig": "Khởi tố, bắt giam TikToker \"Tam Hoàng Phong Sát”"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "386bc755425e5abe",
+  "url": "https://www.vietnamplus.vn/ap-luc-trai-phieu-156000-ty-dong-thi-truong-ma-bat-dong-san-don-co-hoi-moi-post1156369.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T08:46:43+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Áp lực trái phiếu 156.000 tỷ đồng, thị trường M&A bất động sản đón cơ hội mới",
+  "title_vi": "Áp lực trái phiếu 156.000 tỷ đồng mở ra cơ hội M&A bất động sản",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, năm 2027 dự kiến có khoảng 156.000 tỷ đồng trái phiếu bất động sản đáo hạn. Theo đơn vị xếp hạng S&I Ratings, con số này chiếm khoảng 57% tổng giá trị trái phiếu doanh nghiệp đến hạn trong năm. Áp lực trả nợ, cùng sự quan tâm của nhà đầu tư quốc tế, có thể mở ra cơ hội mới cho hoạt động mua bán và sáp nhập bất động sản tại Việt Nam.",
+  "category": "tai-chinh",
+  "keywords": [
+   "trái phiếu bất động sản",
+   "mua bán sáp nhập",
+   "đáo hạn",
+   "S&I Ratings",
+   "Savills"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b5c4e72b7fbd9141",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHcwZ0M3VmE5ZTZvd2pqZ0ZQQ0hBNU5yb2RhaUFvOHdlU05oN1h5UlM2NDVKSWdTaVRPU1BHNGhHWkhZV3p0SElFM05aREZBNWtRcDd1eGxVLU5Ga3BQTFZCeHAtcENQQXY2ejNkSGN1blVjYWZ2ZFc5bFVTTDVLckdVclZUQ0RFU3NfRDdxOWc1anYxWEhRNk1ZSGM3eDFldnZaanhBVHNyWjVzZG9USlBxVjFyR3c?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T08:45:01+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Doanh nghiệp xăng dầu lo thiếu hàng cục bộ nếu bị hạn chế quyền mua bán với nhau",
+  "title_vi": "Doanh nghiệp xăng dầu lo thiếu hàng cục bộ nếu bị hạn chế quyền mua bán với nhau",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, các doanh nghiệp xăng dầu lo ngại có thể thiếu hàng cục bộ nếu quyền mua bán giữa các doanh nghiệp với nhau bị hạn chế.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "doanh nghiệp xăng dầu",
+   "nguồn cung"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2652eedff3c82672",
+  "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T08:42:43+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+  "title_vi": "Bang Florida đưa các nước EU vào danh sách đen vì hạn chế khu định cư Israel",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Al Jazeera, bang Florida của Mỹ đã đưa các nước Liên minh châu Âu vào danh sách đen vì những biện pháp hạn chế đối với khu định cư Israel. Tiêu đề bài báo dẫn lại phản ứng gọi đây là điều \"quá đáng\". Theo Al Jazeera, chính phủ Israel đã thúc đẩy việc mở rộng luật chống tẩy chay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Florida",
+   "Liên minh châu Âu",
+   "khu định cư Israel",
+   "luật chống tẩy chay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Bờ Tây",
+  "perspectives": null
+ },
+ {
+  "id": "08b299b6924eefda",
+  "url": "https://www.vietnamplus.vn/hon-11250-ty-dong-cai-tao-nang-cap-cac-tuyen-quoc-lo-ket-noi-dong-tay-post1156366.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T08:40:46+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Hơn 11.250 tỷ đồng cải tạo, nâng cấp các tuyến quốc lộ kết nối Đông-Tây",
+  "title_vi": "Đà Nẵng đầu tư hơn 11.250 tỷ đồng nâng cấp quốc lộ kết nối Đông - Tây",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, thành phố Đà Nẵng đã quyết định chủ trương đầu tư dự án cải tạo, nâng cấp các quốc lộ kết nối Đông - Tây. Tổng vốn không quá 11.251 tỷ đồng, trong đó ngân sách trung ương bố trí 6.045 tỷ đồng, còn lại từ ngân sách thành phố. Dự án nâng cấp khoảng 150 kilômét của ba quốc lộ 14B, 14G và 40B, thực hiện từ năm 2026 đến 2032.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đà Nẵng",
+   "quốc lộ",
+   "hạ tầng giao thông",
+   "đầu tư công"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "df87e0be3e5cfbb0",
+  "url": "http://www.asahi.com/articles/ASVDR2K14VDRULFA00RM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T08:36:18+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "27年度成長率は1.4% 政府見通し、減税と成長戦略の効果見込む",
+  "title_vi": "Chính phủ Nhật Bản dự báo kinh tế tăng trưởng 1,4% trong tài khóa 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của báo Asahi, chính phủ Nhật Bản dự báo tăng trưởng kinh tế tài khóa 2027 đạt 1,4%. Dự báo này tính đến tác động kỳ vọng từ việc giảm thuế và chiến lược tăng trưởng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "tăng trưởng kinh tế",
+   "giảm thuế",
+   "tài khóa 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0efce45f2d496d9a",
+  "url": "https://www.vietnamplus.vn/bo-y-te-nhanh-chong-xac-minh-vu-gan-200-nguoi-ngo-doc-banh-mi-o-ha-tinh-post1156363.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T08:34:16+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Bộ Y tế: Nhanh chóng xác minh vụ gần 200 người ngộ độc bánh mì ở Hà Tĩnh",
+  "title_vi": "Bộ Y tế yêu cầu khẩn trương xác minh vụ gần 200 người nghi ngộ độc bánh mì ở Hà Tĩnh",
+  "summary_vi": "Ngày 23 tháng 12, Cục An toàn thực phẩm, Bộ Y tế, cho biết đã đề nghị Sở Y tế Hà Tĩnh khẩn trương xác minh và khắc phục vụ nhiều người nhập viện nghi ngộ độc sau khi ăn bánh mì. Theo báo cáo ngày 21 tháng 12, gần 200 người đã nhập viện, liên quan một cửa hàng ở thôn Trường Xuân, xã Đức Minh, và số ca vẫn tiếp tục tăng. Cục yêu cầu tập trung điều trị, truy xuất nguồn gốc thực phẩm, lấy mẫu xét nghiệm và xử lý nghiêm vi phạm nếu có. Người từng ăn bánh mì tại đây mà có triệu chứng cần báo ngay cho cơ sở y tế.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Hà Tĩnh",
+   "ngộ độc bánh mì",
+   "Cục An toàn thực phẩm",
+   "Bộ Y tế"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Ngộ độc bánh mì Hà Tĩnh",
+  "perspectives": null
+ },
+ {
+  "id": "6f50cd2849287fff",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-israel-khong-con-can-vien-tro-quan-su-tu-my-20261223152206641.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T08:33:32+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Tổng thống Donald Trump: Israel không còn cần viện trợ quân sự từ Mỹ",
+  "title_vi": "Tổng thống Trump: Israel không còn cần viện trợ quân sự từ Mỹ",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Mỹ), sau khi hội đàm với tân Thủ tướng Israel Gadi Eisenkot tại Florida, Tổng thống Donald Trump nói Israel không còn mong đợi và cũng không cần viện trợ quân sự của Mỹ nữa. Ông khẳng định quan hệ an ninh chặt chẽ giữa hai nước vẫn tiếp tục. Về Iran, ông Trump cho biết Mỹ chưa có kế hoạch hành động ngay, nhưng không loại trừ nối lại hoạt động quân sự nếu Tehran không thực sự nhượng bộ. Ông cũng nói sẽ ủng hộ Israel xử lý Hamas nếu nhóm này không chịu hạ vũ khí.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Israel",
+   "Gadi Eisenkot",
+   "viện trợ quân sự",
+   "Iran"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": null
+ },
+ {
+  "id": "63798b8e342711e3",
+  "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T08:33:21+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+  "title_vi": "Người Công giáo phải di dời ở Gaza chuẩn bị đón Giáng sinh giữa đổ nát",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Al Jazeera, Nhà thờ Thánh Gia là nơi trú ẩn và gìn giữ truyền thống cho người theo đạo Cơ Đốc ở Gaza trong mùa Giáng sinh năm nay. Họ chuẩn bị đón lễ giữa sự tàn phá của chiến tranh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Giáng sinh",
+   "Nhà thờ Thánh Gia",
+   "người Cơ Đốc"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
   "id": "24fbe56a245bbf1c",
   "url": "https://vtv.vn/lui-thoi-diem-tang-gia-dich-vu-su-dung-duong-bo-tai-5-tuyen-cao-toc-bot-100261223114203012.htm",
   "source_id": "vtv",
@@ -237,9 +815,38 @@
    "giá xăng dầu"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
+    "title_orig": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "63d05cb0685ddc44",
+  "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-23T08:25:00+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
+  "title_vi": "Quan hệ Ấn Độ - Bangladesh lạnh đi khi bà Sheikh Hasina tính hồi hương",
+  "summary_vi": "Theo bản tin ngày 23 tháng 12 của đài DW, cựu Thủ tướng Bangladesh Sheikh Hasina cho biết sẽ trở về nước trong khoảng từ ngày 25 đến 27 tháng 12. Kế hoạch này khiến Bangladesh đặt trong tình trạng cảnh giác, còn quan hệ với Ấn Độ trở nên lạnh nhạt. Cũng theo bản tin, công tác cứu hộ vẫn tiếp diễn sau vụ nổ mỏ than Chinakuri ở bang Tây Bengal, Ấn Độ, xảy ra ngày 13 tháng 12. Chính phủ Ấn Độ ngày 22 tháng 12 cho biết có 58 người mất tích kể từ vụ nổ và đã tìm thấy 36 thi thể.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sheikh Hasina",
+   "Bangladesh",
+   "Ấn Độ",
+   "mỏ than Chinakuri",
+   "Tây Bengal"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Bangladesh",
   "perspectives": null
  },
  {
@@ -264,6 +871,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
     "title_orig": "Hezbollah steps up anti-government protests in Lebanon"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html",
+    "title_orig": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport"
    }
   ],
   "focus": false,
@@ -319,6 +931,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXBrcDJBSzhMd1pxSnd2RXItbTlERWNHcWVNTlltc0Z1SU92QllkbGJwTGpta3BOTnoxWmcxNWw2SUVRRnZ4SzFJcVl0d1Z1NGxuc1pWUTQyYm9Nc014Ui1DNTRyS181VWtvWE54RmpNMVNpU0p5S1g1NWV0aDBVSEJsQ2NhaEZZUWRhaUpjODVjbHJIaTR1dEZlRDRSY2hhYnNfakxxQk5ZTlpoOXBHS1FraDJFczA?oc=5",
     "title_orig": "Serbia's Student List names former central banker as PM-designate, N1 news says"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/serbien-studentenbewegung-benennt-ex-banker-dejan-soskic-als-regierungschef-a-3d8601a6-f84f-42ee-ad8c-7aa8978c007c#ref=rss",
+    "title_orig": "Serbien: Studentenbewegung benennt Ex-Banker Dejan Šoškić als Regierungschef"
    }
   ],
   "focus": false,
@@ -503,6 +1120,28 @@
     "title_orig": "Thường trực Ban Bí thư yêu cầu nâng tầm công tác tham mưu dân vận, mặt trận năm 2027"
    }
   ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6f81820ff06ad886",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDRESDd5eUV0R2doUlJ1Wm15aHRFSUtyanFJNzJhWG1wLXNBSXc5a0o0b2JpOHlVOTZVbURIbVlTdm12bldXdWdqckFZNVM1TmhfV09YcFNDYlhhM0pIOEZrdXNEQlkyY0l6RHFtdmlQcmp3OHppWm8zRDBwOGMtU3E2X01rQy15WkdCN1dPXy0wNmV4NUhjMmVxck1YQmpDY2wzUS1VRGdGZw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T07:33:09+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "German minister urges TikTok to open European ownership talks",
+  "title_vi": "Bộ trưởng Đức thúc TikTok mở đàm phán về sở hữu tại châu Âu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, một bộ trưởng Đức đã kêu gọi TikTok mở các cuộc đàm phán về quyền sở hữu tại châu Âu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Đức",
+   "TikTok",
+   "châu Âu",
+   "quyền sở hữu"
+  ],
+  "importance": 5,
+  "related": [],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -703,7 +1342,13 @@
    "Phạm Anh Tuấn"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/nguoi-nhieu-tai-khoan-ngan-hang-co-the-phai-doi-chieu-thong-tin-xac-minh-dong-tien-100261223161841935.htm",
+    "title_orig": "Người nhiều tài khoản ngân hàng có thể phải đối chiếu thông tin, xác minh dòng tiền"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -950,6 +1595,29 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "882ae0447a7f43c6",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXBPYUR1bW5OQ1BkQlV5dUNXRUg2VzJkTzMxWmVSdTBXSmpRTFo1a19FRHJUVVA1MVlFenN3dm9YWVA0YjBPd3RtOEdZakx4OE8zaVJmSEtvTUwySFpQdERUSk5Odm5Ya0dVTnZObXY2b0tGLVF3Yy00OVJKa1VweVhzRTZlVkJxbmZJblRrOXNHaENNOWlrSTlVeDNFLWx1anZsVkx6OFJiQmZBbkljRGNBRV9oMXl0TVRtTEd4YWdSQ0ZIeFE?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-23T06:33:42+00:00",
+  "fetched_at": "2026-12-23T09:27:40.914076+00:00",
+  "title_orig": "El Niño drought deepens in Pacific islands, prompting Australia, NZ to send aid",
+  "title_vi": "Hạn hán do El Nino trầm trọng ở các đảo Thái Bình Dương, Úc và New Zealand viện trợ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, hạn hán do hiện tượng El Nino đang ngày càng nghiêm trọng tại các đảo quốc Thái Bình Dương. Tình hình này khiến Úc và New Zealand gửi hàng viện trợ.",
+  "category": "the-gioi",
+  "keywords": [
+   "El Nino",
+   "hạn hán",
+   "Thái Bình Dương",
+   "Úc",
+   "New Zealand"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
   "perspectives": null
  },
  {
@@ -1661,7 +2329,13 @@
    "thị trường năng lượng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+    "title_orig": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
