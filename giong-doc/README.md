@@ -65,6 +65,7 @@ Văn bản dài được tự chia theo dòng và theo câu, nghỉ `nghi_giay` 
 - Tốc độ tham khảo: laptop Core i5 đời 3 (2012) mất khoảng 40 giây cho một câu, gồm cả nạp mô hình; máy chủ GitHub nhanh hơn. Đọc nhiều câu thì nên gọi `doc()` trong cùng một lần chạy Python để chỉ nạp mô hình một lần.
 
 - Lần đầu chạy chậm (cài thư viện + tải mô hình, vài phút). Các lần sau nạp mô hình khoảng 10 giây, mỗi câu ngắn đọc vài giây trên CPU.
-- Muốn cài sẵn thay vì để file tự cài: `pip install vieneu==3.8.7 lameenc`.
+- Muốn cài sẵn thay vì để file tự cài: `pip install vieneu==3.8.7 lameenc tokenizers==0.23.3 sea-g2p==0.11.0`.
 - Trên GitHub Actions nên lưu bộ nhớ đệm thư mục `~/.cache/huggingface` để không tải lại mô hình mỗi lần chạy.
+- Gặp lỗi `'tokenizers.Tokenizer' object has no attribute 'encode'`: máy đang có tokenizers 1.0 trở lên, chạy `pip install tokenizers==0.23.3`.
 - Phiên bản thư viện được ghim (`vieneu==3.8.7`) để không bị vỡ khi thư viện ra bản mới; muốn nâng cấp thì sửa dòng `THU_VIEN` trong file.
