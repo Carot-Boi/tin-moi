@@ -1,5 +1,473 @@
 [
  {
+  "id": "8897847cb3493b97",
+  "url": "https://www.lemonde.fr/international/article/2026/12/23/au-soudan-du-sud-115-personnes-tuees-apres-un-vol-de-betail_6824866_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-23T11:22:59+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Au Soudan du Sud, 115 personnes tuées après un vol de bétail",
+  "title_vi": "Nam Sudan: 115 người thiệt mạng sau một vụ trộm gia súc",
+  "summary_vi": "Theo tin của báo Le Monde đăng ngày 23 tháng 12, 115 người đã thiệt mạng tại Nam Sudan sau một vụ trộm gia súc. Đây là quốc gia non trẻ nhất thế giới, độc lập từ năm 2011 và đang bị chia rẽ bởi nhiều xung đột chính trị, sắc tộc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "trộm gia súc",
+   "xung đột sắc tộc",
+   "thương vong"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6eee19ba4720b12b",
+  "url": "https://tass.com/economy/2239929",
+  "source_id": "tass",
+  "published_at": "2026-12-23T11:18:40+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "OPEC+ countries continue consultations on assessing production capacities — Novak",
+  "title_vi": "Nga: OPEC+ tiếp tục tham vấn về đánh giá năng lực sản xuất dầu",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026, Phó Thủ tướng Nga Alexander Novak cho biết các nước OPEC+, gồm Tổ chức Các nước Xuất khẩu Dầu mỏ và các đối tác, vẫn đang tham vấn về năng lực sản xuất bền vững tối đa của từng nước. Đây là cơ sở để tính hạn ngạch riêng cho năm 2027. Các nước thống nhất không công bố ước tính sơ bộ trước khi có quyết định về hạn ngạch. Năng lực sản xuất tối đa dự kiến được phê duyệt tại hội nghị bộ trưởng vào tháng 6.",
+  "category": "kinh-te",
+  "keywords": [
+   "OPEC+",
+   "Alexander Novak",
+   "hạn ngạch dầu mỏ",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9083a5d415a0beba",
+  "url": "https://en.yna.co.kr/view/AEN20261223009300320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-23T11:12:50+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Fitch maintains S. Korea's rating at 'AA-' with stable outlook",
+  "title_vi": "Fitch giữ nguyên xếp hạng tín nhiệm Hàn Quốc ở mức AA-",
+  "summary_vi": "Ngày 23 tháng 12, tổ chức xếp hạng tín nhiệm toàn cầu Fitch Ratings cho biết đã giữ nguyên xếp hạng quốc gia của Hàn Quốc ở mức AA trừ, triển vọng ổn định. Đây là bậc cao thứ tư trong thang xếp hạng quốc gia của Fitch. Hàn Quốc được giữ mức này từ tháng 9 năm 2012, khi được nâng một bậc từ A cộng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Fitch Ratings",
+   "Hàn Quốc",
+   "xếp hạng tín nhiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "081c9bdfbd9ffa23",
+  "url": "https://tass.com/economy/2239921",
+  "source_id": "tass",
+  "published_at": "2026-12-23T11:11:31+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Russian oil production volumes fluctuate due to refinery repairs — Novak",
+  "title_vi": "Nga: Sản lượng dầu biến động do các nhà máy lọc dầu dừng để sửa chữa",
+  "summary_vi": "Ngày 23 tháng 12, Phó Thủ tướng Nga Alexander Novak cho biết sản lượng dầu đang biến động do các nhà máy lọc dầu phải dừng để sửa chữa, trong khi công suất xuất khẩu đã được dùng tối đa. Theo ông, sản lượng sẽ tăng khi các nhà máy hoạt động trở lại.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "nhà máy lọc dầu",
+   "sản lượng dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e0770377c61d58e1",
+  "url": "https://tass.com/economy/2239925",
+  "source_id": "tass",
+  "published_at": "2026-12-23T11:09:14+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Russia to increase oil production in December — Novak",
+  "title_vi": "Nga cho biết sản lượng dầu tháng 12 sẽ tăng so với tháng 11",
+  "summary_vi": "Ngày 23 tháng 12, Phó Thủ tướng Nga Alexander Novak cho biết sản lượng dầu của nước này trong tháng 12 sẽ cao hơn tháng 11, nhưng từ chối công bố số liệu tháng 11. Theo ông, sản lượng cả năm 2026 đạt khoảng 494 triệu tấn, so với khoảng 512 triệu tấn năm 2025, tức có thể giảm khoảng 3,5%. Theo Tổ chức Các nước Xuất khẩu Dầu mỏ (OPEC), sản lượng của Nga trong tháng 11 giảm 218.000 thùng mỗi ngày, còn 8,488 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "sản lượng dầu",
+   "OPEC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ca69a49f0fd5ac1d",
+  "url": "https://thanhnien.vn/ngay-277-hang-nam-ca-nuoc-cung-thuc-hien-mot-phut-tuong-niem-cac-bac-tien-nhan-185261223140910185.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T11:09:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Ngày 27.7 hằng năm, cả nước cùng thực hiện một phút tưởng niệm các bậc tiền nhân",
+  "title_vi": "Ngày 27/7 hằng năm, cả nước cùng dành một phút tưởng niệm các bậc tiền nhân",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Ban Tuyên giáo Trung ương đã hướng dẫn thực hiện kết luận của Bộ Chính trị về việc tri ân tiền nhân, anh hùng dân tộc, thương binh, liệt sĩ và người có công. Ngày 27 tháng 7 có tên mới là Ngày Tổ quốc tri ân và Ngày Thương binh, liệt sĩ. Vào 20 giờ ngày này hằng năm, cả nước cùng thực hiện một phút tưởng niệm chung. Các gia đình được vận động thắp một ngọn nến trước hiên nhà.",
+  "category": "thoi-su",
+  "keywords": [
+   "ngày 27/7",
+   "tri ân",
+   "thương binh liệt sĩ",
+   "Ban Tuyên giáo Trung ương"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50b498ec1780471c",
+  "url": "https://thanhnien.vn/thi-lop-10-tphcm-2027-co-3-mon-bat-buoc-de-xuat-mon-thu-3-la-ngoai-ngu-185261223175327864.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T11:08:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Thi lớp 10 TP.HCM 2027 có 3 môn bắt buộc, đề xuất môn thứ 3 là ngoại ngữ",
+  "title_vi": "TP.HCM đề xuất ngoại ngữ là môn thi thứ ba vào lớp 10 năm học 2027-2028",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026, lãnh đạo Sở Giáo dục và Đào tạo TP.HCM cho biết ngày 24 tháng 12, Sở sẽ báo cáo Ủy ban nhân dân thành phố phương án tuyển sinh lớp 10 năm học 2027-2028. Ba môn thi bắt buộc được đề xuất là toán, ngữ văn và ngoại ngữ; báo Dân Trí đưa tin môn thứ ba dự kiến là tiếng Anh. Lớp chuyên sẽ thi thêm môn chuyên tương ứng. Sở cũng dự báo số học sinh lớp 9 dự thi lớp 10 sẽ tăng mạnh.",
+  "category": "thoi-su",
+  "keywords": [
+   "thi lớp 10",
+   "TP.HCM",
+   "ngoại ngữ",
+   "tuyển sinh 2027"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/tphcm-du-kien-chon-tieng-anh-la-mon-thi-thu-ba-vao-lop-10-20261223175257230.htm",
+    "title_orig": "TPHCM dự kiến chọn tiếng Anh là môn thi thứ ba vào lớp 10"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "298949cbd00f744f",
+  "url": "https://tass.com/economy/2239919",
+  "source_id": "tass",
+  "published_at": "2026-12-23T11:05:14+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Russia sees potential for global oil demand growth in 2027 — Novak",
+  "title_vi": "Nga thấy nhu cầu dầu toàn cầu còn tiềm năng tăng trong năm 2027",
+  "summary_vi": "Ngày 23 tháng 12, Phó Thủ tướng Nga Alexander Novak nhận định nhu cầu dầu toàn cầu có tiềm năng tăng trong năm 2027, nhưng hiện khó dự báo thị trường sẽ thiếu hay thừa cung. Theo ông, thị trường vẫn đang thiếu hụt dù đã phục hồi một phần, và các vấn đề quanh eo biển Hormuz vẫn tiếp diễn. Tổ chức Các nước Xuất khẩu Dầu mỏ (OPEC) dự báo nhu cầu dầu thế giới năm 2027 tăng khoảng 2,6 triệu thùng mỗi ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "nhu cầu dầu",
+   "OPEC",
+   "eo biển Hormuz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "062b29381e9a2e8b",
+  "url": "https://tass.com/economy/2239915",
+  "source_id": "tass",
+  "published_at": "2026-12-23T11:04:56+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Russia may return to exporting gasoline in future — Novak",
+  "title_vi": "Nga có thể xuất khẩu xăng trở lại nếu thị trường ổn định",
+  "summary_vi": "Ngày 23 tháng 12, Phó Thủ tướng Nga Alexander Novak cho biết sau tháng 1 năm 2027, nước này có thể tiếp tục nhập xăng hoặc xuất khẩu trở lại nếu thị trường ổn định. Lệnh cấm tạm thời xuất khẩu xăng, dầu diesel, nhiên liệu hàng hải và dầu khí đốt (gasoil) có hiệu lực đến ngày 31 tháng 1 năm 2027. Việc có gia hạn hay không sẽ được quyết định vào giữa tháng 1. Riêng hạn chế xuất khẩu nhiên liệu máy bay kéo dài đến ngày 31 tháng 3 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "xuất khẩu xăng",
+   "cấm xuất khẩu nhiên liệu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ee263bc0bf277e3c",
+  "url": "https://www.scmp.com/news/china/science/article/3379148/china-rolls-out-photon-counting-ct-scanner-cuts-radiation-90",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T11:01:05+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "China rolls out photon-counting CT scanner that cuts radiation by up to 90%",
+  "title_vi": "Trung Quốc đưa ra máy chụp CT đếm photon giảm tới 90% lượng bức xạ",
+  "summary_vi": "Ngày 20 tháng 12, ba máy chụp cắt lớp CT do Trung Quốc tự phát triển đã rời công ty Neusoft Medical Systems để đến các bệnh viện ở Liêu Ninh, Chiết Giang và Ninh Hạ. Loại máy này có thể giảm tới 90% lượng tia X mà bệnh nhân phải chịu. Với đợt giao hàng này, số đơn đặt mua thương mại máy CT của Neusoft Medical đã vượt 10 kể từ khi được phê duyệt lâm sàng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "Neusoft Medical",
+   "máy chụp CT",
+   "bức xạ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f47be0854e3fabf3",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379120/why-indias-balancing-act-iran-just-got-easier-netanyahu-out",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T11:00:06+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Why India’s balancing act on Iran just got easier with Netanyahu out",
+  "title_vi": "Israel đổi thủ tướng, Ấn Độ có thêm dư địa hàn gắn quan hệ với Iran",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giới phân tích cho rằng việc Israel thay thủ tướng có thể giúp Ấn Độ dễ hàn gắn quan hệ với Iran mà không ảnh hưởng đến quan hệ gần gũi với Israel. Ông Benjamin Netanyahu từng chủ trương lật đổ giới lãnh đạo Iran và nhiều lần thúc ép leo thang. Người kế nhiệm là ông Gadi Eisenkot, nhậm chức ngày 10 tháng 12. Ngày 22 tháng 12, Tổng thống Mỹ Donald Trump thông báo ông Eisenkot chưa có kế hoạch trước mắt về việc tiếp tục tấn công quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Iran",
+   "Israel",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "c8efbffb0195d276",
+  "url": "https://www.vietnamplus.vn/dua-he-thong-thuong-vu-tro-thanh-luc-luong-ket-noi-chien-luoc-phat-trien-kinh-te-post1156404.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T10:58:47+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Đưa hệ thống thương vụ trở thành lực lượng kết nối chiến lược phát triển kinh tế",
+  "title_vi": "Đưa hệ thống thương vụ thành lực lượng kết nối chiến lược phát triển kinh tế",
+  "summary_vi": "Chiều 23 tháng 12, tại Hà Nội, Bộ Công Thương tổ chức phiên toàn thể Hội nghị Tham tán thương mại năm 2026, với sự chỉ đạo của Phó Thủ tướng Thường trực Phạm Gia Túc. Kim ngạch xuất nhập khẩu năm 2026 dự kiến đạt kỷ lục khoảng 1.255 tỷ USD, trong đó xuất khẩu tăng trên 31%. Năm 2027, mục tiêu là kinh tế tăng trưởng từ 10% trở lên và xuất khẩu tăng trên 15%. Hệ thống thương vụ được yêu cầu chủ động dự báo, kết nối thị trường và hỗ trợ thực thi chiến lược phát triển ngành.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Công Thương",
+   "thương vụ",
+   "xuất nhập khẩu",
+   "Phạm Gia Túc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ced2ae7109ae3cb9",
+  "url": "https://www.vietnamplus.vn/el-nino-co-kha-nang-dat-cuong-do-manh-nhat-vao-thang-12027-post1156403.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T10:48:46+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "El Nino có khả năng đạt cường độ mạnh nhất vào tháng 1/2027",
+  "title_vi": "El Nino có khả năng đạt cường độ mạnh nhất từ nay đến tháng 1/2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, hiện tượng El Nino có khả năng đạt đỉnh trong khoảng từ nay đến tháng 1 năm 2027, rồi suy yếu dần trong giai đoạn tháng 3 đến tháng 5. Ông Mai Văn Khiêm, Phó Cục trưởng Cục Khí tượng Thủy văn, cho biết tác động của nó có thể còn kéo dài. Nửa đầu năm 2027, nguy cơ nổi bật là nắng nóng, hạn hán, thiếu nước và xâm nhập mặn. Nam Trung Bộ, Tây Nguyên và Đồng bằng sông Cửu Long cần đặc biệt lưu ý.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "hạn hán",
+   "xâm nhập mặn",
+   "Mai Văn Khiêm"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null
+ },
+ {
+  "id": "8e9ccf823e9257a8",
+  "url": "http://www.asahi.com/articles/ASVDR0VC5VDRUTFK010M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T10:46:33+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "【まとめてわかる】衆院議員の定数削減法が成立、何がどう変わるのか",
+  "title_vi": "Nhật Bản thông qua luật cắt giảm số ghế Hạ viện",
+  "summary_vi": "Theo tin của báo Asahi đăng ngày 23 tháng 12, luật cắt giảm số nghị sĩ Hạ viện Nhật Bản đã được thông qua.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Hạ viện",
+   "cắt giảm ghế nghị sĩ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2530f5743a4ad769",
+  "url": "http://www.asahi.com/articles/ASVDR3FQBVDRUHBI03BM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T10:45:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "「三権分立を守れ」 韓国学生の抗議拡大、最高裁長官の弾劾に反発",
+  "title_vi": "Sinh viên Hàn Quốc mở rộng biểu tình phản đối luận tội Chánh án Tòa án Tối cao",
+  "summary_vi": "Theo tin của báo Asahi đăng ngày 23 tháng 12, sinh viên Hàn Quốc đang mở rộng phong trào phản đối việc luận tội Chánh án Tòa án Tối cao. Họ kêu gọi bảo vệ nguyên tắc tam quyền phân lập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "sinh viên biểu tình",
+   "Chánh án Tòa án Tối cao",
+   "luận tội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "01391b4d127dfebd",
+  "url": "https://thanhnien.vn/tao-thuan-loi-voi-nguoi-nuoc-ngoai-den-viet-nam-kham-chua-benh-185261222095714975.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T10:41:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Tạo thuận lợi với người nước ngoài đến Việt Nam khám, chữa bệnh",
+  "title_vi": "Tạo thuận lợi cho người nước ngoài đến Việt Nam khám, chữa bệnh",
+  "summary_vi": "Ngày 19 tháng 12, Chính phủ phê duyệt đề án phát triển du lịch y tế giai đoạn 2026 – 2030. Nhiều địa phương như Hà Nội, TP.HCM, Đà Nẵng, Khánh Hòa và Phú Quốc được chọn để phát triển điểm đến du lịch y tế trọng điểm. Đề án yêu cầu rà soát, đề xuất hoàn thiện chính sách thị thực và cư trú cho người nước ngoài đến khám, chữa bệnh và người chăm sóc đi cùng. Mục tiêu đến năm 2030 có ít nhất 20 bệnh viện đạt chứng nhận chất lượng quốc tế.",
+  "category": "suc-khoe",
+  "keywords": [
+   "du lịch y tế",
+   "Chính phủ",
+   "thị thực",
+   "Bộ Y tế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8063f6c120fcb2f8",
+  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T10:39:05+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Israeli attacks kill at least five people in Gaza",
+  "title_vi": "Israel tấn công ở Gaza, ít nhất 5 người thiệt mạng",
+  "summary_vi": "Theo tin của Al Jazeera đăng ngày 23 tháng 12, các cuộc tấn công của Israel tại Gaza đã làm ít nhất 5 người thiệt mạng. Trong số đó có Muhammed Fathi al-Hafi, người dự kiến tổ chức lễ đính hôn trong tuần này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "không kích",
+   "thương vong"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "fcaf689646a29049",
+  "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-manh-tran-ve-dip-noel-mien-bac-co-noi-duoi-5-do-c-20261223171833987.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T10:33:50+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Không khí lạnh mạnh tràn về dịp Noel, miền Bắc có nơi dưới 5 độ C",
+  "title_vi": "Không khí lạnh mạnh tràn về dịp Giáng sinh, miền Bắc có nơi dưới 5 độ C",
+  "summary_vi": "Chiều 23 tháng 12 năm 2026, cơ quan khí tượng cho biết một đợt không khí lạnh mạnh sẽ ảnh hưởng đến miền Bắc từ đêm 24 tháng 12. Từ đêm 25 đến sáng 28 tháng 12, Bắc Bộ và Bắc Trung Bộ có thể rét đậm, vùng núi phía Bắc rét hại, có nơi dưới 5 độ C. Hà Nội có thể xuống 9 độ C. Miền Trung có mưa to, nhiều vùng biển có gió mạnh, sóng lớn.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "rét đậm rét hại",
+   "miền Bắc",
+   "mưa lớn miền Trung"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d02c93e96347fc6e",
+  "url": "https://dantri.com.vn/the-gioi/ukraine-xay-dung-ham-doi-muoi-bang-xuong-khong-nguoi-lai-20261223150847761.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T10:31:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Ukraine xây dựng \"hạm đội muỗi” bằng xuồng không người lái",
+  "title_vi": "Ukraine xây dựng \"hạm đội muỗi\" bằng xuồng không người lái",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Ukraine đang phát triển các biên đội xuồng không người lái gắn radar, được gọi là \"hạm đội muỗi\". Mục tiêu là tăng cường lưới phòng không và bảo vệ tàu thương mại trên biển Đen. Theo ông Oleg Pryimenko, giám đốc kỹ thuật công ty Global Saling, các biên đội có thể phát hiện, theo dõi và tấn công mục tiêu trên không lẫn trên mặt nước. Ông cho biết hệ thống vẫn cần tinh chỉnh và thử nghiệm thực chiến thêm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "xuồng không người lái",
+   "biển Đen",
+   "phòng không"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "be29026a5e219f8c",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNFdWc0NmRmJzLXBfbl9Uek5XREZPYldjOW14dkJmeGx3aENpX1JObGZBSUJkT1lfbUVmQ0ktV2xsNW1FWTFDa2g4bTNHbmZ1UkE0Z2FuaWh5b01nSnVxeHhfQ3hEenVnek1ZUFJ0WTRkdlc1dkh1QUNodlVIRXF6VFNSamNURXdOV2p6UHVVT0RBNWFFUy1sNlFjV0VvbzRJaDlHTDVWaWhuWHhKUDV1UkdMb0xPMnM4LTFoaVZEdVh2N1BYazlfYXF1enNZeVp4R2NOb0hKdmplQ2t0ek1MOWkteWRKSEpLakFjNzBJbkpvVTkwVFFF?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T10:30:26+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 23/12: E10 RON95 và E5 RON92 chính thức về bờ, Diesel về mốc rẻ khó tin, giá đầy bình xe máy Suzuki",
+  "title_vi": "Giá xăng dầu ngày 23/12: cập nhật xăng E10 RON95, E5 RON92 và dầu diesel",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026 có tin cập nhật giá xăng E10 RON95, xăng E5 RON92 và dầu diesel trong nước. Theo tiêu đề bài báo, giá dầu diesel đã về mức thấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E10 RON95",
+   "E5 RON92",
+   "dầu diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "69b91213ae743220",
+  "url": "https://thanhnien.vn/chinh-phu-yeu-cau-ap-dung-ngay-co-che-dac-thu-cho-du-lich-tu-dau-nam-2027-185261223172635685.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T10:30:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Chính phủ yêu cầu áp dụng ngay cơ chế đặc thù cho du lịch từ đầu năm 2027",
+  "title_vi": "Chính phủ yêu cầu triển khai ngay cơ chế đặc thù phát triển du lịch từ đầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Thủ tướng Chính phủ đã ban hành kế hoạch triển khai Nghị quyết 59 của Quốc hội về cơ chế đặc thù phát triển du lịch. Nghị quyết có hiệu lực từ ngày 1 tháng 1 năm 2027 đến hết năm 2036. Kế hoạch đặt ra các mốc tiến độ cho nhiều nội dung, như hỗ trợ đường bay, tiêu thụ sản phẩm OCOP, tức chương trình mỗi xã một sản phẩm, và thử nghiệm có kiểm soát mô hình kinh doanh mới.",
+  "category": "kinh-te",
+  "keywords": [
+   "du lịch",
+   "Nghị quyết 59",
+   "Thủ tướng Chính phủ",
+   "cơ chế đặc thù"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "405a461f60b44579",
   "url": "https://vtv.vn/viet-nam-du-kien-co-hon-82-trieu-tan-gao-hang-hoa-phuc-vu-xuat-khau-100261223105709874.htm",
   "source_id": "vtv",
@@ -167,6 +635,28 @@
   "perspectives": null
  },
  {
+  "id": "89343df5b481d545",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcG1JMmV5eDZ5Wk02ZTk1Y1hGRFZ5TTR0NE1XdHJ1NjA4MUVZZzVyelRTZmxwZlVjZDVFMUJGb09MRDlHQXk4RFlablN6Qkp1al80eXJPcmxseDdQcmx1NkVjeW91bmxIcF9vOVpDbVU2TzN3a0ZxZjMzam1UWlNPczdwTnZNcTBDTHR4ajRaT3VSQ2Z1WnZGYzdOdWtEODg2VTdXbGtNWWJ0Zmo2dzYyUjFSaGFFdGFUdjBxVEZtM2t1elFCQ04wWFA4RXpGLTZDcDlIalNLSUhYUDFBVXdLU1Zwaw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T10:27:00+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Bộ Công Thương phê duyệt Đề cương lập điều chỉnh Quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt quốc gia",
+  "title_vi": "Bộ Công Thương duyệt đề cương điều chỉnh quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Bộ Công Thương đã phê duyệt đề cương lập điều chỉnh quy hoạch hạ tầng dự trữ, cung ứng xăng dầu và khí đốt quốc gia.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Công Thương",
+   "xăng dầu",
+   "khí đốt",
+   "quy hoạch dự trữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "578b9a023c57a1ca",
   "url": "https://tass.com/economy/2239889",
   "source_id": "tass",
@@ -186,6 +676,93 @@
   "related": [],
   "focus": true,
   "story": "Khủng hoảng nhiên liệu Nga",
+  "perspectives": null
+ },
+ {
+  "id": "f0eb4b32e1d35082",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-post1156401.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T10:26:21+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì phiên họp thứ hai Ban Chỉ đạo Trung ương về hoàn thiện thể chế và thực thi pháp luật",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì họp Ban Chỉ đạo về hoàn thiện thể chế và thực thi pháp luật",
+  "summary_vi": "Chiều 23 tháng 12 năm 2026, tại Hà Nội, Ban Chỉ đạo Trung ương về hoàn thiện thể chế và thực thi pháp luật họp phiên thứ hai. Tổng Bí thư, Chủ tịch nước Tô Lâm, Trưởng Ban Chỉ đạo, chủ trì phiên họp.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "hoàn thiện thể chế",
+   "thực thi pháp luật"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6cb230e3906700c4",
+  "url": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-23T10:25:07+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "La NASA improvisa una reparación navideña de emergencia: los astronautas intentarán arreglar la avería desde el exterior de la Estación Espacial",
+  "title_vi": "NASA gấp rút tổ chức đi bộ ngoài không gian để sửa sự cố trên trạm ISS dịp Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, hệ thống làm mát trên Trạm Vũ trụ Quốc tế gặp sự cố, buộc Cơ quan Hàng không Vũ trụ Mỹ (NASA) sửa chữa khẩn cấp. Các phi hành gia sẽ thử khắc phục từ bên ngoài trạm bằng một chuyến đi bộ ngoài không gian, vốn thường phải chuẩn bị trước nhiều tuần.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "NASA",
+   "Trạm Vũ trụ Quốc tế",
+   "phi hành gia",
+   "đi bộ ngoài không gian"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e2193a7bcec1acdc",
+  "url": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-23T10:25:07+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "RTVE ratifica su retirada de Eurovisión 2027",
+  "title_vi": "Đài truyền hình Tây Ban Nha xác nhận rút khỏi Eurovision 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, đài phát thanh truyền hình công Tây Ban Nha RTVE đã xác nhận rút khỏi cuộc thi âm nhạc Eurovision 2027 vì không muốn chung sân khấu với Israel. Hội đồng quản trị đài thông qua quyết định với 10 thành viên ủng hộ không tham gia, 5 người muốn tham gia.",
+  "category": "giai-tri",
+  "keywords": [
+   "RTVE",
+   "Eurovision 2027",
+   "Tây Ban Nha",
+   "Israel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7b33c641bd50e922",
+  "url": "https://dantri.com.vn/thoi-su/chinh-phu-bo-sung-don-vi-tham-gia-giam-dinh-adn-liet-si-them-nhieu-che-do-20261223171753467.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T10:21:42+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Chính phủ bổ sung đơn vị tham gia giám định ADN liệt sĩ, thêm nhiều chế độ",
+  "title_vi": "Chính phủ bổ sung đơn vị giám định ADN liệt sĩ, thêm nhiều chế độ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Phó Thủ tướng Phạm Thị Thanh Trà đã ký Nghị quyết số 50 của Chính phủ về việc xác định danh tính hài cốt liệt sĩ bằng giám định ADN. Nghị quyết cho phép huy động thêm đơn vị giám định và áp dụng công nghệ giám định mới sau khi được phê duyệt. Lực lượng thu nhận mẫu của thân nhân liệt sĩ cũng được bổ sung chế độ, chính sách. Theo Chính phủ, việc huy động thêm đơn vị nhằm mở rộng năng lực giám định và rút ngắn thời gian trả kết quả cho thân nhân.",
+  "category": "thoi-su",
+  "keywords": [
+   "giám định ADN",
+   "liệt sĩ",
+   "Chính phủ",
+   "Phạm Thị Thanh Trà"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -616,6 +1193,28 @@
   "perspectives": null
  },
  {
+  "id": "75c2aead72c17c62",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVRlVEx1MUZybzJuOFdhRFR0bThKTkZCY0JOd0RoNUNkbnpGclprcWRiOTk1TnVtdzdXY3d0Z0FVU05uNVZqZnJuNHM2b1hGWHBxODZ2cVZKU01ZTW55aU1WNWV2SVJBYnQyNTBPV0kyTmVKZ2IwYl9UVnNjRnpTanFMZFBpWThVQk51R3dFT2JyRi1kaTg3aVJTMHQ2c0JJZDZtb2xhZ0wwRHpsZDdjTVBGVUJCTm8xSmFtUWM3TVpIN2pSdWxkRnIydw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T09:34:13+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
+  "title_vi": "Khảo sát Teneo: Nhà đầu tư toàn cầu lạc quan hơn về Trung Quốc, lo ngại xáo trộn công nghệ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Reuters, một khảo sát của công ty tư vấn Teneo cho thấy các nhà đầu tư toàn cầu ngày càng lạc quan về Trung Quốc, đồng thời lo ngại về những xáo trộn do công nghệ gây ra.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Teneo",
+   "nhà đầu tư toàn cầu",
+   "Trung Quốc",
+   "công nghệ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "d9a58fa7c769a7ae",
   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56VHNCZnBzNm9wWmhJaWo0TDVNNmQwT2ZwUWxBRmdLUkRBaFk4S3lBalVuWWVJOUlLVDE4TGpWUHc0TXB3MGNLa1NFaGR4TndfMldGTTlROUNZQQ?oc=5",
   "source_id": "kyodo",
@@ -723,6 +1322,28 @@
   "importance": 6,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3ce535fc438fca07",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-23T09:17:40+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
+  "title_vi": "Biên bản họp tháng 10: Ngân hàng Trung ương Nhật Bản nhất trí tiếp tục tăng lãi suất",
+  "summary_vi": "Theo tin của Reuters đăng ngày 23 tháng 12, biên bản cuộc họp tháng 10 cho thấy Ngân hàng Trung ương Nhật Bản đã nhất trí tiếp tục tăng lãi suất. Một số thành viên muốn sớm nâng lãi suất lên mức trung lập, tức mức không kích thích cũng không kìm hãm kinh tế.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nhật Bản",
+   "lãi suất",
+   "biên bản họp",
+   "Nhật Bản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -865,6 +1486,27 @@
   ],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b9313058b229affd",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lTHFKMmFLQzlIUUw3VndibnFKZUZFMjZSWUFRY3JrR0pIX0I1Y0c3YTFLcWpTWllodVdvaVR3bjR5Rm43M091OHFnMTUyXzhta1prMUI0WjFJUzg1Q2p1Y0xGZTdHOUpV?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-23T09:00:21+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "Borrowing costs were supposed to come down in 2026. Then came the Iran war",
+  "title_vi": "Chi phí đi vay được kỳ vọng giảm trong năm 2026, rồi chiến tranh Iran nổ ra",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của đài CNN, chi phí đi vay từng được kỳ vọng sẽ giảm trong năm 2026. Tiêu đề bài báo cho thấy chiến tranh Iran là yếu tố xuất hiện sau đó, làm thay đổi kỳ vọng này.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chi phí đi vay",
+   "lãi suất",
+   "chiến tranh Iran"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -1332,7 +1974,13 @@
    "Nhật Bản"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
+    "title_orig": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1359,6 +2007,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xTEdCM0NTeEdjN2ZmV1J2SEY4NVFxX0Y1dVFqb2pkWThUbGsxaE9fV0otaWNoWEF3VUctT0pLelVnc1A1WFZ5c3VwTHdKdE0zdUx1Ry1CNi1vZw?oc=5",
     "title_orig": "China fines 2 Japan-linked firms over unauthorized gallium exports"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N1JNRGkxTWJPNERNdTNhRjdiOWZlRHlPejVrQXhBRzlqVE9VSUoyZlBXTkxucTVRVVNrU0lKSDFMTXJybk5SZVU0d3BGRU16MGlrdHg1TUtkYlpLdndCdjlWYXpCc3o3a0p0MlhudkFjX2tOY2dtbXBZT3lwblF2QnI3S2NwSFJXSk5tak52S3cwYmlr?oc=5",
+    "title_orig": "China fines Japanese companies over exports of critical mineral for military technology"
    }
   ],
   "focus": false,
@@ -1904,6 +2557,27 @@
   "perspectives": null
  },
  {
+  "id": "6d2d360bed290d3d",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-23T07:07:42+00:00",
+  "fetched_at": "2026-12-23T11:27:33.508815+00:00",
+  "title_orig": "COMMENTARY: AI's power grab is rewiring the US grid",
+  "title_vi": "Bình luận: Cơn khát điện của AI đang định hình lại lưới điện Mỹ",
+  "summary_vi": "Theo bài bình luận của Reuters đăng ngày 23 tháng 12, nhu cầu điện rất lớn của trí tuệ nhân tạo đang làm thay đổi cấu trúc lưới điện của Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "lưới điện",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "af72a4140cd2a6de",
   "url": "https://www.vietnamplus.vn/hon-36-trieu-luot-khach-hang-dung-huy-giao-dich-sau-canh-bao-rui-ro-trong-hoat-dong-thanh-toan-post1156334.vnp",
   "source_id": "vietnamplus",
@@ -2044,6 +2718,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/nguoi-nhieu-tai-khoan-ngan-hang-co-the-phai-doi-chieu-thong-tin-xac-minh-dong-tien-100261223161841935.htm",
     "title_orig": "Người nhiều tài khoản ngân hàng có thể phải đối chiếu thông tin, xác minh dòng tiền"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/nhnn-siet-xac-minh-tai-khoan-khach-nghi-gian-lan-lua-dao-phai-den-quay-20261223150435491.htm",
+    "title_orig": "NHNN siết xác minh tài khoản, khách nghi gian lận, lừa đảo phải đến quầy"
    }
   ],
   "focus": false,
@@ -2545,7 +3224,13 @@
    "bảo mật"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/vi-sao-nhieu-nguoi-dung-facebook-nhan-canh-bao-cap-nhat-iphone-khan-cap-post1156406.vnp",
+    "title_orig": "Vì sao nhiều người dùng Facebook nhận cảnh báo cập nhật iPhone khẩn cấp?"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -7332,6 +8017,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2239777",
     "title_orig": "Death toll from mudslide in southern Peru climbs to 32 — media"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Dozens killed in second deadly mudslide in Peru in a week"
    }
   ],
   "focus": false,
