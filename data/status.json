@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-23T15:44:28.313460+00:00",
+ "updated_at": "2026-12-23T17:27:53.734064+00:00",
  "run": {
-  "fetched": 425,
-  "new": 32,
-  "ranked": 32,
-  "selected": 7,
-  "summarized": 7,
+  "fetched": 335,
+  "new": 101,
+  "ranked": 101,
+  "selected": 29,
+  "summarized": 29,
   "provider": "claude_cli",
-  "source_errors": 0,
-  "merged_into_existing": 3,
+  "source_errors": 6,
+  "merged_into_existing": 10,
   "podcasts": [],
-  "duration_s": 24.4
+  "duration_s": 118.6
  },
  "source_status": {
   "vnexpress": {
@@ -38,20 +38,20 @@
    "error": null
   },
   "reuters": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "ap": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "bbc": {
    "count": 15,
    "error": null
   },
   "cnn": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "npr": {
    "count": 10,
@@ -74,8 +74,8 @@
    "error": null
   },
   "kyodo": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "scmp": {
    "count": 15,
@@ -118,12 +118,12 @@
    "error": null
   },
   "xangdau-vn": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "reuters-energy": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 503"
   },
   "oilprice": {
    "count": 15,

@@ -910,7 +910,13 @@
    "viện trợ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/chien-su-ukraine-toi-23-12-kiev-chi-108-ti-usd-cho-quoc-phong-nam-2027-nga-chi-hon-200-ti-usd-100261223192810966.htm",
+    "title_orig": "Chiến sự Ukraine tối 23-12: Kiev chi 108 tỉ USD cho quốc phòng năm 2027, Nga chi hơn 200 tỉ USD"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -1031,6 +1037,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
     "title_orig": "Monthly US inflation slows as expected in November"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/lam-phat-thang-11-cua-my-tang-len-muc-cao-nhat-ke-tu-nam-2023-post1156458.vnp",
+    "title_orig": "Lạm phát tháng 11 của Mỹ tăng lên mức cao nhất kể từ năm 2023"
    }
   ],
   "focus": false,
@@ -1069,6 +1080,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/thu-tuong-le-minh-hung-se-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc-20261223213852891.htm",
     "title_orig": "Thủ tướng Lê Minh Hưng sẽ dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương lần thứ 5 tại Trung Quốc"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-sap-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-tai-trung-quoc-100261223205727681.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng sắp dự hội nghị cấp cao Hợp tác Mekong - Lan Thương tại Trung Quốc"
    }
   ],
   "focus": false,
@@ -1415,6 +1431,16 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/giao-duc/bo-gddt-siet-quy-trinh-xet-giao-su-pho-giao-su-20261223202904231.htm",
     "title_orig": "Bộ GD&ĐT siết quy trình xét giáo sư, phó giáo sư"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/cong-bo-chuan-san-tieu-chuan-bo-nhiem-giao-su-pho-giao-su-ap-dung-tu-thang-2-2027-chi-tiet-nhat-5159481.html",
+    "title_orig": "Giáo sư, phó giáo sư không còn là danh vị suốt đời"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/truong-dai-hoc-duoc-bo-nhiem-giao-su-pho-giao-su-theo-vi-tri-viec-lam-100261223203643356.htm",
+    "title_orig": "Trường đại học được bổ nhiệm giáo sư, phó giáo sư theo vị trí việc làm"
    }
   ],
   "focus": false,
@@ -1739,7 +1765,18 @@
    "METR"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+    "title_orig": "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+    "title_orig": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1781,6 +1818,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
     "title_orig": "La Finlande a abattu un engin volant dans le centre du pays"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Finland says unmanned object shot down after crossing eastern border with Russia"
    }
   ],
   "focus": false,
@@ -4401,7 +4443,13 @@
    "Bộ Y tế"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/cap-nhat-tinh-hinh-benh-nhan-nghi-ngo-doc-thuc-pham-tai-xa-duc-minh-ha-tinh-100261223162408787.htm",
+    "title_orig": "Cập nhật tình hình bệnh nhân nghi ngộ độc thực phẩm tại xã Đức Minh (Hà Tĩnh)"
+   }
+  ],
   "focus": false,
   "story": "Ngộ độc bánh mì Hà Tĩnh",
   "perspectives": null
@@ -4802,6 +4850,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/libanon-hisbollah-anhaenger-blockieren-strassen-in-beirut-a-b7cff8ef-8e48-4247-9b73-314a751ad2de#ref=rss",
     "title_orig": "Libanon: Hisbollah-Anhänger blockieren Straßen in Beirut"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Hezbollah supporters disrupt Beirut airport access as protests intensify"
    }
   ],
   "focus": false,
