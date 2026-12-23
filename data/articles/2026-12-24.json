@@ -1,5 +1,327 @@
 [
  {
+  "id": "fa035a94507ef2b4",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-23T22:19:38+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+  "title_vi": "Sam Altman đề xuất Mỹ lập cơ quan liên bang mới về an toàn AI",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 (giờ Việt Nam), ông Sam Altman, Tổng giám đốc OpenAI, kêu gọi chính phủ Mỹ lập một cơ quan liên bang mới để bảo vệ công chúng trước tác hại của trí tuệ nhân tạo, đồng thời bảo đảm người dân được hưởng lợi. Ông cho rằng các mô hình AI hiện đã thông minh hơn con người ở một số khía cạnh quan trọng. Theo đề xuất, cơ quan này chỉ tập trung vào các phòng thí nghiệm AI mạnh nhất và những hệ thống có khả năng gây hại thảm khốc. Ông Altman cũng cho rằng về sau cơ quan này sẽ phải giới hạn mức độ thông minh của AI so với con người.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Sam Altman",
+   "OpenAI",
+   "an toàn AI",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a4b3be182b78e7a3",
+  "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-23T22:16:20+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Severe weather sweeps across US on busiest travel day before Christmas",
+  "title_vi": "Thời tiết khắc nghiệt càn quét Mỹ đúng ngày đi lại đông nhất trước Giáng sinh",
+  "summary_vi": "Ngày 23 tháng 12 (giờ Mỹ), bão tuyết, mưa lớn và nguy cơ lốc xoáy làm đảo lộn kế hoạch đi lại dịp Giáng sinh của hàng triệu người Mỹ. Hơn 7.000 chuyến bay nội địa, đi và đến Mỹ bị hủy hoặc hoãn, theo trang theo dõi FlightAware. Trước đó, tối 22 tháng 12, một cơn lốc xoáy ở miền đông bang Texas đã khiến một phụ nữ thiệt mạng. Thống đốc bang New Jersey cũng ban bố tình trạng khẩn cấp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "bão tuyết",
+   "lốc xoáy",
+   "chuyến bay",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc3ce7510e9a6ae6",
+  "url": "https://thanhnien.vn/cham-tung-ga-metro-so-2-tap-7-nga-tu-bay-hien-cam-di-thang-hon-35-nam-de-noi-metro-so-5-185261222185300088.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T22:16:00+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Chạm từng ga metro số 2 - Tập 7: Ngã tư Bảy Hiền cấm đi thẳng hơn 3,5 năm để nối metro số 5",
+  "title_vi": "Ga Bảy Hiền của metro số 2: Cấm đi thẳng qua ngã tư hơn 3,5 năm để nối metro số 5",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, ngã tư Bảy Hiền sẽ cấm đi thẳng hơn 3,5 năm để phục vụ việc kết nối với metro số 5. Ga ngầm Bảy Hiền được quy hoạch làm ga trung chuyển, nối trực tiếp metro số 2 với metro số 5 và hướng ra sân bay Tân Sơn Nhất.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 2",
+   "ga Bảy Hiền",
+   "metro số 5",
+   "Tân Sơn Nhất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "29c10fc874d4f488",
+  "url": "https://thanhnien.vn/nga-khanh-thanh-tuong-dai-binh-si-nga-trieu-tien-185261223204815298.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T22:15:00+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Nga khánh thành tượng đài binh sĩ Nga - Triều Tiên",
+  "title_vi": "Nga khánh thành tượng đài binh sĩ Nga - Triều Tiên",
+  "summary_vi": "Ngày 22 tháng 12, Bộ trưởng Quốc phòng Nga Andrei Belousov khánh thành tượng đài tại vùng Kursk nhằm tôn vinh tình anh em giữa quân nhân Nga và Triều Tiên. Tượng đài gồm tượng đồng một người lính Nga và một người lính Triều Tiên, cao khoảng 3 mét. Ông Belousov nói chiến dịch ở Kursk đã khẳng định quan hệ đối tác mạnh mẽ giữa hai nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Triều Tiên",
+   "Kursk",
+   "Andrei Belousov"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "606be91b46217f52",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOR3pCcVc1U0tidzc3UjFtT0xKQkZybzR2a0NIanYwblhkcjBqcWhKc2FPZUNRWGhPVzRlRnZJekJ0NjJXcTNDbGtUeTZ2TzNnT01XUmdTTkNsbmFwLUtOSWNsNjlNQ0xldmxSNGRwMVBXTThPSVlJS2JoRzFRRUxFczZ2emhkRjVPenJGV2lMNTJnV1JUOG5yeFFoYzV0WWdUMTQ4cExnT3gtSHhQbWVKOHlVcnd5MmppbWs1aVlnMUtWSmZVaE5zWjZCNHV0ZHBWRHlLMTM3UHlDY1JTS2pSUmk1UDJqOVFwcWtYUGtlOGJEQVBmeGc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T22:00:30+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Giá xăng dầu sáng nay 24/12: E10 RON95 và E5 RON92 lao dốc mất phanh, Diesel giảm thủng đáy, giá đầy bình xe máy Yamaha",
+  "title_vi": "Giá xăng E10 RON95, E5 RON92 và dầu diesel giảm sâu",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, giá xăng E10 RON95, E5 RON92 và dầu diesel đã giảm mạnh. Tiêu đề bài báo cũng đề cập chi phí đổ đầy bình cho xe máy Yamaha.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E10 RON95",
+   "E5 RON92",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "268b725052759a70",
+  "url": "https://www.scmp.com/news/china/science/article/3379147/chinese-ultra-thin-heat-shield-becomes-new-hot-property-aerogel-technology",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T22:00:13+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
+  "title_vi": "Tấm chắn nhiệt siêu mỏng của Trung Quốc gây chú ý trong công nghệ aerogel",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một tấm chắn nhiệt siêu mỏng của Trung Quốc, dày cỡ bìa các-tông, đang thu hút sự chú ý trong công nghệ aerogel, một loại vật liệu siêu nhẹ. Vật liệu này chịu được nhiệt độ trên 1.000 độ C. Nó được biết đến rộng rãi sau khi Đại sứ Trung Quốc tại Mỹ Tạ Phong chia sẻ video về vật liệu trên mạng xã hội hồi đầu tháng 12.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "aerogel",
+   "tấm chắn nhiệt",
+   "Tạ Phong"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "515916b215481e36",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T21:47:01+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+  "title_vi": "Mỹ và Trung Quốc gia hạn đình chiến thương mại thêm 6 tháng",
+  "summary_vi": "Ngày 23 tháng 12 (giờ Mỹ), Bộ trưởng Tài chính Mỹ Scott Bessent thông báo Mỹ và Trung Quốc đồng ý gia hạn thỏa thuận thương mại Busan thêm 6 tháng. Thỏa thuận vốn hết hạn ngày 10 tháng 1 năm 2027, nay kéo dài đến ngày 10 tháng 7 năm 2027. Thông báo được đưa ra vài ngày sau khi Tổng thống Donald Trump gặp nhà lãnh đạo Trung Quốc Tập Cận Bình tại Miami. Trong tuyên bố chung với Đại diện Thương mại Mỹ Jamieson Greer, ông Bessent cho biết việc này giúp tránh gây xáo trộn không cần thiết cho nền kinh tế.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "đình chiến thương mại",
+   "Scott Bessent",
+   "thỏa thuận Busan"
+  ],
+  "importance": 9,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+    "title_orig": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+    "title_orig": "US and China agree on 6-month extension of Busan trade pact"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+    "title_orig": "Trump administration says the US and China have agreed to extend their trade truce for 6 months"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5",
+    "title_orig": "US and China extend trade truce by another six months"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHdDlEdXNrOVhDZGtuVC1PSWRNUXNRdFJCR25ZU1NmVDlmbzNnbUZnaEFXeFlKa2JOTnRUYXBqdVVRUFBMVjFYM1o0cVR6T0cxM0p1X2NwWmUxUQ?oc=5",
+    "title_orig": "BREAKING NEWS: U.S., China agree to extend pause on trade war for 6 months: Bessent"
+   }
+  ],
+  "focus": false,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": "Các báo đưa tin khá tương đồng về việc gia hạn 6 tháng. South China Morning Post (Hong Kong) và Reuters (Anh) gắn với thỏa thuận Busan, trong đó South China Morning Post nhấn mạnh thời điểm ngay sau cuộc gặp giữa ông Trump và ông Tập. AP (Mỹ) nêu đây là thông tin do chính quyền Trump công bố. El País (Tây Ban Nha), CNN (Mỹ) gọi là đình chiến thương mại, còn Kyodo (Nhật Bản) gọi là tạm dừng chiến tranh thương mại."
+ },
+ {
+  "id": "c5391001fba17df7",
+  "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T21:43:13+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "International force to deploy to Gaza by February: Board of Peace official",
+  "title_vi": "Quan chức Hội đồng Hòa bình: Lực lượng quốc tế sẽ tới Gaza muộn nhất vào tháng 2",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một quan chức Hội đồng Hòa bình cho biết lực lượng quốc tế sẽ được triển khai tới Gaza muộn nhất vào tháng 2. Cố vấn cấp cao Gruenbaum của hội đồng nói Hamas phải phi quân sự hóa và tiến trình ngoại giao đã có mốc thời gian cụ thể.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Hội đồng Hòa bình",
+   "Hamas",
+   "lực lượng quốc tế"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null
+ },
+ {
+  "id": "57acf8bec74342e3",
+  "url": "https://tass.com/world/2240315",
+  "source_id": "tass",
+  "published_at": "2026-12-23T21:43:00+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Trump says he is in no rush to decide on resuming operations against Iran — Axios",
+  "title_vi": "Ông Trump nói không vội quyết định nối lại chiến dịch quân sự chống Iran",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Tổng thống Mỹ Donald Trump nói với trang tin Axios rằng ông đang cân nhắc việc tấn công Iran nhưng không có gì khẩn cấp. Ngày 22 tháng 12 (giờ Mỹ), sau cuộc gặp các quan chức Israel tại Mar-a-Lago, ông cho biết chính quyền của ông hiện chưa có kế hoạch hành động ngay đối với Iran. Mỹ và Israel cũng đồng ý nối lại đối thoại chiến lược về Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Iran",
+   "Israel",
+   "Axios"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "e093e3533be0e3b9",
+  "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T21:33:30+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Beirut port blast: Are victims’ families closer to justice?",
+  "title_vi": "Vụ nổ cảng Beirut: Gia đình nạn nhân đã gần hơn với công lý?",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 (giờ Việt Nam), một thẩm phán Liban đã truy tố hơn 50 người trong vụ nổ cảng Beirut. Tuy vậy, gia đình các nạn nhân vẫn có thể phải chờ nhiều năm mới có phán quyết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Beirut",
+   "Liban",
+   "vụ nổ cảng",
+   "truy tố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ cảng Beirut",
+  "perspectives": null
+ },
+ {
+  "id": "6bc00d1112e655b2",
+  "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T21:32:01+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Record El Nino unleashes deadly South American floods ahead of holidays",
+  "title_vi": "El Nino kỷ lục gây lũ lụt chết người tại Nam Mỹ trước kỳ nghỉ lễ",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, mưa xối xả do hiện tượng El Nino ở mức kỷ lục đang gây lũ lụt chết người tại Nam Mỹ. Tại Bolivia, 34 thợ mỏ bị mắc kẹt. Hàng nghìn người ở Paraguay và Peru phải rời bỏ nhà cửa.",
+  "category": "the-gioi",
+  "keywords": [
+   "El Nino",
+   "lũ lụt",
+   "Nam Mỹ",
+   "Bolivia",
+   "Paraguay"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null
+ },
+ {
+  "id": "ed42d31fb4a21ec7",
+  "url": "https://www.scmp.com/opinion/asia-opinion/article/3378869/quiet-economic-win-electrifying-asias-three-wheelers",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T21:30:07+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "The quiet economic win of electrifying Asia’s three-wheelers",
+  "title_vi": "Lợi ích kinh tế thầm lặng từ việc điện khí hóa xe ba bánh ở châu Á",
+  "summary_vi": "Theo bài đăng ngày 24 tháng 12, báo South China Morning Post bàn về lợi ích kinh tế của việc chuyển xe ba bánh ở châu Á sang chạy điện. Loại xe này, thường gọi là tuk-tuk, chở khách qua các ngõ hẹp và rất hữu ích ở những khu vực thiếu phương tiện công cộng.",
+  "category": "kinh-te",
+  "keywords": [
+   "xe ba bánh",
+   "tuk-tuk",
+   "xe điện",
+   "châu Á"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bffd38c518a7f2ce",
+  "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-23T21:24:00+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Ukraine: Christmas holiday ceasefire goes into effect",
+  "title_vi": "Lệnh ngừng bắn Giáng sinh tại Ukraine có hiệu lực sau đợt không kích lớn vào Kyiv",
+  "summary_vi": "Theo tin đăng rạng sáng 24 tháng 12 (giờ Việt Nam), lệnh ngừng bắn đầu tiên trong ba đợt ngừng bắn tạm thời dịp Giáng sinh đã có hiệu lực tại Ukraine. Trước đó, từ ngày 22 đến ngày 23 tháng 12, Nga dồn dập tấn công thủ đô Kyiv bằng tên lửa và máy bay không người lái. Có 4 người được cho là thiệt mạng trong ngày 23 và hơn 330.000 cư dân mất điện giữa giá rét. Tổng thống Ukraine Volodymyr Zelensky cảnh báo sẽ đáp trả tương xứng nếu Nga vi phạm lệnh ngừng bắn kéo dài 48 giờ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "ngừng bắn Giáng sinh",
+   "Kyiv",
+   "Zelensky"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2240311",
+    "title_orig": "Ceasefire announced by Putin for Christmas takes effect"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "01bbcf162a1ae631",
   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
   "source_id": "theverge",
@@ -20,6 +342,27 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7816cbf8c25c9d1b",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T21:08:30+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Afghanistan says it carried out airstrikes in northern Pakistan",
+  "title_vi": "Afghanistan tuyên bố không kích miền bắc Pakistan",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Afghanistan cho biết đã tiến hành các cuộc không kích vào miền bắc Pakistan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Afghanistan",
+   "Pakistan",
+   "không kích"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Afghanistan – Pakistan",
   "perspectives": null
  },
  {
@@ -113,6 +456,28 @@
   "perspectives": null
  },
  {
+  "id": "fd24f35e80f62555",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-23T21:00:00+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "UAE investors are pulling stake in Trump family-linked crypto firm",
+  "title_vi": "Nhà đầu tư UAE rút vốn khỏi công ty tiền mã hóa liên quan gia đình ông Trump",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 (giờ Việt Nam), các nhà đầu tư từ Các Tiểu vương quốc Ả Rập Thống nhất đang rút phần vốn góp tại một công ty tiền mã hóa có liên hệ với gia đình ông Trump.",
+  "category": "tai-chinh",
+  "keywords": [
+   "UAE",
+   "gia đình Trump",
+   "tiền mã hóa",
+   "rút vốn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "b6330c87f5c1d0af",
   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMUU4V2FLZ1cwVUpkOWY1SGlxZkw3eFJyMHprajBRbDVzdG5BdTAzWFhPUUJob2lyaG5DVXprNnlWZkQ1cDRGc0V0dUx2VVo4dEtKaDIyRmhJM09FUzhORW9zaVVhejBwampNVi1BMzVyTFlDRkRHdXEtaHhINmZjdWR5ZGFMb2ZPMnJKZUduSHFDWXhiTjQ0RlVEVmxIUWMtWWVwWXNvNGZvM3lEOXRYTzdGUlNGbVEzUURrMGZIREkwUFQweVM4Sjh2VHJ6U1BZdkpNU19hRm1TY3hjNUxqNzhRQTdXZ2M?oc=5",
   "source_id": "xangdau-vn",
@@ -132,6 +497,49 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "c610858b6e27c114",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-23T20:49:50+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+  "title_vi": "Ngân hàng Trung ương Canada đồng thuận rõ ràng về việc tăng lãi suất",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 (giờ Việt Nam), biên bản thảo luận cho thấy Ngân hàng Trung ương Canada đã đạt đồng thuận rõ ràng về việc tăng lãi suất nhằm giảm rủi ro lạm phát.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Canada",
+   "lãi suất",
+   "lạm phát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "be017075f7d05b9c",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T20:32:56+00:00",
+  "fetched_at": "2026-12-23T22:27:30.891791+00:00",
+  "title_orig": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios",
+  "title_vi": "Ông Zelensky: Ukraine sẵn sàng kéo dài ngừng bắn sau kỳ nghỉ lễ",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Tổng thống Ukraine Volodymyr Zelensky nói với trang tin Axios rằng Ukraine sẵn sàng kéo dài lệnh ngừng bắn qua khỏi kỳ nghỉ lễ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Zelensky",
+   "Ukraine",
+   "ngừng bắn",
+   "Axios"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -256,6 +664,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDR6R5RVDRUHBI01GM.html?ref=rss",
     "title_orig": "国連、異例の暫定事務総長を任命 ポラード氏「例外的状況を理解」"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/uno-bestaetigt-uebergangs-generalsekretaerin-catherine-pollard-im-amt-a-3e85ca20-bfa8-42f5-a387-d95e0d07fc9a#ref=rss",
+    "title_orig": "Uno bestätigt Übergangs-Generalsekretärin Catherine Pollard im Amt"
    }
   ],
   "focus": false,
@@ -1445,6 +1858,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdyNXZkaXQ2T0owNEpvOVpFcmRXd3U4eHdpeHd4cS11UVAxUnN3WGRXdTJWUzBqQ2UwTTY1Tkl3VHYzSzBTXzg1cHVnNVZYUk1XV3pmWlJ1aURPb0hYS0lsd1F1X3UyeWhORUpHd3h1c2xnQkVlUDFmR3F6WDRkejZIaGE4QWp6eG8yTU03MWZJdk1TM0E5Rg?oc=5",
     "title_orig": "Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia"
+   },
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "title_orig": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
    }
   ],
   "focus": false,
@@ -1812,6 +2230,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html",
     "title_orig": "Ce qu’il faut retenir de la première rencontre entre Donald Trump et Gadi Eisenkot, le nouveau premier ministre israélien"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/quan-he-my-israel-truoc-buoc-ngoat-moi-185261223200234497.htm",
+    "title_orig": "Quan hệ Mỹ - Israel trước bước ngoặt mới"
    }
   ],
   "focus": false,

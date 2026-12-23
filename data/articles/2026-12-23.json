@@ -726,7 +726,13 @@
    "Quốc hội"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+    "title_orig": "South Korean students protest ousting of Supreme Court chief justice"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Hàn Quốc",
   "perspectives": null
@@ -933,6 +939,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/chien-su-ukraine-toi-23-12-kiev-chi-108-ti-usd-cho-quoc-phong-nam-2027-nga-chi-hon-200-ti-usd-100261223192810966.htm",
     "title_orig": "Chiến sự Ukraine tối 23-12: Kiev chi 108 tỉ USD cho quốc phòng năm 2027, Nga chi hơn 200 tỉ USD"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDR4W9XVDRUHBI03LM.html?ref=rss",
+    "title_orig": "ウクライナ、安保・国防費は17.5兆円 歳出の67% 予算成立"
    }
   ],
   "focus": false,
@@ -4638,6 +4649,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDR3S3GVDRULFA02MM.html?ref=rss",
     "title_orig": "日産とトヨタ、エンジン分野で提携交渉 HVシステムの提供を議論か"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jcmxYWGRLQ04zNmV2SldTR0R3TmNKZkV5UWtFWkZFMDV1aGg5R0QySVZsUjdsamxWbmpfa2lMXzRCN2FxWXdXVU9TYXNCbHBKZ2Y3dTY3REluUQ?oc=5",
+    "title_orig": "Toyota, Nissan to begin talks on engine supply, possible capital tie-up"
    }
   ],
   "focus": false,
