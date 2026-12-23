@@ -1,5 +1,427 @@
 [
  {
+  "id": "91e1f3ccb3a661a2",
+  "url": "https://vtv.vn/my-nang-du-bao-tang-truong-kinh-te-10026122305581386.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T01:27:31.639320+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Mỹ nâng dự báo tăng trưởng kinh tế",
+  "title_vi": "Mỹ nâng dự báo tăng trưởng kinh tế giai đoạn 2026–2029",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Văn phòng Ngân sách Quốc hội Mỹ đã nâng dự báo tăng trưởng kinh tế giai đoạn 2026 đến 2029, nhờ tiêu dùng tích cực và đầu tư vào trí tuệ nhân tạo. GDP thực tế được dự báo tăng 2,6% trong năm 2026 và 2,2% trong các năm 2027 và 2028. Lạm phát theo chỉ số giá chi tiêu tiêu dùng cá nhân được dự báo giảm từ 3,7% năm 2026 xuống 2,1% vào năm 2029. Cơ quan này cũng cảnh báo nhiều bất định từ trí tuệ nhân tạo, xung đột với Iran và thay đổi chính sách.",
+  "category": "kinh-te",
+  "keywords": [
+   "kinh tế Mỹ",
+   "Văn phòng Ngân sách Quốc hội Mỹ",
+   "GDP",
+   "lạm phát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c26d1ed51f7d7ee0",
+  "url": "https://vtv.vn/lam-sach-ma-so-thue-khong-de-truong-hop-ca-biet-phu-nhan-chu-truong-dung-10026122306105946.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T01:27:31.639320+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Làm sạch mã số thuế: Không để trường hợp cá biệt phủ nhận chủ trương đúng",
+  "title_vi": "Làm sạch mã số thuế: Không để trường hợp cá biệt phủ nhận chủ trương đúng",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12 năm 2026, VTV cho rằng chiến dịch làm sạch mã số thuế là cần thiết, dù việc thực thi có những vướng mắc thật đang được xử lý. Gần đây, một số người Việt ở nước ngoài gặp khó về nghĩa vụ thuế, thậm chí bị tạm hoãn xuất cảnh. Phó Thủ tướng Nguyễn Văn Thắng đã chỉ đạo nghiên cứu phương án tạm dừng biện pháp tạm hoãn xuất cảnh trong thời gian triển khai Nghị quyết 63 của Quốc hội, đến hết tháng 6 năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "mã số thuế",
+   "tạm hoãn xuất cảnh",
+   "Nguyễn Văn Thắng",
+   "kiều bào"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1b0324ef90835feb",
+  "url": "https://vtv.vn/bo-y-te-yeu-cau-tang-cuong-phong-chong-cum-mua-dip-cuoi-nam-100261222162422322.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T01:27:31.639320+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Bộ Y tế yêu cầu tăng cường phòng, chống cúm mùa dịp cuối năm",
+  "title_vi": "Bộ Y tế yêu cầu tăng cường phòng, chống cúm mùa dịp cuối năm",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Cục Phòng bệnh thuộc Bộ Y tế gửi công văn khẩn yêu cầu các tỉnh, thành tăng cường phòng, chống cúm mùa. Số ca mắc tại Việt Nam đang có xu hướng chững lại, nhưng vẫn có nguy cơ tăng trong mùa đông - xuân, nhất là ở miền Bắc. Người dân được khuyến cáo giữ vệ sinh, đeo khẩu trang phù hợp và không tự ý dùng thuốc kháng virus hay kháng sinh.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "cúm mùa",
+   "phòng chống dịch",
+   "Cục Phòng bệnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a125c1ba3c04a414",
+  "url": "https://vtv.vn/truc-tiep-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-100261223075447745.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T01:27:31.639320+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Trực tiếp: Hội nghị toàn quốc nhân rộng mô hình “Bình dân học vụ số”",
+  "title_vi": "Hội nghị toàn quốc nhân rộng mô hình “Bình dân học vụ số”",
+  "summary_vi": "Sáng 23 tháng 12 năm 2026, hội nghị toàn quốc nhân rộng mô hình “Bình dân học vụ số” được tổ chức tại Nhà Quốc hội, kết hợp trực tiếp và trực tuyến. Theo chương trình, Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự và phát biểu chỉ đạo, Chủ tịch Quốc hội Trần Thanh Mẫn chủ trì. Dự kiến có khoảng 800 đại biểu dự trực tiếp và khoảng 10.000 người dự trực tuyến.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bình dân học vụ số",
+   "Tô Lâm",
+   "Trần Thanh Mẫn",
+   "chuyển đổi số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "879a27b33c7e2290",
+  "url": "https://www.vietnamplus.vn/giay-thong-hanh-so-co-hoi-de-nong-san-viet-chinh-phuc-muc-tieu-xuat-khau-80-ty-usd-post1156073.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T01:22:03+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "“Giấy thông hành số”: Cơ hội để nông sản Việt chinh phục mục tiêu xuất khẩu 80 tỷ USD",
+  "title_vi": "Truy xuất nguồn gốc: \"Giấy thông hành số\" để nông sản Việt hướng tới xuất khẩu 80 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, sau gần 6 tháng triển khai, Hệ thống truy xuất nguồn gốc nông, lâm, thủy sản quốc gia có hơn 1,3 triệu sản phẩm đăng ký, nhưng tỷ lệ sản phẩm có dữ liệu truy xuất vẫn còn rất thấp. Thủ tướng Lê Minh Hưng giao ngành Nông nghiệp và Môi trường năm 2027 tăng trưởng ít nhất 4%, xuất khẩu đạt 78 đến 80 tỷ USD. Trong 11 tháng năm 2026, kim ngạch xuất khẩu nông, lâm, thủy sản đạt 70,01 tỷ USD, tăng 9,5% so với cùng kỳ. Việc minh bạch nguồn gốc được xem là chìa khóa để đáp ứng tiêu chuẩn ngày càng khắt khe của các thị trường lớn.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất khẩu nông sản",
+   "truy xuất nguồn gốc",
+   "Bộ Nông nghiệp và Môi trường",
+   "Lê Minh Hưng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dbd43a3d3547fb49",
+  "url": "https://thanhnien.vn/ong-duong-hong-thang-lam-giam-doc-so-cong-thuong-tphcm-185261222171623708.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T01:21:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Ông Dương Hồng Thắng làm Giám đốc Sở Công thương TP.HCM",
+  "title_vi": "Ông Dương Hồng Thắng làm Giám đốc Sở Công Thương TP.HCM",
+  "summary_vi": "Sáng 23 tháng 12 năm 2026, TP.HCM công bố quyết định điều động, bổ nhiệm ông Dương Hồng Thắng, Chánh văn phòng Ủy ban nhân dân thành phố, làm Giám đốc Sở Công Thương. Ông Thắng, sinh năm 1978, giữ chức vụ trong 5 năm, kể từ ngày 1 tháng 1 năm 2027. Ông thay ông Bùi Tá Hoàng Vũ, người được bổ nhiệm làm Giám đốc Sở Văn hóa - Thể thao và Du lịch.",
+  "category": "thoi-su",
+  "keywords": [
+   "Dương Hồng Thắng",
+   "Sở Công Thương",
+   "TP.HCM",
+   "bổ nhiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0185683b6b84fd70",
+  "url": "https://www.vietnamplus.vn/my-bo-nhiem-ong-jarrod-agen-lam-giam-doc-truyen-thong-nha-trang-post1156259.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T01:18:26+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Mỹ bổ nhiệm ông Jarrod Agen làm Giám đốc Truyền thông Nhà Trắng",
+  "title_vi": "Ông Jarrod Agen được chọn làm Giám đốc Truyền thông Nhà Trắng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 (giờ Việt Nam), Tổng thống Mỹ Donald Trump đã chọn ông Jarrod Agen làm Giám đốc Truyền thông Nhà Trắng mới. Ông Agen, 49 tuổi, đang đứng đầu Hội đồng quốc gia về thống trị năng lượng và sẽ thay ông Steven Cheung. Việc này diễn ra trong lúc Nhà Trắng tiếp tục sắp xếp lại các vị trí chủ chốt trước khi Quốc hội khóa mới hoạt động.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jarrod Agen",
+   "Nhà Trắng",
+   "Donald Trump",
+   "Steven Cheung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3a7108697960798c",
+  "url": "https://thanhnien.vn/ong-bui-ta-hoang-vu-lam-giam-doc-so-van-hoa-the-thao-va-du-lich-tphcm-185261222173533184.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T01:12:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Ông Bùi Tá Hoàng Vũ làm Giám đốc Sở Văn hóa - Thể thao và Du lịch TP.HCM",
+  "title_vi": "Ông Bùi Tá Hoàng Vũ làm Giám đốc Sở Văn hóa - Thể thao và Du lịch TP.HCM",
+  "summary_vi": "Sáng 23 tháng 12 năm 2026, TP.HCM công bố quyết định bổ nhiệm ông Bùi Tá Hoàng Vũ, Giám đốc Sở Công Thương, làm Giám đốc Sở Văn hóa - Thể thao và Du lịch. Sở này được hình thành từ việc sáp nhập Sở Du lịch vào Sở Văn hóa - Thể thao, có hiệu lực từ ngày 1 tháng 1 năm 2027. Ông Vũ, 52 tuổi, giữ chức vụ trong 5 năm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bùi Tá Hoàng Vũ",
+   "Sở Văn hóa - Thể thao và Du lịch",
+   "TP.HCM",
+   "sáp nhập"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2f1139d7a33e2944",
+  "url": "http://www.asahi.com/articles/ASVDR0BN2VDRSFVU1QQM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T01:11:15+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "トランプ政権、身内の財団に国有物件を格安売却へ 利益相反の批判",
+  "title_vi": "Chính quyền Trump định bán rẻ tài sản nhà nước cho quỹ của người thân cận, bị chỉ trích",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, chính quyền Tổng thống Mỹ Donald Trump định bán tài sản thuộc sở hữu nhà nước với giá rất rẻ cho một quỹ của người trong phe mình. Kế hoạch này bị chỉ trích là xung đột lợi ích.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Mỹ",
+   "tài sản nhà nước",
+   "xung đột lợi ích"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1b95ce3a2252ea33",
+  "url": "https://thanhnien.vn/phuong-thanh-my-tay-du-kien-boi-thuong-cao-nhat-gan-281-trieu-m-lam-metro-so-2-tphcm-185261223000821196.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T01:10:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Phường Thạnh Mỹ Tây dự kiến bồi thường cao nhất gần 281 triệu/m² làm metro số 2 TP.HCM",
+  "title_vi": "Metro số 2: Phường Thạnh Mỹ Tây dự kiến bồi thường cao nhất gần 281 triệu đồng/m²",
+  "summary_vi": "Tối 22 tháng 12 năm 2026, phường Thạnh Mỹ Tây, TP.HCM, thông tin về việc niêm yết bổ sung dự thảo phương án bồi thường cho dự án metro số 2, đoạn Thủ Dầu Một - TP.HCM. Giá đất tính bồi thường dự kiến từ gần 16 triệu đến gần 281 triệu đồng mỗi mét vuông, mức cao nhất nằm trên đường Xô Viết Nghệ Tĩnh. Dự án ảnh hưởng 163 trường hợp, trong đó 41 hộ giải tỏa toàn phần.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 2",
+   "Thạnh Mỹ Tây",
+   "bồi thường giải tỏa",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1eb2e55e8b580367",
+  "url": "https://thanhnien.vn/cong-an-tphcm-tiep-nhan-26-cong-dan-viet-nam-bi-my-truc-xuat-185261223004159177.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T01:03:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Công an TP.HCM tiếp nhận 26 công dân Việt Nam bị Mỹ trục xuất",
+  "title_vi": "Công an TP.HCM tiếp nhận 26 công dân Việt Nam bị Mỹ trục xuất",
+  "summary_vi": "Ngày 16 tháng 12, 26 công dân Việt Nam bị Mỹ trục xuất được bàn giao, theo thông tin Công an TP.HCM công bố ngày 23 tháng 12. Đây là đợt tiếp nhận thứ 8 trong năm 2026, thực hiện thỏa thuận song phương về nhận trở lại công dân. Phần lớn những người này ở độ tuổi trung niên, từng cư trú tại TP.HCM và đã vi phạm pháp luật ở nước sở tại. Công an thành phố đang hỗ trợ họ làm giấy tờ, liên hệ thân nhân và tái hòa nhập cộng đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công an TP.HCM",
+   "trục xuất",
+   "Mỹ",
+   "tái hòa nhập"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "52042a1f956a8079",
+  "url": "https://www.scmp.com/news/china/military/article/3379009/china-shows-helmeted-humanoid-robot-soldier-real-combat-years-away",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T01:00:06+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "China shows off helmeted humanoid robot soldier, but real combat is years away",
+  "title_vi": "Trung Quốc giới thiệu robot hình người làm lính, còn nhiều năm mới có thể thực chiến",
+  "summary_vi": "Đầu tháng 12 năm 2026, tại triển lãm hàng không Chu Hải, Trung Quốc trưng bày mẫu robot hình người đội mũ, mặc giáp, được chế tạo để hỗ trợ quân sự ở tiền tuyến. Robot do Tập đoàn Công nghiệp Phương Bắc Trung Quốc (Norinco), nhà thầu quốc phòng hàng đầu nước này, phát triển. Truyền thông nhà nước cho biết còn nhiều năm nữa nó mới sẵn sàng ra chiến trường.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "robot hình người",
+   "Norinco",
+   "triển lãm Chu Hải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b8a881921d74a556",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Industry-Surveys-Point-To-Higher-Oil-for-Longer.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-23T01:00:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Industry Surveys Point To Higher Oil for Longer",
+  "title_vi": "Khảo sát ngân hàng: Giá dầu có thể còn neo cao lâu hơn",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá dầu tiếp tục giảm trước thông tin xuất khẩu từ Trung Đông tăng, trong đó Ả Rập Xê Út xuất khẩu 6,27 triệu thùng mỗi ngày trong tháng 10, tăng 16,5% so với tháng trước. Tuy vậy, khảo sát của hãng luật Haynes Boone với 33 ngân hàng cho vay ngành năng lượng cho thấy đa số dự đoán giá còn cao hơn một năm nữa. Khảo sát gợi ý giá dầu chỉ trở lại mức trước chiến tranh vào năm 2030. Các ngân hàng dự báo dầu WTI của Mỹ ở mức 67,17 USD một thùng trong năm 2027, cao hơn 12 USD so với khảo sát mùa thu năm 2025.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Ả Rập Xê Út",
+   "Haynes Boone",
+   "ngân hàng",
+   "dầu WTI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2ed4b8884e47764e",
+  "url": "https://dantri.com.vn/phap-luat/cuu-pho-chu-tich-ubnd-tinh-lao-cai-hom-nay-hau-toa-20261223074250733.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T00:57:40+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Cựu Phó Chủ tịch UBND tỉnh Lào Cai hôm nay hầu tòa",
+  "title_vi": "Cựu Phó Chủ tịch UBND tỉnh Lào Cai Lê Ngọc Hưng hầu tòa",
+  "summary_vi": "Sáng 23 tháng 12, Tòa án nhân dân TP Hà Nội mở phiên sơ thẩm xét xử 31 bị cáo trong vụ án xảy ra tại Công ty Việt Trung, thuộc diện góp vốn của Tổng Công ty Thép Việt Nam. Ông Lê Ngọc Hưng, cựu Phó Chủ tịch UBND tỉnh Lào Cai cũ, và ông Đỗ Trường Giang, cựu Giám đốc Sở Công Thương tỉnh, bị xét xử về tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ. Theo cáo trạng, các lãnh đạo doanh nghiệp đã có nhiều sai phạm trong thực hiện dự án gang thép và mua bán quặng sắt, than cốc, trong đó có đưa và nhận hối lộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Ngọc Hưng",
+   "Lào Cai",
+   "Công ty Việt Trung",
+   "Tổng Công ty Thép Việt Nam",
+   "hối lộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Công ty Việt Trung",
+  "perspectives": null
+ },
+ {
+  "id": "ddf56aab54838660",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-lukashenko-belarus-nga-co-the-som-dat-thoa-thuan-voi-chau-au-20261223074658953.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T00:55:05+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Tổng thống Lukashenko: Belarus, Nga có thể sớm đạt thỏa thuận với châu Âu",
+  "title_vi": "Tổng thống Belarus: Belarus và Nga có thể sớm đạt thỏa thuận với châu Âu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Tổng thống Belarus Alexander Lukashenko cho rằng nước này và Nga có thể đối thoại với châu Âu, và không loại trừ khả năng sớm đạt thỏa thuận. Ông không nêu cụ thể căn cứ cho nhận định này, còn Nga và Liên minh châu Âu chưa bình luận. Hai bên hiện vẫn bất đồng về cấu trúc an ninh tương lai của châu lục và xung đột ở Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Alexander Lukashenko",
+   "Belarus",
+   "Nga",
+   "châu Âu",
+   "an ninh châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "fbbfeeca287e24f5",
+  "url": "https://dantri.com.vn/noi-vu/38000-cuu-thanh-nien-xung-phong-cho-che-do-dong-doi-xac-nhan-de-thao-go-20261222174125148.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T00:44:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "38.000 cựu thanh niên xung phong chờ chế độ: Đồng đội xác nhận để tháo gỡ?",
+  "title_vi": "Gần 38.000 cựu thanh niên xung phong chờ chế độ, đề xuất cho đồng đội xác nhận",
+  "summary_vi": "Ngày 22 tháng 12, tại Đà Nẵng, Trung ương Hội Cựu Thanh niên xung phong Việt Nam họp bàn tháo gỡ vướng mắc về chế độ, chính sách cho cựu thanh niên xung phong. Tính đến ngày 30 tháng 11, còn gần 38.000 trường hợp tại 17 trên 34 tỉnh, thành phố chưa được hưởng chế độ. Vướng mắc lớn nhất là giấy tờ gốc của nhiều người đã thất lạc hoặc hư hỏng. Hội đề nghị cho phép dùng xác nhận của nhân chứng lịch sử về thời gian và đơn vị tham gia làm căn cứ giải quyết.",
+  "category": "thoi-su",
+  "keywords": [
+   "cựu thanh niên xung phong",
+   "chế độ chính sách",
+   "Đà Nẵng",
+   "hồ sơ thất lạc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "87db7e46ef766116",
+  "url": "https://www.vietnamplus.vn/chung-khoan-my-dut-chuoi-bon-phien-tang-diem-lien-tiep-post1156255.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T00:39:16+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Chứng khoán Mỹ dứt chuỗi bốn phiên tăng điểm liên tiếp",
+  "title_vi": "Chứng khoán Mỹ dứt chuỗi bốn phiên tăng sau khi Hạ viện thông qua dự luật kiểm soát chip",
+  "summary_vi": "Phiên ngày 22 tháng 12 theo giờ Mỹ, chứng khoán Mỹ giảm điểm sau khi Hạ viện thông qua dự luật kiểm soát xuất khẩu chip. Chỉ số S&P 500 giảm 0,42%, Nasdaq mất 1,08%, còn Dow Jones giảm nhẹ 0,04%. Cổ phiếu Nvidia giảm 4,6%, chịu thêm tác động từ việc tổ chức S&P Global Ratings hạ bậc tín nhiệm của hãng xuống AA trừ. Cổ phiếu các hãng chip AMD và Broadcom cũng giảm lần lượt 5,8% và 2,7%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Mỹ",
+   "Nvidia",
+   "kiểm soát xuất khẩu chip",
+   "S&P 500"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null
+ },
+ {
+  "id": "7238fb299eb0d667",
+  "url": "https://www.lemonde.fr/international/article/2026/12/23/un-adolescent-tue-et-des-dizaines-de-palestiniens-arretes-lors-de-raids-israeliens-en-cisjordanie-occupee_6824668_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-23T00:39:08+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Un adolescent tué et des dizaines de Palestiniens arrêtés lors de raids israéliens en Cisjordanie occupée",
+  "title_vi": "Israel đột kích ở Bờ Tây: Một thiếu niên thiệt mạng, hàng chục người Palestine bị bắt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, một thiếu niên thiệt mạng và hàng chục người Palestine bị bắt trong các cuộc đột kích của Israel tại Bờ Tây bị chiếm đóng. Theo một quan chức địa phương, binh sĩ Israel đã tiến vào trại tị nạn Balata, gần thành phố Nablus ở phía bắc vùng lãnh thổ này, và bắt giữ hàng chục cư dân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Palestine",
+   "Bờ Tây",
+   "Nablus"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Bờ Tây",
+  "perspectives": null
+ },
+ {
+  "id": "8f85def2911ea55e",
+  "url": "https://www.vietnamplus.vn/tan-cong-mang-nham-vao-hang-loat-co-quan-bao-chi-phap-post1156256.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T00:38:56+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Tấn công mạng nhằm vào hàng loạt cơ quan báo chí Pháp",
+  "title_vi": "Hàng loạt cơ quan báo chí Pháp bị tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, nhiều cơ quan báo chí Pháp, trong đó có L’Humanité, L’Express, Le Point và Charlie Hebdo, đã bị tấn công mạng, khiến xuất bản gián đoạn và dữ liệu cá nhân của độc giả bị đánh cắp. Phần lớn vụ việc liên quan đến cuộc tấn công vào Opper, công ty cung cấp phần mềm quản lý thuê bao báo chí, với khoảng 40 khách hàng tại Pháp bị ảnh hưởng. Chủ tịch công ty cho rằng tin tặc dường như đã dùng công cụ trí tuệ nhân tạo để xâm nhập. Ngày 21 tháng 12, Ủy ban cấp thẻ nhà báo Pháp cũng bị tấn công, làm lộ thông tin của hàng nghìn nhà báo.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "báo chí Pháp",
+   "Opper",
+   "Charlie Hebdo",
+   "dữ liệu cá nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "c585e0d2f3a5c398",
   "url": "https://vtv.vn/han-quoc-cai-cach-che-do-nghia-vu-quan-su-100261222203500164.htm",
   "source_id": "vtv",
@@ -38,7 +460,38 @@
    "ngừng bắn"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/mon-qua-dac-biet-cua-tan-thu-tuong-israel-tang-tong-thong-trump-20261223071713199.htm",
+    "title_orig": "Món quà đặc biệt của tân Thủ tướng Israel tặng Tổng thống Trump"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSFNJNFlSUjhMOEtPOExQWUdnM0J0UTNxc2pWdFhHMzlPNGppSlpoeF92cUR0SFozMktWdndRRFVmaWwzVkxIejctcEx0Xy0tckRYcm01a3VkeTJyVTNBXzhIYVh6b2lPQldkVTBXMEp4dUpvZkxKYjNoRDdEU29qYnJlem5UREl1ME43T0l4UmJoMHA5emZMNDFZblRaeVM4bHJJcTZoMEs3RkttYXdzUVFsb3pJbjVEYXc?oc=5",
+    "title_orig": "President Trump welcomes new Israeli Prime Minister Eisenkot to Mar-a-Lago"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "title_orig": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Trump meets new Israeli PM Eisenkot for first time"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379051/no-immediate-plan-new-iran-action-trump-says-after-hosting-eisenkot",
+    "title_orig": "‘No immediate plan’ for new Iran action, Trump says after talks with Eisenkot"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html",
+    "title_orig": "Trump afirma que EE UU e Israel no tienen “planes inmediatos” de lanzar nuevos ataque sobre Irán"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
@@ -61,7 +514,13 @@
    "vàng SJC"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-vang-hom-nay-dong-loat-giam-20261223070653377.htm",
+    "title_orig": "Giá vàng hôm nay đồng loạt giảm"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -203,6 +662,28 @@
   "perspectives": null
  },
  {
+  "id": "6963d3a1d368a9bd",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T23:37:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+  "title_vi": "Ông Trump nói \"để xem\" khi được hỏi về việc ký dự luật kiểm soát xuất khẩu chip AI",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Tổng thống Mỹ Donald Trump trả lời \"để xem\" khi được hỏi liệu ông có ký dự luật kiểm soát xuất khẩu chip trí tuệ nhân tạo hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "chip AI",
+   "kiểm soát xuất khẩu",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null
+ },
+ {
   "id": "d6a567013e89af35",
   "url": "https://dantri.com.vn/suc-khoe/viet-nam-muon-hut-khach-nuoc-ngoai-den-lam-rang-chua-vo-sinh-kham-benh-20261222112652572.htm",
   "source_id": "dantri",
@@ -321,6 +802,28 @@
   "perspectives": null
  },
  {
+  "id": "50d2862cf18b5463",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOam9sbW5kUVNwZEtoQ2RVSk50VVhYQzZBcWdJZXM1dW5QT1EwR3BGV2VHUlpWQ0VVWkZlQ0FUbTV4Y3NzWl9paXNXbnVHaVVWY1lvQ3ppUGJSdExOcWhTcE5LTldKelI3VHVWOWZUNWtramt6Q3hmcnVIOFdGMDZzaHBkdzBielEyaGZqSXpuU1RBNFJqa0t0WmdzRnZTdWZDS1RpNGp0NFhBT1dQaDhv?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-22T23:26:00+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "What to know about the toxic spills in Chile’s Mapocho River",
+  "title_vi": "Những điều cần biết về các vụ tràn chất độc trên sông Mapocho ở Chile",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 theo giờ Việt Nam, hãng tin AP của Mỹ có bài tổng hợp những điều cần biết về các vụ tràn chất độc trên sông Mapocho ở Chile.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chile",
+   "sông Mapocho",
+   "tràn chất độc",
+   "ô nhiễm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "244d8f87aacbb0d7",
   "url": "https://www.vietnamplus.vn/eaeu-thong-qua-ke-hoach-phat-trien-thi-truong-khi-dot-chung-den-nam-2030-post1156251.vnp",
   "source_id": "vietnamplus",
@@ -391,6 +894,16 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/trieu-tien-canh-bao-toan-bo-lanh-tho-nhat-ban-co-the-tro-thanh-muc-tieu-100261223063122937.htm",
     "title_orig": "Triều Tiên cảnh báo 'toàn bộ lãnh thổ Nhật Bản có thể trở thành mục tiêu'"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxbVBCZlF0TkR4cGRNV0pHOVUwVDJ6ZkktZDFLajN2WUx6eTNmclpLcHMwZmM0VkVMTjF6TkM2UW5WYVU0LTZCSW5GbUdIR1Jzck5IQ09vX0wyQQ?oc=5",
+    "title_orig": "N. Korea condemns Japan's revised security documents as \"new war strategy\""
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379048/japans-reckless-military-build-draws-attack-warning-north-korea",
+    "title_orig": "Japan’s ‘reckless’ military build-up draws attack warning from North Korea"
    }
   ],
   "focus": false,
@@ -451,6 +964,28 @@
   "focus": false,
   "story": null,
   "perspectives": "Các báo đưa tin tương đồng về việc Las Vegas có đội bóng NBA mới. AP News của Mỹ nêu rõ đội sẽ tham gia từ mùa 2029-2030. El País của Tây Ban Nha nhấn mạnh thêm rằng Seattle cũng sắp có đội, nâng giải lên 32 đội. CNN đưa tiêu đề ngắn gọn về quyết định trao suất cho Las Vegas."
+ },
+ {
+  "id": "fd5b71ecff9613ea",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDU0Vk9BMTRLY3V5MjRfX3dnTTdYZ3NQMlVNSHRzV1BmUVROQzhfSy15YTNjWWxKTzB2SEVEc2djcEZMQm5rWEVMY05fRXB0RzRKNVlGN0dzekxDVUtVa0EySWpqMzY2NmhnblhGY2djRUItZGFIbGZyVjNPcVBCd19aUnhpQkRGQ0l0MkV2NE1WMUJBRzAydjBHOVBkYWw0QTlWaFItb1Q0cGkz?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-22T23:15:13+00:00",
+  "fetched_at": "2026-12-23T01:27:30.667370+00:00",
+  "title_orig": "US court finds FBI violated domestic surveillance rules",
+  "title_vi": "Tòa án Mỹ xác định FBI vi phạm quy định về giám sát trong nước",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 (giờ Việt Nam), một tòa án Mỹ xác định Cục Điều tra Liên bang (FBI) đã vi phạm các quy định về giám sát trong nước.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "FBI",
+   "giám sát trong nước",
+   "tòa án"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
  },
  {
   "id": "ab3c200074a3cb81",
@@ -912,6 +1447,16 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-six-personnes-tuees-lors-de-frappes-russes-sur-zaporijia-kiev-visee-par-une-attaque-de-missiles-balistiques_6823647_3210.html",
     "title_orig": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia ; Kiev visée par une attaque de missiles balistiques"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "title_orig": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0#ref=rss",
+    "title_orig": "Ballistische Raketen tauchen Kyjiw in Finsternis"
    }
   ],
   "focus": false,
@@ -1106,6 +1651,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/tiep-dien-lo-dat-nghiem-trong-tai-peru-it-nhat-23-nguoi-thiet-mang-post1156243.vnp",
     "title_orig": "Tiếp diễn lở đất nghiêm trọng tại Peru, ít nhất 23 người thiệt mạng"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1Bnc0h4QlloY0JkWWJuNG5NWFp6ckNqRUtfMml2SnBWbGNfUzktSHhkTlBMNkZyTE9nQ0NhMWVnWkhrbE5ycWpGLWJVYzd6NUlxSjIzTmJtMmI5ZWZya1NXSUtwbWFRVlJuVEZfR0F6dVd1d2FQaTNJZUlZSl85OGQxNVZ1WlRLbWZmQzlCMGppSkRSOVh3dUJtbw?oc=5",
+    "title_orig": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’"
    }
   ],
   "focus": false,
@@ -1265,7 +1815,13 @@
    "cáo trạng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+    "title_orig": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast"
+   }
+  ],
   "focus": false,
   "story": "Vụ nổ cảng Beirut",
   "perspectives": null
