@@ -1,5 +1,579 @@
 [
  {
+  "id": "24fbe56a245bbf1c",
+  "url": "https://vtv.vn/lui-thoi-diem-tang-gia-dich-vu-su-dung-duong-bo-tai-5-tuyen-cao-toc-bot-100261223114203012.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T08:27:30.043738+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Lùi thời điểm tăng giá dịch vụ sử dụng đường bộ tại 5 tuyến cao tốc BOT",
+  "title_vi": "Lùi thời điểm tăng phí tại 5 tuyến cao tốc BOT",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Cục Đường bộ Việt Nam đã thống nhất với các nhà đầu tư về việc lùi tăng giá dịch vụ đường bộ tại 5 tuyến cao tốc BOT. Tuyến Hà Nội - Hải Phòng dời sang đầu tháng 4 năm 2027. Ba tuyến Nha Trang - Cam Lâm, Cam Lâm - Vĩnh Hảo và Diễn Châu - Bãi Vọt lùi đến đầu tháng 6 năm 2027. Tuyến Pháp Vân - Cầu Giẽ giữ nguyên giá trong cả năm 2027. Việc này nhằm bình ổn giá và giảm áp lực chi phí cho người dân, doanh nghiệp vận tải.",
+  "category": "thoi-su",
+  "keywords": [
+   "cao tốc BOT",
+   "phí đường bộ",
+   "Cục Đường bộ Việt Nam",
+   "bình ổn giá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a5af83e3d657eded",
+  "url": "https://tuoitre.vn/bo-y-te-khuyen-cao-canh-giac-voi-loai-vi-rut-corona-sau-khi-trung-quoc-ghi-nhan-ca-mac-10026122314133209.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Bộ Y tế khuyến cáo cảnh giác với loại vi rút Corona sau khi Trung Quốc ghi nhận ca mắc",
+  "title_vi": "Bộ Y tế khuyến cáo cảnh giác với MERS-CoV sau khi Trung Quốc ghi nhận ca mắc",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Cục Phòng bệnh, Bộ Y tế, khuyến cáo người dân chủ động phòng vi rút Corona gây hội chứng viêm đường hô hấp Trung Đông, gọi tắt là MERS-CoV. Tổ chức Y tế Thế giới cho biết tính đến ngày 17 tháng 12, Trung Quốc xác nhận 3 ca mắc tại Urumqi, Tân Cương, trong đó một phụ nữ 79 tuổi có nhiều bệnh nền đã tử vong. Việt Nam đến nay chưa ghi nhận ca nào, nhưng nguy cơ xâm nhập qua người nhập cảnh vẫn có thể xảy ra. Người dân được khuyên hạn chế tiếp xúc gần với người có bệnh hô hấp, đeo khẩu trang khi chăm sóc người bệnh và rửa tay bằng xà phòng.",
+  "category": "suc-khoe",
+  "keywords": [
+   "MERS-CoV",
+   "Bộ Y tế",
+   "Trung Quốc",
+   "Tân Cương"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/viet-nam-chua-ghi-nhan-truong-hop-mac-mers-cov-nhung-khong-chu-quan-post1156352.vnp",
+    "title_orig": "Việt Nam chưa ghi nhận trường hợp mắc MERS-CoV nhưng không chủ quan"
+   }
+  ],
+  "focus": false,
+  "story": "Dịch MERS-CoV",
+  "perspectives": null
+ },
+ {
+  "id": "1e4d0090f16801b4",
+  "url": "https://tuoitre.vn/sap-co-nghi-quyet-go-vuong-tam-hoan-xuat-canh-100261223141839933.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Sắp có nghị quyết gỡ vướng tạm hoãn xuất cảnh",
+  "title_vi": "Sắp có nghị quyết gỡ vướng tạm hoãn xuất cảnh do nợ thuế",
+  "summary_vi": "Ngày 23 tháng 12, Thứ trưởng Bộ Tài chính Cao Anh Tuấn cho biết bộ đã trình Chính phủ dự thảo nghị quyết tháo gỡ vướng mắc về thuế cho doanh nghiệp và hộ kinh doanh. Dự thảo đề xuất tạm dừng biện pháp tạm hoãn xuất cảnh liên quan đến nghĩa vụ thuế đến hết tháng 6 năm 2028, theo từng nhóm đối tượng. Lãnh đạo Bộ Tài chính kỳ vọng nghị quyết được ký ban hành trong vài ngày tới. Hội Tư vấn thuế Việt Nam đề nghị không nới cho các trường hợp cố tình gian lận thuế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Tài chính",
+   "tạm hoãn xuất cảnh",
+   "nợ thuế",
+   "doanh nghiệp"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vi-sao-doanh-nghiep-bo-dia-chi-khong-co-nguong-no-thue-khi-tam-hoan-xuat-canh-100261223151350549.htm",
+    "title_orig": "Vì sao doanh nghiệp \"bỏ địa chỉ\" không có ngưỡng nợ thuế khi tạm hoãn xuất cảnh?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "24aff4b2e1d0c980",
+  "url": "https://asia.nikkei.com/business/business-deals/toyota-nissan-in-talks-on-engine-supply-and-capital-tie-up2",
+  "source_id": "nikkei",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Toyota, Nissan in talks on engine supply and capital tie-up",
+  "title_vi": "Toyota và Nissan đàm phán về cung cấp động cơ và liên kết vốn",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Nikkei Asia, hai hãng ô tô Nhật Bản Toyota và Nissan đang đàm phán về việc cung cấp động cơ và hợp tác liên kết vốn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Toyota",
+   "Nissan",
+   "động cơ ô tô",
+   "liên kết vốn",
+   "Nhật Bản"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7f7dfbd5ae0dea77",
+  "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations",
+  "source_id": "nikkei",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "China fines Japanese rare-earth companies over export violations",
+  "title_vi": "Trung Quốc phạt các công ty đất hiếm Nhật Bản vì vi phạm quy định xuất khẩu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Nikkei Asia, Trung Quốc đã xử phạt các công ty đất hiếm của Nhật Bản do vi phạm quy định về xuất khẩu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "đất hiếm",
+   "xuất khẩu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Nhật – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "732abee31af5912e",
+  "url": "https://tuoitre.vn/nhieu-giam-doc-bi-khoi-to-de-dieu-tra-ve-hanh-vi-mua-ban-chon-lap-trai-phep-hon-3300-tan-xa-ban-100261223114529205.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Nhiều giám đốc bị khởi tố để điều tra về hành vi mua bán, chôn lấp trái phép hơn 3.300 tấn xà bần",
+  "title_vi": "TP.HCM khởi tố 7 bị can trong 3 đường dây chôn lấp xà bần trái phép",
+  "summary_vi": "Ngày 23 tháng 12, Công an TP.HCM cho biết đã khởi tố 3 vụ án và 7 bị can, trong đó có nhiều giám đốc doanh nghiệp, về tội gây ô nhiễm môi trường. Các nghi phạm bị xác định đã mua bán, vận chuyển và chôn lấp xà bần chưa qua xử lý tại những khu đất không được cấp phép, nhằm giảm chi phí và thu lợi bất chính. Khối lượng chất thải được các báo nêu khác nhau, từ hơn 3.300 tấn đến gần 4.600 tấn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công an TP.HCM",
+   "xà bần",
+   "gây ô nhiễm môi trường",
+   "khởi tố"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/cong-an-tphcm-triet-pha-3-duong-day-do-trom-gan-4600-tan-chat-thai-xay-dung-185261223143541467.htm",
+    "title_orig": "Công an TP.HCM triệt phá 3 đường dây đổ trộm gần 4.600 tấn chất thải xây dựng"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/chan-dung-3-duong-day-do-va-chon-lap-trai-phep-gan-4600-tan-chat-thai-xay-dung-post1156355.vnp",
+    "title_orig": "Chặn đứng 3 đường dây đổ và chôn lấp trái phép gần 4.600 tấn chất thải xây dựng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "56eeb6635374bd47",
+  "url": "https://tuoitre.vn/kien-nghi-som-xem-xet-che-do-cho-khoang-200000-cuu-thanh-nien-xung-phong-sau-nam-1975-100261223131944571.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Kiến nghị sớm xem xét chế độ cho khoảng 200.000 cựu thanh niên xung phong sau năm 1975",
+  "title_vi": "Kiến nghị sớm xem xét chế độ cho khoảng 200.000 cựu thanh niên xung phong sau năm 1975",
+  "summary_vi": "Sáng 23 tháng 12, tại hội nghị ở Đà Nẵng, Hội Cựu thanh niên xung phong Việt Nam kiến nghị sớm giải quyết chế độ cho lực lượng tham gia khắc phục hậu quả chiến tranh, xây dựng kinh tế sau năm 1975. Theo thống kê, khoảng 200.000 người thuộc diện này chưa được hưởng chế độ nào của Nhà nước. Trước đó, chiều 22 tháng 12, đại diện Bộ Nội vụ cho biết đang tham mưu xây dựng nghị định về chính sách cho nhóm đối tượng này.",
+  "category": "thoi-su",
+  "keywords": [
+   "cựu thanh niên xung phong",
+   "chế độ chính sách",
+   "Đà Nẵng",
+   "Bộ Nội vụ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "80a775c87464dc1c",
+  "url": "https://asia.nikkei.com/spotlight/cybersecurity/cyberattacks-disrupt-bangladesh-banks-amid-digital-finance-boom",
+  "source_id": "nikkei",
+  "published_at": "2026-12-23T08:27:28.389600+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Cyberattacks disrupt Bangladesh banks amid digital finance boom",
+  "title_vi": "Tấn công mạng gây gián đoạn ngân hàng Bangladesh giữa lúc tài chính số bùng nổ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, các cuộc tấn công mạng đang gây gián đoạn hoạt động của các ngân hàng ở Bangladesh, trong lúc tài chính số tại nước này phát triển bùng nổ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Bangladesh",
+   "tấn công mạng",
+   "ngân hàng",
+   "tài chính số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c8876886f84d1f0a",
+  "url": "https://tass.com/politics/2239775",
+  "source_id": "tass",
+  "published_at": "2026-12-23T08:25:27+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Air defenses down over 580 drones flying towards Moscow over 16 hours — mayor",
+  "title_vi": "Thị trưởng Moscow: Hơn 580 máy bay không người lái bay về hướng Moscow trong 16 giờ",
+  "summary_vi": "Từ 18 giờ ngày 22 tháng 12 đến 10 giờ ngày 23 tháng 12, theo giờ Moscow, có 581 máy bay không người lái bay về phía tỉnh Moscow, theo Thị trưởng Sergey Sobyanin. Ông cho biết phần lớn đã bị lực lượng phòng không của Bộ Quốc phòng Nga vô hiệu hóa từ xa. Có 94 chiếc bị bắn hạ khi đang tiếp cận thủ đô Moscow.",
+  "category": "the-gioi",
+  "keywords": [
+   "Moscow",
+   "Sergey Sobyanin",
+   "máy bay không người lái",
+   "phòng không Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "9a75b8e9ad5a2372",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmxyeVdtaUlja2xwRFlfdXNnT0h0TEVDVTJ5UmJ1dEpQRXVvWXB4VmFBY0JzT1F1VzZBZjR1dk4tRXViZ1hzUnNMenF4RG1PamRsanQ3YWYzUVg0VnpRX2V2T0lSQzVBQjFWaGY0OGkydlNaMG0taTI0aHpRSlFZNmJGdkxUbVF2VDhHd3piOWkzaC1mLU10MnEyZWlqbVpFV3JLcW5lek4zdFhjeF90M0lKeEtwdjVZc29oVk95WUt4WUtC?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T08:25:03+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
+  "title_vi": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng dầu sẽ tăng bao nhiêu?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Bộ Tài chính đề xuất thu lại thuế giá trị gia tăng 10% đối với xăng, dầu. Bài báo đặt vấn đề giá xăng, dầu sẽ tăng bao nhiêu nếu áp dụng đề xuất này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Tài chính",
+   "thuế giá trị gia tăng",
+   "giá xăng dầu"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "b5800fcf2343e9be",
+  "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+  "source_id": "france24",
+  "published_at": "2026-12-23T08:10:13+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+  "title_vi": "Người ủng hộ Hezbollah chặn đường ở Beirut, đẩy mạnh biểu tình chống chính phủ",
+  "summary_vi": "Ngày 23 tháng 12, người ủng hộ Hezbollah chặn nhiều tuyến đường ở thủ đô Beirut của Liban, trong đó có đường chính ra sân bay quốc tế. Đây là bước leo thang của các cuộc biểu tình kéo dài ba tuần nhằm vào chính phủ, vốn đang tìm cách giải giáp lực lượng được Iran hậu thuẫn này. Trước đó, một người đã thiệt mạng khi có nổ súng vào người biểu tình trở về từ cuộc mít tinh hôm Chủ nhật 20 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hezbollah",
+   "Liban",
+   "Beirut",
+   "biểu tình"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+    "title_orig": "Hezbollah steps up anti-government protests in Lebanon"
+   }
+  ],
+  "focus": false,
+  "story": "Giải giáp Hezbollah",
+  "perspectives": null
+ },
+ {
+  "id": "afaed7e500c39792",
+  "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-23T08:04:26+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+  "title_vi": "Anh lại kêu gọi trả tự do cho ông Jimmy Lai sau tin ông nhập viện",
+  "summary_vi": "Ngày 22 tháng 12, Anh tiếp tục kêu gọi trả tự do ngay cho ông Jimmy Lai, ông trùm truyền thông ủng hộ dân chủ đang bị tù ở Hong Kong, sau tin ông phải nhập viện. Ông Lai, 79 tuổi, mang quốc tịch Anh, bị tuyên 20 năm tù hồi tháng 2 theo luật an ninh quốc gia. Mỹ cũng nhắc lại đề nghị trả tự do cho ông vì lý do nhân đạo. Trung Quốc ngày 23 tháng 12 tuyên bố kiên quyết phản đối việc các thế lực bên ngoài lợi dụng vụ việc để bôi nhọ Hong Kong.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jimmy Lai",
+   "Anh",
+   "Hong Kong",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Jimmy Lai",
+  "perspectives": null
+ },
+ {
+  "id": "0425f81e2d44108e",
+  "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-23T08:03:46+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+  "title_vi": "Phong trào sinh viên Serbia chọn ông Dejan Šoškić làm ứng viên thủ tướng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, các nghị sĩ thuộc Danh sách Sinh viên ở Serbia đã bỏ phiếu chọn nhà kinh tế Dejan Šoškić, 59 tuổi, cựu Thống đốc Ngân hàng Quốc gia, làm ứng viên thủ tướng. Quyết định được đưa ra 8 tuần sau khi phong trào do sinh viên dẫn dắt đánh bại đảng của ông Aleksandar Vučić trong bầu cử quốc hội. Ông Šoškić có thời hạn đến ngày 15 tháng 2 để lập chính phủ. Một thách thức lớn là điều tra vụ nổ nhà máy thuốc nổ ngày 12 tháng 12 làm 20 người chết, trong đó giới chức chưa loại trừ khả năng phá hoại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Dejan Šoškić",
+   "Aleksandar Vučić",
+   "phong trào sinh viên"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
+    "title_orig": "En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçon de sabotage russe"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXBrcDJBSzhMd1pxSnd2RXItbTlERWNHcWVNTlltc0Z1SU92QllkbGJwTGpta3BOTnoxWmcxNWw2SUVRRnZ4SzFJcVl0d1Z1NGxuc1pWUTQyYm9Nc014Ui1DNTRyS181VWtvWE54RmpNMVNpU0p5S1g1NWV0aDBVSEJsQ2NhaEZZUWRhaUpjODVjbHJIaTR1dEZlRDRSY2hhYnNfakxxQk5ZTlpoOXBHS1FraDJFczA?oc=5",
+    "title_orig": "Serbia's Student List names former central banker as PM-designate, N1 news says"
+   }
+  ],
+  "focus": false,
+  "story": "Chính trường Serbia",
+  "perspectives": "BBC News (Anh) nhấn mạnh việc phong trào sinh viên mất nhiều tuần tranh cãi mới thống nhất được ứng viên, đặt trong bối cảnh vụ nổ nhà máy và nêu rõ Nga bác bỏ liên quan. Le Monde (Pháp) ngay tiêu đề gọi ông Šoškić là người thân châu Âu và gắn sự kiện với nghi vấn Nga phá hoại. Reuters (Anh) đưa tiêu đề trung tính, gọi ông là cựu lãnh đạo ngân hàng trung ương và dẫn nguồn đài N1."
+ },
+ {
+  "id": "3a27b289215b0ff0",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qOGhaSGp6amtsSVl3ZFFfd1ZEOXZqSC16UGdyRUdIZEJfMXJvdWREZUVXYThqOTl4SUpKVjQ4czd0bWJBRGhjUmFXbXhwcVFxclZ2TlJlSlVMUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-23T08:00:00+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Japan sees 1.4% economic growth in FY 2027 on tax cut boost",
+  "title_vi": "Nhật Bản dự báo kinh tế tăng trưởng 1,4% trong tài khóa 2027 nhờ giảm thuế",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Nhật Bản dự báo kinh tế tăng trưởng 1,4% trong tài khóa 2027, nhờ lực đẩy từ việc giảm thuế.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "tăng trưởng kinh tế",
+   "giảm thuế",
+   "tài khóa 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "612e3142efe7ae2a",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTFJLMWhfNldFcVo2dEQ4SUZTTTRzd0Fsb1Y4dkdqTkdpb201U1lSblFYSTFQbmZoM0dUWjJWQ05ZWm4zN0dOQkNqajE1VndoWThMZWhFQ3Y3el9mcDV4WTNoWkNOS1p5OGEtaWprbFZXV0ZxbUMxLXVfT0dWYzczTVhaWGU3UlcwdVR3Ukx1UzdRYXMxcmtrTEM2LW51TVpqQ3FVMGM5OGdmTWVIV2R1SC1nS0dDeFhPYnh1ejdYRQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T07:59:00+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Hà Nội siết phương tiện chạy xăng, dầu khi mở rộng vùng phát thải thấp từ năm 2027",
+  "title_vi": "Hà Nội siết phương tiện chạy xăng, dầu khi mở rộng vùng phát thải thấp từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Hà Nội sẽ siết phương tiện chạy xăng, dầu khi mở rộng vùng phát thải thấp từ năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "vùng phát thải thấp",
+   "xe xăng dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Vùng phát thải thấp Hà Nội",
+  "perspectives": null
+ },
+ {
+  "id": "493ccf8226a5f6fc",
+  "url": "https://dantri.com.vn/the-gioi/duc-pha-vo-am-muu-tan-cong-doanh-nghiep-san-xuat-linh-kien-uav-cho-ukraine-20261223142505274.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T07:59:00+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Đức phá vỡ âm mưu tấn công doanh nghiệp sản xuất linh kiện UAV cho Ukraine",
+  "title_vi": "Đức phá âm mưu phóng hỏa công ty sản xuất linh kiện UAV cho Ukraine",
+  "summary_vi": "Ngày 20 tháng 12, cảnh sát đặc nhiệm Đức bắt hai người Latvia, 26 và 34 tuổi, tại bang Baden-Wurttemberg ở miền Nam nước này. Họ bị cáo buộc lên kế hoạch phóng hỏa một công ty sản xuất linh kiện máy bay không người lái phục vụ lắp ráp tại Ukraine. Cảnh sát phát hiện vật liệu chế tạo bom xăng được cất giấu gần công ty. Giới chức đang điều tra động cơ, người chỉ đạo và đặc biệt chú ý khả năng có thế lực nước ngoài can thiệp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Latvia",
+   "UAV",
+   "Ukraine",
+   "khủng bố"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "6f39b7d1521c568e",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379102/singapores-financial-sector-put-heightened-alert-fight-ai-fuelled-cyberattacks",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T07:57:10+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Singapore’s financial sector put on ‘heightened alert’ to fight AI-fuelled cyberattacks",
+  "title_vi": "Singapore đặt ngành tài chính vào tình trạng cảnh giác cao trước tấn công mạng dùng AI",
+  "summary_vi": "Ngày 23 tháng 12, Cơ quan Tiền tệ Singapore cho biết đã đặt ngành tài chính vào tình trạng cảnh giác cao do các vụ xâm nhập mạng gia tăng trên toàn cầu. Cơ quan này kêu gọi mọi tổ chức tài chính hoạt động tại Singapore tăng cường giám sát an ninh và phòng thủ. Động thái diễn ra khi nhiều công ty tài chính thế giới đối mặt làn sóng tấn công mạng, làm dấy lên lo ngại về khả năng ứng phó với tấn công dùng trí tuệ nhân tạo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Singapore",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "ngành tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5be33f7dd5ad705e",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdF9BN1VDRmpBVUNvbVJfVGtnUEFwaU4wcUNVck5BcE1mUWRMQWxtU2R6OV85ODEtdkFlZkpqZ082Q1ZVY2RmcWVuNHFZOFQ2ek5OLTA4QjZraHNRQUFqeFlVY19yVGJOTEpqSVg2dk92MGltdUFXV3JvZlJIZkxLeW1ENmZUZVRCbUxPOEtZUHlrb3M?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T07:50:01+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Nghịch lý kinh doanh xăng dầu tại Ấn Độ",
+  "title_vi": "Nghịch lý kinh doanh xăng dầu tại Ấn Độ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, có bài viết đề cập đến một nghịch lý trong hoạt động kinh doanh xăng dầu tại Ấn Độ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "xăng dầu",
+   "kinh doanh"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9ac1245473d348c9",
+  "url": "http://www.asahi.com/articles/ASVDR2F8KVDRULFA00LM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T07:36:38+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "全員が利上げ続行の考え共有 金利据え置きの日銀10月会合議事要旨",
+  "title_vi": "Biên bản họp BOJ: Toàn bộ thành viên đồng tình tiếp tục tăng lãi suất",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, biên bản cuộc họp tháng 10 của Ngân hàng Trung ương Nhật Bản cho thấy tất cả thành viên cùng chia sẻ quan điểm tiếp tục tăng lãi suất. Tại cuộc họp đó, ngân hàng này đã giữ nguyên lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nhật Bản",
+   "lãi suất",
+   "Nhật Bản",
+   "chính sách tiền tệ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fb5798bf8800af25",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-23T07:35:00+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+  "title_vi": "Woodside xuất lô khí hóa lỏng đầu tiên từ dự án Scarborough 12,5 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, tập đoàn năng lượng Úc Woodside đã bắt đầu xuất khí thiên nhiên hóa lỏng từ dự án Scarborough ở bang Tây Úc, với lô hàng đầu tiên đến Nhật Bản. Dự án trị giá 12,5 tỷ USD, có công suất 8 triệu tấn mỗi năm. Đây là nguồn cung mới quan trọng cho châu Á, nơi bị ảnh hưởng nặng do xuất khẩu khí hóa lỏng từ Trung Đông gián đoạn vì chiến sự.",
+  "category": "kinh-te",
+  "keywords": [
+   "Woodside",
+   "khí hóa lỏng",
+   "Scarborough",
+   "Úc",
+   "Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e8af45f6ea890c4e",
+  "url": "https://www.vietnamplus.vn/thuong-truc-ban-bi-thu-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-dang-uy-dan-van-mat-tran-va-cac-doan-the-tw-post1156351.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T07:34:51+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Thường trực Ban Bí thư dự Hội nghị triển khai nhiệm vụ năm 2027 của Đảng ủy Dân vận, Mặt trận và các đoàn thể TW",
+  "title_vi": "Thường trực Ban Bí thư yêu cầu đổi mới công tác dân vận, Mặt trận trong năm 2027",
+  "summary_vi": "Sáng 23 tháng 12 năm 2026, tại Hà Nội, ông Trần Cẩm Tú, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư, dự và chỉ đạo hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027 về công tác dân vận, Mặt trận. Ông yêu cầu đổi mới công tác này và triển khai hiệu quả các nhiệm vụ trọng tâm năm 2027. Theo báo cáo, trong năm 2026, Cổng Mặt trận số đã tiếp nhận 11.632 kiến nghị, phản ánh và xử lý 92,7% trong số đó.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "dân vận",
+   "Mặt trận Tổ quốc Việt Nam",
+   "Ban Bí thư"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thuong-truc-ban-bi-thu-yeu-cau-nang-tam-cong-tac-tham-muu-dan-van-mat-tran-nam-2027-100261223123451282.htm",
+    "title_orig": "Thường trực Ban Bí thư yêu cầu nâng tầm công tác tham mưu dân vận, mặt trận năm 2027"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "300fa94024fa11aa",
+  "url": "https://dantri.com.vn/kinh-doanh/nghi-dinh-moi-ve-xuat-xu-hang-hoa-doanh-nghiep-duoc-tiep-tuc-xin-cap-co-20261223135720008.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T07:30:37+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Nghị định mới về xuất xứ hàng hóa: Doanh nghiệp được tiếp tục xin cấp C/O",
+  "title_vi": "Nghị định mới về xuất xứ hàng hóa: Doanh nghiệp được tiếp tục xin cấp C/O",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Nghị định 449 về xuất xứ hàng hóa được ký, thay thế Nghị định 31 năm 2018. Một số điều khoản có hiệu lực ngay, cho phép doanh nghiệp tiếp tục xin cấp Giấy chứng nhận xuất xứ hàng hóa, gọi tắt là C/O, trong một số trường hợp còn tồn đọng. Các trường hợp này gồm C/O cấp sau, hàng xuất khẩu gửi kho ngoại quan và hàng giao dịch với các khu vực hải quan riêng. Quy định nhằm tháo gỡ vướng mắc và bảo đảm quyền lợi cho doanh nghiệp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nghị định 449",
+   "xuất xứ hàng hóa",
+   "C/O",
+   "xuất nhập khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c74cf90df3babd60",
+  "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T07:23:19+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+  "title_vi": "Qatar phòng ngừa rủi ro Hormuz và cơ hội xa hơn",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12 trên Al Jazeera, việc mua khí thiên nhiên hóa lỏng của Mỹ có thể giúp Qatar đa dạng hóa nguồn cung. Tuy nhiên, bài viết cho rằng khả năng chống chịu kinh tế lâu dài đòi hỏi đầu tư ngoài lĩnh vực khí đốt.",
+  "category": "kinh-te",
+  "keywords": [
+   "Qatar",
+   "eo biển Hormuz",
+   "khí hóa lỏng",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c2a1993b21d0c9c8",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTHZKbS1tZG9YdzhvcHlqZnJoSkt4UTRqM1YzWWZBYXREMmxmazJQYklMbWRhTkFqaTJYalBZelBucGtMS1FaMURyMm1YRnBMNkZjQS1BVnVGRHhmcDdtbVBjbkFiWWdUV3FTMld4TjQwR1A4ZWdzVmhEdW1zQ1FlbTZKdWUtQU9VbmdFQWJsSmMxVDY4cDZWT3QydWJCVzE3aDduOWRWQ1E3a3NBMlRBTW9KY0Q0UmdnSW9LY1hMVm9XTnZCbDItUmFrb1U?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T07:23:04+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Giá xăng dầu hôm nay chiều 23/12: Cập nhật giá bán xăng E10, E5 và dầu diesel tại MIPEC",
+  "title_vi": "Giá xăng E10, E5 và dầu diesel tại MIPEC chiều 23/12",
+  "summary_vi": "Theo tin đăng chiều 23 tháng 12 năm 2026, có bản cập nhật giá bán xăng E10, E5 và dầu diesel tại MIPEC. Dữ liệu hiện có không nêu mức giá cụ thể.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "MIPEC",
+   "xăng E10",
+   "dầu diesel"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "af72a4140cd2a6de",
   "url": "https://www.vietnamplus.vn/hon-36-trieu-luot-khach-hang-dung-huy-giao-dich-sau-canh-bao-rui-ro-trong-hoat-dong-thanh-toan-post1156334.vnp",
   "source_id": "vietnamplus",
@@ -68,6 +642,28 @@
   "perspectives": null
  },
  {
+  "id": "89ce18c181bbd3a4",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpRaGYtQ2J4QkJrMjBzVlV3aENfbzV5Q09VVHdkWF9SRmVvTWRNM0xEZWxacXk2OHFxN19KRWJmWlRwM3hPa2pJNjFnR2phMkMtX2MzV2VuRVMwaTBQVVZMMUFDSG1fdW4tYlVOcERJNkRsMmRfTnIxSHJTdGlTUGxBbWxGVHZkLUl4dkRPQklrbDZNWTZkYl8waUJ3dTQwekxPSU9NUVRib3gtcjlFanRR?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T06:59:47+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Philippine Congress approves Vicente Sotto as vice president",
+  "title_vi": "Quốc hội Philippines phê chuẩn ông Vicente Sotto làm Phó Tổng thống",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của Reuters, Quốc hội Philippines đã phê chuẩn ông Vicente Sotto làm Phó Tổng thống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Philippines",
+   "Vicente Sotto",
+   "Phó Tổng thống",
+   "Quốc hội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Philippines",
+  "perspectives": null
+ },
+ {
   "id": "933dba07e1e774aa",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWFVWnFYcHdtblRmT1ZxQWQ4d1RVU0RPdTc1WFNjZTF0dXpKdzY1ZGM0MFZBUTBmNm1VNkk4V0lTajFvd3d4RHJ2MEhwNjVsT2k4UXNuLTRQczVZQUtrZXh3YkpybThjeGNKSVpnR0NiTXQxaUdBclJhNjh0S3ZxQlJKVE1HMWR1cFJ2M3RzZGdJVVp0WGp0TTdBeTVLYlA0QldyWUJSRTFjT0JjMkVzZ3pXZ1NmcDFSQms0QUhHcw?oc=5",
   "source_id": "xangdau-vn",
@@ -107,6 +703,28 @@
    "Phạm Anh Tuấn"
   ],
   "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7b8db071a381ef8a",
+  "url": "https://vnexpress.net/thu-hoi-41-loai-my-pham-do-mot-cong-ty-o-ha-noi-san-xuat-5159304.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-23T06:52:02+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Thu hồi 41 loại mỹ phẩm do một công ty ở Hà Nội sản xuất",
+  "title_vi": "Thu hồi 41 loại mỹ phẩm do một công ty ở Hà Nội sản xuất",
+  "summary_vi": "Ngày 22 tháng 12, Cục Quản lý Dược quyết định đình chỉ lưu hành, thu hồi và tiêu hủy 41 mỹ phẩm do Công ty TNHH Thương mại Dược phẩm Trang Ly sản xuất. Công ty bị xác định không triển khai hệ thống quản lý chất lượng theo tiêu chuẩn thực hành tốt sản xuất mỹ phẩm của ASEAN. Danh mục gồm nhiều sản phẩm như kem chống nắng, dung dịch vệ sinh, nước rửa tay và lăn khử mùi. Người đang giữ các sản phẩm này cần ngừng sử dụng và đi khám nếu da có dấu hiệu bất thường.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Cục Quản lý Dược",
+   "thu hồi mỹ phẩm",
+   "Công ty Trang Ly",
+   "Hà Nội"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -195,6 +813,28 @@
    "ngân hàng"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "60ff2821ed040481",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFFzMUkwazRwM0xMa0FpNkduZGNNVnhJbHV2QWFBQVl3N3VwZDRTN25vdVZUbzZGd0lsUVlHRWFxX3VyTmtjVWFscWszMFc5UE9BaE9iRkhHWmt2dnRrZ2dTZXZKNm5QRng1VlRfdFZyWEJKeXZKeTZnbUdBNVluSjdFRWlSbmMxeGNjU1dHRXZVU3ZlRGhnbEsyRFFVUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T06:48:42+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Dollar may wrong-foot bears again in 2027, investors say",
+  "title_vi": "Giới đầu tư: Đồng USD có thể lại khiến phe đặt cược giảm giá bất ngờ trong năm 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, giới đầu tư cho rằng đồng đô la Mỹ trong năm 2027 có thể một lần nữa đi ngược dự tính của những người đặt cược đồng tiền này giảm giá.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng USD",
+   "tỷ giá",
+   "nhà đầu tư",
+   "dự báo 2027"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -373,7 +1013,13 @@
    "Iraq"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/my-lien-tiep-phat-canh-bao-an-ninh-tai-trung-dong-10026122309480469.htm",
+    "title_orig": "Mỹ liên tiếp phát cảnh báo an ninh tại Trung Đông"
+   }
+  ],
   "focus": false,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null
@@ -517,6 +1163,29 @@
   "perspectives": null
  },
  {
+  "id": "0356d81d0c6ce703",
+  "url": "https://vnexpress.net/nhieu-nguoi-dung-facebook-nhan-canh-bao-cap-nhat-iphone-khan-cap-5159306.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-23T06:19:47+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Nhiều người dùng Facebook nhận cảnh báo cập nhật iPhone khẩn cấp",
+  "title_vi": "Nhiều người dùng Facebook nhận cảnh báo cập nhật iPhone khẩn cấp",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, nhiều người dùng Facebook và Instagram tại Việt Nam nhận được thông báo từ Meta yêu cầu cập nhật iPhone ngay. Meta cho biết tin tặc đang dùng phần mềm độc hại để tấn công iPhone, iPad chạy phần mềm cũ, và chỉ cập nhật ứng dụng sẽ không khắc phục được. Cảnh báo xuất hiện sau khi Apple phát hành bản iOS 27.3.1 ngày 21 tháng 12 để vá ba lỗ hổng nghiêm trọng. Người dùng nên vào phần Cài đặt chung để cập nhật phần mềm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "iPhone",
+   "Meta",
+   "Apple",
+   "mã độc",
+   "bảo mật"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "1888f7095f9b197c",
   "url": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
   "source_id": "france24",
@@ -558,6 +1227,49 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "92ef02fa4becca01",
+  "url": "https://vnexpress.net/thu-tuong-kien-quyet-thay-can-bo-khong-hoan-thanh-nhiem-vu-5159301.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-23T06:17:57+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
+  "title_vi": "Thủ tướng: Kiên quyết thay cán bộ không hoàn thành nhiệm vụ",
+  "summary_vi": "Sáng 23 tháng 12, Thủ tướng Lê Minh Hưng cho biết Chính phủ sẽ kiên quyết, kịp thời thay thế cán bộ yếu kém, không hoàn thành nhiệm vụ. Ông phát biểu khi trao đổi với các Ủy viên dự khuyết Trung ương Đảng khóa 14 tại một lớp bồi dưỡng. Chính phủ cũng sẽ có chính sách đột phá bảo vệ người dám nghĩ, dám làm vì lợi ích chung. Theo Thủ tướng, một nhiệm vụ trọng tâm là nâng cao năng lực thực thi chính sách, nhằm duy trì tăng trưởng kinh tế hai chữ số trong dài hạn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thủ tướng Lê Minh Hưng",
+   "cán bộ",
+   "Chính phủ",
+   "tăng trưởng kinh tế"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d6de7039318036e1",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZTR2TWtnVjZSYl9LVWNleTNaSkxCaUVmWkExUmg0Q3NGSHlkb010eV9jN19CUGktckJwZndsYW1aNjVKM3JFdnhic3YzN3lQWGIyMkR5ZUkwaDBrcDVqUjdIVUpNUF9mWEttc0dqanBPT0ZEQ0xmb21fN2hidzQyRXhscjB1T1pQRWF4RGl6X2htdEVqV1BlY2ZFbG5BcGtzUG1DRVUxVkJDTEdLX0k5ZjdrMk5OWHdIQXRSYTRvc1B6QVVFUjFJ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T06:15:37+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Kenya declares end of Ebola outbreak after 42-day countdown",
+  "title_vi": "Kenya tuyên bố kết thúc đợt bùng phát Ebola",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Kenya đã tuyên bố kết thúc đợt bùng phát dịch Ebola sau thời gian đếm ngược 42 ngày.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Kenya",
+   "Ebola",
+   "dịch bệnh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Dịch Ebola",
   "perspectives": null
  },
  {
@@ -672,6 +1384,27 @@
   "perspectives": null
  },
  {
+  "id": "1e105435be7011c4",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZOSWk3MWIxa3FyV3hxSF9vclZIM3J2SWRDR2hhWEUwUGlFZERtME5ZQ3ZIWC1yZ3ZFcDFSMzQ2ZldWZ29FUF9PVjNQOWJ1T2RmME9xZi1qVURPd29FdVVJMnZMcEM4SVFRN2VXbTZwRkxkM2FFd3JIcHFubUdkZk1WXzRKRXdXQnNnblNvQllLSW5EQTVYck1GQ05nVkRzQ3cyaVpxRTF4SW1sUmVyOUR0SnpvdlRCSWQweWFUenEwbW8?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T05:55:36+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "Giá nhiên liệu tiếp tục hạ nhiệt trước kỳ nghỉ lễ nhưng Iran vẫn là ẩn số rủi ro lớn nhất",
+  "title_vi": "Giá nhiên liệu tiếp tục hạ nhiệt trước kỳ nghỉ lễ, Iran vẫn là rủi ro lớn nhất",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá nhiên liệu tiếp tục hạ nhiệt trước kỳ nghỉ lễ. Tuy vậy, Iran vẫn được xem là ẩn số rủi ro lớn nhất.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá nhiên liệu",
+   "Iran",
+   "kỳ nghỉ lễ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
   "id": "c96d06e7108739f4",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
   "source_id": "reuters",
@@ -758,6 +1491,27 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cbcbab1a241febfc",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T05:33:43+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "US military says it struck vessel in Caribbean, killing two",
+  "title_vi": "Quân đội Mỹ nói đã tấn công một tàu ở Caribe, hai người thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, quân đội Mỹ cho biết đã tấn công một tàu trên vùng biển Caribe, khiến hai người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "quân đội Mỹ",
+   "Caribe",
+   "tấn công tàu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Mỹ tấn công thuyền ma túy",
   "perspectives": null
  },
  {
@@ -888,6 +1642,28 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8874b46d771ca6e0",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-23T05:23:10+00:00",
+  "fetched_at": "2026-12-23T08:27:28.389600+00:00",
+  "title_orig": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
+  "title_vi": "Lãnh đạo IEA: Chiến tranh Mỹ – Iran làm thị trường năng lượng thay đổi sâu sắc",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, người đứng đầu Cơ quan Năng lượng Quốc tế (IEA) nói với báo Financial Times rằng cuộc chiến Mỹ – Iran đã gây ra sự chuyển dịch sâu sắc trên các thị trường năng lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "IEA",
+   "Mỹ",
+   "Iran",
+   "thị trường năng lượng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null
  },
  {
@@ -1826,6 +2602,16 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
     "title_orig": "Afghan officials say new Pakistani airstrikes have killed 12 people, mostly women and children"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+    "title_orig": "Pakistan launches deadly air raids on Afghanistan"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/islamabad-dit-avoir-bombarde-deux-sites-dans-l-est-de-l-afghanistan-en-visant-les-talibans-pakistanais-et-fait-etat-de-19-morts_6824850_3210.html",
+    "title_orig": "Islamabad dit avoir bombardé deux sites dans l’est de l’Afghanistan en visant les talibans pakistanais, et fait état de 19 morts"
    }
   ],
   "focus": false,
@@ -3013,6 +3799,11 @@
     "source_id": "oilprice",
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
     "title_orig": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-dau-dao-chieu-giam-sau-tin-hieu-moi-tu-tong-thong-my-20261223141902426.htm",
+    "title_orig": "Giá dầu đảo chiều giảm sau tín hiệu mới từ Tổng thống Mỹ"
    }
   ],
   "focus": true,
@@ -4129,6 +4920,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/my-phat-hien-chip-nvidia-trong-thiet-bi-bay-khong-nguoi-lai-cua-iran-post1156279.vnp",
     "title_orig": "Mỹ phát hiện chip Nvidia trong thiết bị bay không người lái của Iran"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/phat-hien-chip-nvidia-trong-drone-iran-tan-cong-luc-luong-my-100261223140607084.htm",
+    "title_orig": "Phát hiện chip Nvidia trong drone Iran tấn công lực lượng Mỹ"
    }
   ],
   "focus": false,
@@ -5127,6 +5923,16 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1Bnc0h4QlloY0JkWWJuNG5NWFp6ckNqRUtfMml2SnBWbGNfUzktSHhkTlBMNkZyTE9nQ0NhMWVnWkhrbE5ycWpGLWJVYzd6NUlxSjIzTmJtMmI5ZWZya1NXSUtwbWFRVlJuVEZfR0F6dVd1d2FQaTNJZUlZSl85OGQxNVZ1WlRLbWZmQzlCMGppSkRSOVh3dUJtbw?oc=5",
     "title_orig": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/peru-hai-vu-sat-lo-dat-khien-it-nhat-48-nguoi-thiet-mang-100261223141742688.htm",
+    "title_orig": "Peru: Hai vụ sạt lở đất khiến ít nhất 48 người thiệt mạng"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2239777",
+    "title_orig": "Death toll from mudslide in southern Peru climbs to 32 — media"
    }
   ],
   "focus": false,
@@ -6056,6 +6862,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQR1NjaTFZUG9BRy1qUWpmaG5zdm5MZ0VfMlBRbVF2a3YySUdLckE0WTRTLWF2RHZvdWowMVNlX3pqSjJWWFVSS09lSFFSSGlJUXBMVU9IZ1ptbWxpVU1vdDJfZTdfLTdaRlRkLUpHbXE5Y09XcVMyNzJDVGMwT2ZUTmNCZUQ0VERnaDBROTR3XzZNUWRNM0ZDRVo3dy1GSWpYMVpkd2MwRm5hTE44elBGdnVvWnJIR0hBRW9HbFBXT240Qy1lOUVCb1JvWFVwMjdpMXF0THhPMFE0dw?oc=5",
     "title_orig": "Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ukraine-my-ban-ve-kha-nang-ngung-ban-va-trao-doi-tu-binh-voi-nga-post1156357.vnp",
+    "title_orig": "Ukraine, Mỹ bàn về khả năng ngừng bắn và trao đổi tù binh với Nga"
    }
   ],
   "focus": false,
