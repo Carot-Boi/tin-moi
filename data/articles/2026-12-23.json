@@ -1,5 +1,509 @@
 [
  {
+  "id": "aa3bc399c26f2ae5",
+  "url": "https://www.vietnamplus.vn/kinh-te-2026-du-bao-2027-giu-nhip-tang-truong-giua-nhung-bat-dinh-toan-cau-post1156430.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T13:22:02+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Kinh tế 2026, dự báo 2027: Giữ nhịp tăng trưởng giữa những bất định toàn cầu",
+  "title_vi": "Kinh tế thế giới 2026: Giữ nhịp tăng trưởng giữa những bất định toàn cầu",
+  "summary_vi": "Theo bài tổng kết đăng ngày 23 tháng 12 năm 2026, kinh tế thế giới năm nay vẫn tăng trưởng dù chịu các cú sốc địa chính trị, năng lượng và thương mại. Quỹ Tiền tệ Quốc tế ước tính tăng trưởng toàn cầu đạt 3,1%, so với 3,5% năm 2025, còn Tổ chức Hợp tác và Phát triển Kinh tế dự báo 3,2%. Đầu tư vào trí tuệ nhân tạo là một động lực quan trọng, bù đắp một phần tác động của khủng hoảng năng lượng tại Trung Đông. Các rủi ro về năng lượng, lạm phát, an ninh lương thực và phân mảnh thương mại vẫn còn.",
+  "category": "kinh-te",
+  "keywords": [
+   "kinh tế toàn cầu",
+   "IMF",
+   "OECD",
+   "trí tuệ nhân tạo",
+   "tăng trưởng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f94c34d6c5053efc",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T13:19:28+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "As cyberattacks rise in Canada, government tells bank consumers to hold cash",
+  "title_vi": "Tấn công mạng gia tăng, Canada khuyên người dân giữ tiền mặt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, chính phủ Canada khuyên người dân giữ tiền mặt phòng khi các mạng lưới tài chính số ngừng hoạt động. Thủ tướng Mark Carney cảnh báo tấn công mạng có thể làm gián đoạn đời sống hằng ngày. Các ngân hàng Canada đang chi hàng triệu cho an ninh mạng để bảo vệ tiền gửi và thông tin khách hàng. Cuối tháng 11, chính phủ liên bang từng tạm gỡ một số trang web công khai sau khi phát hiện hoạt động trái phép.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "tấn công mạng",
+   "Mark Carney",
+   "ngân hàng",
+   "tiền mặt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "cc621ba5da9481cd",
+  "url": "https://www.vietnamplus.vn/nhat-ban-ung-ho-viet-nam-to-chuc-thanh-cong-nam-apec-2027-post1156429.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T13:18:30+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Nhật Bản ủng hộ Việt Nam tổ chức thành công Năm APEC 2027",
+  "title_vi": "Nhật Bản ủng hộ Việt Nam tổ chức thành công Năm APEC 2027",
+  "summary_vi": "Chiều ngày 23 tháng 12 năm 2026, tại Thành phố Hồ Chí Minh, Việt Nam và Nhật Bản tổ chức Đối thoại Ngoại giao và Quốc phòng 2+2 cấp Thứ trưởng lần thứ hai. Nhật Bản khẳng định sẽ phối hợp tích cực và ủng hộ Việt Nam tổ chức thành công Năm APEC 2027, tức năm Việt Nam đăng cai Diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương. Hai bên cũng nhất trí thúc đẩy hợp tác quốc phòng và an ninh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "Nhật Bản",
+   "APEC 2027",
+   "đối thoại 2+2",
+   "quốc phòng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8c3cc0c00447a4c0",
+  "url": "https://thanhnien.vn/an-giang-tuyen-an-10-nu-bi-cao-danh-hoc-vien-cai-nghien-cung-phong-tu-vong-185261223183532136.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T13:07:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "An Giang tuyên án 10 nữ bị cáo đánh học viên cai nghiện cùng phòng tử vong",
+  "title_vi": "An Giang: 10 nữ học viên cai nghiện lĩnh án vì đánh bạn cùng phòng tử vong",
+  "summary_vi": "Chiều 23 tháng 12, Tòa án nhân dân tỉnh An Giang tuyên án sơ thẩm 10 nữ bị cáo về tội giết người. Họ là học viên Cơ sở cai nghiện ma túy số 1 của tỉnh, đã đánh một học viên cùng phòng tử vong vào ngày 28 tháng 8 năm 2025. Các bị cáo nhận mức án từ 10 đến 18 năm tù, cao nhất là Ay Sah với 18 năm. Riêng Nguyễn Thị Ngọc Bích bị tuyên 14 năm, cộng với bản án 2 năm trước đó thành 16 năm tù.",
+  "category": "thoi-su",
+  "keywords": [
+   "An Giang",
+   "cai nghiện ma túy",
+   "giết người",
+   "tuyên án"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "07d15d45cff89f22",
+  "url": "https://thanhnien.vn/o-to-dien-duoi-600-trieu-xe-trung-quoc-ve-lai-cuoc-choi-tai-viet-nam-185261220114123721.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T13:06:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Ô tô điện dưới 600 triệu: Xe Trung Quốc vẽ lại cuộc chơi tại Việt Nam",
+  "title_vi": "Ô tô điện dưới 600 triệu đồng: Xe Trung Quốc vẽ lại cuộc chơi tại Việt Nam",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12, các hãng ô tô Trung Quốc đang từng bước thiết lập mặt bằng giá mới cho ô tô điện dưới 600 triệu đồng tại Việt Nam. Các hãng như BYD, Geely, Omoda và Jaecoo đẩy mạnh phân phối xe thuần điện cỡ nhỏ, phù hợp đi lại trong đô thị. Chẳng hạn, mẫu Geely EX2 được đưa về Việt Nam từ tháng 3 năm 2026 với giá 459 đến 499 triệu đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô điện",
+   "xe Trung Quốc",
+   "Geely",
+   "BYD",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f4d9d6a9823b1c17",
+  "url": "https://dantri.com.vn/noi-vu/1313-hai-cot-liet-si-da-duoc-quy-tap-o-cong-vien-le-thi-rieng-20261223185950959.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T13:04:53+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "1.313 hài cốt liệt sĩ đã được quy tập ở Công viên Lê Thị Riêng",
+  "title_vi": "Đã quy tập 1.313 hài cốt liệt sĩ ở Công viên Lê Thị Riêng",
+  "summary_vi": "Tối 23 tháng 12 năm 2026, Bộ Tư lệnh TP.HCM cho biết đã tìm thấy thêm 8 bộ hài cốt liệt sĩ tại Công viên Lê Thị Riêng. Tổng số hài cốt quy tập qua hai giai đoạn của chiến dịch hiện là 1.313 bộ. Trong đó có 1.280 hài cốt quy tập riêng lẻ và 33 hài cốt được tìm thấy tại 8 mộ tập thể.",
+  "category": "thoi-su",
+  "keywords": [
+   "hài cốt liệt sĩ",
+   "Công viên Lê Thị Riêng",
+   "TP.HCM"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "18244e9be3394f57",
+  "url": "https://www.france24.com/en/video/20261223-nvidia-scandal-is-the-us-national-security-at-risk",
+  "source_id": "france24",
+  "published_at": "2026-12-23T13:04:43+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Nvidia scandal: Is the US national security at risk?",
+  "title_vi": "Bê bối Nvidia: An ninh quốc gia Mỹ có bị đe dọa?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, đài France 24 đăng video phân tích nguy cơ bê bối Nvidia đối với an ninh quốc gia Mỹ. Vụ việc bắt đầu từ một mối quan hệ tình cảm, liên quan đến một người bị cáo buộc là gián điệp và các vi mạch bị tuồn lậu sang Trung Quốc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "an ninh quốc gia Mỹ",
+   "Trung Quốc",
+   "chip",
+   "gián điệp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null
+ },
+ {
+  "id": "bb24959097186a3d",
+  "url": "https://thanhnien.vn/chinh-thuc-trao-quyen-bo-nhiem-gs-pgs-cho-cac-truong-dh-tu-ngay-122027-185261223195342036.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T13:04:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Chính thức trao quyền bổ nhiệm GS, PGS cho các trường ĐH từ ngày 1.2.2027",
+  "title_vi": "Trao quyền bổ nhiệm giáo sư, phó giáo sư cho các trường đại học từ ngày 1/2/2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Bộ Giáo dục và Đào tạo đã ban hành Thông tư 116, có hiệu lực từ ngày 1 tháng 2 năm 2027. Thông tư giao quyền cho các trường đại học tự tuyển chọn và bổ nhiệm giáo sư, phó giáo sư, còn Nhà nước ban hành chuẩn tối thiểu và kiểm tra sau. Số lượng giáo sư, phó giáo sư ở mỗi nhóm ngành bị giới hạn theo năng lực của trường. Ứng viên phó giáo sư cần tối thiểu 8 đến 10 công bố khoa học loại 1, ứng viên giáo sư cần 12 đến 15, tùy khối ngành.",
+  "category": "thoi-su",
+  "keywords": [
+   "giáo sư",
+   "phó giáo sư",
+   "Bộ Giáo dục và Đào tạo",
+   "đại học",
+   "Thông tư 116"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "df825057b598feb7",
+  "url": "https://www.vietnamplus.vn/quoc-hoi-nhat-ban-thong-qua-du-luat-tinh-gian-ha-vien-post1156426.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T13:01:10+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Quốc hội Nhật Bản thông qua dự luật tinh giản Hạ viện",
+  "title_vi": "Quốc hội Nhật Bản thông qua luật cắt giảm 31 ghế Hạ viện",
+  "summary_vi": "Tối ngày 23 tháng 12 năm 2026, Quốc hội Nhật Bản thông qua dự luật cải cách bầu cử, giảm số ghế Hạ viện từ 465 xuống 434. Toàn bộ 31 ghế bị cắt thuộc khối bầu theo đại diện tỷ lệ. Đây là đợt giảm ghế Hạ viện lớn nhất tại Nhật Bản kể từ sau Chiến tranh thế giới thứ hai. Đa số đảng đối lập phản đối vì lo gây bất lợi cho các đảng vừa và nhỏ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Quốc hội",
+   "Hạ viện",
+   "cải cách bầu cử"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVCC1DPXVCCUTFK007M.html?ref=rss",
+    "title_orig": "消える議席はどこ？ 衆院定数31減、過去の選挙でシミュレーション"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bffdeb59480e7791",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/23/dans-la-defense-l-autonomie-historique-de-la-france-menacee-par-les-difficultes-budgetaires-et-le-basculement-vers-la-guerre-connectee_6824876_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-23T13:00:09+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Dans la défense, l’autonomie historique de la France menacée par les difficultés budgétaires et le basculement vers la guerre connectée",
+  "title_vi": "Quyền tự chủ quốc phòng của Pháp bị đe dọa bởi khó khăn ngân sách và chiến tranh kết nối",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12 của báo Le Monde, chiến lược độc lập quốc phòng mà Pháp khởi xướng từ thập niên 1960 đang bị đe dọa. Chiến lược này từng giúp xây dựng nền công nghiệp đáp ứng nhu cầu răn đe hạt nhân và quân đội. Nay công nghệ mới, sự trở lại của chiến tranh và nợ công đang thách thức mô hình đó.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "quốc phòng",
+   "ngân sách",
+   "công nghiệp quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "290c2135e55b460c",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379119/5-trends-defining-chinas-ai-industry-2026-and-what-expect-next-year",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T13:00:07+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "5 trends defining China’s AI industry in 2026, and what to expect next year",
+  "title_vi": "Năm xu hướng định hình ngành AI Trung Quốc năm 2026 và triển vọng 2027",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12 năm 2026 của báo South China Morning Post, tiến bộ nhanh của trí tuệ nhân tạo đã làm cuộc đua AI Mỹ – Trung gay gắt hơn trong năm 2026. Các nhà phát triển Trung Quốc thu hẹp khoảng cách công nghệ và mở rộng vị thế trên toàn cầu. Sự trỗi dậy của các tác tử AI và nhu cầu ngày càng tăng với mô hình Trung Quốc đã thu hút hàng tỷ USD đầu tư. Trong khi đó, việc Mỹ siết kiểm soát chip và các lo ngại về an toàn đặt ra thách thức mới.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "trí tuệ nhân tạo",
+   "cạnh tranh Mỹ – Trung",
+   "chip"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d38533f03a2e59b2",
+  "url": "https://www.lemonde.fr/international/article/2026/12/23/au-guatemala-le-difficile-retour-des-migrants-expulses-des-etats-unis_6824875_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-23T13:00:04+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Au Guatemala, le difficile retour des migrants expulsés des Etats-Unis",
+  "title_vi": "Người di cư Guatemala bị Mỹ trục xuất chật vật khi trở về",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12 của báo Le Monde, hơn 111.000 người di cư Guatemala đã bị đưa về nước kể từ khi ông Donald Trump trở lại nắm quyền vào tháng 1 năm 2025. Khi trở về, họ đối mặt với tình trạng thiếu việc làm và bạo lực. Những người phải rời xa vợ, chồng và con cái còn rơi vào tuyệt vọng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Guatemala",
+   "người di cư",
+   "trục xuất",
+   "Mỹ",
+   "Donald Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7cdd8461a8d92c53",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-23T13:00:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+  "title_vi": "Goldman Sachs: Xuất khẩu dầu Trung Đông vẫn trụ vững dù tàu qua Hormuz giảm",
+  "summary_vi": "Giữa tháng 12 năm 2026, các nước vùng Vịnh xuất khẩu khoảng 22 triệu thùng dầu mỗi ngày dù lượng tàu dầu qua eo biển Hormuz giảm, theo ngân hàng Goldman Sachs. Con số thực cao hơn lượng quan sát được qua Hormuz vì nhiều tàu tắt tín hiệu định vị để tránh bị tấn công, và một phần dầu đi đường khác, như qua Biển Đỏ của Saudi Arabia. Tuy nhiên, sau đó các vụ tấn công tàu dầu dày hơn, với ít nhất 13 tàu bị đánh trúng trong tuần 14 đến 20 tháng 12, theo phân tích của BBC Verify. Một lãnh đạo Goldman Sachs cho rằng giá dầu có thể nghiêng về phía tăng vì chiến sự vẫn chưa chấm dứt.",
+  "category": "kinh-te",
+  "keywords": [
+   "Goldman Sachs",
+   "eo biển Hormuz",
+   "xuất khẩu dầu",
+   "Iran",
+   "giá dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "2bb10ec53e764f2c",
+  "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T12:58:12+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+  "title_vi": "Nepal đón thi thể lính gìn giữ hòa bình bị Israel sát hại tại Syria",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Nepal đã tiếp nhận thi thể các lính gìn giữ hòa bình Liên Hợp Quốc bị Israel sát hại tại Syria. Thủ tướng Shah tưởng niệm các binh sĩ tại sân bay Kathmandu và phủ quốc kỳ lên linh cữu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nepal",
+   "lính gìn giữ hòa bình",
+   "Liên Hợp Quốc",
+   "Israel",
+   "Syria"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c88d305a2c10351d",
+  "url": "https://dantri.com.vn/thoi-su/nguoi-dan-co-the-dat-lich-kham-benh-qua-ung-dung-vneid-20261223194129016.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T12:58:03+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Người dân có thể đặt lịch khám bệnh qua ứng dụng VNeID",
+  "title_vi": "Người dân có thể đặt lịch khám bệnh qua ứng dụng VNeID",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026, Cục Cảnh sát quản lý hành chính về trật tự xã hội, Bộ Công an, ra mắt thí điểm cổng đặt lịch khám bệnh tập trung trên ứng dụng định danh quốc gia VNeID. Đến nay đã có 14 cơ sở y tế kết nối và vận hành dịch vụ, gần 100 cơ sở khác đang được hướng dẫn triển khai. Người dân có thể tìm cơ sở y tế, chọn dịch vụ, thời gian khám và theo dõi lịch hẹn. Tiện ích này cũng giúp hạn chế nguy cơ bị lừa đảo qua các trang mạng giả mạo bệnh viện.",
+  "category": "suc-khoe",
+  "keywords": [
+   "VNeID",
+   "đặt lịch khám bệnh",
+   "Bộ Công an",
+   "bệnh viện"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "aee735aab63d70ad",
+  "url": "https://www.vietnamplus.vn/lay-hieu-qua-thuc-chat-lam-thuoc-do-hoat-dong-thuong-vu-post1156425.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T12:53:33+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Lấy hiệu quả thực chất làm thước đo hoạt động thương vụ",
+  "title_vi": "Phó Thủ tướng: Lấy hiệu quả thực chất làm thước đo hoạt động thương vụ",
+  "summary_vi": "Chiều 23 tháng 12 năm 2026, Phó Thủ tướng Thường trực Phạm Gia Túc dự và chỉ đạo Hội nghị Tham tán thương mại do Bộ Công Thương tổ chức. Ông cho biết ngoại thương Việt Nam năm 2026 lần đầu vượt mốc 1.000 tỷ USD, cả năm ước đạt trên 1.255 tỷ USD, trong đó xuất khẩu tăng 34,9%. Tuy nhiên, ông chỉ ra cơ cấu chưa thật sự bền vững, khi khu vực có vốn đầu tư nước ngoài vẫn chiếm phần lớn kim ngạch và giá trị gia tăng trong nước chưa cao. Phó Thủ tướng yêu cầu các thương vụ chuyển từ tư duy tăng kim ngạch sang quản trị thương mại, lấy hiệu quả thực chất làm thước đo.",
+  "category": "kinh-te",
+  "keywords": [
+   "Phạm Gia Túc",
+   "thương vụ",
+   "Bộ Công Thương",
+   "xuất nhập khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8a8309d88b1c33e8",
+  "url": "https://dantri.com.vn/the-thao/bong-da-nga-tinh-gia-nhap-afc-doi-tuyen-viet-nam-se-bi-anh-huong-20261223193846427.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T12:51:31+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Bóng đá Nga tính gia nhập AFC, đội tuyển Việt Nam sẽ bị ảnh hưởng?",
+  "title_vi": "Bóng đá Nga tính gia nhập AFC, đội tuyển Việt Nam có thể bị ảnh hưởng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, tờ Sport-Express cho biết Liên đoàn bóng đá Nga đang cân nhắc gia nhập Liên đoàn bóng đá châu Á, gọi tắt là AFC. Bóng đá Nga đã bị cấm dự các giải quốc tế từ năm 2022. Nếu Nga chuyển sang AFC, đội tuyển Việt Nam có thể phải cạnh tranh khốc liệt hơn trong cuộc đua giành vé dự World Cup.",
+  "category": "the-thao",
+  "keywords": [
+   "bóng đá Nga",
+   "AFC",
+   "đội tuyển Việt Nam",
+   "World Cup"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "498e3bd34db33016",
+  "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T12:42:18+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+  "title_vi": "Israel tăng cường đột kích ở Bờ Tây, bắt giữ hàng chục người",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của đài Al Jazeera, lực lượng Israel tăng cường các cuộc đột kích tại Bờ Tây bị chiếm đóng và bắt giữ hàng chục người. Câu lạc bộ Tù nhân Palestine cho biết chiến dịch bắt giữ nhắm vào những tù nhân đã được trả tự do và các công dân khác.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Bờ Tây",
+   "Palestine",
+   "bắt giữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Bờ Tây",
+  "perspectives": null
+ },
+ {
+  "id": "8edcdff08245b63b",
+  "url": "https://thanhnien.vn/nghia-vu-quan-su-2027-tphcm-tuyen-hon-9000-cong-dan-nhap-ngu-185261223191823266.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T12:38:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Nghĩa vụ quân sự 2027: TP.HCM tuyển hơn 9.000 công dân nhập ngũ",
+  "title_vi": "TP.HCM tuyển hơn 9.000 công dân nhập ngũ năm 2027",
+  "summary_vi": "Chiều 23 tháng 12 năm 2026, tại hội nghị hiệp đồng giao, nhận quân, TP.HCM công bố chỉ tiêu tuyển 9.071 công dân nhập ngũ trong năm 2027 do Chính phủ giao. Trong đó có 7.250 nam công dân nhập ngũ và 1.821 người thực hiện nghĩa vụ tham gia Công an nhân dân, gồm 4 nữ. Quân khu 7 cũng giao thành phố tuyển 4 nữ công dân thực hiện nghĩa vụ quân sự. Lãnh đạo Quân khu 7 yêu cầu các địa phương rà soát chặt chẽ công dân trong độ tuổi, xem xét kỹ tiêu chuẩn chính trị và sức khỏe.",
+  "category": "thoi-su",
+  "keywords": [
+   "nghĩa vụ quân sự",
+   "TP.HCM",
+   "nhập ngũ 2027",
+   "Quân khu 7"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ad524cac5f30f531",
+  "url": "https://dantri.com.vn/giao-duc/dia-phuong-dau-tien-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261223191128724.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T12:36:49+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Địa phương đầu tiên công bố môn thi thứ 3 vào lớp 10 năm 2027",
+  "title_vi": "Đà Nẵng chọn ngoại ngữ làm môn thi thứ 3 vào lớp 10 năm 2027",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026, Sở Giáo dục và Đào tạo Đà Nẵng cho biết đã chọn ngoại ngữ làm môn thi thứ ba vào lớp 10 năm học 2027-2028. Kỳ thi dự kiến gồm toán, ngữ văn và ngoại ngữ, trong đó thí sinh được chọn tiếng Anh, tiếng Pháp hoặc tiếng Nhật. Đây là địa phương đầu tiên công bố môn thi thứ ba cho năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đà Nẵng",
+   "thi lớp 10",
+   "ngoại ngữ",
+   "tuyển sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "74ac3aa027bbc276",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T12:35:26+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Finland fighter jet shoots down suspected 'unmanned aircraft'",
+  "title_vi": "Tiêm kích Phần Lan bắn hạ vật thể nghi là máy bay không người lái",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, tiêm kích Phần Lan đã bắn hạ một vật thể bay nghi là máy bay không người lái trong không phận nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Phần Lan",
+   "tiêm kích",
+   "máy bay không người lái",
+   "không phận"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOanhoRTlqOEZKUUx4ZWpYZ2VaOEFCR21ENV9jYlpVY21IMWRwa3ZyYkhka2hSYkJXcnNHbGtoa2ZPbjFqMkdkQ3NCd0ZBQW14NTFvdXgwMGdpbWRPLVBNMDF2NS1ZQ2lYLW45U3A0WWdzQkIzYzZsVVpkVjY0SW9Va0kyaFNjU0FacHZ3?oc=5",
+    "title_orig": "Finnish fighter jets shoot down suspected drone flying over Finland’s airspace"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "dd80871be8f27e20",
+  "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-23T12:30:11+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+  "title_vi": "Công cụ tấn công bằng AI đứng sau làn sóng rò rỉ dữ liệu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của báo Pháp Le Monde, trong những tuần gần đây, tin tặc đã có trong tay một loại công cụ tấn công mới được tăng cường bằng trí tuệ nhân tạo. Công cụ này hoạt động cực nhanh và dai dẳng, phần lớn lý giải cho sự bùng nổ số vụ tấn công mạng và rò rỉ dữ liệu.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "rò rỉ dữ liệu",
+   "tin tặc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "12b7e84f1349b8a7",
   "url": "https://vtv.vn/du-lich-tet-2027-tang-cuong-quan-ly-ngan-qua-tai-va-lua-dao-truc-tuyen-100261223174851013.htm",
   "source_id": "vtv",
@@ -90,6 +594,28 @@
   "perspectives": null
  },
  {
+  "id": "991e8a1d9e453687",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdXRWRFJHSW1HVUhhT19ibWlFbXI1NklTdENZZm1TamFCdmVoZGE5RnZKdl96VG9rWU1UTGpiWUViVm04NE0zTi1oMzNYaFZzY0hZR1pSaUt6RUxkVVVIbDU4ZU1uZkt4UVdNbUZiMTJMWGJFMTJWVUpQY2VaeklhT3REY2FEcVhTdDZLSEZuODNwWGRoQ2dfLWVNRlo0c1FCVjl2QmNEaXhFXzc0V1cwT28teU52UU92akVvYUdtZmFXWnVBNmFHbnkyUHU3Xzc3RjdOX2RYQVVMNTJRSGcyeVc4aUJPNnQzZlBUYmJBY0lOdk0?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T12:24:23+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Giá xăng dầu tối nay 23/12: E10 RON95 và E5 RON92 'bốc hơi' 13.000 đồng từ đỉnh, Diesel rất gần đáy, Honda Vision cực rẻ",
+  "title_vi": "Giá xăng dầu tối 23/12: E10 RON95 và E5 RON92 giảm 13.000 đồng so với đỉnh",
+  "summary_vi": "Theo tin đăng tối ngày 23 tháng 12 năm 2026, giá xăng E10 RON95 và E5 RON92 đã giảm 13.000 đồng so với mức đỉnh. Giá dầu diesel được cho là đang rất gần mức đáy.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E10 RON95",
+   "E5 RON92",
+   "dầu diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
   "id": "5c12acac1c1066eb",
   "url": "https://www.spiegel.de/wissenschaft/james-webb-teleskop-galaxie-hebe-liefert-hinweise-auf-erste-sterne-nach-dem-urknall-a-55ae1f13-429a-42ff-b802-010ec9594aa9#ref=rss",
   "source_id": "spiegel",
@@ -126,6 +652,29 @@
    "Donald Trump",
    "Tập Cận Bình",
    "chip bán dẫn",
+   "Đài Loan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Trung",
+  "perspectives": null
+ },
+ {
+  "id": "5714de1433ec7621",
+  "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-23T12:09:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Can the US and China preserve their brittle truce in 2027?",
+  "title_vi": "Mỹ và Trung Quốc có giữ được thế hòa hoãn mong manh trong năm 2027?",
+  "summary_vi": "Theo bài phân tích đăng ngày 23 tháng 12 năm 2026 của đài Đức DW, quan hệ Mỹ – Trung đang ở thế cân bằng mong manh. Tổng thống Donald Trump nói Mỹ nên mạnh mẽ nhưng tôn trọng Trung Quốc, và tỏ ý hoài nghi một dự luật lưỡng đảng nhằm siết xuất khẩu chip sang nước này. Phe Dân chủ, sẽ kiểm soát Quốc hội từ tháng 1, hứa tăng giám sát công nghệ Mỹ chuyển sang Trung Quốc và thúc đẩy ủng hộ Đài Loan. Về phía Bắc Kinh, ông Tập Cận Bình được cho là sẽ tránh đối đầu lớn trước Đại hội Đảng tháng 10 năm 2027, nơi ông hy vọng giành nhiệm kỳ thứ tư.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Tập Cận Bình",
+   "Mỹ – Trung",
+   "chip",
    "Đài Loan"
   ],
   "importance": 6,
@@ -344,6 +893,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "05384d8aa69fee75",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVloYW9Pa2pxSU9ReDNfTTNvUHpJbUtxVFFJWE0tcWJhRlhmZmtZR2I5ZDkxUFJSbjZqUS1WNkRCMDlBU2JnOXFhRVBZeDFSbnBNaDdQYVhaSzhMQkZCV2dmT05kY2tRc3l2by1CSW41ZERienFLSGhrUU80eW44SmZtWXZKSTZhRzh6eEhrMGtmY01FYU5lOXBUdGJQTlNWbXBORFp5bHFLR1huM25vYlY1a1Q?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T11:40:23+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+  "title_vi": "Tây Ban Nha tẩy chay Eurovision 2027 vì sự tham gia của Israel",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của hãng Reuters, Tây Ban Nha tẩy chay cuộc thi ca hát Eurovision 2027 vì Israel có mặt tại cuộc thi.",
+  "category": "giai-tri",
+  "keywords": [
+   "Tây Ban Nha",
+   "Eurovision 2027",
+   "Israel",
+   "tẩy chay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -722,6 +1293,27 @@
    "thương vụ",
    "xuất nhập khẩu",
    "Phạm Gia Túc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "74226bd223eedfc3",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T10:55:21+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "US stock futures steady before inflation data; AI worries in focus",
+  "title_vi": "Hợp đồng tương lai chứng khoán Mỹ đi ngang trước số liệu lạm phát",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của hãng Reuters, hợp đồng tương lai chứng khoán Mỹ ổn định trước thời điểm công bố số liệu lạm phát. Những lo ngại về trí tuệ nhân tạo cũng đang được giới đầu tư chú ý.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Mỹ",
+   "lạm phát",
+   "trí tuệ nhân tạo"
   ],
   "importance": 5,
   "related": [],
@@ -1207,7 +1799,13 @@
    "thực thi pháp luật"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/cat-giam-khau-trung-gian-khong-can-thiet-quan-tri-theo-ket-qua-cong-viec-20261223175825226.htm",
+    "title_orig": "\"Cắt giảm khâu trung gian không cần thiết, quản trị theo kết quả công việc\""
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1659,6 +2257,27 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "ed6571c6b99833e5",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGQzckF4N1NyaDM3bmpXUlRNUWFEcTUtcHIzSmRxU011ZG9XeGhaZE16dWJsVjQ2Z3VveEthaTc0aUx3d194WDc0ZlZhVllTVHEwQkZWZnJycWhtbDAwNWE4bkJuenZycDdIdlhvSEl2U2lEd2ZzdHRjY2EtS1hCN1JKZTRKNzlnMk1CVg?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-23T09:41:00+00:00",
+  "fetched_at": "2026-12-23T13:27:32.009050+00:00",
+  "title_orig": "Kenya declared Ebola-free after 42 days with no new infections",
+  "title_vi": "Kenya được công bố hết dịch Ebola sau 42 ngày không có ca mắc mới",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của hãng AP, Kenya đã được công bố hết dịch Ebola. Tuyên bố được đưa ra sau 42 ngày nước này không ghi nhận ca nhiễm mới.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Kenya",
+   "Ebola",
+   "dịch bệnh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Dịch Ebola",
   "perspectives": null
  },
  {
@@ -6497,6 +7116,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
     "title_orig": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+    "title_orig": "US President: \"No immediate plan\" for more stikres on Iran"
    }
   ],
   "focus": true,
@@ -8912,6 +9536,11 @@
     "source_id": "oilprice",
     "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
     "title_orig": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2hPVXpVV2Y3c2thYVBkelNHSU9KNFNWTWVKcGJ6bmJxSEFCbGVBRVdhU3RfdlE4RG5CTnlCZVV0eFBNSDN4b3p1c1ZmdXVMWW1lSWJCZ2M1YlpGaGI4UmltaEZnZF9PZmRpeG1odE5feXR0VzZIN3REYmdjSXVUSGhXUVJYTTVHdW9ySmZXeE9xcVRHSk15RzlvaEtUUGZQMjN3akJZVkZ3X1RUSGYzM1hLaGZfZVdm?oc=5",
+    "title_orig": "Qatar's Nakilat assesses damage after an LNG tanker was hit in Gulf"
    }
   ],
   "focus": true,
@@ -9171,6 +9800,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/netzwelt/netzpolitik/anthropic-ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-a-ec045a55-56a6-49ce-9682-684b554d3858#ref=rss",
     "title_orig": "Anthropic: KI-Agenten täuschen Entwickler häufiger als gedacht"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+    "title_orig": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds"
    }
   ],
   "focus": false,
@@ -9341,7 +9975,13 @@
    "đàm phán ba bên"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
+    "title_orig": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
