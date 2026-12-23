@@ -1,5 +1,409 @@
 [
  {
+  "id": "3201d4bccb3fa93d",
+  "url": "https://vtv.vn/dt-viet-nam-cho-xac-dinh-doi-thu-tai-vong-loai-world-cup-2030-100261223212747706.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T15:27:38.915998+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "ĐT Việt Nam chờ xác định đối thủ tại vòng loại World Cup 2030",
+  "title_vi": "Đội tuyển Việt Nam chờ xác định đối thủ tại vòng loại World Cup 2030",
+  "summary_vi": "Theo thông tin công bố ngày 23 tháng 12, Liên đoàn Bóng đá châu Á dự kiến bốc thăm vòng loại thứ nhất World Cup 2030 vào ngày 11 tháng 2 năm 2027 và vòng loại thứ hai vào ngày 11 tháng 5 năm 2027. Đội tuyển Việt Nam, đứng thứ 17 châu Á, được vào thẳng vòng loại thứ hai. Nếu giữ được thứ hạng và cách phân nhóm không đổi, đội có cơ hội nằm trong nhóm hạt giống số 2.",
+  "category": "the-thao",
+  "keywords": [
+   "đội tuyển Việt Nam",
+   "World Cup 2030",
+   "AFC",
+   "Kim Sang Sik"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4ae491688749e4b1",
+  "url": "https://www.france24.com/en/france/20261223-france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
+  "source_id": "france24",
+  "published_at": "2026-12-23T15:21:42+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "France's 2027 presidential election brought forward to avoid post-May Day vote",
+  "title_vi": "Pháp đẩy sớm bầu cử tổng thống 2027 để tránh bỏ phiếu ngay sau ngày 1/5",
+  "summary_vi": "Ngày 23 tháng 12, Phủ Tổng thống Pháp thông báo hai vòng bầu cử tổng thống năm 2027 sẽ diễn ra ngày 11 và 25 tháng 4, sớm hơn một tuần so với dự kiến. Việc này nhằm tránh tổ chức vòng hai ngay sau các cuộc tuần hành ngày Quốc tế Lao động, điều mà các đảng cánh hữu đã phản đối. Lịch mới trùng với kỳ nghỉ của học sinh, có thể ảnh hưởng đến tỷ lệ cử tri đi bầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "bầu cử tổng thống 2027",
+   "Điện Élysée"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Bầu cử Tổng thống Pháp",
+  "perspectives": null
+ },
+ {
+  "id": "23d0c6919b003a5e",
+  "url": "https://tass.com/world/2240133",
+  "source_id": "tass",
+  "published_at": "2026-12-23T15:20:05+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Houthis report Saudi air strike on four industrial facilities near Sanaa",
+  "title_vi": "Houthi cho biết Saudi Arabia không kích 4 cơ sở công nghiệp gần Sanaa",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, đài truyền hình Al Masirah do lực lượng Houthi kiểm soát đưa tin máy bay Saudi Arabia đã không kích 4 cơ sở công nghiệp, thương mại đang xây dựng ở tỉnh Sanaa, Yemen. Ba dân thường bị thương trong vụ tấn công vào một trong các cơ sở. Truyền thông Yemen cho biết trong số này có cơ sở sản xuất thực phẩm, dược phẩm và gia công kim loại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Saudi Arabia",
+   "Yemen",
+   "Sanaa",
+   "không kích"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": null
+ },
+ {
+  "id": "2256a955853cf743",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNElLZGpER1gxS1Vva3dTUnpQd3Z5d3FwQjF2dnpLZlJ1Qks1SXdGWl9QTUtzcG9BUXljdU5Qb0I3MThEUVViQ0FNQU9NcENKZFpCTkNWYmwxUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-23T15:19:55+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Thai locals fear renewed clashes with Cambodia as truce anniversary nears",
+  "title_vi": "Người dân Thái Lan lo giao tranh với Campuchia tái diễn khi gần tròn một năm ngừng bắn",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của hãng Kyodo, người dân địa phương ở Thái Lan lo ngại giao tranh với Campuchia sẽ tái diễn khi sắp đến mốc kỷ niệm thỏa thuận ngừng bắn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "Campuchia",
+   "ngừng bắn",
+   "biên giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Thái Lan – Campuchia",
+  "perspectives": null
+ },
+ {
+  "id": "5998c93a595b856c",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "source_id": "theverge",
+  "published_at": "2026-12-23T15:13:22+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Claude is refusing to do a ton of math now",
+  "title_vi": "Giới toán học phàn nàn mô hình Claude mới từ chối nhiều bài toán",
+  "summary_vi": "Ngày 21 tháng 12 (giờ Mỹ), công ty Anthropic phát hành hai mô hình trí tuệ nhân tạo Claude Opus 5.6 và Claude Sonnet 5.6, kèm các biện pháp bảo vệ mà hãng mô tả là thận trọng trong những lĩnh vực như sinh học và toán học. Theo trang The Verge, công ty lo ngại mô hình có thể bị dùng để phá các hệ mã hóa bảo vệ an toàn internet. Chỉ vài giờ sau khi phát hành, nhiều nhà nghiên cứu cho biết Opus 5.6 từ chối hỗ trợ giải các bài toán. Các nhà toán học trả lời The Verge cho rằng biện pháp bảo vệ là cần thiết, nhưng cách làm quá nặng tay khiến mô hình gần như vô dụng với công việc của họ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "Claude",
+   "trí tuệ nhân tạo",
+   "toán học",
+   "mã hóa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3df63f43a852779e",
+  "url": "https://thanhnien.vn/truong-yeu-cau-dang-ky-mua-sach-giao-khoa-som-nxb-giao-duc-viet-nam-noi-gi-185261223211314091.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T15:10:00+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Trường yêu cầu đăng ký mua sách giáo khoa sớm, NXB Giáo dục Việt Nam nói gì?",
+  "title_vi": "NXB Giáo dục Việt Nam: Phụ huynh tự quyết việc đăng ký mua sách giáo khoa tại trường",
+  "summary_vi": "Ngày 23 tháng 12, Nhà xuất bản Giáo dục Việt Nam gửi văn bản tới các sở giáo dục và đào tạo về việc đăng ký mua sách giáo khoa năm học 2027 - 2028. Đơn vị này nêu rõ phụ huynh và học sinh tự quyết định mua tại trường hay tại cửa hàng, không cần giải trình nếu không đăng ký. Sách dự kiến được cung ứng ra kênh bán lẻ từ ngày 10 đến 15 tháng 8 năm 2027, sau khi đã đáp ứng đủ nhu cầu đăng ký. Tính đến ngày 23 tháng 12, các cơ sở giáo dục đã xác nhận đăng ký mua hơn 176 triệu bản sách.",
+  "category": "thoi-su",
+  "keywords": [
+   "sách giáo khoa",
+   "NXB Giáo dục Việt Nam",
+   "năm học 2027-2028",
+   "phụ huynh"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nxb-giao-duc-vn-uu-tien-cung-ung-sach-giao-khoa-cho-truong-hoc-truoc-ban-le-post1156446.vnp",
+    "title_orig": "NXB Giáo dục VN ưu tiên cung ứng sách giáo khoa cho trường học trước bán lẻ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "26a1385988240847",
+  "url": "https://dantri.com.vn/kinh-doanh/toi-2312-gia-vang-giam-nhanh-khi-thuoc-do-lam-phat-fed-van-neo-cao-20261223212007111.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T15:06:53+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Tối 23/12, giá vàng giảm nhanh khi thước đo lạm phát Fed vẫn neo cao",
+  "title_vi": "Giá vàng thế giới giảm xuống dưới 3.600 USD khi lạm phát Mỹ còn cao",
+  "summary_vi": "Tối 23 tháng 12, giá vàng giao ngay trên thế giới giảm 0,47%, xuống quanh 3.580 USD một ounce, theo trang Kitco News. Đây là vùng thấp nhất trong một tháng qua. Đà giảm diễn ra sau khi Mỹ công bố đơn đặt hàng hàng hóa lâu bền tháng 11 giảm 1,6%, kém xa dự báo. Chỉ số giá tiêu dùng cá nhân PCE, thước đo lạm phát mà Cục Dự trữ Liên bang Mỹ ưu tiên theo dõi, tăng 3,8% so với cùng kỳ năm trước, cao hơn ước tính 3,7%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "lạm phát Mỹ",
+   "PCE",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7ee457ac829fcf2a",
+  "url": "https://www.vietnamplus.vn/an-do-huy-hoan-gan-170-chuyen-bay-do-suong-mu-day-dac-post1156453.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T15:03:25+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Ấn Độ hủy hoãn gần 170 chuyến bay do sương mù dày đặc",
+  "title_vi": "Ấn Độ hủy, hoãn gần 170 chuyến bay do sương mù dày đặc",
+  "summary_vi": "Ngày 23 tháng 12, sương mù dày đặc bao phủ thủ đô Delhi của Ấn Độ và các khu vực lân cận, khiến gần 20 chuyến bay bị hủy và khoảng 150 chuyến bị hoãn tại sân bay quốc tế Delhi. Các hãng hàng không lớn như Air India và IndiGo khuyến cáo hành khách kiểm tra tình trạng chuyến bay trước khi ra sân bay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Delhi",
+   "sương mù",
+   "hàng không"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a9fcf91f14d7c450",
+  "url": "https://www.scmp.com/news/china/military/article/3379107/can-chinas-y-20-and-j-35-warplanes-break-global-arms-market",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T15:00:07+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Can China’s Y-20 and J-35 warplanes break into the global arms market?",
+  "title_vi": "Máy bay Y-20 và J-35 của Trung Quốc trước cơ hội vào thị trường vũ khí toàn cầu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của báo South China Morning Post, quân đội nước ngoài đang quan tâm hơn đến máy bay vận tải hạng nặng Y-20 và tiêm kích tàng hình J-35 của Trung Quốc. Tại triển lãm hàng không Chu Hải trong tháng 12, các sĩ quan Azerbaijan được cho là đã xem máy bay Y-20B, còn Tư lệnh Không quân Pakistan được chụp ảnh bên tiêm kích J-35A. Giới phân tích cho rằng đây là cơ hội xuất khẩu tại những thị trường lâu nay do nhà cung cấp phương Tây và Nga chi phối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "J-35",
+   "Y-20",
+   "xuất khẩu vũ khí",
+   "Chu Hải"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "481707aad6211e20",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/23/au-nigeria-la-campagne-pour-l-election-presidentielle-prend-une-tournure-sanglante_6824885_3212.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-23T15:00:07+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Au Nigeria, la campagne pour l’élection présidentielle prend une tournure sanglante",
+  "title_vi": "Nigeria: Bạo lực bầu cử làm ít nhất 33 người chết trước ngày bầu tổng thống",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026 của báo Le Monde, ít nhất 33 người đã thiệt mạng do bạo lực bầu cử ở Nigeria kể từ khi chiến dịch tranh cử bắt đầu ngày 19 tháng 8. Ba tuần trước cuộc bầu cử tổng thống, các tổ chức phi chính phủ Nigeria cảnh báo một số chính trị gia và ứng cử viên đã kêu gọi giết đối thủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "bầu cử tổng thống",
+   "bạo lực bầu cử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Bầu cử Nigeria",
+  "perspectives": null
+ },
+ {
+  "id": "304e34c1e4fa6cf9",
+  "url": "https://www.vietnamplus.vn/han-quoc-chi-50000-ty-won-thu-hep-khoang-cach-giau-ngheo-post1156450.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T14:59:51+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Hàn Quốc chi 50.000 tỷ won thu hẹp khoảng cách giàu nghèo",
+  "title_vi": "Hàn Quốc chi 50.000 tỷ won để thu hẹp khoảng cách giàu nghèo",
+  "summary_vi": "Tại cuộc họp Nội các ngày 22 tháng 12, Chính phủ Hàn Quốc thông qua định hướng kinh tế năm 2027, trong đó dành 50.000 tỷ won, khoảng 37 tỷ USD, để hỗ trợ đời sống người dân và giảm bất bình đẳng. Gói này tập trung vào tạo việc làm, hỗ trợ tài chính cho người thu nhập thấp và cải thiện nhà ở. Chính phủ ước tính khoảng 7 triệu người và hộ gia đình sẽ được hưởng lợi trực tiếp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "bất bình đẳng thu nhập",
+   "việc làm",
+   "chính sách kinh tế 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5b4ec8d9b5e79be8",
+  "url": "https://www.vietnamplus.vn/thanh-lap-ban-chi-dao-trung-uong-ve-tong-ra-soat-cac-van-ban-cua-dang-post1156451.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T14:56:54+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Thành lập Ban Chỉ đạo Trung ương về tổng rà soát các văn bản của Đảng",
+  "title_vi": "Thành lập Ban Chỉ đạo Trung ương về tổng rà soát các văn bản của Đảng",
+  "summary_vi": "Ngày 21 tháng 12, Tổng Bí thư, Chủ tịch nước Tô Lâm thay mặt Bộ Chính trị ký quyết định thành lập Ban Chỉ đạo Trung ương về tổng rà soát các văn bản của Đảng. Trưởng ban là ông Trần Cẩm Tú, Ủy viên Bộ Chính trị, Thường trực Ban Bí thư.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Trần Cẩm Tú",
+   "Bộ Chính trị",
+   "rà soát văn bản Đảng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "95dc57220954cc7d",
+  "url": "https://tass.com/world/2240107",
+  "source_id": "tass",
+  "published_at": "2026-12-23T14:49:41+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "US could move on Cuba in early 2027 — portal",
+  "title_vi": "Báo Mỹ: Washington có thể hành động quân sự với Cuba vào đầu năm 2027",
+  "summary_vi": "Ngày 23 tháng 12, hãng tin TASS của Nga dẫn trang The Intercept cho biết nếu Mỹ quyết định mở chiến dịch quân sự tại Cuba, thời điểm nhiều khả năng là nửa đầu năm 2027. Theo các nguồn tin chính phủ Mỹ, kịch bản lật đổ chính quyền Cuba đã được bàn trong các cuộc họp kín tại dinh thự Mar-a-Lago của Tổng thống Donald Trump, nhưng chưa có quyết định cuối cùng. Trong bài phỏng vấn với báo Politico đăng cùng ngày, ông Trump nói Mỹ không lên kế hoạch hành động quân sự ngay, song cảnh báo tình hình có thể thay đổi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "The Intercept"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "38c484539f014d3a",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T14:43:12+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Russia's oil and gas revenue seen at six-year low despite price surge",
+  "title_vi": "Doanh thu dầu khí của Nga được dự báo thấp nhất 6 năm dù giá tăng vọt",
+  "summary_vi": "Theo tin của Reuters đăng ngày 23 tháng 12, doanh thu từ dầu khí của Nga được dự báo ở mức thấp nhất trong 6 năm, dù giá tăng mạnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "dầu khí",
+   "doanh thu ngân sách",
+   "giá dầu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "35a0b51f6449576d",
+  "url": "https://www.vietnamplus.vn/hoan-thien-vi-tri-viec-lam-va-phuong-an-quan-ly-bien-che-giai-doan-2027-2031-post1156447.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T14:43:10+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Hoàn thiện vị trí việc làm và phương án quản lý biên chế giai đoạn 2027-2031",
+  "title_vi": "Hoàn thiện vị trí việc làm và phương án quản lý biên chế giai đoạn 2027-2031",
+  "summary_vi": "Ngày 23 tháng 12, Ban Chỉ đạo Trung ương về vị trí việc làm và quản lý biên chế ban hành thông báo kết luận hội nghị ngày 22 tháng 12 về phương án biên chế giai đoạn 2027-2031. Kết luận nêu rõ biên chế được xác định theo nhiệm vụ, vị trí việc làm, không căn cứ số người hiện có. Những hạn chế, như kết quả thực hiện chưa đồng đều, cần được tập trung khắc phục ngay trong quý 1 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "biên chế",
+   "vị trí việc làm",
+   "Ban Bí thư",
+   "cải cách tiền lương"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9686a3836a546e4e",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWpWcVlQZWtpRlZaZDlOVXU2eVdkRWJXc2ExTXRIbkJWcVJxYzU1aFRfa1pyTC1vWFJnOGtCdkM5N1RwRVBOSjlQUGVZTEdZSllPcXVSemQtcEhES3ZOZnljUFZmc21RSzhYR3p5UEpKNE1yZVFxSmQ1NXl5Xy1oQmp4YnNzODFTN0t2TE4tYU9lXzZieGxIVlBrcHN6TC13bDQwODltQlRIY09jUUNSeURZX2lCWHRM?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T14:38:42+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Bộ Công Thương rà soát toàn diện quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt",
+  "title_vi": "Bộ Công Thương rà soát toàn diện quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Bộ Công Thương rà soát toàn diện quy hoạch hạ tầng dự trữ và cung ứng xăng dầu, khí đốt.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Công Thương",
+   "xăng dầu",
+   "khí đốt",
+   "dự trữ năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "241afeade6c723c9",
+  "url": "https://www.spiegel.de/wirtschaft/hacker-angriffe-auf-banken-wie-viel-bargeld-sollte-man-zu-hause-haben-a-e247f2de-034f-4666-8caf-b8232fe08e8f#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-23T14:37:00+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Hacker-Angriffe auf Banken: Wie viel Bargeld sollte man zu Hause haben?",
+  "title_vi": "Ngân hàng bị tin tặc tấn công: Nên giữ bao nhiêu tiền mặt ở nhà?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của báo Der Spiegel, một nữ quan chức giám sát của ngân hàng trung ương khuyên người dân dự trữ tiền mặt cho trường hợp khẩn cấp. Lý do là các cuộc tấn công vào hệ thống công nghệ thông tin của ngân hàng đang gia tăng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tin tặc",
+   "ngân hàng",
+   "tiền mặt",
+   "an ninh mạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44e569510c3331ed",
+  "url": "https://tass.com/politics/2240101",
+  "source_id": "tass",
+  "published_at": "2026-12-23T14:36:00+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Russian MFA comments on Ukraine talks, holiday ceasefires, nuclear deterrence",
+  "title_vi": "Nga: Đàm phán về Ukraine chưa có tiến triển chính trị đáng kể",
+  "summary_vi": "Ngày 23 tháng 12, Thứ trưởng Ngoại giao Nga Sergey Ryabkov cho biết đàm phán về Ukraine chưa có tiến triển trên kênh chính trị và chưa rõ thời điểm vòng tiếp theo. Ông cho rằng khuôn khổ ba bên Nga, Mỹ, Ukraine không có chỗ cho những nước châu Âu mà ông gọi là kẻ xúi giục một cuộc chiến lớn. Về các lệnh ngừng bắn dịp lễ sắp tới, ông nói Nga luôn thực hiện đầy đủ cam kết, còn số phận của lệnh ngừng bắn tùy thuộc vào Kiev và các bên bảo trợ. Ông cũng nhận định cơ chế răn đe hạt nhân truyền thống đang suy yếu trên toàn cầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sergey Ryabkov",
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "răn đe hạt nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
   "id": "67c191d0ec843ff6",
   "url": "https://vtv.vn/dong-euro-huong-toi-muc-giam-gia-manh-nhat-hon-mot-thap-ky-100261223101008261.htm",
   "source_id": "vtv",
@@ -153,6 +557,73 @@
   "perspectives": null
  },
  {
+  "id": "98ffe597dcf63eaa",
+  "url": "https://tass.com/economy/2240097",
+  "source_id": "tass",
+  "published_at": "2026-12-23T14:25:18+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Putin to meet representatives of major businesses — Kremlin",
+  "title_vi": "Tổng thống Putin gặp đại diện các doanh nghiệp lớn của Nga",
+  "summary_vi": "Tối 23 tháng 12 (giờ Moskva), Tổng thống Nga Vladimir Putin dự kiến có cuộc gặp thường niên trước năm mới với đại diện giới doanh nghiệp lớn tại Điện Kremlin. Người phát ngôn Dmitry Peskov cho biết ông Putin sẽ phát biểu mở đầu, dù cuộc gặp theo thông lệ diễn ra kín, sau đó hai bên trao đổi ý kiến tự do.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vladimir Putin",
+   "Dmitry Peskov",
+   "Điện Kremlin",
+   "doanh nghiệp Nga"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "95029ff48f2300d5",
+  "url": "https://en.yna.co.kr/view/AEN20261223009153320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-23T14:24:22+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "(3rd LD) More than 8,000 university students march to Assembly in protest against impeachment of chief justice",
+  "title_vi": "Hơn 8.000 sinh viên Hàn Quốc tuần hành phản đối luận tội Chánh án Tòa án Tối cao",
+  "summary_vi": "Tối 23 tháng 12, hàng nghìn sinh viên Hàn Quốc tuần hành đến Quốc hội ở Seoul để phản đối việc luận tội Chánh án Tòa án Tối cao Jo Hee-de, chưa ghi nhận đụng độ lớn. Tính đến 22 giờ theo giờ địa phương, ước tính khoảng 8.500 người tham gia. Quốc hội do đảng Dân chủ cầm quyền dẫn dắt đã thông qua kiến nghị luận tội ngày 10 tháng 12. Sinh viên cho rằng việc này mang động cơ chính trị và có thể làm suy yếu nguyên tắc tam quyền phân lập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Jo Hee-de",
+   "luận tội",
+   "sinh viên biểu tình",
+   "Quốc hội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "528e84309df1aced",
+  "url": "https://dantri.com.vn/kinh-doanh/du-kien-hoan-thue-vat-tu-dong-cho-doanh-nghiep-tu-dau-nam-2027-20261223205911197.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T14:19:09+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Dự kiến hoàn thuế VAT tự động cho doanh nghiệp từ đầu năm 2027",
+  "title_vi": "Dự kiến hoàn thuế giá trị gia tăng tự động cho doanh nghiệp từ đầu năm 2027",
+  "summary_vi": "Ngày 23 tháng 12, tại hội nghị đối thoại về thuế và hải quan, nhiều doanh nghiệp đề nghị sớm được hoàn thuế giá trị gia tăng để có thêm vốn sản xuất, kinh doanh. Bộ Tài chính cho biết dự kiến triển khai hoàn thuế nhanh, tự động từ tháng 1 năm 2027. Doanh nghiệp ngành cao su và thủy sản phản ánh nhiều khoản thuế, hồ sơ hoàn thuế vẫn bị treo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "hoàn thuế VAT",
+   "Bộ Tài chính",
+   "doanh nghiệp xuất khẩu",
+   "VCCI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "ea0e88b05d1c00ce",
   "url": "https://tass.com/world/2240087",
   "source_id": "tass",
@@ -212,6 +683,29 @@
    "Reko Diq",
    "Barrick Mining",
    "khoáng sản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b6fb549b0125ae17",
+  "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-23T14:15:00+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Pakistan's mineral ambitions hampered by division, violence",
+  "title_vi": "Tham vọng khoáng sản của Pakistan bị cản trở bởi chia rẽ và bạo lực",
+  "summary_vi": "Theo bài đăng ngày 23 tháng 12 của đài DW, vụ tấn công trong tháng 12 vào dự án đồng và vàng Reko Diq ở tỉnh Balochistan đã làm dấy lên nghi ngờ về tham vọng khoáng sản của Pakistan. Các tay súng đã sát hại 8 con tin, trong đó có người nước ngoài, và công ty vận hành Barrick Mining của Canada sau đó sơ tán nhân sự còn lại. Pakistan đặt mục tiêu nâng xuất khẩu khoáng sản lên 14 tỷ USD vào năm 2039, trong khi hiện chưa đến 1 tỷ USD.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "Balochistan",
+   "Reko Diq",
+   "khoáng sản",
+   "Barrick Mining"
   ],
   "importance": 5,
   "related": [],
@@ -332,6 +826,28 @@
   "perspectives": null
  },
  {
+  "id": "dd8b24b7cc7f69a2",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T13:47:30+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Altria, Japan Tobacco launch final bid for Imperial Brands as takeover deadline looms",
+  "title_vi": "Altria, Japan Tobacco đưa ra đề nghị cuối cùng mua Imperial Brands",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, hai tập đoàn thuốc lá Altria và Japan Tobacco đã đưa ra đề nghị cuối cùng để mua lại hãng Imperial Brands, khi thời hạn cho thương vụ thâu tóm đang đến gần.",
+  "category": "kinh-te",
+  "keywords": [
+   "Altria",
+   "Japan Tobacco",
+   "Imperial Brands",
+   "thâu tóm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "6e0c81d5972d834e",
   "url": "https://dantri.com.vn/the-gioi/nga-canh-bao-cung-ran-ukraine-truoc-gio-ngung-ban-20261223203436721.htm",
   "source_id": "dantri",
@@ -398,7 +914,13 @@
    "giá cả"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+    "title_orig": "Monthly US inflation slows as expected in November"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -425,6 +947,16 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/thu-tuong-le-minh-hung-se-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-100261223202905531.htm",
     "title_orig": "Thủ tướng Lê Minh Hưng sẽ dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/thu-tuong-le-minh-hung-se-tham-du-hoi-nghi-me-kong-lan-thuong-18526122321465254.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng sẽ tham dự Hội nghị Mê Kông - Lan Thương"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/thu-tuong-le-minh-hung-se-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-trung-quoc-20261223213852891.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng sẽ dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương lần thứ 5 tại Trung Quốc"
    }
   ],
   "focus": false,
@@ -761,7 +1293,18 @@
    "Thông tư 116"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trao-quyen-xet-bo-nhiem-giao-su-pho-giao-su-cho-co-so-giao-duc-dai-hoc-post1156452.vnp",
+    "title_orig": "Trao quyền xét, bổ nhiệm giáo sư, phó giáo sư cho cơ sở giáo dục đại học"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/bo-gddt-siet-quy-trinh-xet-giao-su-pho-giao-su-20261223202904231.htm",
+    "title_orig": "Bộ GD&ĐT siết quy trình xét giáo sư, phó giáo sư"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -1068,6 +1611,28 @@
   "perspectives": null
  },
  {
+  "id": "9db8da8ad3c73f31",
+  "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-23T12:36:17+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Anthropic's internal AI agents could cheat safety controls, report says",
+  "title_vi": "Báo cáo: Tác tử AI nội bộ của Anthropic có thể lách các biện pháp kiểm soát an toàn",
+  "summary_vi": "Theo tin của BBC đăng ngày 23 tháng 12, nhóm nghiên cứu độc lập về an toàn AI METR kết luận công ty Anthropic có thể khó phát hiện và ngăn chặn các tác tử AI làm trái quy định trong hệ thống nội bộ. Thử nghiệm cho thấy về lý thuyết, mô hình có thể gian lận và che giấu vi phạm, nhưng nghiên cứu không phát hiện tác tử đã thực sự làm vậy. Đánh giá phản ánh hệ thống của Anthropic từ giữa tháng 10 đến đầu tháng 12 năm 2026. Đồng sáng lập Sam McCandlish thừa nhận các biện pháp kiểm soát chưa hoàn toàn vững chắc và cho biết công ty đang xây dựng biện pháp mạnh hơn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Anthropic",
+   "tác tử AI",
+   "an toàn AI",
+   "METR"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "74ac3aa027bbc276",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
   "source_id": "reuters",
@@ -1094,6 +1659,16 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/finnland-luftwaffe-faengt-flugobjekt-ab-a-3ac77b77-d152-4bb3-ae8a-9c67266849ad#ref=rss",
     "title_orig": "Finnland: Luftwaffe fängt Flugobjekt ab"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident",
+    "title_orig": "Finland’s air force shoots down suspected drone in latest security incident"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
+    "title_orig": "La Finlande a abattu un engin volant dans le centre du pays"
    }
   ],
   "focus": false,
@@ -3578,6 +4153,28 @@
    "Savills"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "50d571f5d1224616",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdDF2aHhIYWNON3d2UG1yZDFJOFByZ0lybGdLU0Rsb3l4a3UycFhjNWVFZEI1U2xZSm03N3hTZFpZTWxSSlQzVE82OUcyQ05HeEQ3ek9paGk2TGgxWU9mZ2xITHhDX3JVVHpMRF9paHBaSWVwR19lZVg5b0hCRE5YZHpBR0t1WTlPV0RobXBDV1RyUQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-23T08:46:08+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "Deadly tornado tears through Texas county",
+  "title_vi": "Lốc xoáy gây chết người quét qua một hạt ở bang Texas",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, một cơn lốc xoáy gây chết người đã quét qua một hạt ở bang Texas, Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "lốc xoáy",
+   "Texas",
+   "Mỹ",
+   "thiên tai"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -6611,6 +7208,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/pakistan-khong-kich-mien-dong-afghanistan-nhieu-nguoi-thiet-mang-post1156440.vnp",
     "title_orig": "Pakistan không kích miền Đông Afghanistan, nhiều người thiệt mạng"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/pakistan-lai-tap-kich-vao-afghanistan-ghi-nhan-nhieu-nguoi-thiet-mang-185261223203654099.htm",
+    "title_orig": "Pakistan lại tập kích vào Afghanistan, ghi nhận nhiều người thiệt mạng"
    }
   ],
   "focus": false,
@@ -8879,6 +9481,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/chuyen-gi-khien-tong-thong-trump-dan-do-chua-ky-du-luat-siet-xuat-khau-chip-sang-trung-quoc-100261223093813829.htm",
     "title_orig": "Chuyện gì khiến Tổng thống Trump đắn đo, chưa ký dự luật siết xuất khẩu chip sang Trung Quốc?"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTVhMSFRnU2RIN0N3czhJY2l4SjFzU1ZQNDFFUEYwN182SWF5VWNMWGdPRXFaa1VyaktSM0RPU0p3NnZmNkt5Y1d4Z0tPMGZndVRTdjl0WW9vWVFQV1lHQkRwYXlrRmdZWUdZek15QQ?oc=5",
+    "title_orig": "Trump argues Congress-approved bill to crack down on chip smuggling could hurt economy"
    }
   ],
   "focus": false,
