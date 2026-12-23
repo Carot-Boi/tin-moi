@@ -69,5 +69,88 @@
    "text": "Cũng tại khu vực này, ngày 22 tháng 12, tàu Al Shamal của Qatar, chuyên chở khí thiên nhiên hóa lỏng, bị hư hại do tấn công ở Vịnh Ba Tư. Công ty vận tải khí Qatar Nakilat, đơn vị đồng sở hữu, cho biết con tàu bị một vật thể không xác định đánh trúng. Không có thuyền viên nào bị thương. Mức độ thiệt hại và khả năng ảnh hưởng tới môi trường đang được đánh giá."
   }
  ],
- "outro": "Bản tin sáng ngày 23 tháng 12 năm 2026 đến đây là kết thúc. Cảm ơn quý vị đã lắng nghe, xin chào và hẹn gặp lại."
+ "outro": "Bản tin sáng ngày 23 tháng 12 năm 2026 đến đây là kết thúc. Cảm ơn quý vị đã lắng nghe, xin chào và hẹn gặp lại.",
+ "audio": {
+  "file": "audio/2026-12-23-sang.mp3",
+  "bytes": 3020688,
+  "duration_s": 503,
+  "voice": "Hải Đăng",
+  "provider": "vieneu",
+  "created_at": "2026-12-23T12:27:32.705448+00:00",
+  "chapters": [
+   {
+    "title": "Mở đầu",
+    "article_id": null,
+    "start": 0.0
+   },
+   {
+    "title": "Nga, Ukraine dồn dập đánh cầu trước ngừng bắn",
+    "article_id": "b2c6af96c7878b0c",
+    "start": 22.3
+   },
+   {
+    "title": "Nổ nhà máy quốc phòng Serbia: 20 người chết",
+    "article_id": "1a0764ac2290546a",
+    "start": 74.0
+   },
+   {
+    "title": "Mỹ siết xuất khẩu chip, Trung Quốc dọa đáp trả",
+    "article_id": "37324b4be1714316",
+    "start": 116.9
+   },
+   {
+    "title": "Tấn công ở thủ đô Yemen, 17 người chết",
+    "article_id": "34233339fa0726bb",
+    "start": 146.0
+   },
+   {
+    "title": "Trung Quốc thông báo ba ca nhiễm MERS",
+    "article_id": "ffb31d3352b82ecb",
+    "start": 191.7
+   },
+   {
+    "title": "El Nino mạnh kỷ lục, sắp đạt đỉnh",
+    "article_id": "0d0e10ae193c9c2f",
+    "start": 208.3
+   },
+   {
+    "title": "Đề xuất lùi đổi mới thi lớp 10 chuyên",
+    "article_id": "a3715aad64dcdf45",
+    "start": 256.8
+   },
+   {
+    "title": "Thủ tướng: Ưu tiên thanh tra việc gây bức xúc",
+    "article_id": "2227b6ea38eb5cb2",
+    "start": 305.2
+   },
+   {
+    "title": "Sáu nhân viên y tế của Maradona bị kết tội",
+    "article_id": "f12cc8b76ba9656b",
+    "start": 348.2
+   },
+   {
+    "title": "Dầu Brent vượt 94 đô la một thùng",
+    "article_id": "c1daf8572b69a41b",
+    "start": 394.2,
+    "focus": true
+   },
+   {
+    "title": "Tấn công tàu quanh eo biển Hormuz lập kỷ lục",
+    "article_id": "672270c7c3710c81",
+    "start": 427.0,
+    "focus": true
+   },
+   {
+    "title": "Tàu chở khí của Qatar bị tấn công",
+    "article_id": "a006aa84ad5ba830",
+    "start": 474.9,
+    "focus": true
+   },
+   {
+    "title": "Kết",
+    "article_id": null,
+    "start": 496.6
+   }
+  ]
+ }
 }

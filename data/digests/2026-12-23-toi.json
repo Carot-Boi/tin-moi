@@ -74,5 +74,93 @@
    "text": "Một thông tin nữa trong ngành, theo tin đăng ngày 23 tháng 12, đã có đợt thanh tra kéo dài 88 ngày đối với 260 doanh nghiệp xăng dầu. Đợt thanh tra này có việc truy vết dòng tiền lên tới nhiều nghìn tỷ đồng."
   }
  ],
- "outro": "Bản tin tối ngày 23 tháng 12 năm 2026 xin được khép lại tại đây. Cảm ơn quý vị và các bạn đã lắng nghe, xin kính chào và hẹn gặp lại."
+ "outro": "Bản tin tối ngày 23 tháng 12 năm 2026 xin được khép lại tại đây. Cảm ơn quý vị và các bạn đã lắng nghe, xin kính chào và hẹn gặp lại.",
+ "audio": {
+  "file": "audio/2026-12-23-toi.mp3",
+  "bytes": 3353616,
+  "duration_s": 559,
+  "voice": "Hải Đăng",
+  "provider": "vieneu",
+  "created_at": "2026-12-23T12:27:32.705448+00:00",
+  "chapters": [
+   {
+    "title": "Mở đầu",
+    "article_id": null,
+    "start": 0.0
+   },
+   {
+    "title": "Thi lớp 10 hai môn từ năm học 2028",
+    "article_id": "c914eae987b70799",
+    "start": 22.9
+   },
+   {
+    "title": "Bộ Y tế khuyến cáo cảnh giác với vi rút MERS",
+    "article_id": "a5af83e3d657eded",
+    "start": 76.4
+   },
+   {
+    "title": "Gần 200 người nghi ngộ độc bánh mì ở Hà Tĩnh",
+    "article_id": "0efce45f2d496d9a",
+    "start": 120.6
+   },
+   {
+    "title": "Sắp gỡ vướng tạm hoãn xuất cảnh do nợ thuế",
+    "article_id": "1e4d0090f16801b4",
+    "start": 160.7
+   },
+   {
+    "title": "Tín dụng tăng 15,5%, vượt mức dự kiến cả năm",
+    "article_id": "95c602214a81c8f8",
+    "start": 203.5
+   },
+   {
+    "title": "Nga tập kích Kyiv trước lệnh ngừng bắn Giáng sinh",
+    "article_id": "3417117d3faf002c",
+    "start": 249.5
+   },
+   {
+    "title": "Ông Trump tiếp Thủ tướng Israel, điện đàm với ông Zelensky",
+    "article_id": "31a1e01cec2abd35",
+    "start": 295.2
+   },
+   {
+    "title": "Mỹ đồng loạt cảnh báo an ninh khắp Trung Đông",
+    "article_id": "205598209ec168e3",
+    "start": 341.0
+   },
+   {
+    "title": "Trung Quốc cân nhắc siết thêm xuất khẩu đất hiếm",
+    "article_id": "9e64ac5a86fdfcb9",
+    "start": 381.3
+   },
+   {
+    "title": "Huyền thoại điện ảnh Clint Eastwood qua đời",
+    "article_id": "9d703fb8480c5773",
+    "start": 397.3
+   },
+   {
+    "title": "Dầu thế giới tăng mạnh, xăng trong nước có thể tăng",
+    "article_id": "6721e2202a8397d5",
+    "start": 441.0,
+    "focus": true
+   },
+   {
+    "title": "Đề xuất thu lại thuế giá trị gia tăng xăng dầu",
+    "article_id": "9a75b8e9ad5a2372",
+    "start": 492.2,
+    "focus": true
+   },
+   {
+    "title": "Thanh tra 260 doanh nghiệp xăng dầu trong 88 ngày",
+    "article_id": "9ee5cfaa5096eab2",
+    "start": 536.0,
+    "focus": true
+   },
+   {
+    "title": "Kết",
+    "article_id": null,
+    "start": 550.9
+   }
+  ]
+ }
 }

@@ -35,5 +35,50 @@
  "focus_title": "",
  "focus_items": [],
  "outro": "Đó là toàn bộ nội dung Báo cáo tuần thị trường xăng dầu từ ngày 14 đến ngày 20 tháng 12 năm 2026. Xin cảm ơn quý vị đã lắng nghe và hẹn gặp lại trong bản tin tuần sau.",
- "articles": 30
+ "articles": 30,
+ "audio": {
+  "file": "audio/2026-12-20-tuan.mp3",
+  "bytes": 1992672,
+  "duration_s": 332,
+  "voice": "Hải Đăng",
+  "provider": "vieneu",
+  "created_at": "2026-12-23T12:27:32.705448+00:00",
+  "chapters": [
+   {
+    "title": "Mở đầu",
+    "article_id": null,
+    "start": 0.0
+   },
+   {
+    "title": "Giá dầu thế giới trong tuần",
+    "article_id": "w1",
+    "start": 26.0
+   },
+   {
+    "title": "Giá bán lẻ trong nước",
+    "article_id": "w2",
+    "start": 90.1
+   },
+   {
+    "title": "Sự kiện chính tác động thị trường",
+    "article_id": "w3",
+    "start": 160.4
+   },
+   {
+    "title": "Doanh nghiệp và chính sách trong nước",
+    "article_id": "w4",
+    "start": 217.3
+   },
+   {
+    "title": "Tuần tới cần theo dõi",
+    "article_id": "w5",
+    "start": 271.1
+   },
+   {
+    "title": "Kết",
+    "article_id": null,
+    "start": 322.1
+   }
+  ]
+ }
 }
