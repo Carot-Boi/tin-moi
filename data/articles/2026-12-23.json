@@ -1,5 +1,532 @@
 [
  {
+  "id": "9c330cf57bbcc127",
+  "url": "https://vtv.vn/dong-chi-le-quoc-minh-tai-dac-cu-chu-tich-hoi-nha-bao-viet-nam-100261223113606212.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T05:27:32.134015+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Đồng chí Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+  "title_vi": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, ông Lê Quốc Minh đã tái đắc cử Chủ tịch Hội Nhà báo Việt Nam. Ông là Ủy viên Trung ương Đảng, Tổng Biên tập Báo Nhân Dân. Ban Chấp hành Hội khóa XII, nhiệm kỳ 2026-2031, gồm 51 người.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Quốc Minh",
+   "Hội Nhà báo Việt Nam",
+   "Báo Nhân Dân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "f1832f3553e1d379",
+  "url": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-23T05:20:28+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "加拿大為何呼籲民眾在家中準備現金？",
+  "title_vi": "Vì sao Canada khuyên người dân giữ tiền mặt trong nhà?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, chính phủ Canada đang trấn an người dân rằng tiền gửi ngân hàng vẫn an toàn, giữa lo ngại về các cuộc tấn công mạng dùng trí tuệ nhân tạo. Trong tháng 12, chính phủ công bố danh sách chuẩn bị cho trường hợp hệ thống số gián đoạn kéo dài, trong đó khuyên các gia đình giữ sẵn một ít tiền mặt. Thủ tướng Carney ước tính số sự cố mạng dùng AI trên toàn cầu có thể đã tăng gấp 10 lần trong vài tháng gần đây. Một chuyên gia an ninh mạng cho rằng khả năng ngân hàng sụp đổ hàng loạt là không cao, người dân nên chuẩn bị nhưng không cần hoảng sợ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Canada",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "tiền mặt",
+   "Mark Carney"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c914eae987b70799",
+  "url": "https://thanhnien.vn/chot-thi-2-mon-toan-va-ngu-van-vao-lop-10-nhung-lui-sang-nam-2028-18526122312133153.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T05:20:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Chốt thi 2 môn toán và ngữ văn vào lớp 10 nhưng lùi sang năm 2028",
+  "title_vi": "Thi lớp 10 bằng 2 môn toán, ngữ văn, áp dụng từ năm học 2028 - 2029",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Bộ trưởng Bộ Giáo dục và Đào tạo đã ban hành Thông tư quy định thi tuyển vào lớp 10 trung học phổ thông với 2 môn toán và ngữ văn. Quy định thi mới được áp dụng từ năm học 2028 - 2029, thay vì ngay từ năm học 2027 - 2028. Riêng năm học 2027 - 2028, việc thi tuyển vẫn theo Thông tư 30 năm 2024. Bộ cho biết lộ trình chuyển tiếp giúp địa phương, nhà trường, học sinh và phụ huynh có thời gian chuẩn bị.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "thi vào lớp 10",
+   "toán, ngữ văn",
+   "tuyển sinh"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/bo-giao-duc-va-dao-tao-chot-mon-thi-vao-trung-hoc-pho-thong-post1155946.vnp",
+    "title_orig": "Bộ Giáo dục và Đào tạo chốt môn thi vào trung học phổ thông"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "352fb02eefa112ae",
+  "url": "https://thanhnien.vn/tuyen-sinh-lop-10-truong-chuyen-bo-gd-dt-thay-doi-de-xuat-ve-diem-chuan-185261223112030567.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T05:19:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Tuyển sinh lớp 10 trường chuyên: Bộ GD-ĐT thay đổi đề xuất về điểm chuẩn",
+  "title_vi": "Tuyển sinh lớp 10 chuyên: Dự kiến xác định điểm chuẩn theo từng lớp chuyên",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Bộ Giáo dục và Đào tạo đang lấy ý kiến lần thứ 4 về dự thảo quy chế trường trung học phổ thông chuyên. Dự thảo mới xác định chỉ tiêu và điểm chuẩn theo từng lớp chuyên, thay vì điểm chuẩn chung theo khối. Học sinh được đăng ký thêm một nguyện vọng vào lớp chuyên khác cùng khối. Các em cũng có thể đề nghị chuyển lớp chuyên mà không phải thi lại.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "trường chuyên",
+   "tuyển sinh lớp 10",
+   "điểm chuẩn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "37f3cedb06837e3b",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-post1156324.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T05:18:06+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng trao đổi chuyên đề về nâng cao năng lực điều hành của Chính phủ",
+  "title_vi": "Thủ tướng Lê Minh Hưng trao đổi chuyên đề nâng cao năng lực điều hành của Chính phủ",
+  "summary_vi": "Sáng 23 tháng 12, tại Học viện Chính trị quốc gia Hồ Chí Minh, Thủ tướng Lê Minh Hưng trao đổi chuyên đề với lớp bồi dưỡng Ủy viên dự khuyết Trung ương Đảng khóa XIV. Ông nhấn mạnh việc nâng cao năng lực điều hành của Chính phủ là then chốt để đạt tăng trưởng hai con số giai đoạn 2026-2030. Thủ tướng nêu 7 nhóm năng lực điều hành, trong đó có dự báo chiến lược, xây dựng thể chế, tổ chức thực thi và điều hành dựa trên dữ liệu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Chính phủ",
+   "tăng trưởng hai con số",
+   "Trung ương Đảng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "396f47a21837df11",
+  "url": "https://thanhnien.vn/khong-co-csgt-khong-co-camera-phat-nguoi-vi-sao-tai-xe-o-tphcm-van-bi-phat-185261223114838221.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T05:17:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Không có CSGT, không có camera phạt nguội, vì sao tài xế ở TP.HCM vẫn bị phạt?",
+  "title_vi": "TP.HCM xử phạt nhiều tài xế từ video người dân gửi qua VNeTraffic",
+  "summary_vi": "Ngày 23 tháng 12, Phòng Cảnh sát giao thông Công an TP.HCM cho biết đã lập biên bản một tài xế xe ben vượt ẩu trên đường ĐT 746, dựa trên phản ánh người dân gửi qua ứng dụng VNeTraffic. Lỗi này bị phạt từ 4 đến 6 triệu đồng và trừ 2 điểm giấy phép lái xe. Cảnh sát cũng phạt 5 triệu đồng một tài xế ô tô lấn sang làn ngược chiều, và khuyến khích người dân tiếp tục gửi hình ảnh vi phạm.",
+  "category": "thoi-su",
+  "keywords": [
+   "cảnh sát giao thông",
+   "TP.HCM",
+   "VNeTraffic",
+   "xử phạt vi phạm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d97540d52948c0b0",
+  "url": "https://www.vietnamplus.vn/toan-quan-chung-suc-thuc-hien-chien-dich-500-ngay-dem-tri-an-cac-anh-hung-liet-sy-post1156323.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T05:15:34+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Toàn quân chung sức thực hiện Chiến dịch 500 ngày đêm, tri ân các anh hùng liệt sỹ",
+  "title_vi": "Chiến dịch 500 ngày đêm đã quy tập được 6.033 hài cốt liệt sỹ",
+  "summary_vi": "Đến ngày 22 tháng 12 năm 2026, ngày thứ 282 của Chiến dịch 500 ngày đêm, lực lượng chức năng đã tìm kiếm, quy tập được 6.033 hài cốt liệt sỹ, đạt 86,19%. Trong đó có 4.157 hài cốt liệt sỹ ở trong nước. Sáng 23 tháng 12, Thiếu tướng Bế Hải Triều, Cục trưởng Cục Dân vận, đã tham luận về công tác dân vận trong lực lượng vũ trang, nhất là việc tham gia chiến dịch này.",
+  "category": "thoi-su",
+  "keywords": [
+   "Chiến dịch 500 ngày đêm",
+   "hài cốt liệt sỹ",
+   "Quân đội nhân dân Việt Nam",
+   "công tác dân vận"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "410ad6b1677cb442",
+  "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T05:14:58+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+  "title_vi": "Đức bắt 2 người Latvia nghi âm mưu đốt công ty làm linh kiện máy bay không người lái",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Đức đã bắt 2 người Latvia bị cáo buộc âm mưu phóng hỏa một công ty sản xuất linh kiện dùng ở Ukraine. Cảnh sát cho biết hai người này đã giấu vật liệu làm bom xăng gần công ty.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Latvia",
+   "phóng hỏa",
+   "máy bay không người lái",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "a1617976c2afc8c8",
+  "url": "http://www.asahi.com/articles/ASVDR1JS9VDRULFA00JM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T05:13:18+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "トヨタの27年世界生産、1千万台を計画 HVは過去最高530万台",
+  "title_vi": "Toyota lên kế hoạch sản xuất 10 triệu xe toàn cầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Toyota lên kế hoạch sản xuất 10 triệu xe trên toàn cầu trong năm 2027. Trong đó, xe hybrid đạt mức cao kỷ lục 5,3 triệu chiếc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Toyota",
+   "sản xuất ô tô",
+   "xe hybrid",
+   "Nhật Bản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "18da5de1c4d04f17",
+  "url": "https://www.spiegel.de/mobilitaet/tesla-hamburg-will-100-robotaxis-auf-die-strassen-lassen-a-f145a72c-1b0d-4c52-9a74-4af77707f033#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-23T05:13:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Tesla: Hamburg will 100 Robotaxis auf die Straßen lassen",
+  "title_vi": "Hamburg muốn cho 100 taxi tự lái lăn bánh, Tesla thăm dò triển khai",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của tạp chí Đức Der Spiegel, hãng Tesla đang thăm dò khả năng triển khai dịch vụ taxi tự lái tại thành phố Hamburg, và có thể sớm cung cấp dịch vụ này ở châu Âu. Hamburg muốn cho 100 taxi tự lái hoạt động trên đường, đồng thời thu hút thêm các nhà vận hành khác để vượt Munich.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla",
+   "taxi tự lái",
+   "Hamburg",
+   "Đức"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5655eff836c3d058",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRE0wcHl2R0NXT2VKRTdISk9qZm0xRF9HMk02SGdYbENqNWpjTE5pcFhUR3l5RElMR1NjTHZaay0zWncxdEtuMEhiOVNmSXZla3daZHB1enVJUnRIN1NmcDNhS3RZRWZRS2w5S2I1ZWJldXVoS2UzaC0zaWpoSTFxQlJFbGdSbEV6UF8wT3U2bXljREFSZVFtNFo1dUtrN3BXdDI1eGQ2SzBQNV9GWW9PRjh6NGRvUnR6NzdWbmt6WFA3c1FySXZHR1hOdFVQY1hGdndfdDlkRQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T05:06:26+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Trưởng đoàn thanh tra tiết lộ phương thức đột phá truy vết hàng chục nghìn tỷ của doanh nghiệp xăng dầu",
+  "title_vi": "Trưởng đoàn thanh tra tiết lộ cách truy vết hàng chục nghìn tỷ đồng của doanh nghiệp xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, trưởng đoàn thanh tra đã tiết lộ phương thức đột phá để truy vết hàng chục nghìn tỷ đồng của doanh nghiệp xăng dầu.",
+  "category": "thoi-su",
+  "keywords": [
+   "thanh tra",
+   "doanh nghiệp xăng dầu",
+   "truy vết dòng tiền"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2ea3800a6dfb6e42",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOHY4enZycXNuUUNBeE9VSDJsaXFlbmloVHg4SDJWMWR0U09QMnNKcFF1N2djX2VkTFJxQmJJNkdkT2RwcE1DTUp4S1lUXzZqcUNCZ0ZneUtwYzVETEVRZGJVdDBBaGhOTEVFMVV2aXQycG1HUzVDUEZkenFHUXRwenpja3ZCSmxUdlliNHJvaU9VenRnYzVTQVNrRHY4U0J2dEh0ekUwRndPc212cXd5cmgxdVMxdldNcl9sWm1GZFI0NUFwdUczdnVUelBqQkk1TXBGSzZQN1hJVDdEZVZYSDJ3c1JaVHF4WjVaRlNwaWlrR3lBOVZvcWE0bnNOTmpDUkJ0UFdnVTU5Yzdp?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T05:03:53+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Giá xăng dầu trưa hôm nay 23/12/2026: Dầu diesel giảm 22.592 đồng/lít so với mức đỉnh, xăng E5 còn 17.340 đồng/lít",
+  "title_vi": "Giá xăng dầu ngày 23/12: Xăng E5 còn 17.340 đồng/lít",
+  "summary_vi": "Theo tin đăng trưa ngày 23 tháng 12 năm 2026, giá xăng E5 còn 17.340 đồng một lít. Giá dầu diesel đã giảm 22.592 đồng một lít so với mức đỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5",
+   "dầu diesel"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "256aef07c348169e",
+  "url": "https://www.bbc.com/zhongwen/articles/c6vggwj28vrro/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-23T04:57:20+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "馬拉多納醫療團隊六名成員被裁定為其死亡負刑事責任",
+  "title_vi": "Sáu người trong ê-kíp y tế bị kết tội liên quan cái chết của Maradona",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Argentina), tòa án Argentina phán quyết sáu thành viên ê-kíp y tế từng chăm sóc huyền thoại bóng đá Diego Maradona phải chịu trách nhiệm hình sự về cái chết của ông năm 2020. Họ bị tuyên án từ 3 đến 10 năm tù, trong đó bác sĩ riêng Leopoldo Luque nhận mức cao nhất là 10 năm. Cả sáu người chưa phải vào tù ngay và còn quyền kháng cáo. Maradona qua đời khi đang dưỡng bệnh tại nhà sau ca phẫu thuật lấy cục máu đông trong não.",
+  "category": "the-gioi",
+  "keywords": [
+   "Diego Maradona",
+   "Argentina",
+   "Leopoldo Luque",
+   "tòa án"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án cái chết Maradona",
+  "perspectives": null
+ },
+ {
+  "id": "a73d1e3dc5fffbf4",
+  "url": "https://www.vietnamplus.vn/sau-luat-co-hieu-luc-tu-ngay-112027-don-gian-hoa-thu-tuc-nang-cao-hieu-qua-quan-ly-post1156321.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T04:56:48+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Sáu luật có hiệu lực từ ngày 1/1/2027: Đơn giản hóa thủ tục, nâng cao hiệu quả quản lý",
+  "title_vi": "Sáu luật có hiệu lực từ ngày 1/1/2027",
+  "summary_vi": "Từ ngày 1 tháng 1 năm 2027, sáu luật sẽ có hiệu lực thi hành, theo tin đăng ngày 23 tháng 12 năm 2026. Trong đó có Luật Tín ngưỡng, tôn giáo, Luật Ngân sách nhà nước và các luật sửa đổi về công chứng, trợ giúp pháp lý, thuế, nông nghiệp và môi trường. Luật sửa đổi về công chứng đẩy mạnh phân quyền và đơn giản hóa thủ tục. Luật sửa đổi về trợ giúp pháp lý mở rộng diện người được trợ giúp.",
+  "category": "thoi-su",
+  "keywords": [
+   "luật có hiệu lực",
+   "Quốc hội",
+   "công chứng",
+   "trợ giúp pháp lý",
+   "thủ tục hành chính"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a121574fcf7097cf",
+  "url": "https://www.vietnamplus.vn/ls-eco-energy-tim-dong-luc-tang-truong-moi-tai-viet-nam-post1156320.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T04:56:33+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "LS Eco Energy tìm động lực tăng trưởng mới tại Việt Nam",
+  "title_vi": "LS Eco Energy của Hàn Quốc tìm động lực tăng trưởng mới tại Việt Nam",
+  "summary_vi": "Ngày 23 tháng 12, doanh nghiệp Hàn Quốc LS Eco Energy cho biết công ty sản xuất trực thuộc tại Việt Nam, LS Cable & System Việt Nam, đã kỷ niệm 20 năm thành lập và công bố định hướng phát triển mới. Doanh nghiệp chú trọng sản phẩm phục vụ trung tâm dữ liệu trí tuệ nhân tạo. Hãng cũng thúc đẩy kinh doanh đất hiếm tại Việt Nam, trong đó có kế hoạch sản xuất kim loại samarium dùng cho nam châm hiệu suất cao. Doanh thu của công ty tại Việt Nam dự kiến đạt khoảng 300 tỷ won trong năm 2026.",
+  "category": "kinh-te",
+  "keywords": [
+   "LS Eco Energy",
+   "đất hiếm",
+   "samarium",
+   "Hàn Quốc",
+   "trung tâm dữ liệu AI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9afa1bd91fefa0b8",
+  "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T04:54:18+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "US says all Somali refugees must leave by February 15 or face deportation",
+  "title_vi": "Mỹ yêu cầu người tị nạn Somalia rời đi trước ngày 15/2 nếu không sẽ bị trục xuất",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, Bộ An ninh Nội địa Mỹ cảnh báo người tị nạn Somalia phải rời đi trước ngày 15 tháng 2, nếu không sẽ bị trục xuất. Hơn 4.000 người tị nạn Somalia từng được nhập cảnh hợp pháp đối mặt với thời hạn tự rời đi này, hoặc có nguy cơ bị đưa đi ngay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Somalia",
+   "người tị nạn",
+   "trục xuất",
+   "Bộ An ninh Nội địa Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "00aa5799b1d16de0",
+  "url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-23T04:53:27+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "黎智英住院消息傳出後 英國要求中國放人",
+  "title_vi": "Anh yêu cầu thả ông Jimmy Lai sau tin ông nhập viện",
+  "summary_vi": "Ngày 22 tháng 12, Bộ Ngoại giao Anh kêu gọi thả ngay ông Jimmy Lai, ông trùm truyền thông ủng hộ dân chủ đang bị giam ở Hong Kong và mang quốc tịch Anh. Hãng tin AFP và truyền thông Hong Kong đưa tin ông đã được chuyển từ nhà tù đến Bệnh viện Queen Mary vài ngày trước. Gia đình nhiều lần cảnh báo sức khỏe ông xấu đi khi thụ án 20 năm tù. Chính quyền Hong Kong và Trung Quốc phủ nhận ông bị ngược đãi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Jimmy Lai",
+   "Hong Kong",
+   "Anh",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Jimmy Lai",
+  "perspectives": null
+ },
+ {
+  "id": "6398b618def876f4",
+  "url": "https://thanhnien.vn/hom-nay-gan-300-co-phieu-giao-dich-ngay-cuoi-tren-hnx-de-chuyen-sang-san-hose-185261223113206241.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T04:45:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Hôm nay gần 300 cổ phiếu giao dịch ngày cuối trên HNX để chuyển sang sàn HOSE",
+  "title_vi": "299 cổ phiếu giao dịch phiên cuối trên sàn Hà Nội trước khi chuyển sang HOSE",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026, 299 cổ phiếu trên Sở Giao dịch Chứng khoán Hà Nội giao dịch phiên cuối để chuyển sang sàn TP.HCM, gọi tắt là HOSE. Các cổ phiếu này tạm ngừng giao dịch trong hai ngày 24 và 25 tháng 12, rồi giao dịch trên HOSE từ ngày 28 tháng 12. Giá tham chiếu phiên đầu tiên là giá đóng cửa cuối cùng tại sàn Hà Nội. Ngày đầu chỉ được khớp lệnh theo lô chẵn 100 cổ phiếu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "sàn HNX",
+   "sàn HOSE",
+   "chuyển sàn cổ phiếu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4ff52a1ca15a6aa8",
+  "url": "http://www.asahi.com/articles/ASVDR1FKSVDRULFA00TM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T04:45:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "首相、来年度予算案151.7兆円と表明 税収は「100兆円迫る」",
+  "title_vi": "Thủ tướng Nhật công bố dự thảo ngân sách 151.700 tỷ yên cho năm tài khóa 2027",
+  "summary_vi": "Ngày 23 tháng 12 năm 2026, Thủ tướng Nhật Bản cho biết dự thảo ngân sách năm tài khóa 2027 là 151.700 tỷ yên. Thu thuế được cho là tiến sát mức 100.000 tỷ yên. Theo hãng tin Kyodo, lượng trái phiếu chính phủ phát hành mới trong ngân sách này là 39.500 tỷ yên.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "ngân sách 2027",
+   "thu thuế",
+   "nợ công"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZ3NtVkVKdGtaaGhzWDZCc3NhcTBydWc0ZmNRZEs5RTNlRm9KWjBQVzJzMmdVNVlWWXNhbVdMcUFFa3NXVDYzVlJPRDN5TnJiN0JKSUZ6OFlBQQ?oc=5",
+    "title_orig": "BREAKING NEWS: Japan's new debt issuance in FY 2027 budget to total 39.5 tril. yen: PM"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7eed8f38dad37abd",
+  "url": "https://dantri.com.vn/the-gioi/chien-su-ukraine-2312-bo-binh-co-gioi-nga-bat-ngo-tai-xuat-don-dap-20261223101538073.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T04:34:34+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Chiến sự Ukraine 23/12: Bộ binh cơ giới Nga bất ngờ tái xuất dồn dập",
+  "title_vi": "Nga tập kích Kiev, bộ binh cơ giới tái xuất ở hai mặt trận",
+  "summary_vi": "Rạng sáng 23 tháng 12 theo giờ địa phương, Nga tập kích Kiev với ít nhất 31 tên lửa, theo kênh AMK Mapping. Mục tiêu gồm một nhà máy nhiệt điện, nhà máy đốt rác và nhà máy thủy điện Kiev. Báo Dân Trí cho biết bộ binh cơ giới Nga cũng xung trận ồ ạt ở mặt trận Chasov Yar và Dobropillia, nhưng chưa đạt kết quả tích cực. Theo kênh Military Summary, thành phố Zaporizhia chỉ còn một cây cầu và bị chia cắt thành 3 phần.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kiev",
+   "Zaporizhia",
+   "tên lửa"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "5785fd0a777803ff",
+  "url": "https://dantri.com.vn/thoi-su/may-moc-khong-the-thay-con-nguoi-chiu-trach-nhiem-truoc-su-that-20261223111420154.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T04:33:02+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "\"Máy móc không thể thay con người chịu trách nhiệm trước sự thật\"",
+  "title_vi": "\"Máy móc không thể thay con người chịu trách nhiệm trước sự thật\"",
+  "summary_vi": "Sáng 23 tháng 12, tại Hà Nội, Đại hội đại biểu toàn quốc Hội Nhà báo Việt Nam lần thứ XII, nhiệm kỳ 2026-2031, tiến hành phiên chính thức. Phát biểu chỉ đạo, Trưởng ban Tuyên giáo Trung ương Trịnh Văn Quyết nhấn mạnh máy móc có thể viết nhanh hơn con người nhưng không thể thay con người chịu trách nhiệm trước sự thật. Ông khẳng định sự thật là danh dự, niềm tin của công chúng là tài sản lớn nhất của nghề báo. Ông cũng lưu ý báo chí phải không ngừng đổi mới để dẫn dắt, không chạy theo để rồi tụt lại phía sau.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hội Nhà báo Việt Nam",
+   "Trịnh Văn Quyết",
+   "Ban Tuyên giáo Trung ương",
+   "báo chí"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/truong-ban-tuyen-giao-trung-uong-bao-chi-phai-dan-dat-nhan-thuc-xa-hoi-185261223100518213.htm",
+    "title_orig": "Trưởng ban Tuyên giáo Trung ương: Báo chí phải dẫn dắt nhận thức xã hội"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "484883d1daf11113",
+  "url": "https://dantri.com.vn/the-gioi/moscow-canh-bao-cung-ran-kich-ban-nato-co-lap-lanh-tho-nga-20261223110329832.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T04:30:41+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Moscow cảnh báo cứng rắn kịch bản NATO cô lập lãnh thổ Nga",
+  "title_vi": "Nga cảnh báo Ba Lan về kịch bản NATO cô lập Kaliningrad",
+  "summary_vi": "Ngày 22 tháng 12, Đại sứ quán Nga tại Ba Lan cảnh báo Warsaw không nên có \"ảo tưởng nguy hiểm\" về việc chiếm giữ vùng Kaliningrad. Phản ứng này nhằm vào bài báo ngày 15 tháng 12 của tờ Rzeczpospolita, phân tích khả năng Ba Lan kiểm soát và NATO cô lập vùng này khi xảy ra xung đột. Phía Nga khẳng định Kaliningrad là phần không thể tách rời của nước này và Moscow sẵn sàng dùng mọi phương tiện cần thiết để bảo vệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ba Lan",
+   "NATO",
+   "Kaliningrad"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Nga – NATO",
+  "perspectives": null
+ },
+ {
+  "id": "7eb193efaf9ec393",
+  "url": "https://elpais.com/salud-y-bienestar/2026-12-23/la-cara-y-la-cruz-del-test-sanguineo-para-detectar-cancer-aprobado-en-ee-uu-no-ha-demostrado-utilidad-clinica.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-23T04:30:01+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "La cara y la cruz del test sanguíneo para detectar cáncer aprobado en EE UU: “No ha demostrado utilidad clínica”",
+  "title_vi": "Mỹ duyệt xét nghiệm máu phát hiện ung thư, giới chuyên môn còn hoài nghi",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Cơ quan Quản lý Thực phẩm và Dược phẩm Mỹ vừa phê duyệt xét nghiệm đầu tiên có thể nhận diện tới khoảng một trăm loại khối u từ một mẫu máu. Tuy nhiên, các bác sĩ ung bướu còn nghi ngại về độ chính xác. Họ lưu ý kết quả âm tính không bảo đảm hoàn toàn là không mắc bệnh.",
+  "category": "suc-khoe",
+  "keywords": [
+   "xét nghiệm máu",
+   "ung thư",
+   "FDA",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "288134da03953232",
   "url": "https://vtv.vn/bac-si-dieu-duong-cham-soc-maradona-linh-an-3-10-nam-tu-100261223104045976.htm",
   "source_id": "vtv",
@@ -167,6 +694,28 @@
   "perspectives": null
  },
  {
+  "id": "ec02ece3e31cbf90",
+  "url": "http://www.asahi.com/articles/ASVDR1DJVVDRULFA006M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-23T04:24:57+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "基金の国庫返納3.5兆円 消費減税や防衛費の財源、片山財務相",
+  "title_vi": "Nhật Bản thu hồi 3.500 tỷ yên từ các quỹ để bù cho giảm thuế và quốc phòng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của báo Asahi, Bộ trưởng Tài chính Nhật Bản Katayama cho biết 3.500 tỷ yên từ các quỹ sẽ được hoàn trả về ngân khố. Khoản tiền này làm nguồn tài chính cho việc giảm thuế tiêu dùng và chi tiêu quốc phòng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "Katayama",
+   "thuế tiêu dùng",
+   "chi tiêu quốc phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "000ab632acbbd0ef",
   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObWNac1dkTjR0eF9ZUWFwckpYQVhUbVpCYmVWNDl3Q2pub0VCMmVWZmJWaUhzNnhQVjV6NF94Q21leEVvaDY5LTRpbWNWNFNHNnZSY2hoVm0wcFp4dlZveHFKWG5DVWJ3Ml9yUjVzU2NjWlp4cVI2UndnNVBsN1Q1Y3YyUQ?oc=5",
   "source_id": "xangdau-vn",
@@ -184,6 +733,28 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "cbf6d2f68139579a",
+  "url": "https://dantri.com.vn/the-gioi/ukraine-neu-ly-do-tam-dung-no-luc-tiep-can-tai-san-dong-bang-cua-nga-20261223110105754.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T04:20:11+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Ukraine nêu lý do tạm dừng nỗ lực tiếp cận tài sản đóng băng của Nga",
+  "title_vi": "Ukraine tạm dừng vận động sử dụng tài sản Nga bị đóng băng",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Ukraine đã tạm dừng vận động phương Tây cho phép sử dụng tài sản Nga bị đóng băng. Phó Thủ tướng Vsevolod Chentsov nói với hãng tin Bloomberg rằng Kiev lo việc này làm phức tạp đàm phán về nguồn tài chính mới từ Liên minh châu Âu. Ông cũng nêu tình hình chính trị ở Bỉ, nơi giữ phần lớn số tài sản, là một lý do khác.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "tài sản Nga bị đóng băng",
+   "Liên minh châu Âu",
+   "Bỉ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
   "perspectives": null
  },
  {
@@ -252,6 +823,28 @@
   "perspectives": null
  },
  {
+  "id": "90632ef6c690aa00",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-23T04:09:26+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
+  "title_vi": "Chính quyền Taliban: Pakistan không kích Afghanistan, 12 người thiệt mạng",
+  "summary_vi": "Theo tin của Reuters đăng ngày 23 tháng 12 năm 2026, chính quyền Taliban cho biết một cuộc không kích của Pakistan tại Afghanistan đã làm 12 người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "Afghanistan",
+   "Taliban",
+   "không kích"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Pakistan – Afghanistan",
+  "perspectives": null
+ },
+ {
   "id": "95c602214a81c8f8",
   "url": "https://dantri.com.vn/kinh-doanh/du-no-tin-dung-dat-2149-trieu-ty-dong-tang-vuot-muc-tieu-ca-nam-20261223105450799.htm",
   "source_id": "dantri",
@@ -268,7 +861,13 @@
    "dư nợ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/pho-thong-doc-tin-dung-tang-155-dong-von-huong-vao-san-xuat-kinh-doanh-post1156314.vnp",
+    "title_orig": "Phó Thống đốc: Tín dụng tăng 15,5%, dòng vốn hướng vào sản xuất, kinh doanh"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null
@@ -912,6 +1511,48 @@
   "perspectives": null
  },
  {
+  "id": "a306882df2b11784",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaE4tVkJtYUF4YjJkdnctalVLQk05eFc1MXEyR3NWUjl1YWo1ZEhUR0dPcTNOYi10MGxmYlNLcnZ3bHBPMW1UMTBUNHp2X3UwbFdTcVdabk10dHUxVjhEUjU4dkcxSEFBVExXaGM4TFI4bE9GWllhN2F1ZThmc2doRDNjc2ZLdk1nb05QUVZfcEM3VFRpamc?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-23T02:38:00+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Trump says he’s turning Red Cross HQ into a White House extension",
+  "title_vi": "Ông Trump nói sẽ biến trụ sở Hội Chữ thập đỏ thành phần mở rộng của Nhà Trắng",
+  "summary_vi": "Theo tin CNN đăng ngày 23 tháng 12 (giờ Việt Nam), Tổng thống Mỹ Donald Trump cho biết ông đang biến trụ sở Hội Chữ thập đỏ thành phần mở rộng của Nhà Trắng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Nhà Trắng",
+   "Hội Chữ thập đỏ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "459349cc01ef92c4",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1dNRWh3dmVzVGFTMzIxcGFMNlhFOU9xVFFSQmJVakdpb1RQT2pNc0ZvQlNxelpZM3QtNHJxVmM2cEVhMW9DTU5ZaHNFSm41UGR4VXZMRmdOTm5vQ2JuY2RNNEVuRXdXRUNiY0NrS09iVTJiRmRiLUR0VlJzVGRkVk10R3p5Mm53OTVXcm12OFdnQnVMdG9wZXpoTQ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-23T02:33:43+00:00",
+  "fetched_at": "2026-12-23T05:27:30.391795+00:00",
+  "title_orig": "Oil surge poised to test bullish bets on Indian rupee",
+  "title_vi": "Giá dầu tăng mạnh sắp thử thách kỳ vọng đồng rupee Ấn Độ lên giá",
+  "summary_vi": "Theo tin của Reuters đăng ngày 23 tháng 12 năm 2026, đà tăng mạnh của giá dầu sắp thử thách các khoản đặt cược rằng đồng rupee Ấn Độ sẽ lên giá.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá dầu",
+   "đồng rupee",
+   "Ấn Độ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "5e4367e957c095d0",
   "url": "https://en.yna.co.kr/view/AEN20261223003300320",
   "source_id": "yonhap",
@@ -972,7 +1613,13 @@
    "xét xử"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/vu-cong-ty-viet-trung-cuu-pho-chu-tich-tinh-giup-doanh-nghiep-truc-loi-post1156317.vnp",
+    "title_orig": "Vụ Công ty Việt Trung: Cựu Phó Chủ tịch tỉnh “giúp” doanh nghiệp trục lợi"
+   }
+  ],
   "focus": false,
   "story": "Vụ án Công ty Việt Trung",
   "perspectives": null
