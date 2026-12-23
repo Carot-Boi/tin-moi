@@ -1,5 +1,94 @@
 [
  {
+  "id": "1db1871c9282268e",
+  "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-altria-sweeten-imperial-bid-to-38bn-in-final-offer",
+  "source_id": "nikkei",
+  "published_at": "2026-12-23T15:44:28.313460+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Japan Tobacco, Altria sweeten Imperial bid to $38bn in final offer",
+  "title_vi": "Japan Tobacco và Altria nâng giá mua Imperial lên 38 tỷ USD trong đề nghị cuối",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Japan Tobacco và Altria đã nâng đề nghị mua Imperial lên 38 tỷ USD và cho biết đây là đề nghị cuối cùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Japan Tobacco",
+   "Altria",
+   "Imperial",
+   "thâu tóm",
+   "thuốc lá"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "7c4168fe640b3348",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379172/bus-singapore-stopped-after-police-chase-shots-fired-incident",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T15:35:57+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Bus in Singapore stopped after police chase, shots fired in incident",
+  "title_vi": "Singapore: Cảnh sát rượt đuổi, chặn xe buýt gây va chạm liên hoàn",
+  "summary_vi": "Theo thông báo ngày 23 tháng 12, cảnh sát Singapore đã chặn một xe buýt va chạm với nhiều phương tiện trên đường cao tốc Bukit Timah, và đã có tiếng súng trong vụ việc. Trên xe không có hành khách, tài xế đã bị khống chế. Cảnh sát cho rằng tài xế có tiền sử bệnh tâm thần và hiện chưa có bằng chứng đây là hành động khủng bố.",
+  "category": "the-gioi",
+  "keywords": [
+   "Singapore",
+   "xe buýt",
+   "cảnh sát",
+   "nổ súng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "35ac6f8556bd7b70",
+  "url": "https://www.spiegel.de/wissenschaft/experte-ueber-bornavirus-in-deutschland-wir-haben-keine-wirksame-therapie-dagegen-a-09ba6161-1fb8-45cb-8fd3-399e5ce77d33#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-23T15:35:00+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Experte über Bornavirus in Deutschland: »Wir haben keine wirksame Therapie dagegen«",
+  "title_vi": "Đức: Thêm hai người tử vong do virus Borna, chuyên gia nói chưa có liệu pháp hiệu quả",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, tại bang Bayern của Đức lại có hai người tử vong sau khi nhiễm virus Borna. Một chuyên gia giải thích cách mầm bệnh lây sang người và vì sao bệnh gần như luôn gây tử vong, đồng thời cho biết chưa có liệu pháp hiệu quả.",
+  "category": "suc-khoe",
+  "keywords": [
+   "virus Borna",
+   "Đức",
+   "Bayern",
+   "tử vong"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "1a776452cbab6dc8",
+  "url": "https://thanhnien.vn/vun-dap-tinh-huu-nghi-viet-nam-thai-lan-ngay-cang-sau-sac-18526122321352453.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T15:32:00+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Vun đắp tình hữu nghị Việt Nam - Thái Lan ngày càng sâu sắc",
+  "title_vi": "Vun đắp tình hữu nghị Việt Nam - Thái Lan ngày càng sâu sắc",
+  "summary_vi": "Ngày 23 tháng 12, bà Ngô Phương Ly, phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm, cùng phu nhân Thủ tướng Thái Lan Thananon Charnvirakul thăm Bảo tàng Quốc gia Thái Lan. Trước đó, Thủ tướng Anutin Charnvirakul và phu nhân đã gặp gỡ bà Ngô Phương Ly và đoàn Việt Nam. Bà Ngô Phương Ly mong hai nước có thêm nhiều chương trình hợp tác văn hóa, nghệ thuật.",
+  "category": "thoi-su",
+  "keywords": [
+   "Ngô Phương Ly",
+   "Thái Lan",
+   "Anutin Charnvirakul",
+   "ngoại giao văn hóa"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "3201d4bccb3fa93d",
   "url": "https://vtv.vn/dt-viet-nam-cho-xac-dinh-doi-thu-tai-vong-loai-world-cup-2030-100261223212747706.htm",
   "source_id": "vtv",
@@ -85,6 +174,29 @@
   "related": [],
   "focus": false,
   "story": "Căng thẳng Thái Lan – Campuchia",
+  "perspectives": null
+ },
+ {
+  "id": "605e9ea9f8b9ab47",
+  "url": "https://dantri.com.vn/kinh-doanh/kien-nghi-tu-dong-dong-ma-so-thue-voi-doanh-nghiep-ngung-hoat-dong-20261223201304106.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T15:16:41+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Kiến nghị tự động đóng mã số thuế với doanh nghiệp ngừng hoạt động",
+  "title_vi": "Kiến nghị tự động đóng mã số thuế với doanh nghiệp ngừng hoạt động",
+  "summary_vi": "Ngày 23 tháng 12, tại hội nghị đối thoại về thuế và hải quan, Hội Tư vấn thuế Việt Nam kiến nghị phân loại người nộp thuế theo mức độ rủi ro. Với nhóm rủi ro thấp, như cá nhân hoặc doanh nghiệp đã ngừng hoạt động và không còn nợ thuế, có thể xem xét tự động đóng mã số thuế hoặc đơn giản hóa thủ tục. Hội cũng đề xuất cơ chế ưu tiên cho những doanh nghiệp tuân thủ tốt, gọi là \"Người nộp thuế vàng\".",
+  "category": "tai-chinh",
+  "keywords": [
+   "mã số thuế",
+   "Hội Tư vấn thuế Việt Nam",
+   "Nguyễn Thị Cúc",
+   "doanh nghiệp",
+   "hóa đơn điện tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
@@ -4096,6 +4208,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
     "title_orig": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
+    "title_orig": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill"
    }
   ],
   "focus": false,
@@ -4609,6 +4726,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
     "title_orig": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+    "title_orig": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027"
    }
   ],
   "focus": true,
@@ -4675,6 +4797,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
     "title_orig": "Hezbollah supporters cripple traffic in Beirut with roadblock protests"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/libanon-hisbollah-anhaenger-blockieren-strassen-in-beirut-a-b7cff8ef-8e48-4247-9b73-314a751ad2de#ref=rss",
+    "title_orig": "Libanon: Hisbollah-Anhänger blockieren Straßen in Beirut"
    }
   ],
   "focus": false,
@@ -5017,6 +5144,29 @@
   "perspectives": null
  },
  {
+  "id": "3442631977885727",
+  "url": "https://vnexpress.net/chip-nvidia-xuat-hien-trong-uav-iran-tap-kich-can-cu-my-5159206.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-23T07:18:28+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Chip Nvidia 'xuất hiện trong UAV Iran' tập kích căn cứ Mỹ",
+  "title_vi": "Mỹ phát hiện chip Nvidia trong UAV Iran tập kích căn cứ Mỹ",
+  "summary_vi": "Ngày 22 tháng 12 (giờ Mỹ), báo New York Times dẫn lời các quan chức quốc phòng Mỹ giấu tên cho biết tình báo Mỹ phát hiện chip Nvidia trong máy bay không người lái do Iran sản xuất bị đánh chặn ở Trung Đông. Mỹ đã cấm bán chip cho Iran từ năm 1995. Theo truy vết của Mỹ và đồng minh, linh kiện được đưa tới Iran trong năm nay qua các mạng lưới trung gian ở Đông Nam Á và Trung Quốc. Nvidia cho biết phản đối việc quân đội đối địch sử dụng sản phẩm của hãng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nvidia",
+   "Iran",
+   "máy bay không người lái",
+   "buôn lậu chip",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null
+ },
+ {
   "id": "b520ee0ab49ad32c",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5",
   "source_id": "ap",
@@ -5076,6 +5226,29 @@
    "định danh điện tử"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "0a5f4775a8f02ab9",
+  "url": "https://vnexpress.net/hanh-trinh-dao-tau-sang-nga-cua-phi-cong-my-5159154.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-23T07:05:34+00:00",
+  "fetched_at": "2026-12-23T15:44:28.313460+00:00",
+  "title_orig": "Hành trình đào tẩu sang Nga của phi công Mỹ",
+  "title_vi": "Hành trình đào tẩu sang Nga của phi công Mỹ",
+  "summary_vi": "Sáng 13 tháng 12 (giờ Mỹ), Andrew Mahn, 31 tuổi, người đang chịu quản chế liên bang, thuê một máy bay nhỏ cất cánh từ bang New Hampshire rồi vượt biên sang Canada sau khi tín hiệu bộ phát đáp biến mất. Ngày 17 tháng 12, máy bay được phát hiện bị bỏ lại tại một sân bay nhỏ ở tỉnh Quebec. Cùng ngày, Mahn xuất hiện trong video gửi tạp chí Wired, nói đang ở Moskva. Anh ta kể đã quá cảnh ở Istanbul, Thổ Nhĩ Kỳ trước khi bay sang Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Andrew Mahn",
+   "đào tẩu",
+   "Nga",
+   "Mỹ",
+   "Canada"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
