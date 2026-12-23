@@ -427,7 +427,13 @@
    "giá dầu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+    "title_orig": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null
