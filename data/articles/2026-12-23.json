@@ -126,7 +126,13 @@
    "Điện Élysée"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
+    "title_orig": "France advances 2027 presidential election by a week"
+   }
+  ],
   "focus": false,
   "story": "Bầu cử Tổng thống Pháp",
   "perspectives": null
@@ -1042,6 +1048,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/lam-phat-thang-11-cua-my-tang-len-muc-cao-nhat-ke-tu-nam-2023-post1156458.vnp",
     "title_orig": "Lạm phát tháng 11 của Mỹ tăng lên mức cao nhất kể từ năm 2023"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+    "title_orig": "Sticky US inflation keeps Fed on track for 2027 rate hikes"
    }
   ],
   "focus": false,
