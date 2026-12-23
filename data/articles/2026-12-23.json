@@ -1,5 +1,642 @@
 [
  {
+  "id": "405a461f60b44579",
+  "url": "https://vtv.vn/viet-nam-du-kien-co-hon-82-trieu-tan-gao-hang-hoa-phuc-vu-xuat-khau-100261223105709874.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T10:27:29.189409+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Việt Nam dự kiến có hơn 8,2 triệu tấn gạo hàng hóa phục vụ xuất khẩu",
+  "title_vi": "Việt Nam dự kiến có hơn 8,2 triệu tấn gạo hàng hóa để xuất khẩu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Bộ Nông nghiệp và Môi trường dự kiến năm 2027 có 8,229 triệu tấn gạo hàng hóa phục vụ xuất khẩu, sau khi đã cân đối nhu cầu trong nước. Gạo chất lượng cao và gạo thơm chiếm 75%, nguồn cung chủ yếu từ Đồng bằng sông Cửu Long. Gạo tập trung nhiều vào các tháng 2, 3, 8 và 9 năm 2027, đòi hỏi chủ động thu mua, chế biến và điều hành xuất khẩu theo tiến độ thu hoạch.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất khẩu gạo",
+   "Bộ Nông nghiệp và Môi trường",
+   "Đồng bằng sông Cửu Long"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "55b7f8396b15e18a",
+  "url": "https://vtv.vn/quan-chuc-ecb-khuyen-cao-du-phong-tien-mat-100261223060727662.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T10:27:29.189409+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Quan chức ECB khuyến cáo dự phòng tiền mặt",
+  "title_vi": "Quan chức Ngân hàng Trung ương châu Âu khuyên người dân dự phòng tiền mặt",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, bà Anneli Tuominen, thành viên hội đồng giám sát của Ngân hàng Trung ương châu Âu, khuyên người dân giữ một ít tiền mặt tại nhà, phòng khi thanh toán điện tử gián đoạn do tấn công mạng. Theo bà, năm 2026 các ngân hàng báo cáo 90 sự cố mạng, gấp đôi năm trước, chủ yếu do tội phạm tận dụng các công cụ trí tuệ nhân tạo. Bà yêu cầu các ngân hàng vá lỗ hổng nhanh hơn và kêu gọi Liên minh châu Âu lập cơ quan chuyên trách về an ninh mạng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương châu Âu",
+   "tiền mặt",
+   "tấn công mạng",
+   "Anneli Tuominen"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "d463089002f8dfde",
+  "url": "https://vtv.vn/duong-lien-cang-cat-lai-phu-huu-luc-day-logistics-phia-dong-tp-ho-chi-minh-100261222135649127.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T10:27:29.189409+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Đường liên cảng Cát Lái - Phú Hữu: Lực đẩy logistics phía Đông TP Hồ Chí Minh",
+  "title_vi": "Đường liên cảng Cát Lái - Phú Hữu: Lực đẩy logistics phía Đông TP Hồ Chí Minh",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 năm 2026, TP Hồ Chí Minh dự kiến khởi công đường liên cảng Cát Lái - Phú Hữu vào ngày 31 tháng 12. Tuyến đường dài khoảng 5,9 km, vốn đầu tư khoảng 8.782 tỷ đồng từ ngân sách thành phố, thực hiện trong giai đoạn 2026 - 2029. Đường sẽ nối cụm cảng với cao tốc TP Hồ Chí Minh - Long Thành - Dầu Giây và Vành đai 3. Dự án được kỳ vọng rút ngắn hành trình hàng hóa và giảm chi phí logistics tại khu vực đang bị ùn tắc.",
+  "category": "thoi-su",
+  "keywords": [
+   "đường liên cảng",
+   "Cát Lái",
+   "Phú Hữu",
+   "TP Hồ Chí Minh",
+   "logistics"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "9ab2bff7838af4d2",
+  "url": "https://tuoitre.vn/vn-index-ve-vung-thap-nhat-gan-9-thang-hnx-index-chia-tay-trong-sac-xanh-100261223153617069.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T10:27:27.683850+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "VN-Index về vùng thấp nhất gần 9 tháng, HNX-Index 'chia tay' trong sắc xanh",
+  "title_vi": "VN-Index về vùng thấp nhất gần 9 tháng, HNX-Index chia tay trong sắc xanh",
+  "summary_vi": "Ngày 23 tháng 12, chỉ số VN-Index giảm 14 điểm, tương đương 0,86%, xuống 1.605,59 điểm, thấp nhất kể từ cuối tháng 3. Phần lớn cổ phiếu ngân hàng và chứng khoán giảm giá, thanh khoản sàn TP.HCM giảm hơn 25%. Ngược lại, HNX-Index tăng 0,61% lên 245,72 điểm. Đây là phiên giao dịch cuối cùng của 299 cổ phiếu trên sàn Hà Nội trước khi chuyển vào sàn TP.HCM.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "HNX-Index",
+   "chứng khoán",
+   "cổ phiếu ngân hàng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/vn-index-giam-ve-sat-1600-diem-co-phieu-ngan-hang-bi-ban-manh-20261223155504686.htm",
+    "title_orig": "VN-Index giảm về sát 1.600 điểm, cổ phiếu ngân hàng bị bán mạnh"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b3d993a2e8ee34ec",
+  "url": "https://tuoitre.vn/cuoi-nam-sot-xuat-huyet-phia-nam-van-phuc-tap-chung-denv-3-tai-xuat-sau-7-nam-100261223130758751.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T10:27:27.683850+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Cuối năm sốt xuất huyết phía Nam vẫn phức tạp, chủng DENV-3 tái xuất sau 7 năm",
+  "title_vi": "Sốt xuất huyết phía Nam vẫn phức tạp cuối năm, chủng DENV-3 tái xuất sau 7 năm",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, dịch sốt xuất huyết ở phía Nam vẫn ở mức cao dù đã vào cuối năm. Viện Pasteur TP.HCM cho biết tính đến hết tuần 48 của năm 2026, khu vực ghi nhận 135.009 ca mắc và 32 ca tử vong, trong đó khoảng 59% người tử vong là người trên 15 tuổi. Chủng vi rút DENV-3 cũng xuất hiện trở lại sau 7 năm, với 6 đến 7 ca được ghi nhận, đặt ra thách thức cho việc kiểm soát dịch.",
+  "category": "suc-khoe",
+  "keywords": [
+   "sốt xuất huyết",
+   "DENV-3",
+   "Viện Pasteur TP.HCM",
+   "phía Nam"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "6924cdda1319f0e9",
+  "url": "https://tuoitre.vn/nganh-thep-ukraine-te-liet-que-nha-tong-thong-zelensky-co-nguy-co-mat-50000-viec-lam-100261223145438268.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T10:27:27.683850+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Ngành thép Ukraine tê liệt, quê nhà Tổng thống Zelensky có nguy cơ mất 50.000 việc làm",
+  "title_vi": "Ngành thép Ukraine tê liệt, quê nhà Tổng thống Zelensky có nguy cơ mất 50.000 việc làm",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, thành phố công nghiệp Kryvyi Rih, quê hương của Tổng thống Ukraine Zelensky, đang đứng trước nguy cơ đình trệ kinh tế. Sau nhiều đợt tập kích tên lửa của Nga, cả bốn nhà máy thép của Ukraine đã ngừng sản xuất từ tháng 8, và tháng 10 nước này không sản xuất được tấn thép nào. Xuất khẩu quặng sắt sang Trung Quốc cũng đình trệ từ tháng 7. Số việc làm mất đi tại thành phố trong mùa đông này có thể lên tới 50.000.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Kryvyi Rih",
+   "ngành thép",
+   "Zelensky",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "322fe97f5dca9254",
+  "url": "https://tuoitre.vn/ha-noi-lay-y-kien-quy-hoach-chi-tiet-cong-vien-safari-ba-vi-cong-bo-phuong-an-boi-thuong-tai-dinh-cu-100261223154406172.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-23T10:27:27.683850+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Hà Nội lấy ý kiến quy hoạch chi tiết Công viên Safari Ba Vì, công bố phương án bồi thường, tái định cư",
+  "title_vi": "Hà Nội lấy ý kiến quy hoạch Công viên Safari Ba Vì, công bố phương án tái định cư",
+  "summary_vi": "Sáng 23 tháng 12, Ủy ban nhân dân xã Ba Vì, Hà Nội, thông báo lấy ý kiến về quy hoạch chi tiết dự án Công viên Safari Ba Vì rộng gần 300 héc-ta. Theo phương án sơ bộ, hộ đủ điều kiện dự kiến được giao đất tái định cư từ 150 đến 300 mét vuông. Giá đất ở để tính bồi thường khoảng 3,86 triệu đồng mỗi mét vuông. Nhà đầu tư được thành phố chấp thuận là Công ty cổ phần Tập đoàn Bất động sản Mặt Trời.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công viên Safari Ba Vì",
+   "Hà Nội",
+   "tái định cư",
+   "bồi thường"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/bat-dong-san/so-bo-phuong-an-tai-dinh-cu-du-an-cong-vien-safari-ba-vi-20261223162537032.htm",
+    "title_orig": "Sơ bộ phương án tái định cư dự án Công viên Safari Ba Vì"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "578b9a023c57a1ca",
+  "url": "https://tass.com/economy/2239889",
+  "source_id": "tass",
+  "published_at": "2026-12-23T10:26:21+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Russia to continue importing gasoline in January 2027 — Novak",
+  "title_vi": "Nga sẽ tiếp tục nhập khẩu xăng trong tháng 1/2027",
+  "summary_vi": "Ngày 23 tháng 12, Phó Thủ tướng Nga Alexander Novak cho biết nước này sẽ tiếp tục nhập khẩu xăng trong tháng 1 năm 2027. Trước đó, ông nhận định thị trường nhiên liệu Nga vẫn khá khó khăn, dù chính phủ và các công ty dầu đang làm mọi cách để bảo đảm nguồn cung trong nước. Theo ông, nhiên liệu nước ngoài hiện ổn định ở mức 10% thị trường Nga.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "nhập khẩu xăng",
+   "nhiên liệu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Khủng hoảng nhiên liệu Nga",
+  "perspectives": null
+ },
+ {
+  "id": "8d6bcb1b314bf661",
+  "url": "https://thanhnien.vn/bo-xay-dung-yeu-cau-siet-tinh-trang-cham-huy-chuyen-bay-tet-185261223171136088.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T10:21:00+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Bộ Xây dựng yêu cầu siết tình trạng chậm, hủy chuyến bay tết",
+  "title_vi": "Bộ Xây dựng yêu cầu hạn chế tối đa chậm, hủy chuyến bay dịp Tết",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Bộ Xây dựng vừa ban hành công điện về phục vụ đi lại và vận tải dịp Tết Dương lịch, Tết Nguyên đán Đinh Mùi và lễ hội xuân 2027. Bộ yêu cầu các đơn vị hạn chế tối đa việc chậm, hủy chuyến bay, đồng thời tăng chuyến hàng không và đường sắt trong ngày cao điểm. Các địa phương phải bảo đảm đủ phương tiện cho người dân về quê và ngăn chặn việc tăng giá vé trái quy định.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Xây dựng",
+   "Tết Nguyên đán",
+   "chậm hủy chuyến",
+   "giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a913b5847e1aa498",
+  "url": "https://www.scmp.com/week-asia/people/article/3379139/malaysias-khaled-quit-cabinet-despite-anwars-direct-overtures-about-deputy-pm-job",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T10:20:43+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Malaysia’s Khaled to quit cabinet despite Anwar’s direct overtures about deputy PM job",
+  "title_vi": "Bộ trưởng Quốc phòng Malaysia quyết từ chức dù được mời làm Phó Thủ tướng",
+  "summary_vi": "Ngày 23 tháng 12, Bộ trưởng Quốc phòng Malaysia Mohamed Khaled Nordin cho biết ông sẽ nộp đơn từ chức vào ngày 24 tháng 12, dù Thủ tướng Anwar Ibrahim nhiều lần ngỏ ý mời ông làm Phó Thủ tướng. Ông Khaled là Phó Chủ tịch đảng UMNO của người Mã Lai. Quyết định này là đòn giáng vào nỗ lực của ông Anwar nhằm giữ các nhân vật cấp cao của UMNO trong nội các, sau khi Chủ tịch đảng Ahmad Zahid Hamidi rút liên minh khỏi chính phủ ngày 21 tháng 12 và đòi bầu cử mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Mohamed Khaled Nordin",
+   "Anwar Ibrahim",
+   "UMNO"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Malaysia",
+  "perspectives": null
+ },
+ {
+  "id": "456add06947ca249",
+  "url": "https://thanhnien.vn/dat-bo-hoang-se-chiu-thue-suat-02-vcci-kien-nghi-loai-tru-mot-so-truong-hop-18526122317115327.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T10:20:00+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Đất bỏ hoang sẽ chịu thuế suất 0,2%, VCCI kiến nghị loại trừ một số trường hợp",
+  "title_vi": "VCCI kiến nghị loại trừ một số trường hợp khỏi thuế đất bỏ hoang",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, Liên đoàn Thương mại và Công nghiệp Việt Nam, gọi tắt là VCCI, vừa góp ý dự thảo nghị định về thuế đối với đất bỏ hoang. Theo luật đã được Quốc hội thông qua, đất bỏ hoang chịu thuế suất 0,2% từ ngày 1 tháng 7 năm 2027. VCCI đề nghị chỉ áp thuế khi cơ quan có thẩm quyền đã xác định đất bỏ hoang. Tổ chức này cũng đề nghị không coi là bỏ hoang với đất chưa được bàn giao, đang bị chiếm giữ, hoặc chưa sử dụng được không do lỗi của người sử dụng.",
+  "category": "kinh-te",
+  "keywords": [
+   "VCCI",
+   "đất bỏ hoang",
+   "thuế sử dụng đất",
+   "Bộ Tư pháp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "3dfcd938027d959a",
+  "url": "https://thanhnien.vn/giam-thuoc-bao-ve-thuc-vat-de-giu-thi-truong-xuat-khau-nong-san-185261223093102778.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T10:09:00+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Giảm thuốc bảo vệ thực vật để giữ thị trường xuất khẩu nông sản",
+  "title_vi": "Giảm thuốc bảo vệ thực vật để giữ thị trường xuất khẩu nông sản",
+  "summary_vi": "Ngày 23 tháng 12, tại Đồng Tháp, Cục Trồng trọt và Bảo vệ thực vật cùng Hiệp hội CropLife Việt Nam tổng kết chương trình sử dụng thuốc bảo vệ thực vật an toàn, hiệu quả. Bộ Nông nghiệp và Môi trường đặt mục tiêu xuất khẩu nông sản 100 tỷ USD vào năm 2030, trong đó trồng trọt và bảo vệ thực vật đảm nhận gần 50%. Cục trưởng Dương Đức Huy cho rằng giải pháp trọng tâm để giảm thuốc thực chất là tổ chức lại sản xuất theo chuỗi liên kết chặt chẽ.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuốc bảo vệ thực vật",
+   "xuất khẩu nông sản",
+   "Đồng Tháp",
+   "trồng trọt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "83f9fd2d978f3e5a",
+  "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-23T10:07:28+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Are the US and Israel shifting strategy in the war on Iran?",
+  "title_vi": "Mỹ và Israel có đang đổi chiến lược trong cuộc chiến với Iran?",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12 của đài Al Jazeera, giới phân tích cho rằng trừng phạt, ám sát và phá hoại có thể trở thành trọng tâm trong nỗ lực làm suy yếu Iran. Bài viết đặt câu hỏi liệu Mỹ và Israel có đang chuyển hướng chiến lược trong cuộc chiến này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Israel",
+   "Iran",
+   "trừng phạt",
+   "chiến lược"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null
+ },
+ {
+  "id": "06163cecff0fdae1",
+  "url": "https://www.vietnamplus.vn/han-quoc-cam-ket-xay-dung-lo-trinh-hoa-binh-tren-ban-dao-trieu-tien-post1156396.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T10:06:26+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Hàn Quốc cam kết xây dựng lộ trình hòa bình trên bán đảo Triều Tiên",
+  "title_vi": "Hàn Quốc cam kết xây dựng lộ trình hòa bình trên bán đảo Triều Tiên",
+  "summary_vi": "Ngày 23 tháng 12, tại Seoul, tân Bộ trưởng Thống nhất Hàn Quốc Hong Ihk Pyo cam kết xây dựng kế hoạch cụ thể để thiết lập cơ chế hòa bình lâu dài trên bán đảo Triều Tiên. Ông cho biết chính phủ hiện chưa có kế hoạch tổng thể rõ ràng do các cơ quan còn khác biệt quan điểm. Theo ông, chính sách với Triều Tiên cần tính đến quan hệ của Bình Nhưỡng với Trung Quốc và Mỹ, chứ không chỉ quan hệ liên Triều.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Triều Tiên",
+   "Hong Ihk Pyo",
+   "hòa bình liên Triều"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4efa28484754a0b8",
+  "url": "https://thanhnien.vn/tang-cuong-kiem-tra-giam-sat-giu-nghiem-ky-luat-ky-cuong-cua-dang-185261223161418695.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-23T10:04:00+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Tăng cường kiểm tra, giám sát, giữ nghiêm kỷ luật, kỷ cương của Đảng",
+  "title_vi": "Tăng cường kiểm tra, giám sát, giữ nghiêm kỷ luật, kỷ cương của Đảng",
+  "summary_vi": "Sáng 23 tháng 12, tại Hà Nội, Thường trực Ban Bí thư Trần Cẩm Tú dự và chủ trì hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 của khối Dân vận, Mặt trận và các đoàn thể Trung ương. Ông đề nghị tăng cường sự lãnh đạo của Đảng đối với công tác dân vận, mặt trận và tạo chuyển biến mạnh trong xây dựng Đảng. Ông cũng yêu cầu tăng cường kiểm tra, giám sát, giữ nghiêm kỷ luật, kỷ cương của Đảng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Cẩm Tú",
+   "công tác dân vận",
+   "Mặt trận Tổ quốc",
+   "xây dựng Đảng"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thuong-truc-ban-bi-thu-doi-moi-cong-tac-dan-van-huong-manh-ve-co-so-post1156385.vnp",
+    "title_orig": "Thường trực Ban Bí thư: Đổi mới công tác dân vận, hướng mạnh về cơ sở"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "5ef17659e2826901",
+  "url": "https://dantri.com.vn/thoi-su/ve-tau-tet-chieu-ha-noi-sai-gon-giam-gia-toi-80-20261223165254531.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-23T10:02:50+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Vé tàu Tết chiều Hà Nội - Sài Gòn giảm giá tới 80%",
+  "title_vi": "Vé tàu Tết chiều Hà Nội - Sài Gòn giảm giá tới 80%",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, ngành đường sắt giảm sâu giá vé ở chiều vắng khách dịp Tết Nguyên đán 2027, có loại giảm tới khoảng 80%. Trên các đoàn tàu TN3, TN5 trước Tết từ Hà Nội vào Sài Gòn, và TN4, TN6 theo chiều ngược lại sau Tết, vé ghế ngồi suốt chặng chỉ còn 494.000 đồng. Vé giường nằm khoang 4 là 777.000 đồng. Trong khi đó, nhiều chuyến chiều cao điểm đã kín chỗ.",
+  "category": "thoi-su",
+  "keywords": [
+   "vé tàu Tết",
+   "đường sắt",
+   "Tết Đinh Mùi 2027",
+   "giảm giá vé"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "ea9b798521a82a04",
+  "url": "https://www.scmp.com/news/hong-kong/transport/article/3379137/hong-kongs-cathay-pacific-further-cut-fuel-surcharges-18-january-1",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T10:01:53+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Hong Kong’s Cathay Pacific to further cut fuel surcharges by 18% from January 1",
+  "title_vi": "Cathay Pacific giảm thêm khoảng 18% phụ phí nhiên liệu từ ngày 1/1/2027",
+  "summary_vi": "Ngày 23 tháng 12, hãng hàng không Cathay Pacific của Hong Kong thông báo giảm khoảng 18% phụ phí nhiên liệu trên các đường bay quốc tế từ ngày 1 tháng 1 năm 2027, trừ các chặng đến Trung Quốc đại lục. Phụ phí đường bay dài, như đến châu Âu hay Bắc Mỹ, sẽ giảm từ 1.191 xuống 975 đô la Hong Kong. Tuần trước đó, hãng đã giảm phụ phí tới 30%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cathay Pacific",
+   "phụ phí nhiên liệu",
+   "Hong Kong",
+   "hàng không"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "44fc14032892855f",
+  "url": "https://en.yna.co.kr/view/AEN20261223009151320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-23T10:00:02+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "(LEAD) University students gather in western Seoul in protest of impeachment of chief justice",
+  "title_vi": "Hàng nghìn sinh viên Hàn Quốc phản đối việc luận tội Chánh án Tòa án Tối cao",
+  "summary_vi": "Tối 23 tháng 12, hàng nghìn sinh viên tập trung ở phía tây Seoul, chuẩn bị tuần hành đến Quốc hội để phản đối việc luận tội Chánh án Tòa án Tối cao Jo Hee-de. Theo ban tổ chức, khoảng 3.500 sinh viên đã có mặt lúc 18 giờ 30 và dự kiến tăng lên khoảng 5.000 người. Quốc hội do Đảng Dân chủ cầm quyền dẫn dắt đã thông qua đề nghị luận tội ngày 10 tháng 12. Sinh viên cho rằng động thái này mang động cơ chính trị và có thể làm suy yếu nguyên tắc tam quyền phân lập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Jo Hee-de",
+   "sinh viên biểu tình",
+   "luận tội",
+   "Đảng Dân chủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "e738f016f3c78095",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTYyNE4weElDSXpaSFQyQ2ZMYlJwSHpkZHAxZnI5a3N4OXF4bEtya19qRUJjc2w1b1dRWmZ4ZEg5UU5pVmNSakp5aUpMaFpaTnhjaTJlSUNnTE1VRGpJZFpGNmc1cmR2OTJHLW4ybE0xUDVwQ3U1MU84Y0hfcVNPdXNWb0ZzaU0xWUdSMkFQYTU?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T10:00:00+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Giá xăng dầu bán lẻ ngày 23.12 tại hệ thống MIPEC",
+  "title_vi": "Giá xăng dầu bán lẻ ngày 23/12 tại hệ thống MIPEC",
+  "summary_vi": "Ngày 23 tháng 12, có thông tin về giá bán lẻ xăng dầu tại hệ thống cửa hàng MIPEC.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "MIPEC",
+   "bán lẻ"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "699b0d9fadf8e3ed",
+  "url": "https://www.vietnamplus.vn/toyota-dat-muc-tieu-san-xuat-10-trieu-xe-trong-nam-2027-post1156394.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T09:57:32+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Toyota đặt mục tiêu sản xuất 10 triệu xe trong năm 2027",
+  "title_vi": "Toyota đặt mục tiêu sản xuất 10 triệu xe trong năm 2027",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, hãng Toyota của Nhật Bản đặt mục tiêu sản xuất 10 triệu xe trên toàn cầu trong năm 2027, gồm cả thương hiệu Lexus. Riêng xe lai xăng điện dự kiến đạt kỷ lục 5,3 triệu chiếc, chiếm khoảng 53% tổng sản lượng. Cũng trong ngày 23 tháng 12, Toyota thông báo triệu hồi 146.819 xe lai Tundra và Sequoia tại Mỹ do lỗi động cơ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Toyota",
+   "sản xuất ô tô",
+   "xe hybrid",
+   "triệu hồi xe",
+   "Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "bca3c15074515de0",
+  "url": "https://www.vietnamplus.vn/gia-vang-di-ngang-khi-thi-truong-cho-so-lieu-lam-phat-cua-my-post1156393.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T09:55:06+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Giá vàng đi ngang khi thị trường chờ số liệu lạm phát của Mỹ",
+  "title_vi": "Giá vàng đi ngang khi thị trường chờ số liệu lạm phát của Mỹ",
+  "summary_vi": "Chiều 23 tháng 12, giá vàng giao ngay tại châu Á gần như đi ngang ở mức 3.592,95 USD một ounce. Giới đầu tư đang chờ số liệu lạm phát của Mỹ, dự kiến công bố lúc 20 giờ 30 cùng ngày theo giờ Việt Nam, để đoán bước đi lãi suất của Cục Dự trữ Liên bang Mỹ. Từ đầu năm 2026, giá vàng đã giảm hơn 16%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "lạm phát Mỹ",
+   "Fed",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a73a171ca6e35dd9",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSUdJSEo4ai1vbEdJVk9vRnp6aEZZbTFDYjZOeEUzeFA5YzdpVk1Jdmp1OGItV3VmNTVseU1yY0F1dDFweU1BazJmMFdVYndWZjV5b0g2R3R3TnJNam1XbnpJQ0V2M2I1aGpwNEhBZ01iYlRYc09VXy1GUVVlZGM5SFpKWXpjMENPSmc4QUJQOHJpTlkyczFQRkw4d0ZYa3B2by1NN2dtLU5HS0lKQjlhSVJtY2c1NFU1VXhJWjFhcWhvbk8wYXJ4M3BnRDFpcV9pQktPb2c0Y1NIY09lWVN5VUhJcHZUUDRILVlkODVKZVVxdVdXaUZv?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T09:52:52+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Giá xăng dầu chiều nay 23/12: E5 RON92 và E10 RON95 lao dốc cực mạnh, Diesel giảm thủng đáy, giá đầy bình xe máy Piaggio",
+  "title_vi": "Giá xăng dầu chiều 23/12: Xăng E5 RON92, E10 RON95 và dầu diesel giảm mạnh",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá xăng E5 RON92, E10 RON95 và dầu diesel trong nước giảm mạnh trong chiều cùng ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5 RON92",
+   "xăng E10 RON95",
+   "dầu diesel"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "f69854add537eef6",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379131/some-thais-deceived-fighting-russia-others-volunteered-foreign-minister",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T09:47:34+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Some Thais deceived into fighting for Russia, others volunteered: foreign minister",
+  "title_vi": "Ngoại trưởng Thái Lan: Một số người Thái bị lừa sang chiến đấu cho Nga, số khác tự nguyện",
+  "summary_vi": "Ngày 23 tháng 12, Ngoại trưởng Thái Lan cho biết một số công dân nước này bị lừa gia nhập quân đội Nga, nhưng những người khác tự nguyện đi chiến đấu chống Ukraine. Thái Lan trước đó cho biết hơn 30 công dân đã bị dụ dỗ vào quân ngũ Nga. Nga đang ngày càng tìm đến lính tuyển mộ từ châu Phi, châu Á và Mỹ Latinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "Nga",
+   "Ukraine",
+   "tuyển mộ lính nước ngoài"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "5a8bb3a15e14f5ba",
+  "url": "https://www.vietnamplus.vn/doi-thoai-chinh-sach-quoc-phong-viet-nam-nhat-ban-lan-thu-12-post1156388.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-23T09:46:06+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Đối thoại Chính sách quốc phòng Việt Nam-Nhật Bản lần thứ 12",
+  "title_vi": "Đối thoại Chính sách quốc phòng Việt Nam - Nhật Bản lần thứ 12",
+  "summary_vi": "Chiều 23 tháng 12, Đối thoại Chính sách quốc phòng Việt Nam - Nhật Bản lần thứ 12 diễn ra tại Thành phố Hồ Chí Minh. Thượng tướng Nguyễn Trường Thắng, Thứ trưởng Bộ Quốc phòng Việt Nam, và Thứ trưởng Bộ Quốc phòng Nhật Bản Ando Atsushi đồng chủ trì. Hai bên nhất trí tăng cường trao đổi đoàn, duy trì hiệu quả các cơ chế hợp tác và đẩy mạnh hợp tác giữa các quân, binh chủng. Hai bên cũng sẽ phối hợp tại các diễn đàn quốc phòng đa phương, trong đó có Hội nghị Bộ trưởng Quốc phòng ASEAN mở rộng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam - Nhật Bản",
+   "hợp tác quốc phòng",
+   "Nguyễn Trường Thắng",
+   "Ando Atsushi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa479a1d82083e97",
+  "url": "https://tass.com/politics/2239825",
+  "source_id": "tass",
+  "published_at": "2026-12-23T09:45:39+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "What we know about Ukrainian drone attacks on Russian regions, 852 UAVs downed, two killed",
+  "title_vi": "Nga tuyên bố bắn hạ 852 máy bay không người lái Ukraine trong một đêm",
+  "summary_vi": "Ngày 23 tháng 12, Bộ Quốc phòng Nga cho biết phòng không nước này đã chặn và phá hủy 852 máy bay không người lái của Ukraine trong đêm trên nhiều vùng của Nga, vùng Moscow và Crimea. Theo hãng tin TASS của Nga, một người đàn ông thiệt mạng ở tỉnh Kursk. Thống đốc Yevgeny Balitsky cho biết một cuộc tấn công khác ở khu vực Pryazovsky, vùng Zaporozhye, làm một người chết và một người bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "máy bay không người lái",
+   "Moscow",
+   "Kursk"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "d9f5ea197644f6e2",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRGxaenY0Q3duaTNiZDdQVjlaQkE2Q1daSjNxM05vWTlPZ0E1N2tlT3cyT21qZjBQLWdNMUxaRnAwbkRhM1NWUzh6RzVsSXkxbnV1bTRuc0JITnA5SkNLRDVHUThPTHIxV0FBejl5akpncFpUakhuTW9OYUZrTUJ4dnlVQVhtbHBYbUNrVnFYUzFnME56Y3lFTUFqWVg5cEdPVTl0SWYtWUNnY3pYTUtPakx2cFJuWHdXMGhOd08yLUdzbGdJNzZLczBtVFNzejRPWWFPWFVQcnhPRzhoQU8teS1RQWlOQUNy?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-23T09:35:33+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Giá xăng dầu hôm nay chiều 23/12: Xăng E5, E10 dầu diesel mới giảm đồng loạt tuần trước, iPhone 12 Pro rẻ bèo",
+  "title_vi": "Giá xăng E5, E10 và dầu diesel đã giảm đồng loạt ở đợt điều chỉnh trước",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, giá xăng E5, E10 và dầu diesel đã giảm đồng loạt trong tuần trước đó, tính theo lịch là tuần trước ngày 23 tháng 12.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5",
+   "xăng E10",
+   "dầu diesel"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null
+ },
+ {
+  "id": "b5f5d5ef0f814128",
+  "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-23T09:34:19+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Kenya declares itself free of Ebola after 42 days with no new cases",
+  "title_vi": "Kenya tuyên bố hết dịch Ebola sau 42 ngày không có ca mắc mới",
+  "summary_vi": "Ngày 23 tháng 12, Bộ Y tế Kenya tuyên bố nước này đã hết dịch Ebola sau 42 ngày theo dõi không ghi nhận thêm ca lây nhiễm. Kenya có tổng cộng 9 ca mắc và 2 ca tử vong, đều liên quan đến ca đầu tiên được phát hiện ngày 6 tháng 10. Đó là một doanh nhân trở về từ Cộng hòa Dân chủ Congo, nơi đợt dịch đang diễn ra đã khiến ít nhất 6.800 người chết.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "Kenya",
+   "Congo",
+   "hết dịch"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Dịch Ebola",
+  "perspectives": null
+ },
+ {
+  "id": "d9a58fa7c769a7ae",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56VHNCZnBzNm9wWmhJaWo0TDVNNmQwT2ZwUWxBRmdLUkRBaFk4S3lBalVuWWVJOUlLVDE4TGpWUHc0TXB3MGNLa1NFaGR4TndfMldGTTlROUNZQQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-23T09:29:29+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "BREAKING NEWS: Japan's second FY 2026 extra budget to total 14.1 tril. yen",
+  "title_vi": "Ngân sách bổ sung lần hai của Nhật Bản cho tài khóa 2026 đạt 14.100 tỷ yên",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, ngân sách bổ sung lần thứ hai của Nhật Bản cho năm tài khóa 2026 sẽ có tổng quy mô 14.100 tỷ yên.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "ngân sách bổ sung",
+   "tài khóa 2026"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "f4d5626f8e9f0c01",
   "url": "https://vtv.vn/tp-ho-chi-minh-phat-hien-3-duong-day-do-trom-gan-4600-tan-chat-thai-xay-dung-100261223151546566.htm",
   "source_id": "vtv",
@@ -86,6 +723,28 @@
   "importance": 6,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8aa5cddf3477dab0",
+  "url": "https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff",
+  "source_id": "scmp",
+  "published_at": "2026-12-23T09:11:56+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Beijing court rules AI lay-off unlawful, warns firms not to shift tech risks to staff",
+  "title_vi": "Tòa án Bắc Kinh phán quyết việc sa thải nhân viên do ứng dụng AI là trái luật",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, một tòa án ở Bắc Kinh mới đây phán quyết rằng việc một công ty sa thải nhân viên họ Thái sau khi lập bộ phận chuyên tích hợp trí tuệ nhân tạo là trái pháp luật. Công ty lập luận rằng việc chuyển sang AI đã ảnh hưởng đến vai trò kiểm thử phần mềm của người này. Theo báo South China Morning Post, tòa cảnh báo doanh nghiệp không được đẩy rủi ro công nghệ sang người lao động.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "trí tuệ nhân tạo",
+   "sa thải",
+   "tòa án Bắc Kinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null
  },
@@ -695,7 +1354,13 @@
    "xuất khẩu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xTEdCM0NTeEdjN2ZmV1J2SEY4NVFxX0Y1dVFqb2pkWThUbGsxaE9fV0otaWNoWEF3VUctT0pLelVnc1A1WFZ5c3VwTHdKdE0zdUx1Ry1CNi1vZw?oc=5",
+    "title_orig": "China fines 2 Japan-linked firms over unauthorized gallium exports"
+   }
+  ],
   "focus": false,
   "story": "Quan hệ Nhật – Trung",
   "perspectives": null
@@ -876,6 +1541,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html",
     "title_orig": "Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Lebanon: Hezbollah supporters block roads, light fires"
    }
   ],
   "focus": false,
@@ -1213,6 +1883,27 @@
   "perspectives": null
  },
  {
+  "id": "b520ee0ab49ad32c",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-23T07:16:00+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Asian shares are mixed after chip stocks sank on Wall Street",
+  "title_vi": "Chứng khoán châu Á diễn biến trái chiều sau khi cổ phiếu chip trên Phố Wall lao dốc",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, chứng khoán châu Á diễn biến trái chiều sau khi cổ phiếu các công ty chip giảm mạnh trên Phố Wall.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Á",
+   "Phố Wall",
+   "cổ phiếu chip"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "af72a4140cd2a6de",
   "url": "https://www.vietnamplus.vn/hon-36-trieu-luot-khach-hang-dung-huy-giao-dich-sau-canh-bao-rui-ro-trong-hoat-dong-thanh-toan-post1156334.vnp",
   "source_id": "vietnamplus",
@@ -1297,7 +1988,13 @@
    "Quốc hội"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5",
+    "title_orig": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Philippines",
   "perspectives": null
@@ -1917,6 +2614,28 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "b5b19406bd4ae726",
+  "url": "https://www.france24.com/en/video/20261223-sports",
+  "source_id": "france24",
+  "published_at": "2026-12-23T06:17:37+00:00",
+  "fetched_at": "2026-12-23T10:27:27.683850+00:00",
+  "title_orig": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+  "title_vi": "Argentina tuyên án nặng trong vụ xét xử về cái chết của Maradona",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, sáu nhân viên y tế đã bị tuyên án tù vì vai trò của họ trong cái chết của huyền thoại bóng đá Diego Maradona ở Argentina. Gia đình ông từng phản ánh thiết bị y tế không đầy đủ và điều kiện vệ sinh kém.",
+  "category": "the-gioi",
+  "keywords": [
+   "Diego Maradona",
+   "Argentina",
+   "án tù",
+   "nhân viên y tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án cái chết Maradona",
   "perspectives": null
  },
  {
@@ -4266,7 +4985,13 @@
    "Miguel Diaz-Canel"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQclBodW1FSjBpak1lUHBteXhsZ0N4ZmxrVGZ5TWltcm8yVnE5QW02UldCUXA5cFNGaTRaNUh3alZUdTRBTGpLMmJpeElZbW1uTXBFdEN6TDdEZ1pwTTl6aW9VNUpkSG1ONDJSaHlOOU1oOC1fRWJURW5OR0tpaFVsYVEwblkxOWRkMC0ybVJaVnNsUVNGaVhWSlFOMFBVNVBMVWNmLUVLMzlfTkQzS0ZqVnpaTGN4RGllZk03ckZ6OTJpZw?oc=5",
+    "title_orig": "US military exercises near Cuba fuel fears of possible attack"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null
@@ -7136,6 +7861,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
     "title_orig": "Anthropic’s safety controls cannot stop rogue AI, report finds"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/netzpolitik/anthropic-ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-a-ec045a55-56a6-49ce-9682-684b554d3858#ref=rss",
+    "title_orig": "Anthropic: KI-Agenten täuschen Entwickler häufiger als gedacht"
    }
   ],
   "focus": false,
