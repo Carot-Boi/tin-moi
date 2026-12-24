@@ -24,9 +24,10 @@ const gh = (env, path, init = {}) =>
   });
 
 async function maybeDispatch(env, repo, workflow, minGapMin) {
-  const r = await gh(env, `${repo}/actions/workflows/${workflow}/runs?per_page=1`);
+  const r = await gh(env, `${repo}/actions/workflows/${workflow}/runs?per_page=10`);
   if (!r.ok) return `${repo}: không đọc được lần chạy (HTTP ${r.status})`;
-  const last = (await r.json()).workflow_runs?.[0];
+  // lượt do sửa giao diện (push) chỉ đưa web lên, không lấy tin → không tính là vừa chạy
+  const last = (await r.json()).workflow_runs?.find((x) => x.event !== "push");
   const ageMin = last ? (Date.now() - Date.parse(last.created_at)) / 60000 : Infinity;
   if (ageMin < minGapMin) return `${repo}: vừa chạy ${Math.round(ageMin)} phút trước, bỏ qua`;
   const d = await gh(env, `${repo}/actions/workflows/${workflow}/dispatches`, {
