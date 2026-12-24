@@ -9,6 +9,7 @@ const JOBS = {
   // cron: [kho, file workflow, số phút tối thiểu kể từ lần chạy trước]
   "27 * * * *": ["tin-moi", "update.yml", 50],   // GitHub tự chạy phút 07; trễ quá 20 phút thì bấm hộ
   "20,50 * * * *": ["tin-moi-giong", "voices.yml", 20],
+  "45 1,13 * * *": ["tin-moi", "kiem-tra.yml", 60],   // 8:45, 20:45 giờ VN: tự kiểm tra web
 };
 
 const gh = (env, path, init = {}) =>

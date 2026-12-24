@@ -75,6 +75,13 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - **"Minh họa"**: hình vẽ theo chủ đề, dùng khi bài không có ảnh, báo không cho trang khác hiện ảnh, hoặc ảnh là của hãng ảnh (Reuters, AP, AFP, Getty...).
 - **Một báo yêu cầu gỡ ảnh:** thêm dòng `image: false` cho báo đó trong `config/sources.yaml`; ảnh cũ của báo đó cũng ngừng hiện. **Tắt hết ảnh thật:** đặt `images.enabled: false` trong `config/settings.yaml`.
 
+### Web tự báo khi hỏng
+- Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
+- Có gì hỏng thì GitHub mở một mục **"Web Tin Mới đang có lỗi"** trong trang **Issues** của kho và gửi email cho bạn. Web chạy tốt lại thì mục đó tự đóng.
+- Nhận email như vậy thì mở Claude Code trong thư mục dự án và nhắn "web báo lỗi, xem giúp tôi".
+- Muốn thử xem email có tới không: Actions → **Tự kiểm tra web** → **Run workflow**, đánh dấu ô "Gửi thử một báo lỗi giả".
+- Trong **Cài đặt → Tình trạng nguồn tin & hệ thống** có dòng cho biết bao nhiêu tin đã có giọng đọc sẵn.
+
 ### Nhãn và nút trên từng tin
 - **Tin nóng**: điểm quan trọng từ 8 trở lên. **Theo dõi: …**: tin khớp từ khoá của bạn.
 - "N báo đưa tin": số báo cùng đưa sự kiện này. Mở tin ra để xem từng báo và bấm sang bài của báo đó.

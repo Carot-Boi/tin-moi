@@ -1197,6 +1197,10 @@
       `Lần chạy gần nhất: ${fmtDateTime(d.updated_at)} · lấy ${r.fetched ?? "?"} tin, mới ${r.new ?? "?"}, ` +
       `tóm tắt ${r.summarized ?? "?"} · ${r.duration_s ?? "?"} giây · AI: ${r.provider ?? "?"}` +
       (errs.length ? ` · ${errs.length} nguồn lỗi` : " · mọi nguồn hoạt động");
+    // giọng đọc: tin lên web hơn 3 giờ mà chưa có file là bất thường
+    const due = d.articles.filter((a) => Date.now() - Date.parse(a.fetched_at) > 3 * 3.6e6);
+    const have = due.filter((a) => TTS.audioIds.has(a.id)).length;
+    $("#voice-info").textContent = TTS.server && TTS.audioIds.size ? `Giọng ${TTS.serverVoice}: ${have}/${due.length} tin đã đọc sẵn` + (have < due.length * 0.9 ? " · đang thiếu, tạm đọc bằng giọng máy" : "") : TTS.server ? "Chưa tải được danh sách giọng đọc sẵn" : "";
     $("#source-list").replaceChildren(...Object.entries(d.sources || {}).map(([id, s]) => {
       const st = (d.source_status || {})[id];
       return h(st?.error ? "li.bad" : "li", null, s.name, h("span", null, st ? (st.error ? `lỗi: ${st.error}` : `${st.count} tin`) : "–"));
@@ -1205,6 +1209,7 @@
 
   function openSettings() {
     fillVoices();
+    if (state.data) renderSystem();
     $("#set-rate").value = TTS.rate;
     $("#rate-val").textContent = `${TTS.rate.toFixed(1)}×`;
     $("#set-font").value = store.get(LS.font, "m");

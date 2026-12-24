@@ -1,0 +1,59 @@
+name: Tự kiểm tra web
+
+# Kiểm tra bản thật (tin, giọng đọc, podcast, bảng giá, link chia sẻ) sáng và tối. Hỏng thì mở một mục Issues
+# có nhắc tên chủ kho để GitHub gửi email; chạy tốt lại thì tự đóng. Xem pipeline/check.py.
+on:
+  schedule:
+    - cron: "25 1,13 * * *"     # 8:25 và 20:25 giờ VN; trễ thì Worker hẹn giờ bấm hộ
+  workflow_dispatch:
+    inputs:
+      thu:
+        description: "Gửi thử một báo lỗi giả (để xem email có tới không)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: kiem-tra
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Kiểm tra web
+        id: check
+        run: |
+          code=0
+          python -m pipeline.check --report bao-cao.md ${{ inputs.thu && '--thu' || '' }} || code=$?
+          [ -f bao-cao.md ] || { echo "Bước tự kiểm tra bị lỗi, xem nhật ký lượt chạy." > bao-cao.md; code=1; }
+          cat bao-cao.md >> "$GITHUB_STEP_SUMMARY"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: Báo hoặc đóng báo lỗi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CODE: ${{ steps.check.outputs.code }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create web-hong --color B60205 --description "Tự kiểm tra thấy web hỏng" 2>/dev/null || true
+          num=$(gh issue list --label web-hong --state open --json number --jq '.[0].number // empty')
+          if [ "$CODE" = "0" ]; then
+            [ -z "$num" ] || gh issue close "$num" --comment "Web đã chạy tốt lại."
+            exit 0
+          fi
+          printf '\n@%s · [nhật ký](%s)\n' "$GITHUB_REPOSITORY_OWNER" "$RUN_URL" >> bao-cao.md
+          if [ -z "$num" ]; then
+            gh issue create --title "Web Tin Mới đang có lỗi" --label web-hong --body-file bao-cao.md
+          else
+            gh issue comment "$num" --body-file bao-cao.md
+          fi

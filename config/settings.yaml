@@ -115,6 +115,16 @@ images:                      # ảnh xem trước của bài gốc (pipeline/ima
     - ["width=1200", "width=480"]
   # Tắt ảnh của riêng một báo (khi họ yêu cầu): thêm dòng "image: false" cho báo đó trong sources.yaml
 
+check:                       # tự kiểm tra web sáng, tối (pipeline/check.py); vượt ngưỡng thì báo qua email GitHub
+  max_update_hours: 3        # quá N giờ không có lượt cập nhật
+  max_new_article_hours: 8   # quá N giờ không có tin mới nào
+  max_source_error_ratio: 0.3
+  voice_grace_hours: 3       # tin lên web quá N giờ thì phải có giọng đọc sẵn
+  min_voice_ratio: 0.9
+  digest_grace_hours: 3      # bản tin và podcast phải có sau N giờ kể từ đầu khung giờ
+  max_crude_days: 8          # số liệu dầu thô chậm 1–3 ngày, lễ dài hơn
+  max_retail_days: 15        # quá hai kỳ điều hành không đọc được giá bán lẻ
+
 retention:
   latest_days: 3             # trang chủ hiển thị tin của N ngày gần nhất
   seen_days: 7               # nhớ id tin đã xử lý trong N ngày (chống trùng)
