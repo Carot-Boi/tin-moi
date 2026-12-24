@@ -16,73 +16,79 @@
 
 ## A. Dùng app hằng ngày
 
-### Màn hình chính
-| Phần | Ý nghĩa |
+### Các khu vực trên web
+Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 5 nút ở cạnh dưới; **trên máy tính** dùng hàng chuyên mục ở đầu trang và các nút góc phải.
+
+| Khu vực | Có gì |
 |---|---|
-| **Tin Mới** + ngày giờ | "Cập nhật hh:mm" = lần cuối hệ thống lấy tin |
-| Nút đỏ **"N tin mới"** (góc trên) | Số tin xuất hiện từ lần bạn mở app trước. Bấm để xem riêng các tin đó |
-| ⚙ | Cài đặt: giọng đọc, tốc độ, từ khoá theo dõi, cỡ chữ, giao diện, tình trạng hệ thống |
-| Hàng chip | **Tất cả**, **⛽ Xăng dầu** (mục riêng, xem dưới), **⭐ Theo dõi** (tin khớp từ khoá), **🆕 Mới**, **🔖 Đã lưu**, và các chủ đề (Thời sự, Thế giới, Kinh tế...) |
-| Ô tìm kiếm | Tìm không cần gõ dấu ("gia vang" vẫn ra "giá vàng") |
-| **Nổi bật / Mới nhất** | Nổi bật = điểm quan trọng + độ mới + số báo cùng đưa; Mới nhất = theo giờ đăng |
-| **3 ngày gần nhất / chọn ngày** | Xem lại tin của một ngày cụ thể (lưu 90 ngày) |
+| **Trang chủ** (trang nhất) | Dải giá xăng dầu và tỷ giá, tin chính, các tin nổi bật, bản tin nghe, **Mới cập nhật**, rồi tới khối **Xăng dầu** và từng chuyên mục. Mỗi sự kiện chỉ chiếm ít chỗ để trang không bị một chủ đề lấn át |
+| **Chuyên mục** | Danh sách mọi mục kèm số tin. Trong mỗi mục: chọn **Nổi bật** (điểm quan trọng + độ mới + số báo cùng đưa) hoặc **Mới nhất**, chọn ngày để xem lại tin cũ, bấm **Nghe** để nghe liên tục cả mục |
+| **Xăng dầu** | Bảng giá và tin xăng dầu (xem dưới) |
+| **Nghe** | Bản tin sáng/tối, báo cáo tuần, nghe nhanh 20 tin nổi bật của từng mục |
+| **Của tôi** | Tin đã lưu, từ khoá theo dõi, nút Cài đặt |
+| Nút kính lúp | Tìm tin, không cần gõ dấu ("gia vang" vẫn ra "giá vàng"), có sẵn các từ khoá được nhắc nhiều |
+| Nút hai thanh trượt | Cài đặt: giọng đọc, tốc độ, cỡ chữ, giao diện sáng/tối, tình trạng nguồn tin |
+
+- **Bấm vào tiêu đề** để mở trang đọc tin: tóm tắt đầy đủ, nút Nghe / Lưu / Chia sẻ, link bài gốc, góc nhìn các bên, các báo cùng đưa, diễn biến sự kiện, từ khoá.
+- Nút **Quay lại** của điện thoại đưa về đúng chỗ đang xem.
+- Dòng đỏ **"N tin mới từ lần bạn ghé trước"** ở trang chủ: bấm để xem riêng các tin đó. Khi web có tin mới lúc bạn đang mở, sẽ hiện nút **"Có tin mới, bấm để xem"**.
+- Đang nghe thì có **trình phát** ở cạnh dưới, giữ nguyên khi chuyển trang: đổi tốc độ, tạm dừng, tin sau, tắt. Bấm tên tin để mở tin đang đọc.
 
 ### ⛽ Mục Xăng dầu
-- Tab **⛽ Xăng dầu** gom mọi tin liên quan thị trường xăng dầu: giá xăng dầu trong nước và kỳ điều hành, giá dầu thế giới, OPEC+, nguồn cung, nhà máy lọc dầu, doanh nghiệp xăng dầu, khí đốt, và các sự kiện địa chính trị, trừng phạt ảnh hưởng tới dầu.
-- Claude đánh dấu tin xăng dầu khi chấm điểm. Một tin vẫn ở chủ đề chính (ví dụ tin OPEC+ ở Kinh tế) và có thêm nhãn **⛽ Xăng dầu** trên thẻ tin.
+- Mục **Xăng dầu** gom mọi tin liên quan thị trường xăng dầu: giá xăng dầu trong nước và kỳ điều hành, giá dầu thế giới, OPEC+, nguồn cung, nhà máy lọc dầu, doanh nghiệp xăng dầu, khí đốt, và các sự kiện địa chính trị, trừng phạt ảnh hưởng tới dầu.
+- Claude đánh dấu tin xăng dầu khi chấm điểm. Một tin vẫn ở chủ đề chính (ví dụ tin OPEC+ ở Kinh tế) và có thêm nhãn **Xăng dầu**.
 - Tin xăng dầu được ưu tiên: tin nhỏ (điểm từ 3) vẫn được dịch, và có thêm tối đa 8 chỗ mỗi lần cập nhật, không chiếm chỗ tin chung.
 - Có thêm 3 nguồn chuyên về xăng dầu: tin giá xăng dầu của báo Việt Nam (qua Google News), Reuters mảng năng lượng, OilPrice.com.
-- **Bảng giá xăng dầu** ở đầu tab ⛽:
+- **Bảng giá xăng dầu** ở đầu mục Xăng dầu:
   - **Giá bán lẻ trong nước** từng mặt hàng, mức tăng giảm so với kỳ trước, thời điểm áp dụng, kèm link bài báo. Claude tự đọc giá từ bài báo đưa tin kỳ điều chỉnh giá (trang Petrolimex mã hoá bảng giá nên không lấy trực tiếp được). Đây là giá tối đa vùng 1; việc quan trọng nên đối chiếu thông báo chính thức.
   - **Kỳ điều hành tới**: thứ Năm tuần tới (dự kiến, theo Nghị định 80/2023).
   - **Dầu thô Brent, WTI**: giá mới nhất, tăng giảm so với phiên trước và 7 ngày, đường giá 30 phiên (rê chuột hoặc chạm vào đường để xem giá từng ngày). Số liệu giao ngay của EIA Mỹ qua FRED, chậm 1–3 ngày.
   - **Tỷ giá USD** Vietcombank (mua, bán).
-- **📊 Báo cáo tuần xăng dầu**: tối Chủ nhật (17–23 giờ), Claude tổng kết tuần: giá dầu thế giới, các kỳ điều hành giá trong nước, sự kiện chính, doanh nghiệp và chính sách, tuần tới cần theo dõi. Có podcast giọng Hải Đăng, mở bằng nút 📊 trong bảng giá hoặc trong danh sách bản tin. Muốn tạo ngay: Actions → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `tuan`.
+- **📊 Báo cáo tuần xăng dầu**: tối Chủ nhật (17–23 giờ), Claude tổng kết tuần: giá dầu thế giới, các kỳ điều hành giá trong nước, sự kiện chính, doanh nghiệp và chính sách, tuần tới cần theo dõi. Có podcast giọng Hải Đăng, mở bằng nút báo cáo tuần trong bảng giá hoặc trong mục Nghe. Muốn tạo ngay: Actions → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `tuan`.
 
-### 🕒 Dòng thời gian
-- Chip **🕒 Dòng thời gian** liệt kê các sự kiện kéo dài nhiều ngày (chiến sự, thuế quan, kỳ điều hành giá xăng…). Bấm một sự kiện để xem các tin từ đầu đến nay, xếp theo ngày, mới nhất ở trên.
+### Dòng sự kiện
+- Mục **Dòng sự kiện** (cuối trang chủ, hoặc trong Chuyên mục) liệt kê các sự kiện kéo dài nhiều ngày (chiến sự, thuế quan, kỳ điều hành giá xăng…). Bấm một sự kiện để xem các tin từ đầu đến nay, xếp theo ngày, mới nhất ở trên.
 - Claude ghi tên dòng sự kiện khi tóm tắt từng tin. Một sự kiện hiện ra khi có ít nhất 3 tin trong 2 ngày (giữ 30 ngày).
-- Thẻ tin thuộc một dòng sự kiện có nút **🕒 tên sự kiện · N tin**: bấm để mở dòng thời gian.
+- Tin thuộc một sự kiện có phần **Diễn biến sự kiện** ở trang đọc tin: bấm để mở toàn bộ diễn biến.
 
-### 🌐 Góc nhìn các bên
-- Tin được từ 3 báo trở lên ở ít nhất 2 nước cùng đưa có thêm mục **🌐 Góc nhìn các bên** (bấm để mở): Claude so sánh các báo nhấn mạnh điều gì, dùng cách gọi nào, ví dụ báo Việt Nam, báo phương Tây, báo Trung Quốc.
+### Góc nhìn các bên
+- Tin được từ 3 báo trở lên ở ít nhất 2 nước cùng đưa có thêm mục **Góc nhìn các bên** ở trang đọc tin: Claude so sánh các báo nhấn mạnh điều gì, dùng cách gọi nào, ví dụ báo Việt Nam, báo phương Tây, báo Trung Quốc.
 
 ### 🎧 Bản tin sáng / tối (podcast)
-- Khung **"Bản tin để nghe"** ở đầu trang. Claude chọn **5–10 tin nóng nhất** trong khoảng 14 giờ qua, tuỳ hôm nhiều hay ít sự kiện, cộng mục **⛽ Góc xăng dầu** tối đa 3 tin nếu có tin đáng kể.
+- Mở mục **Nghe**, hoặc bấm nút phát ở khung bản tin trên trang chủ. Claude chọn **5–10 tin nóng nhất** trong khoảng 14 giờ qua, tuỳ hôm nhiều hay ít sự kiện, cộng mục **⛽ Góc xăng dầu** tối đa 3 tin nếu có tin đáng kể.
 - **Mỗi tin được viết kỹ**: Claude đọc lại bài gốc rồi viết khoảng 100–180 chữ (40–70 giây nghe). Tin nêu rõ ngày giờ, diễn biến, con số, nguyên nhân, tác động và điều cần theo dõi. Tin nào tư liệu ít thì viết ngắn hơn, không bịa thêm.
 - Bản tin dài khoảng 6–12 phút.
-- **Mục lục** ngay dưới lời chào: mỗi dòng là một tin, có mốc thời gian trong podcast. **Bấm một tin để nghe từ tin đó.**
+- **Mục lục** ngay dưới trình phát: mỗi dòng là một tin, có mốc thời gian trong podcast. **Bấm một tin để nghe từ tin đó.**
 - **Bản tin sáng** được tạo ở lần cập nhật đầu tiên trong khoảng 5h–11h, **bản tin tối** trong khoảng 17h–23h (giờ Việt Nam).
-- Bấm **▶ Nghe podcast** để nghe bản tin bằng **giọng người đọc tự nhiên** (file MP3, giọng nam **Hải Đăng**). Có thanh tua, và nghe được khi tắt màn hình điện thoại.
-- **⬇ Tải MP3** để lưu về máy, nghe offline hoặc gửi cho người khác.
+- Bấm **nút tròn đỏ** để nghe bản tin bằng **giọng người đọc tự nhiên** (file MP3, giọng nam **Hải Đăng**). Có thanh tua, nút lùi/tới 15 giây, và nghe được khi tắt màn hình điện thoại.
+- **Tải MP3** để lưu về máy, nghe offline hoặc gửi cho người khác.
 - **Nghe bằng giọng máy**: đọc bằng giọng có sẵn của điện thoại/máy tính (dùng khi podcast chưa có hoặc lỗi; app tự chuyển sang giọng máy nếu không tải được MP3).
-- Podcast được tạo vài phút sau khi bản tin được viết. Nếu bản tin chưa có podcast, nút sẽ là **▶ Nghe bản tin** (giọng máy).
-- "Đọc toàn văn bản tin" để đọc chữ. Các nút bên dưới để nghe lại bản tin trước (podcast giữ cho 6 bản tin gần nhất).
+- Podcast được tạo vài phút sau khi bản tin được viết. Khi chưa có podcast, bấm nút phát sẽ đọc bằng giọng máy.
+- "Đọc toàn văn bản tin" để đọc chữ. Phần **Bản tin trước** để nghe lại các bản tin cũ (podcast giữ cho 6 bản tin gần nhất).
 - Chạy tay để tạo lại bản tin ngay: GitHub → tab **Actions** → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `sang` hoặc `toi`.
 
-### Thẻ tin
-- **Tiêu đề tiếng Việt**, kèm tiêu đề gốc in nghiêng nếu bài viết bằng tiếng nước ngoài.
-- Nhãn: **Mới** (từ lần trước), **⭐ từ khoá** (khớp theo dõi), **Nổi bật** (điểm ≥ 8).
-- **"Cùng đưa tin: 🇬🇧 BBC · 🇺🇸 AP…"**: các báo khác cùng đưa sự kiện này. Bấm tên báo để mở bài của báo đó.
-- Nút: **🔊 Nghe** (đọc từ tin này trở xuống), **🔖** (lưu/bỏ lưu), **↗** (chia sẻ qua Zalo, Messenger... hoặc chép), **Bài gốc** (mở báo gốc).
-- Tin đã nghe hoặc đã mở bài gốc sẽ có tiêu đề nhạt màu hơn.
+### Nhãn và nút trên từng tin
+- **Tin nóng**: điểm quan trọng từ 8 trở lên. **Theo dõi: …**: tin khớp từ khoá của bạn.
+- "N báo đưa tin": số báo cùng đưa sự kiện này. Mở tin ra để xem từng báo và bấm sang bài của báo đó.
+- Tai nghe = nghe từ tin này trở xuống; dấu trang = lưu hoặc bỏ lưu; **Chia sẻ** (trong trang đọc tin) = gửi qua Zalo, Messenger... hoặc chép lại.
+- Tin đã đọc hoặc đã nghe có tiêu đề nhạt màu hơn. Tin bằng tiếng nước ngoài có kèm tiêu đề gốc ở trang đọc tin.
 
 ### Nghe đọc
-- Nút 🔊 từng tin và "Nghe các tin đang hiển thị" đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast). Thanh đọc hiện **"🎙 Hải Đăng"**.
+- Nút tai nghe ở từng tin và nút **Nghe** ở đầu mỗi mục đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast). Trình phát hiện **"Giọng Hải Đăng"**.
   - Mỗi tin mở đầu bằng nguồn và giờ đăng, ví dụ "Tin từ VnExpress, đăng lúc 7 giờ 37 ngày 9 tháng 12". Nội dung tóm tắt luôn ghi ngày tháng cụ thể của sự việc, không dùng "hôm nay", "hôm qua".
-  - Giọng được đọc sẵn khoảng 30–60 phút sau khi tin lên trang. Tin vừa đăng chưa kịp đọc, hoặc tin cũ hơn 3 ngày, thì app đọc bằng giọng có sẵn của máy (thanh đọc hiện "Đang đọc").
-  - Tắt trong ⚙ → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy.
+  - Giọng được đọc sẵn khoảng 30–60 phút sau khi tin lên trang. Tin vừa đăng chưa kịp đọc, hoặc tin cũ hơn 3 ngày, thì app đọc bằng giọng có sẵn của máy (trình phát hiện "Giọng máy").
+  - Tắt trong Cài đặt → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy.
 - Giọng máy: app tự chọn giọng tự nhiên nhất có trên máy. Trên máy tính, trình duyệt Microsoft Edge có giọng Hoài My tự nhiên.
-- **▶ Nghe các tin đang hiển thị**: đọc lần lượt các tin theo bộ lọc hiện tại (ví dụ chỉ "Kinh tế").
-- Thanh điều khiển dưới cùng: **1.0×** (bấm để đổi tốc độ), ⏮ ⏯ ⏭ ⏹.
+- Nút **Nghe** ở đầu mỗi mục đọc lần lượt các tin trong mục đó; **Nghe tin chính** ở trang chủ đọc từ tin chính trở xuống.
+- Trình phát dưới cùng: **1.0×** (bấm để đổi tốc độ), tạm dừng, tin sau, dấu X để tắt.
 - Mặc định app **giữ màn hình sáng** khi đang đọc, vì phần lớn điện thoại sẽ dừng đọc khi tắt màn hình. Có thể tắt trong Cài đặt.
-- **Chưa có giọng tiếng Việt?** Mở ⚙ để xem hướng dẫn cài theo từng loại máy:
+- **Chưa có giọng tiếng Việt?** Mở Cài đặt để xem hướng dẫn cài theo từng loại máy:
   - Android: Cài đặt → Hệ thống → Ngôn ngữ → Chuyển văn bản thành giọng nói → cài dữ liệu Tiếng Việt.
   - iPhone: Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói → Tiếng Việt (tải giọng "Linh").
   - Windows: dùng trình duyệt **Edge** (có giọng tiếng Việt online), hoặc Cài đặt → Thời gian & ngôn ngữ → Giọng nói → thêm Tiếng Việt.
 
 ### Theo dõi từ khoá
-⚙ → **Theo dõi từ khoá** → gõ ví dụ `giá vàng, Fed, AI, Biển Đông` → **Thêm**. Tin nào chứa từ khoá sẽ có viền vàng, nhãn ⭐, và chip **⭐ Theo dõi** để lọc riêng.
+**Của tôi** → **Theo dõi từ khoá** → gõ ví dụ `giá vàng, Fed, AI, Biển Đông` → **Thêm**. Tin nào chứa từ khoá sẽ có nhãn "Theo dõi" và được gom riêng ở trang này. Bấm vào từ khoá để bỏ theo dõi.
 
 > Từ khoá, tin đã lưu và cài đặt được lưu **trên từng thiết bị** (điện thoại và máy tính lưu riêng).
 
@@ -238,12 +244,12 @@ Nếu muốn giọng Hoài My cho podcast: tạo tài nguyên **Speech** gói **
 | Web báo "Đã N giờ chưa có lần cập nhật mới" | Lần chạy trên GitHub bị lỗi | GitHub → Actions → mở lần chạy đỏ → xem log bước "Chạy pipeline" |
 | Log: `Failed to authenticate` / `OAuth` | Token Claude hết hạn hoặc bị thu hồi | Chạy lại `claude setup-token`, cập nhật secret `CLAUDE_CODE_OAUTH_TOKEN` |
 | Log: lỗi giới hạn / rate limit | Chạm hạn mức gói Pro (dùng chung với việc chat) | Tự hồi sau vài giờ. Giảm `max_items_per_run`, giãn `cron` (3–4 giờ/lần), hoặc chuyển sang API |
-| Một báo không có tin | Báo đổi RSS hoặc chặn truy cập | ⚙ → Tình trạng nguồn tin để xem báo nào lỗi; sửa URL trong `sources.yaml` hoặc tắt nguồn đó |
+| Một báo không có tin | Báo đổi RSS hoặc chặn truy cập | Cài đặt → Tình trạng nguồn tin để xem báo nào lỗi; sửa URL trong `sources.yaml` hoặc tắt nguồn đó |
 | Reuters/AP/CNN/Kyodo thỉnh thoảng lỗi `HTTP 429` | Google News tạm giới hạn | Không cần làm gì, lần sau tự lấy lại |
 | Bước Deploy lỗi | Sai `CLOUDFLARE_*` secret, hoặc tên dự án Pages khác `bantinmoi` | Kiểm tra lại Bước 3 |
 | Không nghe được / giọng nước ngoài | Máy chưa có giọng tiếng Việt | Phần A → Nghe đọc |
 | Bản tin không có podcast (chỉ có giọng máy) | Tạo giọng lỗi trong lần chạy đó | Lần chạy sau (1 giờ) tự tạo lại. Nhiều ngày liền không có: xem log dòng `Podcast ... lỗi` |
-| Nút loa luôn đọc giọng máy, thanh đọc không hiện "🎙 Hải Đăng" | Tin chưa được đọc sẵn, kho tin-moi-giong lỗi, hoặc đã tắt trong ⚙ | Kiểm tra ⚙ → "Đọc tin bằng giọng tự nhiên"; xem tab Actions của github.com/Carot-Boi/tin-moi-giong |
+| Nút loa luôn đọc giọng máy, trình phát không hiện "Giọng Hải Đăng" | Tin chưa được đọc sẵn, kho tin-moi-giong lỗi, hoặc đã tắt trong Cài đặt | Kiểm tra Cài đặt → "Đọc tin bằng giọng tự nhiên"; xem tab Actions của github.com/Carot-Boi/tin-moi-giong |
 | Điện thoại dừng đọc khi tắt màn hình | Giới hạn của trình duyệt điện thoại | Bật "Giữ màn hình sáng" (mặc định đã bật) |
 | Giao diện chưa đổi sau khi cập nhật | Trình duyệt giữ bản cũ | Đóng app mở lại (app tự tải bản mới); hoặc kéo để tải lại |
 

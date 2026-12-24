@@ -1,11 +1,14 @@
 /* Giao diện Tin Mới
- * - Tải data/latest.json (tin 3 ngày + bản tin + tình trạng nguồn), hoặc data/articles/<ngày>.json.
- * - Lọc chủ đề / theo dõi từ khoá / đã lưu, tìm kiếm, sắp xếp "nổi bật" (điểm + độ mới) hoặc mới nhất.
- * - Đọc tin bằng TTS (tts.js), giữ màn hình sáng khi đọc, phím tắt.
+ * - Dữ liệu: data/latest.json (tin 3 ngày + bản tin + bảng giá), data/articles/<ngày>.json, data/stories.json.
+ * - Điều hướng bằng địa chỉ (#/muc/the-gioi, #/tin/<mã>…): nút Quay lại của điện thoại dùng được, giữ chỗ đang cuộn.
+ *     #/ trang nhất · #/tat-ca · #/muc · #/muc/<chủ đề> · #/xang-dau · #/tin/<mã> · #/su-kien[/<mã>]
+ *     #/nghe[/<mã bản tin>] · #/cua-toi[/theo-doi] · #/chua-xem · #/tim
+ * - Đọc tin bằng TTS (tts.js); podcast dùng thẻ <audio> riêng; cả hai hiện chung một trình phát.
  * - Lưu cục bộ (localStorage): cài đặt, từ khoá theo dõi, tin đã lưu, tin đã xem, lần truy cập trước.
  */
 (function () {
   const $ = (s, root = document) => root.querySelector(s);
+  const $$ = (s, root = document) => [...root.querySelectorAll(s)];
   const TZ = "Asia/Ho_Chi_Minh";
   const PAGE = 30;
   const LS = {
@@ -24,12 +27,9 @@
   const state = {
     data: null,
     articles: [],
-    category: "all",       // all | <chủ đề> | _focus (xăng dầu) | _watch | _saved | _new
-    sort: "hot",
-    query: "",
-    day: "",
-    visible: [],
-    shown: PAGE,
+    byId: new Map(),
+    days: {},                                // ngày → tin của ngày đó (đã tải)
+    visible: [],                             // các tin trên trang đang mở, đúng thứ tự (để đọc liên tục)
     watch: store.get(LS.watch, []),
     saved: store.get(LS.saved, {}),          // id → bài (để xem lại cả khi bài đã cũ)
     read: new Set(store.get(LS.read, [])),
@@ -37,14 +37,9 @@
   };
 
   /* ── Tiện ích ── */
-  function flag(cc) {
-    if (!cc || cc.length !== 2) return "🌐";
-    return String.fromCodePoint(...[...cc.toUpperCase()].map((c) => 0x1f1a5 + c.charCodeAt(0)));
-  }
   function parts(iso) {
     const f = new Intl.DateTimeFormat("vi-VN", { timeZone: TZ, hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit", hour12: false });
-    const o = Object.fromEntries(f.formatToParts(new Date(iso)).map((p) => [p.type, p.value]));
-    return o;
+    return Object.fromEntries(f.formatToParts(new Date(iso)).map((p) => [p.type, p.value]));
   }
   function fmtDateTime(iso) { const o = parts(iso); return `${o.hour}:${o.minute} ${o.day}/${o.month}`; }
   function fmtTime(iso) { const o = parts(iso); return `${o.hour}:${o.minute}`; }
@@ -59,11 +54,14 @@
     const [y, m, d] = day.split("-").map(Number);
     return new Date(Date.UTC(y, m - 1, d, 5)).toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
   }
+  const fmtNum = (n, d = 0) => Number(n).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const fmtDM = (iso) => { const [, m, d] = iso.slice(0, 10).split("-"); return `${d}/${m}`; };
+  function fmtDur(s) { s = Math.max(0, Math.round(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }
   function safeUrl(u) {
     try { const url = new URL(u); return /^https?:$/.test(url.protocol) ? url.href : "#"; } catch { return "#"; }
   }
   function norm(s) {
-    return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d");
+    return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
   }
   function nfcDeep(o) {
     if (typeof o === "string") return o.normalize("NFC");
@@ -71,11 +69,32 @@
     if (o && typeof o === "object") return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, nfcDeep(v)]));
     return o;
   }
-  function hotScore(a) {
-    const ageH = (Date.now() - new Date(a.published_at).getTime()) / 3.6e6;
-    return (a.importance || 5) + 0.4 * Math.min((a.related || []).length, 4) - ageH / 12;
+  // Tạo phần tử: h("a.link", { href, onclick }, con1, "chữ", …). Chữ luôn là textContent, không chèn HTML.
+  function h(sel, props, ...kids) {
+    const [tag, ...cls] = sel.split(".");
+    const e = document.createElement(tag || "div");
+    if (cls.length) e.className = cls.join(" ");
+    for (const [k, v] of Object.entries(props || {})) {
+      if (v === undefined || v === null || v === false) continue;
+      if (k.startsWith("on")) e[k] = v;
+      else if (k === "text") e.textContent = v;
+      else e.setAttribute(k, v === true ? "" : v);
+    }
+    e.append(...kids.flat().filter((x) => x !== null && x !== undefined && x !== false));
+    return e;
   }
-  function srcOf(id) { return (state.data?.sources || {})[id] || { name: id }; }
+  const NS = "http://www.w3.org/2000/svg";
+  function icon(name) {
+    const s = document.createElementNS(NS, "svg");
+    s.setAttribute("class", "ic");
+    s.setAttribute("aria-hidden", "true");
+    const u = document.createElementNS(NS, "use");
+    u.setAttribute("href", `#i-${name}`);
+    s.append(u);
+    return s;
+  }
+  function setIcon(btn, name) { $("use", btn).setAttribute("href", `#i-${name}`); }
+  const ext = (url) => ({ href: safeUrl(url), target: "_blank", rel: "noopener noreferrer" });
 
   let toastTimer;
   function toast(msg) {
@@ -85,22 +104,36 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => { t.hidden = true; }, 2500);
   }
-  function showNotice(msg) { const n = $("#notice"); n.textContent = msg || ""; n.hidden = !msg; }
+
+  /* ── Tin: tra cứu ── */
+  function srcOf(id) { return (state.data?.sources || {})[id] || { name: id }; }
+  function catName(k) { return (state.data.categories || {})[k] || k; }
+  const focus = () => state.data.focus || {};
+  function countryName(cc) {
+    try { return cc ? new Intl.DisplayNames(["vi"], { type: "region" }).of(cc) : ""; } catch { return ""; }
+  }
+  function hotScore(a) {
+    const ageH = (Date.now() - new Date(a.published_at).getTime()) / 3.6e6;
+    return (a.importance || 5) + 0.4 * Math.min((a.related || []).length, 4) - ageH / 12;
+  }
+  const sortHot = (l) => { const s = new Map(l.map((a) => [a, hotScore(a)])); return [...l].sort((a, b) => s.get(b) - s.get(a)); };
+  const sortNew = (l) => [...l].sort((a, b) => b.published_at.localeCompare(a.published_at));
+  function haystack(a) {
+    if (!a._hay) Object.defineProperty(a, "_hay", { value: norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcOf(a.source_id).name}`) });
+    return a._hay;
+  }
+  function watchHit(a) { return state.watch.find((k) => haystack(a).includes(norm(k))) || null; }
+  function isNew(a) { return !!state.lastVisit && a.fetched_at > state.lastVisit; }
+  const storyKey = (s) => (s || "").toLowerCase().replace(/[–—]/g, "-").split(/\s+/).join(" ");
+  function storyOf(a) { return a.story ? (state.data.stories || []).find((s) => s.id === storyKey(a.story)) : null; }
+  function register(list) { list.forEach((a) => { if (!state.byId.has(a.id)) state.byId.set(a.id, a); }); return list; }
 
   function markRead(id) {
     if (state.read.has(id)) return;
     state.read.add(id);
-    const arr = [...state.read];
-    store.set(LS.read, arr.slice(-3000));
-    document.querySelector(`.card[data-id="${id}"]`)?.classList.add("is-read");
+    store.set(LS.read, [...state.read].slice(-3000));
+    $$(`[data-id="${CSS.escape(id)}"]`).forEach((e) => { if (e.dataset.act === undefined) e.classList.add("is-read"); });
   }
-
-  function watchHit(a) {
-    if (!state.watch.length) return null;
-    const hay = norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig}`);
-    return state.watch.find((k) => hay.includes(norm(k))) || null;
-  }
-  function isNew(a) { return state.lastVisit && a.fetched_at > state.lastVisit; }
 
   /* ── Tải dữ liệu ── */
   async function fetchJSON(path) {
@@ -109,361 +142,443 @@
     return nfcDeep(await r.json());
   }
 
+  function useData(d) {
+    state.data = d;
+    state.articles = d.articles || [];
+    state.byId = new Map();
+    register(state.articles);
+    register(Object.values(state.saved));
+    storiesFull = null;
+    TTS.serverVoice = (d.tts || {}).voice || "";
+    TTS.loadAudioIndex((d.tts || {}).server); // danh sách tin đã có giọng đọc sẵn
+    renderHeader();
+    renderSystem();
+  }
+
   async function loadLatest() {
     try {
-      state.data = await fetchJSON("data/latest.json");
-    } catch {
-      $("#list").innerHTML = '<p class="empty">Chưa tải được dữ liệu tin.<br>Kiểm tra kết nối mạng, hoặc hệ thống chưa chạy lần nào.</p>';
+      useData(await fetchJSON("data/latest.json"));
+    } catch (e) {
+      console.error(e);
       $("#updated").textContent = "chưa có dữ liệu";
+      $("#view").replaceChildren(h("div.empty", null, "Chưa tải được tin. Kiểm tra kết nối mạng rồi thử lại.",
+        h("br"), h("button.btn", { type: "button", onclick: () => location.reload() }, "Tải lại")));
       return;
     }
-    state.articles = state.data.articles || [];
-    TTS.serverVoice = (state.data.tts || {}).voice || "";
-    TTS.loadAudioIndex((state.data.tts || {}).server); // danh sách tin đã có giọng đọc sẵn
-    renderHeader();
-    renderDays();
-    // mặc định mở bản tin sáng/tối mới nhất; báo cáo tuần mở từ nút trong mục ⛽ hoặc danh sách bên dưới
-    renderDigest(Math.max(0, (state.data.digests || []).findIndex((g) => g.kind !== "weekly")));
-    renderSystem();
-    render();
-    // ghi nhận lần truy cập sau vài giây (để các tin "Mới" còn hiển thị trong phiên này)
+    route();
+    // ghi nhận lần truy cập sau vài giây (để các tin "chưa xem" còn hiển thị trong phiên này)
     setTimeout(() => store.set(LS.lastVisit, state.data.updated_at), 4000);
   }
 
-  async function loadDay(day) {
-    state.day = day;
-    state.shown = PAGE;
-    if (!day) {
-      state.articles = state.data.articles || [];
-    } else {
-      try { state.articles = await fetchJSON(`data/articles/${day}.json`); } catch {
-        toast(`Không tải được tin ngày ${day}`);
-        state.articles = [];
-      }
-    }
-    render();
-  }
-
-  /* ── Đầu trang ── */
-  function renderHeader() {
-    $("#today").textContent = new Date().toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
-    const d = state.data;
-    $("#updated").textContent = `Cập nhật ${fmtDateTime(d.updated_at)}`;
-    const hours = (Date.now() - new Date(d.updated_at).getTime()) / 3.6e6;
-    if (hours > 6) showNotice(`Đã ${Math.floor(hours)} giờ chưa có lần cập nhật mới. Hệ thống có thể đang gặp lỗi (xem Cài đặt → Tình trạng nguồn tin).`);
-    const newCount = (d.articles || []).filter(isNew).length;
-    const b = $("#btn-new");
-    if (newCount) {
-      b.textContent = `${newCount} tin mới`;
-      b.hidden = false;
-      b.onclick = () => { state.category = "_new"; state.sort = "new"; $("#sort").value = "new"; state.shown = PAGE; render(); };
-    }
-  }
-
-  function renderDays() {
-    const sel = $("#day");
-    for (const day of state.data.days || []) {
-      const o = document.createElement("option");
-      o.value = day;
-      o.textContent = fmtDay(day);
-      sel.appendChild(o);
-    }
-  }
-
-  /* ── Bản tin ── */
-  // id dạng "dg:…" để không nhầm với file giọng đọc của từng tin
-  function digestQueue(g) {
-    const q = [{ id: `dg:${g.id}-intro`, title: g.title, text: `${g.title}. ${g.intro}` }];
-    g.items.forEach((it, k) => q.push({ id: `dg:${it.article_id}`, title: `${k + 1}. ${it.headline}`, text: `${it.headline}. ${it.text}` }));
-    (g.focus_items || []).forEach((it, k) => q.push({
-      id: `dg:${it.article_id}`, title: `${g.focus_title}: ${it.headline}`,
-      text: `${k === 0 ? `Tiếp theo là ${g.focus_title}. ` : ""}${it.headline}. ${it.text}`,
-    }));
-    if (g.outro) q.push({ id: `dg:${g.id}-outro`, title: "Kết thúc bản tin", text: g.outro });
-    return q;
-  }
-
-  // Mục lục bản tin: bấm một tin → podcast nhảy tới đoạn đó (không có podcast thì đọc bằng giọng máy từ tin đó)
-  function playDigestAt(g, articleId) {
-    const ch = ((g.audio || {}).chapters || []).find((c) => c.article_id === articleId);
-    const audio = podAudio();
-    if (ch && !$("#podcast").hidden) {
-      TTS.stop();
-      toast("Đang mở podcast…");
-      seekablePodcast().then(() => {
-        const go = () => { audio.currentTime = ch.start; audio.play().catch(() => {}); };
-        if (audio.readyState >= 1) go(); else { audio.addEventListener("loadedmetadata", go, { once: true }); audio.load(); }
-      });
-      return;
-    }
-    const q = digestQueue(g);
-    startPlayback(q, Math.max(0, q.findIndex((x) => x.id === `dg:${articleId}`)));
-  }
-
-  function renderDigest(idx = 0) {
-    const list = state.data.digests || [];
-    const box = $("#digest");
-    if (!list.length) { box.hidden = true; return; }
-    const g = list[idx];
-    box.hidden = false;
-    $("#digest-title").textContent = g.title;
-    const focusItems = g.focus_items || [];
-    const words = [g.intro, ...g.items.map((i) => i.text), ...focusItems.map((i) => i.text), g.outro].join(" ").split(/\s+/).length;
-    const mins = g.audio ? Math.max(1, Math.round(g.audio.duration_s / 60)) : Math.max(1, Math.round(words / 150));
-    const extra = focusItems.length ? ` + ${focusItems.length} tin ${(state.data.focus || {}).name || ""}`.trimEnd() : "";
-    const weekly = g.kind === "weekly";
-    $("#digest-kicker").textContent = weekly ? `📊 Báo cáo tuần ${(state.data.focus || {}).name || ""}`.trimEnd() : "🎧 Bản tin để nghe";
-    $("#digest-meta").textContent = weekly
-      ? `${g.items.length} phần, tổng hợp từ ${g.articles || "nhiều"} tin · ${g.audio ? "podcast" : "khoảng"} ${mins} phút`
-      : `${g.items.length} tin nóng${extra} · ${g.audio ? "podcast" : "khoảng"} ${mins} phút · viết lúc ${fmtTime(g.created_at)}`;
-    $("#digest-intro").textContent = g.intro;
-
-    const chapters = Object.fromEntries(((g.audio || {}).chapters || []).map((c) => [c.article_id, c.start]));
-    const toc = $("#digest-toc");
-    toc.innerHTML = "";
-    const tocItem = (it, label, cls) => {
-      const li = document.createElement("li");
-      if (cls) li.className = cls;
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "toc-btn";
-      b.title = "Nghe từ tin này";
-      const t = document.createElement("span");
-      t.className = "toc-time";
-      t.textContent = it.article_id in chapters ? fmtDur(chapters[it.article_id]) : "▶";
-      const h = document.createElement("span");
-      h.className = "toc-title";
-      h.textContent = label;
-      b.append(t, h);
-      b.onclick = () => playDigestAt(g, it.article_id);
-      li.appendChild(b);
-      toc.appendChild(li);
+  // Quay lại app sau một lúc: lấy tin mới ngầm, không cắt ngang việc đang đọc
+  let lastCheck = Date.now();
+  async function refresh() {
+    if (!state.data || Date.now() - lastCheck < 5 * 60 * 1000) return;
+    lastCheck = Date.now();
+    let d;
+    try { d = await fetchJSON("data/latest.json"); } catch { return; }
+    if (d.updated_at === state.data.updated_at) return;
+    const apply = () => {
+      $("#fresh").hidden = true;
+      state.days = {};
+      useData(d);
+      views.clear();
+      if (cur.name === "home") { route(); window.scrollTo(0, 0); } else location.hash = "#/";
     };
-    g.items.forEach((it, k) => tocItem(it, `${k + 1}. ${it.headline}`));
-    if (focusItems.length) {
-      const head = document.createElement("li");
-      head.className = "toc-section";
-      head.textContent = `${(state.data.focus || {}).icon || ""} ${g.focus_title}`.trim();
-      toc.appendChild(head);
-      focusItems.forEach((it) => tocItem(it, it.headline, "toc-focus"));
-    }
-
-    const ol = $("#digest-items");
-    ol.innerHTML = "";
-    const fullItem = (it) => {
-      const li = document.createElement("li");
-      const h = document.createElement("strong");
-      h.textContent = it.headline;
-      const p = document.createElement("p");
-      p.textContent = it.text;
-      li.append(h, p);
-      ol.appendChild(li);
-    };
-    g.items.forEach(fullItem);
-    if (focusItems.length) {
-      const sec = document.createElement("li");
-      sec.className = "digest-section";
-      sec.textContent = `${(state.data.focus || {}).icon || ""} ${g.focus_title}`.trim();
-      ol.appendChild(sec);
-      focusItems.forEach(fullItem);
-    }
-    $("#digest-outro").textContent = g.outro || "";
-    renderPodcast(g);
-    const others = $("#digest-others");
-    others.innerHTML = "";
-    list.forEach((x, k) => {
-      if (k === idx) return;
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "chip";
-      b.textContent = x.title;
-      b.onclick = () => renderDigest(k);
-      others.appendChild(b);
-    });
+    if (cur.name === "home" && window.scrollY < 200) return apply();
+    const b = $("#fresh");
+    b.onclick = apply;
+    b.hidden = false;
   }
 
-  /* Podcast MP3 (giọng neural) — có thì ưu tiên, không có thì đọc bằng giọng máy */
-  const podAudio = () => $("#podcast-audio");
-  function fmtDur(s) { return `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`; }
-
-  function renderPodcast(g) {
-    const audio = podAudio();
-    const box = $("#podcast");
-    const btn = $("#btn-digest-play");
-    const useTTS = () => { audio.pause(); startPlayback(digestQueue(g), 0); };
-    if (!g.audio) {
-      box.hidden = true;
-      if (!audio.paused) audio.pause();
-      btn.textContent = "▶ Nghe bản tin";
-      btn.onclick = useTTS;
-      return;
-    }
-    box.hidden = false;
-    if (audio.dataset.src !== g.audio.file) {
-      audio.pause();
-      audio.src = g.audio.file;
-      audio.dataset.src = g.audio.file;
-      audio.dataset.title = g.title;
-    }
-    const v = g.audio.voice || "";
-    const voice = v.includes("NamMinh") ? "giọng nam Nam Minh" : v.includes("HoaiMy") ? "giọng nữ Hoài My" : v ? `giọng ${v}` : "giọng tự nhiên";
-    $("#podcast-info").textContent = `🎙 Podcast ${fmtDur(g.audio.duration_s)} · ${voice}`;
-    const dl = $("#podcast-dl");
-    dl.href = g.audio.file;
-    dl.setAttribute("download", `${g.id}.mp3`);
-    $("#btn-digest-tts").onclick = useTTS;
-    btn.onclick = () => { if (audio.paused) audio.play().catch(() => useTTS()); else audio.pause(); };
-    syncPodcastButton();
-  }
-
-  // Cloudflare Pages không trả từng đoạn file (Range) nên trình duyệt không tua được file MP3 trên trang.
-  // Tải trọn file podcast một lần (vài MB) rồi phát từ bộ nhớ: tua và nhảy theo mục lục đều được.
-  const podBlobs = {};
-  function seekablePodcast() {
-    const audio = podAudio();
-    const file = audio.dataset.src;
-    if (!file) return Promise.resolve();
-    if (!podBlobs[file]) {
-      podBlobs[file] = fetch(file).then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); })
-        .then((b) => URL.createObjectURL(b));
-      podBlobs[file].catch(() => { delete podBlobs[file]; });
-    }
-    return podBlobs[file].then((url) => {
-      if (audio.dataset.src !== file || audio.src === url) return;
-      const t = audio.currentTime;
-      const playing = !audio.paused;
-      audio.src = url;
-      audio.addEventListener("loadedmetadata", () => { audio.currentTime = t; if (playing) audio.play().catch(() => {}); }, { once: true });
-    }).catch(() => {});
-  }
-
-  function syncPodcastButton() {
-    const audio = podAudio();
-    if ($("#podcast").hidden) return;
-    $("#btn-digest-play").textContent = audio.paused ? "▶ Nghe podcast" : "⏸ Tạm dừng";
-  }
-
-  function initPodcast() {
-    const audio = podAudio();
-    audio.addEventListener("play", () => {
-      TTS.stop(); // không đọc chồng hai giọng
-      seekablePodcast(); // tải trọn file ở nền để tua được
-      if ("mediaSession" in navigator) {
-        try {
-          navigator.mediaSession.metadata = new MediaMetadata({ title: audio.dataset.title || "Bản tin", artist: "Tin Mới", artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
-          navigator.mediaSession.setActionHandler("play", () => audio.play());
-          navigator.mediaSession.setActionHandler("pause", () => audio.pause());
-          navigator.mediaSession.setActionHandler("seekbackward", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
-          navigator.mediaSession.setActionHandler("seekforward", () => { audio.currentTime = Math.min(audio.duration || 1e9, audio.currentTime + 15); });
-        } catch { /* không hỗ trợ */ }
-      }
-      syncPodcastButton();
-    });
-    audio.addEventListener("pause", syncPodcastButton);
-    audio.addEventListener("ended", syncPodcastButton);
-    audio.addEventListener("error", () => {
-      // file MP3 chưa có / lỗi → ẩn trình phát, dùng giọng máy
-      if (!audio.getAttribute("src")) return;
-      $("#podcast").hidden = true;
-      $("#btn-digest-play").textContent = "▶ Nghe bản tin";
-      toast("Chưa tải được podcast, dùng giọng máy");
-    });
-  }
-
-  /* ── Bộ lọc ── */
-  function baseList() {
-    if (state.category === "_saved") return Object.values(state.saved);
-    return state.articles;
-  }
-
-  function applyFilters() {
-    const q = norm(state.query.trim());
-    let list = baseList();
-    if (q) list = list.filter((a) => norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcOf(a.source_id).name}`).includes(q));
-    const base = list;
-    if (state.category === "_focus") list = list.filter((a) => a.focus);
-    else if (state.category === "_watch") list = list.filter(watchHit);
-    else if (state.category === "_new") list = list.filter(isNew);
-    else if (!state.category.startsWith("_") && state.category !== "all") list = list.filter((a) => a.category === state.category);
-    list = [...list];
-    if (state.sort === "hot") list.sort((a, b) => hotScore(b) - hotScore(a));
-    else list.sort((a, b) => b.published_at.localeCompare(a.published_at));
-    return { base, list };
-  }
-
-  function renderChips(base) {
-    const cats = state.data.categories || {};
+  /* ── Đầu trang, thanh điều hướng ── */
+  function sectionList() {
     const counts = {};
-    base.forEach((a) => { counts[a.category] = (counts[a.category] || 0) + 1; });
-    const chips = $("#chips");
-    chips.innerHTML = "";
-    const mk = (key, label, n, cls = "") => {
-      const b = document.createElement("button");
-      b.className = `chip ${cls}`;
-      b.setAttribute("role", "tab");
-      b.setAttribute("aria-selected", String(state.category === key));
-      b.textContent = label;
-      if (n !== undefined) {
-        const s = document.createElement("span");
-        s.className = "n";
-        s.textContent = n;
-        b.appendChild(s);
-      }
-      b.onclick = () => { state.category = key; state.story = null; state.shown = PAGE; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
-      chips.appendChild(b);
-    };
-    mk("all", "Tất cả", state.category === "_saved" ? undefined : state.articles.length);
-    const focus = state.data.focus || {};
-    if (focus.name) mk("_focus", `${focus.icon || "📌"} ${focus.name}`, state.articles.filter((a) => a.focus).length, "chip-focus");
-    const nStories = (state.data.stories || []).length;
-    if (nStories) mk("_stories", "🕒 Dòng thời gian", nStories, "chip-special");
-    if (state.watch.length) mk("_watch", "⭐ Theo dõi", state.articles.filter(watchHit).length, "chip-special");
-    const nNew = state.articles.filter(isNew).length;
-    if (nNew) mk("_new", "🆕 Mới", nNew, "chip-special");
-    const nSaved = Object.keys(state.saved).length;
-    if (nSaved) mk("_saved", "🔖 Đã lưu", nSaved, "chip-special");
-    Object.entries(cats).forEach(([k, label]) => { if (counts[k]) mk(k, label, counts[k]); });
+    state.articles.forEach((a) => { counts[a.category] = (counts[a.category] || 0) + 1; });
+    const out = [{ href: "#/tat-ca", label: "Mới nhất", n: state.articles.length }];
+    if (focus().name) out.push({ href: "#/xang-dau", label: focus().name, n: state.articles.filter((a) => a.focus).length });
+    Object.entries(state.data.categories || {}).forEach(([k, label]) => { if (counts[k]) out.push({ href: `#/muc/${k}`, label, n: counts[k], cat: k }); });
+    if ((state.data.stories || []).length) out.push({ href: "#/su-kien", label: "Dòng sự kiện", n: state.data.stories.length });
+    return out;
   }
 
-  /* ── Bảng giá xăng dầu (đầu mục ⛽) ── */
-  const fmtNum = (n, d = 0) => Number(n).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
-  const fmtDM = (iso) => { const [y, m, d] = iso.slice(0, 10).split("-"); return `${d}/${m}`; };
-  const WEEKDAY = ["Chủ nhật", "thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy"];
-  function el(tag, cls, text) {
-    const e = document.createElement(tag);
-    if (cls) e.className = cls;
-    if (text !== undefined) e.textContent = text;
-    return e;
+  function renderHeader() {
+    const d = state.data;
+    $("#today").textContent = new Date().toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
+    $("#updated").textContent = `Cập nhật ${fmtTime(d.updated_at)}`;
+    $("#sections").replaceChildren(h("a", { href: "#/" }, "Trang nhất"),
+      ...sectionList().filter((s) => s.cat !== "khac").map((s) => h("a", { href: s.href }, s.label)));
+    if (focus().name) $("#tab-focus").textContent = focus().name;
+    $("#foot-text").textContent = `Tin được AI chọn, dịch và tóm tắt từ ${Object.keys(d.sources || {}).length} nguồn báo trong và ngoài nước. ` +
+      "Bản tóm tắt có thể sai sót: với việc quan trọng, hãy mở bài gốc. Bản quyền nội dung thuộc về các báo.";
+    $("#foot").hidden = false;
   }
+
+  function syncNav() {
+    const tab = { home: "home", muc: "muc", cat: "muc", all: "muc", stories: "muc", story: "muc", focus: "focus", nghe: "nghe", me: "cua-toi" }[cur.name];
+    $$("#tabs a").forEach((a) => (a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+    const here = cur.name === "home" ? "#/" : cur.name === "story" ? "#/su-kien" : cur.hash;
+    $$("#sections a, .top-link").forEach((a) => {
+      const on = a.getAttribute("href") === here || (a.matches(".top-link") && here.startsWith(a.getAttribute("href")));
+      if (!on) return a.removeAttribute("aria-current");
+      a.setAttribute("aria-current", "page");
+      const box = $("#sections");
+      if (a.parentElement === box) box.scrollLeft = a.offsetLeft - box.offsetLeft - box.clientWidth / 2 + a.offsetWidth / 2;
+    });
+  }
+
+  /* ── Mảnh ghép dùng chung ── */
+  const titleLink = (a) => h("a", { href: `#/tin/${encodeURIComponent(a.id)}` }, a.title_vi);
+  function pressCount(a) { const n = (a.related || []).length; return n ? `${n + 1} báo đưa tin` : ""; }
+  function metaLine(a, withCat) {
+    const t = h("time", { datetime: a.published_at, title: fmtDateTime(a.published_at) }, timeAgo(a.published_at));
+    const bits = [h("b", null, srcOf(a.source_id).name), t, withCat && catName(a.category), pressCount(a)].filter(Boolean);
+    return h("p.meta", null, bits.flatMap((b, i) => (i ? [" · ", b] : [b])));
+  }
+  function kicker(a, { cat = true, link = false, hot = true } = {}) {
+    const hit = watchHit(a);
+    const k = h("div.kicker", null,
+      hot && a.importance >= 8 && h("span.hot", null, "Tin nóng"),
+      cat && (link ? h("a", { href: `#/muc/${a.category}` }, catName(a.category)) : h("span", null, catName(a.category))),
+      a.focus && focus().name && cat && (link ? h("a", { href: "#/xang-dau" }, focus().name) : h("span", null, focus().name)),
+      hit && h("span.watch", null, `Theo dõi: ${hit}`));
+    return k.childNodes.length ? k : null;
+  }
+  const readCls = (a) => (state.read.has(a.id) ? ".is-read" : "");
+  function actBtn(act, a, withText) {
+    const saved = !!state.saved[a.id];
+    const [ic, text] = { listen: ["listen", "Nghe"], save: ["mark", saved ? "Đã lưu" : "Lưu"], share: ["share", "Chia sẻ"] }[act];
+    return h(withText ? "button.btn" : `button.icon-btn.btn-${act}`, {
+      type: "button", "data-act": act, "data-id": a.id, title: text, "aria-label": withText ? null : `${text}: ${a.title_vi}`,
+      "aria-pressed": act === "save" ? String(saved) : null,
+    }, icon(ic), withText ? h("span", null, text) : null);
+  }
+
+  // Tin gọn trên trang nhất: chỉ tiêu đề + nguồn, tin đầu khối có thêm tóm tắt
+  function item(a, { sum = false, cat = false } = {}) {
+    return h(`article.item${readCls(a)}`, { "data-id": a.id }, cat ? kicker(a, { hot: false }) : null, h("h3.hl", null, titleLink(a)),
+      sum ? h("p.sum.clamp", null, a.summary_vi) : null, metaLine(a));
+  }
+  // Tin trong danh sách chuyên mục: tóm tắt 3 dòng + nút nghe, lưu
+  function row(a, { cat = false } = {}) {
+    return h(`article.row${readCls(a)}`, { "data-id": a.id }, kicker(a, { cat }), h("h3.hl", null, titleLink(a)),
+      h("p.sum.clamp", null, a.summary_vi),
+      h("div.row-foot", null, metaLine(a), actBtn("listen", a), actBtn("save", a)));
+  }
+  function bhead(title, href, more = "Xem tất cả") {
+    return h("div.bhead", null, h("h2", null, href ? h("a", { href }, title) : title),
+      href ? h("a.more", { href, "aria-label": `${more}: ${title}` }, more, icon("right")) : null);
+  }
+  function ticker(list) {
+    return h("ol.ticker", null, list.map((a) => h(`li${readCls(a)}`, { "data-id": a.id },
+      h("time", { datetime: a.published_at }, fmtTime(a.published_at)), titleLink(a))));
+  }
+  function eventLinks(list) {
+    return h("div.events", null, list.map((s) => h("a", { href: `#/su-kien/${encodeURIComponent(s.id)}` },
+      h("span", null, h("b", null, s.name), h("span.muted.small", null, `${s.count} tin · mới nhất ${timeAgo(s.last)}`)), icon("right"))));
+  }
+  function latestRail(skipId, n = 8) {
+    return h("section", { "aria-label": "Mới cập nhật" }, bhead("Mới cập nhật", "#/tat-ca"), ticker(sortNew(state.articles).filter((a) => a.id !== skipId).slice(0, n)));
+  }
+  function eventsRail(n = 5) {
+    const s = (state.data.stories || []).slice(0, n);
+    return s.length ? h("section", { "aria-label": "Dòng sự kiện" }, bhead("Dòng sự kiện", "#/su-kien"), eventLinks(s)) : null;
+  }
+
+  /* ── Trang nhất ── */
+  // Chọn tin cho một khu vực: không lặp tin đã dùng, mỗi dòng sự kiện tối đa `perStory` tin để trang không bị một chủ đề lấn át
+  function pick(list, n, used, perStory) {
+    const out = [], count = {};
+    for (const a of list) {
+      if (out.length >= n) break;
+      if (used.has(a.id)) continue;
+      const k = storyKey(a.story);
+      if (k && (count[k] || 0) >= perStory) continue;
+      if (k) count[k] = (count[k] || 0) + 1;
+      used.add(a.id);
+      out.push(a);
+    }
+    return out;
+  }
+
+  function priceStrip() {
+    const m = state.data.market || {};
+    const cells = [];
+    const cell = (label, value, change, dec, unit = "") => cells.push(h("a.strip-cell", { href: "#/xang-dau" }, h("span", null, label),
+      h("b.num", null, value), change === null ? null : h(`small.num.${trendCls(change)}`, null, `${signed(change, dec)}${unit}`)));
+    ((m.retail || {}).items || []).slice(0, 3).forEach((it) => cell(it.name.replace(/^Xăng |\s*0[,.]05S|-III/g, ""), fmtNum(it.price), it.change, 0));
+    ["brent", "wti"].forEach((k) => { const c = (m.crude || {})[k]; if (c) cell(`Dầu ${c.name}`, fmtNum(c.value, 2), c.change_pct, 1, "%"); });
+    if (m.fx) cell("USD bán ra", fmtNum(m.fx.sell), null);
+    return cells.length ? h("div.strip", { role: "group", "aria-label": "Giá xăng dầu và tỷ giá" }, cells) : null;
+  }
+
+  function podBox() {
+    const g = (state.data.digests || []).find((x) => x.kind !== "weekly");
+    if (!g) return null;
+    return h("section.podbox", { "aria-label": "Bản tin để nghe" },
+      h("div.podbox-top", null,
+        h("button.round", { type: "button", "data-pod": g.id, "aria-label": `Nghe ${g.title}`, onclick: () => toggleDigest(g) }, icon("play")),
+        h("div", null, h("h2", null, h("a", { href: "#/nghe" }, g.title)), h("p.muted.small", null, digestMeta(g)))),
+      h("ol.toc", null, g.items.slice(0, 4).map((it) => tocButton(g, it))),
+      h("a.link", { href: "#/nghe" }, `Xem cả ${g.items.length + (g.focus_items || []).length} tin trong bản tin`));
+  }
+
+  function viewHome() {
+    const f = document.createDocumentFragment();
+    const used = new Set(), seq = [];
+    const take = (list, n, per) => { const p = pick(list, n, used, per); seq.push(...p); return p; };
+    const hot = sortHot(state.articles);
+    const [lead, ...second] = take(hot, 7, 1);
+    const extra = take(hot, 4, 1);
+    if (!lead) return h("div.empty", null, "Chưa có tin nào trong 3 ngày gần nhất.");
+
+    f.append(...[priceStrip()].filter(Boolean));
+    const d = state.data, hours = (Date.now() - new Date(d.updated_at).getTime()) / 3.6e6;
+    if (hours > 6) f.append(h("p.notice", null, `Đã ${Math.floor(hours)} giờ chưa có lần cập nhật mới. Hệ thống có thể đang gặp lỗi (xem Cài đặt, mục Tình trạng nguồn tin).`));
+    const n = state.articles.filter(isNew).length;
+    if (n) f.append(h("a.since", { href: "#/chua-xem" }, `${n} tin mới từ lần bạn ghé trước`, icon("right")));
+
+    f.append(h("div.front", null,
+      h(`article.lead${readCls(lead)}`, { "data-id": lead.id }, kicker(lead), h("h2.hl", null, titleLink(lead)), h("p.sum", null, lead.summary_vi), metaLine(lead),
+        h("div.lead-acts", null, h("button.btn.btn-primary", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe tin chính"), actBtn("save", lead, true))),
+      h("div.second", null, second.map((a) => item(a, { cat: true }))),
+      h("aside.rail", null, podBox(), latestRail(lead.id, 5)),
+      h("div.extra", null, extra.map((a) => item(a, { cat: true, sum: true })))));
+
+    if (focus().name) {
+      const list = take(hot.filter((a) => a.focus), 6, 3);
+      if (list.length) f.append(h("section.fuel-band", { "aria-label": focus().name }, bhead(focus().name, "#/xang-dau", "Bảng giá và tin"), h("div.fuel-items", null, list.map((a) => item(a)))));
+    }
+    const blocks = h("div.blocks");
+    for (const [k, label] of Object.entries(d.categories || {})) {
+      if (k === "khac") continue;
+      const list = take(hot.filter((a) => a.category === k), 4, 2);
+      if (list.length < 3) { list.forEach((a) => { used.delete(a.id); seq.splice(seq.indexOf(a), 1); }); continue; }
+      blocks.append(h("section.block", { "aria-label": label }, bhead(label, `#/muc/${k}`), list.map((a, i) => item(a, { sum: !i }))));
+    }
+    const ev = eventsRail(5);
+    if (ev) { ev.className = "block"; blocks.append(ev); }
+    f.append(blocks);
+    state.visible = seq;
+    return f;
+  }
+
+  /* ── Trang danh sách: chuyên mục, mới nhất, đã lưu… ── */
+  // o: { title, sub, filter, sort: "hot"|"new"|null, cat (hiện tên chuyên mục), days (cho chọn ngày), top (phần tử chèn trên), empty, rail }
+  function listPage(o) {
+    const vs = cur.vs;
+    if (vs.sort === undefined) Object.assign(vs, { sort: o.sort, day: "", shown: PAGE });
+    const f = document.createDocumentFragment();
+    const box = h("div", { id: "list" });
+    const count = h("span", null);
+    const more = h("button.btn.more-btn", { type: "button", hidden: true, onclick: () => { vs.shown += PAGE; draw(); } });
+    const playAll = h("button.btn", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe");
+    const segBtn = (key, label) => h("button", { type: "button", "aria-pressed": String(vs.sort === key), onclick: (e) => {
+      vs.sort = key; vs.shown = PAGE;
+      $$("button", e.currentTarget.parentElement).forEach((b) => b.setAttribute("aria-pressed", String(b === e.currentTarget)));
+      draw();
+    } }, label);
+    const daySel = o.days && h("select.field", { "aria-label": "Chọn ngày", onchange: async (e) => {
+      vs.day = e.target.value; vs.shown = PAGE;
+      await loadDay(vs.day);
+      draw();
+    } }, h("option", { value: "" }, "3 ngày gần nhất"), (state.data.days || []).map((d) => h("option", { value: d, selected: d === vs.day }, fmtDay(d))));
+
+    function draw() {
+      const base = o.items ? o.items() : vs.day ? state.days[vs.day] || [] : state.articles;
+      let list = o.filter ? base.filter(o.filter) : base;
+      if (vs.sort) list = vs.sort === "hot" ? sortHot(list) : sortNew(list);
+      state.visible = list;
+      count.textContent = `${list.length} tin${o.sub ? ` · ${o.sub}` : ""}`;
+      playAll.hidden = !list.length;
+      box.replaceChildren(...(list.length ? list.slice(0, vs.shown).map((a) => row(a, { cat: o.cat }))
+        : [h("div.empty", null, vs.day ? "Ngày này không có tin trong mục." : o.empty || "Chưa có tin trong 3 ngày gần nhất.")]));
+      more.hidden = list.length <= vs.shown;
+      more.textContent = `Xem thêm ${Math.min(PAGE, list.length - vs.shown)} tin (còn ${list.length - vs.shown})`;
+      highlightReading();
+    }
+    f.append(h("div.page-head.with-btn", null, h("div", null, h("h1", null, o.title), h("p", null, count)), playAll), ...(o.top ? [o.top].flat() : []),
+      h("div.cols", null, h("div", null,
+        vs.sort || daySel ? h("div.tools", null, vs.sort && h("div.seg", { role: "group", "aria-label": "Sắp xếp" }, segBtn("hot", "Nổi bật"), segBtn("new", "Mới nhất")), daySel) : null,
+        box, more),
+        h("aside.rail", null, o.rail || latestRail(), eventsRail(5))));
+    draw();
+    cur.redraw = draw;
+    return f;
+  }
+
+  async function loadDay(day) {
+    if (!day || state.days[day]) return;
+    try { state.days[day] = register(await fetchJSON(`data/articles/${day}.json`)); } catch { toast(`Không tải được tin ngày ${fmtDM(day)}`); }
+  }
+
+  const viewAll = () => listPage({ title: "Mới nhất", sort: "new", cat: true, days: true, rail: podBox() });
+  const viewCat = (k) => ((state.data.categories || {})[k] ? listPage({ title: catName(k), sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
+  const viewNew = () => listPage({ title: "Tin bạn chưa xem", sub: "từ lần ghé trước", sort: "new", cat: true, filter: isNew, empty: "Bạn đã xem hết tin mới." });
+  const viewFocus = () => listPage({ title: focus().name || "Theo dõi riêng", sort: "new", cat: true, days: true, filter: (a) => a.focus, top: marketBoard() });
+  function viewLost() { return h("div.empty", null, "Không tìm thấy trang này.", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất")); }
+
+  function viewMenu() {
+    state.visible = [];
+    return [h("div.page-head", null, h("h1", null, "Chuyên mục")),
+      h("nav.menu", { "aria-label": "Tất cả chuyên mục" }, sectionList().map((s) => h("a", { href: s.href }, s.label, h("span", null, `${s.n}`))))];
+  }
+
+  /* ── Của tôi: đã lưu, từ khoá theo dõi ── */
+  function viewMe(tab) {
+    const seg = h("div.tools", null, h("div.seg", null,
+      h("a", { href: "#/cua-toi", "aria-current": tab ? null : "page" }, "Đã lưu"),
+      h("a", { href: "#/cua-toi/theo-doi", "aria-current": tab ? "page" : null }, "Theo dõi từ khoá")),
+      h("button.btn", { type: "button", onclick: openSettings }, icon("gear"), "Cài đặt"));
+    if (!tab) return listPage({ title: "Của tôi", top: seg, items: () => Object.values(state.saved).reverse(), cat: true, sort: null, sub: "đã lưu trên máy này", empty: "Chưa lưu tin nào. Bấm nút dấu trang ở mỗi tin để lưu lại đọc sau." });
+
+    const kws = h("div.tags");
+    const inp = h("input.field", { type: "text", placeholder: "Ví dụ: giá vàng, Fed, AI", "aria-label": "Từ khoá muốn theo dõi", autocomplete: "off", enterkeyhint: "done" });
+    const save = () => { store.set(LS.watch, state.watch); drawKw(); cur.redraw(); };
+    const drawKw = () => kws.replaceChildren(...state.watch.map((k) => h("button.tag", { type: "button", "aria-label": `Bỏ theo dõi ${k}`, onclick: () => { state.watch = state.watch.filter((x) => x !== k); save(); } }, k, icon("close"))));
+    const form = h("form.tools", { onsubmit: (e) => {
+      e.preventDefault();
+      inp.value.split(",").map((s) => s.trim()).filter(Boolean).forEach((v) => { if (!state.watch.some((x) => norm(x) === norm(v))) state.watch.push(v); });
+      inp.value = "";
+      save();
+    } }, inp, h("button.btn.btn-primary", { type: "submit" }, "Thêm"));
+    drawKw();
+    return listPage({ title: "Của tôi", top: [seg, h("div", { style: "margin-top:12px" }, form), kws], filter: watchHit, sort: "new", cat: true, sub: "khớp từ khoá", empty: state.watch.length ? "Chưa có tin nào khớp từ khoá." : "Thêm từ khoá, tin có từ khoá đó sẽ hiện ở đây." });
+  }
+
+  /* ── Tìm kiếm ── */
+  function viewSearch(_, params) {
+    const vs = cur.vs;
+    if (vs.q === undefined) vs.q = params.get("q") || "";
+    const box = h("div");
+    const inp = h("input.field", { type: "search", id: "search", placeholder: "Tìm trong tin 3 ngày gần nhất", "aria-label": "Tìm kiếm", autocomplete: "off", enterkeyhint: "search" });
+    inp.value = vs.q;
+    const draw = () => {
+      const q = norm(vs.q.trim());
+      if (!q) {
+        state.visible = [];
+        const count = {};
+        state.articles.forEach((a) => (a.keywords || []).forEach((k) => { count[k] = (count[k] || 0) + 1; }));
+        const top = Object.entries(count).filter(([, n]) => n > 2).sort((a, b) => b[1] - a[1]).slice(0, 18);
+        box.replaceChildren(h("section.sub", null, h("h2", null, "Được nhắc nhiều"), h("div.tags", null, top.map(([k]) => h("a.tag", { href: searchHref(k) }, k)))));
+        return;
+      }
+      // khớp cả cụm trước, không có thì khớp đủ từng chữ
+      let list = state.articles.filter((a) => haystack(a).includes(q));
+      if (!list.length) { const ws = q.split(/\s+/); list = state.articles.filter((a) => ws.every((w) => haystack(a).includes(w))); }
+      list = sortNew(list);
+      state.visible = list;
+      box.replaceChildren(h("div.tools", { style: "padding-top:12px" }, h("span.muted", { role: "status", style: "margin-right:auto" }, `${list.length} kết quả`),
+        list.length ? h("button.btn", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe") : null),
+        ...(list.length ? list.slice(0, 60).map((a) => row(a, { cat: true })) : [h("div.empty", null, "Không có tin phù hợp. Thử từ khoá ngắn hơn, không cần gõ dấu.")]));
+      highlightReading();
+    };
+    let timer;
+    inp.oninput = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (cur.name !== "search") return;
+        vs.q = inp.value;
+        cur.hash = searchHref(vs.q);
+        history.replaceState(null, "", cur.hash);
+        draw();
+      }, 200);
+    };
+    inp.onkeydown = (e) => { if (e.key === "Enter") inp.blur(); };
+    draw();
+    cur.redraw = draw;
+    cur.after = () => { if (!vs.q) inp.focus({ preventScroll: true }); };
+    return [h("div.page-head", null, h("h1", null, "Tìm kiếm")), h("div.searchbar", null, icon("search"), inp), h("div.cols", null, box, h("aside.rail", null, eventsRail(5)))];
+  }
+  const searchHref = (q) => `#/tim${q ? `?q=${encodeURIComponent(q)}` : ""}`;
+
+  /* ── Trang đọc tin ── */
+  function viewArticle(id) {
+    const a = state.byId.get(id) || state.saved[id];
+    if (!a) return h("div.empty", null, "Tin này đã quá 3 ngày nên không còn trên trang.", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất"));
+    markRead(id);
+    const src = srcOf(a.source_id), story = storyOf(a);
+    const place = [src.label, countryName(src.country)].filter(Boolean).join(", ");
+    const near = sortHot(state.articles.filter((x) => x.id !== a.id && (a.story ? x.story === a.story : x.category === a.category))).slice(0, 5);
+    state.visible = [a, ...near];
+    cur.title = a.title_vi;
+    const page = h("article.story-page", { "data-id": a.id },
+      kicker(a, { link: true }), h("h1", null, a.title_vi),
+      h("p.meta", null, h("b", null, src.name), place ? ` (${place})` : "", " · ", h("time", { datetime: a.published_at }, `${fmtDateTime(a.published_at)}, ${timeAgo(a.published_at)}`)),
+      h("div.acts", null, actBtn("listen", a, true), actBtn("save", a, true), actBtn("share", a, true)),
+      h("p.body", null, a.summary_vi),
+      src.lang && src.lang !== "vi" && a.title_orig ? h("p.orig", null, "Tiêu đề gốc", h("i", { lang: src.lang }, a.title_orig)) : null,
+      h("a.btn.btn-primary.read-orig", { ...ext(a.url) }, `Đọc bài gốc trên ${src.name}`, icon("out")));
+    if (a.perspectives) page.append(h("section.sub", null, h("h2", null, "Góc nhìn các bên"), h("p", null, a.perspectives)));
+    if ((a.related || []).length) page.append(h("section.sub", null, h("h2", null, `${a.related.length} báo khác cùng đưa tin`),
+      h("ul", null, a.related.map((r) => h("li", null, h("a", ext(r.url), h("b", null, srcOf(r.source_id).name), h("span", null, r.title_orig || "Mở bài")))))));
+    if (story) page.append(h("section.sub", null, h("h2", null, "Diễn biến sự kiện"), eventLinks([story])));
+    if ((a.keywords || []).length) page.append(h("section.sub", null, h("h2", null, "Từ khoá"), h("div.tags", null, a.keywords.map((k) => h("a.tag", { href: searchHref(k) }, k)))));
+    return [h("div.crumb", null, h("button", { type: "button", onclick: goBack }, icon("back"), "Quay lại")),
+      h("div.cols", null, page, h("aside.rail", null,
+        near.length ? h("section", null, bhead(a.story ? "Tin cùng sự kiện" : `Tin khác về ${catName(a.category).toLowerCase()}`, story ? `#/su-kien/${encodeURIComponent(story.id)}` : `#/muc/${a.category}`), near.map((x) => item(x))) : null,
+        latestRail(a.id)))];
+  }
+
+  /* ── Dòng sự kiện ── */
+  let storiesFull = null;
+  async function viewStory(id) {
+    if (!storiesFull) { try { storiesFull = await fetchJSON("data/stories.json"); } catch { return h("div.empty", null, "Không tải được dòng sự kiện. Kiểm tra kết nối mạng rồi mở lại."); } }
+    const s = storiesFull.find((x) => x.id === id);
+    if (!s) return viewLost();
+    cur.title = s.name;
+    const items = register([...s.items].reverse());
+    const vs = cur.vs;
+    vs.shown ||= PAGE;
+    const ol = h("div.tl");
+    const more = h("button.btn.more-btn", { type: "button", onclick: () => { vs.shown += PAGE; draw(); } });
+    const draw = () => {
+      let last = "";
+      ol.replaceChildren(...items.slice(0, vs.shown).flatMap((a) => {
+        const day = new Date(a.published_at).toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit" });
+        const head = day !== last ? [h("h2.tl-day", null, day)] : [];
+        last = day;
+        return [...head, row(state.byId.get(a.id) || a)];
+      }));
+      more.hidden = items.length <= vs.shown;
+      more.textContent = `Xem tin cũ hơn (còn ${items.length - vs.shown})`;
+      highlightReading();
+    };
+    state.visible = items;
+    draw();
+    return [h("div.crumb", null, h("button", { type: "button", onclick: goBack }, icon("back"), "Quay lại")),
+      h("div.page-head", { style: "padding-top:0" }, h("h1", null, s.name), h("p", null, `${s.count} tin trong ${s.days} ngày, từ ${fmtDM(s.first)} đến ${fmtDateTime(s.last)}. Mới nhất ở trên.`)),
+      h("div.cols", null, h("div", null, h("div.tools", null, h("button.btn", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe cả sự kiện")), ol, more), h("aside.rail", null, eventsRail(8)))];
+  }
+  function viewStories() {
+    const list = state.data.stories || [];
+    state.visible = [];
+    return [h("div.page-head", null, h("h1", null, "Dòng sự kiện"), h("p", null, "Các sự kiện kéo dài nhiều ngày, xếp theo thời gian để theo dõi từ đầu đến nay.")),
+      h("div.cols", null, list.length ? eventLinks(list) : h("div.empty", null, "Chưa có sự kiện kéo dài nào."), h("aside.rail", null, latestRail()))];
+  }
+
+  /* ── Bảng giá xăng dầu ── */
+  const WEEKDAY = ["Chủ nhật", "thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy"];
   function signed(n, d = 0) { return `${n > 0 ? "▲ +" : n < 0 ? "▼ −" : "■ "}${fmtNum(Math.abs(n), d)}`; }
   function trendCls(n) { return n > 0 ? "up" : n < 0 ? "down" : "flat"; }
 
   // Đường giá 30 ngày (một chuỗi, một trục), rê chuột/chạm để xem giá từng ngày
   function sparkline(c) {
     const pts = c.series || [];
-    const box = el("div", "spark");
+    const box = h("div.spark");
     if (pts.length < 2) return box;
     const W = 220, H = 52, P = 5;
     const vals = pts.map((p) => p[1]);
     const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
     const x = (i) => P + (i * (W - 2 * P)) / (pts.length - 1);
     const y = (v) => H - P - ((v - lo) * (H - 2 * P)) / span;
-    const NS = "http://www.w3.org/2000/svg";
-    const svg = document.createElementNS(NS, "svg");
-    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
-    svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", `Giá ${c.name} ${pts.length} phiên gần nhất: thấp nhất ${fmtNum(lo, 2)}, cao nhất ${fmtNum(hi, 2)} USD/thùng`);
-    const line = document.createElementNS(NS, "polyline");
-    line.setAttribute("points", pts.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" "));
-    line.setAttribute("class", "spark-line");
-    const guide = document.createElementNS(NS, "line");
-    guide.setAttribute("class", "spark-guide");
-    guide.setAttribute("y1", 0); guide.setAttribute("y2", H);
-    const dot = document.createElementNS(NS, "circle");
-    dot.setAttribute("class", "spark-dot");
-    dot.setAttribute("r", 4);
+    const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
+    const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Giá ${c.name} ${pts.length} phiên gần nhất: thấp nhất ${fmtNum(lo, 2)}, cao nhất ${fmtNum(hi, 2)} USD/thùng` });
+    const line = mk("polyline", { class: "spark-line", points: pts.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ") });
+    const guide = mk("line", { class: "spark-guide", y1: 0, y2: H });
+    const dot = mk("circle", { class: "spark-dot", r: 4 });
     svg.append(guide, line, dot);
-    const tip = el("div", "spark-tip muted small");
+    const tip = h("div.spark-tip.muted.small");
     const show = (i) => {
       const [d, v] = pts[i];
       dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(v));
@@ -483,281 +598,192 @@
     return box;
   }
 
-  function renderMarket() {
-    const box = $("#market");
-    const m = (state.data || {}).market || {};
-    const show = state.category === "_focus" && !state.query && !state.day && (m.crude || m.retail || m.fx);
-    box.hidden = !show;
-    if (!show) return;
-    box.innerHTML = "";
-    const head = el("div", "market-head");
-    head.append(el("h2", "market-title", "⛽ Bảng giá xăng dầu"));
-    if (m.next_cycle) {
-      const d = new Date(`${m.next_cycle}T12:00:00+07:00`);
-      head.append(el("span", "market-next", `Kỳ điều hành tới: ${WEEKDAY[d.getUTCDay()]} ${fmtDM(m.next_cycle)} (dự kiến)`));
-    }
-    box.append(head);
-
+  function marketBoard() {
+    const m = state.data.market || {};
+    if (!m.crude && !m.retail && !m.fx) return null;
+    const box = h("section.market", { "aria-label": "Bảng giá xăng dầu" });
+    const d = m.next_cycle && new Date(`${m.next_cycle}T12:00:00+07:00`);
     const r = m.retail;
-    if (r && r.items && r.items.length) {
-      const sec = el("div", "market-retail");
-      sec.append(el("div", "market-sub", `Giá bán lẻ trong nước · áp dụng từ ${fmtTime(r.effective)} ${fmtDM(r.effective)}`));
-      const table = el("table", "retail-table");
-      const thead = el("thead");
-      const hr = el("tr");
-      ["Mặt hàng", "Giá (đồng)", "So với kỳ trước"].forEach((h) => hr.append(el("th", "", h)));
-      thead.append(hr);
-      const tb = el("tbody");
-      r.items.forEach((it) => {
-        const tr = el("tr");
-        tr.append(el("td", "", it.name), el("td", "num", fmtNum(it.price)), el("td", `num ${trendCls(it.change)}`, signed(it.change)));
-        tb.append(tr);
-      });
-      table.append(thead, tb);
-      sec.append(table);
-      const src = el("p", "muted small market-src");
-      src.append(`Theo `);
-      const a = el("a", "", r.source);
-      a.href = safeUrl(r.url); a.target = "_blank"; a.rel = "noopener noreferrer";
-      src.append(a, " (Claude đọc từ bài báo; giá tối đa vùng 1, nên đối chiếu thông báo chính thức)");
-      sec.append(src);
-      box.append(sec);
+    const hasRetail = r && r.items && r.items.length;
+    box.append(h("div.market-head", null, h("h2", null, "Giá bán lẻ trong nước"),
+      d ? h("span.market-next", null, `Kỳ điều hành tới: ${WEEKDAY[d.getUTCDay()]} ${fmtDM(m.next_cycle)} (dự kiến)`) : null));
+    if (hasRetail) {
+      box.append(h("p.market-sub", null, `Áp dụng từ ${fmtTime(r.effective)} ngày ${fmtDM(r.effective)}`),
+        h("table.retail-table", null,
+          h("thead", null, h("tr", null, ["Mặt hàng", "Giá (đồng)", "Thay đổi"].map((t) => h("th", { scope: "col" }, t)))),
+          h("tbody", null, r.items.map((it) => h("tr", null, h("td", null, it.name), h("td.num", null, fmtNum(it.price)), h(`td.num.${trendCls(it.change)}`, null, signed(it.change)))))),
+        h("p.muted.small.market-src", null, "Theo ", h("a", ext(r.url), r.source), ". AI đọc từ bài báo, giá tối đa vùng 1, nên đối chiếu thông báo chính thức."));
     } else {
-      box.append(el("p", "muted small", "Chưa có giá bán lẻ: sẽ tự cập nhật khi có bài báo về kỳ điều hành giá tiếp theo."));
+      box.append(h("p.muted.small", null, "Chưa có giá bán lẻ. Bảng tự cập nhật khi có bài báo về kỳ điều hành giá tiếp theo."));
     }
-
-    const grid = el("div", "market-grid");
+    const grid = h("div.market-grid");
     ["brent", "wti"].forEach((k) => {
       const c = (m.crude || {})[k];
       if (!c) return;
-      const card = el("div", "crude");
-      const top = el("div", "crude-top");
-      top.append(el("span", "crude-name", `Dầu ${c.name}`), el("span", "crude-date muted small", `giá ngày ${fmtDM(c.date)}`));
-      const val = el("div", "crude-val");
-      val.append(el("b", "", fmtNum(c.value, 2)), el("span", "muted small", " USD/thùng"));
-      const chg = el("div", "crude-chg small");
-      chg.append(el("span", trendCls(c.change), `${signed(c.change, 2)} (${fmtNum(c.change_pct, 1)}%)`));
-      if (c.week_change_pct !== null && c.week_change_pct !== undefined) chg.append(el("span", "muted", ` · 7 ngày ${c.week_change_pct > 0 ? "+" : ""}${fmtNum(c.week_change_pct, 1)}%`));
-      card.append(top, val, chg, sparkline(c));
-      grid.append(card);
+      const wk = c.week_change_pct;
+      grid.append(h("div.crude", null,
+        h("div.crude-top", null, h("span.crude-name", null, `Dầu ${c.name}`), h("span.muted.small", null, `giá ngày ${fmtDM(c.date)}`)),
+        h("div.crude-val", null, h("b", null, fmtNum(c.value, 2)), h("span.muted.small", null, " USD/thùng")),
+        h("div.crude-chg.small", null, h(`span.${trendCls(c.change)}`, null, `${signed(c.change, 2)} (${fmtNum(c.change_pct, 1)}%)`),
+          wk === null || wk === undefined ? null : h("span.muted", null, ` · 7 ngày ${wk > 0 ? "+" : ""}${fmtNum(wk, 1)}%`)),
+        sparkline(c)));
     });
-    if (m.fx) {
-      const card = el("div", "crude fx");
-      const top = el("div", "crude-top");
-      top.append(el("span", "crude-name", "Tỷ giá USD"), el("span", "crude-date muted small", "Vietcombank"));
-      const val = el("div", "crude-val");
-      val.append(el("b", "", fmtNum(m.fx.sell)), el("span", "muted small", " đồng (bán ra)"));
-      card.append(top, val, el("div", "muted small", `Mua chuyển khoản ${fmtNum(m.fx.transfer)} · tiền mặt ${fmtNum(m.fx.buy)}`));
-      grid.append(card);
-    }
+    if (m.fx) grid.append(h("div.crude", null,
+      h("div.crude-top", null, h("span.crude-name", null, "Tỷ giá USD"), h("span.muted.small", null, "Vietcombank")),
+      h("div.crude-val", null, h("b", null, fmtNum(m.fx.sell)), h("span.muted.small", null, " đồng (bán ra)")),
+      h("div.muted.small", null, `Mua chuyển khoản ${fmtNum(m.fx.transfer)} · tiền mặt ${fmtNum(m.fx.buy)}`)));
     box.append(grid);
-
-    const weeklyIdx = (state.data.digests || []).findIndex((g) => g.kind === "weekly");
-    const foot = el("div", "market-foot");
-    if (weeklyIdx >= 0) {
-      const b = el("button", "secondary-btn", `📊 ${state.data.digests[weeklyIdx].title}`);
-      b.type = "button";
-      b.onclick = () => { renderDigest(weeklyIdx); $("#digest").scrollIntoView({ behavior: "smooth" }); };
-      foot.append(b);
-    }
-    foot.append(el("span", "muted small", "Giá dầu thô: FRED/EIA (giá giao ngay, chậm 1–3 ngày). Báo cáo tuần xăng dầu có vào tối Chủ nhật."));
-    box.append(foot);
+    const wk = (state.data.digests || []).find((g) => g.kind === "weekly");
+    box.append(h("div.market-foot", null, wk ? h("a.btn", { href: `#/nghe/${wk.id}` }, icon("listen"), wk.title) : null,
+      h("span.muted.small", null, "Giá dầu thô: FRED/EIA, giao ngay, chậm 1–3 ngày. Báo cáo tuần có vào tối Chủ nhật.")));
+    return box;
   }
 
-  /* ── Dòng thời gian sự kiện kéo dài ── */
-  let storiesFull = null;
-  async function loadStories() {
-    if (!storiesFull) {
-      try { storiesFull = await fetchJSON("data/stories.json"); } catch { storiesFull = []; }
-    }
-    return storiesFull;
+  /* ── Bản tin (podcast) ── */
+  const audio = $("#podcast-audio");
+  const pod = { g: null };   // bản tin đang mở trong trình phát (null = trình phát đang dùng cho đọc tin)
+  const chaptersOf = (g) => ((g.audio || {}).chapters || []);
+  const chapterStart = (g, id) => (chaptersOf(g).find((c) => c.article_id === id) || {}).start;
+
+  function digestMeta(g) {
+    const fi = g.focus_items || [];
+    const words = [g.intro, ...g.items.map((i) => i.text), ...fi.map((i) => i.text), g.outro].join(" ").split(/\s+/).length;
+    const mins = Math.max(1, Math.round(g.audio ? g.audio.duration_s / 60 : words / 150));
+    const n = g.items.length + fi.length;
+    return g.kind === "weekly" ? `${g.items.length} phần · ${mins} phút` : `${n} tin · ${mins} phút · ${g.audio ? `giọng ${g.audio.voice || "tự nhiên"}` : "giọng máy"}`;
   }
-  function openStory(id) {
-    state.category = "_stories";
-    state.story = id;
-    state.shown = PAGE;
-    render();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+  // id dạng "dg:…" để không nhầm với file giọng đọc của từng tin
+  function digestQueue(g) {
+    const q = [{ id: `dg:${g.id}-intro`, title: g.title, text: `${g.title}. ${g.intro}` }];
+    g.items.forEach((it, k) => q.push({ id: `dg:${it.article_id}`, title: `${k + 1}. ${it.headline}`, text: `${it.headline}. ${it.text}` }));
+    (g.focus_items || []).forEach((it, k) => q.push({
+      id: `dg:${it.article_id}`, title: `${g.focus_title}: ${it.headline}`,
+      text: `${k === 0 ? `Tiếp theo là ${g.focus_title}. ` : ""}${it.headline}. ${it.text}`,
+    }));
+    if (g.outro) q.push({ id: `dg:${g.id}-outro`, title: "Kết thúc bản tin", text: g.outro });
+    return q;
   }
-  async function renderStories() {
-    const container = $("#list");
-    const list = (state.data.stories || []);
-    $("#btn-more").hidden = true;
-    $("#btn-play-all").disabled = true;
-    container.innerHTML = "";
-    if (!state.story) {
-      $("#count").textContent = `${list.length} dòng sự kiện`;
-      if (!list.length) { container.innerHTML = '<p class="empty">Chưa có sự kiện kéo dài nào (cần ít nhất 3 tin trong 2 ngày).</p>'; return; }
-      container.append(el("p", "muted small story-intro", "Các sự kiện diễn biến nhiều ngày, gom theo thời gian. Bấm để xem từ đầu đến nay."));
-      list.forEach((s) => {
-        const b = el("button", "story-card");
-        b.type = "button";
-        b.append(el("span", "story-name", `${s.focus && state.data.focus ? `${state.data.focus.icon} ` : ""}${s.name}`),
-          el("span", "muted small", `${s.count} tin · mới nhất ${timeAgo(s.last)}`));
-        b.onclick = () => openStory(s.id);
-        container.append(b);
-      });
-      return;
+  const ttsDigest = (g) => (TTS.queue[0] || {}).id === `dg:${g.id}-intro`;
+  function digestPlaying(g) { return pod.g === g ? !audio.paused : ttsDigest(g) && TTS.state === "playing"; }
+
+  function toggleDigest(g) {
+    if (pod.g === g) return audio.paused ? audio.play().catch(() => {}) : audio.pause();
+    if (ttsDigest(g)) return TTS.toggle();
+    playDigest(g);
+  }
+  // articleId: nghe từ tin đó; không có podcast (hoặc useVoice) thì đọc bằng giọng máy
+  function playDigest(g, articleId, useVoice) {
+    if (!g.audio || g.audioBad || useVoice) {
+      const q = digestQueue(g);
+      return startPlayback(q, Math.max(0, q.findIndex((x) => x.id === `dg:${articleId}`)));
     }
-    const full = (await loadStories()).find((s) => s.id === state.story);
-    if (state.category !== "_stories") return; // người dùng đã chuyển mục khi đang tải
-    container.innerHTML = "";
-    const back = el("button", "linklike story-back", "← Tất cả dòng sự kiện");
-    back.type = "button";
-    back.onclick = () => { state.story = null; render(); };
-    container.append(back);
-    if (!full) { container.append(el("p", "empty", "Không tải được dòng thời gian này.")); return; }
-    $("#count").textContent = `${full.count} tin`;
-    container.append(el("h2", "story-title", full.name),
-      el("p", "muted small", `${full.count} tin trong ${full.days} ngày · từ ${fmtDay(full.first.slice(0, 10))} đến ${fmtDateTime(full.last)}`));
-    const ol = el("ol", "tl");
-    let lastDay = "";
-    [...full.items].reverse().forEach((a) => {
-      const day = new Date(a.published_at).toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit" });
-      if (day !== lastDay) { ol.append(el("li", "tl-day", day)); lastDay = day; }
-      const li = el("li", "tl-item");
-      const meta = el("div", "tl-meta muted small", `${fmtTime(a.published_at)} · ${flag(srcOf(a.source_id).country)} ${srcOf(a.source_id).name}`);
-      const t = el("a", "tl-title", a.title_vi);
-      t.href = safeUrl(a.url); t.target = "_blank"; t.rel = "noopener noreferrer";
-      li.append(meta, t, el("p", "tl-sum", a.summary_vi));
-      ol.append(li);
+    TTS.stop(); // không đọc chồng hai giọng
+    if (pod.g !== g) {
+      pod.g = g;
+      audio.src = g.audio.file;
+      audio.dataset.src = g.audio.file;
+    }
+    audio.defaultPlaybackRate = audio.playbackRate = TTS.rate;
+    const start = articleId ? chapterStart(g, articleId) : undefined;
+    // gọi play() ngay trong lần bấm (điện thoại chặn phát nhạc nếu gọi muộn), rồi mới nhảy tới đoạn cần nghe
+    audio.play().catch(() => {});
+    if (start !== undefined) seekTo(start);
+    syncPlayer();
+  }
+  function seekTo(t) {
+    const g = pod.g;
+    seekablePodcast().then(() => {
+      if (pod.g !== g) return;
+      const go = () => { audio.currentTime = Math.max(0, Math.min(t, (audio.duration || 1e9) - 1)); };
+      if (audio.readyState >= 1) go(); else audio.addEventListener("loadedmetadata", go, { once: true });
     });
-    container.append(ol);
+  }
+  function closePodcast() {
+    if (!pod.g) return;
+    audio.pause();
+    pod.g = null;
+    syncPlayer();
   }
 
-  /* ── Danh sách ── */
-  function render() {
-    if (!state.data) return;
-    let { base, list } = applyFilters();
-    const isSpecial = state.category.startsWith("_");
-    if (!isSpecial && state.category !== "all" && !base.some((a) => a.category === state.category)) {
-      state.category = "all";
-      ({ base, list } = applyFilters());
+  // Cloudflare Pages không trả từng đoạn file (Range) nên trình duyệt không tua được file MP3 trên trang.
+  // Tải trọn file podcast một lần (vài MB) rồi phát từ bộ nhớ: tua và nhảy theo mục lục đều được.
+  const podBlobs = {};
+  function seekablePodcast() {
+    const file = audio.dataset.src;
+    if (!file) return Promise.resolve();
+    if (!podBlobs[file]) {
+      podBlobs[file] = fetch(file).then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); }).then((b) => URL.createObjectURL(b));
+      podBlobs[file].catch(() => { delete podBlobs[file]; });
     }
-    renderChips(state.category === "_saved" ? base : applyFiltersBaseForChips());
-    renderMarket();
-    document.body.classList.toggle("view-stories", state.category === "_stories");
-    if (state.category === "_stories") { state.visible = []; renderStories(); return; }
-    state.visible = list;
-
-    const container = $("#list");
-    container.innerHTML = "";
-    $("#count").textContent = `${list.length} tin`;
-    $("#btn-play-all").disabled = !list.length;
-    if (!list.length) {
-      const msg = {
-        _saved: "Chưa lưu tin nào. Bấm 🔖 trên thẻ tin để lưu.",
-        _watch: "Chưa có tin nào khớp từ khoá theo dõi.",
-        _new: "Không có tin mới từ lần trước.",
-        _focus: "Chưa có tin thuộc mục này trong 3 ngày gần nhất.",
-      }[state.category] || "Không có tin phù hợp.";
-      container.innerHTML = `<p class="empty">${msg}</p>`;
-      $("#btn-more").hidden = true;
-      return;
-    }
-    const frag = document.createDocumentFragment();
-    list.slice(0, state.shown).forEach((a, i) => frag.appendChild(cardNode(a, i)));
-    container.appendChild(frag);
-    const more = $("#btn-more");
-    more.hidden = list.length <= state.shown;
-    more.textContent = `Xem thêm (${list.length - state.shown} tin)`;
-    highlightReading();
+    return podBlobs[file].then((url) => {
+      if (audio.dataset.src !== file || audio.src === url) return;
+      const t = audio.currentTime, playing = !audio.paused;
+      audio.src = url;
+      return new Promise((done) => audio.addEventListener("loadedmetadata", () => { audio.currentTime = t; if (playing) audio.play().catch(() => {}); done(); }, { once: true }));
+    }).catch(() => {});
+  }
+  function curChapter() {
+    const list = pod.g ? chaptersOf(pod.g) : [];
+    let i = -1;
+    list.forEach((c, k) => { if (c.start <= audio.currentTime + 0.3) i = k; });
+    return { list, i };
+  }
+  function jumpChapter(step) {
+    const { list, i } = curChapter();
+    const c = list[i + step];
+    if (c) seekTo(c.start); else if (step < 0) seekTo(0);
   }
 
-  function applyFiltersBaseForChips() {
-    // số đếm trên các chip chủ đề dựa trên danh sách sau tìm kiếm
-    const q = norm(state.query.trim());
-    if (!q) return state.articles;
-    return state.articles.filter((a) => norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig}`).includes(q));
+  function initPodcast() {
+    audio.addEventListener("play", () => { TTS.stop(); seekablePodcast(); bindMediaKeys(); syncPlayer(); });
+    ["pause", "timeupdate", "loadedmetadata"].forEach((ev) => audio.addEventListener(ev, syncPlayer));
+    audio.addEventListener("ended", () => { audio.currentTime = 0; closePodcast(); });
+    audio.addEventListener("error", () => {
+      const g = pod.g;
+      if (!g || !audio.getAttribute("src")) return;
+      g.audioBad = true; // file MP3 chưa có hoặc lỗi → đọc bằng giọng máy
+      pod.g = null;
+      toast("Chưa tải được podcast, chuyển sang giọng máy");
+      playDigest(g);
+    });
   }
 
-  function cardNode(a, i) {
-    const cats = state.data.categories || {};
-    const src = srcOf(a.source_id);
-    const node = $("#tpl-card").content.firstElementChild.cloneNode(true);
-    node.dataset.id = a.id;
-    if (i === 0 && state.sort === "hot" && state.category === "all" && !state.query) node.classList.add("lead");
-    if (state.read.has(a.id)) node.classList.add("is-read");
-    $(".flag", node).textContent = flag(src.country);
-    $(".source", node).textContent = src.name;
-    $(".label", node).textContent = src.label || "";
-    const t = $(".time", node);
-    t.dateTime = a.published_at;
-    t.textContent = timeAgo(a.published_at);
-    t.title = fmtDateTime(a.published_at);
-    if (isNew(a)) $(".tag-new", node).hidden = false;
-    const hit = watchHit(a);
-    if (hit) { const w = $(".tag-watch", node); w.hidden = false; w.textContent = `⭐ ${hit}`; node.classList.add("watched"); }
-    if (a.importance >= 8) $(".tag-hot", node).hidden = false;
-    if (a.focus && state.data.focus) {
-      const t = $(".tag-focus", node);
-      t.hidden = false;
-      t.textContent = `${state.data.focus.icon || ""} ${state.data.focus.name}`.trim();
-    }
-    $(".title", node).textContent = a.title_vi;
-    if (src.lang && src.lang !== "vi" && a.title_orig) $(".orig", node).textContent = a.title_orig;
-    $(".summary", node).textContent = a.summary_vi;
-    if (a.related && a.related.length) {
-      const box = $(".related-links", node);
-      a.related.forEach((r, k) => {
-        if (k) box.append(" · ");
-        const link = document.createElement("a");
-        const rs = srcOf(r.source_id);
-        link.textContent = `${flag(rs.country)} ${rs.name}`;
-        link.href = safeUrl(r.url);
-        link.title = r.title_orig || "";
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        box.appendChild(link);
-      });
-      $(".related", node).hidden = false;
-    }
-    if (a.perspectives) {
-      $(".persp", node).hidden = false;
-      $(".persp-text", node).textContent = a.perspectives;
-    }
-    const story = a.story && (state.data.stories || []).find((s) => s.name === a.story || s.id === a.story.toLowerCase().replace(/[–—]/g, "-").split(/\s+/).join(" "));
-    if (story) {
-      const p = $(".story-tag", node);
-      p.hidden = false;
-      const b = $(".story-btn", p);
-      b.textContent = `🕒 ${story.name} · ${story.count} tin`;
-      b.onclick = () => openStory(story.id);
-    }
-    $(".cat", node).textContent = cats[a.category] || a.category;
-    $(".kw", node).textContent = (a.keywords || []).slice(0, 3).join(" · ");
-    const orig = $(".btn-orig", node);
-    orig.href = safeUrl(a.url);
-    orig.addEventListener("click", () => markRead(a.id));
-    $(".btn-listen", node).onclick = () => playFrom(i);
-    const save = $(".btn-save", node);
-    const syncSave = () => {
-      const on = !!state.saved[a.id];
-      save.setAttribute("aria-pressed", String(on));
-      save.title = on ? "Bỏ lưu" : "Lưu tin";
-    };
-    syncSave();
-    save.onclick = () => {
-      if (state.saved[a.id]) { delete state.saved[a.id]; toast("Đã bỏ lưu"); } else { state.saved[a.id] = a; toast("Đã lưu tin 🔖"); }
-      store.set(LS.saved, state.saved);
-      syncSave();
-      if (state.category === "_saved") render(); else renderChips(applyFiltersBaseForChips());
-    };
-    $(".btn-share", node).onclick = () => share(a);
-    return node;
+  function tocButton(g, it, n) {
+    const t = g.audioBad ? undefined : chapterStart(g, it.article_id);
+    return h("li", null, h("button", { type: "button", "data-ch": it.article_id, title: "Nghe từ tin này", onclick: () => playDigest(g, it.article_id) },
+      h("span", null, t !== undefined ? fmtDur(t) : n ? String(n) : "Nghe"), h("span", null, it.headline)));
   }
 
-  async function share(a) {
-    const url = safeUrl(a.url);
-    const text = `${a.title_vi}\n\n${a.summary_vi}`;
-    if (navigator.share) {
-      try { await navigator.share({ title: a.title_vi, text, url }); } catch { /* người dùng huỷ */ }
-      return;
-    }
-    try {
-      await navigator.clipboard.writeText(`${a.title_vi}\n${a.summary_vi}\n${url}`);
-      toast("Đã chép tin vào bộ nhớ tạm");
-    } catch { toast("Không chia sẻ được trên trình duyệt này"); }
+  function viewListen(id) {
+    const list = state.data.digests || [];
+    const g = id ? list.find((x) => x.id === id) : list.find((x) => x.kind !== "weekly") || list[0];
+    state.visible = [];
+    const quick = [["Tin nổi bật", (a) => a.importance >= 7], ...(focus().name ? [[focus().name, (a) => a.focus]] : []),
+      ...["thoi-su", "the-gioi", "kinh-te", "cong-nghe"].filter((k) => (state.data.categories || {})[k]).map((k) => [catName(k), (a) => a.category === k])];
+    const rail = h("aside.rail", null,
+      h("section", null, bhead("Nghe theo mục"), h("p.muted.small", null, "Đọc liên tục 20 tin nổi bật nhất của mỗi mục."),
+        h("div.tags", null, quick.map(([label, fn]) => h("button.tag", { type: "button", onclick: () => startPlayback(sortHot(state.articles.filter(fn)).slice(0, 20).map(speechItem), 0) }, icon("play"), label)))),
+      list.length > 1 ? h("section", null, bhead("Bản tin trước"), h("div.events", null, list.filter((x) => x !== g).map((x) => h("a", { href: `#/nghe/${x.id}` },
+        h("span", null, h("b", null, x.title), h("span.muted.small", null, digestMeta(x))), icon("right"))))) : null);
+    const head = h("div.page-head", null, h("h1", null, "Nghe tin"));
+    if (!g) return [head, h("div.cols", null, h("div.empty", null, id ? "Bản tin này không còn trên trang." : "Chưa có bản tin nào."), rail)];
+    cur.title = g.title;
+    const seek = h("input", { type: "range", id: "deck-seek", min: 0, max: 1000, value: 0, "aria-label": "Tua bản tin", "data-pod": g.id });
+    seek.oninput = () => { seek.dataset.drag = "1"; $("#deck-now").textContent = fmtDur(seek.value / 1000 * g.audio.duration_s); };
+    seek.onchange = () => { delete seek.dataset.drag; const t = seek.value / 1000 * g.audio.duration_s; if (pod.g !== g) playDigest(g); seekTo(t); };
+    const skip = (s) => () => { if (pod.g === g) seekTo(audio.currentTime + s); };
+    const deck = h("section.deck", { "aria-label": g.title }, h("h2", null, g.title), h("p.muted.small", null, digestMeta(g)),
+      g.audio ? h("div.seek", null, h("span", { id: "deck-now" }, "0:00"), seek, h("span", null, fmtDur(g.audio.duration_s))) : null,
+      h("div.deck-ctrl", null, g.audio ? h("button.icon-btn", { type: "button", onclick: skip(-15), "aria-label": "Lùi 15 giây" }, "−15s") : null,
+        h("button.round", { type: "button", "data-pod": g.id, "aria-label": `Nghe ${g.title}`, onclick: () => toggleDigest(g) }, icon("play")),
+        g.audio ? h("button.icon-btn", { type: "button", onclick: skip(15), "aria-label": "Tới 15 giây" }, "+15s") : null),
+      g.audio ? h("div.deck-links", null, h("a.link", { href: g.audio.file, download: `${g.id}.mp3` }, icon("down"), "Tải MP3"),
+        h("button.link", { type: "button", onclick: () => { closePodcast(); playDigest(g, null, true); } }, "Nghe bằng giọng máy")) : null);
+    const fi = g.focus_items || [];
+    const toc = h("ol.toc", null, g.items.map((it, k) => tocButton(g, it, k + 1)), fi.length ? h("li.toc-head", null, g.focus_title) : null, fi.map((it) => tocButton(g, it)));
+    const full = h("details.full", null, h("summary", null, "Đọc toàn văn bản tin"), h("p", null, g.intro),
+      [...g.items, ...fi].flatMap((it) => [h("h3", null, it.headline), h("p", null, it.text)]), g.outro ? h("p", null, g.outro) : null);
+    return [head, h("div.cols", null, h("div", null, deck, toc, full), rail)];
   }
 
   /* ── Đọc tin ── */
@@ -765,36 +791,39 @@
   function spokenTime(iso) {
     if (!iso) return "";
     const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", {
-      timeZone: "Asia/Ho_Chi_Minh", hour: "numeric", minute: "numeric", day: "numeric", month: "numeric", hourCycle: "h23",
+      timeZone: TZ, hour: "numeric", minute: "numeric", day: "numeric", month: "numeric", hourCycle: "h23",
     }).formatToParts(new Date(iso)).map((x) => [x.type, x.value]));
     return `lúc ${+p.hour} giờ ${+p.minute ? +p.minute + " " : ""}ngày ${+p.day} tháng ${+p.month}`;
   }
-
   function speechItem(a) {
-    const src = srcOf(a.source_id);
     const others = (a.related || []).map((r) => srcOf(r.source_id).name).filter(Boolean);
     const also = others.length ? ` Cùng đưa tin: ${others.join(", ")}.` : "";
     const when = spokenTime(a.published_at);
-    return { id: a.id, title: a.title_vi, text: `Tin từ ${src.name}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi}${also}` };
+    return { id: a.id, title: a.title_vi, text: `Tin từ ${srcOf(a.source_id).name}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi}${also}` };
   }
-
   function startPlayback(queue, start) {
-    if (!podAudio().paused) podAudio().pause();
+    closePodcast();
+    if (!queue.length) return toast("Chưa có tin để đọc");
     if (!TTS.available) return toast("Trình duyệt này không hỗ trợ đọc văn bản");
-    const natural = TTS.server && TTS.natural;
-    if (!TTS.voice && !natural) toast("Máy chưa có giọng tiếng Việt — xem hướng dẫn trong Cài đặt ⚙");
+    if (!TTS.voice && !(TTS.server && TTS.natural)) toast("Máy chưa có giọng tiếng Việt, xem hướng dẫn trong Cài đặt");
+    bindMediaKeys();
     TTS.playList(queue, start);
   }
-
   function playFrom(i) { startPlayback(state.visible.map(speechItem), i); }
 
   function highlightReading() {
-    const cur = TTS.current();
-    document.querySelectorAll(".card.reading").forEach((c) => c.classList.remove("reading"));
-    if (cur && TTS.state !== "idle") document.querySelector(`.card[data-id="${cur.id}"]`)?.classList.add("reading");
+    const c = TTS.state !== "idle" ? TTS.current() : null;
+    $$(".reading").forEach((e) => e.classList.remove("reading"));
+    $$('[data-act="listen"]').forEach((b) => {
+      const on = c && b.dataset.id === c.id;
+      setIcon(b, on && TTS.state === "playing" ? "pause" : "listen");
+      const t = $("span", b);
+      if (t) t.textContent = on ? (TTS.state === "playing" ? "Tạm dừng" : "Nghe tiếp") : "Nghe";
+    });
+    if (c) $$(`[data-id="${CSS.escape(c.id)}"]`).forEach((e) => { if (e.dataset.act === undefined) e.classList.add("reading"); });
   }
 
-  /* Giữ màn hình sáng khi đang đọc (đa số điện thoại dừng đọc khi tắt màn hình) */
+  /* Giữ màn hình sáng khi đang đọc bằng giọng máy (đa số điện thoại dừng đọc khi tắt màn hình) */
   let wakeLock = null;
   async function syncWakeLock() {
     const want = TTS.state === "playing" && store.get(LS.wake, true) && "wakeLock" in navigator;
@@ -809,43 +838,180 @@
     } catch { wakeLock = null; }
   }
 
-  function syncMediaSession(cur) {
+  /* Nút điều khiển trên màn hình khoá / tai nghe */
+  function bindMediaKeys() {
+    if (!("mediaSession" in navigator)) return;
+    const set = (k, fn) => { try { navigator.mediaSession.setActionHandler(k, fn); } catch { /* không hỗ trợ */ } };
+    set("play", () => (pod.g ? audio.play() : TTS.resume()));
+    set("pause", () => (pod.g ? audio.pause() : TTS.pause()));
+    set("nexttrack", () => (pod.g ? jumpChapter(1) : TTS.next()));
+    set("previoustrack", () => (pod.g ? jumpChapter(-1) : TTS.prev()));
+  }
+  let lastMeta = "";
+  function syncMediaSession(title, playing) {
     if (!("mediaSession" in navigator)) return;
     try {
-      if (cur) navigator.mediaSession.metadata = new MediaMetadata({ title: cur.title, artist: "Tin Mới", artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
-      navigator.mediaSession.playbackState = TTS.state === "playing" ? "playing" : TTS.state === "paused" ? "paused" : "none";
+      if (title && title !== lastMeta) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Tin Mới", artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
+      lastMeta = title;
+      navigator.mediaSession.playbackState = title ? (playing ? "playing" : "paused") : "none";
     } catch { /* không hỗ trợ */ }
   }
 
-  let lastScrolled = null;
-  TTS.onChange((t) => {
-    const cur = t.current();
-    $("#player").hidden = t.state === "idle" || !cur;
-    document.body.classList.toggle("has-player", t.state !== "idle" && !!cur);
-    if (cur) {
-      $("#player-title").textContent = cur.title;
-      $("#player-pos").textContent = `${t.idx + 1}/${t.queue.length}`;
-      $("#player-state").textContent = t.loading ? "Đang tải giọng…" : t.mode === "audio" ? `🎙 ${t.serverVoice || "Giọng tự nhiên"}` : "Đang đọc";
-      if (lastScrolled !== cur.id) {
-        lastScrolled = cur.id;
-        const el = document.querySelector(`.card[data-id="${cur.id}"]`);
-        if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); markRead(cur.id); }
+  /* ── Trình phát chung cho podcast và đọc tin ── */
+  function syncPlayer() {
+    const c = TTS.current(), tts = TTS.state !== "idle" && !!c, on = !!pod.g || tts;
+    $("#player").hidden = !on;
+    document.body.classList.toggle("has-player", on);
+    let title = "", playing = false, chapterId = null;
+    if (pod.g) {
+      const { list, i } = curChapter();
+      const total = audio.duration || pod.g.audio.duration_s || 1;
+      playing = !audio.paused;
+      title = i >= 0 && list[i].article_id ? list[i].title : pod.g.title;
+      chapterId = i >= 0 ? list[i].article_id : null;
+      $("#player-state").textContent = pod.g.title;
+      $("#player-pos").textContent = `· ${fmtDur(audio.currentTime)}`;
+      $("#player-prog").style.transform = `scaleX(${Math.min(1, audio.currentTime / total)})`;
+    } else if (tts) {
+      playing = TTS.state === "playing";
+      title = c.title;
+      if (c.id.startsWith("dg:")) chapterId = c.id.slice(3);
+      $("#player-state").textContent = TTS.loading ? "Đang tải giọng…" : TTS.mode === "audio" ? `Giọng ${TTS.serverVoice || "tự nhiên"}` : "Giọng máy";
+      $("#player-pos").textContent = `· ${TTS.idx + 1}/${TTS.queue.length}`;
+      $("#player-prog").style.transform = `scaleX(${(TTS.idx + 1) / TTS.queue.length})`;
+    }
+    $("#player-title").textContent = title;
+    setIcon($("#p-toggle"), playing ? "pause" : "play");
+    $("#p-toggle").setAttribute("aria-label", playing ? "Tạm dừng" : "Tiếp tục");
+    $("#p-rate").textContent = `${TTS.rate.toFixed(1)}×`;
+    $$("button[data-pod]").forEach((b) => {
+      const g = (state.data?.digests || []).find((x) => x.id === b.dataset.pod);
+      setIcon(b, g && digestPlaying(g) ? "pause" : "play");
+      if (g) b.setAttribute("aria-label", `${digestPlaying(g) ? "Tạm dừng" : "Nghe"} ${g.title}`);
+    });
+    $$("[data-ch]").forEach((b) => b.classList.toggle("on", !!chapterId && b.dataset.ch === chapterId));
+    const seek = $("#deck-seek");
+    if (seek && pod.g && seek.dataset.pod === pod.g.id && !seek.dataset.drag) {
+      seek.value = 1000 * audio.currentTime / (audio.duration || pod.g.audio.duration_s || 1);
+      $("#deck-now").textContent = fmtDur(audio.currentTime);
+    }
+    syncMediaSession(title, playing);
+  }
+
+  let lastItem = null, lastTouch = 0;
+  TTS.onChange(() => {
+    const c = TTS.current();
+    syncPlayer();
+    highlightReading();
+    if (c && c.id !== lastItem) {
+      lastItem = c.id;
+      if (state.byId.has(c.id)) {
+        markRead(c.id);
+        // cuộn theo tin đang đọc, trừ khi người dùng đang tự cuộn
+        const e = Date.now() - lastTouch > 8000 && $(`article[data-id="${CSS.escape(c.id)}"]:not(.story-page)`);
+        if (e) e.scrollIntoView({ behavior: "smooth", block: "center" });
       }
     }
-    $("#p-toggle").textContent = t.state === "paused" ? "▶" : "⏸";
-    $("#p-toggle").setAttribute("aria-label", t.state === "paused" ? "Tiếp tục" : "Tạm dừng");
-    $("#p-rate").textContent = `${t.rate.toFixed(1)}×`;
-    highlightReading();
+    if (!c) lastItem = null;
     fillVoices();
     syncWakeLock();
-    syncMediaSession(cur);
   });
-  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") syncWakeLock(); });
+
+  function setRate(r) {
+    TTS.setRate(r);
+    audio.defaultPlaybackRate = audio.playbackRate = r;
+    $("#p-rate").textContent = `${r.toFixed(1)}×`;
+  }
+
+  /* ── Nút nghe / lưu / chia sẻ trên từng tin ── */
+  async function share(a) {
+    const url = safeUrl(a.url);
+    if (navigator.share) {
+      try { await navigator.share({ title: a.title_vi, text: `${a.title_vi}\n\n${a.summary_vi}`, url }); } catch { /* người dùng huỷ */ }
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(`${a.title_vi}\n${a.summary_vi}\n${url}`);
+      toast("Đã chép tin vào bộ nhớ tạm");
+    } catch { toast("Không chia sẻ được trên trình duyệt này"); }
+  }
+  function toggleSave(a) {
+    const on = !state.saved[a.id];
+    if (on) state.saved[a.id] = a; else delete state.saved[a.id];
+    store.set(LS.saved, state.saved);
+    toast(on ? "Đã lưu vào mục Của tôi" : "Đã bỏ lưu");
+    if (cur.name === "me" && cur.redraw) cur.redraw();
+    $$(`[data-act="save"][data-id="${CSS.escape(a.id)}"]`).forEach((b) => {
+      b.setAttribute("aria-pressed", String(on));
+      b.title = on ? "Đã lưu" : "Lưu";
+      const t = $("span", b);
+      if (t) t.textContent = b.title;
+    });
+  }
+  function onAct(e) {
+    const b = e.target.closest("[data-act]");
+    if (!b) return;
+    const a = state.byId.get(b.dataset.id) || state.saved[b.dataset.id];
+    if (!a) return;
+    if (b.dataset.act === "save") return toggleSave(a);
+    if (b.dataset.act === "share") return share(a);
+    const c = TTS.current();
+    if (c && c.id === a.id && TTS.state !== "idle") return TTS.toggle();
+    lastTouch = Date.now();
+    playFrom(Math.max(0, state.visible.findIndex((x) => x.id === a.id)));
+  }
+
+  /* ── Điều hướng ── */
+  const ROUTES = {
+    "": ["home", viewHome, "Tin Mới"], "tat-ca": ["all", viewAll, "Mới nhất"], muc: ["muc", viewMenu, "Chuyên mục"],
+    "xang-dau": ["focus", viewFocus, "Xăng dầu"], tin: ["article", viewArticle], "su-kien": ["stories", viewStories, "Dòng sự kiện"],
+    nghe: ["nghe", viewListen, "Nghe tin"], "cua-toi": ["me", viewMe, "Của tôi"], "chua-xem": ["new", viewNew, "Tin chưa xem"], tim: ["search", viewSearch, "Tìm kiếm"],
+  };
+  const views = new Map();   // địa chỉ → trạng thái trang (chỗ đang cuộn, sắp xếp, ngày…) để Quay lại đúng chỗ
+  let cur = { name: "", hash: "", key: "", vs: {} };
+  let byLink = false, depth = 0, seq = 0;
+
+  function goBack() { if (depth > 1) history.back(); else location.hash = "#/"; }
+
+  async function route() {
+    if (!state.data) return;
+    const hash = location.hash.startsWith("#/") ? location.hash : "#/";
+    const [path, qs] = hash.slice(2).split("?");
+    const [head, arg] = path.split("/").map((s) => { try { return decodeURIComponent(s); } catch { return s; } });
+    const key = path;
+    if (cur.key !== undefined && cur.name) cur.vs.y = window.scrollY;
+    const fresh = byLink || !views.has(key);
+    byLink = false;
+    if (fresh) views.set(key, {});
+    depth++;
+    let [name, view, title] = ROUTES[head] || ["lost", viewLost, "Không tìm thấy"];
+    if (head === "muc" && arg) { name = "cat"; view = viewCat; title = catName(arg); }
+    if (head === "su-kien" && arg) { name = "story"; view = viewStory; }
+    const mine = cur = { name, hash, key, vs: views.get(key), title };
+    const my = ++seq;
+    $("#to-top").hidden = true;
+    $("#top").classList.remove("up");
+    let out = view(arg, new URLSearchParams(qs || ""));
+    if (out instanceof Promise) {
+      $("#view").replaceChildren(h("div.skeleton.big"), h("div.skeleton"), h("div.skeleton"));
+      out = await out;
+      if (my !== seq) return; // đã chuyển sang trang khác trong lúc tải
+    }
+    $("#view").replaceChildren(...[out].flat().filter(Boolean));
+    document.title = mine.title && name !== "home" ? `${mine.title} | Tin Mới` : "Tin Mới";
+    syncNav();
+    syncPlayer();
+    highlightReading();
+    window.scrollTo(0, fresh ? 0 : mine.vs.y || 0);
+    if (depth > 1) $("#view").focus({ preventScroll: true });
+    if (mine.after) mine.after();
+  }
 
   /* ── Cài đặt ── */
   function applyPrefs() {
     document.documentElement.dataset.font = store.get(LS.font, "m");
     document.documentElement.dataset.theme = store.get(LS.theme, "auto");
+    $('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
   }
 
   function fillVoices() {
@@ -865,39 +1031,12 @@
     const natural = TTS.voices.some((v) => /natural|online|neural|google/i.test(v.name));
     const desktop = !/android|iphone|ipad|mobile/i.test(navigator.userAgent);
     hint.hidden = natural || !desktop;
-    hint.textContent = "Mẹo: mở trang bằng trình duyệt Microsoft Edge để có giọng Hoài My tự nhiên (giống podcast) cho mọi tin.";
+    hint.textContent = "Mẹo: mở trang bằng trình duyệt Microsoft Edge để giọng máy tự nhiên hơn.";
     TTS.voices.forEach((v) => {
-      const o = document.createElement("option");
-      o.value = v.voiceURI;
-      o.textContent = `${v.name}${v.localService ? "" : " (online)"}`;
+      const o = h("option", { value: v.voiceURI }, `${v.name}${v.localService ? "" : " (online)"}`);
       if (TTS.voice && v.voiceURI === TTS.voice.voiceURI) o.selected = true;
       sel.appendChild(o);
     });
-  }
-
-  function renderWatchList() {
-    const box = $("#kw-list");
-    box.innerHTML = "";
-    if (!state.watch.length) { box.innerHTML = '<span class="muted small">Chưa có từ khoá.</span>'; return; }
-    state.watch.forEach((k) => {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "chip kw-chip";
-      b.textContent = `${k} ✕`;
-      b.title = "Bỏ theo dõi";
-      b.onclick = () => { state.watch = state.watch.filter((x) => x !== k); store.set(LS.watch, state.watch); renderWatchList(); render(); };
-      box.appendChild(b);
-    });
-  }
-
-  function addWatch() {
-    const inp = $("#kw-input");
-    const vals = inp.value.split(",").map((s) => s.trim()).filter(Boolean);
-    vals.forEach((v) => { if (!state.watch.some((x) => norm(x) === norm(v))) state.watch.push(v); });
-    store.set(LS.watch, state.watch);
-    inp.value = "";
-    renderWatchList();
-    render();
   }
 
   function renderSystem() {
@@ -908,115 +1047,107 @@
       `Lần chạy gần nhất: ${fmtDateTime(d.updated_at)} · lấy ${r.fetched ?? "?"} tin, mới ${r.new ?? "?"}, ` +
       `tóm tắt ${r.summarized ?? "?"} · ${r.duration_s ?? "?"} giây · AI: ${r.provider ?? "?"}` +
       (errs.length ? ` · ${errs.length} nguồn lỗi` : " · mọi nguồn hoạt động");
-    const ul = $("#source-list");
-    ul.innerHTML = "";
-    Object.entries(d.sources || {}).forEach(([id, s]) => {
+    $("#source-list").replaceChildren(...Object.entries(d.sources || {}).map(([id, s]) => {
       const st = (d.source_status || {})[id];
-      const li = document.createElement("li");
-      li.className = st?.error ? "bad" : "";
-      li.textContent = `${flag(s.country)} ${s.name}`;
-      const sp = document.createElement("span");
-      sp.textContent = st ? (st.error ? `lỗi: ${st.error}` : `${st.count} tin`) : "–";
-      li.appendChild(sp);
-      ul.appendChild(li);
-    });
+      return h(st?.error ? "li.bad" : "li", null, s.name, h("span", null, st ? (st.error ? `lỗi: ${st.error}` : `${st.count} tin`) : "–"));
+    }));
   }
 
+  function openSettings() {
+    fillVoices();
+    $("#set-rate").value = TTS.rate;
+    $("#rate-val").textContent = `${TTS.rate.toFixed(1)}×`;
+    $("#set-font").value = store.get(LS.font, "m");
+    $("#set-theme").value = store.get(LS.theme, "auto");
+    $("#set-wake").checked = store.get(LS.wake, true);
+    $("#natural-row").hidden = !TTS.server;
+    $("#set-natural").checked = TTS.natural;
+    $("#natural-name").textContent = TTS.serverVoice || "giọng tự nhiên";
+    $("#settings").showModal();
+  }
   function initSettings() {
     const dlg = $("#settings");
-    $("#btn-settings").onclick = () => {
-      fillVoices();
-      $("#set-rate").value = TTS.rate;
-      $("#rate-val").textContent = `${TTS.rate.toFixed(1)}×`;
-      $("#set-font").value = store.get(LS.font, "m");
-      $("#set-theme").value = store.get(LS.theme, "auto");
-      $("#set-wake").checked = store.get(LS.wake, true);
-      $("#natural-row").hidden = !TTS.server;
-      $("#set-natural").checked = TTS.natural;
-      $("#natural-name").textContent = TTS.serverVoice || "giọng tự nhiên";
-      renderWatchList();
-      dlg.showModal();
-    };
+    $("#btn-settings").onclick = openSettings;
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); }); // chạm ra ngoài để đóng
     $("#set-voice").onchange = (e) => TTS.setVoice(e.target.value);
-    $("#set-rate").oninput = (e) => {
-      const r = parseFloat(e.target.value);
-      TTS.setRate(r);
-      $("#rate-val").textContent = `${r.toFixed(1)}×`;
-      $("#p-rate").textContent = `${r.toFixed(1)}×`;
-    };
+    $("#set-rate").oninput = (e) => { const r = parseFloat(e.target.value); setRate(r); $("#rate-val").textContent = `${r.toFixed(1)}×`; };
     $("#set-font").onchange = (e) => { store.set(LS.font, e.target.value); applyPrefs(); };
     $("#set-theme").onchange = (e) => { store.set(LS.theme, e.target.value); applyPrefs(); };
     $("#set-wake").onchange = (e) => { store.set(LS.wake, e.target.checked); syncWakeLock(); };
     $("#set-natural").onchange = (e) => TTS.setNatural(e.target.checked);
-    $("#kw-add").onclick = addWatch;
-    $("#kw-input").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); addWatch(); } });
-    $("#btn-test-voice").onclick = () => TTS.playList([{ id: "_test", title: "Nghe thử", text: "Xin chào. Đây là giọng đọc tin tức tiếng Việt của Tin Mới." }]);
+    $("#btn-test-voice").onclick = () => startPlayback([{ id: "_test", title: "Nghe thử", text: "Xin chào. Đây là giọng đọc tin tức tiếng Việt của Tin Mới." }], 0);
   }
 
   /* ── Phím tắt ── */
+  const stopAll = () => { closePodcast(); TTS.stop(); };
+  const toggleAll = () => (pod.g ? toggleDigest(pod.g) : TTS.toggle());
   function initKeys() {
     document.addEventListener("keydown", (e) => {
       const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable;
-      if ($("#settings").open) return;
-      if (e.key === "/" && !typing) { e.preventDefault(); $("#search").focus(); return; }
+      if ($("#settings").open || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === "/" && !typing) { e.preventDefault(); if (cur.name === "search") $("#search").focus(); else { byLink = true; location.hash = "#/tim"; } return; }
       if (typing) { if (e.key === "Escape") e.target.blur(); return; }
-      if (e.key === " ") {
+      const idle = TTS.state === "idle" && !pod.g;
+      if (e.key === " " && !e.target.closest("button, a, summary")) {
+        if (idle && !state.visible.length) return;
         e.preventDefault();
-        if (TTS.state === "idle") playFrom(0); else TTS.toggle();
-      } else if (e.key === "ArrowRight" && TTS.state !== "idle") { TTS.next(); }
-      else if (e.key === "ArrowLeft" && TTS.state !== "idle") { TTS.prev(); }
-      else if (e.key === "Escape") { TTS.stop(); }
+        if (idle) playFrom(0); else toggleAll();
+      } else if (idle) return;
+      else if (e.key === "ArrowRight") pod.g ? jumpChapter(1) : TTS.next();
+      else if (e.key === "ArrowLeft") pod.g ? jumpChapter(-1) : TTS.prev();
+      else if (e.key === "Escape") stopAll();
     });
   }
 
   /* ── Khởi động ── */
   function init() {
     applyPrefs();
+    matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", applyPrefs);
     initSettings();
     initPodcast();
     initKeys();
-    $("#sort").onchange = (e) => { state.sort = e.target.value; state.shown = PAGE; render(); };
-    $("#day").onchange = (e) => loadDay(e.target.value);
-    let timer;
-    $("#search").oninput = (e) => { clearTimeout(timer); timer = setTimeout(() => { state.query = e.target.value; state.shown = PAGE; render(); }, 200); };
-    $("#btn-play-all").onclick = () => playFrom(0);
-    $("#btn-more").onclick = () => { state.shown += PAGE; render(); };
-    $("#p-toggle").onclick = () => TTS.toggle();
-    $("#p-next").onclick = () => TTS.next();
-    $("#p-prev").onclick = () => TTS.prev();
-    $("#p-stop").onclick = () => TTS.stop();
-    const rates = [0.8, 1.0, 1.2, 1.4, 1.6, 1.8];
-    $("#p-rate").onclick = () => {
-      const next = rates.find((r) => r > TTS.rate + 0.05) || rates[0];
-      TTS.setRate(next);
-      $("#p-rate").textContent = `${next.toFixed(1)}×`;
-      toast(`Tốc độ đọc ${next.toFixed(1)}× (áp dụng từ câu sau)`);
-    };
-    const toTop = $("#to-top");
-    window.addEventListener("scroll", () => { toTop.hidden = window.scrollY < 900; }, { passive: true });
-    toTop.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
-    document.addEventListener("visibilitychange", () => {
-      // quay lại app sau thời gian dài → tải tin mới
-      if (document.visibilityState === "visible" && state.data && !state.day && TTS.state === "idle" &&
-          Date.now() - new Date(state.data.updated_at).getTime() > 30 * 60 * 1000) {
-        location.reload();
-      }
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#/"]');
+      if (!a) return onAct(e);
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (a.getAttribute("href") === location.hash || (a.getAttribute("href") === "#/" && cur.name === "home")) { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+      byLink = true;
     });
-    if ("mediaSession" in navigator) {
-      try {
-        navigator.mediaSession.setActionHandler("play", () => TTS.resume());
-        navigator.mediaSession.setActionHandler("pause", () => TTS.pause());
-        navigator.mediaSession.setActionHandler("nexttrack", () => TTS.next());
-        navigator.mediaSession.setActionHandler("previoustrack", () => TTS.prev());
-      } catch { /* không hỗ trợ */ }
-    }
+    $(".skip").onclick = (e) => { e.preventDefault(); $("#view").focus(); };
+    window.addEventListener("hashchange", route);
+
+    $("#p-toggle").onclick = toggleAll;
+    $("#p-next").onclick = () => (pod.g ? jumpChapter(1) : TTS.next());
+    $("#p-prev").onclick = () => (pod.g ? jumpChapter(-1) : TTS.prev());
+    $("#p-stop").onclick = stopAll;
+    $("#p-open").onclick = () => {
+      const c = TTS.current();
+      const id = pod.g ? curChapter().list[curChapter().i]?.article_id : c && c.id.replace(/^dg:/, "");
+      const to = id && state.byId.has(id) ? `#/tin/${encodeURIComponent(id)}` : pod.g || (c && c.id.startsWith("dg:")) ? "#/nghe" : null;
+      if (to && to !== location.hash) { byLink = true; location.hash = to; }
+    };
+    const rates = [0.8, 1.0, 1.2, 1.4, 1.6, 1.8];
+    $("#p-rate").onclick = () => setRate(rates.find((r) => r > TTS.rate + 0.05) || rates[0]);
+
+    // cuộn xuống thì thu gọn đầu trang (chỉ còn hàng chuyên mục), cuộn lên thì hiện lại
+    let lastY = 0;
+    window.addEventListener("scroll", () => {
+      const y = window.scrollY;
+      if (Math.abs(y - lastY) > 8) { $("#top").classList.toggle("up", y > lastY && y > 120); lastY = y; }
+      $("#to-top").hidden = y < 1200;
+    }, { passive: true });
+    ["touchmove", "wheel"].forEach((ev) => window.addEventListener(ev, () => { lastTouch = Date.now(); }, { passive: true }));
+    $("#to-top").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { syncWakeLock(); refresh(); } });
+
     loadLatest();
     if ("serviceWorker" in navigator) {
       // có bản giao diện mới (service worker mới tiếp quản) → tải lại 1 lần để dùng ngay
       const hadController = !!navigator.serviceWorker.controller;
       let reloaded = false;
       navigator.serviceWorker.addEventListener("controllerchange", () => {
-        if (hadController && !reloaded && TTS.state === "idle") { reloaded = true; location.reload(); }
+        if (hadController && !reloaded && TTS.state === "idle" && !pod.g) { reloaded = true; location.reload(); }
       });
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
