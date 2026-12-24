@@ -1,5 +1,518 @@
 [
  {
+  "id": "ca72b68673e541d4",
+  "url": "https://asia.nikkei.com/business/telecommunication/vietnam-s-vnpt-debuts-smartphone-service-developed-with-japan-s-kddi",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T15:27:32.632063+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Vietnam's VNPT debuts smartphone service developed with Japan's KDDI",
+  "title_vi": "VNPT ra mắt dịch vụ điện thoại thông minh phát triển cùng KDDI của Nhật Bản",
+  "summary_vi": "Theo tin của Nikkei Asia đăng ngày 24 tháng 12, Tập đoàn VNPT của Việt Nam đã ra mắt một dịch vụ dành cho điện thoại thông minh. Dịch vụ này được phát triển cùng tập đoàn viễn thông KDDI của Nhật Bản.",
+  "category": "cong-nghe",
+  "keywords": [
+   "VNPT",
+   "KDDI",
+   "điện thoại thông minh",
+   "Nhật Bản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F1%2F0%2F1%2F13671018-3-eng-GB%2F20da99de0ffb-photo_SXM2026122400007549.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f6a57d4dea7f8e56",
+  "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
+  "source_id": "france24",
+  "published_at": "2026-12-24T15:18:33+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+  "title_vi": "Tổng thống Pháp yêu cầu Iran chấm dứt các hành động thù địch",
+  "summary_vi": "Ngày 24 tháng 12, Tổng thống Pháp Emmanuel Macron cho biết đã điện đàm với Tổng thống Iran Masoud Pezeshkian và yêu cầu chấm dứt các hành động thù địch nhằm vào Pháp. Trước đó, Paris cáo buộc Vệ binh Cách mạng Iran tấn công mạng vào tủ lạnh của hàng trăm siêu thị Pháp hồi tháng 10, còn Tehran bác bỏ là vô căn cứ. Ông Macron cũng cam kết tiếp tục đàm phán để giải quyết khủng hoảng Trung Đông, gồm khôi phục tự do hàng hải qua eo biển Hormuz và nối lại thanh sát hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "Emmanuel Macron",
+   "Masoud Pezeshkian",
+   "Pháp",
+   "Iran",
+   "tấn công mạng"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+    "title_orig": "Emmanuel Macron dit avoir demandé au président iranien de faire cesser les « actions hostiles » envers la France"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3362c1d9616dd34e",
+  "url": "https://vtv.vn/trang-bi-ky-nang-so-cho-23-trieu-can-bo-tren-toan-quoc-100261224215558827.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T15:18:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Trang bị kỹ năng số cho 2,3 triệu cán bộ trên toàn quốc",
+  "title_vi": "Trang bị kỹ năng số cho khoảng 2,3 triệu cán bộ trên toàn quốc",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Ban Tổ chức Trung ương cùng các cơ quan liên quan vừa triển khai chương trình cập nhật kiến thức, kỹ năng về khoa học, công nghệ và chuyển đổi số, hướng tới khoảng 2,3 triệu cán bộ. Chương trình gồm 28 luồng học, phù hợp với từng cấp và vị trí việc làm. Chỉ sau 10 ngày ra mắt, đã có hơn 416.000 người tham gia và hơn 173.000 người hoàn thành.",
+  "category": "thoi-su",
+  "keywords": [
+   "chuyển đổi số",
+   "kỹ năng số",
+   "cán bộ",
+   "Ban Tổ chức Trung ương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/ky-nang-so-04763937581603162532355-99297177419166944865980.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/ky-nang-so-04763937581603162532355-99297177419166944865980.png",
+  "publisher": null
+ },
+ {
+  "id": "bfbdef3619ce1447",
+  "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-24T15:08:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+  "title_vi": "Giá dầu hạ nhiệt sau đợt tăng do các vụ tấn công tàu chở dầu",
+  "summary_vi": "Ngày 23 tháng 12, giá dầu thô giảm hơn 3% sau khi Tổng thống Mỹ Donald Trump cho biết Washington chưa có kế hoạch hành động quân sự mới ngay lập tức chống Iran. Đà giảm xóa hết mức tăng của ngày 22 tháng 12, vốn do lo ngại từ các vụ tấn công tàu chở dầu và cơ sở năng lượng. Tồn kho dầu thô Mỹ tăng bất ngờ và đồng đô la mạnh hơn cũng gây thêm áp lực bán. Tuy vậy, dầu WTI giao tháng 2 vẫn tăng nhẹ 0,9% trong tuần, ở mức 81,42 USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "Donald Trump",
+   "Iran",
+   "tàu chở dầu",
+   "Trung Đông"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "527ed38ff9b5af83",
+  "url": "https://www.vietnamplus.vn/doi-ngoai-nhan-dan-huong-toi-nam-apec-2027-chu-dong-sang-kien-tao-san-pham-cu-the-post1156651.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T15:07:40+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Đối ngoại nhân dân hướng tới Năm APEC 2027: Chủ động sáng kiến, tạo sản phẩm cụ thể",
+  "title_vi": "Đối ngoại nhân dân hướng tới Năm APEC 2027 với sản phẩm cụ thể",
+  "summary_vi": "Chiều 24 tháng 12, tại Hà Nội, Đảng ủy Bộ Ngoại giao tổng kết công tác đối ngoại nhân dân năm 2026 và bàn việc đóng góp cho Năm APEC 2027 do Việt Nam đăng cai. Thứ trưởng Bộ Ngoại giao Ngô Lê Văn đề xuất mỗi cơ quan, tổ chức đăng ký ít nhất một chương trình trọng điểm, có đầu mối, thời hạn và sản phẩm cụ thể. Liên đoàn Thương mại và Công nghiệp Việt Nam cam kết huy động cộng đồng doanh nghiệp cùng tham gia.",
+  "category": "thoi-su",
+  "keywords": [
+   "APEC 2027",
+   "đối ngoại nhân dân",
+   "Bộ Ngoại giao",
+   "Ngô Lê Văn",
+   "VCCI"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RM0NzuySVuejC8wkzz6scjABlxTNT6kmejz6fjECvcLxRymr5lzoiQdtlJrk1I8lCMoeBOBbq1UNOBG2vMqL7Rri8mpzBTzpORh8UnlHgR_zg/ttxvn_bo-ngoai-giao-day-manh-va-nang-tam-cong-tac-doi-ngoai-nhan-dan-24.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjcz0_gmUgiQxSbVY3gYrCMFGeFpdZHxBCe1CSTdLNGipb8rec0L-NTg2wZofgQ_sh69ViZAAI__423AfEVvqHma41duqFZ7fPXN3vwLRLPUCqT577DIlyJl9J2PhhZIZ5kg/ttxvn_bo-ngoai-giao-day-manh-va-nang-tam-cong-tac-doi-ngoai-nhan-dan-24.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "67f35e7f9db02808",
+  "url": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-24T15:02:58+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+  "title_vi": "Ngoại trưởng Mỹ hạ thấp khả năng sớm có chiến dịch nhằm vào Cuba",
+  "summary_vi": "Theo tin của báo El País đăng ngày 24 tháng 12, Ngoại trưởng Mỹ Marco Rubio đã hạ thấp kỳ vọng về một chiến dịch sắp diễn ra tại Cuba, còn Tổng thống Donald Trump nói nước này “không có dầu”. Theo báo The Wall Street Journal, ông Trump đang cân nhắc nhiều phương án mới để buộc hòn đảo thay đổi chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Marco Rubio",
+   "Donald Trump",
+   "Cuba",
+   "Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cc97aa795a917193",
+  "url": "https://www.lemonde.fr/international/article/2026/12/24/au-liban-sud-le-dernier-noel-des-casques-bleus-dans-un-village-chretien_6825100_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-24T15:01:14+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Au Liban sud, le dernier Noël des casques bleus dans un village chrétien",
+  "title_vi": "Nam Liban: Giáng sinh cuối cùng của lính mũ nồi xanh tại làng Công giáo",
+  "summary_vi": "Theo bài đăng ngày 24 tháng 12 của báo Le Monde, nhiệm kỳ của lực lượng gìn giữ hòa bình Liên Hợp Quốc ở nam Liban sẽ kết thúc vào ngày 31 tháng 12. Điều này khiến người dân các làng Kitô giáo nằm ở rìa hoặc giữa vùng Israel chiếm đóng rất lo ngại, vì họ phụ thuộc vào lực lượng này về an ninh và tiếp tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liban",
+   "UNIFIL",
+   "Israel",
+   "Liên Hợp Quốc",
+   "Giáng sinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "UNIFIL rút khỏi Liban",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ac9768d64ad72b13",
+  "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T15:00:34+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Two killed, several injured in car explosion in Syria’s Damascus",
+  "title_vi": "Nổ ô tô ở thủ đô Damascus của Syria, 2 người thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một vụ nổ ô tô ở Damascus, Syria, đã làm 2 người thiệt mạng và nhiều người bị thương. Lực lượng An ninh Nội địa Syria cho biết vụ nổ xảy ra trong một chiếc taxi ở quận Mezzeh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Syria",
+   "Damascus",
+   "nổ ô tô",
+   "Mezzeh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-7.22.54-AM-1798125844.jpeg?resize=1200%2C630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "64b55c47e3075f64",
+  "url": "https://thanhnien.vn/chay-nha-4-tang-o-tphcm-2-nguoi-mac-ket-tren-san-thuong-duoc-giai-cuu-185261224214044223.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T14:58:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Cháy nhà 4 tầng ở TP.HCM, 2 người mắc kẹt trên sân thượng được giải cứu",
+  "title_vi": "Cháy nhà 4 tầng ở TP.HCM, giải cứu 2 người mắc kẹt trên sân thượng",
+  "summary_vi": "Hơn 18 giờ ngày 24 tháng 12, một căn nhà 4 tầng trong hẻm đường Lý Thường Kiệt, phường Tân Hòa, TP.HCM bốc cháy dữ dội. Cảnh sát phòng cháy chữa cháy đã giải cứu an toàn 2 người kêu cứu trên sân thượng và khống chế đám cháy sau khoảng 30 phút. Nhiều tài sản bị thiêu rụi, một số người được đưa đến bệnh viện kiểm tra sức khỏe. Nguyên nhân đang được điều tra.",
+  "category": "thoi-su",
+  "keywords": [
+   "cháy nhà",
+   "TP.HCM",
+   "phường Tân Hòa",
+   "cứu nạn cứu hộ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/chay-nha-4-tang-trong-dem-giang-sinh-nghi-co-nguoi-bi-thuong-20261224214041076.htm",
+    "title_orig": "Cháy nhà 4 tầng trong đêm Giáng sinh, nghi có người bị thương"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/base64-17981230523391366016702-76-0-357-450-crop-1798123102614962329066.png",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/base64-17981230523391366016702-76-0-357-450-crop-1798123102614962329066.png",
+  "publisher": null
+ },
+ {
+  "id": "8b162b655d2f2960",
+  "url": "https://vtv.vn/tuyen-an-tu-hinh-ke-sat-hai-be-gai-12-tuoi-de-cuop-tai-san-100261224204549203.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T14:55:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Tuyên án tử hình kẻ sát hại bé gái 12 tuổi để cướp tài sản",
+  "title_vi": "Tử hình kẻ sát hại bé gái 12 tuổi để cướp tài sản ở Đắk Lắk",
+  "summary_vi": "Chiều tối 24 tháng 12, Tòa án nhân dân tỉnh Đắk Lắk tuyên phạt Phan Bá Ngọc, sinh năm 2006, mức án tử hình về tội giết người và 10 năm tù về tội cướp tài sản, tổng hợp hình phạt là tử hình. Theo cáo trạng, ngày 20 tháng 6 năm 2026, Ngọc sát hại một bé gái 12 tuổi để lấy xe điện đem cầm cố. Tòa cũng buộc bị cáo tiếp tục bồi thường cho gia đình bị hại hơn 415 triệu đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phan Bá Ngọc",
+   "Đắk Lắk",
+   "án tử hình",
+   "giết người cướp tài sản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/tuyen-an--58682133564964815573466-31955639186746081844846.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/tuyen-an--58682133564964815573466-31955639186746081844846.jpg",
+  "publisher": null
+ },
+ {
+  "id": "83fb10a84409be63",
+  "url": "https://vtv.vn/bo-xay-dung-yeu-cau-tang-chuyen-bao-dam-nguoi-dan-ve-que-don-tet-thuan-loi-100261224211259265.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T14:54:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Bộ Xây dựng yêu cầu tăng chuyến, bảo đảm người dân về quê đón Tết thuận lợi",
+  "title_vi": "Bộ Xây dựng yêu cầu tăng chuyến, bảo đảm người dân về quê đón Tết thuận lợi",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bộ trưởng Bộ Xây dựng Trần Hồng Minh đã ký kế hoạch phục vụ đi lại và vận tải dịp lễ, Tết năm 2027. Bộ yêu cầu không để hành khách chậm về quê vì thiếu phương tiện, đồng thời ngăn chặn việc tăng giá vé trái quy định. Các hãng hàng không được yêu cầu lên kế hoạch tăng chuyến, còn các cửa ngõ Hà Nội và Thành phố Hồ Chí Minh cần được phân luồng để giảm ùn tắc.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Xây dựng",
+   "Tết 2027",
+   "vận tải",
+   "giá vé",
+   "Trần Hồng Minh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/amh-ve-que-don-tet-06621506173180217944757-84904798810295460568599.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/amh-ve-que-don-tet-06621506173180217944757-84904798810295460568599.jpg",
+  "publisher": null
+ },
+ {
+  "id": "3545444f52566f1b",
+  "url": "https://tass.com/politics/2240683",
+  "source_id": "tass",
+  "published_at": "2026-12-24T14:52:21+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Russia can block Baltic Sea to certain NATO countries — parliamentarian",
+  "title_vi": "Nghị sĩ Nga: Moskva có thể phong tỏa biển Baltic với một số nước NATO",
+  "summary_vi": "Ngày 24 tháng 12, ông Alexander Yaroshuk, thành viên Ủy ban Quốc phòng Hội đồng Liên bang, tức Thượng viện Nga, nói với hãng tin TASS rằng Nga có đủ phương tiện để phong tỏa biển Baltic với một số nước NATO nếu bị tấn công. Ông cho rằng kịch bản này không có lợi cho bất kỳ nước châu Âu nào. Phát biểu được đưa ra để bình luận về các bài báo Ba Lan, sau khi một số truyền thông châu Âu suy đoán về khả năng NATO cô lập vùng Kaliningrad của Nga nếu xảy ra xung đột vũ trang.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "NATO",
+   "biển Baltic",
+   "Kaliningrad"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d8a8c19763cc5ee2",
+  "url": "https://thanhnien.vn/giao-hoang-leo-xiv-chuc-giang-sinh-an-lanh-dac-biet-goi-ten-khach-hanh-huong-viet-nam-18526122421100231.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T14:48:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Giáo hoàng Leo XIV chúc Giáng sinh an lành, đặc biệt gọi tên khách hành hương Việt Nam",
+  "title_vi": "Giáo hoàng Leo XIV gửi lời chúc Giáng sinh, nhắc đến khách hành hương Việt Nam",
+  "summary_vi": "Ngày 23 tháng 12, tại buổi tiếp kiến chung ở Vatican, Giáo hoàng Leo XIV đã gửi lời chào đặc biệt đến khách hành hương từ Việt Nam và Mỹ. Ông cầu chúc họ và gia đình được niềm vui, bình an trong mùa Giáng sinh. Lời nhắc đến Việt Nam khiến đám đông trong sảnh đường xúc động và vỗ tay vang dội.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo XIV",
+   "Vatican",
+   "Giáng sinh",
+   "Việt Nam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/pope-1798121329162652580160-0-0-628-1200-crop-17981213430201144044766.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/pope-1798121329162652580160-0-0-628-1200-crop-17981213430201144044766.jpg",
+  "publisher": null
+ },
+ {
+  "id": "c2e236ff82c28106",
+  "url": "https://www.vietnamplus.vn/du-bao-2027-thi-truong-nong-san-the-gioi-doi-mat-nhieu-thach-thuc-post1156645.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T14:46:19+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Dự báo 2027: Thị trường nông sản thế giới đối mặt nhiều thách thức",
+  "title_vi": "Dự báo 2027: Thị trường nông sản thế giới đối mặt nhiều thách thức",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, thị trường nông sản thế giới bước vào năm 2027 với nhiều thách thức về cung cầu, vận tải và thời tiết cực đoan. Tổ chức Nông Lương Liên hợp quốc dự báo tiêu thụ gạo niên vụ 2026/27 đạt 558,6 triệu tấn, vượt sản lượng 552,7 triệu tấn. Trái lại, Bộ Nông nghiệp Mỹ dự báo sản lượng cà phê đạt kỷ lục 191,6 triệu bao, với Brazil và Việt Nam là hai động lực chính.",
+  "category": "kinh-te",
+  "keywords": [
+   "nông sản",
+   "an ninh lương thực",
+   "gạo",
+   "cà phê",
+   "FAO"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpbJZikXw7DiNfz73kpo4Oq1UE7GSKKuttaOyw_Spm4cySMz4lcuyhiIKeW5tukyLQ/ttxvn-ngu-coc-trung-quoc.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/2ZQs96IOtnEMd1CHFA5FKdNDidtDoJ84WjDilwcmc35jH-hAGLy5b1uCxcGJWkkdHRdQWNmlnU4hEA3bQcVMRQ/ttxvn-ngu-coc-trung-quoc.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "20e4772a371ccac9",
+  "url": "https://www.vietnamplus.vn/quyet-dinh-cua-bo-chinh-tri-ve-chuc-nang-nhiem-vu-quyen-han-to-chuc-bo-may-cua-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-post1156647.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T14:46:12+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Quyết định của Bộ Chính trị về chức năng, nhiệm vụ, quyền hạn, tổ chức bộ máy của Học viện Chính trị quốc gia Hồ Chí Minh",
+  "title_vi": "Bộ Chính trị quy định chức năng, bộ máy Học viện Chính trị quốc gia Hồ Chí Minh",
+  "summary_vi": "Chiều 24 tháng 12, tại Hà Nội, Học viện Chính trị quốc gia Hồ Chí Minh công bố Quyết định số 668 ngày 22 tháng 12 của Bộ Chính trị về chức năng, nhiệm vụ, quyền hạn và tổ chức bộ máy của Học viện. Theo đó, Học viện là cơ quan trực thuộc Ban Chấp hành Trung ương Đảng, đặt dưới sự lãnh đạo trực tiếp của Bộ Chính trị và Ban Bí thư. Quyết định xác định 14 nhóm nhiệm vụ, quyền hạn, trong đó chú trọng đào tạo cán bộ và tham mưu lý luận chiến lược.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Chính trị",
+   "Học viện Chính trị quốc gia Hồ Chí Minh",
+   "Đoàn Minh Huấn",
+   "tổ chức bộ máy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmHNGKsOlKla09d4DaaCweGrH5s4jFKV_zj4A9mp9gvOsyph3gAVw_0i2JIM24s-I4Lh9-9X1lrxERhKCYKXzhCmWy7GiAj8TlweIfE-scKE6sNIu-Y2thvkPUlbOXL26qncf0itli2V22BNV0RqDj9Qbv1kFJenTNXs9NNx5F7K7adPaxv-cLMgN3LHl5Agzvo/ttxvn_cong-bo-va-trien-khai-quyet-dinh-cua-bo-chinh-tri-ve-to-chuc-bo-may-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-9244030-2.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36a1AvZdx0XeP2rD8GzKcuiT6GdNnke0C33ffIlexrWoDn-zn7cIC0VazIj6Kd4bywmmnti8U1wC7nh604EUR54a60bGQuIKRgghG8mq-etQA498iQmCvxD3Cqq5JkPhY0ut_x-TypQNCCUn7RxdklncLIS9XUaT-jOVdeEKEluqkTrU1ScvRBEDkUiMc9mcc6w/ttxvn_cong-bo-va-trien-khai-quyet-dinh-cua-bo-chinh-tri-ve-to-chuc-bo-may-hoc-vien-chinh-tri-quoc-gia-ho-chi-minh-9244030-2.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "80f05d45401435b1",
+  "url": "https://www.vietnamplus.vn/cuu-pho-chu-tich-lao-cai-cu-thua-nhan-nhan-tien-cam-on-dip-le-tet-post1156643.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T14:45:07+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Cựu Phó Chủ tịch Lào Cai (cũ) thừa nhận nhận tiền cảm ơn dịp lễ, Tết",
+  "title_vi": "Cựu Phó Chủ tịch Lào Cai thừa nhận nhận tiền cảm ơn dịp lễ, Tết",
+  "summary_vi": "Chiều 24 tháng 12, tại phiên tòa sơ thẩm vụ án Công ty Việt Trung, bị cáo Lê Ngọc Hưng, cựu Phó Chủ tịch tỉnh Lào Cai cũ, thừa nhận hành vi như cáo trạng truy tố. Ông Hưng khai không đòi hỏi doanh nghiệp lợi ích vật chất, số tiền 355 triệu đồng là tiền cảm ơn dịp lễ, Tết do gia đình nhận, và đã nộp lại toàn bộ. Một bị cáo khác là Nguyễn Ngọc Khiêm khai đã nhận 6,25 tỷ đồng để tác động việc xuất khẩu quặng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Ngọc Hưng",
+   "Lào Cai",
+   "Công ty Việt Trung",
+   "xuất khẩu quặng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Công ty Việt Trung",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmE0rXt7ZXddQ4Op8imwTfCYWGe7f7ijIt4uKSoyPfPoFXscbkLEkZXi3g-UQwPtU2zQg-i1GPINJEheRE-79q3JRLTN-55Vi8vQFYofvet97U-e-wyJciZfSdj4YWSGeZI/ttxvn_tham-van-cac-bi-cao-tai-phien-toa-xet-xu-vu-cong-ty-viet-trung-9244296.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36T2NGwtXl8R9g1rFLxALgVmpc-vpHwTZeG8VrfhVJ5jGjyCT-Lm_z9iEX0R6WltV_GhM_VpxmYNKfNfhySFDZyKZ5bcbbZlAv51V5Zl2uGWdQ_aseqaPQq2G23E_1b-UUg/ttxvn_tham-van-cac-bi-cao-tai-phien-toa-xet-xu-vu-cong-ty-viet-trung-9244296.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "eb8202e7f6c932ea",
+  "url": "https://dantri.com.vn/giao-duc/hung-yen-quang-ninh-chot-mon-thi-thu-ba-vao-lop-10-20261224202324482.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T14:42:51+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Hưng Yên, Quảng Ninh chốt môn thi thứ ba vào lớp 10",
+  "title_vi": "Hưng Yên, Quảng Ninh chốt môn thi thứ ba vào lớp 10",
+  "summary_vi": "Ngày 24 tháng 12, Sở Giáo dục và Đào tạo Hưng Yên và Quảng Ninh công bố chọn ngoại ngữ làm môn thi thứ ba vào lớp 10 năm học 2027-2028, cùng với toán và ngữ văn. Hưng Yên thi tiếng Anh trắc nghiệm trong 60 phút. Quảng Ninh cho phép thi tiếng Anh, tiếng Pháp hoặc tiếng Trung Quốc, kỳ thi dự kiến diễn ra từ ngày 20 đến 22 tháng 5 năm 2027. Hải Phòng dự kiến thống nhất phương án vào tuần cuối cùng của tháng 12.",
+  "category": "thoi-su",
+  "keywords": [
+   "thi vào lớp 10",
+   "Hưng Yên",
+   "Quảng Ninh",
+   "môn ngoại ngữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "44ad4a50e4ac1271",
+  "url": "https://vtv.vn/pho-thu-tuong-pham-thi-thanh-tra-tinh-gon-bo-may-chuan-hoa-vi-tri-viec-lam-tao-co-so-cai-cach-tien-luong-100261224205448521.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T14:42:00+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Phó Thủ tướng Phạm Thị Thanh Trà: Tinh gọn bộ máy, chuẩn hóa vị trí việc làm, tạo cơ sở cải cách tiền lương",
+  "title_vi": "Phó Thủ tướng yêu cầu tiếp tục tinh gọn bộ máy, chuẩn bị cải cách tiền lương",
+  "summary_vi": "Chiều 24 tháng 12, Phó Thủ tướng Phạm Thị Thanh Trà làm việc với Bộ Nội vụ về vị trí việc làm, biên chế và đề án cải cách tiền lương, bảo hiểm xã hội. Bà lưu ý việc cắt giảm đầu mối phải được cân nhắc kỹ, tránh máy móc. Các đơn vị sự nghiệp công lập cần được xử lý theo từng nhóm, tùy mức độ tự chủ. Đề án cải cách tiền lương phải có lộ trình khả thi, phù hợp thực tiễn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Thị Thanh Trà",
+   "Bộ Nội vụ",
+   "tinh gọn bộ máy",
+   "cải cách tiền lương",
+   "vị trí việc làm"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/base64-17981084295331452159095-53860645839208787812732-34942216460269101877312.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/base64-17981084295331452159095-53860645839208787812732-34942216460269101877312.png",
+  "publisher": null
+ },
+ {
+  "id": "dd1960185dd069d9",
+  "url": "https://dantri.com.vn/khoa-hoc/ha-noi-chi-50-ty-dong-ho-tro-chuyen-doi-so-doi-tuong-nao-duoc-nhan-20261224132207144.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T14:29:42+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Hà Nội chi 50 tỷ đồng hỗ trợ chuyển đổi số, đối tượng nào được nhận?",
+  "title_vi": "Hà Nội chi 50 tỷ đồng hỗ trợ doanh nghiệp, hộ kinh doanh chuyển đổi số",
+  "summary_vi": "Sáng 24 tháng 12, tại tọa đàm ở chợ Đồng Xuân, Sở Khoa học và Công nghệ Hà Nội cho biết thành phố dự kiến chi 50 tỷ đồng trong đợt đầu để cấp 5.000 đến 6.000 phiếu hỗ trợ. Đối tượng là doanh nghiệp, hợp tác xã và hộ kinh doanh ứng dụng công nghệ, phát triển thương mại điện tử. Mức hỗ trợ không quá 70% chi phí sử dụng sản phẩm, dịch vụ trong danh mục được duyệt, có thể lên tới 100 triệu đồng. Phiếu hỗ trợ điện tử được cấp qua ứng dụng iHanoi.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "chuyển đổi số",
+   "hộ kinh doanh",
+   "thương mại điện tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "47a0b172d9c13393",
   "url": "https://tass.com/economy/2240669",
   "source_id": "tass",
@@ -48,6 +561,58 @@
   "story": null,
   "perspectives": null,
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RO7vKXQ9GJYCWzzXQrKFod_V_eBob2y3yCk0fNDYDlBgbUyKnDEvbhYv3AxltxGUio/ttxvn_trieu-cuong-gay-ngap-2412.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3aaa137b350c7772",
+  "url": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-24T14:20:09+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
+  "title_vi": "Bolivia cứu sống 26 thợ mỏ mắc kẹt dưới lòng đất do lũ quét",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, 26 thợ mỏ bị mắc kẹt dưới lòng đất vì lũ ở Bolivia đã được cứu sống. Một công nhân của mỏ chết đuối khi tìm cách thoát ra ngoài. Mưa xối xả ở phía bắc La Paz đã làm 7 người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bolivia",
+   "thợ mỏ",
+   "lũ quét",
+   "La Paz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "37ab170637ee9266",
+  "url": "https://dantri.com.vn/suc-khoe/be-gai-13-tuoi-nguy-kich-sau-khi-uong-4-ong-thuoc-diet-chuot-mua-tren-mang-20261224155722698.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T14:19:46+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Bé gái 13 tuổi nguy kịch sau khi uống 4 ống thuốc diệt chuột mua trên mạng",
+  "title_vi": "Bé gái 13 tuổi nguy kịch sau khi uống thuốc diệt chuột mua trên mạng",
+  "summary_vi": "Ngày 9 tháng 12, một bé gái 13 tuổi ở An Giang uống 4 ống thuốc diệt chuột mua trên mạng, sau đó nôn ói, co giật và phải nhập viện cấp cứu. Tại Bệnh viện Nhi đồng Thành phố, TPHCM, bác sĩ chẩn đoán bé bị ngộ độc nghi do nhóm chất fluoroacetate và phải thay huyết tương để loại độc. Sau gần 2 tuần điều trị tích cực, bé đã tỉnh táo, được cai máy thở, chức năng gan và thận trở về bình thường. Các bác sĩ cảnh báo đây là loại hóa chất có độc tính rất cao.",
+  "category": "suc-khoe",
+  "keywords": [
+   "ngộ độc",
+   "thuốc diệt chuột",
+   "An Giang",
+   "Bệnh viện Nhi đồng Thành phố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
   "image_by": null,
   "image_small": null,
   "publisher": null
@@ -201,7 +766,13 @@
    "Hà Anh Đức"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/suc-khoe/se-gan-dinh-vi-100-xe-cuu-thuong-dieu-phoi-nhanh-nhu-xe-cong-nghe-20261224181459991.htm",
+    "title_orig": "Sẽ gắn định vị 100% xe cứu thương, điều phối nhanh như xe công nghệ"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -528,7 +1099,13 @@
    "Zelensky"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "title_orig": "Russia and Ukraine accuse each other of violating Christmas ceasefire"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -669,6 +1246,31 @@
   ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b7f9b13b5b3b548c",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHF0RXJ3ZDdtQTg3ZXVPMVFaczF5ZXJIMDNoMnR5cUg1Y1FiWC1vTExhS0xldzFWZHBlNm8tbWlEazRydHM0Tkw0aTI2aWdiMlBKeDd4Uy1yY0lYalVhZG1GSmhrLTI2Z1Nia2RVaVp1NFhsSEg1LXNYSTljRGRoVGh4U0xOS3lGMFItMXBmV2J5Q2JPeWpuSS1CaGpFSEk2bXZNQWtzZ25ld2ZqclNRWTdnX292dmFGX0dnN1BUU2NlaVVJV2xNTHB5YTNRaUxiWUFfdUh4cXZubHdIZ2pESA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T13:01:11+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+  "title_vi": "WHO: Trung Quốc báo cáo không có liên hệ dịch tễ giữa các ca mắc MERS",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của Reuters, Tổ chức Y tế Thế giới (WHO) cho biết nhà chức trách Trung Quốc báo cáo không phát hiện mối liên hệ dịch tễ giữa các ca mắc MERS, tức Hội chứng hô hấp Trung Đông.",
+  "category": "suc-khoe",
+  "keywords": [
+   "WHO",
+   "Trung Quốc",
+   "MERS"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -876,7 +1478,13 @@
    "chủ quyền"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/yeu-cau-go-series-khi-hoa-rung-no-ro-trong-24-gio-do-co-duong-luoi-bo-post1156644.vnp",
+    "title_orig": "Yêu cầu gỡ series \"Khi hoa rừng nở rộ\" trong 24 giờ do có \"đường lưỡi bò\""
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -996,6 +1604,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/phe-duyet-gan-143000-ty-dong-dau-tu-36-cong-trinh-luoi-dien-cap-bach-20261224191119070.htm",
     "title_orig": "Phê duyệt gần 143.000 tỷ đồng đầu tư 36 công trình lưới điện cấp bách"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/uu-tien-trien-khai-36-cong-trinh-luoi-dien-cap-bach-giai-doan-2026-2030-100261224202823141.htm",
+    "title_orig": "Ưu tiên triển khai 36 công trình lưới điện cấp bách giai đoạn 2026-2030"
    }
   ],
   "focus": false,
@@ -1067,6 +1680,33 @@
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RMv4kpNYejEYbyPMRHatYcFQfupAR5caW30lZ-kuEivA06lHYH_qkO_kQ4mdnfNaej5pNl2CLiskHV9WJEU95683MmlsiakP1mJQEcozR9Aax0XUFjZpZ1OIRAN20HFTEU/ttxvn_thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-2412.jpg.webp",
   "image_by": null,
   "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjcxh4NU1R3W5kVA6YIMIpz5tNvgzZAP_SR9e3xgXtFf6evJPehr6eFOZe0lTKihiLR2SZ0scCnse5tw4Vt_Rw4Ff-XT1HmXWRBJ1U9jszDbnflqzjDOdQxsoYcwEzsWHbVg/ttxvn_thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-2412.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "f311fa3cf9d58973",
+  "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-24T12:35:23+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+  "title_vi": "Nhà hoạt động chống trừng phạt người Zimbabwe bị bắn chết ở Nam Phi",
+  "summary_vi": "Tối 20 tháng 12, ông Rutendo Matinyarare, nhà hoạt động chính trị người Zimbabwe, được phát hiện bị bắn chết cùng một người đàn ông khác trong ô tô gần Pretoria, Nam Phi. Cảnh sát đã mở cuộc điều tra giết người để làm rõ động cơ. Ông Matinyarare, 40 tuổi, từng vận động dỡ bỏ trừng phạt của Mỹ và Liên minh châu Âu đối với Zimbabwe, nhưng gần đây chỉ trích chính phủ nhiều hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rutendo Matinyarare",
+   "Zimbabwe",
+   "Nam Phi",
+   "Pretoria",
+   "trừng phạt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
   "publisher": null
  },
  {
@@ -1463,7 +2103,13 @@
    "lưới điện"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/pho-thu-tuong-pham-gia-tuc-thao-go-kho-khan-day-nhanh-tien-do-cac-du-an-nang-luong-trong-diem-100261224211148093.htm",
+    "title_orig": "Phó Thủ tướng Phạm Gia Túc: Tháo gỡ khó khăn, đẩy nhanh tiến độ các dự án năng lượng trọng điểm"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null,
@@ -1563,6 +2209,32 @@
   "image_by": null,
   "image_small": null,
   "publisher": "Laodong.vn"
+ },
+ {
+  "id": "f8fd6584abd5a13e",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-24T12:04:56+00:00",
+  "fetched_at": "2026-12-24T15:27:32.632063+00:00",
+  "title_orig": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
+  "title_vi": "Tin Trung Đông: Tấn công ở Gaza và Saudi Arabia, Beirut thay cây thông Giáng sinh",
+  "summary_vi": "Theo bản tin của hãng AP đăng ngày 24 tháng 12, các vụ tấn công đã xảy ra ở Gaza và Saudi Arabia. Cũng trong bản tin này, cây thông Giáng sinh ở Beirut đã được thay mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Đông",
+   "Gaza",
+   "Saudi Arabia",
+   "Beirut"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
  },
  {
   "id": "e54bc49ed9c15f84",
@@ -2040,7 +2712,13 @@
    "máy bay không người lái"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+    "title_orig": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -2371,6 +3049,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2240583",
     "title_orig": "Turkey begins procedures to relinquish ownership of S-400 air defense systems — top brass"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/tho-nhi-ky-bat-dau-tu-bo-rong-lua-s-400-mua-tu-nga-20261224212518106.htm",
+    "title_orig": "Thổ Nhĩ Kỳ bắt đầu từ bỏ \"rồng lửa\" S-400 mua từ Nga"
    }
   ],
   "focus": false,

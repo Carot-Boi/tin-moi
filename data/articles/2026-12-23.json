@@ -1223,7 +1223,13 @@
    "Tedros"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+    "title_orig": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC"
+   }
+  ],
   "focus": false,
   "story": "Dịch Ebola",
   "perspectives": null
