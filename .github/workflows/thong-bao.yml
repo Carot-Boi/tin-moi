@@ -1,0 +1,26 @@
+name: Thông báo về điện thoại
+
+# Deploy Worker trong push/ (gửi Web Push). Địa chỉ người nhận nằm trong Durable Object, deploy lại không mất.
+on:
+  push:
+    branches: [main]
+    paths: ["push/**", ".github/workflows/thong-bao.yml"]
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - name: Kiểm thử
+        run: node --test tests/push.test.mjs
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: push
+          command: deploy

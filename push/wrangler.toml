@@ -1,0 +1,16 @@
+# Gửi thông báo về điện thoại (xem index.js). Deploy bằng workflow "Thông báo về điện thoại".
+name = "tin-moi-thong-bao"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false   # không có địa chỉ riêng: web gọi qua /push/* (service binding trong wrangler.toml ở thư mục gốc)
+
+[vars]
+SITE = "https://bantinmoi.pages.dev"
+
+[[durable_objects.bindings]]
+name = "HUB"
+class_name = "Hub"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Hub"]
