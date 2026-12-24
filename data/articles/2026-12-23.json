@@ -468,6 +468,11 @@
     "source_id": "oilprice",
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
     "title_orig": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/doanh-thu-dau-khi-cua-nga-du-kien-cham-day-6-nam-du-gia-dau-the-gioi-tang-vot-post1156522.vnp",
+    "title_orig": "Doanh thu dầu khí của Nga dự kiến chạm đáy 6 năm dù giá dầu thế giới tăng vọt"
    }
   ],
   "focus": true,
@@ -1953,6 +1958,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
     "title_orig": "Finland says unmanned object shot down after crossing eastern border with Russia"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+    "title_orig": "Finland shoots down flying object, probes suspected airspace violation"
    }
   ],
   "focus": false,
