@@ -1,5 +1,136 @@
 [
  {
+  "id": "8ab4a4c2caec3d46",
+  "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T22:27:31.204249+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+  "title_vi": "Hãng robot hút bụi Trung Quốc Dreame được JD.com hỗ trợ sau khi đổi hướng về xe điện",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Dreame, nhà sản xuất robot hút bụi của Trung Quốc, đã nhận được sự hỗ trợ cứu nguy từ tập đoàn thương mại điện tử JD.com sau khi quay đầu trong kế hoạch làm xe điện.",
+  "category": "kinh-te",
+  "keywords": [
+   "Dreame",
+   "JD.com",
+   "Trung Quốc",
+   "xe điện"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F9%2F0%2F1%2F13671098-1-eng-GB%2F62c9408a8979-20261224N-Dreame-vacuum.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F8%2F9%2F0%2F1%2F13671098-1-eng-GB%2F62c9408a8979-20261224N-Dreame-vacuum.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "publisher": null
+ },
+ {
+  "id": "3aec6e4289061f40",
+  "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T22:27:31.204249+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Japan stock buybacks surpass dividends as Toyota leads surge",
+  "title_vi": "Doanh nghiệp Nhật chi mua lại cổ phiếu vượt cổ tức, Toyota dẫn đầu",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, giá trị mua lại cổ phiếu của doanh nghiệp Nhật Bản đã vượt số cổ tức chi trả, trong đó hãng Toyota dẫn đầu đà tăng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nhật Bản",
+   "mua lại cổ phiếu",
+   "cổ tức",
+   "Toyota"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4160b82d3000971f",
+  "url": "https://thanhnien.vn/tesla-ban-giao-xe-tu-lai-khong-vo-lang-cho-khach-185261224202548754.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T22:16:00+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Tesla bàn giao xe tự lái không vô lăng cho khách",
+  "title_vi": "Tesla bàn giao xe tự lái không vô lăng cho khách hàng cá nhân",
+  "summary_vi": "Ngày 23 tháng 12, Giám đốc điều hành Tesla Elon Musk thông báo hãng đã bàn giao chiếc Cybercab đầu tiên cho khách hàng cá nhân. Đây là mẫu xe điện tự lái 2 chỗ, không có vô lăng hay bàn đạp, được chào bán cho một số khách với giá 29.990 USD, kèm phí tự lái 299 USD mỗi tháng. Phạm vi hoạt động của xe vẫn giới hạn ở những khu vực Tesla được phép triển khai dịch vụ taxi tự lái. Cơ quan An toàn giao thông đường bộ quốc gia Mỹ đang điều tra việc Tesla chứng nhận mẫu xe này đạt chuẩn an toàn liên bang, và chưa kết luận hãng vi phạm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Tesla",
+   "Elon Musk",
+   "Cybercab",
+   "xe tự lái"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b42e42555642356e",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T22:00:11+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "China must build up home-grown AI for ethnic minority languages: expert",
+  "title_vi": "Chuyên gia: Trung Quốc cần tự phát triển AI cho ngôn ngữ dân tộc thiểu số",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, ông Liang Xiaobo, giáo sư Đại học Công nghệ Quốc phòng Quốc gia Trung Quốc, cho rằng Bắc Kinh cần tự xây dựng các mô hình ngôn ngữ AI của mình. Theo ông, việc này nhằm tăng cường an ninh biên giới và đối phó với những luận điệu thiên lệch từ nước ngoài. Ý kiến được nêu trên số mới nhất của tạp chí Applied Linguistics, tức Ngôn ngữ học ứng dụng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Trung Quốc",
+   "trí tuệ nhân tạo",
+   "ngôn ngữ thiểu số",
+   "an ninh biên giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "91ba29ddc9098850",
+  "url": "https://thanhnien.vn/the-gioi-don-giang-sinh-185261224214322027.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T21:30:00+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Thế giới đón Giáng sinh",
+  "title_vi": "Thế giới đón Giáng sinh",
+  "summary_vi": "Dịp Giáng sinh ngày 24 và 25 tháng 12, hàng triệu người trên thế giới đón lễ, với hình ảnh ông già Noel xuất hiện ở nhiều nơi, từ Hy Lạp, Brazil, Ấn Độ đến vùng Amazon. Theo hãng tin Reuters, lệnh ngừng bắn 48 giờ giữa Nga và Ukraine đã có hiệu lực từ 4 giờ 1 phút sáng 24 tháng 12, giờ Việt Nam. Tổng thống Mỹ Donald Trump bày tỏ hy vọng cả hai bên tuân thủ cam kết. Các nhà lãnh đạo châu Âu, trong đó có lãnh đạo Pháp, Anh và Đức, ủng hộ việc gia hạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáng sinh",
+   "ông già Noel",
+   "ngừng bắn",
+   "Nga",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "e7f89bc0b6fd36f4",
   "url": "https://asia.nikkei.com/spotlight/policy-asia/more-workers-fewer-good-jobs-prabowo-s-indonesian-prosperity-eclipse",
   "source_id": "nikkei",
@@ -21,6 +152,39 @@
   "story": null,
   "perspectives": null,
   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F3%2F6%2F2%2F4%2F13624263-2-eng-GB%2F13fa238b7877-DSC06083.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "febdabda67457962",
+  "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-24T21:22:33+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Christmas Eve storms bring flight chaos and flood warnings to US",
+  "title_vi": "Bão mùa đông làm rối loạn đi lại dịp Giáng sinh ở Mỹ, nhiều nơi cảnh báo lũ",
+  "summary_vi": "Ngày 24 tháng 12 (giờ Mỹ), các cơn bão mùa đông đã làm gián đoạn nghiêm trọng việc đi lại dịp Giáng sinh tại Mỹ. Theo trang theo dõi hàng không FlightAware, hơn 570 chuyến bay bị hủy và hơn 4.800 chuyến bị hoãn, một số sân bay lớn ở Bờ Đông phải tạm dừng cất cánh vì gió mạnh. Khoảng 250.000 khách hàng bị mất điện, trong khi một số khu vực ven biển như bang Connecticut được cảnh báo lũ. Tại sân bay Minneapolis-St Paul, một máy bay của hãng Delta chở 190 hành khách trượt khỏi đường lăn đóng băng, không có ai bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "bão mùa đông",
+   "hủy chuyến bay",
+   "cảnh báo lũ",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Storms spark US holiday travel chaos"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
   "image_by": null,
   "image_small": null,
   "publisher": null
@@ -105,6 +269,32 @@
   "publisher": null
  },
  {
+  "id": "8a2fc0ae9cb34ed6",
+  "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-24T20:54:43+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+  "title_vi": "Đầu nối bị kẹt làm gián đoạn chuyến đi bộ ngoài không gian đêm Giáng sinh trên trạm ISS",
+  "summary_vi": "Ngày 24 tháng 12, hai phi hành gia đã ra ngoài Trạm Vũ trụ Quốc tế để thay một máy bơm làm mát bị hỏng nhưng chưa hoàn thành nhiệm vụ. Họ không thể tháo một trong bốn đường ống dẫn amoniac dù đã thử nhiều dụng cụ. Cơ quan Hàng không Vũ trụ Mỹ NASA cho biết máy bơm hỏng hiện ở trạng thái an toàn. Việc sửa chữa được dời sang chuyến đi bộ ngoài không gian thứ hai, dự kiến vào ngày 26 tháng 12.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "NASA",
+   "Trạm Vũ trụ Quốc tế",
+   "đi bộ ngoài không gian",
+   "phi hành gia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+  "publisher": null
+ },
+ {
   "id": "0b6a752db1e802d6",
   "url": "https://tass.com/world/2240917",
   "source_id": "tass",
@@ -184,6 +374,32 @@
   "publisher": null
  },
  {
+  "id": "fbed1c03818d3ee1",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY3lwc0xtZm05S0hVZXVWQ1BacHROdklSYVpQdU1vVmlmMFlPUmF2UjlrWnpLZmNtU2I3Z1BKdlVSckJRa3B0c0NlcG8tcXBPc0RIYV9QRkdiWnJmY09Wbm04ajVnU3FIaDA4ZkZsM1pMcjRaOFBXLW1XV1NWUVVBVmNRZFB0OHZ2RHU2M1JSN0F2U1ZfZEZpcGlLaHRJWWNiLXI3a1RsQmQ1c0k3UjQzSzE4aDdEZGtpWVVxSUZlaFRNRGdOS1dCUGd3?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T20:27:20+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+  "title_vi": "Các hồ ở vùng Amazon của Brazil đang cạn dần do hạn hán liên quan El Nino",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, các nhà nghiên cứu cho biết nhiều hồ ở vùng Amazon thuộc Brazil đang cạn dần trong đợt hạn hán bị El Nino làm trầm trọng thêm.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Brazil",
+   "Amazon",
+   "hạn hán",
+   "El Nino"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "1fc7cf88189475ef",
   "url": "https://tass.com/world/2240915",
   "source_id": "tass",
@@ -227,7 +443,13 @@
    "Nga"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2240929",
+    "title_orig": "S-400 components ready for being supplied to Indonesia from Turkey — portal"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -370,6 +592,33 @@
   "publisher": null
  },
  {
+  "id": "3eb9648bb4dee949",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2E2eE9CUGJ1aDdqV3VMeFc3WU9TaFlnRU9SZ1IzRThlT3MtZ3ZmbmRPcDhfNy1kTHh6WGRlUi1uWGxqRFB3bDhQS2lPMTRGX29ubHFDaXlmbjlVV2EzM2huM2VnOVNQSE03ZF9tMjdxdTl5Z20xbXNFNEp2MkRoanhRX3N0Y1JpWFhfdG02YzFMaEpzM0M0YWI0amhBLVplVnhmY2pQRWR0dVdLbXlaaG5ZMFZKUnZuSVI3bEViVTRPSnA0SzNtQXFDVENxdw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T19:59:27+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+  "title_vi": "Ford cảnh báo rò rỉ xăng liên quan 2 ca tử vong có thể xảy ra cả khi xe đang chạy",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 (giờ Việt Nam), hãng xe Ford cảnh báo lỗi rò rỉ xăng trên các mẫu SUV Bronco và Escape cũng có thể xảy ra khi xe đang di chuyển. Lỗi rò rỉ này có liên quan đến 2 ca tử vong.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ford",
+   "Bronco",
+   "Escape",
+   "rò rỉ xăng",
+   "an toàn ô tô"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "3d8685e8dbf20659",
   "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
   "source_id": "lemonde",
@@ -386,7 +635,13 @@
    "can thiệp quân sự"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+    "title_orig": "Trump says weighing whether Cuba military action necessary"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -495,6 +750,32 @@
    "mua lại"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "9c0dc24816d04cc4",
+  "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-24T19:16:27+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+  "title_vi": "Ngân hàng Canada trấn an lo ngại thiếu tiền mặt sau khuyến cáo phòng tấn công mạng",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 (giờ Việt Nam), một số người dân Canada gặp khó khi rút tiền trong tuần này, sau khi chính phủ khuyên nên giữ sẵn một khoản tiền mặt vừa phải phòng khi tấn công mạng làm gián đoạn ngân hàng trực tuyến. Ngân hàng trung ương Canada cho biết nhu cầu rút tiền tăng vượt mức thường thấy dịp lễ, khiến một số chi nhánh thiếu tiền mặt. Hiệp hội Ngân hàng Canada khẳng định các ngân hàng có quy trình ổn định để đáp ứng nhu cầu biến động.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Canada",
+   "tiền mặt",
+   "tấn công mạng",
+   "ngân hàng"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
@@ -1064,6 +1345,31 @@
   "importance": 4,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e17c85a6c3d17dff",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-24T17:05:29+00:00",
+  "fetched_at": "2026-12-24T22:27:31.204249+00:00",
+  "title_orig": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+  "title_vi": "Tín dụng tư nhân cuối năm 2026: Áp lực rút vốn dịu lại, rủi ro nợ vay tăng",
+  "summary_vi": "Theo bản tổng hợp của hãng tin Reuters đăng ngày 25 tháng 12, khi năm 2026 khép lại, làn sóng rút vốn khỏi tín dụng tư nhân đã dịu bớt, nhưng căng thẳng ở các khoản vay lại gia tăng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tín dụng tư nhân",
+   "rút vốn",
+   "nợ vay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null,
   "image": null,
