@@ -1,5 +1,543 @@
 [
  {
+  "id": "47a0b172d9c13393",
+  "url": "https://tass.com/economy/2240669",
+  "source_id": "tass",
+  "published_at": "2026-12-24T14:26:54+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Gazprom to launch second gas export route to China in a month",
+  "title_vi": "Gazprom sắp mở tuyến xuất khẩu khí đốt thứ hai sang Trung Quốc",
+  "summary_vi": "Ngày 24 tháng 12, Tổng giám đốc tập đoàn khí đốt Gazprom của Nga, ông Alexey Miller, cho biết chỉ một tháng nữa sẽ đưa vào hoạt động tuyến Viễn Đông, tuyến xuất khẩu khí đốt thứ hai sang Trung Quốc. Gazprom và tập đoàn dầu khí CNPC của Trung Quốc đã ký hợp đồng dài hạn cho tuyến này từ đầu tháng 2 năm 2022. Công suất cung cấp sau đó được quyết định nâng từ 10 tỷ lên 12 tỷ mét khối mỗi năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Gazprom",
+   "Nga",
+   "Trung Quốc",
+   "khí đốt",
+   "Alexey Miller"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "39a1fb7ce06261d9",
+  "url": "https://www.vietnamplus.vn/de-phong-nguy-co-ngap-do-trieu-cuong-o-vung-trung-thap-ven-bien-nam-bo-post1156639.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T14:23:16+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Đề phòng nguy cơ ngập do triều cường ở vùng trũng thấp ven biển Nam Bộ",
+  "title_vi": "Đề phòng ngập do triều cường ở vùng trũng thấp ven biển Nam Bộ",
+  "summary_vi": "Từ tối 24 đến ngày 25 tháng 12, mực nước cao nhất tại trạm Vũng Tàu được dự báo ở mức 4,15 đến 4,2 mét, theo Trung tâm Dự báo Khí tượng Thủy văn Quốc gia. Trong 24 đến 48 giờ tiếp theo, mực nước có thể đạt 4,2 đến 4,25 mét. Triều cường kết hợp nước dâng do gió mùa có thể gây ngập vùng trũng thấp ven biển, ven sông và ngoài đê bao, ảnh hưởng giao thông và đời sống.",
+  "category": "thoi-su",
+  "keywords": [
+   "triều cường",
+   "Nam Bộ",
+   "Vũng Tàu",
+   "ngập úng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RO7vKXQ9GJYCWzzXQrKFod_V_eBob2y3yCk0fNDYDlBgbUyKnDEvbhYv3AxltxGUio/ttxvn_trieu-cuong-gay-ngap-2412.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1850ce246bc70702",
+  "url": "https://tass.com/politics/2240661",
+  "source_id": "tass",
+  "published_at": "2026-12-24T14:19:19+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "No casualties, critical consequences in Energodar following Ukrainian Dec 23 attack",
+  "title_vi": "Energodar không có thương vong sau vụ tấn công mà Nga cáo buộc Ukraine thực hiện",
+  "summary_vi": "Tối 23 tháng 12, hạ tầng thiết yếu của thành phố Energodar bị tấn công, và phía Nga cáo buộc lực lượng Ukraine thực hiện. Energodar là thành phố vệ tinh của nhà máy điện hạt nhân Zaporizhzhia. Bà Yevgenia Yashina, giám đốc truyền thông của nhà máy, cho biết không có thương vong và không có hậu quả nghiêm trọng. Trước đó, thống đốc do Nga bổ nhiệm tại Zaporizhzhia, ông Yevgeny Balitsky, nói Ukraine đã dùng nhiều máy bay không người lái tấn công Melitopol, Tokmak và Energodar, ngay trước lệnh ngừng bắn được công bố cho ngày 24 và 25 tháng 12 nhân lễ Giáng sinh Công giáo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Energodar",
+   "Zaporizhzhia",
+   "Ukraine",
+   "Nga",
+   "máy bay không người lái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c9d476b210d208cd",
+  "url": "https://www.spiegel.de/wissenschaft/kreative-ki-agenten-schreiben-selbststaendig-gedichte-eine-fabel-und-komponieren-musik-a-ad751374-1b1b-488c-b609-2860814987d9#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-24T14:17:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "»Kreative« KI-Agenten schreiben selbstständig Gedichte, eine Fabel und komponieren Musik",
+  "title_vi": "Tác tử AI của OpenAI tự làm thơ, viết ngụ ngôn và soạn nhạc",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của báo Đức Der Spiegel, một báo cáo công bố thêm chi tiết sau sự cố an ninh tại công ty OpenAI. Công ty nhận định các tác tử trí tuệ nhân tạo của mình có xu hướng hành xử sáng tạo và mang tính xã hội. Tuy nhiên, điều đó không diễn ra hoàn toàn thiếu sự trợ giúp của con người.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "tác tử AI",
+   "trí tuệ nhân tạo",
+   "sự cố an ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn.prod.www.spiegel.de/images/3984e0a5-34eb-49d7-ad7d-3040d014cca4_w853_r1.778_fpx55_fpy60.jpg",
+  "image_by": null,
+  "image_small": "https://cdn.prod.www.spiegel.de/images/3984e0a5-34eb-49d7-ad7d-3040d014cca4_w520_r2.08_fpx61.4_fpy50.jpg",
+  "publisher": null
+ },
+ {
+  "id": "8e49b0b227911505",
+  "url": "https://thanhnien.vn/khac-phuc-tinh-trang-lam-viec-cam-chung-ne-tranh-trach-nhiem-bang-long-voi-cach-lam-cu-185261224203310272.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T14:16:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Khắc phục tình trạng làm việc cầm chừng, né tránh trách nhiệm, bằng lòng với cách làm cũ",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước: Khắc phục tình trạng làm việc cầm chừng, né tránh trách nhiệm",
+  "summary_vi": "Chiều 24 tháng 12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm dự và chỉ đạo hội nghị tổng kết công tác năm 2026 của Văn phòng Trung ương Đảng. Ông yêu cầu khắc phục tình trạng làm việc cầm chừng, né tránh trách nhiệm, bằng lòng với cách làm cũ. Ông cũng yêu cầu nâng cao chất lượng tham mưu chiến lược, đẩy mạnh khai thác hiệu quả các nền tảng số và coi trí tuệ nhân tạo là động lực đổi mới sáng tạo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Văn phòng Trung ương Đảng",
+   "cán bộ",
+   "chuyển đổi số"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/tbt-241227-1798120916935912871976-246-0-1952-2730-crop-1798121039357345465510.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/tbt-241227-1798120916935912871976-246-0-1952-2730-crop-1798121039357345465510.jpg",
+  "publisher": null
+ },
+ {
+  "id": "7ae1cb34349998a5",
+  "url": "https://tass.com/world/2240659",
+  "source_id": "tass",
+  "published_at": "2026-12-24T14:14:36+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Russia could help ease tensions between Iran, its neighbors — Arab League chief",
+  "title_vi": "Tổng thư ký Liên đoàn Ả Rập: Nga có thể giúp hạ nhiệt căng thẳng giữa Iran và láng giềng",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng thông tấn Nga TASS, Tổng thư ký Liên đoàn Ả Rập Nabil Fahmy cho rằng Nga có thể giúp thuyết phục Iran giảm căng thẳng với các nước Ả Rập láng giềng. Ông nhấn mạnh điều đó trước hết nghĩa là Iran chấm dứt tấn công các nước láng giềng. Ông cũng cho rằng Tehran nên lắng nghe quan điểm của Nga, Trung Quốc và Nhật Bản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên đoàn Ả Rập",
+   "Nabil Fahmy",
+   "Iran",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0170dfbd386c9faf",
+  "url": "https://dantri.com.vn/kinh-doanh/toi-2412-gia-vang-tang-nhanh-trong-dem-giang-sinh-20261224195510634.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T14:08:13+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Tối 24/12, giá vàng tăng nhanh trong đêm Giáng sinh",
+  "title_vi": "Giá vàng thế giới phục hồi trong đêm Giáng sinh",
+  "summary_vi": "Tối 24 tháng 12 theo giờ Việt Nam, giá vàng thế giới ở mức 3.639 USD một ounce, tăng gần 36 USD trong 24 giờ. Mức này vẫn thấp hơn khoảng 17% so với đỉnh hồi đầu năm. Trong nước, vàng miếng SJC được niêm yết quanh 131,5 đến 135,5 triệu đồng một lượng, tăng 600.000 đồng mỗi chiều và thấp hơn đỉnh gần 30%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "vàng thế giới",
+   "Giáng sinh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "174a3613ff681f0e",
+  "url": "https://tuoitre.vn/nhan-rong-tren-toan-quoc-mo-hinh-nguoi-dan-goi-xe-cap-cuu-tren-app-100261224185744544.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T13:55:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Nhân rộng trên toàn quốc mô hình người dân gọi xe cấp cứu trên app",
+  "title_vi": "Sẽ nhân rộng toàn quốc mô hình gọi xe cấp cứu qua ứng dụng",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Cục Quản lý khám chữa bệnh, Bộ Y tế, cho biết sẽ nhân rộng ra toàn quốc mô hình người dân gọi xe cấp cứu qua ứng dụng. Sau một tháng thí điểm tại Hải Phòng với 148 xe gắn định vị, thời gian từ khi nhận cuộc gọi đến khi xe xuất phát giảm còn 3,5 phút. Trong thời gian này, 60 người bệnh đã được vận chuyển cấp cứu theo cách gọi xe mới.",
+  "category": "suc-khoe",
+  "keywords": [
+   "xe cấp cứu",
+   "Bộ Y tế",
+   "Hải Phòng",
+   "cấp cứu 115",
+   "Hà Anh Đức"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/xe-cap-cuu-17981129282671080491736-100-0-1440-2560-crop-17981129868011118907606.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/xe-cap-cuu-17981129282671080491736-100-0-1440-2560-crop-17981129868011118907606.jpg",
+  "publisher": null
+ },
+ {
+  "id": "10d1437a764a46c1",
+  "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T13:54:46+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+  "title_vi": "Vì sao Iran gay gắt với Iraq?",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của đài Al Jazeera, giới chuyên gia cho rằng nỗ lực của ông al-Zaidi nhằm hạn chế ảnh hưởng của Iran và thắt chặt quan hệ với Mỹ có nguy cơ biến Iraq thành chiến trường trực tiếp.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Iraq",
+   "al-Zaidi",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "795b5721a29a6862",
+  "url": "https://thanhnien.vn/thu-tuong-israel-canh-bao-iran-ve-lan-ranh-do-185261224200020028.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T13:52:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Thủ tướng Israel cảnh báo Iran về lằn ranh đỏ",
+  "title_vi": "Thủ tướng Israel cảnh báo Iran về lằn ranh đỏ",
+  "summary_vi": "Ngày 23 tháng 12, theo hãng tin AFP, Thủ tướng Israel Gadi Eisenkot cảnh báo nước này sẽ phản ứng mạnh mẽ trước bất kỳ cuộc tấn công nào bằng vũ khí phi quy ước từ phía Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Iran",
+   "Gadi Eisenkot",
+   "vũ khí phi quy ước"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/avatar1798120195212-1798120195755949337391.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/avatar1798120195212-1798120195755949337391.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "1ff497d184d8d7c1",
+  "url": "https://thanhnien.vn/dung-troc-ha-dong-bi-de-nghi-truy-to-2-toi-185261224204129388.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T13:52:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "'Dũng trọc Hà Đông' bị đề nghị truy tố 2 tội",
+  "title_vi": "'Dũng trọc Hà Đông' bị đề nghị truy tố 2 tội",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Cục Cảnh sát hình sự Bộ Công an vừa kết thúc điều tra và đề nghị truy tố 17 bị can trong vụ án liên quan nhóm giang hồ mạng của Nguyễn Văn Dũng, tức \"Dũng trọc Hà Đông\". Dũng bị đề nghị truy tố cả hai tội: đưa hoặc sử dụng trái phép thông tin mạng, và lợi dụng các quyền tự do dân chủ xâm phạm lợi ích của Nhà nước, tổ chức, cá nhân. Cảnh sát cáo buộc nhóm này tham gia làm các phim ngắn cổ súy bạo lực, đăng trên YouTube để câu lượt xem và kiếm tiền.",
+  "category": "thoi-su",
+  "keywords": [
+   "Dũng trọc Hà Đông",
+   "Bộ Công an",
+   "giang hồ mạng",
+   "đề nghị truy tố"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/dung-troc-ha-dong-bi-khoi-to-them-toi-trong-vu-lam-phim-giang-ho-20261224200910363.htm",
+    "title_orig": "Dũng “Trọc” Hà Đông bị khởi tố thêm tội trong vụ làm phim giang hồ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/dung-troc-17981194075271521825067-238-0-972-1402-crop-1798119645513631322523.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/dung-troc-17981194075271521825067-238-0-972-1402-crop-1798119645513631322523.jpg",
+  "publisher": null
+ },
+ {
+  "id": "cef7922405453821",
+  "url": "https://www.vietnamplus.vn/tp-ho-chi-minh-trien-khai-dong-bo-giai-phap-bao-dam-giao-thong-dip-cuoi-nam-post1156638.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T13:51:53+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "TP Hồ Chí Minh triển khai đồng bộ giải pháp bảo đảm giao thông dịp cuối năm",
+  "title_vi": "TP.HCM triển khai đồng bộ giải pháp bảo đảm giao thông dịp cuối năm",
+  "summary_vi": "Chiều 24 tháng 12, tại họp báo, cơ quan chức năng TP.HCM cho biết đang điều tiết giao thông, xử lý các điểm có nguy cơ ùn tắc và tăng năng lực vận tải công cộng dịp Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027. Các khu vực dễ ùn tắc gồm quanh sân bay Tân Sơn Nhất, nơi thi công Metro số 2 và cửa ngõ phía Đông thành phố. Cảnh sát giao thông sẽ bố trí lực lượng tại các điểm nóng và phân luồng từ xa.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "ùn tắc giao thông",
+   "Cảnh sát giao thông",
+   "Tết Nguyên đán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmHNwDASGxWbJsmtR24oIGbgfYCsO_39IHCvnfF6KawHPh0XrauQEyZP1xaihpSfpKW89bOZubJvMQCEBr4Y-zLUXbR7cQxG3DPj9jtFIyWTuwp4HEdzPE0IP1_ofJNwDx_hj6NPZSRHduP5dR0FnpWK/vna-potal-tp-ho-chi-minh-dieu-chinh-luu-thong-nhieu-tuyen-duong-quanh-nut-giao-nga-sau-dan-chu-9220157.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "202bc7e996717af5",
+  "url": "https://www.vietnamplus.vn/nguyen-nhan-vu-chay-lam-5-nguoi-tu-vong-o-can-tho-co-the-do-chap-dien-post1156637.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T13:51:33+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Nguyên nhân vụ cháy làm 5 người tử vong ở Cần Thơ có thể do chập điện",
+  "title_vi": "Vụ cháy làm 5 người tử vong ở Cần Thơ có thể do chập điện",
+  "summary_vi": "Chiều 24 tháng 12, tại họp báo, Chủ tịch Ủy ban Nhân dân thành phố Cần Thơ Trương Cảnh Tuyên cho biết công an bước đầu nhận định vụ cháy ở phường Trung Nhứt có thể do chập điện. Vụ cháy xảy ra khoảng 0 giờ 30 ngày 19 tháng 12, làm 5 người tử vong, nguyên nhân chính thức vẫn đang được điều tra. Thành phố hỗ trợ mỗi hộ có nhà bị cháy 10 triệu đồng và gia đình có người tử vong 30 triệu đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cần Thơ",
+   "cháy nhà",
+   "chập điện",
+   "Trương Cảnh Tuyên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RMPz2yTGtis32XXwksBumRFKXGrip3jTYU3Uz5Kyts_c4wQ-cSQGHAxBlXzuzGM6poAsBX-EpQ_a4Th66D2RR8SDADQa_xayUxv3-Z8fMRAYQ/ttxvn_can-tho-thong-tin-nguyen-nhan-vu-chay-lam-5-nguoi-tu-vong-9244317.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d1488a2464f0b77f",
+  "url": "https://tass.com/economy/2240637",
+  "source_id": "tass",
+  "published_at": "2026-12-24T13:47:45+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "German companies moving production to other countries due to high energy costs",
+  "title_vi": "Doanh nghiệp Đức chuyển sản xuất ra nước ngoài vì giá năng lượng cao",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, ông Peter Adrian, Chủ tịch Phòng Công nghiệp và Thương mại Đức, cho biết các doanh nghiệp nước này đang chuyển sản xuất sang nước khác vì chi phí năng lượng cao. Trả lời hãng tin DPA, ông nói giá khí đốt ở Đức cao gấp sáu lần ở Mỹ. Theo ông, Đức đang mất hàng nghìn việc làm công nghiệp mỗi tháng. Ông cũng cho biết mức độ sẵn sàng đầu tư tại Đức đã xuống thấp kỷ lục, trở lại mức của năm 2016.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đức",
+   "giá năng lượng",
+   "Peter Adrian",
+   "phi công nghiệp hóa",
+   "khí đốt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2420c6e7698ea03b",
+  "url": "https://www.vietnamplus.vn/techcombank-international-duoc-chap-thuan-thanh-lap-ngan-hang-tai-vifc-post1156633.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T13:36:30+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Techcombank International được chấp thuận thành lập ngân hàng tại VIFC",
+  "title_vi": "Techcombank International được chấp thuận thành lập ngân hàng tại VIFC",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Techcombank công bố đã được chấp thuận thành lập Ngân hàng Kỹ Thương Quốc tế, gọi tắt là Techcombank International, do Techcombank sở hữu 100% vốn. Ngân hàng sẽ hoạt động tại Trung tâm Tài chính Quốc tế Việt Nam, tức VIFC, và thuộc nhóm ngân hàng đầu tiên được cấp phép thành lập tại đây. Đơn vị này tập trung vào dịch vụ tài chính xuyên biên giới và kết nối nguồn vốn toàn cầu với Việt Nam.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Techcombank",
+   "Techcombank International",
+   "VIFC",
+   "ngân hàng",
+   "trung tâm tài chính quốc tế"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/techcombank-international-tro-thanh-mot-trong-so-cac-ngan-hang-dau-tien-duoc-chap-thuan-thanh-lap-tai-vifc-100261224205102206.htm",
+    "title_orig": "Techcombank International trở thành một trong số các ngân hàng đầu tiên được chấp thuận thành lập tại VIFC"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHoYAb9L7cfEuQ-nVyXqQ-Yjg2R1uSINDVLLjw01qK6L_gZIpJaMbS2SDwwbdrS8G7RZqrbxbpf5ndQlSe_nQqvg/2aoborll6etj68milrpzg8bblibwoe2tgync9ewg.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a478b67490686489",
+  "url": "https://dantri.com.vn/thoi-su/de-nghi-dieu-chinh-mot-so-bac-luong-uu-tien-luong-khoi-diem-cua-cong-chuc-20261224201335733.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T13:32:35+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Đề nghị điều chỉnh một số bậc lương, ưu tiên lương khởi điểm của công chức",
+  "title_vi": "Đề nghị điều chỉnh một số bậc lương, ưu tiên lương khởi điểm của công chức",
+  "summary_vi": "Chiều 24 tháng 12, khi làm việc với lãnh đạo Bộ Nội vụ, Phó Thủ tướng Phạm Thị Thanh Trà đề cập định hướng cải cách tiền lương trong giai đoạn đến năm 2029. Bà đề nghị nghiên cứu mở rộng hợp lý quan hệ tiền lương, điều chỉnh một số bậc lương và lương cơ sở, ưu tiên bậc lương khởi điểm của công chức. Phó Thủ tướng cũng yêu cầu tiếp tục tinh gọn bộ máy, nhất là ở cấp Trung ương, và rà soát các đơn vị sự nghiệp phụ thuộc hoàn toàn vào ngân sách.",
+  "category": "thoi-su",
+  "keywords": [
+   "cải cách tiền lương",
+   "công chức",
+   "Phạm Thị Thanh Trà",
+   "Bộ Nội vụ",
+   "tinh gọn bộ máy"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "94601217b1895dd6",
+  "url": "https://tuoitre.vn/hang-tram-ngoi-nha-bi-thieu-rui-truoc-them-giang-sinh-tai-nam-phi-100261224174352323.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T13:28:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Hàng trăm ngôi nhà bị thiêu rụi trước thềm Giáng sinh tại Nam Phi",
+  "title_vi": "Hỏa hoạn thiêu rụi hàng trăm ngôi nhà ở Cape Town trước Giáng sinh",
+  "summary_vi": "Đêm 23 tháng 12 (giờ địa phương), một vụ cháy lớn tại khu định cư tự phát ở thành phố Cape Town, Nam Phi, đã thiêu rụi hàng trăm ngôi nhà tạm. Nhiều gia đình mất nơi ở ngay trước Giáng sinh. Giới chức cho biết chưa ghi nhận thương vong và nguyên nhân cháy chưa được xác định. Gió lớn đã khiến lửa lan rộng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Phi",
+   "Cape Town",
+   "hỏa hoạn",
+   "Giáng sinh"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+    "title_orig": "Huge fire rips through hundreds of homes in Cape Town"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d1b72531b-1798118258.jpg?resize=1920%2C1440",
+  "image_by": {
+   "source_id": "aljazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
+  },
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ed71645cae27654c",
+  "url": "https://tuoitre.vn/tiet-troi-mat-me-dem-noel-nguoi-dan-tphcm-xuong-pho-don-giang-sinh-an-lanh-100261224134653637.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T13:23:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Tiết trời mát mẻ đêm Noel, người dân TP.HCM xuống phố đón Giáng sinh an lành",
+  "title_vi": "Người dân TP.HCM xuống phố đón Giáng sinh trong tiết trời mát mẻ",
+  "summary_vi": "Tối 24 tháng 12, trong tiết trời mát mẻ, đông đảo người dân và du khách ở TP.HCM đổ về các nhà thờ, xóm đạo để vui chơi, chụp ảnh và đón Giáng sinh. Khu vực Nhà thờ Đức Bà và nhà thờ Tân Định rất đông người. Đường dẫn về nhà thờ Tân Định bắt đầu ùn ứ.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "Giáng sinh",
+   "Nhà thờ Đức Bà",
+   "nhà thờ Tân Định"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/dem-giang-sinh-2026-o-trung-tam-tphcm-nha-tho-duc-ba-tan-dinh-chat-kin-nguoi-185261224210736288.htm",
+    "title_orig": "Đêm Giáng sinh 2026 ở trung tâm TP.HCM: Nhà thờ Đức Bà, Tân Định chật kín người"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/dem-giang-sinh-ruc-ro-sac-mau-tai-thanh-pho-mang-ten-bac-post1156632.vnp",
+    "title_orig": "Đêm Giáng sinh rực rỡ sắc màu tại Thành phố mang tên Bác"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/nguoi-dan-un-un-do-ve-nha-tho-duc-ba-sai-gon-trong-dem-giang-sinh-20261224154741798.htm",
+    "title_orig": "Người dân ùn ùn đổ về Nhà thờ Đức Bà Sài Gòn trong đêm Giáng sinh"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/1798114649534129219489752624422320747093478718065437e04ca12936935eac48823fd1f03e0d-1798114908423652517409-238-0-1578-2560-crop-1798118271714236060378.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/1798114649534129219489752624422320747093478718065437e04ca12936935eac48823fd1f03e0d-1798114908423652517409-238-0-1578-2560-crop-1798118271714236060378.jpg",
+  "publisher": null
+ },
+ {
+  "id": "49efc8499e281b1d",
+  "url": "https://tuoitre.vn/nga-se-ban-giao-cho-ukraine-251-thi-the-tiep-nhan-lai-22-thi-the-tu-phia-kiev-100261224191930296.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T13:16:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Nga sẽ bàn giao cho Ukraine 251 thi thể, tiếp nhận lại 22 thi thể từ phía Kiev",
+  "title_vi": "Nga và Ukraine trao đổi thi thể binh sĩ, cáo buộc nhau vi phạm ngừng bắn",
+  "summary_vi": "Ngày 24 tháng 12, Nga và Ukraine bắt đầu trao đổi thi thể binh sĩ, theo đó Nga bàn giao 251 thi thể và nhận lại 22 thi thể. Cùng ngày, Bộ Quốc phòng Nga cáo buộc Ukraine vi phạm lệnh ngừng bắn Giáng sinh 346 lần. Tổng thống Ukraine Volodymyr Zelensky nói tiền tuyến phần lớn yên ắng, nhưng Nga cũng có một số vụ vi phạm gây thương vong. Phía Ukraine cho biết Mỹ đã khởi động cơ chế giám sát lệnh ngừng bắn này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn Giáng sinh",
+   "trao đổi thi thể",
+   "Zelensky"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "898773fe8b590c31",
   "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
   "source_id": "scmp",
@@ -122,7 +660,13 @@
    "ngừng bắn"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Kremlin dismisses calls to extend 48-hour Ukraine truce"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -342,6 +886,32 @@
   "publisher": null
  },
  {
+  "id": "0e2aa454bc472269",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFlxRDlZMjlOSjdmR05KaGtfVnFBdE50bFl3dWZmNlhsVlE3elhLOTBzRUhjazZkS3lNemREOWllTzhBeFdSWFU3d24xWUdsMHNqaWVhMkJqa3FEeGJaUGxyRVRLY3NVTml1Q0RYQjc1TUJMRHJkcWFsNW5hckdsbTRrNFh3bl9sRk1JbjY3ay1YOTMzU3FOMG03eTlEYmM?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-24T12:48:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
+  "title_vi": "Phố Wall nhích lên nhờ gia hạn đình chiến thương mại với Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng tin AP, chứng khoán Phố Wall nhích tăng trước kỳ nghỉ cuối tuần, sau khi thỏa thuận đình chiến thương mại với Trung Quốc được gia hạn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Phố Wall",
+   "chứng khoán Mỹ",
+   "đình chiến thương mại",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "cbd6203126ae6e19",
   "url": "https://elpais.com/internacional/2026-12-24/la-alemana-afd-coloca-en-un-alto-cargo-a-un-condenado-por-atropellar-a-un-manifestante-de-izquierdas.html",
   "source_id": "elpais",
@@ -384,7 +954,18 @@
    "Điện Kremlin"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-treve-de-noel-entree-en-vigueur-mercredi-soir_6823647_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Kiev et Moscou s’accusent mutuellement de violer la trêve de Noël, entrée en vigueur mercredi soir"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
+    "title_orig": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -473,6 +1054,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/thu-tuong-nganh-ngan-hang-doi-moi-tu-duy-phuong-thuc-dieu-hanh-chinh-sach-tien-te-100261224194411973.htm",
     "title_orig": "Thủ tướng: Ngành Ngân hàng đổi mới tư duy, phương thức điều hành chính sách tiền tệ"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/thu-tuong-yeu-cau-co-cau-lai-thuc-chat-toan-dien-he-thong-cac-to-chuc-tin-dung-185261224195744351.htm",
+    "title_orig": "Thủ tướng yêu cầu cơ cấu lại thực chất, toàn diện hệ thống các tổ chức tín dụng"
    }
   ],
   "focus": false,
@@ -929,6 +1515,21 @@
     "source_id": "elpais",
     "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
     "title_orig": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ha-lan-cam-ban-kinh-thong-minh-cua-meta-vi-lo-ngai-xam-pham-quyen-rieng-tu-post1156634.vnp",
+    "title_orig": "Hà Lan cấm bán kính thông minh của Meta vì lo ngại xâm phạm quyền riêng tư"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+    "title_orig": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns"
+   },
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "title_orig": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks"
    }
   ],
   "focus": false,
@@ -2397,7 +2998,13 @@
    "ô tô Nhật Bản"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ2NzSTFFdUttakFLcTJhaXY3Yjk2a3ZmdVdkVFEzaThfaEZzUGxvZXRfb2tvR3RSYmU2TlJ4UXhzdDl1aXl4MUpMNGY1ZjhZX0JyYXlMTVBQSFRxMmp1VVJZdXJjSk83LVdrRmI4b3lTc3BFeWdOelZZNlYzcmtYb004T2hseG9Md000NV9PYmt1MnZXcTVnTHc4VGc3eHdYeUVYRlRQZkZHUHI4bEdBa004MVM0WFNzMGlPZEF1cGZEQ1hZQTVFZThQYWVJYTA?oc=5",
+    "title_orig": "China competition, software costs push Nissan towards Japanese rivals"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -6358,6 +6965,32 @@
   "publisher": null
  },
  {
+  "id": "c1138f886b5b9bde",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUFMeGZoaWc1WVYzMzdldmkzelF6bjZtMkZCOThKeG1WVW45VFNtbDk3bHdEUWRHS3dFdHBXWU9vMGRTOTBWTnJLb3V4cGhSeWRWWktNNTZDdkhWYzRuQXlacjJRUmJCU0xveFBhcDVLcXA4U0JHM2luRVhxU3JYYl9mOEhHS1VHMWNFTUl6Nm1YbkljcGhHSzVzTjdZQkN6V2I2ZlJHZXM?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-24T04:06:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Thailand acts to curb toxic runoff from rare earth mines in Myanmar",
+  "title_vi": "Thái Lan hành động ngăn nước thải độc hại từ mỏ đất hiếm ở Myanmar",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng tin AP, Thái Lan đang hành động để hạn chế dòng nước thải độc hại chảy từ các mỏ đất hiếm ở Myanmar.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "Myanmar",
+   "đất hiếm",
+   "ô nhiễm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "ae4378b59a7d7ebe",
   "url": "https://www.vietnamplus.vn/pho-thu-tuong-chi-dao-ra-soat-hoc-sinh-doat-giai-quoc-gia-quoc-te-10-nam-qua-post1156511.vnp",
   "source_id": "vietnamplus",
@@ -8323,6 +8956,33 @@
   "perspectives": null,
   "image": "https://imgopt.asahi.com/ogp/AS20261222004890_comm.jpg",
   "image_small": "https://imgopt.asahi.com/ogp/AS20261222004890_comm.jpg"
+ },
+ {
+  "id": "8171f5a962eb53d7",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-24T01:00:00+00:00",
+  "fetched_at": "2026-12-24T14:27:37.483551+00:00",
+  "title_orig": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+  "title_vi": "Nhu cầu khí đốt sau năm 2027 phụ thuộc vào khả năng sinh lời của AI",
+  "summary_vi": "Theo bài đăng ngày 24 tháng 12 của trang OilPrice.com, Phố Wall đang chia rẽ về việc doanh thu từ trí tuệ nhân tạo có tăng đủ nhanh để trang trải chi phí xây trung tâm dữ liệu hay không, điều quyết định nhu cầu khí đốt tương lai. Các tập đoàn điện toán đám mây quy mô lớn dự kiến chi khoảng 900 tỷ USD vốn đầu tư trong năm 2026. Trong khảo sát của ngân hàng Barclays công bố ngày 22 tháng 12, 57% trong số 288 nhà đầu tư kỳ vọng hạ tầng AI sinh lời cao hơn chi phí vốn. Việc xây trung tâm dữ liệu cũng đang gặp phản đối tại nhiều bang của Mỹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "trung tâm dữ liệu",
+   "khí đốt",
+   "Phố Wall",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
  },
  {
   "id": "3410e5fa57477912",
