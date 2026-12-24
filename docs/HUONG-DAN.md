@@ -67,6 +67,12 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - "Đọc toàn văn bản tin" để đọc chữ. Phần **Bản tin trước** để nghe lại các bản tin cũ (podcast giữ cho 6 bản tin gần nhất).
 - Chạy tay để tạo lại bản tin ngay: GitHub → tab **Actions** → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `sang` hoặc `toi`.
 
+### Ảnh trong tin
+- Ảnh hiện ở tin chính, tin đầu mỗi khối trên trang chủ, tin đầu mỗi chuyên mục và trong trang đọc tin.
+- **"Ảnh: tên báo"**: ảnh xem trước của bài gốc, trình duyệt tải thẳng từ trang báo. Web chỉ lưu địa chỉ ảnh, không chép ảnh về. Trong trang đọc tin, bấm tên báo để mở bài có ảnh đó.
+- **"Minh họa"**: hình vẽ theo chủ đề, dùng khi bài không có ảnh, báo không cho trang khác hiện ảnh, hoặc ảnh là của hãng ảnh (Reuters, AP, AFP, Getty...).
+- **Một báo yêu cầu gỡ ảnh:** thêm dòng `image: false` cho báo đó trong `config/sources.yaml`; ảnh cũ của báo đó cũng ngừng hiện. **Tắt hết ảnh thật:** đặt `images.enabled: false` trong `config/settings.yaml`.
+
 ### Nhãn và nút trên từng tin
 - **Tin nóng**: điểm quan trọng từ 8 trở lên. **Theo dõi: …**: tin khớp từ khoá của bạn.
 - "N báo đưa tin": số báo cùng đưa sự kiện này. Mở tin ra để xem từng báo và bấm sang bài của báo đó.

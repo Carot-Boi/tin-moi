@@ -101,6 +101,14 @@ tts:                         # nút 🔊 từng tin: giọng đọc sẵn bởi 
   server: "https://carot-boi.github.io/tin-moi-giong"   # để trống = chỉ dùng giọng của máy
   voice: "Hải Đăng"
 
+images:                      # ảnh xem trước của bài gốc (pipeline/images.py): chỉ lưu địa chỉ, không tải ảnh về
+  enabled: true              # false = cả web chỉ dùng hình minh hoạ theo chủ đề
+  timeout_seconds: 10
+  try_related: 3             # bài chính không có ảnh thì thử tối đa N báo khác cùng đưa tin (ghi đúng tên báo có ảnh)
+  skip_credits: [Reuters, REUTERS, AFP, AP, Getty, Getty Images, EPA, EPA-EFE, Shutterstock, Bloomberg, Alamy, iStock, EFE, dpa, picture alliance, IMAGO, Imago, ANSA, Sipa, SIPA, ZUMA, Anadolu, Europa Press]   # chú thích ảnh có tên này thì bỏ
+  skip_url: [logo, /default., default-image, default_image, placeholder, fallback, no-image, noimage, sharing]   # địa chỉ ảnh dùng chung của báo
+  # Tắt ảnh của riêng một báo (khi họ yêu cầu): thêm dòng "image: false" cho báo đó trong sources.yaml
+
 retention:
   latest_days: 3             # trang chủ hiển thị tin của N ngày gần nhất
   seen_days: 7               # nhớ id tin đã xử lý trong N ngày (chống trùng)

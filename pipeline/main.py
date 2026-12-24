@@ -14,6 +14,7 @@ import time
 from datetime import datetime, timezone
 
 from . import digest as digest_mod
+from . import images
 from . import market
 from . import podcast
 from . import store
@@ -112,6 +113,17 @@ def run(argv=None) -> int:
         for it in ranked:
             if it["id"] in done_ids or it["id"] not in selected_ids:
                 seen[it["id"]] = today
+
+    # ⑤b địa chỉ ảnh xem trước của bài gốc (không tải ảnh về)
+    if summarized:
+        try:
+            used = {a["image"] for a in store.recent_articles(hours=72, limit=5000) if a.get("image")}
+            found = images.find_images(summarized, sources_by_id, settings, used)
+            for it in summarized:
+                it.update(found.get(it["id"], {}))
+            stats["images"] = len(found)
+        except Exception as e:  # ảnh lỗi không được làm hỏng cả lần chạy
+            log.error("Lấy ảnh lỗi: %s", e)
 
     # ⑦ lưu
     if summarized:

@@ -11,6 +11,7 @@
 #   weight      độ ưu tiên khi chọn tin (1.0 = bình thường)
 #   label       nhãn tuỳ chọn, ví dụ "truyền thông nhà nước"
 #   enabled     false = tạm tắt
+#   image       false = không hiện ảnh của báo này (mặc định: hiện nếu báo cho phép)
 #
 # Đã kiểm tra hoạt động ngày 2026-12-07. Nguồn bị loại: The Guardian (chặn 403),
 # CNN RSS gốc (ngừng cập nhật), NHK RSS (ngừng cập nhật), Xinhua qua Google News (dữ liệu cũ), CafeF (404).

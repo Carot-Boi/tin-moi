@@ -3,7 +3,7 @@
  * "__BUILD__" được thay bằng mốc thời gian mỗi lần build → điện thoại tự nhận bản mới.
  */
 const CACHE = "tinmoi-__BUILD__";
-const SHELL = ["./", "index.html", "style.css", "app.js", "tts.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
+const SHELL = ["./", "index.html", "style.css", "app.js", "tts.js", "minh-hoa.svg", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   // cache: "reload" → luôn lấy bản mới từ máy chủ, không lấy bản cũ trong bộ nhớ đệm HTTP

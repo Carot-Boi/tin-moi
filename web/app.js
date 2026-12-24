@@ -254,14 +254,51 @@
     }, icon(ic), withText ? h("span", null, text) : null);
   }
 
+  /* Ảnh: hiện ảnh xem trước lấy thẳng từ trang báo (có ghi tên báo). Không có ảnh, báo chặn hoặc ảnh hỏng
+     → hình minh hoạ theo chủ đề. `page`: ảnh lớn trong trang đọc tin, có dòng chú thích bên dưới. */
+  const badImg = new Set();
+  function photoUrl(a) {
+    const cfg = state.data.images || {};
+    if (!a.image || !cfg.enabled || badImg.has(a.image) || (cfg.off || []).includes((a.image_by || a).source_id)) return null;
+    return a.image.startsWith("https://") ? a.image : null;
+  }
+  function drawing(a) {
+    const s = document.createElementNS(NS, "svg");
+    s.setAttribute("class", "drawing");
+    s.setAttribute("aria-hidden", "true");
+    const u = document.createElementNS(NS, "use");
+    const known = ["the-gioi", "thoi-su", "kinh-te", "tai-chinh", "cong-nghe", "khoa-hoc", "suc-khoe", "the-thao", "giai-tri"];
+    u.setAttribute("href", `minh-hoa.svg#${a.focus ? "xang-dau" : known.includes(a.category) ? a.category : "khac"}`);
+    s.append(u);
+    return s;
+  }
+  function figure(a, { page = false, eager = false } = {}) {
+    const by = a.image_by || a;   // báo có ảnh (có thể là báo khác cùng đưa tin)
+    const src = srcOf(by.source_id).name;
+    const frame = page ? h("div.frame") : h("a.frame", { href: `#/tin/${encodeURIComponent(a.id)}`, tabindex: "-1", "aria-hidden": "true" });
+    const cap = h("figcaption");
+    const f = h(page ? "figure.pic.pic-page" : "figure.pic", null, frame, cap);
+    const illustrate = () => { frame.replaceChildren(drawing(a)); f.classList.add("drawn"); cap.textContent = "Minh họa"; };
+    const url = photoUrl(a);
+    if (!url) { illustrate(); return f; }
+    const img = h("img", { alt: page ? `Ảnh trong bài của ${src}: ${a.title_vi}` : "", loading: eager ? "eager" : "lazy", decoding: "async" });
+    const fail = () => { badImg.add(url); illustrate(); };
+    img.onerror = fail;
+    img.onload = () => { if (img.naturalWidth < 200) fail(); else f.classList.add("ready"); };
+    img.src = url;
+    frame.append(img);
+    cap.append("Ảnh: ", page ? h("a", ext(by.url), src) : src);
+    return f;
+  }
+
   // Tin gọn trên trang nhất: chỉ tiêu đề + nguồn, tin đầu khối có thêm tóm tắt
-  function item(a, { sum = false, cat = false } = {}) {
-    return h(`article.item${readCls(a)}`, { "data-id": a.id }, cat ? kicker(a, { hot: false }) : null, h("h3.hl", null, titleLink(a)),
+  function item(a, { sum = false, cat = false, pic = false } = {}) {
+    return h(`article.item${readCls(a)}`, { "data-id": a.id }, pic ? figure(a) : null, cat ? kicker(a, { hot: false }) : null, h("h3.hl", null, titleLink(a)),
       sum ? h("p.sum.clamp", null, a.summary_vi) : null, metaLine(a));
   }
-  // Tin trong danh sách chuyên mục: tóm tắt 3 dòng + nút nghe, lưu
-  function row(a, { cat = false } = {}) {
-    return h(`article.row${readCls(a)}`, { "data-id": a.id }, kicker(a, { cat }), h("h3.hl", null, titleLink(a)),
+  // Tin trong danh sách chuyên mục: tóm tắt 3 dòng + nút nghe, lưu. Tin đầu danh sách có ảnh lớn.
+  function row(a, { cat = false, pic = false } = {}) {
+    return h(`article.row${readCls(a)}`, { "data-id": a.id }, pic ? figure(a) : null, kicker(a, { cat }), h("h3.hl", null, titleLink(a)),
       h("p.sum.clamp", null, a.summary_vi),
       h("div.row-foot", null, metaLine(a), actBtn("listen", a), actBtn("save", a)));
   }
@@ -328,6 +365,9 @@
     const used = new Set(), seq = [];
     const take = (list, n, per) => { const p = pick(list, n, used, per); seq.push(...p); return p; };
     const hot = sortHot(state.articles);
+    // tin chính: nếu tin đứng đầu không có ảnh thật thì nhường cho tin ngang tầm (kém không quá 1 điểm) có ảnh
+    const top = hot.slice(0, 6).findIndex((a) => photoUrl(a) && hotScore(a) >= hotScore(hot[0]) - 1);
+    if (top > 0) hot.unshift(...hot.splice(top, 1));
     const [lead, ...second] = take(hot, 7, 1);
     const extra = take(hot, 4, 1);
     if (!lead) return h("div.empty", null, "Chưa có tin nào trong 3 ngày gần nhất.");
@@ -339,10 +379,10 @@
     if (n) f.append(h("a.since", { href: "#/chua-xem" }, `${n} tin mới từ lần bạn ghé trước`, icon("right")));
 
     f.append(h("div.front", null,
-      h(`article.lead${readCls(lead)}`, { "data-id": lead.id }, kicker(lead), h("h2.hl", null, titleLink(lead)), h("p.sum", null, lead.summary_vi), metaLine(lead),
+      h(`article.lead${readCls(lead)}`, { "data-id": lead.id }, figure(lead, { eager: true }), kicker(lead), h("h2.hl", null, titleLink(lead)), h("p.sum", null, lead.summary_vi), metaLine(lead),
         h("div.lead-acts", null, h("button.btn.btn-primary", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe tin chính"), actBtn("save", lead, true))),
       h("div.second", null, second.map((a) => item(a, { cat: true }))),
-      h("aside.rail", null, podBox(), latestRail(lead.id, 5)),
+      h("aside.rail", null, podBox(), latestRail(lead.id, 8)),
       h("div.extra", null, extra.map((a) => item(a, { cat: true, sum: true })))));
 
     if (focus().name) {
@@ -354,7 +394,10 @@
       if (k === "khac") continue;
       const list = take(hot.filter((a) => a.category === k), 4, 2);
       if (list.length < 3) { list.forEach((a) => { used.delete(a.id); seq.splice(seq.indexOf(a), 1); }); continue; }
-      blocks.append(h("section.block", { "aria-label": label }, bhead(label, `#/muc/${k}`), list.map((a, i) => item(a, { sum: !i }))));
+      // tin đầu khối có ảnh thật nếu trong khối có tin nào có ảnh
+      const p = list.findIndex(photoUrl);
+      if (p > 0) { list.unshift(...list.splice(p, 1)); seq.splice(-list.length, list.length, ...list); }
+      blocks.append(h("section.block", { "aria-label": label }, bhead(label, `#/muc/${k}`), list.map((a, i) => item(a, { sum: !i, pic: !i }))));
     }
     const ev = eventsRail(5);
     if (ev) { ev.className = "block"; blocks.append(ev); }
@@ -391,7 +434,7 @@
       state.visible = list;
       count.textContent = `${list.length} tin${o.sub ? ` · ${o.sub}` : ""}`;
       playAll.hidden = !list.length;
-      box.replaceChildren(...(list.length ? list.slice(0, vs.shown).map((a) => row(a, { cat: o.cat }))
+      box.replaceChildren(...(list.length ? list.slice(0, vs.shown).map((a, i) => row(a, { cat: o.cat, pic: !i && !!o.lead }))
         : [h("div.empty", null, vs.day ? "Ngày này không có tin trong mục." : o.empty || "Chưa có tin trong 3 ngày gần nhất.")]));
       more.hidden = list.length <= vs.shown;
       more.textContent = `Xem thêm ${Math.min(PAGE, list.length - vs.shown)} tin (còn ${list.length - vs.shown})`;
@@ -413,7 +456,7 @@
   }
 
   const viewAll = () => listPage({ title: "Mới nhất", sort: "new", cat: true, days: true, rail: podBox() });
-  const viewCat = (k) => ((state.data.categories || {})[k] ? listPage({ title: catName(k), sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
+  const viewCat = (k) => ((state.data.categories || {})[k] ? listPage({ title: catName(k), lead: true, sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
   const viewNew = () => listPage({ title: "Tin bạn chưa xem", sub: "từ lần ghé trước", sort: "new", cat: true, filter: isNew, empty: "Bạn đã xem hết tin mới." });
   const viewFocus = () => listPage({ title: focus().name || "Theo dõi riêng", sort: "new", cat: true, days: true, filter: (a) => a.focus, top: marketBoard() });
   function viewLost() { return h("div.empty", null, "Không tìm thấy trang này.", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất")); }
@@ -506,6 +549,7 @@
       kicker(a, { link: true }), h("h1", null, a.title_vi),
       h("p.meta", null, h("b", null, src.name), place ? ` (${place})` : "", " · ", h("time", { datetime: a.published_at }, `${fmtDateTime(a.published_at)}, ${timeAgo(a.published_at)}`)),
       h("div.acts", null, actBtn("listen", a, true), actBtn("save", a, true), actBtn("share", a, true)),
+      figure(a, { page: true, eager: true }),
       h("p.body", null, a.summary_vi),
       src.lang && src.lang !== "vi" && a.title_orig ? h("p.orig", null, "Tiêu đề gốc", h("i", { lang: src.lang }, a.title_orig)) : null,
       h("a.btn.btn-primary.read-orig", { ...ext(a.url) }, `Đọc bài gốc trên ${src.name}`, icon("out")));

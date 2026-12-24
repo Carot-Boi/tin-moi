@@ -558,5 +558,6 @@ jobs:
 | 2026-12-11 | Bộ giọng **`giong-doc/giong_hai_dang.py`** (một file, tự cài VieNeu-TTS, ra MP3/WAV) để dự án khác tải về dùng | Không trùng code với pipeline/voice.py để file đứng riêng được |
 | 2026-12-23 | Ghim **cả thư viện phụ** của giọng đọc (`tokenizers==0.23.3`...) trong `requirements-tts.txt`, hai kho giống nhau; kho giọng dừng báo đỏ khi 3 tin đầu đều lỗi | tokenizers 1.0.0 (15/12) làm mất giọng từng tin và podcast từ 16/12 mà lượt chạy vẫn báo xanh |
 | 2026-12-24 | **Thiết kế lại giao diện kiểu báo lớn**: trang nhất, trang riêng cho từng mục và từng tin (địa chỉ `#/…`), thanh điều hướng dưới cho điện thoại, một trình phát chung | Bản cũ phải cuốn hơn 2 màn hình điện thoại mới tới tin đầu tiên. Vẫn HTML/CSS/JS thuần, dùng font có sẵn của máy; không dùng ảnh của báo vì chỉ lưu tóm tắt + link |
+| 2026-12-24 | **Ảnh xem trước của bài gốc** (`pipeline/images.py`): chỉ lưu địa chỉ ảnh, trình duyệt tải thẳng từ báo, ghi tên báo; bỏ ảnh ghi nguồn Reuters/AP/AFP/Getty..., báo chặn thì không lách; còn lại dùng hình tự vẽ `web/minh-hoa.svg` | Chủ dự án muốn có ảnh thật. Không chép ảnh về vì ảnh báo chí có bản quyền; tắt được từng báo bằng `image: false` |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

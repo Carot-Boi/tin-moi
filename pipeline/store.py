@@ -12,7 +12,7 @@ from .config import ARTICLES_DIR, CATEGORIES, DATA_DIR
 ARTICLE_FIELDS = (
     "id", "url", "source_id", "published_at", "fetched_at",
     "title_orig", "title_vi", "summary_vi", "category", "keywords", "importance", "related", "focus",
-    "story", "perspectives",
+    "story", "perspectives", "image", "image_by",
 )
 
 
@@ -219,6 +219,11 @@ def rebuild_latest(sources: list[dict], settings: dict) -> dict:
         "focus": {k: v for k, v in (settings.get("focus") or {}).items() if k in ("id", "name", "icon")},
         "tts": {k: v for k, v in settings.get("tts", {}).items() if k in ("server", "voice")},
         "market": market_for_site(),
+        # ảnh xem trước: web bỏ qua ảnh của các nguồn đã tắt, kể cả tin cũ
+        "images": {
+            "enabled": bool((settings.get("images") or {}).get("enabled")),
+            "off": [s["id"] for s in sources if s.get("image") is False],
+        },
         "stories": [{k: s[k] for k in ("id", "name", "count", "last", "focus")} for s in build_stories()],
         "articles": recent,
     }
