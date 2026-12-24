@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-24T20:27:30.643280+00:00",
+ "updated_at": "2026-12-24T21:27:29.036793+00:00",
  "run": {
-  "fetched": 410,
-  "new": 33,
-  "ranked": 33,
-  "selected": 10,
-  "summarized": 10,
+  "fetched": 425,
+  "new": 36,
+  "ranked": 36,
+  "selected": 11,
+  "summarized": 11,
   "provider": "claude_cli",
-  "source_errors": 1,
+  "source_errors": 0,
   "merged_into_existing": 3,
-  "images": 3,
+  "images": 4,
   "podcasts": [],
-  "duration_s": 78.9
+  "duration_s": 45.4
  },
  "source_status": {
   "vnexpress": {
@@ -27,8 +27,8 @@
    "error": null
   },
   "vietnamplus": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "dantri": {
    "count": 15,
