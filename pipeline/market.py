@@ -3,8 +3,8 @@
 - Dầu thô Brent/WTI: FRED (Ngân hàng Dự trữ Liên bang St. Louis, số liệu giao ngay của EIA Mỹ).
   Tải file CSV công khai, không cần khoá. Số liệu chậm khoảng 1–3 ngày.
 - Tỷ giá USD: bảng tỷ giá công khai (XML) của Vietcombank.
-- Giá bán lẻ trong nước: Claude đọc từ chính các bài báo về kỳ điều chỉnh giá khi tóm tắt tin
-  (trường `gia_ban_le`, xem summarize.py). Trang Petrolimex mã hoá bảng giá nên không lấy trực tiếp.
+- Giá bán lẻ trong nước: đọc thẳng thông báo của Bộ Công Thương (moit.gov.vn). Dự phòng: Claude đọc từ các bài báo
+  về kỳ điều chỉnh giá khi tóm tắt tin (trường `gia_ban_le`, xem summarize.py). Giữ lịch sử 60 kỳ để vẽ biểu đồ.
 - Kỳ điều hành tới: theo Nghị định 80/2023, giá điều chỉnh vào thứ Năm hằng tuần (ghi "dự kiến").
 
 Mọi bước đều "lỗi thì giữ số cũ": mất mạng không làm hỏng lần chạy.
@@ -12,6 +12,7 @@ Mọi bước đều "lỗi thì giữ số cũ": mất mạng không làm hỏn
 from __future__ import annotations
 
 import csv
+import html
 import io
 import json
 import logging
@@ -21,7 +22,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
-from .config import DATA_DIR
+from .config import DATA_DIR, source_name
 
 log = logging.getLogger(__name__)
 
@@ -159,13 +160,66 @@ def _parse_effective(s: str, tz: ZoneInfo) -> datetime | None:
     return None
 
 
+def _key(name: str) -> str:
+    """Cùng một mặt hàng dù mỗi báo ghi một kiểu: "Xăng E10RON95-III" và "Xăng E10 RON 95-III"."""
+    n = re.sub(r"[\s,.-]", "", name.lower())
+    for key, words in (("e5", ("e5",)), ("e10", ("e10",)), ("ron95", ("95",)), ("diesel", ("diesel", "điêzen", "điezen")),
+                       ("mazut", ("mazut", "madút", "madut")), ("dauhoa", ("hỏa", "hoả"))):
+        if any(w in n for w in words):
+            return key
+    return n
+
+
+def _same_cycle(a: dict, b: dict) -> bool:
+    """Cùng một kỳ điều hành: cùng ngày, hoặc cách nhau dưới 6 ngày mà giá như nhau (báo làm tròn tới 10 đồng)."""
+    if a["effective"][:10] == b["effective"][:10]:
+        return True
+    if a.get("official") and b.get("official"):
+        return False
+    gap = abs(datetime.fromisoformat(a["effective"]) - datetime.fromisoformat(b["effective"]))
+    pa, pb = ({_key(x["name"]): x["price"] for x in e["items"]} for e in (a, b))
+    common = pa.keys() & pb.keys()
+    return gap < timedelta(days=6) and len(common) >= 2 and all(abs(pa[k] - pb[k]) <= 10 for k in common)
+
+
+def _quality(e: dict) -> tuple:
+    """Bản nào đáng tin hơn: thông báo của Bộ, rồi bản nhiều mặt hàng, rồi bản có giá lẻ (không làm tròn)."""
+    return (bool(e.get("official")), len(e["items"]), sum(x["price"] % 10 != 0 for x in e["items"]))
+
+
+def merge_history(entries: list[dict], keep: int = 60) -> list[dict]:
+    """Gộp các bản tin về cùng một kỳ, mới nhất trước."""
+    out: list[dict] = []
+    for e in sorted(entries, key=_quality, reverse=True):
+        old = next((h for h in out if _same_cycle(h, e)), None)
+        if not old:
+            out.append(dict(e))
+        # báo viết hôm sau hay ghi 0 giờ ngày đăng bài: giờ sớm hơn, có giờ cụ thể mới là giờ áp dụng thật
+        elif not old.get("official") and e["effective"] < old["effective"] and e["effective"][11:16] != "00:00":
+            old["effective"] = e["effective"]
+    out.sort(key=lambda h: h["effective"], reverse=True)
+    return out[:keep]
+
+
+def add_cycles(entries: list[dict]) -> bool:
+    """Thêm các kỳ giá vào market.json. Trả về True nếu dữ liệu thay đổi."""
+    data = _read()
+    before = data.get("retail_history") or []
+    history = merge_history([*before, *entries])
+    if history == before or not history:
+        return False
+    data["retail_history"], data["retail"] = history, history[0]
+    _save(data)
+    now = history[0]
+    log.info("⛽ Giá bán lẻ: áp dụng từ %s (%d mặt hàng, theo %s)", now["effective"], len(now["items"]), now["source"])
+    return True
+
+
 def update_retail(articles: list[dict], sources_by_id: dict, settings: dict, now: datetime) -> bool:
     """Cập nhật giá bán lẻ từ các bài vừa tóm tắt có trường `_retail`. Trả về True nếu có giá mới."""
     tz = ZoneInfo(settings["timezone"])
-    data = _read()
-    current = data.get("retail") or {}
-    history = data.get("retail_history") or []
-    changed = False
+    local = now.astimezone(tz)
+    entries = []
     for a in articles:
         r = a.get("_retail")
         if not r:
@@ -175,34 +229,91 @@ def update_retail(articles: list[dict], sources_by_id: dict, settings: dict, now
         if len(items) < 2 or not eff:
             continue
         # giá áp dụng quá xa tương lai hoặc quá cũ (bài nhắc lại kỳ trước) thì bỏ qua
-        if eff > now.astimezone(tz) + timedelta(days=1) or eff < now.astimezone(tz) - timedelta(days=21):
+        if eff > local + timedelta(days=1) or eff < local - timedelta(days=21):
             continue
-        entry = {
-            "effective": eff.isoformat(),
-            "items": items,
-            "article_id": a["id"],
-            "source": sources_by_id.get(a["source_id"], {}).get("name", a["source_id"]),
-            "url": a["url"],
-        }
-        old = next((h for h in history if h["effective"][:10] == entry["effective"][:10]), None)
-        if old:
-            if len(items) > len(old["items"]):  # cùng kỳ: giữ bản đầy đủ hơn
-                history[history.index(old)] = entry
-                changed = True
+        entries.append({"effective": eff.isoformat(), "items": items, "article_id": a["id"],
+                        "source": source_name(a, sources_by_id), "url": a["url"]})
+    return add_cycles(entries) if entries else False
+
+
+# ── Giá bán lẻ (thông báo của Bộ Công Thương) ──
+_NOTICE_RE = re.compile(r'href="([^"]*dieu-han[hg]-gia-(?:ban-)?xang-dau-ngay-(\d{1,2})-(\d{1,2})(?:-(20\d\d))?\.html)"')
+_OFFICIAL_ITEMS = (
+    ("Xăng E5 RON 92", r"E5\s*RON\s*92"),
+    ("Xăng E10 RON 95-III", r"E10\s*RON\s*95-III"),
+    ("Xăng RON 95-III", r"(?<!E10)(?<!E10 )RON\s*95-III"),
+    ("Dầu diesel 0,05S", r"điêzen\s*0[.,]05S"),
+    ("Dầu hỏa", r"dầu h(?:ỏa|oả)"),
+    ("Dầu mazut 180CST 3,5S", r"madút\s*180\s*CST\s*3[.,]5S"),
+)
+_EFF_RE = re.compile(r"từ (\d{1,2}) giờ\s*(\d{2})?\W*\s*(?:phút )?ngày (\d{1,2}) tháng (\d{1,2}) năm (20\d\d)", re.I)
+
+
+def notice_links(page: str, today: date) -> list[tuple[date, str]]:
+    """Link thông báo điều hành giá trong trang danh sách của Bộ, mới trước. Link không ghi năm → năm gần nhất đã qua."""
+    out = {}
+    for href, d, m, y in _NOTICE_RE.findall(page):
+        try:
+            day = date(int(y or today.year), int(m), int(d))
+            if not y and day > today + timedelta(days=1):
+                day = day.replace(year=today.year - 1)
+        except ValueError:
+            continue
+        out.setdefault(day, href)
+    return sorted(out.items(), reverse=True)
+
+
+def parse_notice(page: str, day: date, tz: ZoneInfo, previous: dict | None = None) -> dict | None:
+    """Đọc giá tối đa trong thông báo của Bộ. Thông báo không ghi mức tăng giảm thì tính từ kỳ liền trước."""
+    text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page)))
+    old = {_key(x["name"]): x["price"] for x in (previous or {}).get("items", [])}
+    items = []
+    for name, pat in _OFFICIAL_ITEMS:
+        m = re.search(pat + r"\s*:?\s*không cao hơn (\d{1,2}\.\d{3}) đồng/(?:lít|kg)(?:\s*[,(]\s*(tăng|giảm) ([\d.]+) đồng)?", text, re.I)
+        if not m:
+            continue
+        price = int(m[1].replace(".", ""))
+        if m[2]:
+            change = int(m[3].strip(".").replace(".", "")) * (1 if m[2].lower() == "tăng" else -1)
+        elif _key(name) in old:
+            change = price - old[_key(name)]
         else:
-            history.append(entry)
-            changed = True
-        if not current or entry["effective"] >= current.get("effective", ""):
-            if current.get("effective", "")[:10] != entry["effective"][:10] or len(items) > len(current.get("items", [])):
-                current = entry
-                changed = True
-    if changed:
-        history.sort(key=lambda h: h["effective"], reverse=True)
-        data["retail"] = current
-        data["retail_history"] = history[:12]
-        _save(data)
-        log.info("⛽ Giá bán lẻ mới: áp dụng từ %s (%d mặt hàng, theo %s)",
-                 current["effective"], len(current["items"]), current["source"])
+            change = 0
+        if PRICE_MIN <= price <= PRICE_MAX and abs(change) < 10_000:
+            items.append({"name": name, "price": price, "change": change})
+    if len(items) < 2:
+        return None
+    eff = datetime(day.year, day.month, day.day, 15, tzinfo=tz)
+    for h, mi, d, mo, y in _EFF_RE.findall(text):
+        if (int(d), int(mo), int(y)) == (day.day, day.month, day.year) and int(h) < 24:
+            eff = eff.replace(hour=int(h), minute=int(mi or 0))
+            break
+    return {"effective": eff.isoformat(), "items": items, "source": "Bộ Công Thương", "official": True}
+
+
+def update_official(client: httpx.Client, cfg: dict, local: datetime, days: int = 14) -> bool:
+    """Đọc thông báo giá mới của Bộ Công Thương (chỉ mở thông báo chưa đọc). Lỗi thì thôi, còn giá đọc từ báo."""
+    url = cfg.get("official_url")
+    if not url:
+        return False
+    changed = False
+    try:
+        r = client.get(url)
+        r.raise_for_status()
+        done = {h["effective"][:10] for h in _read().get("retail_history") or [] if h.get("official")}
+        for day, href in reversed(notice_links(r.text, local.date())):
+            if day.isoformat() in done or (local.date() - day).days > days:
+                continue
+            link = str(httpx.URL(url).join(href))
+            p = client.get(link)
+            previous = next((h for h in _read().get("retail_history") or [] if h["effective"][:10] < day.isoformat()), None)
+            entry = parse_notice(p.text, day, local.tzinfo, previous) if p.status_code == 200 else None
+            if entry:
+                changed |= add_cycles([{**entry, "url": link}])
+            else:
+                log.warning("⛽ Không đọc được giá trong thông báo %s", link)
+    except (httpx.HTTPError, ValueError) as e:
+        log.warning("⛽ Thông báo giá của Bộ Công Thương: không tải được (%s)", e)
     return changed
 
 
@@ -228,11 +339,12 @@ def update_market(settings: dict, now: datetime) -> dict:
         return {}
     tz = ZoneInfo(settings["timezone"])
     local = now.astimezone(tz)
-    data = _read()
     ua = cfg.get("user_agent") or settings.get("fetch", {}).get("user_agent", "TinMoiReader/0.1")
     with httpx.Client(timeout=cfg.get("timeout_seconds", 20), follow_redirects=True, headers={"User-Agent": ua}) as client:
         crude = fetch_crude(client, cfg, local.date())
         fx = fetch_fx(client, cfg)
+        update_official(client, cfg, local)
+    data = _read()
     if crude:
         data["crude"] = {**data.get("crude", {}), **crude}
     if fx:
@@ -240,7 +352,7 @@ def update_market(settings: dict, now: datetime) -> dict:
     data["next_cycle"] = next_cycle((data.get("retail") or {}).get("effective"), local,
                                     cfg.get("cycle_weekday", 3), cfg.get("cycle_hour", 15))
     data["sources"] = {"crude": "FRED/EIA (giá giao ngay, chậm 1–3 ngày)", "fx": "Vietcombank",
-                       "retail": "tự đọc từ bài báo về kỳ điều chỉnh giá"}
+                       "retail": "thông báo của Bộ Công Thương, hoặc bài báo về kỳ điều chỉnh giá"}
     data["updated_at"] = now.astimezone(timezone.utc).isoformat()
     _save(data)
     b = (data.get("crude") or {}).get("brent")

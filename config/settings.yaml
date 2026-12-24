@@ -84,6 +84,7 @@ market:                      # bảng giá trên đầu mục ⛽ (pipeline/mark
   wti: DCOILWTICO
   history_days: 60
   vcb_url: "https://portal.vietcombank.com.vn/Usercontrols/TVPortal.TyGia/pXML.aspx"   # tỷ giá USD
+  official_url: "https://moit.gov.vn/tag/gi%C3%A1%20x%C4%83ng%20d%E1%BA%A7u"   # trang liệt kê thông báo giá xăng dầu của Bộ Công Thương
   cycle_weekday: 3           # kỳ điều hành giá vào thứ Năm (Nghị định 80/2023), 15 giờ
   cycle_hour: 15
   timeout_seconds: 20

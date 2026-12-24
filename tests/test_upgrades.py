@@ -138,3 +138,37 @@ def test_search_index_groups_by_week(tmp_path, monkeypatch):
     for name in ("Bộ Công Thương", "Petrolimex", "PVOIL"):
         assert name in row[7]
     assert "giảm" not in row[7]
+
+
+NOTICE = """<p>Việt Nam: không cao hơn 18.044 VNĐ/lít.</p><p>- Xăng E5RON92: không cao hơn 17.342 đồng/lít (giảm 586 đồng/lít so với
+ giá bán tối đa hiện hành);</p><p>- Xăng E10RON95-III: không cao hơn 18.044 đồng/lít, giảm 689 đồng/lít;</p>
+<p>- Dầu điêzen 0.05S: không cao hơn 22.188 đồng/lít (tăng 1.617 đồng/lít);</p><p>- Dầu madút 180CST 3.5S: không cao hơn 17.408 đồng/kg.</p>
+<p>Áp dụng từ 22 giờ 00’ ngày 17 tháng 12 năm 2026.</p>"""
+
+
+def test_parse_ministry_notice():
+    from datetime import date
+    from zoneinfo import ZoneInfo
+
+    tz = ZoneInfo("Asia/Ho_Chi_Minh")
+    prev = {"items": [{"name": "Dầu mazut", "price": 18363, "change": 0}]}
+    e = market.parse_notice(NOTICE, date(2026, 12, 17), tz, prev)
+    assert e["effective"].startswith("2026-12-17T22:00")
+    assert [(x["price"], x["change"]) for x in e["items"]] == [(17342, -586), (18044, -689), (22188, 1617), (17408, -955)]
+    assert market.parse_notice("<p>Không có giá</p>", date(2026, 12, 17), tz) is None
+    links = market.notice_links('<a href="/a/thong-tin-ve-viec-dieu-hang-gia-xang-dau-ngay-19-11-2026.html"><a href="/b/dieu-hanh-gia-ban-xang-dau-ngay-31-12.html">',
+                                date(2027, 1, 2))
+    assert [d.isoformat() for d, _ in links] == ["2026-12-31", "2026-11-19"]
+
+
+def test_merge_history_joins_reports_of_one_cycle():
+    def e(eff, e5, do, **kw):
+        return {"effective": eff + ":00+07:00", "source": "x", "items": [{"name": "Xăng E5RON92", "price": e5, "change": 0},
+                                                                        {"name": "Dầu diesel", "price": do, "change": 0}], **kw}
+    old = e("2026-12-10T15:00", 17928, 23805)
+    paper1, paper2 = e("2026-12-17T15:00", 17340, 22180), e("2026-12-18T00:00", 17342, 22188)   # một kỳ, hai báo
+    got = market.merge_history([paper2, paper1, old])
+    assert [(h["effective"][:16], h["items"][0]["price"]) for h in got] == [("2026-12-17T15:00", 17342), ("2026-12-10T15:00", 17928)]
+    official = e("2026-12-17T15:00", 17342, 22188, official=True)
+    got = market.merge_history([*got, official])
+    assert len(got) == 2 and got[0]["official"]

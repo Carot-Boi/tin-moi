@@ -807,7 +807,9 @@
         h("table.retail-table", null,
           h("thead", null, h("tr", null, ["Mặt hàng", "Giá (đồng)", "Thay đổi"].map((t) => h("th", { scope: "col" }, t)))),
           h("tbody", null, r.items.map((it) => h("tr", null, h("td", null, it.name), h("td.num", null, fmtNum(it.price)), h(`td.num.${trendCls(it.change)}`, null, signed(it.change)))))),
-        h("p.muted.small.market-src", null, "Theo ", h("a", ext(r.url), r.source), ". AI đọc từ bài báo, giá tối đa vùng 1, nên đối chiếu thông báo chính thức."));
+        h("p.muted.small.market-src", null, "Theo ", h("a", ext(r.url), r.source), r.official ? ". Giá tối đa vùng 1." : ". AI đọc từ bài báo, giá tối đa vùng 1, nên đối chiếu thông báo chính thức."));
+      const hist = retailHistory(m.retail_history);
+      if (hist) box.append(hist);
     } else {
       box.append(h("p.muted.small", null, "Chưa có giá bán lẻ. Bảng tự cập nhật khi có bài báo về kỳ điều hành giá tiếp theo."));
     }
@@ -938,6 +940,64 @@
       toast("Chưa tải được podcast, chuyển sang giọng máy");
       playDigest(g);
     });
+  }
+
+  // Giá bán lẻ trong nước qua các kỳ điều hành: đường bậc thang (giá giữ nguyên tới kỳ sau) + bảng số
+  const FUELS = [["e5", "E5 RON 92", /E5/i], ["e10", "E10 RON 95", /E10/i], ["do", "Dầu diesel", /diesel/i], ["fo", "Dầu mazut", /mazut/i]];
+  function retailHistory(history) {
+    const list = [...(history || [])].sort((a, b) => a.effective.localeCompare(b.effective));
+    if (list.length < 3) return null;
+    const get = (c, re) => c.items.find((x) => re.test(x.name));
+    const lines = FUELS.slice(0, 3).filter(([, , re]) => list.every((c) => get(c, re)));  // mazut tính theo kg nên chỉ có trong bảng
+    const W = 340, H = 196, L = 40, R = 48, T = 10, B = 24;
+    const t0 = Date.parse(list[0].effective), t1 = Math.max(Date.now(), Date.parse(list[list.length - 1].effective) + 864e5);
+    const vals = lines.flatMap(([, , re]) => list.map((c) => get(c, re).price));
+    const step = [1000, 2000, 5000, 10000].find((s) => (Math.max(...vals) - Math.min(...vals)) / s <= 4) || 20000;
+    const lo = Math.floor(Math.min(...vals) / step) * step, hi = Math.ceil(Math.max(...vals) / step) * step;
+    const x = (t) => L + (t - t0) / (t1 - t0) * (W - L - R), y = (v) => T + (hi - v) / (hi - lo) * (H - T - B);
+    const mk = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); if (text) e.textContent = text; return e; };
+    const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Giá bán lẻ trong nước từ ${fmtDM(list[0].effective)} đến nay, số liệu trong bảng bên dưới` });
+    for (let v = lo; v <= hi; v += step) svg.append(mk("line", { class: "ax", x1: L, x2: W - R, y1: y(v), y2: y(v) }), mk("text", { class: "ax-t", x: L - 6, y: y(v) + 3.5, "text-anchor": "end" }, fmtNum(v)));
+    const every = Math.ceil(list.length / 4);
+    list.forEach((c, i) => { if ((list.length - 1 - i) % every === 0) svg.append(mk("text", { class: "ax-t", x: x(Date.parse(c.effective)), y: H - 7, "text-anchor": i ? "middle" : "start" }, fmtDM(c.effective))); });
+    const guide = mk("line", { class: "spark-guide", y1: T, y2: H - B });
+    svg.append(guide);
+    const ends = [];
+    const dots = lines.map(([k, name, re]) => {
+      const d = list.map((c, i) => { const px = x(Date.parse(c.effective)).toFixed(1), py = y(get(c, re).price).toFixed(1); return i ? `H${px}V${py}` : `M${px},${py}`; }).join("") + `H${(W - R).toFixed(1)}`;
+      const dot = mk("circle", { class: `fuel-dot f-${k}`, r: 4 });
+      svg.append(mk("path", { class: `fuel-line f-${k}`, d }));
+      ends.push({ name: name.replace("Dầu diesel", "Diesel").split(" ")[0], y: y(get(list[list.length - 1], re).price) });
+      return dot;
+    });
+    // tên ở cuối đường, đẩy ra nếu hai đường sát nhau
+    ends.sort((a, b) => a.y - b.y).forEach((e, i) => { if (i) e.y = Math.max(e.y, ends[i - 1].y + 13); });
+    ends.forEach((e) => svg.append(mk("text", { class: "end-t", x: W - R + 7, y: e.y + 3.5 }, e.name)));
+    svg.append(...dots);
+    const legend = h("div.fuel-legend");
+    const show = (i) => {
+      const c = list[i], px = i === list.length - 1 ? W - R : x(Date.parse(c.effective));
+      guide.setAttribute("x1", px); guide.setAttribute("x2", px);
+      guide.style.opacity = i === list.length - 1 ? 0 : 1;
+      dots.forEach((e, n) => { e.setAttribute("cx", px); e.setAttribute("cy", y(get(c, lines[n][2]).price)); });
+      legend.replaceChildren(h("span.when", null, `Từ ${fmtTime(c.effective)} ngày ${fmtDM(c.effective)}`),
+        ...lines.map(([k, name, re]) => h("span", null, h(`i.f-${k}`), `${name} `, h("b.num", null, fmtNum(get(c, re).price)))));
+    };
+    svg.addEventListener("pointermove", (e) => {
+      const r = svg.getBoundingClientRect(), t = t0 + ((e.clientX - r.left) / r.width * W - L) / (W - L - R) * (t1 - t0);
+      show(Math.max(0, list.findLastIndex((c) => Date.parse(c.effective) <= t)));
+    });
+    svg.addEventListener("pointerleave", () => show(list.length - 1));
+    show(list.length - 1);
+    const cols = FUELS.filter(([, , re]) => list.some((c) => get(c, re)));
+    const first = list[0], last = list[list.length - 1];
+    const sum = lines.map(([, name, re]) => { const d = get(last, re).price - get(first, re).price; return `${name.replace("Dầu", "dầu")} ${d > 0 ? "tăng" : "giảm"} ${fmtNum(Math.abs(d))} đồng`; }).join(", ");
+    return h("section.fuel-hist", null, h("h3", null, "Diễn biến giá trong nước"), h("p.market-sub", null, `So với ${fmtDM(first.effective)}: ${sum}.`), legend, svg,
+      h("div.table-wrap", null, h("table.retail-table.hist-table", null,
+        h("thead", null, h("tr", null, h("th", { scope: "col" }, "Kỳ"), cols.map(([, name]) => h("th", { scope: "col" }, name.replace("Dầu diesel", "Diesel").replace("Dầu mazut", "Mazut").split(" ")[0])))),
+        h("tbody", null, [...list].reverse().map((c) => h("tr", null, h("td", null, c.url ? h("a", { ...ext(c.url), title: `Theo ${c.source}` }, fmtDM(c.effective)) : fmtDM(c.effective)),
+          cols.map(([, , re]) => { const it = get(c, re); return it ? h("td.num", null, fmtNum(it.price), h(`small.${trendCls(it.change)}`, null, signed(it.change))) : h("td", null, "–"); })))))),
+      h("p.muted.small", null, "Giá tối đa vùng 1, đồng mỗi lít (mazut: đồng mỗi kg). Bấm ngày để xem thông báo gốc."));
   }
 
   function tocButton(g, it, n) {

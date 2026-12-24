@@ -279,7 +279,7 @@
  },
  "updated_at": "2026-12-24T05:27:34.081601+00:00",
  "retail": {
-  "effective": "2026-12-18T00:00:00+07:00",
+  "effective": "2026-12-17T15:00:00+07:00",
   "items": [
    {
     "name": "Xăng E5 RON 92",
@@ -287,7 +287,7 @@
     "change": -586
    },
    {
-    "name": "Xăng E10 RON95-III",
+    "name": "Xăng E10 RON 95-III",
     "price": 18044,
     "change": -689
    },
@@ -302,13 +302,13 @@
     "change": -955
    }
   ],
-  "article_id": "b1016201c64ddb1c",
-  "source": "Thanh Niên",
-  "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-18122026-dau-diesel-lao-doc-ve-moc-22000-dong-lit-185261218083621894.htm"
+  "source": "Bộ Công Thương",
+  "official": true,
+  "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/cong-van-ve-viec-thong-bao-dieu-hanh-gia-ban-xang-dau-ngay-17-12-2026.html"
  },
  "retail_history": [
   {
-   "effective": "2026-12-18T00:00:00+07:00",
+   "effective": "2026-12-17T15:00:00+07:00",
    "items": [
     {
      "name": "Xăng E5 RON 92",
@@ -316,7 +316,7 @@
      "change": -586
     },
     {
-     "name": "Xăng E10 RON95-III",
+     "name": "Xăng E10 RON 95-III",
      "price": 18044,
      "change": -689
     },
@@ -331,37 +331,9 @@
      "change": -955
     }
    ],
-   "article_id": "b1016201c64ddb1c",
-   "source": "Thanh Niên",
-   "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-18122026-dau-diesel-lao-doc-ve-moc-22000-dong-lit-185261218083621894.htm"
-  },
-  {
-   "effective": "2026-12-17T15:00:00+07:00",
-   "items": [
-    {
-     "name": "Xăng E5 RON 92",
-     "price": 17340,
-     "change": -580
-    },
-    {
-     "name": "Xăng E10 RON 95-III",
-     "price": 18040,
-     "change": -690
-    },
-    {
-     "name": "Dầu diesel",
-     "price": 22180,
-     "change": -1620
-    },
-    {
-     "name": "Dầu mazut",
-     "price": 17400,
-     "change": -960
-    }
-   ],
-   "article_id": "c27e251e440d355f",
-   "source": "Dân Trí",
-   "url": "https://dantri.com.vn/kinh-doanh/gia-dau-diesel-da-giam-hon-8000-donglit-chi-sau-8-phien-dieu-chinh-20261218002041652.htm"
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/cong-van-ve-viec-thong-bao-dieu-hanh-gia-ban-xang-dau-ngay-17-12-2026.html"
   },
   {
    "effective": "2026-12-10T15:00:00+07:00",
@@ -382,14 +354,182 @@
      "change": -982
     },
     {
-     "name": "Dầu mazut 180CST 3.5S",
+     "name": "Dầu mazut 180CST 3,5S",
      "price": 18363,
      "change": 776
     }
    ],
-   "article_id": "3b2acb9abb58a74a",
-   "source": "VietnamPlus (TTXVN)",
-   "url": "https://www.vietnamplus.vn/gia-xang-e10ron95-tang-len-18733-donglit-dau-diesel-giam-982-donglit-post1153743.vnp"
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-10-12-2026.html"
+  },
+  {
+   "effective": "2026-12-03T15:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 17844,
+     "change": -547
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 18582,
+     "change": -474
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 24787,
+     "change": -178
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 17587,
+     "change": 17
+    }
+   ],
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-dieu-hanh-gia-xang-dau-ngay-3-12-2026.html"
+  },
+  {
+   "effective": "2026-11-26T15:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 18391,
+     "change": -185
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 19056,
+     "change": -44
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 24965,
+     "change": -1382
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 17570,
+     "change": -1101
+    }
+   ],
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-26-11-2026.html"
+  },
+  {
+   "effective": "2026-11-19T15:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 18576,
+     "change": -823
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 19100,
+     "change": -745
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 26347,
+     "change": -475
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 18671,
+     "change": -1071
+    }
+   ],
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hang-gia-xang-dau-ngay-19-11-2026.html"
+  },
+  {
+   "effective": "2026-11-12T15:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 19399,
+     "change": -1499
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 19845,
+     "change": -1311
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 26822,
+     "change": -1874
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 19742,
+     "change": -2263
+    }
+   ],
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-12-11.html"
+  },
+  {
+   "effective": "2026-11-05T15:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 20898,
+     "change": -2305
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 21156,
+     "change": -2075
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 28696,
+     "change": -180
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 22005,
+     "change": -1969
+    }
+   ],
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/mot-so-thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-5-11.html"
+  },
+  {
+   "effective": "2026-11-03T22:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 23203,
+     "change": -1020
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 23231,
+     "change": -928
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 28876,
+     "change": -1370
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 23974,
+     "change": 378
+    }
+   ],
+   "source": "Bộ Công Thương",
+   "official": true,
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-dieu-hanh-gia-xang-dau-ngay-3-11-2026.html"
   }
  ]
 }

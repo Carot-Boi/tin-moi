@@ -42,7 +42,8 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - Tin xăng dầu được ưu tiên: tin nhỏ (điểm từ 3) vẫn được dịch, và có thêm tối đa 8 chỗ mỗi lần cập nhật, không chiếm chỗ tin chung.
 - Có thêm 3 nguồn chuyên về xăng dầu: tin giá xăng dầu của báo Việt Nam (qua Google News), Reuters mảng năng lượng, OilPrice.com.
 - **Bảng giá xăng dầu** ở đầu mục Xăng dầu (bản gọn; bấm **Bảng giá đầy đủ, biểu đồ và nguồn** để mở hết):
-  - **Giá bán lẻ trong nước** từng mặt hàng, mức tăng giảm so với kỳ trước, thời điểm áp dụng, kèm link bài báo. Claude tự đọc giá từ bài báo đưa tin kỳ điều chỉnh giá (trang Petrolimex mã hoá bảng giá nên không lấy trực tiếp được). Đây là giá tối đa vùng 1; việc quan trọng nên đối chiếu thông báo chính thức.
+  - **Giá bán lẻ trong nước** từng mặt hàng, mức tăng giảm so với kỳ trước, thời điểm áp dụng. Web đọc thẳng thông báo của **Bộ Công Thương** mỗi giờ, kèm link thông báo gốc. Khi Bộ chưa đăng, Claude đọc tạm giá từ bài báo (có ghi rõ), sau đó tự thay bằng số của Bộ. Đây là giá tối đa vùng 1.
+  - **Diễn biến giá trong nước**: biểu đồ E5, E10, diesel qua các kỳ điều hành từ 03/11/2026 (chạm vào để xem giá từng kỳ) và bảng số từng kỳ, bấm ngày để mở thông báo gốc. Web giữ tối đa 60 kỳ, hơn một năm.
   - **Kỳ điều hành tới**: thứ Năm tuần tới (dự kiến, theo Nghị định 80/2023).
   - **Dầu thô Brent, WTI**: giá mới nhất, tăng giảm so với phiên trước và 7 ngày, đường giá 30 phiên (rê chuột hoặc chạm vào đường để xem giá từng ngày). Số liệu giao ngay của EIA Mỹ qua FRED, chậm 1–3 ngày.
   - **Tỷ giá USD** Vietcombank (mua, bán).
@@ -74,6 +75,20 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - **"Ảnh: tên báo"**: ảnh xem trước của bài gốc, trình duyệt tải thẳng từ trang báo. Web chỉ lưu địa chỉ ảnh, không chép ảnh về. Trong trang đọc tin, bấm tên báo để mở bài có ảnh đó.
 - **"Minh họa"**: hình vẽ theo chủ đề, dùng khi bài không có ảnh, báo không cho trang khác hiện ảnh, hoặc ảnh là của hãng ảnh (Reuters, AP, AFP, Getty...).
 - **Một báo yêu cầu gỡ ảnh:** thêm dòng `image: false` cho báo đó trong `config/sources.yaml`; ảnh cũ của báo đó cũng ngừng hiện. **Tắt hết ảnh thật:** đặt `images.enabled: false` trong `config/settings.yaml`.
+
+### Web tự báo khi hỏng
+- Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
+- Có gì hỏng thì GitHub mở một mục **"Web Tin Mới đang có lỗi"** trong trang **Issues** của kho và gửi email cho bạn. Web chạy tốt lại thì mục đó tự đóng.
+- Nhận email như vậy thì mở Claude Code trong thư mục dự án và nhắn "web báo lỗi, xem giúp tôi".
+- Muốn thử xem email có tới không: Actions → **Tự kiểm tra web** → **Run workflow**, đánh dấu ô "Gửi thử một báo lỗi giả".
+- Trong **Cài đặt → Tình trạng nguồn tin & hệ thống** có dòng cho biết bao nhiêu tin đã có giọng đọc sẵn.
+
+### Web tự báo khi hỏng
+- Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
+- Có gì hỏng thì GitHub mở một mục **"Web Tin Mới đang có lỗi"** trong trang **Issues** của kho và gửi email cho bạn. Web chạy tốt lại thì mục đó tự đóng.
+- Nhận email như vậy thì mở Claude Code trong thư mục dự án và nhắn "web báo lỗi, xem giúp tôi".
+- Muốn thử xem email có tới không: Actions → **Tự kiểm tra web** → **Run workflow**, đánh dấu ô "Gửi thử một báo lỗi giả".
+- Trong **Cài đặt → Tình trạng nguồn tin & hệ thống** có dòng cho biết bao nhiêu tin đã có giọng đọc sẵn.
 
 ### Web tự báo khi hỏng
 - Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
