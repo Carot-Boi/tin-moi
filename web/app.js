@@ -1,5 +1,5 @@
 /* Giao diện Tin Mới
- * - Dữ liệu: data/latest.json (tin 3 ngày + bản tin + bảng giá), data/articles/<ngày>.json, data/stories.json,
+ * - Dữ liệu: data/dau.json (gói mở đầu: chỉ các tin trang nhất cần, hiện ngay), sau đó tải ngầm data/latest.json (tin 3 ngày + bản tin + bảng giá), data/articles/<ngày>.json, data/stories.json,
  *   data/tim/<thứ Hai>.json (mục lục tìm tin cũ, mỗi tuần một file).
  * - Điều hướng bằng địa chỉ (#/muc/the-gioi, #/tin/<mã>…): nút Quay lại của điện thoại dùng được, giữ chỗ đang cuộn.
  *     #/ trang nhất · #/tat-ca · #/muc · #/muc/<chủ đề> · #/xang-dau · #/tin/<mã> · #/su-kien[/<mã>]
@@ -171,9 +171,31 @@
     await TTS.loadAudioIndex(TTS.server);
   }
 
+  // Đủ tin 3 ngày: tải ngầm sau khi trang nhất đã hiện; trang nào cần hết tin thì chờ lời hứa này
+  let fullLoad = null;
+  function ensureFull() {
+    if (!state.data.partial) return Promise.resolve();
+    return (fullLoad ||= fetchJSON("data/latest.json").then(useFull).finally(() => { fullLoad = null; }));
+  }
+  function useFull(d) {
+    if (!state.data.partial) return;
+    if (d.updated_at !== state.data.updated_at) { // vừa có lượt tin mới giữa hai lần tải
+      useData(d);
+      syncNav();
+      if (cur.name === "home" && window.scrollY < 200) route();
+      return;
+    }
+    state.data = d;
+    state.articles = d.articles || [];
+    state.articles.forEach((a) => state.byId.set(a.id, a));
+    renderSystem();
+  }
+
   async function loadLatest() {
     try {
-      useData(await fetchJSON("data/latest.json"));
+      let d;
+      try { d = await fetchJSON("data/dau.json"); } catch { d = await fetchJSON("data/latest.json"); }
+      useData(d);
     } catch (e) {
       console.error(e);
       $("#updated").textContent = "chưa có dữ liệu";
@@ -182,6 +204,7 @@
       return;
     }
     route();
+    ensureFull().catch(() => {}); // hỏng thì trang cần tới sẽ tải lại
     // ghi nhận lần truy cập sau vài giây (để các tin "chưa xem" còn hiển thị trong phiên này)
     setTimeout(() => store.set(LS.lastVisit, state.data.updated_at), 4000);
   }
@@ -193,7 +216,7 @@
     lastCheck = Date.now();
     let d;
     try { d = await fetchJSON("data/latest.json"); } catch { return; }
-    if (d.updated_at === state.data.updated_at) return;
+    if (d.updated_at === state.data.updated_at) return useFull(d);
     const apply = () => {
       $("#fresh").hidden = true;
       state.days = {};
@@ -429,15 +452,16 @@
     f.append(...[priceStrip()].filter(Boolean));
     const d = state.data, hours = (Date.now() - new Date(d.updated_at).getTime()) / 3.6e6;
     if (hours > 6) f.append(h("p.notice", null, `Đã ${Math.floor(hours)} giờ chưa có lần cập nhật mới. Hệ thống có thể đang gặp lỗi (xem Cài đặt, mục Tình trạng nguồn tin).`));
-    const n = state.articles.filter(isNew).length;
+    const n = d.partial ? d.fetched.reduce((s, [t, c]) => s + (isNew({ fetched_at: t }) ? c : 0), 0) : state.articles.filter(isNew).length;
     if (n) f.append(h("a.since", { href: "#/chua-xem" }, `${n} tin mới từ lần bạn ghé trước`, icon("right")));
 
-    f.append(h("div.front", null,
+    const front = h("div.front", null,
       h(`article.lead${readCls(lead)}`, { "data-id": lead.id }, figure(lead, { eager: true }), kicker(lead), h("h2.hl", null, titleLink(lead)), h("p.sum", null, lead.summary_vi), metaLine(lead),
         h("div.lead-acts", null, h("button.btn.btn-primary", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe tin chính"), actBtn("save", lead, true))),
       h("div.second", null, second.map((a) => item(a, { cat: true, small: true }))),
       h("aside.rail", null, podBox(), latestRail(lead.id, 8)),
-      h("div.extra", null, extra.map((a) => item(a, { cat: true, small: true })))));
+      h("div.extra", null, extra.map((a) => item(a, { cat: true, small: true }))));
+    f.append(front);
 
     if (focus().name) {
       const list = take(hot.filter((a) => a.focus), 6, 3);
@@ -458,7 +482,38 @@
     if (ev) { ev.className = "block"; blocks.append(ev); }
     f.append(blocks);
     state.visible = seq;
+    cur.after = () => {
+      const shown = new Set([lead, ...second, ...extra].map((a) => storyKey(a.story)).filter(Boolean));
+      const newest = sortNew(state.articles).filter((a) => a.id !== lead.id).slice(0, 14); // cột "Mới cập nhật" đứng cạnh: không lặp tin
+      const spare = pick(hot.filter((a) => !shown.has(storyKey(a.story))), 12, new Set([...used, ...newest.map((a) => a.id)]), 1);
+      fillFront(front, spare, newest.slice(8), seq);
+    };
     return f;
+  }
+
+  // Từ máy tính bảng trở lên: các cột đầu trang dài ngắn khác nhau → thêm tin vào cột ngắn cho tới khi vừa kín
+  function fillFront(front, spare, latest, seq) {
+    if (!matchMedia("(min-width: 640px)").matches) return;
+    const wide = matchMedia("(min-width: 1080px)").matches; // hẹp hơn thì cột "Mới cập nhật" nằm bên dưới, không tính
+    const cols = [$(".second", front), $(".extra", front), wide && $(".rail", front)].filter((c) => c && c.lastElementChild);
+    // slack: được nới khối đầu trang thêm chừng này px nếu nhờ vậy mà đủ chỗ cho một hàng tin
+    const fill = (box, make, list, step = 1, slack = 0) => {
+      const bottom = Math.max(...cols.map((c) => c.lastElementChild.getBoundingClientRect().bottom)) + slack;
+      while (box && list.length >= step) {
+        const add = list.slice(0, step).map(make);
+        box.append(...add);
+        if (Math.max(...add.map((e) => e.getBoundingClientRect().bottom)) > bottom) { add.forEach((e) => e.remove()); break; }
+        const taken = list.splice(0, step);
+        if (box.matches(".second, .extra")) // giữ đúng thứ tự khi nghe liên tục
+          seq.splice(seq.findIndex((x) => x.id === add[0].previousElementSibling.dataset.id) + 1, 0, ...taken);
+      }
+    };
+    const small = (a) => item(a, { cat: true, small: true });
+    const extra = $(".extra", front);
+    fill(extra, small, spare, getComputedStyle(extra).gridTemplateColumns.split(" ").length > 1 ? 2 : 1, 60);
+    fill($(".second", front), small, spare);
+    if (wide) fill($(".rail .ticker", front), (a) => $("li", ticker([a])), latest);
+    front.classList.add("filled"); // phần hở còn lại (chưa đủ một tin) chia đều cho các tin
   }
 
   /* ── Trang danh sách: chuyên mục, mới nhất, đã lưu… ── */
@@ -1255,7 +1310,11 @@
     const my = ++seq;
     $("#to-top").hidden = true;
     $("#top").classList.remove("up");
-    let out = view(arg, new URLSearchParams(qs || ""));
+    const open = () => view(arg, new URLSearchParams(qs || ""));
+    // mới có gói mở đầu: trang nhất, trang nghe và tin có trong gói mở được ngay, trang khác chờ đủ tin
+    const ready = !state.data.partial || name === "home" || name === "nghe" || (name === "article" && state.byId.has(arg));
+    let out = ready ? open() : ensureFull().then(open, () => h("div.empty", null, "Chưa tải được tin. Kiểm tra kết nối mạng rồi thử lại.",
+      h("br"), h("button.btn", { type: "button", onclick: () => location.reload() }, "Tải lại")));
     stepDir = 0;
     if (out instanceof Promise) {
       $("#view").replaceChildren(h("div.skeleton.big"), h("div.skeleton"), h("div.skeleton"));
@@ -1267,9 +1326,9 @@
     syncNav();
     syncPlayer();
     highlightReading();
-    window.scrollTo(0, fresh ? 0 : mine.vs.y || 0);
     if (depth > 1) $("#view").focus({ preventScroll: true });
     if (mine.after) mine.after();
+    window.scrollTo(0, fresh ? 0 : mine.vs.y || 0);
   }
 
   /* ── Cài đặt ── */

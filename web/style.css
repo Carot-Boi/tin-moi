@@ -454,6 +454,8 @@ legend { font-weight: 700; padding: 0 10px 0 0; }
   .front { grid-template-rows: auto 1fr; }
   .second { grid-row: 1 / 3; }
   .extra { grid-column: 1; grid-row: 2; margin-top: 18px; border-top: 1px solid var(--line); }
+  .filled .second { display: flex; flex-direction: column; }
+  .filled .second .item { flex: 1 0 auto; }
   .read-orig { width: auto; }
   .second .item:first-child { padding-top: 0; }
   .front .rail { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; margin-top: 28px; }
@@ -503,6 +505,7 @@ legend { font-weight: 700; padding: 0 10px 0 0; }
   .front { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) 300px; gap: 0; padding-top: 24px; }
   .second { padding-inline: 26px; margin-left: 26px; border-inline: 1px solid var(--line); }
   .extra { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; align-content: start; }
+  .filled .extra { align-content: stretch; }
   .extra .item:nth-last-child(2) { border-bottom: 0; }
   .front .rail { grid-column: 3; grid-row: 1 / 3; grid-template-columns: 1fr; margin: 0 0 0 26px; }
   .blocks { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 36px; margin-top: 40px; }

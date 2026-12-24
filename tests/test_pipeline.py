@@ -170,5 +170,44 @@ def test_digest_parse_picks_filters_and_limits():
     assert focus == [x]           # tối đa 1; b đã chọn ở tin nóng thì không lặp
 
 
+def _home(articles, cats):
+    """Bản rút gọn của viewHome (web/app.js): các tin trang nhất sẽ chọn, theo thứ tự."""
+    from pipeline.store import _hot_score, _story_key
+    hot, used = sorted(articles, key=_hot_score, reverse=True), set()
+
+    def take(items, n, per):
+        out, count = [], {}
+        for a in items:
+            k = _story_key(a.get("story") or "")
+            if len(out) >= n:
+                break
+            if a["id"] in used or (k and count.get(k, 0) >= per):
+                continue
+            count[k] = count.get(k, 0) + 1
+            used.add(a["id"])
+            out.append(a["id"])
+        return out
+
+    picked = take(hot, 7, 1) + take(hot, 4, 1) + take([a for a in hot if a.get("focus")], 6, 3)
+    for c in cats:
+        picked += take([a for a in hot if a["category"] == c], 4, 2)
+    return picked + [a["id"] for a in sorted(articles, key=lambda a: a["published_at"], reverse=True)[:15]]
+
+
+def test_first_load_gives_the_same_home_page():
+    import random
+    from pipeline.config import CATEGORIES
+    rnd, cats = random.Random(7), list(CATEGORIES)
+    for _ in range(40):
+        arts = [{"id": f"{i:016d}", "published_at": (NOW - timedelta(minutes=rnd.randrange(4000))).isoformat(),
+                 "fetched_at": "2026-12-08T09:00:00+00:00", "importance": rnd.randint(3, 10), "related": [{}] * rnd.randrange(6),
+                 "category": rnd.choice(cats[:3] * 5 + cats), "focus": rnd.random() < .15,
+                 "story": rnd.choice(["Xung đột A", "Giá xăng – dầu", "Vụ B", None])} for i in range(900)]
+        small = store.first_load({"articles": arts, "categories": CATEGORIES, "updated_at": "x"})
+        order = rnd.sample(cats, len(cats))   # người đọc đổi thứ tự chuyên mục yêu thích
+        assert _home(small["articles"], order) == _home(arts, order)
+        assert small["partial"] and len(small["articles"]) < 400 and sum(n for _, n in small["fetched"]) == 900
+
+
 if __name__ == "__main__":
     raise SystemExit(pytest.main([__file__, "-q"]))

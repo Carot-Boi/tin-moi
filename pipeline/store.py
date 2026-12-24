@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -255,3 +256,40 @@ def rebuild_latest(sources: list[dict], settings: dict) -> dict:
     }
     _write(LATEST_FILE, latest)
     return latest
+
+
+def _hot_score(a: dict) -> float:
+    """Giống hotScore trong web/app.js. Tuổi tin trừ đều cho mọi tin nên thứ tự không đổi theo giờ xem."""
+    hours = datetime.fromisoformat(a["published_at"]).timestamp() / 3600
+    return (a.get("importance") or 5) + 0.4 * min(len(a.get("related") or []), 4) + hours / 12
+
+
+def first_load(latest: dict) -> dict:
+    """Gói mở đầu (data/dau.json): như latest.json nhưng chỉ có các tin trang nhất có thể dùng tới,
+    để web hiện ngay rồi mới tải ngầm latest.json.
+
+    Số lượng tính từ viewHome trong web/app.js: 7 + 4 tin đầu trang (mỗi sự kiện tối đa 1 + 1), 6 tin focus
+    (tối đa 3), mỗi chuyên mục 4 tin (tối đa 2), và không lặp tin đã dùng. Đổi số ở đó thì đổi ở đây.
+    """
+    arts = latest["articles"]
+    hot = sorted(arts, key=_hot_score, reverse=True)
+
+    def top(items: list[dict], n: int, per_story: int) -> list[str]:
+        out, count = [], Counter()
+        for a in items:
+            if len(out) >= n:
+                break
+            story = _story_key(a["story"]) if a.get("story") else ""
+            if story and count[story] >= per_story:
+                continue
+            count[story] += 1
+            out.append(a["id"])
+        return out
+
+    keep = {a["id"] for a in hot[:6]} | set(top(hot, 40, 2)) | set(top([a for a in hot if a.get("focus")], 17, 5))
+    for cat in latest["categories"]:
+        keep |= set(top([a for a in hot if a.get("category") == cat], 21, 7))
+    keep |= {a["id"] for a in sorted(arts, key=lambda a: a["published_at"], reverse=True)[:16]}
+    return {**latest, "partial": True,
+            "fetched": sorted(Counter(a.get("fetched_at") or "" for a in arts).items()),   # đếm tin mới từ lần ghé trước
+            "articles": [a for a in arts if a["id"] in keep]}
