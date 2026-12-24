@@ -1,5 +1,694 @@
 [
  {
+  "id": "ab2545e8e3bbb691",
+  "url": "https://www.vietnamplus.vn/ha-noi-nghien-cuu-cau-vuot-ham-chui-tai-4-nut-giao-vanh-dai-25-post1156561.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T08:20:59+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Hà Nội nghiên cứu cầu vượt, hầm chui tại 4 nút giao Vành đai 2,5",
+  "title_vi": "Hà Nội nghiên cứu cầu vượt, hầm chui tại 4 nút giao Vành đai 2,5",
+  "summary_vi": "Ngày 24 tháng 12, Chủ tịch Ủy ban Nhân dân thành phố Hà Nội Vũ Đại Thắng yêu cầu khẩn trương hoàn thiện phương án đầu tư 4 nút giao trên đường Vành đai 2,5, phấn đấu hoàn thành trong khoảng 6 đến 8 tháng. Sở Xây dựng đề xuất ưu tiên các nút giao với đường Cầu Giấy, Trần Duy Hưng, Lê Văn Lương và Nguyễn Trãi, cùng 2 nút trên Vành đai 3,5. Theo rà soát ban đầu, 5 tuyến vành đai của thành phố còn 31 nút giao khác mức chưa được xây dựng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "Vành đai 2,5",
+   "nút giao",
+   "Vũ Đại Thắng",
+   "ùn tắc giao thông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhpXoIPaNIJzMOjJcO4ZLgCKgXQnvw5ApIYDzDFWmehrobpYiFMtLYg9dwNA4tiJi-aqofgvBBJCRtyzf00HqsQ/ttxvn-khu-do-thi-chung-cu-can-ho-nha-o.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "38482603a8d5e70f",
+  "url": "https://www.lemonde.fr/international/article/2026/12/24/singapour-la-societe-megaspeed-bientot-inculpee-pour-detournement-de-puces-nvidia-vers-la-chine_6825054_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-24T08:15:42+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Singapour : la société Megaspeed bientôt inculpée pour détournement de puces Nvidia vers la Chine",
+  "title_vi": "Singapore sắp truy tố công ty Megaspeed trong nghi án chuyển chip Nvidia sang Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Singapore sẽ đưa cáo buộc đối với công ty Megaspeed ra tòa vào thứ Hai, ngày 28 tháng 12. Cuộc điều tra liên quan đến nghi vấn chuyển hướng chip trí tuệ nhân tạo của Nvidia sang Trung Quốc, vi phạm quy định kiểm soát xuất khẩu chất bán dẫn tiên tiến của Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Singapore",
+   "Megaspeed",
+   "Nvidia",
+   "chip AI",
+   "Trung Quốc"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+    "title_orig": "Singapore to charge Megaspeed in court on Monday"
+   }
+  ],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "28f22be5c23407d0",
+  "url": "https://www.vietnamplus.vn/anh-den-giang-sinh-chua-xua-tan-bong-toi-kinh-te-o-bethlehem-post1156565.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T08:15:18+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Ánh đèn Giáng sinh chưa xua tan bóng tối kinh tế ở Bethlehem",
+  "title_vi": "Ánh đèn Giáng sinh chưa xua tan khó khăn kinh tế ở Bethlehem",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, thành phố Bethlehem ở Bờ Tây đón Giáng sinh trong cảnh kinh tế khó khăn, với tỷ lệ thất nghiệp lên tới 35,3%. Du lịch, nguồn sinh kế chính của nhiều gia đình, vẫn ảm đạm sau đại dịch COVID-19 và những năm xung đột. Ngành khách sạn địa phương đã ghi nhận một số tín hiệu phục hồi, nhưng lượng khách quốc tế còn hạn chế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bethlehem",
+   "Bờ Tây",
+   "Palestine",
+   "Giáng sinh",
+   "du lịch"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-x5m7fRke0808zrCy22kL_s6Gdh_g18wCe8aAyEkQWN0slGIOBRM-ThEiUDsWQywWLjeJ9mptNHbJgQk4BKPpNpJnrCh23YXwYNq6FjEscHJsveXTp7eZJjUR1mERvdFQM/ttxvn_anh-den-giang-sinh-chua-xua-tan-bong-toi-kinh-te-o-bethlehem-9243434-resize.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eds2dwTJwk_W8TjLB08x5elLm4E1bWFvIAEWUOg5LmHW-kkf_jKrI9T-9yEB0zN2ZTSQ3BlknYNgDL8h7dWLTF8j00dzNmvOWpB-7JHLaTsHp6LeT3SD4qzgpQeo4XTaZA/ttxvn_anh-den-giang-sinh-chua-xua-tan-bong-toi-kinh-te-o-bethlehem-9243434-resize.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "f4b8a7db5055678d",
+  "url": "https://thanhnien.vn/cuu-tong-giam-doc-nhan-hoi-lo-62-ti-chia-cap-duoi-mot-it-vi-thay-vat-va-185261224143116136.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T08:06:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Cựu tổng giám đốc nhận hối lộ 62 tỉ, chia cấp dưới một ít vì 'thấy vất vả'",
+  "title_vi": "Cựu tổng giám đốc VTM khai chia tiền hối lộ cho cấp dưới vì 'thấy vất vả'",
+  "summary_vi": "Chiều 24 tháng 12, Tòa án nhân dân thành phố Hà Nội tiếp tục xét xử vụ án tại Công ty Khoáng sản và Luyện kim Việt Trung, gọi tắt là VTM. Cựu Tổng giám đốc Bùi Thanh Bình bị cáo buộc nhận hối lộ hơn 62 tỉ đồng khi bán quặng sắt thấp hơn và mua than cốc cao hơn giá thị trường. Ông khai đã chia một phần tiền cho cấp dưới vì thấy họ làm việc vất vả. Theo cáo trạng, riêng việc bán quặng giá rẻ khiến tài sản nhà nước thất thoát hơn 434 tỉ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "VTM",
+   "Bùi Thanh Bình",
+   "nhận hối lộ",
+   "Tòa án Hà Nội",
+   "quặng sắt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Công ty Việt Trung",
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/edit-img6230-17980979954301354261330-0-0-593-949-crop-17980981705001145329909.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/edit-img6230-17980979954301354261330-0-0-593-949-crop-17980981705001145329909.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "877924a14ca977e3",
+  "url": "https://tass.com/world/2240391",
+  "source_id": "tass",
+  "published_at": "2026-12-24T08:05:41+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Much of German business wants deal with Russia, access to its oil, gas — US expert",
+  "title_vi": "Chuyên gia Mỹ: Nhiều doanh nghiệp Đức muốn đạt thỏa thuận với Nga để mua lại dầu khí",
+  "summary_vi": "Theo tin hãng thông tấn TASS của Nga đăng ngày 24 tháng 12, giáo sư kinh tế danh dự người Mỹ Richard Wolff cho rằng một bộ phận lớn giới công nghiệp Đức muốn đạt thỏa thuận với Tổng thống Nga Vladimir Putin. Theo ông, họ muốn giải quyết xung đột Ukraine, sửa các đường ống Nord Stream dưới biển Baltic và mua lại dầu khí giá rẻ của Nga. Các đường ống Nord Stream đã bị hư hại nặng do những vụ nổ hồi tháng 9 năm 2022, và một phiên tòa về vụ việc đang diễn ra tại Hamburg.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Nga",
+   "Richard Wolff",
+   "Nord Stream",
+   "dầu khí"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "12ab23e6f09d434f",
+  "url": "https://tass.com/world/2240393",
+  "source_id": "tass",
+  "published_at": "2026-12-24T08:05:36+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Iran destroys US unmanned boat in Strait of Hormuz — IRGC",
+  "title_vi": "Iran tuyên bố phá hủy xuồng không người lái của Mỹ ở eo biển Hormuz",
+  "summary_vi": "Theo tin ngày 24 tháng 12, Hải quân Vệ binh Cách mạng Hồi giáo Iran cho biết quân đội nước này đã phá hủy một xuồng trinh sát không người lái của Mỹ ở eo biển Hormuz. Phía Iran nói đây là chiếc thứ tư của Mỹ bị họ phá hủy hoặc bắt giữ. Theo Iran, Mỹ đã dùng loại xuồng này để dẫn tàu qua eo biển theo những tuyến đường không được Tehran chấp thuận. Lực lượng này cũng cảnh báo các chủ tàu không nên dựa vào bảo đảm an ninh của Washington.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "eo biển Hormuz",
+   "Vệ binh Cách mạng",
+   "xuồng không người lái"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b7718e616b097e94",
+  "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T08:02:33+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+  "title_vi": "Bangladesh đặt mua tiêm kích J-10CE của Trung Quốc",
+  "summary_vi": "Ngày 24 tháng 12, Không quân Bangladesh ký thỏa thuận cấp chính phủ tại Dhaka với Tổng công ty Xuất nhập khẩu Kỹ thuật Hàng không Trung Quốc để mua tiêm kích đa năng J-10CE. Truyền thông địa phương cho biết số lượng là 20 chiếc. Bangladesh sẽ cùng Pakistan và Uzbekistan sử dụng loại máy bay này, đánh dấu thêm một bước đột phá của Bắc Kinh trên thị trường chiến đấu cơ tiên tiến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bangladesh",
+   "Trung Quốc",
+   "J-10CE",
+   "tiêm kích",
+   "xuất khẩu vũ khí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e18e6bb660a4887b",
+  "url": "https://www.lemonde.fr/international/article/2026/12/24/en-belgique-la-decision-de-reporter-l-achat-de-f-35-exaspere-l-ambassadeur-americain_6825053_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-24T08:00:04+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "En Belgique, la décision de reporter l’achat de F-35 exaspère l’ambassadeur américain",
+  "title_vi": "Đại sứ Mỹ tại Bỉ nổi giận vì Bỉ hoãn mua tiêm kích F-35",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của báo Pháp Le Monde, Đại sứ Mỹ tại Bỉ Bill White đã bày tỏ tức giận sau khi đơn đặt mua tiêm kích Mỹ F-35 bị hoãn. Nguyên nhân hoãn là chính phủ Bỉ từ chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bỉ",
+   "F-35",
+   "Bill White",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "61b66d57b50cb0ef",
+  "url": "http://www.asahi.com/articles/ASVDR3TSGVDRUHBI039M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-24T08:00:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "米特使2人、際立つロシア寄り発言 「プーチン氏は自制してきた」",
+  "title_vi": "Hai đặc phái viên Mỹ gây chú ý với phát biểu nghiêng về Nga",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của báo Asahi (Nhật Bản), hai đặc phái viên Mỹ có những phát biểu nghiêng rõ về phía Nga, trong đó có nhận định rằng Tổng thống Putin \"đã tự kiềm chế\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Nga",
+   "Putin",
+   "đặc phái viên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261223004574_comm.jpg",
+  "image_by": null,
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261223004574_comm.jpg",
+  "publisher": null
+ },
+ {
+  "id": "3ad9b7ec3cd5ee05",
+  "url": "https://thanhnien.vn/nga-khanh-thanh-tuong-dai-binh-si-nga-trieu-tien-o-vung-kursk-185261224125423246.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T08:00:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Nga khánh thành tượng đài binh sĩ Nga - Triều Tiên ở vùng Kursk",
+  "title_vi": "Nga khánh thành tượng đài binh sĩ Nga - Triều Tiên ở vùng Kursk",
+  "summary_vi": "Ngày 22 tháng 12, Bộ trưởng Quốc phòng Nga Andrei Belousov khánh thành một tượng đài ở vùng Kursk. Công trình nhằm tôn vinh tình anh em giữa các quân nhân Nga và Triều Tiên.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Triều Tiên",
+   "Kursk",
+   "Andrei Belousov",
+   "tượng đài"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/avatar1798100113328-17981001140581881038170.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "34688997216a8161",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T07:58:18+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+  "title_vi": "Cổ phiếu Nissan tăng mạnh nhất 2 năm nhờ tin đàm phán hợp tác với Toyota",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, cổ phiếu hãng xe Nissan có mức tăng mạnh nhất trong hai năm. Đà tăng diễn ra sau các thông tin về việc đàm phán hợp tác với Toyota.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Nissan",
+   "Toyota",
+   "cổ phiếu",
+   "ô tô Nhật Bản"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "05b231bab47b1e95",
+  "url": "https://tuoitre.vn/dong-loat-tang-gia-tat-ca-cac-mat-hang-xang-dau-tu-15-gio-chieu-nay-100261224144419339.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T07:56:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Đồng loạt tăng giá tất cả các mặt hàng xăng dầu từ 15 giờ chiều nay",
+  "title_vi": "Giá xăng dầu đồng loạt tăng từ 15 giờ ngày 24/12",
+  "summary_vi": "Từ 15 giờ ngày 24 tháng 12 năm 2026, giá xăng dầu trong nước tăng trở lại theo thông báo của Bộ Công Thương. Xăng E5 RON 92 tăng 561 đồng, lên 17.903 đồng một lít. Xăng E10 RON 95 bản III tăng 587 đồng, lên 18.631 đồng một lít. Dầu diesel tăng 169 đồng, lên 22.357 đồng một lít, còn dầu mazut tăng 136 đồng, lên 17.544 đồng một kilôgam. Bộ Công Thương cho biết giá thế giới có xu hướng tăng, và kỳ này không trích lập cũng không chi quỹ bình ổn.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Bộ Công Thương",
+   "xăng E5 RON 92",
+   "xăng E10 RON 95",
+   "quỹ bình ổn"
+  ],
+  "importance": 9,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-tu-15-gio-hom-nay-2412-185261224150807776.htm",
+    "title_orig": "Giá xăng dầu mới nhất, áp dụng từ 15 giờ hôm nay 24.12"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/gia-xang-dau-dong-loat-tang-e10ron95-iii-co-gia-moi-18631-dong-moi-lit-post1156558.vnp",
+    "title_orig": "Giá xăng dầu đồng loạt tăng, E10RON95-III có giá mới 18.631 đồng mỗi lít"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gia-xang-dau-dong-loat-tang-100261224144719851.htm",
+    "title_orig": "Giá xăng, dầu đồng loạt tăng"
+   },
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55MkxzQnBkdmJMdzJ6SUdlblA1ZHEzRmNtR1VZM0x3alM1OXNjNTljQ3Q5Y2NNTWY5RVppQmxoclhVaENpMDNmVTFUNzB1YWM5QnlUU09uZTNxaVlXejBhMDRyS1ViRzdtM2ZoS0I2MHdqdUJvRkhOVERYUXZ5dw?oc=5",
+    "title_orig": "Giá xăng tăng gần 600 đồng/lít từ 15h hôm nay",
+    "publisher": "Báo Pháp Luật Việt Nam"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/gia-xang-dau-171162645098448315254-376-0-1334-1828-crop-17980992740222018106926.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/gia-xang-dau-171162645098448315254-376-0-1334-1828-crop-17980992740222018106926.jpg",
+  "publisher": null
+ },
+ {
+  "id": "4980e87adea9926f",
+  "url": "https://dantri.com.vn/giao-duc/sau-sap-xep-truong-hoc-gan-29000-can-bo-quan-ly-tro-lai-lam-giao-vien-20261224143853543.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T07:53:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Sau sắp xếp trường học, gần 29.000 cán bộ quản lý trở lại làm giáo viên",
+  "title_vi": "Sau sắp xếp trường học, gần 29.000 cán bộ quản lý trở lại làm giáo viên",
+  "summary_vi": "Sáng 24 tháng 12, tại hội nghị tổng kết năm 2026, Bộ Giáo dục và Đào tạo công bố việc sắp xếp cơ sở giáo dục nghề nghiệp công lập cơ bản hoàn thành. Tính đến ngày 12 tháng 12, số trường cao đẳng, trung cấp công lập thuộc bộ và địa phương giảm từ 344 xuống 204. Đầu mối mầm non, phổ thông công lập giảm 50,6%, và gần 29.000 cán bộ quản lý đã trở lại bục giảng.",
+  "category": "thoi-su",
+  "keywords": [
+   "sắp xếp trường học",
+   "Bộ Giáo dục và Đào tạo",
+   "giáo viên",
+   "Lê Tiến Châu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b359e5a21ac97cf2",
+  "url": "https://tass.com/economy/2240385",
+  "source_id": "tass",
+  "published_at": "2026-12-24T07:52:21+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Europe’s LNG imports in December approach all-time monthly high",
+  "title_vi": "Nhập khẩu khí hóa lỏng của châu Âu trong tháng 12 tiến sát kỷ lục",
+  "summary_vi": "Từ ngày 1 đến ngày 22 tháng 12 năm 2026, các nước Liên minh châu Âu nhập hơn 10 tỷ mét khối khí hóa lỏng, mức cao nhất từ trước đến nay cho giai đoạn này, theo tính toán của hãng tin TASS. Đà tăng diễn ra khi lượng khí dự trữ thấp và giá giảm. Nếu giữ tốc độ này, tháng 12 sẽ vượt kỷ lục tháng là 13,6 tỷ mét khối, lập hồi tháng 3 năm 2026.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh châu Âu",
+   "khí hóa lỏng",
+   "nhập khẩu năng lượng",
+   "dự trữ khí đốt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "580321bb17dea56a",
+  "url": "https://thanhnien.vn/giai-ma-san-bay-long-thanh-lui-lich-co-the-cham-10-thang-vi-sao-nhieu-doanh-nghiep-tho-phao-185261224124207326.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T07:50:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Giải mã sân bay Long Thành lùi lịch: Có thể chậm 10 tháng, vì sao nhiều doanh nghiệp 'thở phào'?",
+  "title_vi": "Sân bay Long Thành đề xuất lùi khai thác thương mại sang tháng 10/2027",
+  "summary_vi": "Sân bay Long Thành chưa thể khai thác thương mại vào ngày 24 tháng 12 năm 2026 như kế hoạch, và mốc mới được đề xuất là tháng 10 năm 2027. Nút thắt nằm ở dự án thành phần 3 do Tổng công ty Cảng hàng không Việt Nam, viết tắt là ACV, làm chủ đầu tư, đạt khoảng 88,6% giá trị hợp đồng theo báo cáo cuối tháng 11. Một số doanh nghiệp như ACV được lùi chi phí khấu hao. Trong khi đó, hành khách có thể tiếp tục chịu cảnh chật chội ở sân bay Tân Sơn Nhất, vốn đang vận hành khoảng 92% công suất.",
+  "category": "thoi-su",
+  "keywords": [
+   "sân bay Long Thành",
+   "ACV",
+   "Tân Sơn Nhất",
+   "chậm tiến độ",
+   "hàng không"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Sân bay Long Thành",
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/thumbnail-1798098378270766927139-14-0-1019-1920-crop-17980983945731580500708.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6bdf66bea6b0d834",
+  "url": "https://dantri.com.vn/phap-luat/tu-vu-chu-spa-khoe-vao-hoi-truong-dien-hong-lat-tay-vu-lo-bi-mat-nha-nuoc-20261224143814602.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T07:49:45+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Từ vụ chủ spa khoe vào Hội trường Diên Hồng, lật tẩy vụ lộ bí mật Nhà nước",
+  "title_vi": "Từ vụ chủ spa vào Hội trường Diên Hồng, phát hiện hành vi làm lộ bí mật Nhà nước",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Cơ quan An ninh điều tra Công an Hà Nội đã kết luận điều tra và đề nghị truy tố 7 bị can về 3 tội danh. Vụ việc bắt đầu từ ngày 29 tháng 7, khi hình ảnh một chủ spa không phải đại biểu nhưng có mặt tại Hội trường Diên Hồng lan truyền trên mạng. Mở rộng điều tra việc mua bán thẻ đại biểu, công an phát hiện tài liệu về chương trình hoạt động ở nước ngoài của một lãnh đạo Đảng, Nhà nước bị chuyển giao trái phép.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hội trường Diên Hồng",
+   "Công an Hà Nội",
+   "bí mật Nhà nước",
+   "thẻ đại biểu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d74869ce8211af76",
+  "url": "https://tuoitre.vn/cac-dia-phuong-da-tuyen-dung-hon-16000-giao-vien-mam-non-pho-thong-cong-lap-100261224135622409.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T07:49:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Các địa phương đã tuyển dụng hơn 16.000 giáo viên mầm non, phổ thông công lập",
+  "title_vi": "Các địa phương tuyển hơn 16.000 giáo viên mầm non, phổ thông công lập",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bộ Giáo dục và Đào tạo cho biết các địa phương đã tuyển hơn 16.000 giáo viên mầm non, phổ thông công lập trong năm học 2025 - 2026. Số giáo viên biên chế nghỉ việc, chuyển việc là 2.099 người, giảm 35,7% so với năm học 2023 - 2024. Theo Bộ, sức hút của nghề giáo đang dần được cải thiện và cả nước đã cơ bản đủ giáo viên theo định mức.",
+  "category": "thoi-su",
+  "keywords": [
+   "giáo viên",
+   "Bộ Giáo dục và Đào tạo",
+   "tuyển dụng",
+   "nghỉ việc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/z7925889855204b05d23a886b5fae6225ba68cd19e5378-17980946069781775643017-18-296-1203-2560-crop-17980988822411620703275.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/z7925889855204b05d23a886b5fae6225ba68cd19e5378-17980946069781775643017-18-296-1203-2560-crop-17980988822411620703275.jpg",
+  "publisher": null
+ },
+ {
+  "id": "32d405bbfd01a84b",
+  "url": "https://tuoitre.vn/viet-nam-tinh-san-xuat-25-trieu-tan-thoc-xuat-khau-82-trieu-tan-gao-trong-nam-2027-100261224131459588.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T07:45:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Việt Nam tính sản xuất 25 triệu tấn thóc, xuất khẩu 8,2 triệu tấn gạo trong năm 2027",
+  "title_vi": "Việt Nam tính sản xuất 25 triệu tấn thóc, có khả năng dành 8,2 triệu tấn gạo cho xuất khẩu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bộ Nông nghiệp và Môi trường đã gửi Bộ Công Thương báo cáo cân đối cung cầu thóc gạo năm 2027. Sản lượng thóc ở vùng đồng bằng sông Cửu Long, gồm cả địa bàn Long An cũ, dự kiến khoảng 25,3 triệu tấn. Sau khi trừ nhu cầu trong nước, khoảng 8,2 triệu tấn gạo có khả năng phục vụ xuất khẩu, trong đó gạo thơm và chất lượng cao chiếm 75%. Bộ lưu ý đây không phải chỉ tiêu hay dự báo lượng gạo xuất khẩu thực tế.",
+  "category": "kinh-te",
+  "keywords": [
+   "xuất khẩu gạo",
+   "lúa gạo",
+   "Bộ Nông nghiệp và Môi trường",
+   "đồng bằng sông Cửu Long"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/img7160-copy-1798088962443714465703-237-0-1625-2651-crop-17980889814011580048619.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/img7160-copy-1798088962443714465703-237-0-1625-2651-crop-17980889814011580048619.jpg",
+  "publisher": null
+ },
+ {
+  "id": "7fd985f7f963a12c",
+  "url": "https://www.vietnamplus.vn/ha-noi-nut-giao-vanh-dai-4-voi-cao-toc-phap-van-cau-gie-dan-hinh-thanh-post1156556.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T07:43:38+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Hà Nội: Nút giao Vành đai 4 với cao tốc Pháp Vân-Cầu Giẽ dần hình thành",
+  "title_vi": "Hà Nội: Nút giao Vành đai 4 với cao tốc Pháp Vân - Cầu Giẽ dần hình thành",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, các nhà thầu đang thi công đồng thời cầu vượt, nhánh rẽ và đường dẫn tại nút giao giữa đường Vành đai 4 Vùng Thủ đô Hà Nội và cao tốc Pháp Vân - Cầu Giẽ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "Vành đai 4",
+   "cao tốc Pháp Vân - Cầu Giẽ",
+   "nút giao"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-wMIJqGw9gxH3_nAMQh5IC1tuHDuXwGarvUCLaQpsefbKKHVwQQKz7Mstx4jB5lzWPkX1c5vgaWlWCrMa6Hptw84g82QqxdRXn0agFq1OJIuLt1qBz_Z-1hQzQwiDCxSHI/ttxvn_ha-noi-nut-giao-vanh-dai-4-voi-cao-toc-phap-van-cau-gie-dan-hinh-thanh-3-resize.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eds2dwTJwk_W8TjLB08x5enyGUXJVB6zuecbQ4N-7NcSjnDf-OJnCGtMHkhoEulbH0Xk-dH2NNnjtxJtS-BjRa2a5BrEWiHMUfJzgQSTYLQSVUP3hLSVRpkR5Gl6SjRWpB0XUFjZpZ1OIRAN20HFTEU/ttxvn_ha-noi-nut-giao-vanh-dai-4-voi-cao-toc-phap-van-cau-gie-dan-hinh-thanh-3-resize.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "155c2e2f6b88e1aa",
+  "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T07:41:07+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+  "title_vi": "Đánh bom tại đám tang ở tây bắc Pakistan, ít nhất 12 người chết",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một vụ đánh bom tại lễ tang ở tây bắc Pakistan khiến ít nhất 12 người thiệt mạng. Các nguồn tin nói với đài Al Jazeera rằng ít nhất 30 người bị thương trong vụ nổ ở làng Qambar Khel, tỉnh Khyber Pakhtunkhwa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "đánh bom",
+   "Khyber Pakhtunkhwa",
+   "đám tang"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c03fbe8157623907",
+  "url": "https://vtv.vn/san-pham-xe-may-dien-da-dang-thi-truong-soi-dong-dip-cuoi-nam-10026122409305261.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T07:41:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Sản phẩm xe máy điện đa dạng, thị trường sôi động dịp cuối năm",
+  "title_vi": "Thị trường xe máy điện đa dạng, sôi động dịp cuối năm",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, thị trường xe điện dịp cuối năm đa dạng về thiết kế, tính năng và mức giá. Hãng YAEDA giới thiệu các mẫu Osta và Ova, bên cạnh đó còn có các mẫu Omee, Velax P và Voltguard U80. Theo thông số hãng công bố, Voltguard U80 có thể đi tới 280 km trong điều kiện thử nghiệm tiêu chuẩn.",
+  "category": "kinh-te",
+  "keywords": [
+   "xe máy điện",
+   "YAEDA",
+   "thị trường cuối năm"
+  ],
+  "importance": 2,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/mau-xe-yadea-oris-89004128063581127625335-78746550882238887122398.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/mau-xe-yadea-oris-89004128063581127625335-78746550882238887122398.jpg",
+  "publisher": null
+ },
+ {
+  "id": "e4479bc28faf11ba",
+  "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T07:33:27+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+  "title_vi": "Người Rohingya đến Tòa án Công lý Quốc tế và giành phán quyết hiếm hoi về diệt chủng",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của Al Jazeera, người tị nạn Rohingya đã thu thập lời khai về các hành động tàn bạo ở Myanmar. Họ đi từ các trại tị nạn ở Bangladesh đến La Haye dự phiên tòa tại Tòa án Công lý Quốc tế và giành được một phán quyết hiếm hoi về tội diệt chủng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Rohingya",
+   "Myanmar",
+   "Tòa án Công lý Quốc tế",
+   "diệt chủng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "935c25056bede6e7",
+  "url": "https://en.yna.co.kr/view/AEN20261224001551315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T07:32:46+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "(LEAD) Top diplomats of S. Korea, U.S. reaffirm 'firm' commitment to alliance in 1st phone talks",
+  "title_vi": "Ngoại trưởng Hàn Quốc và Mỹ tái khẳng định cam kết liên minh trong điện đàm đầu tiên",
+  "summary_vi": "Ngày 24 tháng 12, Ngoại trưởng Hàn Quốc Lim Woongsoon và Ngoại trưởng Mỹ Marco Rubio điện đàm, tái khẳng định cam kết vững chắc với liên minh hai nước. Hai bên nhất trí hợp tác thực hiện các kết quả hội nghị thượng đỉnh tuần trước đó tại Florida và tiếp tục tham vấn về thương mại. Ông Lim dự kiến thăm Washington vào tháng 1 để bàn tiếp, trong đó có vấn đề hạt nhân Triều Tiên. Ông cũng khẳng định thặng dư thương mại của Hàn Quốc với Mỹ không xuất phát từ hành vi thương mại không công bằng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "Lim Woongsoon",
+   "Marco Rubio",
+   "liên minh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null,
+  "image": "https://img9.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224001551315_01_i_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224001551315_01_i_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "6f9ed045f3333acc",
+  "url": "https://en.yna.co.kr/view/AEN20261224005652320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T07:28:48+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "(2nd LD) Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions",
+  "title_vi": "Chứng khoán Hàn Quốc tăng phiên thứ hai khi căng thẳng thương mại Mỹ – Trung hạ nhiệt",
+  "summary_vi": "Ngày 24 tháng 12, chỉ số KOSPI của Hàn Quốc tăng 0,44%, lên 5.246,43 điểm, đánh dấu phiên tăng thứ hai liên tiếp. Trước đó, ngày 23 tháng 12 theo giờ Mỹ, Washington thông báo đã đồng ý với Bắc Kinh gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng. Đồng won cũng tăng giá so với đô la Mỹ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Hàn Quốc",
+   "KOSPI",
+   "thương mại Mỹ – Trung",
+   "đồng won"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": null,
+  "image": "https://img6.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413560001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413560001300_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "90078a33f7730208",
+  "url": "https://en.yna.co.kr/view/AEN20261224006800315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T07:25:55+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Rival parties remain at odds over chief justice's impeachment amid growing public backlash",
+  "title_vi": "Hàn Quốc: Các đảng tiếp tục đối đầu vì luận tội Chánh án Tòa án Tối cao",
+  "summary_vi": "Ngày 24 tháng 12, các đảng ở Hàn Quốc vẫn bế tắc quanh việc Quốc hội luận tội Chánh án Tòa án Tối cao Jo Hee-de, một việc chưa có tiền lệ. Đảng Sức mạnh Quốc dân đối lập biểu tình và dọa kéo dài tranh luận để cản các dự luật, còn Đảng Dân chủ cầm quyền vẫn bảo vệ quyết định luận tội được thông qua ngày 10 tháng 12. Tối 23 tháng 12, ước tính 8.500 người, do liên minh các hội đồng sinh viên tổ chức, đã tuần hành đến Quốc hội để phản đối.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "luận tội",
+   "Jo Hee-de",
+   "Đảng Dân chủ",
+   "Đảng Sức mạnh Quốc dân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null,
+  "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122205490001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122205490001300_P2.jpg",
+  "publisher": null
+ },
+ {
   "id": "5c25c54be18afd97",
   "url": "https://www.vietnamplus.vn/chay-ve-bay-mot-so-chang-tau-hoa-tang-chuyen-dip-tet-nguyen-dan-2027-post1156531.vnp",
   "source_id": "vietnamplus",
@@ -68,7 +757,13 @@
    "Sở Giáo dục và Đào tạo"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/tphcm-du-kien-thi-lop-10-vao-hai-ngay-dau-thang-62027-20261224144102183.htm",
+    "title_orig": "TPHCM dự kiến thi lớp 10 vào hai ngày đầu tháng 6/2027"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -154,6 +849,38 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4fb628a399456ea9",
+  "url": "https://tuoitre.vn/xu-ly-kip-thoi-su-co-chay-pin-sac-du-phong-tren-tuyen-metro-so-1-100261224140724326.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T07:18:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Xử lý kịp thời sự cố cháy pin sạc dự phòng trên tuyến metro số 1",
+  "title_vi": "Pin sạc dự phòng của khách bốc cháy trên tàu metro số 1 TP.HCM",
+  "summary_vi": "Sáng 24 tháng 12, pin sạc dự phòng của một hành khách bất ngờ phát cháy trên tuyến metro số 1 Bến Thành – Suối Tiên ở TP.HCM. Sự cố được xử lý nhanh, hành khách, đoàn tàu và nhà ga đều an toàn, hoạt động của tuyến không bị ảnh hưởng. Đơn vị vận hành khuyến cáo không mang theo hoặc sử dụng pin bị phồng, nứt vỡ hay biến dạng.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 1",
+   "TP.HCM",
+   "pin sạc dự phòng",
+   "cháy"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/pin-sac-du-phong-cua-khach-boc-chay-tren-tau-metro-so-1-tphcm-20261224144218687.htm",
+    "title_orig": "Pin sạc dự phòng của khách bốc cháy trên tàu Metro số 1 TPHCM"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/17980947026215071212583631791360g59302744319692710840c1caab932afc13686104e2340905be4-1798095623210911620793-432-0-889-872-crop-17980959194241443429574.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/17980947026215071212583631791360g59302744319692710840c1caab932afc13686104e2340905be4-1798095623210911620793-432-0-889-872-crop-17980959194241443429574.jpg",
   "publisher": null
  },
  {
@@ -287,6 +1014,32 @@
   "publisher": null
  },
  {
+  "id": "31d7e5a6fb064319",
+  "url": "https://vnexpress.net/pho-thu-tuong-co-noi-boi-duong-hoc-sinh-gioi-kieu-nuoi-ga-di-da-5159708.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-24T07:01:06+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Phó thủ tướng: Có nơi bồi dưỡng học sinh giỏi kiểu 'nuôi gà đi đá'",
+  "title_vi": "Phó thủ tướng: Có nơi bồi dưỡng học sinh giỏi kiểu 'nuôi gà đi đá'",
+  "summary_vi": "Sáng 24 tháng 12, tại hội nghị tổng kết của ngành giáo dục, Phó thủ tướng Lê Tiến Châu phê bình việc một số địa phương dồn sức luyện học sinh giỏi rồi lấy đó đánh giá chất lượng giáo dục, gọi đây là thành tích rất ảo. Ông yêu cầu Bộ Giáo dục và Đào tạo tổng kết 10 năm bồi dưỡng học sinh giỏi để làm rõ các em được tạo điều kiện gì và đã cống hiến gì cho đất nước. Ông cũng đề nghị thận trọng khi ban hành chính sách mới, nhất là giữ ổn định về thi cử.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Tiến Châu",
+   "học sinh giỏi",
+   "Bộ Giáo dục và Đào tạo",
+   "thi cử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/24/img-jpg-1798095536-7008-1798095666.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=DUBNOdiywLRgTAzWorcm8A",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "4e7aa8566c15f34c",
   "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
   "source_id": "scmp",
@@ -396,6 +1149,38 @@
   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&quality=80",
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1a66e0ee8f72cda2",
+  "url": "https://vnexpress.net/vi-dien-tu-do-shark-binh-sang-lap-sap-ngung-hoat-dong-5159726.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-24T06:53:05+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Ví điện tử do Shark Bình sáng lập sắp ngừng hoạt động",
+  "title_vi": "Ví điện tử Ngân Lượng do Shark Bình sáng lập sắp ngừng hoạt động",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Ngân Lượng thông báo ngừng toàn bộ dịch vụ trung gian thanh toán, gồm ví điện tử và cổng thanh toán, từ ngày 9 tháng 2 năm 2027. Công ty cho biết không gia hạn giấy phép, dựa trên tình hình hoạt động thực tế. Khách hàng được nhắc rút toàn bộ số dư về tài khoản ngân hàng liên kết. Tại phiên tòa hồi tháng 10, ông Nguyễn Hòa Bình, tức Shark Bình, đã thừa nhận tiếp tay rửa tiền 320 tỷ đồng qua ví này.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân Lượng",
+   "Shark Bình",
+   "ví điện tử",
+   "trung gian thanh toán"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/vi-dien-tu-ngan-luong-do-shark-binh-sang-lap-sap-dung-hoat-dong-20261224144748929.htm",
+    "title_orig": "Ví điện tử Ngân Lượng do Shark Bình sáng lập sắp dừng hoạt động"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/sharkbinh-1798093469-5285-1798093555.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=4KDVAMBGBQMc1FhDZKp4rw",
+  "image_by": null,
+  "image_small": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/sharkbinh-1798093469-5285-1798093555.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=SoqtW1q723y-MXqJ0iPueA",
   "publisher": null
  },
  {
@@ -616,6 +1401,32 @@
   "publisher": null
  },
  {
+  "id": "945e2c820ec4ebe6",
+  "url": "https://en.yna.co.kr/view/AEN20261224005500315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T06:22:21+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "Seoul court acquits ex-JCS chief over alleged role in Yoon's 2024 martial law bid",
+  "title_vi": "Tòa án Seoul tuyên cựu Chủ tịch Hội đồng Tham mưu trưởng Liên quân vô tội trong vụ thiết quân luật",
+  "summary_vi": "Ngày 24 tháng 12, Tòa án Quận Trung tâm Seoul tuyên ông Kim Myung-soo, cựu Chủ tịch Hội đồng Tham mưu trưởng Liên quân Hàn Quốc, vô tội. Ông bị cáo buộc tham gia nổi loạn trong vụ ban bố thiết quân luật bất thành của cựu Tổng thống Yoon Suk Yeol hồi tháng 12 năm 2024. Trước đó, nhóm công tố đặc biệt đã đề nghị mức án 15 năm tù.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Kim Myung-soo",
+   "Yoon Suk Yeol",
+   "thiết quân luật"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null,
+  "image": "https://img5.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090106390001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/09/01/PYH2026090106390001300_P2.jpg",
+  "publisher": null
+ },
+ {
   "id": "3ea298352dfa0b36",
   "url": "https://www.spiegel.de/ausland/hongkong-demokratieaktivist-jimmy-lai-laut-medien-im-krankenhaus-a-af561843-78e9-4bf7-aed3-54486e5497c6#ref=rss",
   "source_id": "spiegel",
@@ -795,6 +1606,32 @@
    "trạm sạc"
   ],
   "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ae4f2d4ae4a24521",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T05:52:48+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
+  "title_vi": "FT: Mỹ lên kế hoạch bán 45 tỷ USD khí hóa lỏng cho châu Âu trong 13 năm",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Mỹ lên kế hoạch bán 45 tỷ USD khí thiên nhiên hóa lỏng cho châu Âu trong 13 năm tới. Hãng tin Reuters dẫn thông tin này từ báo Financial Times.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "châu Âu",
+   "khí hóa lỏng",
+   "Financial Times"
+  ],
+  "importance": 6,
   "related": [],
   "focus": true,
   "story": null,
@@ -1068,6 +1905,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/panorama/usa-schneesturm-erschwert-reisen-zu-weihnachten-a-9627d6d7-fd5b-4342-a105-c0ab17878034#ref=rss",
     "title_orig": "USA: Schneesturm erschwert Reisen zu Weihnachten"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+    "title_orig": "Heavy rain and snow disrupt holiday air travel across the eastern US"
    }
   ],
   "focus": false,
@@ -1309,6 +2151,32 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/avatar1798086224008-17980862257261122388823.jpeg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/avatar1798086224008-17980862257261122388823.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "03e1592cee6ce374",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlNTbGtMREk3Ql84SHRSQkJHc09QeU12Tzh3alg3THE5R2ctdkRXQlJXcG9zX3E2bUxNSFlWOG0wQm5VVHYzcjNJV2UxcXk5TGhJTjNyVDM3Qnp4c0xOczdDdmNCVmlzZWtkQjdvM0hjdU1zWlJ0QlBSRFRXM2JBdW1oN2VpaHhGQ2JwUEt0MXM3bVd2NlhrcC1VMWNOZFpET25hZmphSFV1MlYzVVY0?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-24T05:00:00+00:00",
+  "fetched_at": "2026-12-24T08:27:35.217043+00:00",
+  "title_orig": "In rare accounts, freed prisoners tell AP that Sudan's paramilitary group tortured and starved them",
+  "title_vi": "Tù nhân được thả kể bị lực lượng bán quân sự Sudan tra tấn, bỏ đói",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng tin AP (Mỹ), những tù nhân được thả cho biết họ đã bị lực lượng bán quân sự ở Sudan tra tấn và bỏ đói. AP cho biết đây là những lời kể hiếm hoi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "lực lượng bán quân sự",
+   "tù nhân",
+   "tra tấn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -2451,6 +3319,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5",
     "title_orig": "Malaysia's king orders cabinet ministers who quit to remain in government"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+    "title_orig": "Malaysia king orders ministers who resigned to stay on amid political row"
    }
   ],
   "focus": false,
@@ -3016,7 +3889,18 @@
    "chấp pháp trên biển"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
+    "title_orig": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2240397",
+    "title_orig": "China conducts its second special law enforcement operation east of Taiwan"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng eo biển Đài Loan",
   "perspectives": null,
@@ -5096,6 +5980,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/ceo-openai-canh-bao-cac-mo-hinh-ai-dang-vuot-troi-hon-con-nguoi-100261224095722226.htm",
     "title_orig": "CEO OpenAI cảnh báo các mô hình AI đang vượt trội hơn con người"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
+    "title_orig": "»Schlauer als Menschen«– OpenAI-Chef fordert Behörde zur KI-Regulierung auf"
    }
   ],
   "focus": false,
@@ -6468,6 +7357,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/giao-duc/nha-xuat-ban-giao-duc-bat-ngo-rut-y-dinh-chi-ban-sgk-qua-truong-hoc-20261224065015695.htm",
     "title_orig": "Nhà xuất bản Giáo dục bất ngờ rút ý định chỉ bán SGK qua trường học"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/phu-huynh-tphcm-mua-muon-sach-giao-khoa-nam-2027-2028-tai-truong-theo-tinh-than-tu-nguyen-185261224133555223.htm",
+    "title_orig": "Phụ huynh TP.HCM mua, mượn sách giáo khoa năm 2027-2028 tại trường theo tinh thần tự nguyện"
    }
   ],
   "focus": false,
