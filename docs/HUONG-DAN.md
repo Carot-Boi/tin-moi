@@ -76,19 +76,14 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - **"Minh họa"**: hình vẽ theo chủ đề, dùng khi bài không có ảnh, báo không cho trang khác hiện ảnh, hoặc ảnh là của hãng ảnh (Reuters, AP, AFP, Getty...).
 - **Một báo yêu cầu gỡ ảnh:** thêm dòng `image: false` cho báo đó trong `config/sources.yaml`; ảnh cũ của báo đó cũng ngừng hiện. **Tắt hết ảnh thật:** đặt `images.enabled: false` trong `config/settings.yaml`.
 
-### Web tự báo khi hỏng
-- Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
-- Có gì hỏng thì GitHub mở một mục **"Web Tin Mới đang có lỗi"** trong trang **Issues** của kho và gửi email cho bạn. Web chạy tốt lại thì mục đó tự đóng.
-- Nhận email như vậy thì mở Claude Code trong thư mục dự án và nhắn "web báo lỗi, xem giúp tôi".
-- Muốn thử xem email có tới không: Actions → **Tự kiểm tra web** → **Run workflow**, đánh dấu ô "Gửi thử một báo lỗi giả".
-- Trong **Cài đặt → Tình trạng nguồn tin & hệ thống** có dòng cho biết bao nhiêu tin đã có giọng đọc sẵn.
-
-### Web tự báo khi hỏng
-- Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
-- Có gì hỏng thì GitHub mở một mục **"Web Tin Mới đang có lỗi"** trong trang **Issues** của kho và gửi email cho bạn. Web chạy tốt lại thì mục đó tự đóng.
-- Nhận email như vậy thì mở Claude Code trong thư mục dự án và nhắn "web báo lỗi, xem giúp tôi".
-- Muốn thử xem email có tới không: Actions → **Tự kiểm tra web** → **Run workflow**, đánh dấu ô "Gửi thử một báo lỗi giả".
-- Trong **Cài đặt → Tình trạng nguồn tin & hệ thống** có dòng cho biết bao nhiêu tin đã có giọng đọc sẵn.
+### Thông báo về điện thoại
+- Bật trong **Cài đặt → Thông báo**, hoặc bấm **Báo cho tôi khi có giá mới** trong bảng giá xăng dầu. Có ba loại, chọn loại nào nhận loại đó:
+  - **Giá xăng dầu mới**: trong khoảng một giờ sau khi Bộ Công Thương công bố, có sẵn giá E5, E10, diesel và mức tăng giảm.
+  - **Tin rất nóng** (điểm từ 9): nhiều nhất 3 tin mỗi ngày, mỗi sự kiện báo một lần mỗi ngày, không báo từ 22 giờ đến 6 giờ.
+  - **Bản tin sáng, tối** đã có podcast.
+- Bấm thông báo để mở đúng tin. Nút **Gửi thử một thông báo** để kiểm tra máy có nhận được không.
+- **iPhone**: phải thêm Tin Mới vào màn hình chính rồi mở từ đó mới bật được (iOS 16.4 trở lên). **Android**: bật thẳng trong Chrome.
+- Mỗi máy bật riêng. Hệ thống chỉ lưu địa chỉ nhận thông báo do trình duyệt cấp và loại đã chọn, không lưu tên hay email. Bỏ chọn cả ba là xoá.
 
 ### Web tự báo khi hỏng
 - Mỗi ngày hai lần (khoảng 8:45 và 20:45), web tự kiểm tra bản thật: có cập nhật đều không, có tin mới không, bao nhiêu báo bị lỗi, giọng Hải Đăng và podcast có đủ không, bảng giá có cũ không, link chia sẻ có mở được không.
@@ -233,7 +228,7 @@ Chạy thật trên máy cần đăng nhập Claude Code (gõ `claude` → `/log
 | Muốn… | Sửa ở đâu |
 |---|---|
 | Thêm/bớt báo | `config/sources.yaml` (mỗi báo một khối; `enabled: false` để tạm tắt) |
-| Đổi tần suất cập nhật | `.github/workflows/update.yml`, dòng `cron: "7 */2 * * *"` (giờ UTC). Ví dụ mỗi 3 giờ: `"7 */3 * * *"` |
+| Đổi tần suất cập nhật | `.github/workflows/update.yml`, dòng `cron: "7 * * * *"` (đang là mỗi giờ, giờ UTC). Ví dụ mỗi 3 giờ: `"7 */3 * * *"` |
 | Tóm tắt nhiều/ít tin mỗi lần | `config/settings.yaml` → `select.max_items_per_run` |
 | Ngưỡng điểm để được tóm tắt | `select.min_importance` (1–10) |
 | Giờ bản tin sáng/tối, số tin | `config/settings.yaml` → `digest` |
