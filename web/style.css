@@ -101,8 +101,14 @@ kbd { font: .85em ui-monospace, monospace; border: 1px solid var(--line); border
 .brand { font: 800 1.75rem/1 var(--serif); letter-spacing: -.025em; color: var(--accent); }
 .dateline { order: 1; margin-right: auto; font-size: 12px; white-space: nowrap; line-height: 1.35; color: var(--muted); }
 .dateline span { display: block; }
+.dateline .editor b { font-weight: 600; color: var(--ink); }
+@media (max-width: 519px) { .dateline { line-height: 1.3; } }
+@media (min-width: 520px) { /* đủ chỗ: đứng cạnh ngày giờ */
+  .dateline { display: grid; grid-template-columns: auto auto; column-gap: 14px; justify-content: start; align-items: center; }
+  .dateline .editor { grid-column: 2; grid-row: 1 / 3; padding-left: 14px; border-left: 1px solid var(--line); }
+}
 .top .brand { order: 0; font-size: 28px; white-space: nowrap; }
-@media (max-width: 349px) { .dateline #today { display: none; } }
+@media (max-width: 349px) { .dateline #today { display: none; } .dateline .editor b { display: block; } }
 .top-actions { order: 2; display: flex; align-items: center; margin-right: -10px; }
 .top-link { display: none; }
 .sections { border-block: 1px solid var(--line); }
