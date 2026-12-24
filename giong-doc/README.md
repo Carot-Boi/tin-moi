@@ -3,7 +3,7 @@
 Bộ giọng đọc tiếng Việt mà Tin Mới đang dùng, gói trong **một file**: `giong_hai_dang.py`.
 Chép file này vào dự án nào cũng dùng được, không cần tài khoản, không tốn phí.
 
-Nhờ AI agent thêm vào dự án: đưa cho nó file [CHO-AGENT.md](CHO-AGENT.md).
+Nhờ AI agent thêm vào dự án: đưa cho nó file [CHO-AGENT.md](CHO-AGENT.md). Mặc định trong đó là máy chủ GitHub tự tạo giọng (mẫu ở `mau-github/`), không cần mở máy tính.
 
 - Mô hình: **VieNeu-TTS** (mã nguồn mở, giấy phép Apache 2.0, dùng thương mại được), chạy trên CPU, không cần card đồ hoạ.
 - Giọng mặc định: **Hải Đăng** (nam). Giọng khác: Ngọc Huyền, Mai Anh, Thùy Dung...
