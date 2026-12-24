@@ -1,5 +1,521 @@
 [
  {
+  "id": "4111350312c1514a",
+  "url": "https://vtv.vn/bo-dan-tem-kiem-dinh-tren-kinh-lai-o-to-tu-dau-nam-2027-100261224055927156.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T02:27:58.032072+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Bỏ dán tem kiểm định trên kính lái ô tô từ đầu năm 2027",
+  "title_vi": "Bỏ dán tem kiểm định trên kính lái ô tô từ đầu năm 2027",
+  "summary_vi": "Từ ngày 1 tháng 1 năm 2027, ô tô đạt kiểm định sẽ không còn phải dán tem kiểm định trên kính lái, theo Nghị định 89/2026 của Chính phủ. Cơ quan chức năng sẽ kiểm tra thời hạn đăng kiểm bằng cách đối chiếu biển số xe với dữ liệu điện tử. Chủ xe có thể tra cứu giấy chứng nhận điện tử qua trang web của Cục Đăng kiểm Việt Nam, ứng dụng VNeID hoặc VNeTraffic.",
+  "category": "thoi-su",
+  "keywords": [
+   "tem kiểm định",
+   "ô tô",
+   "đăng kiểm",
+   "Nghị định 89/2026"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "e86dc6274e2eb8fc",
+  "url": "https://vtv.vn/nhat-ban-tang-cuong-bao-mat-ung-dung-ngan-hang-100261223101736014.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T02:27:58.032072+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Nhật Bản tăng cường bảo mật ứng dụng ngân hàng",
+  "title_vi": "Nhật Bản tăng cường bảo mật ứng dụng ngân hàng",
+  "summary_vi": "Từ ngày 23 tháng 12, Ngân hàng Sumitomo Mitsui của Nhật Bản từng bước ngừng cho dùng ứng dụng ngân hàng trên iPhone chạy hệ điều hành thấp hơn iOS 18, để ngăn chuyển tiền trái phép. Hai ngân hàng lớn khác là Mitsubishi UFJ và Mizuho cũng đang xem xét biện pháp tương tự. Thời gian gần đây, Nhật Bản ghi nhận một số vụ ứng dụng ngân hàng trên điện thoại dùng hệ điều hành cũ bị thao túng, khiến khách hàng mất tiền. Có trường hợp thiệt hại lên tới hàng triệu yen, tương đương hàng trăm triệu đồng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhật Bản",
+   "ứng dụng ngân hàng",
+   "bảo mật",
+   "Sumitomo Mitsui"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c9897cea7b2d8acc",
+  "url": "https://tuoitre.vn/nga-moi-chau-au-toi-matxcova-dam-phan-muon-my-lam-trung-gian-100261224080445357.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T02:27:57.039798+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Nga mời châu Âu tới Matxcơva đàm phán, muốn Mỹ làm trung gian",
+  "title_vi": "Nga mời châu Âu tới Matxcơva đàm phán, muốn Mỹ làm trung gian",
+  "summary_vi": "Ngày 23 tháng 12, người phát ngôn Điện Kremlin Dmitry Peskov cho biết Tổng thống Nga Vladimir Putin sẵn sàng đối thoại với lãnh đạo châu Âu và đã mời họ tới Matxcơva. Theo ông, phía châu Âu đến nay vẫn chưa muốn sang Nga đàm phán. Điện Kremlin cho rằng châu Âu khó làm trung gian vì nhiều nước đang đứng về phía Ukraine. Matxcơva hoan nghênh Mỹ làm trung gian trong đàm phán với châu Âu về an ninh và Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Dmitry Peskov",
+   "châu Âu",
+   "Mỹ",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "3a141846f3f9b059",
+  "url": "https://tuoitre.vn/tin-tot-tu-who-danh-cho-nhung-nguoi-tiem-vaccine-covid-19-100261224070055943.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T02:27:57.039798+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Tin tốt từ WHO dành cho những người tiêm vắc xin COVID-19",
+  "title_vi": "WHO: Vắc xin COVID-19 vẫn bảo vệ tốt trước nguy cơ bệnh nặng và tử vong",
+  "summary_vi": "Ngày 23 tháng 12, Tổ chức Y tế thế giới cho biết các vắc xin COVID-19 đã được cấp phép vẫn bảo vệ tốt trước nguy cơ bệnh nặng và tử vong, kể cả với các biến thể đang lưu hành. Tổ chức này ghi nhận biến thể PJ.2.1 đang gia tăng tại một số nước châu Âu và châu Mỹ. Các nước được khuyến nghị cân nhắc tiêm định kỳ cho nhóm nguy cơ cao và không nên trì hoãn tiêm để chờ vắc xin cập nhật.",
+  "category": "suc-khoe",
+  "keywords": [
+   "WHO",
+   "vắc xin COVID-19",
+   "biến thể PJ.2.1",
+   "SARS-CoV-2"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "abbbce8dd1eb2c4c",
+  "url": "https://asia.nikkei.com/spotlight/supply-chain/hd-hyundai-targets-30-ships-a-year-in-100mn-vietnamese-expansion",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T02:27:57.039798+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion",
+  "title_vi": "HD Hyundai đặt mục tiêu 30 tàu mỗi năm với kế hoạch mở rộng 100 triệu USD tại Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của Nikkei Asia, tập đoàn Hàn Quốc HD Hyundai đặt mục tiêu 30 tàu mỗi năm trong kế hoạch mở rộng trị giá 100 triệu USD tại Việt Nam.",
+  "category": "kinh-te",
+  "keywords": [
+   "HD Hyundai",
+   "Việt Nam",
+   "đóng tàu",
+   "đầu tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a056fc9db56115cf",
+  "url": "https://tuoitre.vn/nhung-co-giao-nguoi-hung-tren-lung-chung-nui-ngoc-linh-100261224072147604.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T02:27:57.039798+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Những 'cô giáo người hùng' trên lưng chừng núi Ngọc Linh",
+  "title_vi": "Những cô giáo bám lớp trên lưng chừng núi Ngọc Linh",
+  "summary_vi": "Sáng 23 tháng 12 năm 2026, phóng viên Tuổi Trẻ cùng lãnh đạo xã Trà Vân, thành phố Đà Nẵng, đi bộ ngược núi đến điểm trường thôn 6A. Nơi đây không có điện lưới và nước sạch, nhiều năm không có sóng điện thoại. Các cô giáo trẻ người Ca Dong vẫn bám trường, vừa dạy chữ vừa chăm sóc học sinh.",
+  "category": "thoi-su",
+  "keywords": [
+   "núi Ngọc Linh",
+   "giáo viên vùng cao",
+   "xã Trà Vân",
+   "Đà Nẵng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "03ee6fd74bff0eb9",
+  "url": "https://tuoitre.vn/mexico-tuyen-bo-tiep-tuc-vien-tro-nhan-dao-cho-cuba-keu-goi-do-bo-cam-van-100261224075321576.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T02:27:57.039798+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Mexico tuyên bố tiếp tục viện trợ nhân đạo cho Cuba, kêu gọi dỡ bỏ cấm vận",
+  "title_vi": "Mexico tiếp tục viện trợ nhân đạo cho Cuba, kêu gọi dỡ bỏ cấm vận",
+  "summary_vi": "Theo tin Thông tấn xã Việt Nam ngày 23 tháng 12 năm 2026, Tổng thống Mexico Claudia Sheinbaum khẳng định nước này sẽ tiếp tục viện trợ nhân đạo cho người dân Cuba. Bà phản đối mọi hình thức can thiệp quân sự vào đảo quốc này và kêu gọi chấm dứt bao vây, cấm vận. Theo bà, bất đồng chính trị không thể là lý do hạn chế người dân tiếp cận lương thực, năng lượng và nhu yếu phẩm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mexico",
+   "Cuba",
+   "Claudia Sheinbaum",
+   "cấm vận",
+   "viện trợ nhân đạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null
+ },
+ {
+  "id": "87fef1b1848f2783",
+  "url": "https://thanhnien.vn/bat-thuong-6-phieu-thu-tien-mat-tai-doanh-nghiep-thuoc-handico-185261223225306508.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T02:20:00+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Bất thường 6 phiếu thu tiền mặt tại doanh nghiệp thuộc Handico",
+  "title_vi": "Bất thường ở 6 phiếu thu tiền mặt tại doanh nghiệp thuộc Handico",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Thanh tra Chính phủ vừa kết luận nhiều vi phạm trong góp vốn, thoái vốn tại Tổng công ty Đầu tư và Phát triển nhà Hà Nội, gọi tắt là Handico. Tại công ty Handico 68, có 6 phiếu thu hoàn tiền thiếu quỹ nhưng không có chữ ký người nộp. Cơ quan thanh tra kiến nghị Hà Nội làm rõ, nếu phát hiện dấu hiệu hình sự thì chuyển cơ quan điều tra.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "Handico",
+   "Handico 68",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "fa1a95eae81cafd3",
+  "url": "https://www.vietnamplus.vn/doanh-so-ban-nha-moi-tai-my-giam-xuong-muc-thap-nhat-trong-hon-4-nam-post1156492.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T02:16:59+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Doanh số bán nhà mới tại Mỹ giảm xuống mức thấp nhất trong hơn 4 năm",
+  "title_vi": "Doanh số bán nhà mới tại Mỹ xuống thấp nhất trong hơn 4 năm",
+  "summary_vi": "Ngày 23 tháng 12, Cục Điều tra dân số Mỹ công bố doanh số bán nhà ở đơn lập xây mới trong tháng 11 giảm 11,1% so với tháng trước. Con số này còn 562.000 căn tính theo tốc độ cả năm, thấp nhất kể từ tháng 9 năm 2022. Nguyên nhân là lãi suất vay mua nhà cao làm suy yếu nhu cầu. Một số chuyên gia cho rằng thị trường nhà ở có thể phải đến năm 2028 mới phục hồi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Mỹ",
+   "thị trường nhà ở",
+   "lãi suất",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a2cee6479db45f0c",
+  "url": "https://en.yna.co.kr/view/AEN20261224002800315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T02:13:28+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Supreme Court upholds acquittal of ex-President Yoon in 'free opinion poll' case",
+  "title_vi": "Tòa án Tối cao Hàn Quốc giữ nguyên phán quyết trắng án cho cựu Tổng thống Yoon",
+  "summary_vi": "Ngày 24 tháng 12, Tòa án Tối cao Hàn Quốc giữ nguyên phán quyết trắng án cho cựu Tổng thống Yoon Suk Yeol trong vụ thăm dò dư luận miễn phí. Ông bị cáo buộc cùng vợ, bà Kim Keon Hee, nhận miễn phí 58 cuộc thăm dò trị giá khoảng 270 triệu won, vi phạm luật về quỹ chính trị. Tòa sơ thẩm hồi tháng 7 từng tuyên ông 2 năm tù, nhưng tòa phúc thẩm đã tuyên trắng án vào tháng 10. Bà Kim cũng đã được Tòa án Tối cao tuyên trắng án vào tháng trước trong một phiên xử riêng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yoon Suk Yeol",
+   "Tòa án Tối cao Hàn Quốc",
+   "Kim Keon Hee",
+   "quỹ chính trị"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "02dfe1cc7eba859c",
+  "url": "https://en.yna.co.kr/view/AEN20261224000951315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T02:12:21+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "(LEAD) N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
+  "title_vi": "Triều Tiên tiếp tục cáo buộc Nhật Bản tăng cường quân sự, dọa đáp trả",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Bộ Ngoại giao Triều Tiên ra bản ghi nhớ cáo buộc Nhật Bản theo đuổi chính sách quân sự ngày càng hung hăng dưới sự bảo trợ của Mỹ. Bình Nhưỡng chỉ trích việc Tokyo sửa đổi ba văn kiện an ninh then chốt hôm 18 tháng 12, trong đó có kế hoạch tăng chi quốc phòng. Triều Tiên tuyên bố sẽ đưa ra các biện pháp đối phó thiết thực hơn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Triều Tiên",
+   "Nhật Bản",
+   "chính sách quốc phòng",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Nhật – Triều",
+  "perspectives": null
+ },
+ {
+  "id": "d9e765fc631278c4",
+  "url": "https://thanhnien.vn/gia-vang-hom-nay-24122026-dung-yen-nguoi-mua-lo-ngay-4-trieu-dong-185261224080748396.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T02:04:00+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Giá vàng hôm nay 24.12.2026: Đứng yên, người mua lỗ ngay 4 triệu đồng",
+  "title_vi": "Giá vàng trong nước đứng yên sáng 24/12, người mua lỗ ngay khoảng 4 triệu đồng",
+  "summary_vi": "Sáng 24 tháng 12, giá vàng miếng tại công ty SJC và Phú Quý hầu như không đổi, mua vào 130,5 triệu đồng và bán ra 134,5 triệu đồng một lượng. Chênh lệch mua bán quanh 4 triệu đồng khiến người mua chịu lỗ ngay mức này. Giá vàng thế giới tăng 17 USD so với hôm trước đó, lên 3.613 USD một ounce. Theo báo Dân Trí, giá vàng trong nước vẫn cao hơn thế giới trên 20 triệu đồng một lượng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "Phú Quý",
+   "vàng thế giới"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-vang-trong-nuoc-dung-yen-van-cao-hon-the-gioi-tren-20-trieu-dongluong-20261224081729031.htm",
+    "title_orig": "Giá vàng trong nước đứng yên, vẫn cao hơn thế giới trên 20 triệu đồng/lượng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "505b8d5fa1d9daf1",
+  "url": "https://thanhnien.vn/gia-usd-hom-nay-24122026-trong-nuoc-giam-the-gioi-di-len-1852612240841569.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T02:04:00+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Giá USD hôm nay 24.12.2026: Trong nước giảm, thế giới đi lên",
+  "title_vi": "Giá USD ngày 24/12: Trong nước giảm, thế giới đi lên",
+  "summary_vi": "Ngày 24 tháng 12, Ngân hàng Nhà nước giảm tỷ giá trung tâm 6 đồng, xuống 25.713 đồng một USD. Các ngân hàng thương mại giảm giá USD 20 đồng, với giá bán ra tại Vietcombank là 26.230 đồng. Trên thị trường thế giới, chỉ số USD-Index tăng 0,23 điểm, lên 106,34 điểm. Đồng USD đi lên khi số liệu lạm phát và tăng trưởng của Mỹ củng cố khả năng Cục Dự trữ Liên bang Mỹ tiếp tục tăng lãi suất trong năm tới.",
+  "category": "tai-chinh",
+  "keywords": [
+   "giá USD",
+   "tỷ giá trung tâm",
+   "Ngân hàng Nhà nước",
+   "Fed"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "98288dc06624a56d",
+  "url": "https://www.vietnamplus.vn/10-ket-qua-noi-bat-cua-nganh-giao-duc-dao-tao-trong-nam-2026-post1156488.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T02:03:31+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "10 kết quả nổi bật của ngành giáo dục đào tạo trong năm 2026",
+  "title_vi": "10 kết quả nổi bật của ngành giáo dục và đào tạo năm 2026",
+  "summary_vi": "Sáng 24 tháng 12 năm 2026, Bộ Giáo dục và Đào tạo tổ chức hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027. Thứ trưởng Phạm Ngọc Thưởng công bố 10 kết quả nổi bật, trong đó có việc hoàn thiện thể chế với 141 văn bản quy phạm pháp luật. Mạng lưới trường mầm non, phổ thông công lập đã giảm 50,6% đầu mối sau sắp xếp. Số học sinh vào lớp 10 tăng hơn 24% so với năm học trước.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "Phạm Ngọc Thưởng",
+   "tổng kết năm 2026",
+   "sắp xếp trường học"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c0af4575f43dd3d8",
+  "url": "https://dantri.com.vn/kinh-doanh/uu-dai-thue-nhap-khau-linh-kien-ve-0-de-san-xuat-xe-may-dien-xuat-khau-20261224084943482.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T02:01:48+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Ưu đãi thuế nhập khẩu linh kiện về 0% để sản xuất xe máy điện xuất khẩu",
+  "title_vi": "Thuế nhập khẩu 0% cho linh kiện lắp ráp xe máy điện xuất khẩu",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Phó Thủ tướng Nguyễn Văn Thắng mới đây đã ký Nghị định 448/2026 về biểu thuế xuất nhập khẩu. Theo đó, 38 loại linh kiện, phụ tùng nhập khẩu để lắp ráp xe máy điện xuất khẩu được hưởng thuế 0%, thay cho mức từ 0 đến 35% trước đây. Chính sách có hiệu lực từ ngày 1 tháng 2 năm 2027 đến hết năm 2029, kèm theo các điều kiện áp dụng đối với doanh nghiệp.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế nhập khẩu",
+   "xe máy điện",
+   "xuất khẩu",
+   "Nghị định 448/2026"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "2201319c96bf36dc",
+  "url": "https://dantri.com.vn/kinh-doanh/eu-siet-pin-nhung-doanh-nghiep-nao-ngoai-nganh-o-to-cung-bi-anh-huong-20261224083946422.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T02:00:54+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "EU siết pin, những doanh nghiệp nào ngoài ngành ô tô cũng bị ảnh hưởng?",
+  "title_vi": "Quy định pin mới của EU ảnh hưởng cả doanh nghiệp ngoài ngành ô tô",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Quy định pin của Liên minh châu Âu áp trách nhiệm pháp lý lên mọi doanh nghiệp đưa pin hoặc thiết bị có pin vào thị trường này. Đối tượng gồm cả nhà nhập khẩu đồ gia dụng, máy công nghiệp và thương hiệu thuê gia công xe đạp điện. Từ ngày 18 tháng 2 năm 2027, thiết bị dùng pin xách tay phải cho phép người dùng tự tháo và thay pin, trừ một số ngoại lệ. Cùng ngày, hộ chiếu pin kỹ thuật số được áp dụng cho pin xe điện và xe hạng nhẹ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Liên minh châu Âu",
+   "quy định pin",
+   "hộ chiếu pin",
+   "doanh nghiệp xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "8e9d4497a6b4997e",
+  "url": "https://www.vietnamplus.vn/hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam-2026-post1156487.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T02:00:50+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Hội nghị toàn quốc Tổng kết công tác phòng chống tham nhũng, lãng phí, tiêu cực năm 2026",
+  "title_vi": "Hội nghị toàn quốc tổng kết công tác phòng, chống tham nhũng, lãng phí, tiêu cực năm 2026",
+  "summary_vi": "Sáng 24 tháng 12, Ban Chỉ đạo Trung ương về phòng, chống tham nhũng, lãng phí, tiêu cực tổ chức hội nghị toàn quốc tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027. Tổng Bí thư, Chủ tịch nước Tô Lâm, Trưởng Ban Chỉ đạo, chủ trì hội nghị.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "phòng chống tham nhũng",
+   "Ban Chỉ đạo Trung ương",
+   "lãng phí"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "4349a86a9e3112e5",
+  "url": "https://dantri.com.vn/giao-duc/bo-gddt-giao-vien-hop-dong-se-huong-du-che-do-chinh-sach-nhu-bien-che-20261224084748601.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T01:57:13+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Bộ GD&ĐT: Giáo viên hợp đồng sẽ hưởng đủ chế độ, chính sách như biên chế",
+  "title_vi": "Bộ Giáo dục: Nghiên cứu để giáo viên hợp đồng hưởng đủ chế độ như biên chế",
+  "summary_vi": "Sáng 24 tháng 12, tại hội nghị tổng kết năm 2026, Bộ Giáo dục và Đào tạo nêu các nhiệm vụ trọng tâm năm 2027. Trong đó có việc nghiên cứu chính sách cho giáo viên hợp đồng theo hướng được hưởng đủ chế độ như giáo viên biên chế. Ngành cũng sẽ tập trung giải quyết tình trạng thiếu giáo viên, cải thiện đãi ngộ và cắt giảm hồ sơ, sổ sách, thủ tục hành chính không cần thiết.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "giáo viên hợp đồng",
+   "biên chế",
+   "thiếu giáo viên"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "335163a3da1a67a5",
+  "url": "https://en.yna.co.kr/view/AEN20261224002251315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T01:53:25+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "(LEAD) Supreme Court finalizes 944 bln won in SK Group chief's asset division with ex-wife",
+  "title_vi": "Tòa án Tối cao Hàn Quốc buộc Chủ tịch SK trả vợ cũ 944 tỷ won",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Tòa án Tối cao Hàn Quốc ra phán quyết cuối cùng, buộc Chủ tịch tập đoàn SK Chey Tae-won trả vợ cũ Roh Soh-yeong 944 tỷ won tiền mặt, khoảng 706 triệu USD. Ông Chey còn phải chịu lãi 5% mỗi năm cho đến khi trả đủ, tính từ ngày sau phán quyết. Vụ ly hôn kéo dài hơn 9 năm và khoản chia tài sản được báo chí Hàn Quốc gọi là \"vụ chia tài sản thế kỷ\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Chey Tae-won",
+   "Roh Soh-yeong",
+   "tập đoàn SK",
+   "Hàn Quốc",
+   "ly hôn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "a6766b2a0a6176e5",
+  "url": "https://dantri.com.vn/the-gioi/phap-tiet-lo-ly-do-co-quan-nhan-hien-dien-o-ukraine-20261224081258176.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T01:48:04+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Pháp tiết lộ lý do có quân nhân hiện diện ở Ukraine",
+  "title_vi": "Pháp xác nhận có quân nhân ở Ukraine nhưng không tham chiến",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Bộ trưởng Quân đội Pháp Catherine Vautrin xác nhận nước này có quân nhân đang ở Ukraine. Bà cho biết họ làm nhiệm vụ ngắn hạn là bảo dưỡng và huấn luyện sử dụng trang thiết bị Pháp cung cấp, không tham gia chiến đấu. Pháp hiện không tính đến việc đưa quân sang tham chiến. Bà cũng cho biết tên lửa đánh chặn sản xuất tại Ukraine dự kiến được thử nghiệm đầu năm 2027 và bắt đầu sản xuất cuối năm đó.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pháp",
+   "Ukraine",
+   "Catherine Vautrin",
+   "tên lửa đánh chặn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "e555e695086fa0a0",
+  "url": "https://thanhnien.vn/gia-heo-hoi-hom-nay-24122026-tiep-tuc-giam-tren-ca-nuoc-185261224073905268.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T01:45:00+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Giá heo hơi hôm nay 24.12.2026: Tiếp tục giảm trên cả nước",
+  "title_vi": "Giá heo hơi ngày 24/12/2026 tiếp tục giảm trên cả nước",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, giá heo hơi tiếp tục giảm, thêm nhiều địa phương miền Bắc xuống dưới 50.000 đồng một kg. Hà Tĩnh và Quảng Trị chạm đáy mới 48.000 đồng một kg, thấp nhất cả nước. Ở miền Nam, giá tại Đồng Nai còn 52.000 đồng một kg. Một số chuyên gia và doanh nghiệp cho rằng đợt giảm có thể sớm kết thúc khi nhu cầu dịp Tết đến gần.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá heo hơi",
+   "chăn nuôi",
+   "Đồng Nai",
+   "Tết Nguyên đán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "c985eb1e4d231cee",
+  "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-24T01:26:58+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+  "title_vi": "Thẩm phán Mỹ tạm hoãn lệnh trục xuất người tị nạn Somalia",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một thẩm phán Mỹ đã tạm đình chỉ việc trục xuất người tị nạn Somalia theo chủ trương của chính quyền Tổng thống Trump. Khoảng 4.400 người chưa được cấp quy chế thường trú nhân trước đó phải rời Mỹ trước giữa tháng 2, nếu không sẽ bị trục xuất. Nay họ có đến ngày 8 tháng 1 để trình bày lập luận. Thẩm phán Myong Joun cho biết việc này nhằm ngăn ngừa mọi tổn hại không thể khắc phục.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "người tị nạn Somalia",
+   "trục xuất",
+   "chính quyền Trump"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "09a1f66619e2f7a3",
+  "url": "https://tass.com/emergencies/2240331",
+  "source_id": "tass",
+  "published_at": "2026-12-24T01:18:00+00:00",
+  "fetched_at": "2026-12-24T02:27:57.039798+00:00",
+  "title_orig": "Rescuers in Bolivia reach trapped miners",
+  "title_vi": "Bolivia tiếp cận được 27 thợ mỏ mắc kẹt do lũ, đang đưa ra ngoài",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, lực lượng cứu hộ Bolivia đã tiếp cận 27 thợ mỏ bị nước lũ làm mắc kẹt ở phía bắc tỉnh La Paz và đang đưa họ ra ngoài an toàn. Tổng thống Rodrigo Paz cho biết một người trong số những người sống sót đang trong tình trạng đáng lo ngại. Ông cũng cho biết một thợ mỏ đã thiệt mạng khi sự cố mới xảy ra. Trước đó, có tin lũ do sông tràn bờ đã làm 6 người chết và hơn 910 gia đình bị ảnh hưởng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bolivia",
+   "thợ mỏ",
+   "lũ lụt",
+   "cứu hộ",
+   "Rodrigo Paz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
   "id": "d15e94afcbd25a96",
   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
   "source_id": "aljazeera",
@@ -155,6 +671,11 @@
     "source_id": "xangdau-vn",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd2lJaHhOTjF6dl9uTTVkNmhoUWdlNl9tcGVOSEVOWjd1bHQ4NVdjdDVkZEw1aDRxNUxRUlpFcF9YSDdlNHhxT0dYM0U4Ql9lbWotOFRGRzduNW5mcGdlZUEzQ1lCd1gwR0xNVmk2UjdLNDFQcUVGekpfQ1MtSFhfdHBESzBsZkdkNjN6UW80R3ZoMmJNLURJbW9lZW1DZ1FKQWE5eG1JbUNHaFlQUEtYRzBn?oc=5",
     "title_orig": "Giá xăng dầu hôm nay 24/12: Giảm hơn 3% khi căng thẳng với Iran hạ nhiệt"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-24122026-dau-the-gioi-dao-chieu-giam-trong-nuoc-the-nao-185261224080917285.htm",
+    "title_orig": "Giá xăng dầu hôm nay 24.12.2026: Dầu thế giới đảo chiều giảm, trong nước thế nào?"
    }
   ],
   "focus": true,
@@ -1738,6 +2259,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-debut-de-la-treve-de-noel-entre-moscou-et-kiev_6823647_3210.html",
     "title_orig": "EN DIRECT, guerre en Ukraine : début de la trêve de Noël entre Moscou et Kiev"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/lenh-ngung-ban-nga-ukraine-co-hieu-luc-tong-thong-trump-gui-thong-diep-185261224080138963.htm",
+    "title_orig": "Lệnh ngừng bắn Nga-Ukraine có hiệu lực, Tổng thống Trump gửi thông điệp"
    }
   ],
   "focus": false,
@@ -3365,6 +3891,16 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/politik/spacex-hebt-tempolimit-fuer-starlink-in-ukraine-teilweise-auf-a-bd2b04ac-ad62-40f1-9954-ffb105b353c2#ref=rss",
     "title_orig": "SpaceX hebt Tempolimit für Starlink in Ukraine teilweise auf"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/spacex-lan-dau-tiet-lo-ly-do-han-che-toc-do-starlink-o-ukraine-100261224070421128.htm",
+    "title_orig": "SpaceX lần đầu tiết lộ lý do hạn chế tốc độ Starlink ở Ukraine"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/spacex-lan-dau-thua-nhan-han-che-ukraine-su-dung-starlink-185261224083429907.htm",
+    "title_orig": "SpaceX lần đầu thừa nhận hạn chế Ukraine sử dụng Starlink"
    }
   ],
   "focus": false,
