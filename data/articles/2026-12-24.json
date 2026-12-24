@@ -156,6 +156,29 @@
   "perspectives": null
  },
  {
+  "id": "85c45600a40186df",
+  "url": "https://www.vietnamplus.vn/lan-dau-tien-ap-dung-han-ngach-khai-thac-nuoc-de-ung-pho-el-nino-2027-post1156484.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T02:26:28+00:00",
+  "fetched_at": "2026-12-24T02:29:44.577712+00:00",
+  "title_orig": "Lần đầu tiên áp dụng ‘hạn ngạch’ khai thác nước để ứng phó El Nino 2027",
+  "title_vi": "Lần đầu áp dụng 'hạn ngạch' khai thác nước để ứng phó El Nino 2027",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Bộ Nông nghiệp và Môi trường đã ban hành phương án điều hòa, phân phối nước trên lưu vực sông Hồng - Thái Bình cho mùa cạn 2026-2027. Phương án ưu tiên nước sinh hoạt và nhu cầu thiết yếu, đồng thời điều chỉnh việc phối hợp vận hành 7 hồ chứa lớn như Sơn La, Hòa Bình và Thác Bà. Mục tiêu là chủ động ứng phó nguy cơ hạn hán, thiếu nước do El Nino. Dòng chảy sông Hồng tại Hà Nội được dự báo có thể thiếu hụt tới 40% trong 6 tháng đầu năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "El Nino",
+   "tài nguyên nước",
+   "sông Hồng",
+   "hồ chứa",
+   "hạn hán"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null
+ },
+ {
   "id": "87fef1b1848f2783",
   "url": "https://thanhnien.vn/bat-thuong-6-phieu-thu-tien-mat-tai-doanh-nghiep-thuoc-handico-185261223225306508.htm",
   "source_id": "thanhnien",
@@ -241,6 +264,49 @@
   "related": [],
   "focus": false,
   "story": "Căng thẳng Nhật – Triều",
+  "perspectives": null
+ },
+ {
+  "id": "e6224d31ca4f96aa",
+  "url": "https://en.yna.co.kr/view/AEN20261224002700315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T02:08:30+00:00",
+  "fetched_at": "2026-12-24T02:29:44.577712+00:00",
+  "title_orig": "(URGENT) Supreme Court upholds acquittal of ex-President Yoon in 'free opinion poll' case",
+  "title_vi": "Tòa án Tối cao Hàn Quốc giữ nguyên phán quyết trắng án cho cựu Tổng thống Yoon trong vụ thăm dò dư luận miễn phí",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Tòa án Tối cao Hàn Quốc đã giữ nguyên phán quyết tuyên trắng án đối với cựu Tổng thống Yoon trong vụ án liên quan đến các cuộc thăm dò dư luận miễn phí.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Yoon Suk Yeol",
+   "Tòa án Tối cao",
+   "thăm dò dư luận"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null
+ },
+ {
+  "id": "2e3d2f1f177938f3",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU9QMldtbl85Z3BqOVNWcXRYcjJXLW45cFlxQnBSdWdDbjk0LUZqU2Q3WFBwaDRIZExGLTJKeGFkX3p4bXczbTFHdTNfbkdBRnhNdjZ1V1BPYi11U3JvRTY0NUdUVk5ObW95S1JDRGp5a1dYSTF0ekFEWTVmQVdEZGRmc09mc1czLWRHdU1WN29VbTlGcF8tMXM4bkdyZnhLaWxUeF9LdDdZN25TOEVfdE14RWphcjFqa0s4dQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-24T02:07:00+00:00",
+  "fetched_at": "2026-12-24T02:29:44.577712+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 24.12.2026: Dầu thế giới đảo chiều giảm, trong nước thế nào?",
+  "title_vi": "Giá xăng dầu ngày 24/12: Dầu thế giới đảo chiều giảm",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, giá dầu thế giới đã đảo chiều giảm. Bài báo đặt vấn đề về diễn biến giá xăng dầu trong nước.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "giá dầu thế giới",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
   "perspectives": null
  },
  {
@@ -465,6 +531,29 @@
    "Tết Nguyên đán"
   ],
   "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null
+ },
+ {
+  "id": "35f1f69f5b6dd1f5",
+  "url": "https://en.yna.co.kr/view/AEN20261224002200315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T01:31:27+00:00",
+  "fetched_at": "2026-12-24T02:29:44.577712+00:00",
+  "title_orig": "Supreme Court finalizes 944 bln won in SK Group chief's asset division with ex-wife",
+  "title_vi": "Chủ tịch Tập đoàn SK phải trả vợ cũ 944 tỷ won khi chia tài sản",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Tòa án Tối cao Hàn Quốc ra phán quyết cuối cùng về việc chia tài sản giữa Chủ tịch Tập đoàn SK Chey Tae-won và vợ cũ Roh Soh-yeong. Ông Chey phải trả bà Roh 944 tỷ won, tương đương 706 triệu USD. Phán quyết được đưa ra hơn 9 năm sau khi cặp đôi bắt đầu thủ tục ly hôn, sau khi ông Chey thừa nhận có người tình ngoài hôn nhân và có con với người này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chey Tae-won",
+   "Roh Soh-yeong",
+   "Tập đoàn SK",
+   "ly hôn",
+   "Hàn Quốc"
+  ],
+  "importance": 6,
   "related": [],
   "focus": false,
   "story": null,
@@ -1759,6 +1848,28 @@
   "related": [],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null
+ },
+ {
+  "id": "c6d42ad3ed427ece",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-23T22:47:00+00:00",
+  "fetched_at": "2026-12-24T02:29:44.577712+00:00",
+  "title_orig": "Snow and heavy rains are making a mess of Christmas holiday travel",
+  "title_vi": "Tuyết và mưa lớn gây xáo trộn việc đi lại dịp Giáng sinh",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026 (giờ Việt Nam) của hãng tin AP, tuyết và mưa lớn đang gây xáo trộn việc đi lại trong kỳ nghỉ Giáng sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáng sinh",
+   "tuyết",
+   "mưa lớn",
+   "đi lại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null
  },
  {
