@@ -23,7 +23,8 @@ from pathlib import Path
 
 GIONG_MAC_DINH = "Hải Đăng"     # khác: Ngọc Huyền, Mai Anh, Thùy Dung...
 # Ghim phiên bản để không vỡ bất ngờ. tokenizers từ 1.0.0 (15/12/2026) bỏ hàm encode mà vieneu 3.8.7 cần.
-THU_VIEN = ["vieneu==3.8.7", "lameenc>=1.7", "tokenizers==0.23.3", "sea-g2p==0.11.0"]
+THU_VIEN = ["vieneu==3.8.7", "lameenc==1.9.0", "tokenizers==0.23.3", "sea-g2p==0.11.0",
+            "onnxruntime==1.32.0", "huggingface_hub==2.7.0", "soxr==1.2.0", "numpy>=2,<3"]
 MODEL_SR = 48_000               # VieNeu v3 xuất âm thanh 48 kHz
 MP3_SR = 24_000                 # MP3 24 kHz mono: đủ rõ cho giọng nói, file nhỏ
 MP3_KBPS = 48

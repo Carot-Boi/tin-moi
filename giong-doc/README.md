@@ -3,10 +3,12 @@
 Bộ giọng đọc tiếng Việt mà Tin Mới đang dùng, gói trong **một file**: `giong_hai_dang.py`.
 Chép file này vào dự án nào cũng dùng được, không cần tài khoản, không tốn phí.
 
+Nhờ AI agent thêm vào dự án: đưa cho nó file [CHO-AGENT.md](CHO-AGENT.md).
+
 - Mô hình: **VieNeu-TTS** (mã nguồn mở, giấy phép Apache 2.0, dùng thương mại được), chạy trên CPU, không cần card đồ hoạ.
 - Giọng mặc định: **Hải Đăng** (nam). Giọng khác: Ngọc Huyền, Mai Anh, Thùy Dung...
 - Kết quả: file **MP3** (nhỏ, 48 kbps) hoặc **WAV** (chất lượng gốc 48 kHz).
-- Cần: Python 3.10 trở lên, mạng Internet ở lần chạy đầu (tự cài thư viện và tải mô hình vài trăm MB, các lần sau không tải lại).
+- Cần: Python 3.11 hoặc 3.12 (đã thử), mạng Internet ở lần chạy đầu (tự cài thư viện và tải mô hình vài trăm MB, các lần sau không tải lại).
 
 ## 1. Tải về
 
@@ -65,7 +67,7 @@ Văn bản dài được tự chia theo dòng và theo câu, nghỉ `nghi_giay` 
 - Tốc độ tham khảo: laptop Core i5 đời 3 (2012) mất khoảng 40 giây cho một câu, gồm cả nạp mô hình; máy chủ GitHub nhanh hơn. Đọc nhiều câu thì nên gọi `doc()` trong cùng một lần chạy Python để chỉ nạp mô hình một lần.
 
 - Lần đầu chạy chậm (cài thư viện + tải mô hình, vài phút). Các lần sau nạp mô hình khoảng 10 giây, mỗi câu ngắn đọc vài giây trên CPU.
-- Muốn cài sẵn thay vì để file tự cài: `pip install vieneu==3.8.7 lameenc tokenizers==0.23.3 sea-g2p==0.11.0`.
+- Muốn cài sẵn thay vì để file tự cài: `pip install vieneu==3.8.7 lameenc==1.9.0 tokenizers==0.23.3 sea-g2p==0.11.0 onnxruntime==1.32.0 huggingface_hub==2.7.0 soxr==1.2.0 "numpy>=2,<3"`.
 - Trên GitHub Actions nên lưu bộ nhớ đệm thư mục `~/.cache/huggingface` để không tải lại mô hình mỗi lần chạy.
 - Gặp lỗi `'tokenizers.Tokenizer' object has no attribute 'encode'`: máy đang có tokenizers 1.0 trở lên, chạy `pip install tokenizers==0.23.3`.
 - Phiên bản thư viện được ghim (`vieneu==3.8.7`) để không bị vỡ khi thư viện ra bản mới; muốn nâng cấp thì sửa dòng `THU_VIEN` trong file.
