@@ -400,7 +400,13 @@
    "rà soát văn bản Đảng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/10-uy-vien-bo-chinh-tri-tham-gia-ban-chi-dao-trung-uong-ve-tong-ra-soat-cac-van-ban-cua-dang-100261224100411358.htm",
+    "title_orig": "10 Ủy viên Bộ Chính trị tham gia Ban Chỉ đạo Trung ương về tổng rà soát các văn bản của Đảng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -4673,6 +4679,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/cap-nhat-tinh-hinh-benh-nhan-nghi-ngo-doc-thuc-pham-tai-xa-duc-minh-ha-tinh-100261223162408787.htm",
     "title_orig": "Cập nhật tình hình bệnh nhân nghi ngộ độc thực phẩm tại xã Đức Minh (Hà Tĩnh)"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/vu-nghi-ngo-doc-sau-an-banh-mi-con-nhieu-hoc-sinh-va-nguoi-dan-dang-dieu-tri-tai-co-so-y-te-100261224104003265.htm",
+    "title_orig": "Vụ nghi ngộ độc sau ăn bánh mì: Còn nhiều học sinh và người dân đang điều trị tại cơ sở y tế"
    }
   ],
   "focus": false,
