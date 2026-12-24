@@ -1,5 +1,593 @@
 [
  {
+  "id": "898773fe8b590c31",
+  "url": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T13:09:16+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "China unveils plans for key moon missions in 2027, including lander’s first flight",
+  "title_vi": "Trung Quốc công bố hai sứ mệnh Mặt Trăng quan trọng trong năm 2027",
+  "summary_vi": "Ngày 24 tháng 12, Cơ quan Vũ trụ có người lái Trung Quốc cho biết nước này dự định thực hiện hai sứ mệnh Mặt Trăng trong năm 2027. Tàu Hằng Nga 7 sẽ khảo sát cực nam, còn sứ mệnh Lãm Nguyệt 1 sẽ thử nghiệm đưa tàu đổ bộ then chốt lên bề mặt Mặt Trăng lần đầu tiên. Đây là bước chuẩn bị cho mục tiêu đưa người lên Mặt Trăng trước năm 2030.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "Mặt Trăng",
+   "Hằng Nga 7",
+   "Lãm Nguyệt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ef080b5efb9135a8",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "source_id": "theverge",
+  "published_at": "2026-12-24T13:08:03+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "title_vi": "Nhân viên Meta biết câu trả lời AI có thể làm giảm lượng truy cập của các trang xuất bản",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, một hồ sơ tòa án không bị che thông tin cho thấy nhân viên Meta đã bàn về rủi ro mà mô hình AI của hãng gây ra cho các trang web được dùng để huấn luyện. Hồ sơ thuộc vụ kiện bản quyền của tạp chí Entrepreneur, trong đó một nhân viên thừa nhận hãng hưởng lợi từ nội dung mà không chia sẻ lợi ích. Entrepreneur cáo buộc Meta dùng 715.000 trang từ các website của tạp chí để huấn luyện mô hình Llama 4. Tạp chí cũng cho rằng Meta cố ý thiết kế câu trả lời AI để người dùng không bấm sang trang của nhà xuất bản.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Entrepreneur",
+   "bản quyền",
+   "trí tuệ nhân tạo",
+   "Llama"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "image_by": null,
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "publisher": null
+ },
+ {
+  "id": "2d60e3984b7ab2a9",
+  "url": "https://thanhnien.vn/binh-quan-1-nguoi-viet-nam-chi-856-usd-mua-thuoc-trong-nam-2026-185261223125315431.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T13:08:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Bình quân 1 người Việt Nam chi 85,6 USD mua thuốc trong năm 2026",
+  "title_vi": "Mỗi người Việt Nam chi bình quân 85,6 USD mua thuốc trong năm 2026",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Cục Quản lý Dược, thuộc Bộ Y tế, ước tính thị trường dược phẩm Việt Nam năm 2026 đạt khoảng 8,8 tỷ USD. Tiền thuốc bình quân đầu người khoảng 85,6 USD. Trong đó, thuốc sản xuất trong nước đạt khoảng 3,8 tỷ USD, còn thuốc nhập khẩu khoảng 5 tỷ USD.",
+  "category": "suc-khoe",
+  "keywords": [
+   "dược phẩm",
+   "Cục Quản lý Dược",
+   "Bộ Y tế",
+   "thuốc nhập khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/thuoc-nhap-khau-san-xuat-17980050796211491273370-0-0-1600-2560-crop-1798117659413713034169.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/thuoc-nhap-khau-san-xuat-17980050796211491273370-0-0-1600-2560-crop-1798117659413713034169.jpg",
+  "publisher": null
+ },
+ {
+  "id": "692d79df2332367e",
+  "url": "https://www.vietnamplus.vn/pvep-chu-dong-chuan-bi-nguon-nhan-luc-cho-chu-ky-phat-trien-moi-post1156627.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T13:07:44+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "PVEP chủ động chuẩn bị nguồn nhân lực cho chu kỳ phát triển mới",
+  "title_vi": "PVEP chủ động chuẩn bị nhân lực cho chu kỳ phát triển mới",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Tổng công ty Thăm dò Khai thác Dầu khí (PVEP) đang chủ động hoạch định nhân lực cho nhiều dự án dầu khí trọng điểm giai đoạn 2026-2030. Doanh nghiệp đối mặt với áp lực giữ chân nhân sự giàu kinh nghiệm. PVEP cũng mở rộng đào tạo sang trí tuệ nhân tạo, chuyển đổi số, thu giữ carbon và khoáng sản biển.",
+  "category": "kinh-te",
+  "keywords": [
+   "PVEP",
+   "nguồn nhân lực",
+   "dầu khí",
+   "đào tạo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e5663ee5a2c79ba4",
+  "url": "https://dantri.com.vn/the-gioi/ukraine-san-sang-cham-dut-xung-dot-ngay-lap-tuc-nga-len-tieng-20261224194001534.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T13:06:25+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Ukraine sẵn sàng chấm dứt xung đột ngay lập tức, Nga lên tiếng",
+  "title_vi": "Ukraine đề xuất kéo dài ngừng bắn, Nga nói chưa thảo luận",
+  "summary_vi": "Ngày 24 tháng 12, Tổng thống Ukraine Volodymyr Zelensky cho biết đã đề nghị Nga ngừng bắn toàn diện hai tuần dịp Giáng sinh và khẳng định Ukraine sẵn sàng chấm dứt chiến tranh ngay lập tức nếu Nga đồng ý. Điện Kremlin cho biết chưa thảo luận đề xuất này và chỉ có ba đợt ngừng bắn ngắn đã được thống nhất qua trung gian Mỹ. Đợt đầu bắt đầu từ ngày 24 tháng 12, và ngay trong ngày này hai bên đã cáo buộc nhau vi phạm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Zelensky",
+   "Peskov",
+   "ngừng bắn"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c3931386dbddf326",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-24T13:00:26+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
+  "title_vi": "Xe điện Pháp phụ thuộc phần mềm Mỹ, động cơ và pin Trung Quốc",
+  "summary_vi": "Theo bài đăng ngày 24 tháng 12 của báo Le Monde, hai hãng xe Renault và Stellantis đang chậm chân trong phát triển xe điện. Vì vậy, họ tăng cường hợp tác công nghiệp và công nghệ với các công ty như Google, Qualcomm của Mỹ hay hãng pin CATL của Trung Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "xe điện",
+   "Renault",
+   "Stellantis",
+   "CATL",
+   "Pháp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "586c8440e917f1df",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T13:00:08+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+  "title_vi": "Unitree đưa robot hình người vào nhà máy phụ tùng ô tô",
+  "summary_vi": "Ngày 23 tháng 12, hãng robot Trung Quốc Unitree Robotics cho biết đã triển khai robot hình người trong một nhà máy phụ tùng ô tô. Các robot hai tay G1-D làm nhiều công việc trên dây chuyền của một nhà cung cấp nội thất xe trong nước, không được nêu tên. Đây là ví dụ mới nhất về việc đưa công nghệ này vào ngành sản xuất ô tô.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Unitree",
+   "robot hình người",
+   "sản xuất ô tô",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f385e15780fc02be",
+  "url": "https://vtv.vn/siet-tinh-trang-cham-huy-chuyen-bay-dip-tet-2027-100261224171928837.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T12:59:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Siết tình trạng chậm, hủy chuyến bay dịp Tết 2027",
+  "title_vi": "Yêu cầu hạn chế chậm, hủy chuyến bay dịp Tết Nguyên đán 2027",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bộ Xây dựng yêu cầu hạn chế tối đa tình trạng chậm, hủy chuyến và ùn tắc trong dịp Tết Đinh Mùi 2027. Các hãng hàng không và ngành đường sắt phải lên kế hoạch tăng chuyến, còn sân bay Nội Bài và Tân Sơn Nhất phải tăng nhân lực, điều tiết hành khách. Các địa phương được yêu cầu kiểm soát giá vé và không để người dân chậm về quê vì thiếu phương tiện.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Xây dựng",
+   "Tết Nguyên đán 2027",
+   "hàng không",
+   "đường sắt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/package-media-69322750058815797169789-40877497507004315216210.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/package-media-69322750058815797169789-40877497507004315216210.png",
+  "publisher": null
+ },
+ {
+  "id": "c6ebbc132d9be214",
+  "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-van-phong-trung-uong-dang-nang-cao-chat-luong-tham-muu-chien-luoc-100261224191116361.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T12:57:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Văn phòng Trung ương Đảng nâng cao chất lượng tham mưu chiến lược",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu Văn phòng Trung ương Đảng nâng chất lượng tham mưu",
+  "summary_vi": "Chiều 24 tháng 12, Tổng Bí thư, Chủ tịch nước Tô Lâm dự hội nghị tổng kết năm 2026 của Văn phòng Trung ương Đảng. Ông biểu dương cơ quan này hoàn thành tốt nhiều nhiệm vụ mới. Ông yêu cầu trong năm 2027, Văn phòng tiếp tục nâng cao chất lượng tham mưu chiến lược, đổi mới việc theo dõi, đôn đốc và đẩy mạnh chuyển đổi số.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Văn phòng Trung ương Đảng",
+   "tham mưu chiến lược",
+   "chuyển đổi số"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/tong-bi-thu-chu-tich-nuoc-to-lam-van-phong-trung-uong-dang-chat-luong-tham-muu-41385904520138238190754-10119743033362434718292.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/tong-bi-thu-chu-tich-nuoc-to-lam-van-phong-trung-uong-dang-chat-luong-tham-muu-41385904520138238190754-10119743033362434718292.png",
+  "publisher": null
+ },
+ {
+  "id": "9ff48cfc84eb16b0",
+  "url": "https://vtv.vn/de-xuat-ap-dung-cach-tinh-thue-moi-cho-ho-kinh-doanh-tu-nam-2026-100261224174244045.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T12:56:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Đề xuất áp dụng cách tính thuế mới cho hộ kinh doanh từ năm 2026",
+  "title_vi": "Đề xuất cho hộ kinh doanh được chọn cách tính thuế mới ngay từ năm 2026",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Hội Tư vấn Thuế Việt Nam đề xuất cho hộ kinh doanh có doanh thu trên 3 tỷ đến 10 tỷ đồng mỗi năm được chọn cách tính thuế thu nhập cá nhân ngay trong năm 2026. Người nộp thuế có thể tính theo tỷ lệ trên doanh thu hoặc trên thu nhập sau khi trừ chi phí. Theo quy định hiện tại, quyền lựa chọn này với ngưỡng đến 10 tỷ đồng áp dụng từ ngày 1 tháng 1 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hội Tư vấn Thuế",
+   "hộ kinh doanh",
+   "thuế thu nhập cá nhân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/thue-09323826247546955161997-35510769196363995108282.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/thue-09323826247546955161997-35510769196363995108282.jpg",
+  "publisher": null
+ },
+ {
+  "id": "6e19a8e8471b60f6",
+  "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-24T12:56:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "India and Pakistan close 2026 with old rows, new accusations",
+  "title_vi": "Ấn Độ và Pakistan khép lại năm 2026 với những cáo buộc mới",
+  "summary_vi": "Theo bài đăng ngày 24 tháng 12 của đài DW (Đức), Ấn Độ và Pakistan kết thúc năm 2026 với các cáo buộc mới, phản đối ngoại giao và không có đối thoại chính thức. Pakistan cáo buộc Ấn Độ liên quan vụ tấn công trong tháng 12 vào dự án khai mỏ Reko Diq ở tỉnh Balochistan, làm 8 người chết, trong đó có 3 người nước ngoài. Ấn Độ bác bỏ, cho rằng cáo buộc này vô căn cứ. Hai nước cũng triệu tập nhà ngoại giao của nhau sau vụ nổ súng ngày 17 tháng 12 ở biên giới vùng Punjab.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Pakistan",
+   "Balochistan",
+   "Punjab",
+   "Reko Diq"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Ấn Độ – Pakistan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "158765bb9982ece8",
+  "url": "https://vtv.vn/kinh-te-my-tang-truong-43-lam-phat-van-cao-100261224180633071.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-24T12:55:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Kinh tế Mỹ tăng trưởng 4,3%, lạm phát vẫn cao",
+  "title_vi": "Kinh tế Mỹ tăng trưởng 4,3%, lạm phát vẫn cao",
+  "summary_vi": "Tối 23 tháng 12 theo giờ Việt Nam, Bộ Thương mại Mỹ công bố số liệu cho thấy kinh tế nước này tăng trưởng 4,3% trong quý ba, tính theo tốc độ quy đổi cả năm. Đây là mức cao nhất trong ba năm, nhờ chi tiêu tiêu dùng và đầu tư của doanh nghiệp. Lạm phát vẫn cao, khi chỉ số giá chi tiêu tiêu dùng cá nhân lõi tháng 11 tăng 3,4% so với cùng kỳ. Giới phân tích cho rằng Cục Dự trữ Liên bang Mỹ có thể phải tiếp tục tăng lãi suất trong năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "kinh tế Mỹ",
+   "GDP",
+   "lạm phát",
+   "Cục Dự trữ Liên bang Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/24/lam-phat-my-thx-64494851957033180354383-64822626398032121990130.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/24/lam-phat-my-thx-64494851957033180354383-64822626398032121990130.jpg",
+  "publisher": null
+ },
+ {
+  "id": "ed2454734b23d946",
+  "url": "https://thanhnien.vn/cuc-dien-anh-yeu-cau-go-phim-khi-hoa-rung-no-ro-vi-co-duong-luoi-bo-185261224194018523.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T12:50:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Cục Điện ảnh yêu cầu gỡ phim 'Khi hoa rừng nở rộ' vì có 'đường lưỡi bò'",
+  "title_vi": "Cục Điện ảnh yêu cầu gỡ phim 'Khi hoa rừng nở rộ' vì có 'đường lưỡi bò'",
+  "summary_vi": "Ngày 24 tháng 12, Cục Điện ảnh yêu cầu Công ty Image Future Investment (HK) Limited gỡ toàn bộ phim Trung Quốc 'Khi hoa rừng nở rộ' trên website và ứng dụng WeTV tại Việt Nam. Lý do là tập 2 có hình ảnh bản đồ 'đường lưỡi bò', xâm phạm chủ quyền quốc gia. Phim bị phân loại mức C, tức không được phép phổ biến, và phải dừng từ 14 giờ cùng ngày. Công ty phải báo cáo kết quả trước 15 giờ ngày 25 tháng 12.",
+  "category": "giai-tri",
+  "keywords": [
+   "Cục Điện ảnh",
+   "đường lưỡi bò",
+   "WeTV",
+   "phim Trung Quốc",
+   "chủ quyền"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/b73b2ba4-2baf-4e9a-b9fe-9d371a8193d6-1798114672089246774183-0-0-1080-2062-crop-17981148853511118063133.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/b73b2ba4-2baf-4e9a-b9fe-9d371a8193d6-1798114672089246774183-0-0-1080-2062-crop-17981148853511118063133.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "cbd6203126ae6e19",
+  "url": "https://elpais.com/internacional/2026-12-24/la-alemana-afd-coloca-en-un-alto-cargo-a-un-condenado-por-atropellar-a-un-manifestante-de-izquierdas.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-24T12:44:51+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "La alemana AfD coloca en un alto cargo a un condenado por atropellar a un manifestante de izquierdas",
+  "title_vi": "Đảng AfD của Đức đưa người từng bị kết án tông người biểu tình vào chức vụ cao",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, đảng AfD của Đức đã bổ nhiệm vào một chức vụ cao một người từng bị kết án vì lái xe tông một người biểu tình cánh tả. Chính quyền mới của bang Sachsen-Anhalt cũng thông báo sẽ xem xét lại việc xếp đảng này vào diện \"cực hữu\". Chính quyền này còn muốn trả lại giấy phép sử dụng súng cho các đảng viên AfD.",
+  "category": "the-gioi",
+  "keywords": [
+   "AfD",
+   "Đức",
+   "Sachsen-Anhalt",
+   "cực hữu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính quyền AfD Sachsen-Anhalt",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "5e3fb2c6bbbca517",
+  "url": "https://dantri.com.vn/the-gioi/nga-cao-buoc-ukraine-vi-pham-ngung-ban-346-lan-gui-thong-diep-cung-ran-20261224184644916.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T12:41:04+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Nga cáo buộc Ukraine vi phạm ngừng bắn 346 lần, gửi thông điệp cứng rắn",
+  "title_vi": "Nga cáo buộc Ukraine vi phạm ngừng bắn 346 lần",
+  "summary_vi": "Ngày 24 tháng 12, Bộ Quốc phòng Nga cáo buộc Ukraine vi phạm lệnh ngừng bắn dịp Giáng sinh 346 lần, bằng pháo kích và máy bay không người lái. Phía Nga khẳng định quân đội nước này tuân thủ nghiêm lệnh ngừng bắn. Đợt ngừng bắn 48 giờ có hiệu lực từ 0 giờ ngày 24 tháng 12 theo giờ Moscow. Hai đợt tiếp theo dự kiến diễn ra dịp Năm mới và Giáng sinh Chính thống giáo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Điện Kremlin"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e5ea98277d95c494",
+  "url": "https://www.vietnamplus.vn/phe-duyet-danh-muc-cong-trinh-luoi-dien-cap-bach-giai-doan-2026-2030-post1156622.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T12:36:25+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Phê duyệt Danh mục công trình lưới điện cấp bách giai đoạn 2026-2030",
+  "title_vi": "Phê duyệt danh mục công trình lưới điện cấp bách giai đoạn 2026-2030",
+  "summary_vi": "Ngày 24 tháng 12, Phó Thủ tướng Thường trực Phạm Gia Túc ký quyết định phê duyệt danh mục công trình lưới điện cấp bách giai đoạn 2026-2030. Danh mục gồm 36 công trình, với tổng mức đầu tư gần 143.000 tỷ đồng. Tập đoàn Điện lực Việt Nam và Tổng công ty Truyền tải điện quốc gia được giao thực hiện phần lớn các công trình. Một số công trình có thể được xem xét xã hội hóa.",
+  "category": "kinh-te",
+  "keywords": [
+   "lưới điện",
+   "Phạm Gia Túc",
+   "EVN",
+   "an ninh năng lượng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/phe-duyet-gan-143000-ty-dong-dau-tu-36-cong-trinh-luoi-dien-cap-bach-20261224191119070.htm",
+    "title_orig": "Phê duyệt gần 143.000 tỷ đồng đầu tư 36 công trình lưới điện cấp bách"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RO8-_wmc628yiUMuowFXXrFyPjMdLuunDIZfEYm7tIQHadPaxv-cLMgN3LHl5Agzvo/vnp_dien-luoi-quoc-gia-2412.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc4vpNkiooNfF6rQsgXWBJshXvM4OzbuUCsjc3ShkdcDs5AvKPOffvhql78UFF-oMtg/vnp_dien-luoi-quoc-gia-2412.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "502f64b621d8ad67",
+  "url": "https://www.vietnamplus.vn/cuc-thue-lam-ro-cach-tinh-thue-voi-ho-kinh-doanh-trong-nam-2026-post1156625.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T12:36:19+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Cục Thuế làm rõ cách tính thuế với hộ kinh doanh trong năm 2026",
+  "title_vi": "Cục Thuế làm rõ cách tính thuế với hộ kinh doanh trong năm 2026",
+  "summary_vi": "Ngày 24 tháng 12, Cục Thuế gửi công văn hướng dẫn cách tính thuế thu nhập cá nhân năm 2026 đối với hộ và cá nhân kinh doanh. Những trường hợp đã chọn tính thuế theo tỷ lệ trên doanh thu từ đầu năm thì tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng. Cách tính thuế cho năm 2027 sẽ theo luật mới và các nghị định hướng dẫn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Cục Thuế",
+   "hộ kinh doanh",
+   "thuế thu nhập cá nhân",
+   "doanh thu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmHsrxbyFubZpykKpt_nLm3karxOnT3IeltZl1YT0_DBjKQW2qG1VXjawcT3x1_3qwSwBIFd2qS-kIp1x_1BTBSYsRwGpsDDOZpOqqVpwAFiHw/ttxvn_ho-kinh-doanh-dong-nai-chuyen-minh-trong-dong-chay-so-9190789.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36Uudt6iQ1YpW5_nTj1vA6UrotLZ8_IYDqDs9zoVlh2ujUAz7Q2suY4FOGAczGqbhdrhMnOyjXlykLL2mda-q76-d_OfgNwHM268L-1pklH4Q/ttxvn_ho-kinh-doanh-dong-nai-chuyen-minh-trong-dong-chay-so-9190789.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "79c4780ab32409e3",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-lay-hieu-qua-cua-nen-kinh-te-lam-thuoc-do-chat-luong-cua-hoat-dong-ngan-hang-post1156626.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T12:35:59+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Lấy hiệu quả của nền kinh tế làm thước đo chất lượng của hoạt động ngân hàng",
+  "title_vi": "Thủ tướng: Lấy hiệu quả của nền kinh tế làm thước đo chất lượng hoạt động ngân hàng",
+  "summary_vi": "Chiều 24 tháng 12, Thủ tướng Lê Minh Hưng dự hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ năm 2027 của ngành Ngân hàng. Thủ tướng lưu ý Ngân hàng Nhà nước tiếp tục hoàn thiện pháp luật về tiền tệ, ngân hàng, khơi thông điểm nghẽn và nâng cao hiệu quả quản lý. Theo báo cáo tại hội nghị, trong năm 2026, cơ quan này đã điều hành linh hoạt chính sách tiền tệ, kiểm soát lạm phát và giữ ổn định mặt bằng lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Ngân hàng Nhà nước",
+   "chính sách tiền tệ",
+   "tín dụng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thu-tuong-nganh-ngan-hang-doi-moi-tu-duy-phuong-thuc-dieu-hanh-chinh-sach-tien-te-100261224194411973.htm",
+    "title_orig": "Thủ tướng: Ngành Ngân hàng đổi mới tư duy, phương thức điều hành chính sách tiền tệ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RMv4kpNYejEYbyPMRHatYcFQfupAR5caW30lZ-kuEivA06lHYH_qkO_kQ4mdnfNaej5pNl2CLiskHV9WJEU95683MmlsiakP1mJQEcozR9Aax0XUFjZpZ1OIRAN20HFTEU/ttxvn_thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-2412.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjcxh4NU1R3W5kVA6YIMIpz5tNvgzZAP_SR9e3xgXtFf6evJPehr6eFOZe0lTKihiLR2SZ0scCnse5tw4Vt_Rw4Ff-XT1HmXWRBJ1U9jszDbnflqzjDOdQxsoYcwEzsWHbVg/ttxvn_thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-2412.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "87df359d052050d6",
+  "url": "https://www.spiegel.de/ausland/israel-gewerkschaften-rufen-nach-attacken-zum-streik-auf-a-926fd003-b415-4ddf-b26e-253dca7bea2a#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-24T12:33:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Israel: Gewerkschaften rufen nach Attacken zum Streik auf",
+  "title_vi": "Israel: Công đoàn kêu gọi đình công sau các vụ tấn công người Ả Rập",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, các công đoàn tại Israel kêu gọi đình công sau những vụ tấn công do thanh niên cực hữu gây ra. Những người này đang săn lùng đàn ông và phụ nữ Ả Rập, trong đó tài xế xe buýt và nhân viên bệnh viện bị ảnh hưởng đặc biệt. Hiệp hội Y khoa và Tổng liên đoàn Lao động Israel bày tỏ bàng hoàng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "công đoàn",
+   "đình công",
+   "cực hữu",
+   "người Ả Rập"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "8152aaa40375e110",
+  "url": "https://www.spiegel.de/politik/deutschland/afd-sachsen-anhalt-stoppt-waffenentzug-fuer-parteimitglieder-a-28806eaf-4756-41cc-ab2f-0a1b51a0d9e5#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-24T12:33:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "AfD: Sachsen-Anhalt stoppt Waffenentzug für Parteimitglieder",
+  "title_vi": "Bang Sachsen-Anhalt của Đức tạm dừng thu hồi giấy phép súng của đảng viên AfD",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, các cơ quan chức năng ở bang Sachsen-Anhalt của Đức phải tạm dừng thủ tục thu hồi giấy phép súng của những người ủng hộ đảng AfD. Theo tạp chí Der Spiegel, xét các phán quyết liên quan của tòa án, chỉ thị của bộ trưởng có lẽ chủ yếu giúp những người cực hữu có thêm thời gian.",
+  "category": "the-gioi",
+  "keywords": [
+   "AfD",
+   "Sachsen-Anhalt",
+   "giấy phép súng",
+   "Đức"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính quyền AfD Sachsen-Anhalt",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "21df57591d3e561d",
+  "url": "https://thanhnien.vn/the-gioi-ron-rang-don-giang-sinh-2026-185261224190249606.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T12:27:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Thế giới rộn ràng đón Giáng sinh 2026",
+  "title_vi": "Thế giới rộn ràng đón Giáng sinh 2026",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, các hoạt động Giáng sinh đang diễn ra khắp nơi, từ những đô thị sầm uất đến các vùng xung đột. Không khí này như lời nhắc rằng thế giới luôn cần những khoảnh khắc hòa bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáng sinh 2026",
+   "lễ hội",
+   "hòa bình"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e8edfbc2f7ad48e4",
+  "url": "https://www.vietnamplus.vn/phat-hien-dau-tai-3-tang-chua-o-cau-tao-su-tu-do-be-cuu-long-post1156624.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T12:25:46+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Phát hiện dầu tại 3 tầng chứa ở cấu tạo Sư Tử Đỏ, bể Cửu Long",
+  "title_vi": "Phát hiện dầu tại 3 tầng chứa ở cấu tạo Sư Tử Đỏ, bể Cửu Long",
+  "summary_vi": "Ngày 11 tháng 12, Chi nhánh Điều hành Dầu khí Cửu Long thông báo giếng khoan thăm dò STDo-1X đã phát hiện dầu tại ba tầng chứa C30, D20-1 và D40. Giếng thuộc cấu tạo Sư Tử Đỏ, Lô 15-1, bể Cửu Long, ngoài khơi Việt Nam. Tổng chiều dày vỉa chứa dầu hiệu dụng tiềm năng khoảng 41 mét. Kết quả này là cơ sở để tiếp tục đánh giá trữ lượng và xem xét phương án phát triển mỏ.",
+  "category": "kinh-te",
+  "keywords": [
+   "Sư Tử Đỏ",
+   "bể Cửu Long",
+   "PVEP",
+   "thăm dò dầu khí"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbqY-k7Zupq-ROUIkZkDxkjsp09rG_5wsyA3cseXkCDO-g/gian-khoan.png.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY11F4icUkWAmdwTa0asBW0cICvYOrsVSNz1YZRBSWBDs6/gian-khoan.png.avif",
+  "publisher": null
+ },
+ {
   "id": "11ca4db616cf7e7d",
   "url": "https://thanhnien.vn/thoi-tiet-nam-bo-ngay-cang-di-thuong-vi-sao-185261224185631585.htm",
   "source_id": "thanhnien",
@@ -24,6 +612,32 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/tnw-1797227956509354962016699008428335496201669900842834fc82329273e4d6e3e8bcdcc0c84cdc7-1797991623218409625865-155-0-1755-2560-crop-17981132982981728320715.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/tnw-1797227956509354962016699008428335496201669900842834fc82329273e4d6e3e8bcdcc0c84cdc7-1797991623218409625865-155-0-1755-2560-crop-17981132982981728320715.jpg",
+  "publisher": null
+ },
+ {
+  "id": "9471c672dcb5c3b0",
+  "url": "https://thanhnien.vn/techcombank-international-duoc-chap-thuan-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-185261224193144919.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T12:23:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Techcombank International được chấp thuận thành lập tại Trung tâm Tài chính Quốc tế Việt Nam",
+  "title_vi": "Techcombank được chấp thuận lập ngân hàng quốc tế tại Trung tâm Tài chính Quốc tế Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Techcombank công bố được chấp thuận thành lập Techcombank International, ngân hàng do Techcombank sở hữu 100% vốn. Ngân hàng sẽ hoạt động tại Trung tâm Tài chính Quốc tế tại Việt Nam và nằm trong nhóm ngân hàng đầu tiên được cấp phép tại đây. Đơn vị này sẽ tập trung vào dịch vụ tài chính xuyên biên giới cho doanh nghiệp và cá nhân.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Techcombank",
+   "Trung tâm Tài chính Quốc tế",
+   "ngân hàng",
+   "vốn quốc tế"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/techcombank-01-17981151462691251171656-61-0-396-640-crop-1798115180550234637677.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/techcombank-01-17981151462691251171656-61-0-396-640-crop-1798115180550234637677.jpg",
   "publisher": null
  },
  {
@@ -102,6 +716,69 @@
   "image": "https://s.france24.com/media/display/4b518d56-f578-11f1-ae8c-efe0e62d6892/w:1280/p:16x9/Screenshot-2026-12-10-at-16-41-02.jpg",
   "image_by": null,
   "image_small": "https://s.france24.com/media/display/4b518d56-f578-11f1-ae8c-efe0e62d6892/w:480/p:16x9/Screenshot-2026-12-10-at-16-41-02.jpg",
+  "publisher": null
+ },
+ {
+  "id": "444fdc82701c4a38",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T12:21:15+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco offer",
+  "title_vi": "Imperial tạm ủng hộ đề nghị mua 38,5 tỷ USD của Altria và Japan Tobacco",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, hãng thuốc lá Anh Imperial đã tạm thời ủng hộ đề nghị mua lại trị giá 38,5 tỷ USD từ Altria của Mỹ và Japan Tobacco của Nhật Bản. Đề nghị này được mô tả là đề nghị cuối cùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Imperial",
+   "Altria",
+   "Japan Tobacco",
+   "thâu tóm",
+   "thuốc lá"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDS42K6VDSULFA01CM.html?ref=rss",
+    "title_orig": "JTと米大手の買収提案、英たばこ大手が賛同へ 総額6.2兆円規模"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261224004257_comm.jpg",
+  "image_by": {
+   "source_id": "asahi",
+   "url": "http://www.asahi.com/articles/ASVDS42K6VDSULFA01CM.html?ref=rss"
+  },
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "030f5bf7e33a565d",
+  "url": "https://dantri.com.vn/kinh-doanh/lanh-dao-vietcap-phat-dat-tam-lo-hang-tram-ty-dong-vi-mua-co-phieu-20261224160220495.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T12:20:59+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Lãnh đạo Vietcap, Phát Đạt tạm lỗ hàng trăm tỷ đồng vì mua cổ phiếu",
+  "title_vi": "Lãnh đạo Vietcap, Phát Đạt tạm lỗ lớn vì mua cổ phiếu",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, chỉ số VN-Index giảm gần 35 điểm, còn 1.571 điểm. Đợt giảm kéo dài khiến nhiều lãnh đạo và người liên quan tại các doanh nghiệp đang tạm lỗ nặng sau khi mua cổ phiếu hồi tháng 7 và tháng 8. Theo ước tính, ông Tô Hải, thành viên Hội đồng quản trị Chứng khoán Vietcap, tạm lỗ gần 191 tỷ đồng. Ông Lý Tuấn Kiệt, Phó Tổng Giám đốc Nhà Khang Điền, tạm lỗ khoảng 80 tỷ đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "Vietcap",
+   "Phát Đạt",
+   "Khang Điền",
+   "cổ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -232,6 +909,26 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
     "title_orig": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands."
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Sale of Meta smart glasses banned in Netherlands"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+    "title_orig": "Dutch court orders Meta to halt smart glasses sales over privacy fears"
+   },
+   {
+    "source_id": "theverge",
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "title_orig": "Meta ordered to stop selling smart glasses in the Netherlands"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+    "title_orig": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad"
    }
   ],
   "focus": false,
@@ -265,6 +962,32 @@
   "image_by": null,
   "image_small": null,
   "publisher": "Laodong.vn"
+ },
+ {
+  "id": "e54bc49ed9c15f84",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T12:03:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Cuba on edge as rumors of potential U.S. military action rattle island",
+  "title_vi": "Cuba căng thẳng trước tin đồn Mỹ có thể hành động quân sự",
+  "summary_vi": "Theo tin của Reuters đăng ngày 24 tháng 12, Cuba đang căng thẳng khi trên đảo lan truyền tin đồn Mỹ có thể hành động quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "tin đồn",
+   "hành động quân sự"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
  },
  {
   "id": "23c7f93e4a1f21cf",
@@ -1042,6 +1765,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
     "title_orig": "Turkiye begins transfer of Russian S-400 missile systems"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2240583",
+    "title_orig": "Turkey begins procedures to relinquish ownership of S-400 air defense systems — top brass"
    }
   ],
   "focus": false,
@@ -1251,6 +1979,32 @@
   "importance": 3,
   "related": [],
   "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ca115c2b81f6a67c",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lM2p1Z25hcF9CWE1ScnNoOFJfZHJUMkFFVW9zd0ZGVkEzOE8ySnI2dFdCdmlOcnRRdXJYNnF6Z0UtWXVtdWdOQVJkTUpwRVZkWVU5UVNIdEMxUQ?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-24T10:26:00+00:00",
+  "fetched_at": "2026-12-24T13:27:27.130943+00:00",
+  "title_orig": "Japan in talks with U.S. on timeline for return of Okinawa air base's land",
+  "title_vi": "Nhật Bản đàm phán với Mỹ về lộ trình trả lại đất căn cứ không quân ở Okinawa",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, Nhật Bản đang đàm phán với Mỹ về mốc thời gian trả lại phần đất của một căn cứ không quân ở Okinawa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Mỹ",
+   "Okinawa",
+   "căn cứ không quân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
   "story": null,
   "perspectives": null,
   "image": null,
@@ -1670,7 +2424,13 @@
    "eo biển Hormuz"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gia-dau-brent-giam-xuong-duoi-90-usd-thung-100261224171154142.htm",
+    "title_orig": "Giá dầu Brent giảm xuống dưới 90 USD/thùng"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
@@ -1697,7 +2457,13 @@
    "Trung Quốc"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV1ROb0w5OHlzTjRwc01zR2VoU2lpVGJwSG9DcW1SNG5uMGs0a0xXb1dtenRYSWUzMTJwTk5ic3c2cVFpU3NaN1NrV0VOSVk5TnlPa09PU09TYV9lQks3SUFOa05OWHlab2Q4ZXNGTlA4Wi1CQ285UTBQaXkzVGM0MjhVazExeGVu?oc=5",
+    "title_orig": "Former Nvidia customer Megaspeed to face criminal charges in Singapore"
+   }
+  ],
   "focus": false,
   "story": "Kiểm soát xuất khẩu chip AI",
   "perspectives": null,
@@ -2507,6 +3273,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
     "title_orig": "At least 27 killed in suicide bombing in northwest Pakistan"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Pakistan: Suicide bombing at funeral kills at least 27 people"
    }
   ],
   "focus": false,
@@ -2539,6 +3310,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm",
     "title_orig": "VN-Index 'đỏ lửa' phiên Giáng sinh, lùi về vùng thấp nhất hơn 16 tháng"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vn-index-giam-hon-34-diem-100261224164155141.htm",
+    "title_orig": "VN-Index giảm hơn 34 điểm"
    }
   ],
   "focus": false,
@@ -3916,6 +4692,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA?oc=5",
     "title_orig": "Two dead in Ukrainian drone strikes on Russia, governors say"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2240605",
+    "title_orig": "Second person reported dead in Ukrainian attack on Rostov Region"
    }
   ],
   "focus": false,
@@ -8272,7 +9053,13 @@
    "Gaza"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+    "title_orig": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Israel",
   "perspectives": null,
