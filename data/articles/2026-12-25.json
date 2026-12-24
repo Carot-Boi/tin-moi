@@ -1,5 +1,222 @@
 [
  {
+  "id": "d97128e42e703050",
+  "url": "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T20:27:30.643280+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Japan's oil stockpiling deals are a building block for Asia energy security",
+  "title_vi": "Thỏa thuận dự trữ dầu của Nhật Bản góp phần xây nền an ninh năng lượng châu Á",
+  "summary_vi": "Theo bài đăng ngày 25 tháng 12 của Nikkei Asia, các thỏa thuận dự trữ dầu của Nhật Bản được xem là một viên gạch nền cho an ninh năng lượng của châu Á.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "dự trữ dầu",
+   "an ninh năng lượng",
+   "châu Á"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "592545e089124ac2",
+  "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T20:27:30.643280+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
+  "title_vi": "Nhập khẩu linh kiện ô tô của Nhật tăng 70% trong 5 năm khi hãng xe tìm đến Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của Nikkei Asia, kim ngạch nhập khẩu linh kiện ô tô của Nhật Bản đã tăng 70% trong 5 năm. Nguyên nhân được nêu là các hãng sản xuất ô tô chuyển sang nguồn cung từ Trung Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "linh kiện ô tô",
+   "Trung Quốc",
+   "nhập khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F5%2F9%2F0%2F13670950-1-eng-GB%2F8b3106657b66-20261224N-Nissan-assembly-line.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4cc1aafb62fb649f",
+  "url": "https://tass.com/emergencies/2240911",
+  "source_id": "tass",
+  "published_at": "2026-12-24T20:12:33+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "At least three people killed in airstrike on central Iraq — news outlet",
+  "title_vi": "Không kích ở miền trung Iraq, ít nhất 3 người thiệt mạng",
+  "summary_vi": "Ngày 24 tháng 12, hãng tin TASS dẫn trang Baghdad Today cho biết ít nhất 3 người thiệt mạng khi hai phương tiện bị không kích tại tỉnh Babil của Iraq. Trang này dẫn nguồn lực lượng thực thi pháp luật nói rằng quân đội Mỹ đã tiến hành vụ tấn công. Trong khi đó, kênh truyền hình Al Hadath đưa tin có 5 người chết trong một vụ tấn công tại Jurf al-Sakhar, phía nam Baghdad.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "không kích",
+   "Babil",
+   "quân đội Mỹ"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "title_orig": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b370b2f0c43160f7",
+  "url": "http://www.asahi.com/articles/ASVDS4PY8VDSULFA00VM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-24T20:00:00+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "過去最大151兆円予算案「これだけ増やせたのは税収増のおかげ」",
+  "title_vi": "Nhật Bản: Dự thảo ngân sách kỷ lục 151.000 tỷ yên nhờ thu thuế tăng",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của báo Asahi, dự thảo ngân sách của Nhật Bản đạt mức lớn nhất từ trước đến nay, 151.000 tỷ yên. Bài báo dẫn ý kiến rằng có thể tăng ngân sách nhiều như vậy là nhờ nguồn thu thuế tăng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "ngân sách",
+   "thu thuế"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261224004745_comm.jpg",
+  "image_by": null,
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261224004745_comm.jpg",
+  "publisher": null
+ },
+ {
+  "id": "2597af44b8b2cdf5",
+  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-24T20:00:00+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Japan’s Nuclear Comeback Is Running Out of Time",
+  "title_vi": "Kế hoạch hồi sinh điện hạt nhân của Nhật Bản đang cạn dần thời gian",
+  "summary_vi": "Theo bài đăng ngày 25 tháng 12 của trang OilPrice, Nhật Bản đặt mục tiêu đến năm 2040 điện hạt nhân chiếm khoảng 20% sản lượng điện, năng lượng tái tạo chiếm 40 đến 50%. Tuy nhiên, việc khởi động lại lò phản ứng chậm hơn dự kiến, năng lượng tái tạo phát triển hạn chế và phụ thuộc quá nhiều vào tấm pin mặt trời Trung Quốc đang cản trở mục tiêu này. Tỷ trọng điện hạt nhân tăng từ 8% năm 2024 lên 9% năm 2025.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "điện hạt nhân",
+   "năng lượng tái tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3d8685e8dbf20659",
+  "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-24T19:39:04+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba",
+  "title_vi": "Ông Trump nói sẽ quyết định về khả năng can thiệp quân sự vào Cuba trong vài tuần tới",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của báo Le Monde, Tổng thống Mỹ Donald Trump cho biết ông sẽ quyết định trong \"vài tuần tới\" về khả năng Mỹ can thiệp quân sự vào Cuba. Trước đó, khi được hỏi về việc lật đổ giới lãnh đạo ở La Havana, ông nói sẽ có \"điều gì đó rất ngoạn mục và tích cực\" xảy ra tại Cuba trong hai năm tới, hoặc có thể \"sớm hơn\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Cuba",
+   "Mỹ",
+   "can thiệp quân sự"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f295815829e8189b",
+  "url": "https://tass.com/world/2240903",
+  "source_id": "tass",
+  "published_at": "2026-12-24T19:28:46+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Khalifa Haftar announces transfer of command over Libyan National Army to his son",
+  "title_vi": "Tướng Libya Khalifa Haftar trao quyền chỉ huy quân đội cho con trai",
+  "summary_vi": "Ngày 24 tháng 12, Thống chế Khalifa Haftar tuyên bố trao quyền chỉ huy Quân đội Quốc gia Libya cho con trai là Thượng tướng Saddam Haftar. Ông cho biết Hạ viện đã bổ nhiệm người con làm Tổng tư lệnh các lực lượng vũ trang theo đề nghị của ông. Trong bài phát biểu nhân kỷ niệm 75 năm Libya độc lập, ông cũng kêu gọi người dân đoàn kết và vượt qua khác biệt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Libya",
+   "Khalifa Haftar",
+   "Saddam Haftar",
+   "chuyển giao quyền lực"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMmtoVlRfaS1qamJZd1EwY0xUTlgwTncxWnhIWEhjUUdoTEZ2NEhVY0h4Qy1hR0pJa0t1NHRwM21lZHMzUnp6a3dLMDJpRWN6VXcyUmYzN2F6Z3d1NVYyQ0pkd1VjeTRqSmFWMXdaRTh3YVR1VUFKSXRUTFJZMWozMktDaUpsMFMtME40NVFsdDhDUUMxSWNMUmdHVXBSZUR3anJMYU1wVlpEMW1LSTRYNThoSDhJaEpaVlhn?oc=5",
+    "title_orig": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "308684d3e53eb793",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T19:28:18+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Three killed, several injured in Damascus taxi explosion",
+  "title_vi": "Nổ taxi ở Damascus, ít nhất 3 người thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 (giờ Việt Nam) của đài Al Jazeera, một chiếc taxi phát nổ gần một chốt kiểm soát an ninh ở Damascus. Ít nhất 3 người thiệt mạng và 7 người khác bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Damascus",
+   "Syria",
+   "nổ taxi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798140488.jpg?resize=1351%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "06737f68548ade2d",
   "url": "https://asia.nikkei.com/business/energy/chinese-western-firms-eye-east-timor-gas-field-oil-minister-says",
   "source_id": "nikkei",
@@ -23,6 +240,32 @@
   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F4%2F8%2F9%2F0%2F13670984-1-eng-GB%2F7cbfaafb6369-20261224N-East-Timor-oil-minister.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
   "image_by": null,
   "image_small": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F4%2F8%2F9%2F0%2F13670984-1-eng-GB%2F7cbfaafb6369-20261224N-East-Timor-oil-minister.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "publisher": null
+ },
+ {
+  "id": "69d963e5aa74d292",
+  "url": "https://www.spiegel.de/wirtschaft/unternehmen/tabakindustrie-marlboro-konzern-will-gauloises-mutter-kaufen-a-773942fa-91cd-44a8-b21b-fc482196ec46#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-24T19:26:00+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Tabakindustrie: Marlboro-Konzern will Gauloises-Mutter kaufen",
+  "title_vi": "Tập đoàn sở hữu Marlboro muốn mua công ty mẹ của thuốc lá Gauloises",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của tạp chí Der Spiegel, tập đoàn sở hữu nhãn hiệu Marlboro muốn mua công ty mẹ của nhãn hiệu Gauloises. Đây là việc doanh nghiệp số hai muốn thâu tóm doanh nghiệp số năm, có thể làm sắp xếp lại ngành thuốc lá. Trước đó, phía sở hữu Gauloises đã nhiều lần từ chối đề nghị.",
+  "category": "kinh-te",
+  "keywords": [
+   "Marlboro",
+   "Gauloises",
+   "thuốc lá",
+   "mua lại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -331,7 +574,13 @@
    "Bộ Y tế"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/demokratische-republik-kongo-mindestens-115-tote-nach-ueberschwemmungen-in-kinshasa-a-66fc7987-4cc2-4318-b0e7-d1aec99c0057#ref=rss",
+    "title_orig": "Demokratische Republik Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -769,5 +1018,30 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "7e3744140922d172",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlRYY0o3TTlCbHJSMXZPRjN1UHlyYmZsMEFudmRZVHV0TVBQOWd1SVFBZ0V2NjNBMUtjUUNLRHkwM1dURmxTR0h2aVRnUjBqd2twblBSb29ETktKVXFna194dWRkVjZpMWgySzhoRWFWS3JEZXYxenljNW91M2o3eW1iWk1oc3o3V1lqbjA4Skc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-24T14:23:31+00:00",
+  "fetched_at": "2026-12-24T20:27:30.643280+00:00",
+  "title_orig": "Giá xăng dầu giảm tiếp, xăng E10 còn hơn 18.000 đồng/lít",
+  "title_vi": "Giá xăng dầu giảm tiếp, xăng E10 còn hơn 18.000 đồng/lít",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, giá xăng dầu trong nước tiếp tục giảm. Giá xăng E10 còn hơn 18.000 đồng một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "giảm giá"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Cổng thông tin điện tử tỉnh Hà Tĩnh"
  }
 ]
