@@ -353,6 +353,8 @@ select.field { max-width: 100%; }
 .market-more summary .ic { width: 17px; height: 17px; transform: rotate(90deg); transition: transform .2s; }
 .market-more[open] summary .ic { transform: rotate(-90deg); }
 .market-week { display: flex; align-items: center; gap: 8px; min-height: 46px; margin-top: 10px; border-top: 1px solid var(--line); font-weight: 600; font-size: .9rem; }
+.market-week + .market-week { margin-top: 0; }
+button.market-week { width: 100%; text-align: left; }
 .market-week span { flex: 1; }
 .market-week:hover { color: var(--accent); }
 .market-week .ic { width: 19px; height: 19px; color: var(--accent); }

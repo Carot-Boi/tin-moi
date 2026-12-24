@@ -9,7 +9,7 @@ import json
 import shutil
 from datetime import datetime, timezone
 
-from . import podcast, store
+from . import notify, podcast, store
 from .config import ARTICLES_DIR, DATA_DIR, DIST_DIR, WEB_DIR, load_settings, load_sources
 
 
@@ -19,11 +19,15 @@ def build() -> None:
     shutil.copytree(WEB_DIR, DIST_DIR)
     (DIST_DIR / "data" / "articles").mkdir(parents=True)
     # latest.json không lưu trong git → luôn tạo lại từ dữ liệu theo ngày
-    store.rebuild_latest(load_sources(), load_settings())
+    latest = store.rebuild_latest(load_sources(), load_settings())
     shutil.copy2(DATA_DIR / "latest.json", DIST_DIR / "data" / "latest.json")
     shutil.copy2(DATA_DIR / "stories.json", DIST_DIR / "data" / "stories.json")  # dòng thời gian (tạo cùng latest)
     for p in ARTICLES_DIR.glob("*.json"):
         shutil.copy2(p, DIST_DIR / "data" / "articles" / p.name)
+
+    # thông báo về điện thoại: Worker tin-moi-thong-bao đọc file này
+    (DIST_DIR / "data" / "thong-bao.json").write_text(
+        json.dumps(notify.build_events(latest, load_settings()), ensure_ascii=False), encoding="utf-8")
 
     # mục lục tìm tin cũ, mỗi tuần một file
     (DIST_DIR / "data" / "tim").mkdir()

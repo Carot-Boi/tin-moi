@@ -46,3 +46,23 @@ self.addEventListener("fetch", (e) => {
 
   e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
 });
+
+// Thông báo do Worker tin-moi-thong-bao gửi: { title, body, url, tag }
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data.json(); } catch { /* không có nội dung → thông báo chung */ }
+  e.waitUntil(self.registration.showNotification(d.title || "Tin Mới", {
+    body: d.body || "Có tin mới", tag: d.tag, icon: "icons/icon-192.png", data: { url: d.url || "/#/" }, lang: "vi",
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const url = new URL(e.notification.data.url, location.origin);
+  if (url.origin !== location.origin) return;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((list) => {
+    const open = list.find((c) => new URL(c.url).origin === location.origin);
+    if (!open) return self.clients.openWindow(url.href);
+    open.postMessage({ goto: url.hash });
+    return open.focus();
+  }));
+});

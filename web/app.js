@@ -15,7 +15,7 @@
   const PAGE = 30;
   const LS = {
     font: "tm.font", theme: "tm.theme", wake: "tm.wake", watch: "tm.watch",
-    saved: "tm.saved", read: "tm.read", lastVisit: "tm.lastVisit", fav: "tm.fav",
+    saved: "tm.saved", read: "tm.read", lastVisit: "tm.lastVisit", fav: "tm.fav", push: "tm.push",
   };
 
   /* ── Lưu trữ cục bộ ── */
@@ -796,6 +796,7 @@
       h("div.tiles.tiles-3", null, ["brent", "wti"].filter((k) => C[k]).map((k) => tile(`Dầu ${C[k].name}`, fmtNum(C[k].value, 2), C[k].change_pct, "%")), m.fx ? tile("USD bán ra", fmtNum(m.fx.sell), null) : null), more);
     const wk = (state.data.digests || []).find((g) => g.kind === "weekly");
     if (wk) box.append(h("a.market-week", { href: `#/nghe/${wk.id}` }, icon("listen"), h("span", null, wk.title), icon("right")));
+    if (!store.get(LS.push, []).includes("gia")) box.append(h("button.market-week", { type: "button", onclick: openNotify }, icon("bell"), h("span", null, "Báo cho tôi khi có giá mới"), icon("right")));
     fillMarket(more, m, r, hasRetail);
     return box;
   }
@@ -1312,7 +1313,72 @@
     }));
   }
 
+  /* ── Thông báo về điện thoại (Web Push) ── */
+  // Trình duyệt cấp một địa chỉ nhận thông báo; gửi địa chỉ đó và các mục đã chọn cho /push/sub (Worker trong push/).
+  const pushOk = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+  async function pushCall(path, sub, topics) {
+    const r = await fetch(`push/${path}`, sub ? { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...sub.toJSON(), topics }) } : {});
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || `lỗi ${r.status}`);
+    return d;
+  }
+  const swReady = () => Promise.race([navigator.serviceWorker.ready, new Promise((_, no) => setTimeout(() => no(new Error("web chưa sẵn sàng, tải lại trang rồi thử lại")), 8000))]);
+  async function setPush(topics) {
+    if (topics.length && Notification.permission !== "granted" && await Notification.requestPermission() !== "granted") throw new Error("bạn chưa cho phép thông báo");
+    const reg = await swReady();
+    let sub = await reg.pushManager.getSubscription();
+    if (!topics.length) {
+      if (sub) { await pushCall("unsub", sub, []).catch(() => {}); await sub.unsubscribe(); }
+    } else {
+      if (!sub) {
+        const { key } = await pushCall("key");
+        const raw = Uint8Array.from(atob(key.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
+        sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: raw });
+      }
+      await pushCall("sub", sub, topics);
+    }
+    store.set(LS.push, topics);
+  }
+  function drawPush() {
+    const ios = /iphone|ipad/i.test(navigator.userAgent), topics = store.get(LS.push, []);
+    const blocked = pushOk() && Notification.permission === "denied";
+    const hint = $("#notify-hint");
+    hint.hidden = pushOk() && !blocked;
+    hint.textContent = blocked ? "Máy đang chặn thông báo của web này. Mở phần cài đặt trang web của trình duyệt (hoặc cài đặt ứng dụng Tin Mới), cho phép Thông báo rồi mở lại."
+      : ios ? "Trên iPhone: bấm nút Chia sẻ của Safari, chọn Thêm vào MH chính, rồi mở Tin Mới từ màn hình chính để bật thông báo (cần iOS 16.4 trở lên)."
+        : "Trình duyệt này không nhận được thông báo. Hãy dùng Chrome, Edge hoặc Firefox.";
+    $$("#notify-topics input").forEach((i) => { i.checked = topics.includes(i.value); i.disabled = !pushOk() || blocked; });
+    $("#btn-test-push").hidden = !topics.length || !pushOk() || blocked;
+  }
+  function initPush() {
+    $("#notify-topics").onchange = async () => {
+      const boxes = $$("#notify-topics input"), topics = boxes.filter((i) => i.checked).map((i) => i.value);
+      const had = store.get(LS.push, []).length;
+      boxes.forEach((i) => { i.disabled = true; });
+      try {
+        await setPush(topics);
+        toast(!topics.length ? "Đã tắt thông báo" : had ? "Đã lưu mục thông báo" : "Đã bật thông báo");
+      } catch (e) { toast(`Chưa bật được: ${e.message}`); }
+      drawPush();
+    };
+    $("#btn-test-push").onclick = async () => {
+      try {
+        const sub = await (await swReady()).pushManager.getSubscription();
+        if (!sub) throw new Error("máy này chưa đăng ký, bỏ chọn rồi chọn lại một mục");
+        await pushCall("test", sub, store.get(LS.push, []));
+        toast("Đã gửi, thông báo sẽ hiện sau vài giây");
+      } catch (e) { toast(`Không gửi được: ${e.message}`); }
+    };
+    if (!pushOk()) return;
+    // bấm vào thông báo khi web đang mở → chuyển tới đúng tin
+    navigator.serviceWorker.addEventListener("message", (e) => { if (e.data && /^#\//.test(e.data.goto || "")) { byLink = true; location.hash = e.data.goto; } });
+    // mỗi tuần báo lại địa chỉ nhận (trình duyệt có thể đổi địa chỉ)
+    const topics = store.get(LS.push, []), at = store.get("tm.pushAt", 0);
+    if (topics.length && Notification.permission === "granted" && Date.now() - at > 7 * 864e5) setPush(topics).then(() => store.set("tm.pushAt", Date.now())).catch(() => {});
+  }
+
   function openSettings() {
+    drawPush();
     fillVoices();
     if (state.data) renderSystem();
     $("#set-rate").value = TTS.rate;
@@ -1337,6 +1403,8 @@
     $("#set-natural").onchange = (e) => TTS.setNatural(e.target.checked);
     $("#btn-test-voice").onclick = () => startPlayback([{ id: "_test", title: "Nghe thử", text: "Xin chào. Đây là giọng đọc tin tức tiếng Việt của Tin Mới." }], 0);
   }
+
+  function openNotify() { openSettings(); $("#notify-box").scrollIntoView({ block: "center" }); }
 
   /* ── Phím tắt ── */
   const stopAll = () => { closePodcast(); TTS.stop(); };
@@ -1365,6 +1433,7 @@
     applyPrefs();
     matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", applyPrefs);
     initSettings();
+    initPush();
     initPodcast();
     initKeys();
     initSwipe();

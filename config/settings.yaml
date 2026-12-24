@@ -116,6 +116,10 @@ images:                      # ảnh xem trước của bài gốc (pipeline/ima
     - ["width=1200", "width=480"]
   # Tắt ảnh của riêng một báo (khi họ yêu cầu): thêm dòng "image: false" cho báo đó trong sources.yaml
 
+notify:                      # thông báo về điện thoại (pipeline/notify.py + Worker push/)
+  enabled: true
+  min_importance: 9          # tin từ điểm này trở lên là "rất nóng" (khoảng 0–2 tin mỗi ngày)
+
 check:                       # tự kiểm tra web sáng, tối (pipeline/check.py); vượt ngưỡng thì báo qua email GitHub
   max_update_hours: 3        # quá N giờ không có lượt cập nhật
   max_new_article_hours: 8   # quá N giờ không có tin mới nào

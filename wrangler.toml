@@ -1,0 +1,8 @@
+# Cấu hình Cloudflare Pages của web (dist/). /push/* được web/_worker.js chuyển sang Worker tin-moi-thong-bao (push/).
+name = "bantinmoi"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[services]]
+binding = "PUSH"
+service = "tin-moi-thong-bao"

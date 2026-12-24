@@ -1,6 +1,6 @@
 /* Link chia sẻ một tin: /tin/<ngày>/<mã tin>
  * Zalo, Facebook, Messenger đọc trang này để hiện tiêu đề + tóm tắt; người bấm vào được chuyển ngay
- * sang trang đọc tin trên web (#/tin/<mã>?d=<ngày>). Các địa chỉ khác không qua đây (xem _routes.json).
+ * sang trang đọc tin trên web (#/tin/<mã>?d=<ngày>). /push/*: bật, tắt thông báo (Worker trong push/). Các địa chỉ khác không qua đây (xem _routes.json).
  */
 const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
@@ -20,6 +20,12 @@ function findArticle(text, id) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    // bật, tắt thông báo: chuyển sang Worker tin-moi-thong-bao; chỉ nhận yêu cầu từ chính web này
+    if (url.pathname.startsWith("/push/")) {
+      const origin = req.headers.get("origin");
+      if (!env.PUSH || (origin && origin !== url.origin)) return Response.json({ error: "chưa dùng được" }, { status: origin && origin !== url.origin ? 403 : 503 });
+      return env.PUSH.fetch(req);
+    }
     const m = url.pathname.match(/^\/tin\/(\d{4}-\d{2}-\d{2})\/([0-9a-f]{16})\/?$/);
     if (!m) return Response.redirect(`${url.origin}/`, 302);
     const [, day, id] = m;

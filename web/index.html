@@ -38,6 +38,7 @@
     <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4M8 7.5 12 3.5l4 4M6.5 11H5v9h14v-9h-1.5"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M9 5H5v14h14v-4M13 4.5h6.5V11M19 5l-8.5 8.5"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7.5 11 12 15.5l4.5-4.5M5 19.5h14"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15zM10 20.5h4"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol>
   </svg>
   <a class="skip" href="#view">Bỏ qua đến nội dung</a>
@@ -129,6 +130,17 @@
             <option value="dark">Tối</option>
           </select>
         </label>
+      </fieldset>
+
+      <fieldset id="notify-box">
+        <legend>Thông báo</legend>
+        <p id="notify-hint" class="muted small" hidden></p>
+        <div id="notify-topics">
+          <label class="check"><input type="checkbox" value="gia"><span>Giá xăng dầu mới (trong khoảng một giờ sau khi Bộ Công Thương công bố)</span></label>
+          <label class="check"><input type="checkbox" value="nong"><span>Tin rất nóng (nhiều nhất 3 tin mỗi ngày, không báo ban đêm)</span></label>
+          <label class="check"><input type="checkbox" value="bantin"><span>Bản tin sáng, tối đã có podcast</span></label>
+        </div>
+        <button type="button" id="btn-test-push" class="btn" hidden>Gửi thử một thông báo</button>
       </fieldset>
 
       <details class="sources-box">
