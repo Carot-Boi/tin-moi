@@ -4482,7 +4482,13 @@
    "rò rỉ dữ liệu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXJoWWlZaUk5bEliVmd1UHR4algwMWFTeGFSZHJlTUZ5ank2NjVmdUU4OFRxRnA2dXhCWkgwUGlvY1NCNXQwMlhqVzBaYTRLUkhlNnota095UzByemRzYkRNcnY2b0xaVDNyUE92UFVlbU1zeTBwR1ZseUpfMkpyaWlzVDFyX2oyLTFtRnlxSGQyVWtUX0tzNGRxZEdwWlB4cUtwbHc3eFlmZS1ja2hRclhxd3NtbVJ2cDJONVpfWW5PTC1BM2JXM0VyMA?oc=5",
+    "title_orig": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -10456,6 +10462,21 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
     "title_orig": "Legislation aimed at curbing chip sales to adversaries draws concerns"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "title_orig": "Trump to sign China AI chip crackdown bill despite retaliation threat"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dVY3VGdZRmV3TzVHX3Utem05RjB2OFNPRERzdFJMU1hGVkU1UC1DYmNMVWpoYkJ4Q0JiYUdKUm8xZjVhYnFQQ3NHcEFNb3Q4UV91cHE3emNIMWJDSG8tSUhKM09TUQ?oc=5",
+    "title_orig": "Trump says he’ll sign bill restricting export of advanced chips"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+    "title_orig": "Donald Trump s’abstient de mettre son veto à la loi restreignant les exportations de puces informatiques"
    }
   ],
   "focus": false,
