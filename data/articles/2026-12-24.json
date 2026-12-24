@@ -1793,6 +1793,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
     "title_orig": "Kremlin dismisses calls to extend 48-hour Ukraine truce"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+    "title_orig": "Ukraine: Is there any chance of an extension to the ceasefire?"
    }
   ],
   "focus": false,
@@ -5725,7 +5730,13 @@
    "ô tô Nhật Bản"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up",
+    "title_orig": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -7594,6 +7605,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
     "title_orig": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
+    "title_orig": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads"
    }
   ],
   "focus": false,
