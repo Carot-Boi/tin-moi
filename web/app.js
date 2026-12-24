@@ -164,6 +164,13 @@
     renderSystem();
   }
 
+  // Tin vừa lên vài phút sau mới có giọng đọc sẵn: web đang mở thì hỏi lại mỗi phút, có là dùng ngay
+  const waitingVoice = (a) => !!TTS.server && TTS.natural && !TTS.audioIds.has(a.id) && Date.now() - Date.parse(a.fetched_at) < 3 * 3.6e6;
+  async function refreshVoices() {
+    if (document.visibilityState !== "visible" || !state.data || !state.articles.some(waitingVoice)) return;
+    await TTS.loadAudioIndex(TTS.server);
+  }
+
   async function loadLatest() {
     try {
       useData(await fetchJSON("data/latest.json"));
@@ -1059,6 +1066,8 @@
     if (!queue.length) return toast("Chưa có tin để đọc");
     if (!TTS.available) return toast("Trình duyệt này không hỗ trợ đọc văn bản");
     if (!TTS.voice && !(TTS.server && TTS.natural)) toast("Máy chưa có giọng tiếng Việt, xem hướng dẫn trong Cài đặt");
+    else if (state.byId.has(queue[start]?.id) && waitingVoice(state.byId.get(queue[start].id)))
+      toast(`Tin vừa lên, giọng ${TTS.serverVoice} đang đọc, ít phút nữa có. Tạm nghe giọng máy.`);
     bindMediaKeys();
     TTS.playList(queue, start);
   }
@@ -1470,7 +1479,8 @@
     }, { passive: true });
     ["touchmove", "wheel"].forEach((ev) => window.addEventListener(ev, () => { lastTouch = Date.now(); }, { passive: true }));
     $("#to-top").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
-    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { syncWakeLock(); refresh(); } });
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { syncWakeLock(); refresh(); refreshVoices(); } });
+    setInterval(refreshVoices, 60 * 1000);
 
     loadLatest();
     if ("serviceWorker" in navigator) {

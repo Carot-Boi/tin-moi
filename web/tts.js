@@ -91,8 +91,9 @@
         const r = await fetch(`${this.server}/index.json`, { cache: "no-cache" });
         const idx = await r.json();
         this.audioIds = new Set(Object.keys(idx.items || {}));
+        this.emit();
         this.serverVoice = idx.voice || this.serverVoice;
-      } catch { this.audioIds = new Set(); }
+      } catch { /* mất mạng một lúc: giữ danh sách đang có */ }
     },
     get available() { return !!synth || !!this.server; },
 

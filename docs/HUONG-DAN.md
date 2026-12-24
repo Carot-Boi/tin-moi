@@ -101,7 +101,7 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 ### Nghe đọc
 - Nút tai nghe ở từng tin và nút **Nghe** ở đầu mỗi mục đọc bằng **giọng tự nhiên Hải Đăng** (giống podcast). Trình phát hiện **"Giọng Hải Đăng"**.
   - Mỗi tin mở đầu bằng nguồn và giờ đăng, ví dụ "Tin từ VnExpress, đăng lúc 7 giờ 37 ngày 9 tháng 12". Nội dung tóm tắt luôn ghi ngày tháng cụ thể của sự việc, không dùng "hôm nay", "hôm qua".
-  - Giọng được đọc sẵn khoảng 30–60 phút sau khi tin lên trang. Tin vừa đăng chưa kịp đọc, hoặc tin cũ hơn 3 ngày, thì app đọc bằng giọng có sẵn của máy (trình phát hiện "Giọng máy").
+  - Giọng được đọc sẵn khoảng 5–10 phút sau khi tin lên trang; web đang mở tự nhận giọng mới, không cần tải lại. Trong lúc chờ, hoặc với tin cũ hơn 3 ngày, app đọc bằng giọng có sẵn của máy (trình phát hiện "Giọng máy").
   - Tắt trong Cài đặt → "Đọc tin bằng giọng tự nhiên" nếu muốn luôn dùng giọng máy.
 - Giọng máy: app tự chọn giọng tự nhiên nhất có trên máy. Trên máy tính, trình duyệt Microsoft Edge có giọng Hoài My tự nhiên.
 - Nút **Nghe** ở đầu mỗi mục đọc lần lượt các tin trong mục đó; **Nghe tin chính** ở trang chủ đọc từ tin chính trở xuống.
@@ -246,7 +246,7 @@ Sửa xong thì commit và push lên GitHub; lần chạy kế tiếp sẽ dùng
 ### Giọng đọc tự nhiên: hoạt động thế nào
 - Giọng **Hải Đăng** do **VieNeu-TTS** tạo ra. Đây là mô hình AI đọc tiếng Việt mã nguồn mở (giấy phép Apache 2.0), học từ hơn 10.000 giờ giọng đọc. Chạy trên máy tính thường, không cần tài khoản hay khoá của công ty nào.
 - **Podcast** được tạo ngay trên máy chủ GitHub trong lần cập nhật có bản tin mới (bản tin 4 phút mất khoảng 3 phút).
-- **Nút loa từng tin**: kho GitHub công khai **Carot-Boi/tin-moi-giong** cứ 30 phút đọc các tin mới trên trang thành file MP3 và đưa lên GitHub Pages (https://carot-boi.github.io/tin-moi-giong). GitHub cho kho công khai chạy miễn phí không giới hạn. Web phát thẳng file có sẵn nên bấm là nghe, tua được.
+- **Nút loa từng tin**: kho GitHub công khai **Carot-Boi/tin-moi-giong** đọc các tin mới thành file MP3 ngay sau mỗi lượt cập nhật (chia cho tối đa 6 máy; dự phòng 30 phút một lần) và đưa lên GitHub Pages (https://carot-boi.github.io/tin-moi-giong). GitHub cho kho công khai chạy miễn phí không giới hạn. Web phát thẳng file có sẵn nên bấm là nghe, tua được.
 - Hai kho `tin-moi` và `tin-moi-giong` đều công khai: chỉ có code và tin tóm tắt, không có khoá bí mật hay email. Các kho dự án cây xăng vẫn riêng tư.
 - **Dùng giọng này cho dự án khác**: thư mục `giong-doc/` có file `giong_hai_dang.py` gói gọn cả bộ giọng. Tải một file về là đọc được ra MP3/WAV, tự cài thư viện lần đầu. Hướng dẫn: `giong-doc/README.md` (https://github.com/Carot-Boi/tin-moi/tree/main/giong-doc).
 - Không cần làm gì thêm. (Hugging Face Space đã thử nhưng loại máy chủ này nay cần gói PRO 9 USD/tháng nên không dùng; tài khoản và secret `HF_TOKEN` có thể xoá.)

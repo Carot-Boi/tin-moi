@@ -3,6 +3,7 @@
  *
  * Lịch tự chạy của GitHub Actions có lúc trễ hoặc bỏ qua. Worker này đến giờ thì hỏi GitHub
  * lần chạy gần nhất của workflow; nếu đã lâu chưa chạy thì bấm "Run workflow" thay (workflow_dispatch).
+ * Cứ 2 phút còn xem web vừa có tin mới chưa: có thì gọi kho tin-moi-giong đọc ngay, không đợi lịch 30 phút.
  * Khoá GitHub (GH_TOKEN) chỉ có quyền Actions trên 2 kho tin-moi và tin-moi-giong.
  */
 const JOBS = {
@@ -11,6 +12,8 @@ const JOBS = {
   "20,50 * * * *": ["tin-moi-giong", "voices.yml", 20],
   "45 1,13 * * *": ["tin-moi", "kiem-tra.yml", 60],   // 8:45, 20:45 giờ VN: tự kiểm tra web
 };
+
+const AFTER_NEWS = "*/2 * * * *";
 
 const gh = (env, path, init = {}) =>
   fetch(`https://api.github.com/repos/${env.OWNER}/${path}`, {
@@ -31,6 +34,10 @@ async function maybeDispatch(env, repo, workflow, minGapMin) {
   const last = (await r.json()).workflow_runs?.find((x) => x.event !== "push");
   const ageMin = last ? (Date.now() - Date.parse(last.created_at)) / 60000 : Infinity;
   if (ageMin < minGapMin) return `${repo}: vừa chạy ${Math.round(ageMin)} phút trước, bỏ qua`;
+  return dispatch(env, repo, workflow);
+}
+
+async function dispatch(env, repo, workflow) {
   const d = await gh(env, `${repo}/actions/workflows/${workflow}/dispatches`, {
     method: "POST",
     body: JSON.stringify({ ref: "main" }),
@@ -38,8 +45,22 @@ async function maybeDispatch(env, repo, workflow, minGapMin) {
   return d.status === 204 ? `${repo}: đã gọi chạy` : `${repo}: gọi chạy lỗi HTTP ${d.status} ${await d.text()}`;
 }
 
+// Lượt lấy tin xong sau lần gọi đọc giọng gần nhất → có tin chưa đọc
+async function voicesAfterNews(env) {
+  const [news, voices] = await Promise.all([
+    gh(env, "tin-moi/actions/workflows/update.yml/runs?status=success&per_page=5"),
+    gh(env, "tin-moi-giong/actions/workflows/voices.yml/runs?per_page=1"),
+  ]);
+  if (!news.ok || !voices.ok) return `giọng: không đọc được lần chạy (HTTP ${news.status}/${voices.status})`;
+  const done = (await news.json()).workflow_runs?.find((x) => x.event !== "push");
+  const last = (await voices.json()).workflow_runs?.[0];
+  if (!done || (last && Date.parse(last.created_at) >= Date.parse(done.updated_at))) return "giọng: không có tin mới";
+  return dispatch(env, "tin-moi-giong", "voices.yml");
+}
+
 export default {
   async scheduled(event, env, ctx) {
+    if (event.cron === AFTER_NEWS) return ctx.waitUntil(voicesAfterNews(env).then((msg) => console.log(msg)));
     const job = JOBS[event.cron];
     if (job) ctx.waitUntil(maybeDispatch(env, ...job).then((msg) => console.log(event.cron, msg)));
   },
