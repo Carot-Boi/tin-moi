@@ -30,7 +30,9 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 | Nút hai thanh trượt | Cài đặt: giọng đọc, tốc độ, cỡ chữ, giao diện sáng/tối, tình trạng nguồn tin |
 
 - **Bấm vào tiêu đề** để mở trang đọc tin: tóm tắt đầy đủ, nút Nghe / Lưu / Chia sẻ, link bài gốc, góc nhìn các bên, các báo cùng đưa, diễn biến sự kiện, từ khoá.
-- Nút **Quay lại** của điện thoại đưa về đúng chỗ đang xem.
+- **Đọc liền mạch**: trong trang đọc tin, vuốt sang trái để sang tin tiếp theo, sang phải để về tin trước (hoặc bấm hai mũi tên ở góc trên, khung **Tin tiếp theo** ở cuối tin, phím ← → trên máy tính). Thứ tự theo danh sách bạn vừa mở.
+- **Chuyên mục yêu thích**: bấm ngôi sao ở trang **Chuyên mục** hoặc đầu mỗi mục để đưa mục đó lên đầu thanh chuyên mục và lên trước ở trang nhất. Lưu trên máy đang dùng.
+- Nút **Quay lại** của điện thoại đưa về đúng chỗ đang xem trong danh sách, kể cả sau khi đã vuốt qua nhiều tin.
 - Dòng đỏ **"N tin mới từ lần bạn ghé trước"** ở trang chủ: bấm để xem riêng các tin đó. Khi web có tin mới lúc bạn đang mở, sẽ hiện nút **"Có tin mới, bấm để xem"**.
 - Đang nghe thì có **trình phát** ở cạnh dưới, giữ nguyên khi chuyển trang: đổi tốc độ, tạm dừng, tin sau, tắt. Bấm tên tin để mở tin đang đọc.
 

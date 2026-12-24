@@ -4,7 +4,8 @@
  *     #/ trang nhất · #/tat-ca · #/muc · #/muc/<chủ đề> · #/xang-dau · #/tin/<mã> · #/su-kien[/<mã>]
  *     #/nghe[/<mã bản tin>] · #/cua-toi[/theo-doi] · #/chua-xem · #/tim
  * - Đọc tin bằng TTS (tts.js); podcast dùng thẻ <audio> riêng; cả hai hiện chung một trình phát.
- * - Lưu cục bộ (localStorage): cài đặt, từ khoá theo dõi, tin đã lưu, tin đã xem, lần truy cập trước.
+ * - Trong trang đọc tin: vuốt ngang (hoặc nút, phím mũi tên) sang tin kế tiếp của danh sách vừa mở.
+ * - Lưu cục bộ (localStorage): cài đặt, chuyên mục yêu thích, từ khoá theo dõi, tin đã lưu, tin đã xem, lần truy cập trước.
  */
 (function () {
   const $ = (s, root = document) => root.querySelector(s);
@@ -13,7 +14,7 @@
   const PAGE = 30;
   const LS = {
     font: "tm.font", theme: "tm.theme", wake: "tm.wake", watch: "tm.watch",
-    saved: "tm.saved", read: "tm.read", lastVisit: "tm.lastVisit",
+    saved: "tm.saved", read: "tm.read", lastVisit: "tm.lastVisit", fav: "tm.fav",
   };
 
   /* ── Lưu trữ cục bộ ── */
@@ -30,6 +31,8 @@
     byId: new Map(),
     days: {},                                // ngày → tin của ngày đó (đã tải)
     visible: [],                             // các tin trên trang đang mở, đúng thứ tự (để đọc liên tục)
+    flow: [],                                // mã các tin của danh sách vừa mở: để sang tin trước / tin sau
+    fav: store.get(LS.fav, []),              // chuyên mục yêu thích, theo thứ tự đánh dấu
     watch: store.get(LS.watch, []),
     saved: store.get(LS.saved, {}),          // id → bài (để xem lại cả khi bài đã cũ)
     read: new Set(store.get(LS.read, [])),
@@ -195,12 +198,38 @@
   }
 
   /* ── Đầu trang, thanh điều hướng ── */
+  // Chuyên mục theo thứ tự hiển thị: mục yêu thích trước, còn lại giữ thứ tự gốc
+  function catOrder() {
+    const all = Object.keys(state.data.categories || {});
+    const fav = state.fav.filter((k) => all.includes(k));
+    return [...fav, ...all.filter((k) => !fav.includes(k))];
+  }
+  function toggleFav(k) {
+    const on = !state.fav.includes(k);
+    state.fav = on ? [...state.fav, k] : state.fav.filter((x) => x !== k);
+    store.set(LS.fav, state.fav);
+    renderHeader();
+    syncNav();
+    toast(on ? `Đã đưa ${catName(k)} lên đầu` : `Đã bỏ ${catName(k)} khỏi mục yêu thích`);
+    return on;
+  }
+  function favBtn(k, after) {
+    const on = state.fav.includes(k);
+    const text = (v) => `${v ? "Bỏ yêu thích" : "Đưa lên đầu"}: ${catName(k)}`;
+    return h("button.icon-btn.btn-fav", { type: "button", "aria-pressed": String(on), "aria-label": text(on), title: text(on), onclick: (e) => {
+      const b = e.currentTarget, v = toggleFav(k);
+      b.setAttribute("aria-pressed", String(v));
+      b.setAttribute("aria-label", b.title = text(v));
+      if (after) after();
+    } }, icon("star"));
+  }
+
   function sectionList() {
     const counts = {};
     state.articles.forEach((a) => { counts[a.category] = (counts[a.category] || 0) + 1; });
     const out = [{ href: "#/tat-ca", label: "Mới nhất", n: state.articles.length }];
     if (focus().name) out.push({ href: "#/xang-dau", label: focus().name, n: state.articles.filter((a) => a.focus).length });
-    Object.entries(state.data.categories || {}).forEach(([k, label]) => { if (counts[k]) out.push({ href: `#/muc/${k}`, label, n: counts[k], cat: k }); });
+    catOrder().forEach((k) => { if (counts[k]) out.push({ href: `#/muc/${k}`, label: catName(k), n: counts[k], cat: k }); });
     if ((state.data.stories || []).length) out.push({ href: "#/su-kien", label: "Dòng sự kiện", n: state.data.stories.length });
     return out;
   }
@@ -405,7 +434,8 @@
       if (list.length) f.append(h("section.fuel-band", { "aria-label": focus().name }, bhead(focus().name, "#/xang-dau", "Bảng giá và tin"), h("div.fuel-items", null, list.map((a) => item(a, { small: true })))));
     }
     const blocks = h("div.blocks");
-    for (const [k, label] of Object.entries(d.categories || {})) {
+    for (const k of catOrder()) {
+      const label = catName(k);
       if (k === "khac") continue;
       const list = take(hot.filter((a) => a.category === k), 4, 2);
       if (list.length < 3) { list.forEach((a) => { used.delete(a.id); seq.splice(seq.indexOf(a), 1); }); continue; }
@@ -455,7 +485,7 @@
       more.textContent = `Xem thêm ${Math.min(PAGE, list.length - vs.shown)} tin (còn ${list.length - vs.shown})`;
       highlightReading();
     }
-    f.append(h("div.page-head.with-btn", null, h("div", null, h("h1", null, o.title), h("p", null, count)), playAll), ...(o.top ? [o.top].flat() : []),
+    f.append(h("div.page-head.with-btn", null, h("div", null, h("h1", null, o.title), h("p", null, count)), h("div.head-acts", null, o.fav ? favBtn(o.fav) : null, playAll)), ...(o.top ? [o.top].flat() : []),
       h("div.cols", null, h("div", null,
         vs.sort || daySel ? h("div.tools", null, vs.sort && h("div.seg", { role: "group", "aria-label": "Sắp xếp" }, segBtn("hot", "Nổi bật"), segBtn("new", "Mới nhất")), daySel) : null,
         box, more),
@@ -471,15 +501,21 @@
   }
 
   const viewAll = () => listPage({ title: "Mới nhất", sort: "new", cat: true, days: true, rail: podBox() });
-  const viewCat = (k) => ((state.data.categories || {})[k] ? listPage({ title: catName(k), lead: true, sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
+  const viewCat = (k) => ((state.data.categories || {})[k] ? listPage({ title: catName(k), fav: k === "khac" ? null : k, lead: true, sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
   const viewNew = () => listPage({ title: "Tin bạn chưa xem", sub: "từ lần ghé trước", sort: "new", cat: true, filter: isNew, empty: "Bạn đã xem hết tin mới." });
   const viewFocus = () => listPage({ title: focus().name || "Theo dõi riêng", sort: "new", cat: true, days: true, filter: (a) => a.focus, top: marketBoard() });
   function viewLost() { return h("div.empty", null, "Không tìm thấy trang này.", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất")); }
 
   function viewMenu() {
     state.visible = [];
-    return [h("div.page-head", null, h("h1", null, "Chuyên mục")),
-      h("nav.menu", { "aria-label": "Tất cả chuyên mục" }, sectionList().map((s) => h("a", { href: s.href }, s.label, h("span", null, `${s.n}`))))];
+    const nav = h("nav.menu", { "aria-label": "Tất cả chuyên mục" });
+    const draw = (focusCat) => {
+      nav.replaceChildren(...sectionList().map((s) => h("div.menu-row", { "data-cat": s.cat }, h("a", { href: s.href }, s.label, h("span", null, `${s.n}`)),
+        s.cat && s.cat !== "khac" ? favBtn(s.cat, () => draw(s.cat)) : null)));
+      if (focusCat) $(`[data-cat="${CSS.escape(focusCat)}"] .btn-fav`, nav)?.focus({ preventScroll: true });
+    };
+    draw();
+    return [h("div.page-head", null, h("h1", null, "Chuyên mục"), h("p", null, "Bấm ngôi sao để đưa mục bạn hay đọc lên đầu, cả ở trang nhất.")), nav];
   }
 
   /* ── Của tôi: đã lưu, từ khoá theo dõi ── */
@@ -560,6 +596,13 @@
     const src = srcOf(a.source_id), story = storyOf(a);
     const place = [src.label, countryName(src.country)].filter(Boolean).join(", ");
     const near = sortHot(state.articles.filter((x) => x.id !== a.id && (a.story ? x.story === a.story : x.category === a.category))).slice(0, 5);
+    // danh sách để sang tin trước/sau: trang vừa rời đi, hoặc danh sách đang đọc dở, hoặc các tin gần chủ đề
+    if (prev.name !== "article" && state.visible.some((x) => x.id === id)) state.flow = state.visible.map((x) => x.id);
+    else if (!state.flow.includes(id)) state.flow = [id, ...near.map((x) => x.id)];
+    state.flow = state.flow.filter((x) => state.byId.has(x) || state.saved[x]);
+    const at = state.flow.indexOf(id), total = state.flow.length;
+    const nextA = state.byId.get(state.flow[at + 1]) || state.saved[state.flow[at + 1]];
+    const stepBtn = (dir, ic, label) => h("button.icon-btn", { type: "button", "aria-label": label, title: label, disabled: !state.flow[at + dir], onclick: () => stepArticle(dir) }, icon(ic));
     state.visible = [a, ...near];
     cur.title = a.title_vi;
     const page = h("article.story-page", { "data-id": a.id },
@@ -575,10 +618,42 @@
       h("ul", null, a.related.map((r) => h("li", null, h("a", ext(r.url), h("b", null, srcName(r)), h("span", null, r.title_orig || "Mở bài")))))));
     if (story) page.append(h("section.sub", null, h("h2", null, "Diễn biến sự kiện"), eventLinks([story])));
     if ((a.keywords || []).length) page.append(h("section.sub", null, h("h2", null, "Từ khoá"), h("div.tags", null, a.keywords.map((k) => h("a.tag", { href: searchHref(k) }, k)))));
-    return [h("div.crumb", null, h("button", { type: "button", onclick: goBack }, icon("back"), "Quay lại")),
+    page.append(nextA ? h("button.next-card", { type: "button", onclick: () => stepArticle(1) },
+      h("span", null, h("small", null, "Tin tiếp theo"), h("b", null, nextA.title_vi), h("small.swipe-hint", null, "Hoặc vuốt sang trái")), icon("right"))
+      : total > 1 ? h("p.muted.small.flow-end", null, "Bạn đã tới tin cuối của danh sách này.") : null);
+    if (stepDir) page.classList.add(stepDir > 0 ? "from-right" : "from-left");
+    return [h("div.crumb", null, h("button", { type: "button", onclick: goBack }, icon("back"), "Quay lại"),
+      total > 1 ? h("div.steps", { role: "group", "aria-label": "Chuyển tin" }, stepBtn(-1, "left", "Tin trước"), h("span.num", null, `${at + 1}/${total}`), stepBtn(1, "right", "Tin tiếp theo")) : null),
       h("div.cols", null, page, h("aside.rail", null,
         near.length ? h("section", null, bhead(a.story ? "Tin cùng sự kiện" : `Tin khác về ${catName(a.category).toLowerCase()}`, story ? `#/su-kien/${encodeURIComponent(story.id)}` : `#/muc/${a.category}`), near.map((x) => item(x))) : null,
         latestRail(a.id)))];
+  }
+
+  // Sang tin trước/sau. Thay địa chỉ hiện tại (không thêm vào lịch sử) để Quay lại về thẳng danh sách.
+  let stepDir = 0;
+  function stepArticle(dir) {
+    const id = state.flow[state.flow.indexOf(cur.arg) + dir];
+    if (cur.name !== "article" || !id) return;
+    stepDir = dir;
+    byLink = true;
+    location.replace(`#/tin/${encodeURIComponent(id)}`);
+  }
+  // Vuốt ngang trong trang đọc tin. Bỏ qua: vuốt từ mép (cử chỉ Quay lại của máy), nhiều ngón, đang bôi đen chữ, vuốt chéo.
+  function initSwipe() {
+    let t0 = null;
+    const view = $("#view");
+    view.addEventListener("touchstart", (e) => {
+      const t = e.touches[0];
+      t0 = cur.name === "article" && e.touches.length === 1 && t.clientX > 28 && t.clientX < innerWidth - 28 ? { x: t.clientX, y: t.clientY, at: Date.now() } : null;
+    }, { passive: true });
+    view.addEventListener("touchmove", (e) => { if (e.touches.length > 1) t0 = null; }, { passive: true });
+    view.addEventListener("touchcancel", () => { t0 = null; }, { passive: true });
+    view.addEventListener("touchend", (e) => {
+      if (!t0) return;
+      const t = e.changedTouches[0], dx = t.clientX - t0.x, dy = t.clientY - t0.y, quick = Date.now() - t0.at < 700;
+      t0 = null;
+      if (quick && Math.abs(dx) > 60 && Math.abs(dx) > 2.2 * Math.abs(dy) && getSelection().isCollapsed) stepArticle(dx < 0 ? 1 : -1);
+    }, { passive: true });
   }
 
   /* ── Dòng sự kiện ── */
@@ -1041,7 +1116,7 @@
     nghe: ["nghe", viewListen, "Nghe tin"], "cua-toi": ["me", viewMe, "Của tôi"], "chua-xem": ["new", viewNew, "Tin chưa xem"], tim: ["search", viewSearch, "Tìm kiếm"],
   };
   const views = new Map();   // địa chỉ → trạng thái trang (chỗ đang cuộn, sắp xếp, ngày…) để Quay lại đúng chỗ
-  let cur = { name: "", hash: "", key: "", vs: {} };
+  let cur = { name: "", hash: "", key: "", vs: {} }, prev = cur;
   let byLink = false, depth = 0, seq = 0;
 
   function goBack() { if (depth > 1) history.back(); else location.hash = "#/"; }
@@ -1056,15 +1131,17 @@
     const fresh = byLink || !views.has(key);
     byLink = false;
     if (fresh) views.set(key, {});
-    depth++;
+    if (!stepDir) depth++;
+    prev = cur;
     let [name, view, title] = ROUTES[head] || ["lost", viewLost, "Không tìm thấy"];
     if (head === "muc" && arg) { name = "cat"; view = viewCat; title = catName(arg); }
     if (head === "su-kien" && arg) { name = "story"; view = viewStory; }
-    const mine = cur = { name, hash, key, vs: views.get(key), title };
+    const mine = cur = { name, hash, key, vs: views.get(key), title, arg };
     const my = ++seq;
     $("#to-top").hidden = true;
     $("#top").classList.remove("up");
     let out = view(arg, new URLSearchParams(qs || ""));
+    stepDir = 0;
     if (out instanceof Promise) {
       $("#view").replaceChildren(h("div.skeleton.big"), h("div.skeleton"), h("div.skeleton"));
       out = await out;
@@ -1165,7 +1242,8 @@
         if (idle && !state.visible.length) return;
         e.preventDefault();
         if (idle) playFrom(0); else toggleAll();
-      } else if (idle) return;
+      } else if (idle && cur.name === "article" && /^Arrow(Left|Right)$/.test(e.key)) stepArticle(e.key === "ArrowRight" ? 1 : -1);
+      else if (idle) return;
       else if (e.key === "ArrowRight") pod.g ? jumpChapter(1) : TTS.next();
       else if (e.key === "ArrowLeft") pod.g ? jumpChapter(-1) : TTS.prev();
       else if (e.key === "Escape") stopAll();
@@ -1179,6 +1257,7 @@
     initSettings();
     initPodcast();
     initKeys();
+    initSwipe();
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     document.addEventListener("click", (e) => {
       const a = e.target.closest('a[href^="#/"]');
