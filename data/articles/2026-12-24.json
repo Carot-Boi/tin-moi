@@ -1,5 +1,269 @@
 [
  {
+  "id": "1e0d887f67eeb1a7",
+  "url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T06:06:57.495787+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
+  "title_vi": "Ấn Độ đạt 3 thỏa thuận thương mại với Mỹ, EU và Canada, tiếp theo là gì?",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Ấn Độ đã đạt được 3 thỏa thuận thương mại với Mỹ, Liên minh châu Âu và Canada. Bài báo đặt câu hỏi về những gì sẽ diễn ra tiếp theo.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "thỏa thuận thương mại",
+   "Mỹ",
+   "EU",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "fda53d33ad43ecb7",
+  "url": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-24T06:00:28+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "新加坡快速公路爆追截 警察擊斃巴士司機",
+  "title_vi": "Singapore: Cảnh sát bắn chết tài xế xe buýt tông hàng loạt xe trên cao tốc",
+  "summary_vi": "Tối 23 tháng 12, cảnh sát Singapore nổ súng bắn một tài xế xe buýt tư nhân 40 tuổi sau khi người này lái xe đâm vào nhiều phương tiện trên đường cao tốc, bất chấp cảnh báo dừng xe. Người này tử vong tại bệnh viện; vụ việc làm 45 xe hư hại và 21 người bị thương không nguy hiểm tính mạng. Theo điều tra ban đầu, tài xế có tiền sử bệnh tâm thần và chưa có bằng chứng liên quan khủng bố. Các vụ cảnh sát bắn chết người rất hiếm ở Singapore.",
+  "category": "the-gioi",
+  "keywords": [
+   "Singapore",
+   "xe buýt",
+   "cảnh sát nổ súng",
+   "tai nạn liên hoàn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b631bd49ca28d252",
+  "url": "https://www.scmp.com/business/china-business/article/3379223/pure-evs-cross-50-milestone-battery-tech-drives-electrification-chinas-roads",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T06:00:09+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
+  "title_vi": "Xe thuần điện chiếm hơn một nửa lượng ô tô giao tại Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, doanh số xe thuần điện tại Trung Quốc hiện chiếm hơn một nửa tổng lượng ô tô được giao. Đà tăng này nhờ công nghệ pin đã chín muồi và mạng lưới trạm sạc rộng khắp. Giới phân tích cho rằng điều đó phản ánh vị thế dẫn đầu của Trung Quốc trong cuộc đua giao thông điện, khi Bắc Kinh theo đuổi mục tiêu trung hòa carbon.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "xe điện",
+   "công nghệ pin",
+   "trạm sạc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cd619b0ef639995a",
+  "url": "https://www.spiegel.de/ausland/ukraine-krieg-nur-etwa-zehn-bis-15-prozent-sagen-wir-sollten-aufgeben-a-568f85fd-7d9e-42f1-9145-2612077acd0b#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-24T05:51:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Ukraine-Krieg: »Nur etwa zehn bis 15 Prozent sagen: Wir sollten aufgeben«",
+  "title_vi": "Nhà xã hội học Ukraine: Chỉ khoảng 10-15% người dân cho rằng nên đầu hàng",
+  "summary_vi": "Theo bài đăng ngày 24 tháng 12 trên tạp chí Der Spiegel của Đức, nhà xã hội học Anton Grushetskyi ở Kyiv, người nghiên cứu ý chí trụ vững của người dân Ukraine, cho biết chỉ khoảng 10 đến 15% nói rằng nước này nên bỏ cuộc. Ông cũng lý giải vì sao đa số người Ukraine vẫn tự nhận là hạnh phúc dù đang có chiến tranh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Anton Grushetskyi",
+   "dư luận",
+   "chiến tranh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3a0792bdd6f575c7",
+  "url": "https://tuoitre.vn/nhieu-vi-pham-o-cac-du-an-dinh-canh-dinh-cu-tai-quang-tri-100261224095206974.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T05:44:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Nhiều vi phạm ở các dự án định canh, định cư tại Quảng Trị",
+  "title_vi": "Nhiều vi phạm ở các dự án định canh, định cư tại Quảng Trị",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Thanh tra Chính phủ vừa thông báo kết luận thanh tra chương trình phát triển vùng dân tộc thiểu số và miền núi giai đoạn 2021 - 2025 tại Quảng Trị, có tổng vốn hơn 2.915 tỉ đồng. Một số khu định cư đã quyết toán hơn 37,6 tỉ đồng nhưng chưa có hộ nào chuyển đến. Cả 20 gói thầu xây lắp được kiểm tra đều có sai phạm, với tổng số tiền hơn 269 triệu đồng phải thu hồi. Tổng Thanh tra Chính phủ kiến nghị xem xét trách nhiệm của nhiều lãnh đạo liên quan, từ cấp tỉnh đến xã.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "Quảng Trị",
+   "định canh định cư",
+   "dân tộc thiểu số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/khu-tai-dinh-cu-bo-khong-minh-hoa-1798089138471402329297-158-0-1100-1800-crop-1798089155892874492318.png",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/khu-tai-dinh-cu-bo-khong-minh-hoa-1798089138471402329297-158-0-1100-1800-crop-1798089155892874492318.png",
+  "publisher": null
+ },
+ {
+  "id": "9854e9b00c4a7f85",
+  "url": "https://thanhnien.vn/my-tiep-nhan-nghi-pham-cam-dau-duong-day-lua-dao-o-dong-nam-a-185261224120308282.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T05:43:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Mỹ tiếp nhận nghi phạm cầm đầu đường dây lừa đảo ở Đông Nam Á",
+  "title_vi": "Nhật Bản dẫn độ sang Mỹ nghi phạm cầm đầu đường dây lừa đảo ở Đông Nam Á",
+  "summary_vi": "Ngày 23 tháng 12, Bộ Tư pháp Nhật Bản cho biết Su Yuanmiao, 37 tuổi, người Trung Quốc, đã được đưa sang Mỹ ngày 21 tháng 12. Người này bị bắt hồi tháng 10 theo yêu cầu của Mỹ và bị truy tố tội gian lận qua mạng và âm mưu rửa tiền. Công tố viên cáo buộc nghi phạm điều hành các đường dây lừa đảo đầu tư tiền mã hóa tại những khu phức hợp ở Myanmar, nơi được cho là giam giữ hơn 10.000 người. Hai bị cáo khác được cho là quản lý dưới quyền Su hiện bị giam ở Thái Lan.",
+  "category": "the-gioi",
+  "keywords": [
+   "Su Yuanmiao",
+   "lừa đảo trực tuyến",
+   "Myanmar",
+   "Mỹ",
+   "Nhật Bản"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/su1-17980876456481508364938-0-0-327-625-crop-17980876591492020522746.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "85a27beb99f52546",
+  "url": "https://tuoitre.vn/tong-giam-doc-lego-viet-nam-neu-ly-do-dau-tu-nha-may-huong-toi-dung-100-dien-tai-tao-100261224114523976.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T05:42:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Tổng giám đốc LEGO Việt Nam nêu lý do đầu tư nhà máy hướng tới dùng 100% điện tái tạo",
+  "title_vi": "LEGO Việt Nam nêu lý do đầu tư nhà máy hướng tới dùng 100% điện tái tạo",
+  "summary_vi": "Theo bài phỏng vấn đăng ngày 24 tháng 12 trên báo Tuổi Trẻ, Tổng giám đốc LEGO Manufacturing Việt Nam Jesper Hassellund Mikkelsen cho biết nhà máy đã dùng khoảng 75% năng lượng tái tạo, chủ yếu là điện mặt trời. Nhà máy khánh thành tháng 4 năm 2025, hiện có 1.000 nhân viên và giảm khoảng 20.000 tấn khí CO2 tương đương mỗi năm. Theo ông, nguồn điện ổn định là thách thức, nhưng Việt Nam có tiềm năng lớn về điện mặt trời.",
+  "category": "kinh-te",
+  "keywords": [
+   "LEGO",
+   "năng lượng tái tạo",
+   "điện mặt trời",
+   "đầu tư nước ngoài"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/ben-trong-lego-manufacturing-viet-nam-1798084645858379279126-265-0-1605-2560-crop-17980865547251948360770.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/ben-trong-lego-manufacturing-viet-nam-1798084645858379279126-265-0-1605-2560-crop-17980865547251948360770.jpg",
+  "publisher": null
+ },
+ {
+  "id": "fdc6d794292e111e",
+  "url": "https://thanhnien.vn/4-chinh-sach-tac-dong-den-nguoi-dung-o-to-xe-may-tai-viet-nam-nam-2026-185261224095641598.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T05:38:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "4 chính sách tác động đến người dùng ô tô, xe máy tại Việt Nam năm 2026",
+  "title_vi": "4 chính sách tác động đến người dùng ô tô, xe máy tại Việt Nam năm 2026",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 trên báo Thanh Niên, trong năm 2026 có nhiều chính sách mới tác động trực tiếp đến người dùng ô tô, xe máy. Từ ngày 1 tháng 6 năm 2026, xăng không chì trên toàn quốc phải được pha chế thành xăng sinh học E10. Từ ngày 1 tháng 7 năm 2026, ô tô chở trẻ dưới 10 tuổi và cao dưới 1,35 mét phải dùng thiết bị an toàn phù hợp, trừ xe kinh doanh vận tải hành khách. Bài viết cũng nhắc đến thay đổi về cách lưu thông của xe bán tải.",
+  "category": "thoi-su",
+  "keywords": [
+   "xăng E10",
+   "an toàn trẻ em",
+   "ô tô",
+   "xe máy",
+   "giao thông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/chinh-sach-oto-xemay-2026-2-1798079351189808084724-0-0-750-1431-crop-17980807619602103246519.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e197f5f4fcb965e5",
+  "url": "https://thanhnien.vn/trung-quoc-cong-bo-ket-qua-dieu-tra-khai-tru-dang-cuu-thi-truong-trung-khanh-185261224114010294.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T05:36:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Trung Quốc công bố kết quả điều tra, khai trừ đảng cựu Thị trưởng Trùng Khánh",
+  "title_vi": "Trung Quốc khai trừ đảng cựu Thị trưởng Trùng Khánh Hồ Hoành Hoa",
+  "summary_vi": "Ngày 23 tháng 12, cơ quan chống tham nhũng hàng đầu của Trung Quốc công bố ông Hồ Hoành Hoa, cựu Thị trưởng Trùng Khánh, bị khai trừ khỏi Đảng Cộng sản. Kết quả điều tra cho thấy ông nhận các khoản tiền lớn và vật có giá trị, lạm quyền và dung túng người thân trục lợi. Ông cũng bị tước chức vụ công, bị tịch thu thu nhập bất chính và vụ việc được chuyển sang cơ quan tư pháp. Quyết định khai trừ sẽ được thông qua tại phiên họp toàn thể tiếp theo của Ban Chấp hành Trung ương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Hồ Hoành Hoa",
+   "Trùng Khánh",
+   "chống tham nhũng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c70d51fdde7c2dc6",
+  "url": "https://www.vietnamplus.vn/nepal-xac-nhan-gan-4500-nguoi-thiet-mang-do-sat-lo-dat-post1156530.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T05:30:12+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Nepal xác nhận gần 4.500 người thiệt mạng do sạt lở đất",
+  "title_vi": "Nepal xác nhận gần 4.500 người thiệt mạng do sạt lở đất",
+  "summary_vi": "Ngày 23 tháng 12, cơ quan quản lý thiên tai Nepal cho biết đã xác nhận thêm 541 người thiệt mạng trong vụ sạt lở đất tại Bhotekoshi hồi cuối tháng 8, gồm 503 công dân Nepal và 38 người nước ngoài từng được báo mất tích. Tổng số người chết trong thảm họa này tăng lên 4.456. Gia đình các nạn nhân có thể làm thủ tục khai tử để nhận cứu trợ và bồi thường. Cũng trong ngày 23 tháng 12, chính quyền Peru xác nhận 54 người chết và còn 60 người mất tích do sạt lở bùn đá sau mưa lớn ở phía đông nam.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nepal",
+   "sạt lở đất",
+   "Bhotekoshi",
+   "Peru",
+   "thiên tai"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Thảm họa sạt lở Nepal",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHh-LzSR6UQoG-Fq23-pqBOZ6U2T-CzM60EiYcxwP8uKN-dZ_rTG50Teddx8tM1Sscg/ttxvn-lu-quet-9001944.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6jbCVL_Ed0dlZXgUxI0VM1OqT97dIahAadgf8sHosN1jp09rG_5wsyA3cseXkCDO-g/ttxvn-lu-quet-9001944.jpg.avif",
+  "publisher": null
+ },
+ {
   "id": "f36d1d332c5a6bb8",
   "url": "https://asia.nikkei.com/business/markets/wealth-management/china-steps-up-offshore-tax-drive-with-public-pressure-on-soho-tycoon",
   "source_id": "nikkei",
@@ -18,6 +282,58 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "59e2b95bc84cf8c5",
+  "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T05:21:14+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+  "title_vi": "Serbia: Cựu Thống đốc ngân hàng trung ương Dejan Soskic được đề nghị lập chính phủ mới",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, ông Dejan Soskic, cựu Thống đốc ngân hàng trung ương Serbia, được đề nghị thành lập chính phủ tiếp theo. Phong trào sinh viên thắng cuộc bầu cử hồi tháng 10 đã chọn ông làm ứng viên thủ tướng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Dejan Soskic",
+   "thủ tướng chỉ định",
+   "phong trào sinh viên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Serbia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3cb5055f15ddd043",
+  "url": "https://tuoitre.vn/bao-tuyet-bua-vay-de-doa-giang-sinh-cua-hang-trieu-nguoi-my-100261224112927524.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T05:19:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Bão tuyết bủa vây, đe dọa Giáng sinh của hàng triệu người Mỹ",
+  "title_vi": "Bão tuyết đe dọa Giáng sinh của hàng triệu người Mỹ",
+  "summary_vi": "Ngày 23 tháng 12 (giờ Mỹ), bão tuyết, mưa lớn và gió mạnh làm gián đoạn đi lại ở nhiều nơi tại Mỹ, đúng cao điểm Giáng sinh. Theo trang FlightAware, tính đến 19 giờ cùng ngày theo giờ miền Đông, có 8.600 chuyến bay bị chậm và 425 chuyến bị hủy. Một số tuyến tàu của hãng đường sắt Amtrak cũng bị ảnh hưởng. Cơ quan Thời tiết quốc gia Mỹ cảnh báo bão còn tác động đến miền Trung và miền Đông đến hết ngày 25 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "bão tuyết",
+   "Giáng sinh",
+   "hàng không"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Bão tuyết tại Mỹ",
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -150,6 +466,32 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/18/tnw-vang-pq-17948854983451852014067-60-0-948-1420-crop-1797557352124268648811.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/18/tnw-vang-pq-17948854983451852014067-60-0-948-1420-crop-1797557352124268648811.jpg",
+  "publisher": null
+ },
+ {
+  "id": "a3345931cf457320",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWG9BdnhsVWFJZVJBU1ktb3FEdEhxMFhFOWVQMm90VTEyd19hVmpUQV9wOVQyQTBOVGlmM0JaRWUxbmlxQzRxR0N2RnVKNzBsdjNDSHBSSmtTc0NkOGxWYm9kaTA4VWhSTXYyYVlnNFluRXN3MDhqd1JWQmRGWDU0UXEwM2Y5SUpXNlIzcEM3YS1WeXUwZzk2Qw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-24T05:01:23+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "London’s new live facial recognition cameras blur the lines between security and privacy",
+  "title_vi": "Camera nhận diện khuôn mặt trực tiếp ở London làm mờ ranh giới giữa an ninh và quyền riêng tư",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của đài CNN, các camera nhận diện khuôn mặt theo thời gian thực mới ở London, Anh, đang làm mờ ranh giới giữa bảo đảm an ninh và quyền riêng tư.",
+  "category": "cong-nghe",
+  "keywords": [
+   "London",
+   "nhận diện khuôn mặt",
+   "quyền riêng tư",
+   "an ninh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -366,6 +708,59 @@
   "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2024/11/21/gia-xang-dau-2111-30737544826800958527081.jpg",
   "image_by": null,
   "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2024/11/21/gia-xang-dau-2111-30737544826800958527081.jpg",
+  "publisher": null
+ },
+ {
+  "id": "ec2e658d5bc058f5",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaEhCZEZud1NGRDNzWlozSFF3QU5uRmZiS3RKUzJGVl90czE3ZkJOZWNRZ2NqdE9zUTNXTU10d0ZqUUhPdUxBRnFzcXpJdC1hNTlWNk1TbG0tZklJUDZfam00MHJVOXBDVGVpMHRSaThLcFMyS0k1VGx0a0RlbzhONWRhYk02Y1lGbno2dlR3eEMxSlZKaFNGRnQ3X1NhV3pob3BtaEJieTJGTU9wdzZMT3FFa2dSanhiVUE?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-24T04:52:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "Phê duyệt Đề cương điều chỉnh quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt",
+  "title_vi": "Phê duyệt đề cương điều chỉnh quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, đề cương điều chỉnh quy hoạch hạ tầng dự trữ, cung ứng xăng dầu và khí đốt đã được phê duyệt.",
+  "category": "kinh-te",
+  "keywords": [
+   "quy hoạch",
+   "xăng dầu",
+   "khí đốt",
+   "dự trữ năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "VTV.vn"
+ },
+ {
+  "id": "b0508842402f2a5e",
+  "url": "https://tuoitre.vn/evn-se-cat-giam-manh-luc-luong-lao-dong-10026122319181988.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T04:46:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "EVN sẽ cắt giảm mạnh lực lượng lao động?",
+  "title_vi": "EVN sẽ cắt giảm mạnh lực lượng lao động?",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Tập đoàn Điện lực Việt Nam, tức EVN, đang có khoảng 98.000 lao động và đặt yêu cầu nâng cao năng suất. Năm 2027, tập đoàn đặt mục tiêu năng suất lao động sản xuất kinh doanh điện tăng trên 8,5%, tổng doanh thu hợp nhất từ 755.500 đến 783.238 tỷ đồng. Bài báo nêu yêu cầu phải giảm 15 đến 20% định mức lao động. Giai đoạn 2013 đến 2024, tổng số lao động của EVN đã giảm hơn 10% dù quy mô hoạt động tăng liên tục.",
+  "category": "kinh-te",
+  "keywords": [
+   "EVN",
+   "lao động",
+   "năng suất",
+   "tinh gọn bộ máy",
+   "Đặng Hoàng An"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/nhan-vien-nganh-dien-thanh-pho-thi-cong-tren-luoi-dien-17859275987341857137824-212-0-1552-2560-crop-17980810925551180116694.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/nhan-vien-nganh-dien-thanh-pho-thi-cong-tren-luoi-dien-17859275987341857137824-212-0-1552-2560-crop-17980810925551180116694.jpg",
   "publisher": null
  },
  {
@@ -1287,7 +1682,13 @@
    "Ahmad Zahid Hamidi"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON3RlM3UtOXIxbEFUUlFtTzkzVVZ0YWZ3Sms0T1l4M09HUmdfR19NTy1PVDBXaWhXN0FrLUVwWTZhZUpsNkVlY1NuVHJvb2FfbVhaSUFTY29pX19GcmtNQk12MTVpVWIzUVZhdlIxU3c5WTdtNXdoSjZtb1VGWmNkaGNRZlZDX1h6VGthTDJIcFQ0bWNFa3V4MUtIZHFLOTlaQUUzUjJJSEp6U1VqdXREZlVnUXlnNGE4ZEFVX2pn?oc=5",
+    "title_orig": "Malaysia's king orders cabinet ministers who quit to remain in government"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Malaysia",
   "perspectives": null,
@@ -2800,6 +3201,31 @@
   "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/cuu-tong-giam-doc-vtm-17980493117201534154555-674-889-1151-1801-crop-17980496955931025651850.jpg"
  },
  {
+  "id": "94a02f8aedb08852",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQcHJNbTBJbk1yQnl6bUk3Sjc0N3JMaDdZVVluOUlsdkhXOEJYVFBJc2tEdm5laUc3LWdsa3U0ZTUwNjlFWFZtTGkyNDFwYnJMMHRJdHRUYkpMTTdialNhMkw0QW1Jd0FUenpabFdCSjczbTFFYXF1NkxyU3hVaDN6alFrcVIxMEFab21jeXJVXzBKVkIzX2hUa18zcGVwcm92Vl9wX3F3?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-24T00:26:00+00:00",
+  "fetched_at": "2026-12-24T06:06:57.495787+00:00",
+  "title_orig": "A chemical plant explosion rips through northern China, leaving 5 missing",
+  "title_vi": "Nổ nhà máy hóa chất ở miền bắc Trung Quốc, 5 người mất tích",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng tin AP, một vụ nổ đã xảy ra tại một nhà máy hóa chất ở miền bắc Trung Quốc, khiến 5 người mất tích.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "nổ nhà máy hóa chất",
+   "mất tích"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "ada6976bf6a121db",
   "url": "https://en.yna.co.kr/view/AEN20261224001500315",
   "source_id": "yonhap",
@@ -4306,6 +4732,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/fuer-48-stunden-sollen-die-waffen-schweigen-a-313ea32a-72e7-4496-b619-f3fbb07a3f5b#ref=rss",
     "title_orig": "Für 48 Stunden sollen die Waffen schweigen"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold"
    }
   ],
   "focus": false,
@@ -4823,6 +5254,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/cuu-thu-tuong-bangladesh-an-dinh-ngay-ve-nuoc-bat-chap-an-tu-hinh-185261224075836284.htm",
     "title_orig": "Cựu Thủ tướng Bangladesh ấn định ngày về nước bất chấp án tử hình"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BWm0tamJCUjFiczRKdGs1ZnZQVnhOWDZrcHRMNWJqVGZBQnd0ZjM3OVJWbjhua1NtQTQxQ1dDX0UxZTdKNm56WEVrdmMxWVNHeVA1UWxwQjdCdw?oc=5",
+    "title_orig": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says"
    }
   ],
   "focus": false,
@@ -5529,6 +5965,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
     "title_orig": "Dozens killed by El Niño-fueled heavy rain in Peru"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+    "title_orig": "Dozens missing in Peru as mountain mudslide death toll passes 60"
    }
   ],
   "focus": false,
@@ -6425,6 +6866,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/quan-he-my-israel-truoc-buoc-ngoat-moi-185261223200234497.htm",
     "title_orig": "Quan hệ Mỹ - Israel trước bước ngoặt mới"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-trump-vi-tan-thu-tuong-israel-va-ong-netanyahu-nhu-anh-em-sinh-doi-ve-iran-100261224120440619.htm",
+    "title_orig": "Tổng thống Trump ví tân Thủ tướng Israel và ông Netanyahu như 'anh em sinh đôi' về Iran"
    }
   ],
   "focus": false,
