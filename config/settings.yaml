@@ -107,6 +107,12 @@ images:                      # ảnh xem trước của bài gốc (pipeline/ima
   try_related: 3             # bài chính không có ảnh thì thử tối đa N báo khác cùng đưa tin (ghi đúng tên báo có ảnh)
   skip_credits: [Reuters, REUTERS, AFP, AP, Getty, Getty Images, EPA, EPA-EFE, Shutterstock, Bloomberg, Alamy, iStock, EFE, dpa, picture alliance, IMAGO, Imago, ANSA, Sipa, SIPA, ZUMA, Anadolu, Europa Press]   # chú thích ảnh có tên này thì bỏ
   skip_url: [logo, /default., default-image, default_image, placeholder, fallback, no-image, noimage, sharing]   # địa chỉ ảnh dùng chung của báo
+  small_max_kb: 90           # ảnh nhỏ trong danh sách tin phải nhẹ hơn mức này, không có thì danh sách chỉ hiện chữ
+  small_rules:               # địa chỉ ảnh lớn → bản nhỏ chính báo đó có sẵn: [tìm, thay bằng]
+    - ["/zoom/1200_630/", "/zoom/320_200/"]
+    - ["/fb_thumb_bn/", "/zoom/480_300/"]
+    - ["/w:1280/", "/w:480/"]
+    - ["width=1200", "width=480"]
   # Tắt ảnh của riêng một báo (khi họ yêu cầu): thêm dòng "image: false" cho báo đó trong sources.yaml
 
 retention:

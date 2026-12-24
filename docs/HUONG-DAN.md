@@ -39,7 +39,7 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - Claude đánh dấu tin xăng dầu khi chấm điểm. Một tin vẫn ở chủ đề chính (ví dụ tin OPEC+ ở Kinh tế) và có thêm nhãn **Xăng dầu**.
 - Tin xăng dầu được ưu tiên: tin nhỏ (điểm từ 3) vẫn được dịch, và có thêm tối đa 8 chỗ mỗi lần cập nhật, không chiếm chỗ tin chung.
 - Có thêm 3 nguồn chuyên về xăng dầu: tin giá xăng dầu của báo Việt Nam (qua Google News), Reuters mảng năng lượng, OilPrice.com.
-- **Bảng giá xăng dầu** ở đầu mục Xăng dầu:
+- **Bảng giá xăng dầu** ở đầu mục Xăng dầu (bản gọn; bấm **Bảng giá đầy đủ, biểu đồ và nguồn** để mở hết):
   - **Giá bán lẻ trong nước** từng mặt hàng, mức tăng giảm so với kỳ trước, thời điểm áp dụng, kèm link bài báo. Claude tự đọc giá từ bài báo đưa tin kỳ điều chỉnh giá (trang Petrolimex mã hoá bảng giá nên không lấy trực tiếp được). Đây là giá tối đa vùng 1; việc quan trọng nên đối chiếu thông báo chính thức.
   - **Kỳ điều hành tới**: thứ Năm tuần tới (dự kiến, theo Nghị định 80/2023).
   - **Dầu thô Brent, WTI**: giá mới nhất, tăng giảm so với phiên trước và 7 ngày, đường giá 30 phiên (rê chuột hoặc chạm vào đường để xem giá từng ngày). Số liệu giao ngay của EIA Mỹ qua FRED, chậm 1–3 ngày.
@@ -68,7 +68,7 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - Chạy tay để tạo lại bản tin ngay: GitHub → tab **Actions** → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `sang` hoặc `toi`.
 
 ### Ảnh trong tin
-- Ảnh hiện ở tin chính, tin đầu mỗi khối trên trang chủ, tin đầu mỗi chuyên mục và trong trang đọc tin.
+- Ảnh lớn ở tin chính, tin đầu mỗi khối, tin đầu mỗi chuyên mục và trong trang đọc tin; ảnh nhỏ cạnh từng tin trong danh sách (bản thu nhỏ của báo, để đỡ tốn dữ liệu). Tin không có ảnh nhỏ thì chỉ hiện chữ.
 - **"Ảnh: tên báo"**: ảnh xem trước của bài gốc, trình duyệt tải thẳng từ trang báo. Web chỉ lưu địa chỉ ảnh, không chép ảnh về. Trong trang đọc tin, bấm tên báo để mở bài có ảnh đó.
 - **"Minh họa"**: hình vẽ theo chủ đề, dùng khi bài không có ảnh, báo không cho trang khác hiện ảnh, hoặc ảnh là của hãng ảnh (Reuters, AP, AFP, Getty...).
 - **Một báo yêu cầu gỡ ảnh:** thêm dòng `image: false` cho báo đó trong `config/sources.yaml`; ảnh cũ của báo đó cũng ngừng hiện. **Tắt hết ảnh thật:** đặt `images.enabled: false` trong `config/settings.yaml`.
@@ -76,7 +76,7 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 ### Nhãn và nút trên từng tin
 - **Tin nóng**: điểm quan trọng từ 8 trở lên. **Theo dõi: …**: tin khớp từ khoá của bạn.
 - "N báo đưa tin": số báo cùng đưa sự kiện này. Mở tin ra để xem từng báo và bấm sang bài của báo đó.
-- Tai nghe = nghe từ tin này trở xuống; dấu trang = lưu hoặc bỏ lưu; **Chia sẻ** (trong trang đọc tin) = gửi qua Zalo, Messenger... hoặc chép lại.
+- Tai nghe = nghe từ tin này trở xuống; dấu trang = lưu hoặc bỏ lưu; **Chia sẻ** (trong trang đọc tin) = gửi qua Zalo, Messenger... hoặc chép lại. Link gửi đi là trang tin trên Tin Mới (`/tin/<ngày>/<mã>`), hiện sẵn tiêu đề và tóm tắt; link còn mở được trong 90 ngày.
 - Tin đã đọc hoặc đã nghe có tiêu đề nhạt màu hơn. Tin bằng tiếng nước ngoài có kèm tiêu đề gốc ở trang đọc tin.
 
 ### Nghe đọc

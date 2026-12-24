@@ -20,7 +20,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-205030-86858398111187432298702-11938048159821356044649.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-205030-86858398111187432298702-11938048159821356044649.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-205030-86858398111187432298702-11938048159821356044649.png"
  },
  {
   "id": "12c71d392132c564",
@@ -66,7 +67,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/2aoborljpc7zxruvqbdapmkapqqceow9hfuxsp3q-17979472116591826907100-251-0-1591-2560-crop-17979481002681719209918.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/2aoborljpc7zxruvqbdapmkapqqceow9hfuxsp3q-17979472116591826907100-251-0-1591-2560-crop-17979481002681719209918.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/2aoborljpc7zxruvqbdapmkapqqceow9hfuxsp3q-17979472116591826907100-251-0-1591-2560-crop-17979481002681719209918.jpg"
  },
  {
   "id": "0f4374cd38f709ae",
@@ -89,7 +91,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/vinmec-17425348127701026924360-159-0-1149-1890-crop-17979509170411425443921.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/vinmec-17425348127701026924360-159-0-1149-1890-crop-17979509170411425443921.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/vinmec-17425348127701026924360-159-0-1149-1890-crop-17979509170411425443921.jpg"
  },
  {
   "id": "67e9b1ced4f1ca89",
@@ -133,7 +136,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F0%2F5%2F8%2F13648506-1-eng-GB%2Ffc657a052381-photo_SXM2026122200002957.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630"
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F0%2F5%2F8%2F13648506-1-eng-GB%2Ffc657a052381-photo_SXM2026122200002957.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_small": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F6%2F0%2F5%2F8%2F13648506-1-eng-GB%2Ffc657a052381-photo_SXM2026122200002957.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630"
  },
  {
   "id": "f12cc8b76ba9656b",
@@ -341,7 +345,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/6a00b442-fe16-11f1-9050-216aed18483f/w:1280/p:16x9/935359707-29718319077808695-7410591327687740021-n.jpg"
+  "image": "https://s.france24.com/media/display/6a00b442-fe16-11f1-9050-216aed18483f/w:1280/p:16x9/935359707-29718319077808695-7410591327687740021-n.jpg",
+  "image_small": "https://s.france24.com/media/display/6a00b442-fe16-11f1-9050-216aed18483f/w:480/p:16x9/935359707-29718319077808695-7410591327687740021-n.jpg"
  },
  {
   "id": "5210374b6b5bbb0e",
@@ -410,7 +415,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497057.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497057.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497057.jpg"
  },
  {
   "id": "893691f18b6d4900",
@@ -570,7 +576,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-04904112200227309874188-61696202552721405084726.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-04904112200227309874188-61696202552721405084726.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-04904112200227309874188-61696202552721405084726.png"
  },
  {
   "id": "a4af57d84cdc3e62",
@@ -615,7 +622,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "id": "f14d5f82e0080d64",
@@ -911,7 +919,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-weIU3ujK7b9FGXEzMlxxAv8i1dMlH3dBQ3E0JnIaJOTg/360.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-weIU3ujK7b9FGXEzMlxxAv8i1dMlH3dBQ3E0JnIaJOTg/360.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-weIU3ujK7b9FGXEzMlxxAv8i1dMlH3dBQ3E0JnIaJOTg/360.jpg.webp"
  },
  {
   "id": "f78a4ea83a1d6721",
@@ -957,7 +966,8 @@
   "focus": false,
   "story": "Chính trường Hàn Quốc",
   "perspectives": null,
-  "image": "https://img2.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222009600315_01_i_P4.jpg"
+  "image": "https://img2.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222009600315_01_i_P4.jpg",
+  "image_small": "https://img2.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222009600315_01_i_P4.jpg"
  },
  {
   "id": "f24789a17bf7c571",
@@ -1181,7 +1191,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/tbt-1797946864963685395128-123-137-1041-1891-crop-1797946898196643389246.jpeg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/tbt-1797946864963685395128-123-137-1041-1891-crop-1797946898196643389246.jpeg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/tbt-1797946864963685395128-123-137-1041-1891-crop-1797946898196643389246.jpeg"
  },
  {
   "id": "a3715aad64dcdf45",
@@ -1220,7 +1231,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/z792588961025990b1dd0e51f44712ca3697cfdc907f19-17979410970841822066148-0-0-1340-2560-crop-17979415429531123304027.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/z792588961025990b1dd0e51f44712ca3697cfdc907f19-17979410970841822066148-0-0-1340-2560-crop-17979415429531123304027.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/z792588961025990b1dd0e51f44712ca3697cfdc907f19-17979410970841822066148-0-0-1340-2560-crop-17979415429531123304027.jpg"
  },
  {
   "id": "53bcad233b464908",
@@ -1249,7 +1261,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/di-tich-17979454055031490061877-31-0-438-777-crop-17979454278741023747528.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/di-tich-17979454055031490061877-31-0-438-777-crop-17979454278741023747528.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/di-tich-17979454055031490061877-31-0-438-777-crop-17979454278741023747528.jpg"
  },
  {
   "id": "31282121366a3a1d",
@@ -1454,7 +1467,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/mobile-welcome-ios-android-dec6-1797909299801607816826-20-0-1025-1920-crop-17979095954251078686867.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/mobile-welcome-ios-android-dec6-1797909299801607816826-20-0-1025-1920-crop-17979095954251078686867.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/mobile-welcome-ios-android-dec6-1797909299801607816826-20-0-1025-1920-crop-17979095954251078686867.jpg"
  },
  {
   "id": "1903253a0f9c30c6",
@@ -1602,7 +1616,8 @@
   "focus": false,
   "story": "Hiện tượng El Nino",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqR9X3EOpoogG3AVTp_0no7iW-j9QdjR5AjAVtm6iQBpT577DIlyJl9J2PhhZIZ5kg/ttxvn_el-nino.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqR9X3EOpoogG3AVTp_0no7iW-j9QdjR5AjAVtm6iQBpT577DIlyJl9J2PhhZIZ5kg/ttxvn_el-nino.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqR9X3EOpoogG3AVTp_0no7iW-j9QdjR5AjAVtm6iQBpT577DIlyJl9J2PhhZIZ5kg/ttxvn_el-nino.jpg.webp"
  },
  {
   "id": "1fd0598e860522e1",
@@ -1769,7 +1784,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/noxh-55154915140903344554152-17396090454099352601316-15053542771543375230272.webp"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/noxh-55154915140903344554152-17396090454099352601316-15053542771543375230272.webp",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/noxh-55154915140903344554152-17396090454099352601316-15053542771543375230272.webp"
  },
  {
   "id": "01a43e9a9a8aa9df",
@@ -1792,7 +1808,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-95214196014891239090398-85562910975409383410621.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-95214196014891239090398-85562910975409383410621.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-95214196014891239090398-85562910975409383410621.png"
  },
  {
   "id": "3efdc81f1fcea09d",
@@ -1815,7 +1832,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/vn-index-84571246267905705806291-43163710600502642316423-82925129829841790903813-52859484839411365667788-34295729897129281445956.webp"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/vn-index-84571246267905705806291-43163710600502642316423-82925129829841790903813-52859484839411365667788-34295729897129281445956.webp",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/vn-index-84571246267905705806291-43163710600502642316423-82925129829841790903813-52859484839411365667788-34295729897129281445956.webp"
  },
  {
   "id": "4f1781f0ccba0930",
@@ -1839,7 +1857,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "id": "2539b9084c4f77d8",
@@ -1868,7 +1887,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-yfStzbqP2_Hxfgkc8p0bWgAflzjug16gnEXP2PWozDVw/360.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-yfStzbqP2_Hxfgkc8p0bWgAflzjug16gnEXP2PWozDVw/360.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-yfStzbqP2_Hxfgkc8p0bWgAflzjug16gnEXP2PWozDVw/360.jpg.webp"
  },
  {
   "id": "9334e0cab6bb3ef2",
@@ -1891,7 +1911,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/a023ebfa-fe09-11f1-98a0-216aed18483f/w:1280/p:16x9/EN-20261222-132231-132412-CS.jpg"
+  "image": "https://s.france24.com/media/display/a023ebfa-fe09-11f1-98a0-216aed18483f/w:1280/p:16x9/EN-20261222-132231-132412-CS.jpg",
+  "image_small": "https://s.france24.com/media/display/a023ebfa-fe09-11f1-98a0-216aed18483f/w:480/p:16x9/EN-20261222-132231-132412-CS.jpg"
  },
  {
   "id": "5142f0e4791a5868",
@@ -2105,7 +2126,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/thumbnail-xem-nhanh-20h-moi-copy-17979436163401273434140-45-0-1050-1920-crop-17979436273061374523618.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/thumbnail-xem-nhanh-20h-moi-copy-17979436163401273434140-45-0-1050-1920-crop-17979436273061374523618.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/thumbnail-xem-nhanh-20h-moi-copy-17979436163401273434140-45-0-1050-1920-crop-17979436273061374523618.jpg"
  },
  {
   "id": "4248cee97849c130",
@@ -2133,7 +2155,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/base64-17979443410141926382125-104-0-1354-2000-crop-17979443694911010588369.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/base64-17979443410141926382125-104-0-1354-2000-crop-17979443694911010588369.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/base64-17979443410141926382125-104-0-1354-2000-crop-17979443694911010588369.jpeg"
  },
  {
   "id": "2af64f3674a5375a",
@@ -2189,7 +2212,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn.prod.www.spiegel.de/images/b30721cb-c841-4090-b4fb-7e5320eeab16_w1200_r1.778_fpx55_fpy42.jpg"
+  "image": "https://cdn.prod.www.spiegel.de/images/b30721cb-c841-4090-b4fb-7e5320eeab16_w1200_r1.778_fpx55_fpy42.jpg",
+  "image_small": "https://cdn.prod.www.spiegel.de/images/b30721cb-c841-4090-b4fb-7e5320eeab16_w1200_r1.778_fpx55_fpy42.jpg"
  },
  {
   "id": "946cf72d9685d5c0",
@@ -2212,7 +2236,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/sv-luat-17979420582861950728569-0-143-1207-2074-crop-1797942121246386786930.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/sv-luat-17979420582861950728569-0-143-1207-2074-crop-1797942121246386786930.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/sv-luat-17979420582861950728569-0-143-1207-2074-crop-1797942121246386786930.jpg"
  },
  {
   "id": "2211e9137ef7f01b",
@@ -2264,7 +2289,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtEk4FnfCRU_a4nMOFOMtF01nDz-hnCkyrajs-geHzo8/khoi-to.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtEk4FnfCRU_a4nMOFOMtF01nDz-hnCkyrajs-geHzo8/khoi-to.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtEk4FnfCRU_a4nMOFOMtF01nDz-hnCkyrajs-geHzo8/khoi-to.jpg.webp"
  },
  {
   "id": "e03e984b84785f8a",
@@ -2399,7 +2425,8 @@
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHnpsDXuqoxr_GJR9riVcUcVN7BbDd9ACHavr--bFvBe_8axBWHCWCpc8jvjl-gQ_zg/ttxvn_eo-bien-hormuz.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHnpsDXuqoxr_GJR9riVcUcVN7BbDd9ACHavr--bFvBe_8axBWHCWCpc8jvjl-gQ_zg/ttxvn_eo-bien-hormuz.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHnpsDXuqoxr_GJR9riVcUcVN7BbDd9ACHavr--bFvBe_8axBWHCWCpc8jvjl-gQ_zg/ttxvn_eo-bien-hormuz.jpg.webp"
  },
  {
   "id": "a2494440ac441c68",
@@ -2422,7 +2449,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/2aoborlhqwro9fkh2fh0qqpruu5kgjlft2ugstho-1797932742198147874198-188-0-1363-2245-crop-1797933428189482287509.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/2aoborlhqwro9fkh2fh0qqpruu5kgjlft2ugstho-1797932742198147874198-188-0-1363-2245-crop-1797933428189482287509.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/2aoborlhqwro9fkh2fh0qqpruu5kgjlft2ugstho-1797932742198147874198-188-0-1363-2245-crop-1797933428189482287509.jpg"
  },
  {
   "id": "27d64ea49202b474",
@@ -2446,7 +2474,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/pia08722-17979358977251923991186-11-0-1058-2000-crop-17979359431151017113564.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/pia08722-17979358977251923991186-11-0-1058-2000-crop-17979359431151017113564.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/pia08722-17979358977251923991186-11-0-1058-2000-crop-17979359431151017113564.jpg"
  },
  {
   "id": "4f9629f779093d60",
@@ -2633,7 +2662,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/1-17979307472721048897691-32-0-660-1200-crop-1797930773107932848581.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/1-17979307472721048897691-32-0-660-1200-crop-1797930773107932848581.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/1-17979307472721048897691-32-0-660-1200-crop-1797930773107932848581.jpg"
  },
  {
   "id": "f323c52aa177f23a",
@@ -3061,7 +3091,8 @@
   "focus": false,
   "story": "Lũ quét Ecuador",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/6cf3fccc-fdfd-11f1-b04d-216aed18483f/w:1280/p:16x9/Montage-916-00-00-02-19-Still001.jpg"
+  "image": "https://s.france24.com/media/display/6cf3fccc-fdfd-11f1-b04d-216aed18483f/w:1280/p:16x9/Montage-916-00-00-02-19-Still001.jpg",
+  "image_small": "https://s.france24.com/media/display/6cf3fccc-fdfd-11f1-b04d-216aed18483f/w:480/p:16x9/Montage-916-00-00-02-19-Still001.jpg"
  },
  {
   "id": "a3008f08adbe54cf",
@@ -3084,7 +3115,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-may-bay-tai-san-bay-tan-son-nhat-anh-doc-lap-3-1797181479250165760376-258-0-1538-2048-crop-17979373658771574329095.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-may-bay-tai-san-bay-tan-son-nhat-anh-doc-lap-3-1797181479250165760376-258-0-1538-2048-crop-17979373658771574329095.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-may-bay-tai-san-bay-tan-son-nhat-anh-doc-lap-3-1797181479250165760376-258-0-1538-2048-crop-17979373658771574329095.jpg"
  },
  {
   "id": "7aea7e27d8c57473",
@@ -3196,7 +3228,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlUSx7MuFOEyVa1KEaVpiLtvQqGhaaGQtNMAmVb5FoHwe-oMqGYOUPsaF4MZfXBC2Q/thi-lop-10-2026-nam-2.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlUSx7MuFOEyVa1KEaVpiLtvQqGhaaGQtNMAmVb5FoHwe-oMqGYOUPsaF4MZfXBC2Q/thi-lop-10-2026-nam-2.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlUSx7MuFOEyVa1KEaVpiLtvQqGhaaGQtNMAmVb5FoHwe-oMqGYOUPsaF4MZfXBC2Q/thi-lop-10-2026-nam-2.jpg.webp"
  },
  {
   "id": "5c4778005a39d137",
@@ -3242,7 +3275,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497041.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497041.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497041.jpg"
  },
  {
   "id": "396fa0b2eaf1de83",
@@ -3265,7 +3299,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/179793247460327002899972175390682700289997217539068b59a0379b5bc546b5c0ad06c53617bce-17979327383691664994804-94-0-894-1280-crop-17979328473011152848456.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/179793247460327002899972175390682700289997217539068b59a0379b5bc546b5c0ad06c53617bce-17979327383691664994804-94-0-894-1280-crop-17979328473011152848456.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/179793247460327002899972175390682700289997217539068b59a0379b5bc546b5c0ad06c53617bce-17979327383691664994804-94-0-894-1280-crop-17979328473011152848456.jpg"
  },
  {
   "id": "bfb12ed68420e150",
@@ -3350,7 +3385,8 @@
   "image_by": {
    "source_id": "dw",
    "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf"
-  }
+  },
+  "image_small": "https://static.dw.com/image/80279921_6.jpg"
  },
  {
   "id": "00f63a2c4ef1845e",
@@ -3449,7 +3485,8 @@
   "image_by": {
    "source_id": "tuoitre",
    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-dai-bieu-giao-hoi-cong-giao-viet-nam-100261222180735212.htm"
-  }
+  },
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/anh1-17979374562482143827686-340-0-1680-2560-crop-17979374825501984905964.jpg"
  },
  {
   "id": "7688e8046bb70276",
@@ -3568,7 +3605,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "id": "c5df6379fb23afde",
@@ -3746,7 +3784,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/kh-an-trai-cay-vita-pura-1797923945008405026820-49-0-468-800-crop-17979239680101913107716.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/kh-an-trai-cay-vita-pura-1797923945008405026820-49-0-468-800-crop-17979239680101913107716.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/kh-an-trai-cay-vita-pura-1797923945008405026820-49-0-468-800-crop-17979239680101913107716.jpg"
  },
  {
   "id": "7a88c54079078088",
@@ -3769,7 +3808,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/anh-bia-chung-khoan-2026-17979280682331007404980-0-0-804-1536-crop-17979280720871485678576.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/anh-bia-chung-khoan-2026-17979280682331007404980-0-0-804-1536-crop-17979280720871485678576.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/anh-bia-chung-khoan-2026-17979280682331007404980-0-0-804-1536-crop-17979280720871485678576.jpg"
  },
  {
   "id": "89a89036fab507d6",
@@ -3882,7 +3922,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHjTtSdLtvZQ_Cm_56Rfq9ASmG-pLxvfu33H7Hxz-PF1gb7Piv_jJz1In5vLQSmYA5UtOPvh90XLtgU3Vjp6NDFf8drpcuQn0iss07IFr-HEtRuEjwDbC_LdgAe8JAvTTxJ9jryn3pi46BXYXZAokZFQ/1797905805977-5537043716843027267-g8009569652414408883-85a3faa870970ab7749bed98e6b4fd1d.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHjTtSdLtvZQ_Cm_56Rfq9ASmG-pLxvfu33H7Hxz-PF1gb7Piv_jJz1In5vLQSmYA5UtOPvh90XLtgU3Vjp6NDFf8drpcuQn0iss07IFr-HEtRuEjwDbC_LdgAe8JAvTTxJ9jryn3pi46BXYXZAokZFQ/1797905805977-5537043716843027267-g8009569652414408883-85a3faa870970ab7749bed98e6b4fd1d.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHjTtSdLtvZQ_Cm_56Rfq9ASmG-pLxvfu33H7Hxz-PF1gb7Piv_jJz1In5vLQSmYA5UtOPvh90XLtgU3Vjp6NDFf8drpcuQn0iss07IFr-HEtRuEjwDbC_LdgAe8JAvTTxJ9jryn3pi46BXYXZAokZFQ/1797905805977-5537043716843027267-g8009569652414408883-85a3faa870970ab7749bed98e6b4fd1d.jpg.webp"
  },
  {
   "id": "3abb9b507472b973",
@@ -3906,7 +3947,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-17979337432482055466824288530363592341489461183749b49d96fc8dca7a5e4431670d3471ea90-1797933763313790890751-366-0-1706-2560-crop-1797933964160119429278.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-17979337432482055466824288530363592341489461183749b49d96fc8dca7a5e4431670d3471ea90-1797933763313790890751-366-0-1706-2560-crop-1797933964160119429278.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-17979337432482055466824288530363592341489461183749b49d96fc8dca7a5e4431670d3471ea90-1797933763313790890751-366-0-1706-2560-crop-1797933964160119429278.jpg"
  },
  {
   "id": "72e85580778f6bd0",
@@ -3929,7 +3971,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://i2-vnexpress.vnecdn.net/2026/12/22/img0332jpg-1797933837-8251-1797934030.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jwhLy-HlXoaADMwokRCrwQ"
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/22/img0332jpg-1797933837-8251-1797934030.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jwhLy-HlXoaADMwokRCrwQ",
+  "image_small": "https://i2-vnexpress.vnecdn.net/2026/12/22/img0332jpg-1797933837-8251-1797934030.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jwhLy-HlXoaADMwokRCrwQ"
  },
  {
   "id": "e45b6970e56e25d1",
@@ -3951,7 +3994,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-banh-chung1-1770277098413598783556-1797932504463629812147-20-0-1360-2560-crop-1797932721297147700212.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-banh-chung1-1770277098413598783556-1797932504463629812147-20-0-1360-2560-crop-1797932721297147700212.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-banh-chung1-1770277098413598783556-1797932504463629812147-20-0-1360-2560-crop-1797932721297147700212.jpg"
  },
  {
   "id": "ce1d21a864bb1ac4",
@@ -3974,7 +4018,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHmI5tCSgntRLa2EAOGZYO8In3VTcHSmlvD5R6KGb4d4d27a6Xa_HYddxLXfrm2d0eLUyKnDEvbhYv3AxltxGUio/ttxvn-chung-khoan-viet-nam-0502.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHmI5tCSgntRLa2EAOGZYO8In3VTcHSmlvD5R6KGb4d4d27a6Xa_HYddxLXfrm2d0eLUyKnDEvbhYv3AxltxGUio/ttxvn-chung-khoan-viet-nam-0502.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHmI5tCSgntRLa2EAOGZYO8In3VTcHSmlvD5R6KGb4d4d27a6Xa_HYddxLXfrm2d0eLUyKnDEvbhYv3AxltxGUio/ttxvn-chung-khoan-viet-nam-0502.jpg.webp"
  },
  {
   "id": "841435c16bb6a1e5",
@@ -4132,7 +4177,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-lai-suat-tiet-kiem-con-o-muc-caoanh-ngoc-thang-17827438697721548081334-17979309433651552214028-107-0-1707-2560-crop-17979309523931887473226.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-lai-suat-tiet-kiem-con-o-muc-caoanh-ngoc-thang-17827438697721548081334-17979309433651552214028-107-0-1707-2560-crop-17979309523931887473226.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-lai-suat-tiet-kiem-con-o-muc-caoanh-ngoc-thang-17827438697721548081334-17979309433651552214028-107-0-1707-2560-crop-17979309523931887473226.jpg"
  },
  {
   "id": "4571b06ec876f781",
@@ -4350,7 +4396,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/8a0f002a-fdeb-11f1-a4ef-dda51d11c6f2/w:1280/p:16x9/Dune-China.jpg"
+  "image": "https://s.france24.com/media/display/8a0f002a-fdeb-11f1-a4ef-dda51d11c6f2/w:1280/p:16x9/Dune-China.jpg",
+  "image_small": "https://s.france24.com/media/display/8a0f002a-fdeb-11f1-a4ef-dda51d11c6f2/w:480/p:16x9/Dune-China.jpg"
  },
  {
   "id": "37324b4be1714316",
@@ -4410,7 +4457,8 @@
   "focus": false,
   "story": "Thương mại Mỹ – Trung",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/8adbd728-fde4-11f1-8c68-dda51d11c6f2/w:1280/p:16x9/EN-20261222-091102-091552-CS.jpg"
+  "image": "https://s.france24.com/media/display/8adbd728-fde4-11f1-8c68-dda51d11c6f2/w:1280/p:16x9/EN-20261222-091102-091552-CS.jpg",
+  "image_small": "https://s.france24.com/media/display/8adbd728-fde4-11f1-8c68-dda51d11c6f2/w:480/p:16x9/EN-20261222-091102-091552-CS.jpg"
  },
  {
   "id": "69746967fb3b7124",
@@ -4455,7 +4503,8 @@
   "focus": false,
   "story": "Vụ nổ cảng Beirut",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/d94879a4-fde7-11f1-b377-93f4f5b28d02/w:1280/p:16x9/EN-20261222-090429-090627-CS.jpg"
+  "image": "https://s.france24.com/media/display/d94879a4-fde7-11f1-b377-93f4f5b28d02/w:1280/p:16x9/EN-20261222-090429-090627-CS.jpg",
+  "image_small": "https://s.france24.com/media/display/d94879a4-fde7-11f1-b377-93f4f5b28d02/w:480/p:16x9/EN-20261222-090429-090627-CS.jpg"
  },
  {
   "id": "2c85de9fd21be520",
@@ -4579,7 +4628,8 @@
   "focus": false,
   "story": "Vụ án Công ty Việt Trung",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmE2mwxpunC_qqrp4P1CXbKdUdfUZzb3Iu5oO_wQ5RrQVMs8SKFOcpnCXNfe_jJJhmkYuPecY9KBjTUOiWjiB-kQ-1_awJeMFwpfYUcaGwyNKuY-RTsqgOGeMcEaWSK0UYoAqm3Fq_GsLvT0QJl9I97y/ttxvn_ket-thuc-phien-so-tham-vu-an-khai-thac-va-tieu-thu-trai-phep-quang-apatit-tai-lao-cai-7401837.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmE2mwxpunC_qqrp4P1CXbKdUdfUZzb3Iu5oO_wQ5RrQVMs8SKFOcpnCXNfe_jJJhmkYuPecY9KBjTUOiWjiB-kQ-1_awJeMFwpfYUcaGwyNKuY-RTsqgOGeMcEaWSK0UYoAqm3Fq_GsLvT0QJl9I97y/ttxvn_ket-thuc-phien-so-tham-vu-an-khai-thac-va-tieu-thu-trai-phep-quang-apatit-tai-lao-cai-7401837.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmE2mwxpunC_qqrp4P1CXbKdUdfUZzb3Iu5oO_wQ5RrQVMs8SKFOcpnCXNfe_jJJhmkYuPecY9KBjTUOiWjiB-kQ-1_awJeMFwpfYUcaGwyNKuY-RTsqgOGeMcEaWSK0UYoAqm3Fq_GsLvT0QJl9I97y/ttxvn_ket-thuc-phien-so-tham-vu-an-khai-thac-va-tieu-thu-trai-phep-quang-apatit-tai-lao-cai-7401837.jpg.webp"
  },
  {
   "id": "7b107f4752788cce",
@@ -4625,7 +4675,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/veam-tong-cong-ty-may-nong-nghiep-17979269919151158431138-283-44-1040-1255-crop-17979270623241914041241.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/veam-tong-cong-ty-may-nong-nghiep-17979269919151158431138-283-44-1040-1255-crop-17979270623241914041241.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/veam-tong-cong-ty-may-nong-nghiep-17979269919151158431138-283-44-1040-1255-crop-17979270623241914041241.jpg"
  },
  {
   "id": "238c042642c07810",
@@ -4716,7 +4767,8 @@
   "image_by": {
    "source_id": "vietnamplus",
    "url": "https://www.vietnamplus.vn/xung-dot-tai-trung-dong-nhieu-tau-cho-dau-bi-tan-cong-tai-vung-vinh-post1156234.vnp"
-  }
+  },
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHmucNdOO30kJplhsM3vUu5SONhIJIicMCF9MtEBXmEeYb8bO8z34RfszYDh6e6gtxw/ttxvn-tau-hang.jpg.webp"
  },
  {
   "id": "b5f1173cce644443",
@@ -5006,7 +5058,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imgopt.asahi.com/ogp/AS20261222003293_comm.jpg"
+  "image": "https://imgopt.asahi.com/ogp/AS20261222003293_comm.jpg",
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261222003293_comm.jpg"
  },
  {
   "id": "764f9de1d2245cdd",
@@ -5192,7 +5245,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-1-17979101604841916154468-177-0-847-1280-crop-1797910199468949996341-17979102094831263489460.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-1-17979101604841916154468-177-0-847-1280-crop-1797910199468949996341-17979102094831263489460.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-1-17979101604841916154468-177-0-847-1280-crop-1797910199468949996341-17979102094831263489460.jpg"
  },
  {
   "id": "9458b933aa493201",
@@ -5288,7 +5342,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/6-1796526835463254867722-540-0-3706-6048-crop-17979206655401337184118.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/6-1796526835463254867722-540-0-3706-6048-crop-17979206655401337184118.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/6-1796526835463254867722-540-0-3706-6048-crop-17979206655401337184118.jpg"
  },
  {
   "id": "05795ded9894a8d9",
@@ -5317,7 +5372,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/2af5d472-36a9-4aa7-b499-11f36362a09172b487a9-17979241111371961971337-106-0-494-741-crop-1797924402722190041050.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/2af5d472-36a9-4aa7-b499-11f36362a09172b487a9-17979241111371961971337-106-0-494-741-crop-1797924402722190041050.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/2af5d472-36a9-4aa7-b499-11f36362a09172b487a9-17979241111371961971337-106-0-494-741-crop-1797924402722190041050.jpg"
  },
  {
   "id": "5345c9a096f12cde",
@@ -5363,7 +5419,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/nh1badc8-17979222541421138953604-192-0-1030-1600-crop-17979225170451423783620.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/nh1badc8-17979222541421138953604-192-0-1030-1600-crop-17979225170451423783620.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/nh1badc8-17979222541421138953604-192-0-1030-1600-crop-17979225170451423783620.jpg"
  },
  {
   "id": "c236db5e6ac5798d",
@@ -5387,7 +5444,8 @@
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RMKTIaBhyjgHT3LvC8pYo3D2cheH4KvbEUDVfYTqu7lruQLyjzn374ape_FBRfqDLY/ttxvn_thi-truong-nang-luong-2212.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RMKTIaBhyjgHT3LvC8pYo3D2cheH4KvbEUDVfYTqu7lruQLyjzn374ape_FBRfqDLY/ttxvn_thi-truong-nang-luong-2212.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RMKTIaBhyjgHT3LvC8pYo3D2cheH4KvbEUDVfYTqu7lruQLyjzn374ape_FBRfqDLY/ttxvn_thi-truong-nang-luong-2212.jpg.webp"
  },
  {
   "id": "1154b0f0c1943742",
@@ -5455,7 +5513,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/179792412325521083192958234499763391844109633848810f9d66e4aee4056e72e6ea58fd77d786-17979243804211019371372-235-0-1215-1872-crop-1797924535813415824040.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/179792412325521083192958234499763391844109633848810f9d66e4aee4056e72e6ea58fd77d786-17979243804211019371372-235-0-1215-1872-crop-1797924535813415824040.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/179792412325521083192958234499763391844109633848810f9d66e4aee4056e72e6ea58fd77d786-17979243804211019371372-235-0-1215-1872-crop-1797924535813415824040.jpg"
  },
  {
   "id": "3a2acdb61ae48034",
@@ -5604,7 +5663,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-1-17860932960342636903-17956790695251310698503-1797916438178432719501-0-0-941-1506-crop-17979239434321667740395-1797923951810922568935.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-1-17860932960342636903-17956790695251310698503-1797916438178432719501-0-0-941-1506-crop-17979239434321667740395-1797923951810922568935.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-1-17860932960342636903-17956790695251310698503-1797916438178432719501-0-0-941-1506-crop-17979239434321667740395-1797923951810922568935.jpg"
  },
  {
   "id": "e76bae6f3722a66f",
@@ -5679,7 +5739,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-1781700111060439928903814054426439928903814054426o-17979223265881878680820-0-208-1440-2512-crop-17979224018631207947973.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-1781700111060439928903814054426439928903814054426o-17979223265881878680820-0-208-1440-2512-crop-17979224018631207947973.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-1781700111060439928903814054426439928903814054426o-17979223265881878680820-0-208-1440-2512-crop-17979224018631207947973.jpg"
  },
  {
   "id": "1d71ebf53e547a28",
@@ -5703,7 +5764,8 @@
   "focus": false,
   "story": "Thuế quan Mỹ",
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/khu-cong-nghiep-bien-hoa-2-anh-le-lam-6-17979242766421875517361-0-0-1250-2000-crop-17979242839521198503884.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/khu-cong-nghiep-bien-hoa-2-anh-le-lam-6-17979242766421875517361-0-0-1250-2000-crop-17979242839521198503884.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/khu-cong-nghiep-bien-hoa-2-anh-le-lam-6-17979242766421875517361-0-0-1250-2000-crop-17979242839521198503884.jpg"
  },
  {
   "id": "ea058d43b887087f",
@@ -5985,7 +6047,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/anh-chup-man-hinh-2026-12-22-134930-86015932431341891903954-05613030353451064681485.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/anh-chup-man-hinh-2026-12-22-134930-86015932431341891903954-05613030353451064681485.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/anh-chup-man-hinh-2026-12-22-134930-86015932431341891903954-05613030353451064681485.png"
  },
  {
   "id": "bb338f9b6558f81b",
@@ -6008,7 +6071,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-35237236001413865818220-53418025192239361496256.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-35237236001413865818220-53418025192239361496256.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-35237236001413865818220-53418025192239361496256.png"
  },
  {
   "id": "49393a6ea85fb79e",
@@ -6032,7 +6096,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/1797862352577-1770695451260708159-1594924931998243727-943417e957a83a2cb9016fb5f37ec6ae-32067903466105669803423-76551076689862981445921.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/1797862352577-1770695451260708159-1594924931998243727-943417e957a83a2cb9016fb5f37ec6ae-32067903466105669803423-76551076689862981445921.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/1797862352577-1770695451260708159-1594924931998243727-943417e957a83a2cb9016fb5f37ec6ae-32067903466105669803423-76551076689862981445921.jpg"
  },
  {
   "id": "bea55e4e97d5c0ef",
@@ -6192,7 +6257,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqfSucpnBwns-lyx6COZojjFT_CW1oQ5I-BR6kZVAjsXwE_N33-275f6DTPPDnboh07dcpzhkOkw1VZfJIrGWjg/bao-duong-may-bay-vietnam-airlines-0610.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqfSucpnBwns-lyx6COZojjFT_CW1oQ5I-BR6kZVAjsXwE_N33-275f6DTPPDnboh07dcpzhkOkw1VZfJIrGWjg/bao-duong-may-bay-vietnam-airlines-0610.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqfSucpnBwns-lyx6COZojjFT_CW1oQ5I-BR6kZVAjsXwE_N33-275f6DTPPDnboh07dcpzhkOkw1VZfJIrGWjg/bao-duong-may-bay-vietnam-airlines-0610.jpg.webp"
  },
  {
   "id": "fddae0706a91496c",
@@ -6215,7 +6281,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-img6609-17979211075351804541856-28-0-1278-2000-crop-1797922594762688822148.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-img6609-17979211075351804541856-28-0-1278-2000-crop-1797922594762688822148.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-img6609-17979211075351804541856-28-0-1278-2000-crop-1797922594762688822148.jpeg"
  },
  {
   "id": "6f1d30bf28390392",
@@ -6279,7 +6346,8 @@
   "image_by": {
    "source_id": "france24",
    "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
-  }
+  },
+  "image_small": "https://s.france24.com/media/display/215ec0e0-fde8-11f1-9ea2-93f4f5b28d02/w:480/p:16x9/EN-20261222-090659-090855-CS.jpg"
  },
  {
   "id": "387b561b6f8d3df4",
@@ -6524,7 +6592,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/edit-4-17921154317261746811978-94-0-1694-2560-crop-17979201833451244575320.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/edit-4-17921154317261746811978-94-0-1694-2560-crop-17979201833451244575320.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/edit-4-17921154317261746811978-94-0-1694-2560-crop-17979201833451244575320.jpeg"
  },
  {
   "id": "390818c053e86e69",
@@ -6613,7 +6682,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497017.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497017.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497017.jpg"
  },
  {
   "id": "e8c4a9a09eaf6ad7",
@@ -6637,7 +6707,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/pho-wall-khoi-sac-sau-tin-ngung-ban-09860934906450519997728-96287485845410108849978.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/pho-wall-khoi-sac-sau-tin-ngung-ban-09860934906450519997728-96287485845410108849978.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/pho-wall-khoi-sac-sau-tin-ngung-ban-09860934906450519997728-96287485845410108849978.jpg"
  },
  {
   "id": "49a3d833fb71ad7f",
@@ -6660,7 +6731,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-75290478189956820921580.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-75290478189956820921580.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-75290478189956820921580.png"
  },
  {
   "id": "8f82bfae2b21a27d",
@@ -6683,7 +6755,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-87917893519936053616881-08964339353168298513603.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-87917893519936053616881-08964339353168298513603.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-87917893519936053616881-08964339353168298513603.png"
  },
  {
   "id": "55659966a9b319ee",
@@ -6705,7 +6778,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/tien-06375796767491981575989-38828364297895357863152.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/tien-06375796767491981575989-38828364297895357863152.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/tien-06375796767491981575989-38828364297895357863152.png"
  },
  {
   "id": "8cc5a92e77149bc5",
@@ -6728,7 +6802,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/cong-an-202530-1797911570657860725925-439-406-1263-1980-crop-1797911686970918185717.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/cong-an-202530-1797911570657860725925-439-406-1263-1980-crop-1797911686970918185717.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/cong-an-202530-1797911570657860725925-439-406-1263-1980-crop-1797911686970918185717.jpg"
  },
  {
   "id": "295b81c504676631",
@@ -6773,7 +6848,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-179-0-1032-1630-crop-17979081291491781778524.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-179-0-1032-1630-crop-17979081291491781778524.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/17979080551861941912619438373494191054179184037807d4f3c254877f145df5d2adfb918c0f8-1797908113716690415975-179-0-1032-1630-crop-17979081291491781778524.jpg"
  },
  {
   "id": "58ffc71dd6d695ba",
@@ -6796,7 +6872,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/6bea4c8f-2ee7-4e01-a1d8-90eb078a5f5a-1797915951875163171932-94-0-1434-2560-crop-1797916896716648945515-0-237-797-1760-crop-17979197813651420540697.jpeg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/6bea4c8f-2ee7-4e01-a1d8-90eb078a5f5a-1797915951875163171932-94-0-1434-2560-crop-1797916896716648945515-0-237-797-1760-crop-17979197813651420540697.jpeg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/6bea4c8f-2ee7-4e01-a1d8-90eb078a5f5a-1797915951875163171932-94-0-1434-2560-crop-1797916896716648945515-0-237-797-1760-crop-17979197813651420540697.jpeg"
  },
  {
   "id": "ebfbeed690f21ba8",
@@ -6820,7 +6897,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F5%2F5%2F5%2F13645555-4-eng-GB%2F2c7bb52efc32-1g.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630"
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F5%2F5%2F5%2F13645555-4-eng-GB%2F2c7bb52efc32-1g.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_small": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F5%2F5%2F5%2F5%2F13645555-4-eng-GB%2F2c7bb52efc32-1g.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630"
  },
  {
   "id": "ae71eb6e4b8a66c5",
@@ -6872,7 +6950,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/edit-17979167165132700289997217539068g87450190500451575147a22adfd8eee242e30de3f706f70419-17979181860091579544094-320-0-1920-2560-crop-179791839013039664211.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/edit-17979167165132700289997217539068g87450190500451575147a22adfd8eee242e30de3f706f70419-17979181860091579544094-320-0-1920-2560-crop-179791839013039664211.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/edit-17979167165132700289997217539068g87450190500451575147a22adfd8eee242e30de3f706f70419-17979181860091579544094-320-0-1920-2560-crop-179791839013039664211.jpeg"
  },
  {
   "id": "9d8d2c9951c00a10",
@@ -6974,7 +7053,8 @@
   "focus": false,
   "story": "Xung đột Saudi – Houthi",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RPtN70QNo4uTdLLntAQHGm4i6JnYrARVwmhywYEbANBIusTN5ItpX2PScAMIqacj6Y/ttxvn_my-saudi-arabia-quoc-phong-2212.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RPtN70QNo4uTdLLntAQHGm4i6JnYrARVwmhywYEbANBIusTN5ItpX2PScAMIqacj6Y/ttxvn_my-saudi-arabia-quoc-phong-2212.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RPtN70QNo4uTdLLntAQHGm4i6JnYrARVwmhywYEbANBIusTN5ItpX2PScAMIqacj6Y/ttxvn_my-saudi-arabia-quoc-phong-2212.jpg.webp"
  },
  {
   "id": "0ea7ee0a1351e27f",
@@ -6997,7 +7077,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/nut-giao-nguyen-huu-tho-2-17979150477431743931410-0-105-701-1227-crop-179791531993789980507.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/nut-giao-nguyen-huu-tho-2-17979150477431743931410-0-105-701-1227-crop-179791531993789980507.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/nut-giao-nguyen-huu-tho-2-17979150477431743931410-0-105-701-1227-crop-179791531993789980507.jpg"
  },
  {
   "id": "b6950ab2dc69ef3b",
@@ -7036,7 +7117,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-ale7061-17979172970041660915216-107-0-1707-2560-crop-17979179023061817862762.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-ale7061-17979172970041660915216-107-0-1707-2560-crop-17979179023061817862762.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-ale7061-17979172970041660915216-107-0-1707-2560-crop-17979179023061817862762.jpg"
  },
  {
   "id": "db35ec85bb693c10",
@@ -7333,7 +7415,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/dbbq-70842215704056530709718-91915725609002325065723.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/dbbq-70842215704056530709718-91915725609002325065723.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/dbbq-70842215704056530709718-91915725609002325065723.jpg"
  },
  {
   "id": "cbfc8993c34101e9",
@@ -7357,7 +7440,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/vsip-2-27168266708582766974334-03431737467818806788752.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/vsip-2-27168266708582766974334-03431737467818806788752.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/vsip-2-27168266708582766974334-03431737467818806788752.png"
  },
  {
   "id": "3c6b5fadc487f4a1",
@@ -7403,7 +7487,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/honda-1-17979105906591297437154-291-0-1363-2048-crop-17979106908261137487765.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/honda-1-17979105906591297437154-291-0-1363-2048-crop-17979106908261137487765.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/honda-1-17979105906591297437154-291-0-1363-2048-crop-17979106908261137487765.jpg"
  },
  {
   "id": "31f0d86e112320a6",
@@ -7427,7 +7512,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/xet-xu-canh-sat-dak-lak-edit-17979123358901108119994-0-462-795-1981-crop-17979124116532082725833.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/xet-xu-canh-sat-dak-lak-edit-17979123358901108119994-0-462-795-1981-crop-17979124116532082725833.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/xet-xu-canh-sat-dak-lak-edit-17979123358901108119994-0-462-795-1981-crop-17979124116532082725833.jpg"
  },
  {
   "id": "f74ad7a9ca9db465",
@@ -7493,7 +7579,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/nha-o-cho-thue-17822193351651782000896-80-0-1280-1920-crop-1797915973545775349763.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/nha-o-cho-thue-17822193351651782000896-80-0-1280-1920-crop-1797915973545775349763.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/nha-o-cho-thue-17822193351651782000896-80-0-1280-1920-crop-1797915973545775349763.jpg"
  },
  {
   "id": "1bebf9ce0290ebf1",
@@ -7605,7 +7692,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvi__AANyVbGotREpU59VseWVK-0hxFkK72VFtX0C3nc-B1z8IC7_d8FClKJwG5XvHV76og57SKUixZXGusz_bM-vjueaGXaXgaQSojD4Aj3pF3gt-QktNJP9-TViX7eeZ9RYalBjWH-zTR2QfG6AlC3PY8q_zS_r33V4id2lC3j/ttxvn_thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-5.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvi__AANyVbGotREpU59VseWVK-0hxFkK72VFtX0C3nc-B1z8IC7_d8FClKJwG5XvHV76og57SKUixZXGusz_bM-vjueaGXaXgaQSojD4Aj3pF3gt-QktNJP9-TViX7eeZ9RYalBjWH-zTR2QfG6AlC3PY8q_zS_r33V4id2lC3j/ttxvn_thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-5.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvi__AANyVbGotREpU59VseWVK-0hxFkK72VFtX0C3nc-B1z8IC7_d8FClKJwG5XvHV76og57SKUixZXGusz_bM-vjueaGXaXgaQSojD4Aj3pF3gt-QktNJP9-TViX7eeZ9RYalBjWH-zTR2QfG6AlC3PY8q_zS_r33V4id2lC3j/ttxvn_thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-5.jpg.webp"
  },
  {
   "id": "980374998e65c035",
@@ -7649,7 +7737,8 @@
   "focus": false,
   "story": "Quan hệ Mỹ – Hàn",
   "perspectives": null,
-  "image": "https://img4.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222004351315_01_i_P4.jpg"
+  "image": "https://img4.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222004351315_01_i_P4.jpg",
+  "image_small": "https://img4.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222004351315_01_i_P4.jpg"
  },
  {
   "id": "4addd4cb6021ebbc",
@@ -7914,7 +8003,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrVz3kwXcVQ1VhdrpgtnZBOekC_xfs7TqUZF1JgCR5KchxXqv9wRIWRiZmJEDnHdug/bia-podcast-ban-th.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrVz3kwXcVQ1VhdrpgtnZBOekC_xfs7TqUZF1JgCR5KchxXqv9wRIWRiZmJEDnHdug/bia-podcast-ban-th.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrVz3kwXcVQ1VhdrpgtnZBOekC_xfs7TqUZF1JgCR5KchxXqv9wRIWRiZmJEDnHdug/bia-podcast-ban-th.jpg.webp"
  },
  {
   "id": "940455ac87905bd2",
@@ -8070,7 +8160,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrt6S056W41I8DsdmoTIQYzLmQenps6OSYVfFoikVv5kAgYU6foUN5MIVJn1harytwIQqM8COVO9aOFXmjIXi69DLiKbsB4rcd2aHg_AIReDDpobPzgdRaVMdu0zthMh1SqckWxcjBNeMSooO6jkBQbBzbV_65Aa6oaOVuikAjVqcw/ttxvn_2112-potal-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrt6S056W41I8DsdmoTIQYzLmQenps6OSYVfFoikVv5kAgYU6foUN5MIVJn1harytwIQqM8COVO9aOFXmjIXi69DLiKbsB4rcd2aHg_AIReDDpobPzgdRaVMdu0zthMh1SqckWxcjBNeMSooO6jkBQbBzbV_65Aa6oaOVuikAjVqcw/ttxvn_2112-potal-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrt6S056W41I8DsdmoTIQYzLmQenps6OSYVfFoikVv5kAgYU6foUN5MIVJn1harytwIQqM8COVO9aOFXmjIXi69DLiKbsB4rcd2aHg_AIReDDpobPzgdRaVMdu0zthMh1SqckWxcjBNeMSooO6jkBQbBzbV_65Aa6oaOVuikAjVqcw/ttxvn_2112-potal-thu-tuong-le-minh-hung-hoi-kien-chu-tich-chinh-hiep-toan-quoc-trung-quoc-vuong-ho-ninh-6.jpg.webp"
  },
  {
   "id": "b08e4e81e35cef06",
@@ -8160,7 +8251,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-104625-92104269821217363237898-50781014259928275662075.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-104625-92104269821217363237898-50781014259928275662075.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-104625-92104269821217363237898-50781014259928275662075.png"
  },
  {
   "id": "492d2e68e48853da",
@@ -8183,7 +8275,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-102639-77352417488770760502338-65608641689643965245780.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-102639-77352417488770760502338-65608641689643965245780.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-102639-77352417488770760502338-65608641689643965245780.png"
  },
  {
   "id": "ae2c50571573a753",
@@ -8206,7 +8299,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-dien-gio-4-nguyen-nga-17918019267811373706179-17979052122441437500132-151-0-949-1276-crop-17979055998871623742531.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-dien-gio-4-nguyen-nga-17918019267811373706179-17979052122441437500132-151-0-949-1276-crop-17979055998871623742531.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-dien-gio-4-nguyen-nga-17918019267811373706179-17979052122441437500132-151-0-949-1276-crop-17979055998871623742531.jpg"
  },
  {
   "id": "a63a844091194e43",
@@ -8677,7 +8771,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-dji202612211443260436d-1797900653230187573643-148-0-1488-2560-crop-1797902463566346755445.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-dji202612211443260436d-1797900653230187573643-148-0-1488-2560-crop-1797902463566346755445.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-dji202612211443260436d-1797900653230187573643-148-0-1488-2560-crop-1797902463566346755445.jpg"
  },
  {
   "id": "06bd4d09949c1b39",
@@ -8723,7 +8818,8 @@
   "focus": false,
   "story": "Quan hệ Mỹ – Hàn",
   "perspectives": null,
-  "image": "https://img6.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222004300315_01_i_P4.jpg"
+  "image": "https://img6.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222004300315_01_i_P4.jpg",
+  "image_small": "https://img6.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222004300315_01_i_P4.jpg"
  },
  {
   "id": "daa82169b930ad28",
@@ -8768,7 +8864,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsNXAkGbgfVwXdJW7IJyvTYrqbI3p-Gpx1d_o5aOYrkNdVx_gZHSB8PPt3q7R-kjMQ/ttxvn_dien-gio-ca-mau.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsNXAkGbgfVwXdJW7IJyvTYrqbI3p-Gpx1d_o5aOYrkNdVx_gZHSB8PPt3q7R-kjMQ/ttxvn_dien-gio-ca-mau.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsNXAkGbgfVwXdJW7IJyvTYrqbI3p-Gpx1d_o5aOYrkNdVx_gZHSB8PPt3q7R-kjMQ/ttxvn_dien-gio-ca-mau.jpg.webp"
  },
  {
   "id": "c95fda31fb4bd50a",
@@ -8955,7 +9052,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/tach-lich-su--ia-li-hoc-sinh-65905010653869921567400-37967855461413694231475.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/tach-lich-su--ia-li-hoc-sinh-65905010653869921567400-37967855461413694231475.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/tach-lich-su--ia-li-hoc-sinh-65905010653869921567400-37967855461413694231475.jpg"
  },
  {
   "id": "553f55f531ca6ebf",
@@ -8984,7 +9082,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/qd-thue-coso14-41-1795479586584644333825-17954888760841688266269-207-0-1254-2000-crop-17979009696011625740624.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/qd-thue-coso14-41-1795479586584644333825-17954888760841688266269-207-0-1254-2000-crop-17979009696011625740624.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/qd-thue-coso14-41-1795479586584644333825-17954888760841688266269-207-0-1254-2000-crop-17979009696011625740624.jpg"
  },
  {
   "id": "471116348b9fc978",
@@ -9007,7 +9106,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/qdi0792-1797901811113126791146-99-0-1439-2560-crop-1797902117027348553687.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/qdi0792-1797901811113126791146-99-0-1439-2560-crop-1797902117027348553687.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/qdi0792-1797901811113126791146-99-0-1439-2560-crop-1797902117027348553687.jpg"
  },
  {
   "id": "6d4f0bb807246618",
@@ -9036,7 +9136,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/bv-bach-mai-dot-quy-edit-17979013368551496437272-734-0-1504-1471-crop-1797901486508125875641.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/bv-bach-mai-dot-quy-edit-17979013368551496437272-734-0-1504-1471-crop-1797901486508125875641.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/bv-bach-mai-dot-quy-edit-17979013368551496437272-734-0-1504-1471-crop-1797901486508125875641.jpg"
  },
  {
   "id": "18cdd04d11f26dae",
@@ -9059,7 +9160,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/tuong-hieu-nam-tran-17974046785431413235014-263-0-1310-2000-crop-1797405440063957733860.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/16/tuong-hieu-nam-tran-17974046785431413235014-263-0-1310-2000-crop-1797405440063957733860.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/16/tuong-hieu-nam-tran-17974046785431413235014-263-0-1310-2000-crop-1797405440063957733860.jpg"
  },
  {
   "id": "aa6af5dfd88d4e31",
@@ -9324,7 +9426,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/edit-2612-2-1797903766025266586226-259-0-1859-2560-crop-179790382321871988996.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/edit-2612-2-1797903766025266586226-259-0-1859-2560-crop-179790382321871988996.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/edit-2612-2-1797903766025266586226-259-0-1859-2560-crop-179790382321871988996.jpeg"
  },
  {
   "id": "6088577f6783e7e9",
@@ -9483,7 +9586,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-do-la-2024-moi-cua-ngoc-thang-1768267133586730431781-17979029753111784633231-88-0-1417-2126-crop-17979029988354794370.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-do-la-2024-moi-cua-ngoc-thang-1768267133586730431781-17979029753111784633231-88-0-1417-2126-crop-17979029988354794370.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-do-la-2024-moi-cua-ngoc-thang-1768267133586730431781-17979029753111784633231-88-0-1417-2126-crop-17979029988354794370.jpg"
  },
  {
   "id": "3d0bc32d47b5a20f",
@@ -9607,7 +9711,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/anh-chup-man-hinh-2026-12-21-204655-18181951229528007343662-83064668301803976976382.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/anh-chup-man-hinh-2026-12-21-204655-18181951229528007343662-83064668301803976976382.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/anh-chup-man-hinh-2026-12-21-204655-18181951229528007343662-83064668301803976976382.png"
  },
  {
   "id": "dc7d1b44d11f91a7",
@@ -9652,7 +9757,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-dot-quy-2-17979002614691774209234-17979002826932084091767-83-0-1333-2000-crop-1797900294307963628026.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-dot-quy-2-17979002614691774209234-17979002826932084091767-83-0-1333-2000-crop-1797900294307963628026.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-dot-quy-2-17979002614691774209234-17979002826932084091767-83-0-1333-2000-crop-1797900294307963628026.jpg"
  },
  {
   "id": "5fefd4f58dfb6004",
@@ -9675,7 +9781,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-14566-17978999919361024228625-91-0-1341-2000-crop-1797900036083209828844.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-14566-17978999919361024228625-91-0-1341-2000-crop-1797900036083209828844.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-14566-17978999919361024228625-91-0-1341-2000-crop-1797900036083209828844.jpg"
  },
  {
   "id": "b9078564cc6b5b12",
@@ -9832,7 +9939,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/21122026tongketevn3-1797844707971655612428-91-0-1163-2048-crop-17978448514251553537904.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/21122026tongketevn3-1797844707971655612428-91-0-1163-2048-crop-17978448514251553537904.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/21/21122026tongketevn3-1797844707971655612428-91-0-1163-2048-crop-17978448514251553537904.jpg"
  },
  {
   "id": "e1ce10c71a99f08d",
@@ -9854,7 +9962,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imgopt.asahi.com/ogp/AS20261221003754_comm.jpg"
+  "image": "https://imgopt.asahi.com/ogp/AS20261221003754_comm.jpg",
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261221003754_comm.jpg"
  },
  {
   "id": "e7b0705ede14c359",
@@ -10120,7 +10229,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/014214536239946960201821453623994696020188f20795c85ca118ff93f4ca0caf295f7-1797896090063771593628-1797897513648226337717-560-214-1531-2068-crop-17978975634491220084276.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/014214536239946960201821453623994696020188f20795c85ca118ff93f4ca0caf295f7-1797896090063771593628-1797897513648226337717-560-214-1531-2068-crop-17978975634491220084276.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/21/014214536239946960201821453623994696020188f20795c85ca118ff93f4ca0caf295f7-1797896090063771593628-1797897513648226337717-560-214-1531-2068-crop-17978975634491220084276.jpg"
  },
  {
   "id": "84f9413bc554c2d0",
@@ -10200,7 +10310,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/6382131981-17772664491861217696941-17849055020201632635008-1793460281873932215133-17934892419962099895296-179786663625418669-94-0-476-730-crop-17978667026821133463723.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/6382131981-17772664491861217696941-17849055020201632635008-1793460281873932215133-17934892419962099895296-179786663625418669-94-0-476-730-crop-17978667026821133463723.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/21/6382131981-17772664491861217696941-17849055020201632635008-1793460281873932215133-17934892419962099895296-179786663625418669-94-0-476-730-crop-17978667026821133463723.jpg"
  },
  {
   "id": "79f56cbb2517b0dc",
@@ -10224,7 +10335,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/ret-nam-tran-3-1797843458625454981562-332-135-1385-2147-crop-1797845752715406237651.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/ret-nam-tran-3-1797843458625454981562-332-135-1385-2147-crop-1797845752715406237651.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/21/ret-nam-tran-3-1797843458625454981562-332-135-1385-2147-crop-1797845752715406237651.jpg"
  },
  {
   "id": "cfbb959081b408f0",
@@ -10583,7 +10695,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbrnYRTxe1XEusNwXig9vDsPk6oss05GYV1b806TGOQHJd-v_eIeV2Z8jRF1Q57_3BMdF1BY2aWdTiEQDdtBxUxF/360.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbrnYRTxe1XEusNwXig9vDsPk6oss05GYV1b806TGOQHJd-v_eIeV2Z8jRF1Q57_3BMdF1BY2aWdTiEQDdtBxUxF/360.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbrnYRTxe1XEusNwXig9vDsPk6oss05GYV1b806TGOQHJd-v_eIeV2Z8jRF1Q57_3BMdF1BY2aWdTiEQDdtBxUxF/360.jpg.webp"
  },
  {
   "id": "f0a527351a64779f",
@@ -10629,7 +10742,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/thuoc-53750329196853456202273-26581675626693429428904-22240208417583283343240.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/thuoc-53750329196853456202273-26581675626693429428904-22240208417583283343240.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/thuoc-53750329196853456202273-26581675626693429428904-22240208417583283343240.jpg"
  },
  {
   "id": "5f9660097678836d",
@@ -10652,7 +10766,8 @@
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/anh-chup-man-hinh-2026-12-21-211955-30155428475228824275022-95170351545111565548159.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/anh-chup-man-hinh-2026-12-21-211955-30155428475228824275022-95170351545111565548159.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/anh-chup-man-hinh-2026-12-21-211955-30155428475228824275022-95170351545111565548159.png"
  },
  {
   "id": "c24fd5b875cdf51e",
@@ -10675,7 +10790,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/screenshot-2026-12-21-204022-68025659974446458037531-56366012958077970593795.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/screenshot-2026-12-21-204022-68025659974446458037531-56366012958077970593795.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/screenshot-2026-12-21-204022-68025659974446458037531-56366012958077970593795.png"
  },
  {
   "id": "8771219095fc2bf8",
@@ -10698,7 +10814,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/screenshot-2026-12-21-220113-78932763458492340714493-06443576213246377514895.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/21/screenshot-2026-12-21-220113-78932763458492340714493-06443576213246377514895.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/21/screenshot-2026-12-21-220113-78932763458492340714493-06443576213246377514895.png"
  },
  {
   "id": "523bab208f6bb401",
@@ -10805,7 +10922,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvCVY1TmmnjPMe8Gs3udYbGqoRY3XA2gir9Hk3Wc-ppfKMc7GlhTspuCY3tJaHnA8M21f-uQGuqGjlbopAI1anM/khong-khi-lanh-ha-noi-4970.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvCVY1TmmnjPMe8Gs3udYbGqoRY3XA2gir9Hk3Wc-ppfKMc7GlhTspuCY3tJaHnA8M21f-uQGuqGjlbopAI1anM/khong-khi-lanh-ha-noi-4970.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvCVY1TmmnjPMe8Gs3udYbGqoRY3XA2gir9Hk3Wc-ppfKMc7GlhTspuCY3tJaHnA8M21f-uQGuqGjlbopAI1anM/khong-khi-lanh-ha-noi-4970.jpg.webp"
  },
  {
   "id": "e75fdf9547c5de2c",
@@ -10943,7 +11061,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHr8cyydmKIyTxifyrIwRU8TV7qizH39btAqVbxY-wDqHT577DIlyJl9J2PhhZIZ5kg/ttxvn-50-nam.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHr8cyydmKIyTxifyrIwRU8TV7qizH39btAqVbxY-wDqHT577DIlyJl9J2PhhZIZ5kg/ttxvn-50-nam.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHr8cyydmKIyTxifyrIwRU8TV7qizH39btAqVbxY-wDqHT577DIlyJl9J2PhhZIZ5kg/ttxvn-50-nam.jpg.webp"
  },
  {
   "id": "5316dabc3bd5fc26",
@@ -11057,7 +11176,8 @@
   "focus": false,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvrjoNUuVDwGBatH44lFR5XvIHXbomcAFG_s5l5KbeQDgp8dF0JsixATd_RGH7kZPO-xLEubpemDFlDlZHbaSiJPnvsMiXImX0nY-GFkhnmS/ttxvn-iran-tan-cong-cac-can-cu-cua-my-2806-1.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvrjoNUuVDwGBatH44lFR5XvIHXbomcAFG_s5l5KbeQDgp8dF0JsixATd_RGH7kZPO-xLEubpemDFlDlZHbaSiJPnvsMiXImX0nY-GFkhnmS/ttxvn-iran-tan-cong-cac-can-cu-cua-my-2806-1.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvrjoNUuVDwGBatH44lFR5XvIHXbomcAFG_s5l5KbeQDgp8dF0JsixATd_RGH7kZPO-xLEubpemDFlDlZHbaSiJPnvsMiXImX0nY-GFkhnmS/ttxvn-iran-tan-cong-cac-can-cu-cua-my-2806-1.jpg.webp"
  },
  {
   "id": "ce51e4a6fd856039",
@@ -11080,7 +11200,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-4-du-khach-nuoc-ngoai-tham-quan-trai-nghiem-tai-bao-tang-y-hoc-co-truyen-tphcmanh-nhat-thinh-1797863335720254630604-26-0-426-640-crop-17978644615091758821496.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-4-du-khach-nuoc-ngoai-tham-quan-trai-nghiem-tai-bao-tang-y-hoc-co-truyen-tphcmanh-nhat-thinh-1797863335720254630604-26-0-426-640-crop-17978644615091758821496.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/21/tnw-4-du-khach-nuoc-ngoai-tham-quan-trai-nghiem-tai-bao-tang-y-hoc-co-truyen-tphcmanh-nhat-thinh-1797863335720254630604-26-0-426-640-crop-17978644615091758821496.jpg"
  },
  {
   "id": "21e3d0a6332df227",
@@ -11167,7 +11288,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1280/p:16x9/capture-6d7e9da6.jpg"
+  "image": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:1280/p:16x9/capture-6d7e9da6.jpg",
+  "image_small": "https://s.france24.com/media/display/23f59958-fd90-11f1-9b93-dda51d11c6f2/w:480/p:16x9/capture-6d7e9da6.jpg"
  },
  {
   "id": "a393304d2137d7d2",
@@ -11190,7 +11312,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-quy-nha-o-neu-duoc-van-hanh-tot-se-mo-them-canh-cua-an-cu-cho-nguoi-dananh-dinh-son-1797866068627498214734-103-0-743-1024-crop-17978660789341737642348.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-quy-nha-o-neu-duoc-van-hanh-tot-se-mo-them-canh-cua-an-cu-cho-nguoi-dananh-dinh-son-1797866068627498214734-103-0-743-1024-crop-17978660789341737642348.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/21/tnw-quy-nha-o-neu-duoc-van-hanh-tot-se-mo-them-canh-cua-an-cu-cho-nguoi-dananh-dinh-son-1797866068627498214734-103-0-743-1024-crop-17978660789341737642348.jpg"
  },
  {
   "id": "7eb78aa43051a64c",
@@ -11480,7 +11603,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-pq5-1797859082179727238669-268-0-1868-2560-crop-17978594575811031340343.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-pq5-1797859082179727238669-268-0-1868-2560-crop-17978594575811031340343.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/21/tnw-pq5-1797859082179727238669-268-0-1868-2560-crop-17978594575811031340343.jpg"
  },
  {
   "id": "782a727013529cf1",
@@ -11532,7 +11656,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1496985.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1496985.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1496985.jpg"
  },
  {
   "id": "50c18b99e2fdf54e",
@@ -11602,7 +11727,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800"
+  "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+  "image_small": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800"
  },
  {
   "id": "b5a645e2c29bbb38",
@@ -11714,7 +11840,8 @@
   "image_by": {
    "source_id": "vietnamplus",
    "url": "https://www.vietnamplus.vn/spacex-thu-hoi-thanh-cong-tang-day-super-heavy-cua-ten-lua-starship-post1156017.vnp"
-  }
+  },
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxboF56Yer12ps1ZqJK9APppQP2efiwOx2cvxKWMYD0Te4qOqJfNvjt0XAflwfwKo004/flight-16-booster-catch-c-spacex.jpg.webp"
  },
  {
   "id": "117ffaba2214da21",
@@ -11737,7 +11864,8 @@
   "focus": false,
   "story": "Họp đảng Triều Tiên",
   "perspectives": null,
-  "image": "https://img5.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000400315_01_i_P4.jpg"
+  "image": "https://img5.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000400315_01_i_P4.jpg",
+  "image_small": "https://img5.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000400315_01_i_P4.jpg"
  },
  {
   "id": "1e1674f2d451bc32",
@@ -11801,7 +11929,8 @@
   "focus": false,
   "story": "Họp đảng Triều Tiên",
   "perspectives": null,
-  "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000300315_01_i_P4.jpg"
+  "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000300315_01_i_P4.jpg",
+  "image_small": "https://img0.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222000300315_01_i_P4.jpg"
  },
  {
   "id": "b525b6a1b4b34bd4",
@@ -12751,7 +12880,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/1235-1797870096791916718605-223-98-812-1223-crop-17978701861251408382006.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/21/1235-1797870096791916718605-223-98-812-1223-crop-17978701861251408382006.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/21/1235-1797870096791916718605-223-98-812-1223-crop-17978701861251408382006.jpg"
  },
  {
   "id": "9773a0440b7f586a",
@@ -13171,7 +13301,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/86fbb7c4-fd65-11f1-a6be-c96e65c7c051/w:1280/p:16x9/Macron-Lebanon.jpg"
+  "image": "https://s.france24.com/media/display/86fbb7c4-fd65-11f1-a6be-c96e65c7c051/w:1280/p:16x9/Macron-Lebanon.jpg",
+  "image_small": "https://s.france24.com/media/display/86fbb7c4-fd65-11f1-a6be-c96e65c7c051/w:480/p:16x9/Macron-Lebanon.jpg"
  },
  {
   "id": "33114252f38577f6",
@@ -13328,7 +13459,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "id": "b92a3d1ddc66fac8",
@@ -13409,7 +13541,8 @@
   "image_by": {
    "source_id": "vtv",
    "url": "https://vtv.vn/phe-duyet-chien-luoc-du-tru-nang-luong-quoc-gia-den-nam-2030-tam-nhin-den-nam-2045-100261222075222468.htm"
-  }
+  },
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/nangluongqg-17978450804591829583622-0-0-427-683-crop-17978450967911536654017-19950012260835606568189.jpeg"
  },
  {
   "id": "32082a8b40c81b1e",
@@ -13641,7 +13774,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-21b-1797860495515429368752-46-0-1532-2378-crop-17978605029891374092871.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/21/tnw-21b-1797860495515429368752-46-0-1532-2378-crop-17978605029891374092871.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/21/tnw-21b-1797860495515429368752-46-0-1532-2378-crop-17978605029891374092871.jpg"
  },
  {
   "id": "ab24455a9329fdaa",
@@ -13751,7 +13885,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261221/1496969.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261221/1496969.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261221/1496969.jpg"
  },
  {
   "id": "7bbaa885f286ecc4",
@@ -13966,7 +14101,8 @@
   "related": [],
   "focus": true,
   "story": null,
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Baolangson.vn"
  },
  {
   "id": "9810742b89be9a38",
@@ -14010,7 +14146,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/wm1-wm1-bat-muoi-webp-1797823957-2824-1797824040.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=p0QR8rp6BLXIOJSpseitAQ"
+  "image": "https://i1-suckhoe.vnecdn.net/2026/12/21/wm1-wm1-bat-muoi-webp-1797823957-2824-1797824040.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=p0QR8rp6BLXIOJSpseitAQ",
+  "image_small": "https://i1-suckhoe.vnecdn.net/2026/12/21/wm1-wm1-bat-muoi-webp-1797823957-2824-1797824040.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=p0QR8rp6BLXIOJSpseitAQ"
  },
  {
   "id": "a7a4ed94f5c0dd12",

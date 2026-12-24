@@ -138,7 +138,7 @@ kbd { font: .85em ui-monospace, monospace; border: 1px solid var(--line); border
 .hl { font-family: var(--serif); font-weight: 700; letter-spacing: -.008em; line-height: 1.3; text-wrap: pretty; }
 .hl a { transition: color .15s; }
 .hl a:hover { color: var(--accent); }
-.is-read .hl { color: var(--muted); }
+.is-read:not(.lead) .hl { color: var(--muted); }
 .reading .hl { color: var(--accent); }
 .sum { color: var(--ink-2); font-size: .95rem; margin-top: 6px; }
 .clamp { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
@@ -156,6 +156,11 @@ kbd { font: .85em ui-monospace, monospace; border: 1px solid var(--line); border
 .pic-page figcaption a { text-decoration: underline; text-underline-offset: 2px; }
 .pic-page.drawn .frame { aspect-ratio: 5 / 2; }
 .row .pic { margin-bottom: 10px; }
+.thumb { float: right; width: 112px; aspect-ratio: 4 / 3; margin: 2px 0 8px 14px; border-radius: 4px; overflow: hidden; background: var(--il-bg); }
+.thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.has-thumb { min-height: 118px; }
+.has-thumb .clamp { -webkit-line-clamp: 4; }
+.row-foot { clear: both; }
 
 /* ── Trang nhất ── */
 .front { padding-top: 16px; }
@@ -272,7 +277,7 @@ select.field { max-width: 100%; }
 .sub li span { color: var(--ink-2); }
 
 /* ── Bảng giá xăng dầu ── */
-.market { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 4px 0 14px; }
+.market { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px 4px; margin: 4px 0 14px; }
 .market-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px; }
 .market-head h2 { font: 700 1.15rem/1.3 var(--serif); }
 .market-next { font-size: .85rem; font-weight: 600; color: var(--accent); }
@@ -296,8 +301,23 @@ select.field { max-width: 100%; }
 .spark-guide { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
 .spark-dot { fill: var(--accent); stroke: var(--bg); stroke-width: 2; vector-effect: non-scaling-stroke; }
 .spark-tip { min-height: 1.4em; font-variant-numeric: tabular-nums; }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; margin-top: 6px; }
+.tiles-3 { grid-template-columns: repeat(3, 1fr); margin-top: 0; }
+.tile { padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.35; min-width: 0; }
+.tile span { display: block; font-size: .8rem; color: var(--muted); }
+.tile b { font-size: 1.12rem; margin-right: 6px; }
+.tile small { white-space: nowrap; }
+.tiles-3 .tile small { display: block; }
+.market-more summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 600; font-size: .9rem; color: var(--accent); }
+.market-more summary { list-style: none; gap: 6px; }
+.market-more summary::-webkit-details-marker { display: none; }
+.market-more summary .ic { width: 17px; height: 17px; transform: rotate(90deg); transition: transform .2s; }
+.market-more[open] summary .ic { transform: rotate(-90deg); }
+.market-week { display: flex; align-items: center; gap: 8px; min-height: 46px; margin-top: 10px; border-top: 1px solid var(--line); font-weight: 600; font-size: .9rem; }
+.market-week span { flex: 1; }
+.market-week:hover { color: var(--accent); }
+.market-week .ic { width: 19px; height: 19px; color: var(--accent); }
 .market-foot { margin-top: 14px; }
-.market-foot .btn { width: 100%; margin-bottom: 8px; }
 
 /* ── Trang nghe ── */
 .deck { background: var(--soft); border-radius: 8px; padding: 18px 16px; }
@@ -401,8 +421,14 @@ legend { font-weight: 700; padding: 0 10px 0 0; }
   .fuel-items { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
   .fuel-items .item { border-bottom: 1px solid var(--line); }
   .market-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .tiles { grid-template-columns: repeat(4, 1fr); }
+  .tiles-3 { grid-template-columns: repeat(4, 1fr); }
+  .tiles-3 .tile small { display: inline; }
+  .row > .thumb { width: 200px; aspect-ratio: 3 / 2; margin-left: 24px; }
+  .row.has-thumb { min-height: 160px; }
+  .item > .thumb { display: none; }
+  .item.has-thumb { min-height: 0; }
   .crude:nth-child(3) { grid-column: auto; }
-  .market-foot .btn { width: auto; margin: 0 12px 0 0; }
 }
 
 /* ── Máy tính ── */

@@ -12,7 +12,7 @@ from .config import ARTICLES_DIR, CATEGORIES, DATA_DIR
 ARTICLE_FIELDS = (
     "id", "url", "source_id", "published_at", "fetched_at",
     "title_orig", "title_vi", "summary_vi", "category", "keywords", "importance", "related", "focus",
-    "story", "perspectives", "image", "image_by",
+    "story", "perspectives", "image", "image_by", "image_small", "publisher",
 )
 
 
@@ -129,7 +129,7 @@ def build_stories(days: int = 30, min_items: int = 3, min_days: int = 2, max_ite
             "first": arts[0]["published_at"],
             "last": arts[-1]["published_at"],
             "focus": any(a.get("focus") for a in arts),
-            "items": [{f: a.get(f) for f in ("id", "published_at", "title_vi", "summary_vi", "source_id", "url",
+            "items": [{f: a.get(f) for f in ("id", "published_at", "title_vi", "summary_vi", "source_id", "publisher", "url",
                                              "importance", "focus")} for a in arts[-max_items:]],
         })
     stories.sort(key=lambda s: s["last"], reverse=True)
@@ -155,7 +155,8 @@ def add_related(updates: dict[str, list[dict]], max_related: int = 8) -> int:
             for it in new:
                 if it["url"] in have or it["source_id"] in have_src or len(rel) >= max_related:
                     continue
-                rel.append({"source_id": it["source_id"], "url": it["url"], "title_orig": it["title_orig"]})
+                rel.append({"source_id": it["source_id"], "url": it["url"], "title_orig": it["title_orig"],
+                            **({"publisher": it["publisher"]} if it.get("publisher") else {})})
                 have.add(it["url"])
                 have_src.add(it["source_id"])
                 added += 1

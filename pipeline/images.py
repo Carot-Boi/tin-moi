@@ -99,8 +99,31 @@ def _find(item: dict, client: httpx.Client, robots, cfg: dict, site_url: str) ->
         return None
 
 
+def small_image(img: str, feed_image: str | None, client: httpx.Client, cfg: dict, site_url: str) -> str | None:
+    """Bản nhẹ của ảnh để hiện trong danh sách: bản nhỏ báo có sẵn, ảnh trong RSS, hoặc chính ảnh đó nếu đã nhẹ."""
+    tries = [img.replace(a, b) for a, b in cfg.get("small_rules", []) if a in img]
+    if usable_url(feed_image, cfg):
+        tries.append(feed_image)
+    limit = cfg.get("small_max_kb", 90) * 1024
+    for url in dict.fromkeys([*tries, img]):
+        try:
+            with client.stream("GET", url, headers={"Referer": site_url.rstrip("/") + "/", "Accept": "image/*"}) as r:
+                if r.status_code != 200 or not r.headers.get("content-type", "").startswith("image/"):
+                    continue
+                size = 0
+                for chunk in r.iter_bytes():
+                    size += len(chunk)
+                    if size > limit:
+                        break
+                if 1024 < size <= limit:
+                    return url
+        except httpx.HTTPError:
+            continue
+    return None
+
+
 def find_images(items: list[dict], sources_by_id: dict, settings: dict, used: set[str] | None = None) -> dict[str, dict]:
-    """{mã tin: {"image": địa chỉ ảnh, "image_by": None hoặc báo khác có ảnh {source_id, url}}}.
+    """{mã tin: {"image": địa chỉ ảnh, "image_small": bản nhẹ, "image_by": None hoặc báo khác có ảnh {source_id, url}}}.
 
     Bài chính không có ảnh dùng được thì thử các báo cùng đưa tin (`related`).
     `used`: ảnh đã gặp ở tin khác; ảnh lặp lại thường là logo của báo nên bỏ."""
@@ -118,11 +141,13 @@ def find_images(items: list[dict], sources_by_id: dict, settings: dict, used: se
         return {}
     ua, used = settings["fetch"]["user_agent"], used or set()
 
-    def one(cands: list[dict]) -> tuple[str, dict] | None:
+    site = settings.get("site_url", "")
+
+    def one(cands: list[dict]) -> tuple[str, dict, str | None] | None:
         for c in cands:
-            img = _find(c, client, robots, cfg, settings.get("site_url", ""))
+            img = _find(c, client, robots, cfg, site)
             if img and img not in used:
-                return img, c
+                return img, c, small_image(img, c.get("feed_image"), client, cfg, site)
         return None
 
     with httpx.Client(headers={"User-Agent": ua}, timeout=cfg.get("timeout_seconds", 10), follow_redirects=True) as client:
@@ -136,8 +161,9 @@ def find_images(items: list[dict], sources_by_id: dict, settings: dict, used: se
     out = {}
     for (it, _), hit in zip(todo, found):
         if hit and count[hit[0]] == 1:
-            img, c = hit
-            out[it["id"]] = {"image": img, "image_by": None if c is it else {"source_id": c["source_id"], "url": c["url"]}}
+            img, c, small = hit
+            by = {k: c[k] for k in ("source_id", "url", "publisher") if c.get(k)}
+            out[it["id"]] = {"image": img, "image_by": None if c is it else by, "image_small": small}
     log.info("  %d/%d tin có ảnh dùng được", len(out), len(items))
     return out
 

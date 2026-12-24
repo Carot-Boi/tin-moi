@@ -42,5 +42,10 @@ def load_sources() -> list[dict]:
     return [s for s in sources if s.get("enabled", True)]
 
 
+def source_name(x: dict, sources_by_id: dict) -> str:
+    """Tên báo của một tin: báo thật do Google News ghi kèm (`publisher`), không có thì tên nguồn."""
+    return x.get("publisher") or sources_by_id.get(x["source_id"], {}).get("name", x["source_id"])
+
+
 def load_prompt(name: str) -> str:
     return (PROMPTS_DIR / f"{name}.md").read_text(encoding="utf-8")

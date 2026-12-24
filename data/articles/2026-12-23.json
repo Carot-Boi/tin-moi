@@ -89,30 +89,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/179801255571533343992255372736103334399225537273610867e5905d0f3619fcbda2333bbdee64f-1798036233439686088525-54-0-1654-2560-crop-1798036423439315343580.jpg"
- },
- {
-  "id": "3201d4bccb3fa93d",
-  "url": "https://vtv.vn/dt-viet-nam-cho-xac-dinh-doi-thu-tai-vong-loai-world-cup-2030-100261223212747706.htm",
-  "source_id": "vtv",
-  "published_at": "2026-12-23T15:27:38.915998+00:00",
-  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
-  "title_orig": "ĐT Việt Nam chờ xác định đối thủ tại vòng loại World Cup 2030",
-  "title_vi": "Đội tuyển Việt Nam chờ xác định đối thủ tại vòng loại World Cup 2030",
-  "summary_vi": "Theo thông tin công bố ngày 23 tháng 12, Liên đoàn Bóng đá châu Á dự kiến bốc thăm vòng loại thứ nhất World Cup 2030 vào ngày 11 tháng 2 năm 2027 và vòng loại thứ hai vào ngày 11 tháng 5 năm 2027. Đội tuyển Việt Nam, đứng thứ 17 châu Á, được vào thẳng vòng loại thứ hai. Nếu giữ được thứ hạng và cách phân nhóm không đổi, đội có cơ hội nằm trong nhóm hạt giống số 2.",
-  "category": "the-thao",
-  "keywords": [
-   "đội tuyển Việt Nam",
-   "World Cup 2030",
-   "AFC",
-   "Kim Sang Sik"
-  ],
-  "importance": 5,
-  "related": [],
-  "focus": false,
-  "story": null,
-  "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/11/17/1794917299851-3877557743796372921-3877557743796372921-88a1797a81e96d1b85e54a7e60198f1c-43349526287516478829388-62543791595374646855983.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/179801255571533343992255372736103334399225537273610867e5905d0f3619fcbda2333bbdee64f-1798036233439686088525-54-0-1654-2560-crop-1798036423439315343580.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/179801255571533343992255372736103334399225537273610867e5905d0f3619fcbda2333bbdee64f-1798036233439686088525-54-0-1654-2560-crop-1798036423439315343580.jpg"
  },
  {
   "id": "4ae491688749e4b1",
@@ -265,7 +243,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-thieu-sach-giao-khoa-2-1787322089135890865536-17980366443222101386879-359-0-1699-2560-crop-17980366573361878396865.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-thieu-sach-giao-khoa-2-1787322089135890865536-17980366443222101386879-359-0-1699-2560-crop-17980366573361878396865.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-thieu-sach-giao-khoa-2-1787322089135890865536-17980366443222101386879-359-0-1699-2560-crop-17980366573361878396865.jpg"
  },
  {
   "id": "26a1385988240847",
@@ -310,7 +289,32 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHr8cyydmKIyTxifyrIwRU8Sv7bspOXd33dNo7KeieIVF8i1dMlH3dBQ3E0JnIaJOTg/360.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHr8cyydmKIyTxifyrIwRU8Sv7bspOXd33dNo7KeieIVF8i1dMlH3dBQ3E0JnIaJOTg/360.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHr8cyydmKIyTxifyrIwRU8Sv7bspOXd33dNo7KeieIVF8i1dMlH3dBQ3E0JnIaJOTg/360.jpg.webp"
+ },
+ {
+  "id": "3201d4bccb3fa93d",
+  "url": "https://vtv.vn/dt-viet-nam-cho-xac-dinh-doi-thu-tai-vong-loai-world-cup-2030-100261223212747706.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T15:02:00+00:00",
+  "fetched_at": "2026-12-23T15:27:37.247607+00:00",
+  "title_orig": "ĐT Việt Nam chờ xác định đối thủ tại vòng loại World Cup 2030",
+  "title_vi": "Đội tuyển Việt Nam chờ xác định đối thủ tại vòng loại World Cup 2030",
+  "summary_vi": "Theo thông tin công bố ngày 23 tháng 12, Liên đoàn Bóng đá châu Á dự kiến bốc thăm vòng loại thứ nhất World Cup 2030 vào ngày 11 tháng 2 năm 2027 và vòng loại thứ hai vào ngày 11 tháng 5 năm 2027. Đội tuyển Việt Nam, đứng thứ 17 châu Á, được vào thẳng vòng loại thứ hai. Nếu giữ được thứ hạng và cách phân nhóm không đổi, đội có cơ hội nằm trong nhóm hạt giống số 2.",
+  "category": "the-thao",
+  "keywords": [
+   "đội tuyển Việt Nam",
+   "World Cup 2030",
+   "AFC",
+   "Kim Sang Sik"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/11/17/1794917299851-3877557743796372921-3877557743796372921-88a1797a81e96d1b85e54a7e60198f1c-43349526287516478829388-62543791595374646855983.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/11/17/1794917299851-3877557743796372921-3877557743796372921-88a1797a81e96d1b85e54a7e60198f1c-43349526287516478829388-62543791595374646855983.jpg"
  },
  {
   "id": "a9fcf91f14d7c450",
@@ -400,7 +404,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU9bA_ErOUCD5QCLP3ancqngYJmpbzW5TiD38hupw4EAjoeVQl5sVjThOXF0Ja1Uy8in-MgmcNfWWCiBUCa4-oHiV_enrFbQonPj51pYS8theQ/ttxvn_phu-nhan-tong-bi-thu-chu-tich-nuoc-to-lam-le-hoi-pho-viet-nam-9.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU9bA_ErOUCD5QCLP3ancqngYJmpbzW5TiD38hupw4EAjoeVQl5sVjThOXF0Ja1Uy8in-MgmcNfWWCiBUCa4-oHiV_enrFbQonPj51pYS8theQ/ttxvn_phu-nhan-tong-bi-thu-chu-tich-nuoc-to-lam-le-hoi-pho-viet-nam-9.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU9bA_ErOUCD5QCLP3ancqngYJmpbzW5TiD38hupw4EAjoeVQl5sVjThOXF0Ja1Uy8in-MgmcNfWWCiBUCa4-oHiV_enrFbQonPj51pYS8theQ/ttxvn_phu-nhan-tong-bi-thu-chu-tich-nuoc-to-lam-le-hoi-pho-viet-nam-9.jpg.webp"
  },
  {
   "id": "95dc57220954cc7d",
@@ -506,7 +511,8 @@
   "related": [],
   "focus": true,
   "story": null,
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "PetroTimes"
  },
  {
   "id": "241afeade6c723c9",
@@ -556,29 +562,6 @@
   "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497157.jpg"
  },
  {
-  "id": "67c191d0ec843ff6",
-  "url": "https://vtv.vn/dong-euro-huong-toi-muc-giam-gia-manh-nhat-hon-mot-thap-ky-100261223101008261.htm",
-  "source_id": "vtv",
-  "published_at": "2026-12-23T14:27:32.886712+00:00",
-  "fetched_at": "2026-12-23T14:27:31.168768+00:00",
-  "title_orig": "Đồng Euro hướng tới mức giảm giá mạnh nhất hơn một thập kỷ",
-  "title_vi": "Đồng euro hướng tới năm giảm giá mạnh nhất hơn một thập kỷ",
-  "summary_vi": "Theo tin đăng ngày 23 tháng 12, đồng euro đang hướng tới mức giảm mạnh nhất kể từ năm 2015, mất gần 9% so với đô la Mỹ từ đầu năm 2026, còn khoảng 1,07 USD đổi một euro. Nguyên nhân gồm cú sốc giá năng lượng từ xung đột Trung Đông, bất ổn nội khối và chênh lệch lãi suất với Mỹ. Dự báo cho năm 2027 trái chiều: ngân hàng Mizuho cho rằng euro có thể về 1,03 USD, còn Goldman Sachs kỳ vọng phục hồi lên 1,15 USD trong một năm tới.",
-  "category": "tai-chinh",
-  "keywords": [
-   "đồng euro",
-   "đô la Mỹ",
-   "lãi suất",
-   "Ngân hàng Trung ương châu Âu"
-  ],
-  "importance": 6,
-  "related": [],
-  "focus": false,
-  "story": null,
-  "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-36967329031360490106341-16799137895260037324250.png"
- },
- {
   "id": "338f2fa4a067157a",
   "url": "https://vtv.vn/phan-cap-tiep-nhan-cong-chuc-go-ap-luc-cho-chinh-quyen-co-so-100261223200702987.htm",
   "source_id": "vtv",
@@ -599,7 +582,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/screenshot-2026-12-23-200931-82337807953625255650354-03219459935152678201771.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/screenshot-2026-12-23-200931-82337807953625255650354-03219459935152678201771.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/screenshot-2026-12-23-200931-82337807953625255650354-03219459935152678201771.png"
  },
  {
   "id": "c2c3659ebdda130b",
@@ -621,7 +605,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/toyota-pin-the-ran-5-1798012977857518046676-292-0-1297-1920-crop-17980130444271898821023.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/toyota-pin-the-ran-5-1798012977857518046676-292-0-1297-1920-crop-17980130444271898821023.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/toyota-pin-the-ran-5-1798012977857518046676-292-0-1297-1920-crop-17980130444271898821023.jpg"
  },
  {
   "id": "5a3a084c404c617c",
@@ -644,7 +629,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/nha-o-xa-hoi-1-17852257448171867774088-1798030825688725655639-551-0-1827-2438-crop-179803084530031298458.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/nha-o-xa-hoi-1-17852257448171867774088-1798030825688725655639-551-0-1827-2438-crop-179803084530031298458.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/nha-o-xa-hoi-1-17852257448171867774088-1798030825688725655639-551-0-1827-2438-crop-179803084530031298458.jpg"
  },
  {
   "id": "98192871d85b90c9",
@@ -667,7 +653,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/img2599-1798025169632732813171-489-618-1275-2119-crop-17980293731141527570768.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/img2599-1798025169632732813171-489-618-1275-2119-crop-17980293731141527570768.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/img2599-1798025169632732813171-489-618-1275-2119-crop-17980293731141527570768.jpg"
  },
  {
   "id": "349688b62a76ebe6",
@@ -690,7 +677,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/edit-7398d5a9-02eb-4fb2-9340-aea1f58cb9f1-17980211410361592769373-27-0-1367-2560-crop-1798029312737406012628.jpeg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/edit-7398d5a9-02eb-4fb2-9340-aea1f58cb9f1-17980211410361592769373-27-0-1367-2560-crop-1798029312737406012628.jpeg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/edit-7398d5a9-02eb-4fb2-9340-aea1f58cb9f1-17980211410361592769373-27-0-1367-2560-crop-1798029312737406012628.jpeg"
  },
  {
   "id": "f5995e3e165ae432",
@@ -765,7 +753,8 @@
   "focus": false,
   "story": "Chính trường Hàn Quốc",
   "perspectives": null,
-  "image": "https://img7.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324770001300_P4.jpg"
+  "image": "https://img7.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324770001300_P4.jpg",
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324770001300_P2.jpg"
  },
  {
   "id": "528e84309df1aced",
@@ -881,6 +870,30 @@
   "perspectives": null
  },
  {
+  "id": "67c191d0ec843ff6",
+  "url": "https://vtv.vn/dong-euro-huong-toi-muc-giam-gia-manh-nhat-hon-mot-thap-ky-100261223101008261.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-23T14:13:00+00:00",
+  "fetched_at": "2026-12-23T14:27:31.168768+00:00",
+  "title_orig": "Đồng Euro hướng tới mức giảm giá mạnh nhất hơn một thập kỷ",
+  "title_vi": "Đồng euro hướng tới năm giảm giá mạnh nhất hơn một thập kỷ",
+  "summary_vi": "Theo tin đăng ngày 23 tháng 12, đồng euro đang hướng tới mức giảm mạnh nhất kể từ năm 2015, mất gần 9% so với đô la Mỹ từ đầu năm 2026, còn khoảng 1,07 USD đổi một euro. Nguyên nhân gồm cú sốc giá năng lượng từ xung đột Trung Đông, bất ổn nội khối và chênh lệch lãi suất với Mỹ. Dự báo cho năm 2027 trái chiều: ngân hàng Mizuho cho rằng euro có thể về 1,03 USD, còn Goldman Sachs kỳ vọng phục hồi lên 1,15 USD trong một năm tới.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng euro",
+   "đô la Mỹ",
+   "lãi suất",
+   "Ngân hàng Trung ương châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-36967329031360490106341-16799137895260037324250.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/package-media-36967329031360490106341-16799137895260037324250.png"
+ },
+ {
   "id": "42804f890fc75a66",
   "url": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
   "source_id": "aljazeera",
@@ -980,7 +993,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHkRtqsPfNb0zCzPh9xjieJ0UqhhrlHnIAfv4acQLdu8jlqzjDOdQxsoYcwEzsWHbVg/ttxvn_ukraine-2412.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHkRtqsPfNb0zCzPh9xjieJ0UqhhrlHnIAfv4acQLdu8jlqzjDOdQxsoYcwEzsWHbVg/ttxvn_ukraine-2412.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHkRtqsPfNb0zCzPh9xjieJ0UqhhrlHnIAfv4acQLdu8jlqzjDOdQxsoYcwEzsWHbVg/ttxvn_ukraine-2412.jpg.webp"
  },
  {
   "id": "262c97d6a10b3cdf",
@@ -1002,7 +1016,8 @@
   "related": [],
   "focus": true,
   "story": null,
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "TAMDA MEDIA"
  },
  {
   "id": "dd8b24b7cc7f69a2",
@@ -1063,7 +1078,8 @@
   "image_by": {
    "source_id": "tass",
    "url": "https://tass.com/politics/2240085"
-  }
+  },
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497153.jpg"
  },
  {
   "id": "d17924bc5dd07580",
@@ -1127,7 +1143,8 @@
   "image_by": {
    "source_id": "vietnamplus",
    "url": "https://www.vietnamplus.vn/lam-phat-thang-11-cua-my-tang-len-muc-cao-nhat-ke-tu-nam-2023-post1156458.vnp"
-  }
+  },
+  "image_small": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb3EIbPghpHQaD55kUUSUK_-GgCLaKdwmChjPIAPCJia1/ttxvn_kinh-te-my-2.jpg.avif"
  },
  {
   "id": "302d98885e4a592b",
@@ -1175,7 +1192,8 @@
   "image_by": {
    "source_id": "vtv",
    "url": "https://vtv.vn/thu-tuong-le-minh-hung-se-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-100261223202905531.htm"
-  }
+  },
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/thu-tuong-le-minh-hung-91023213437748779112035-33589457717085875414457.png"
  },
  {
   "id": "db08a6a8cc8480b9",
@@ -1218,7 +1236,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Techz.vn"
  },
  {
   "id": "5081088b8d44ce68",
@@ -1402,7 +1421,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/edit-dsc0122-17980256335812013467174-0-0-1206-1930-crop-17980256475231452658664.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/edit-dsc0122-17980256335812013467174-0-0-1206-1930-crop-17980256475231452658664.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/edit-dsc0122-17980256335812013467174-0-0-1206-1930-crop-17980256475231452658664.jpeg"
  },
  {
   "id": "07d15d45cff89f22",
@@ -1493,7 +1513,8 @@
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/f798990a-fe66-11f1-a9d6-c96e65c7c051/w:1280/p:16x9/vertical-thumb-NVIDIA0.jpg"
+  "image": "https://s.france24.com/media/display/f798990a-fe66-11f1-a9d6-c96e65c7c051/w:1280/p:16x9/vertical-thumb-NVIDIA0.jpg",
+  "image_small": "https://s.france24.com/media/display/f798990a-fe66-11f1-a9d6-c96e65c7c051/w:480/p:16x9/vertical-thumb-NVIDIA0.jpg"
  },
  {
   "id": "bb24959097186a3d",
@@ -1538,7 +1559,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/thumb-tnw-du-thao-quy-dinh-xet-gs-pgs-3-179404565546566211621-17980299953471656083182.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/thumb-tnw-du-thao-quy-dinh-xet-gs-pgs-3-179404565546566211621-17980299953471656083182.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/thumb-tnw-du-thao-quy-dinh-xet-gs-pgs-3-179404565546566211621-17980299953471656083182.jpg"
  },
  {
   "id": "df825057b598feb7",
@@ -1880,7 +1902,8 @@
   "image_by": {
    "source_id": "theverge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-  }
+  },
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
  },
  {
   "id": "74ac3aa027bbc276",
@@ -1975,7 +1998,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-41119344338807459224080-52861268582380503587184-39543258270998158140496.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-41119344338807459224080-52861268582380503587184-39543258270998158140496.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/package-media-41119344338807459224080-52861268582380503587184-39543258270998158140496.png"
  },
  {
   "id": "889538b057141b5a",
@@ -1999,7 +2023,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/phu-kien-mien-thue-nhap-khau-dthien-1798018505341108956005-17980237612801523070862-237-0-1577-2560-crop-1798023779907692964927.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/phu-kien-mien-thue-nhap-khau-dthien-1798018505341108956005-17980237612801523070862-237-0-1577-2560-crop-1798023779907692964927.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/phu-kien-mien-thue-nhap-khau-dthien-1798018505341108956005-17980237612801523070862-237-0-1577-2560-crop-1798023779907692964927.jpg"
  },
  {
   "id": "1b92f6ae1a9712bf",
@@ -2045,7 +2070,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/ba-tran-le-thu-1-1798021874019597670109-229-0-1569-2560-crop-17980241442561696208670.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/ba-tran-le-thu-1-1798021874019597670109-229-0-1569-2560-crop-17980241442561696208670.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/ba-tran-le-thu-1-1798021874019597670109-229-0-1569-2560-crop-17980241442561696208670.jpg"
  },
  {
   "id": "991e8a1d9e453687",
@@ -2067,7 +2093,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Techz.vn"
  },
  {
   "id": "5c12acac1c1066eb",
@@ -2181,7 +2208,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHIHRYXEafd--iYYt6gYfHnxOqSS4MFav2-7N4FIAJKoGHCed3K24cDwlyzb2AXFd-bSLzPPAUegT7bbEyWhOan5YYV2f4tK0jnemPMzPPDDW43YdVgLRz__zOhueguY1y4/1080.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHIHRYXEafd--iYYt6gYfHnxOqSS4MFav2-7N4FIAJKoGHCed3K24cDwlyzb2AXFd-bSLzPPAUegT7bbEyWhOan5YYV2f4tK0jnemPMzPPDDW43YdVgLRz__zOhueguY1y4/1080.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHIHRYXEafd--iYYt6gYfHnxOqSS4MFav2-7N4FIAJKoGHCed3K24cDwlyzb2AXFd-bSLzPPAUegT7bbEyWhOan5YYV2f4tK0jnemPMzPPDDW43YdVgLRz__zOhueguY1y4/1080.jpg.webp"
  },
  {
   "id": "b78fbf09eecb5f23",
@@ -2353,7 +2381,8 @@
   "focus": false,
   "story": "Quy tập hài cốt liệt sĩ",
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/17980212259835775969218135151748g1469634352163741129f842787978f14a8f706c6b5cb1503dbb-1798022838928117681828-67-0-1667-2560-crop-17980230147821484042229.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/17980212259835775969218135151748g1469634352163741129f842787978f14a8f706c6b5cb1503dbb-1798022838928117681828-67-0-1667-2560-crop-17980230147821484042229.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/17980212259835775969218135151748g1469634352163741129f842787978f14a8f706c6b5cb1503dbb-1798022838928117681828-67-0-1667-2560-crop-17980230147821484042229.jpg"
  },
  {
   "id": "0fa773513d3279ae",
@@ -2374,7 +2403,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Techz.vn"
  },
  {
   "id": "05384d8aa69fee75",
@@ -2442,7 +2472,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/base64-17980248081551812140256-78-0-819-1185-crop-17980248263272050998789.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/base64-17980248081551812140256-78-0-819-1185-crop-17980248263272050998789.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/base64-17980248081551812140256-78-0-819-1185-crop-17980248263272050998789.jpeg"
  },
  {
   "id": "df8b8502edc2cbe5",
@@ -2663,7 +2694,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-thanh-nien-thap-nen-tri-an-tai-cong-vien-le-thi-rieng-tphcmanh-nhat-thinh-online-17976967462951789426295-42-0-682-1024-crop-17980091245121215130597.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-thanh-nien-thap-nen-tri-an-tai-cong-vien-le-thi-rieng-tphcmanh-nhat-thinh-online-17976967462951789426295-42-0-682-1024-crop-17980091245121215130597.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-thanh-nien-thap-nen-tri-an-tai-cong-vien-le-thi-rieng-tphcmanh-nhat-thinh-online-17976967462951789426295-42-0-682-1024-crop-17980091245121215130597.jpg"
  },
  {
   "id": "50b498ec1780471c",
@@ -2692,7 +2724,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-thgv-12-17978686909922145839823-153-0-1153-1600-crop-17980231069591681571713.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-thgv-12-17978686909922145839823-153-0-1153-1600-crop-17980231069591681571713.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-thgv-12-17978686909922145839823-153-0-1153-1600-crop-17980231069591681571713.jpg"
  },
  {
   "id": "298949cbd00f744f",
@@ -2805,7 +2838,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHKNIkxlh7b619RtVcfKe2OmzbV_65Aa6oaOVuikAjVqcw/thuong-vu.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHKNIkxlh7b619RtVcfKe2OmzbV_65Aa6oaOVuikAjVqcw/thuong-vu.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHKNIkxlh7b619RtVcfKe2OmzbV_65Aa6oaOVuikAjVqcw/thuong-vu.jpg.webp"
  },
  {
   "id": "74226bd223eedfc3",
@@ -2923,7 +2957,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/du-lich-y-te-1798018874369578706590-193-0-1443-2000-crop-1798018944746370321262.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/du-lich-y-te-1798018874369578706590-193-0-1443-2000-crop-1798018944746370321262.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/du-lich-y-te-1798018874369578706590-193-0-1443-2000-crop-1798018944746370321262.jpg"
  },
  {
   "id": "8063f6c120fcb2f8",
@@ -3015,7 +3050,8 @@
   "image_by": {
    "source_id": "thanhnien",
    "url": "https://thanhnien.vn/khong-khi-lanh-manh-tran-ve-ngay-le-giang-sinh-vung-nui-mien-bac-co-bang-gia-185261223190104041.htm"
-  }
+  },
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/edit-img6121-1768856199698394609428-7-0-545-861-crop-179802689982613312711.jpeg"
  },
  {
   "id": "d02c93e96347fc6e",
@@ -3082,7 +3118,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-1795157282053682779966731153189682779966731153189356f46683bb157dc8b051b47a22f8037-1797587157975577613682-63-0-1663-2560-crop-1798021553447565174265.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-1795157282053682779966731153189682779966731153189356f46683bb157dc8b051b47a22f8037-1797587157975577613682-63-0-1663-2560-crop-1798021553447565174265.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-1795157282053682779966731153189682779966731153189356f46683bb157dc8b051b47a22f8037-1797587157975577613682-63-0-1663-2560-crop-1798021553447565174265.jpg"
  },
  {
   "id": "a7d7250070c36fc8",
@@ -3124,7 +3161,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/gao-xuat-khau-92196937212486974881157-02451495328644459674150.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/gao-xuat-khau-92196937212486974881157-02451495328644459674150.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/gao-xuat-khau-92196937212486974881157-02451495328644459674150.png"
  },
  {
   "id": "55b7f8396b15e18a",
@@ -3147,7 +3185,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/european-central-bank-ecb-1024x683-17890917031741443065946-04129112340536204836175-78633242587337424015929.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/european-central-bank-ecb-1024x683-17890917031741443065946-04129112340536204836175-78633242587337424015929.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/european-central-bank-ecb-1024x683-17890917031741443065946-04129112340536204836175-78633242587337424015929.jpg"
  },
  {
   "id": "d463089002f8dfde",
@@ -3171,7 +3210,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-29896257581868193531258-99214754248744294196415.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-29896257581868193531258-99214754248744294196415.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-29896257581868193531258-99214754248744294196415.png"
  },
  {
   "id": "9ab2bff7838af4d2",
@@ -3200,7 +3240,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/chungkhoan-kafi-011-huuhanh-1798013205996822759409-200-0-1247-2000-crop-1798013222461109907270.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/chungkhoan-kafi-011-huuhanh-1798013205996822759409-200-0-1247-2000-crop-1798013222461109907270.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/chungkhoan-kafi-011-huuhanh-1798013205996822759409-200-0-1247-2000-crop-1798013222461109907270.jpg"
  },
  {
   "id": "b3d993a2e8ee34ec",
@@ -3223,7 +3264,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/sot-xh-17980196567461819034528-165-0-1212-2000-crop-1798019679960113953078.jpeg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/sot-xh-17980196567461819034528-165-0-1212-2000-crop-1798019679960113953078.jpeg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/sot-xh-17980196567461819034528-165-0-1212-2000-crop-1798019679960113953078.jpeg"
  },
  {
   "id": "6924cdda1319f0e9",
@@ -3275,7 +3317,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/thumb-gth-17980154974081942006592-179801550300014199195-124-138-577-1003-crop-17980155229201574928720.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/thumb-gth-17980154974081942006592-179801550300014199195-124-138-577-1003-crop-17980155229201574928720.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/thumb-gth-17980154974081942006592-179801550300014199195-124-138-577-1003-crop-17980155229201574928720.jpg"
  },
  {
   "id": "89343df5b481d545",
@@ -3297,7 +3340,8 @@
   "related": [],
   "focus": true,
   "story": null,
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Tạp chí Công Thương"
  },
  {
   "id": "578b9a023c57a1ca",
@@ -3362,7 +3406,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHK1maXYVYwEA1bPtBr1jsMU6mDHit0Su-9RQl_sKUFQe87QQ_MEtY_LakxpU7v1Wnbs8-G3xR5a3w8EoLooPBruhr1n5oJAyji133Syc9FqMStLDeKrVm5LfM6Y7_1k4rP4v5trqz170vSkWLPFz1xCuLvgEC-Fl6hL6jyds-K4mLUyKnDEvbhYv3AxltxGUio/ttxvn_tong-bi-thu-chu-tich-nuoc-chu-tri-phien-hop-thu-hai-bcd-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241711-2.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHK1maXYVYwEA1bPtBr1jsMU6mDHit0Su-9RQl_sKUFQe87QQ_MEtY_LakxpU7v1Wnbs8-G3xR5a3w8EoLooPBruhr1n5oJAyji133Syc9FqMStLDeKrVm5LfM6Y7_1k4rP4v5trqz170vSkWLPFz1xCuLvgEC-Fl6hL6jyds-K4mLUyKnDEvbhYv3AxltxGUio/ttxvn_tong-bi-thu-chu-tich-nuoc-chu-tri-phien-hop-thu-hai-bcd-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241711-2.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHK1maXYVYwEA1bPtBr1jsMU6mDHit0Su-9RQl_sKUFQe87QQ_MEtY_LakxpU7v1Wnbs8-G3xR5a3w8EoLooPBruhr1n5oJAyji133Syc9FqMStLDeKrVm5LfM6Y7_1k4rP4v5trqz170vSkWLPFz1xCuLvgEC-Fl6hL6jyds-K4mLUyKnDEvbhYv3AxltxGUio/ttxvn_tong-bi-thu-chu-tich-nuoc-chu-tri-phien-hop-thu-hai-bcd-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241711-2.jpg.webp"
  },
  {
   "id": "6cb230e3906700c4",
@@ -3453,7 +3498,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-tan-son-nhat-ngoc-duong-1771043013218203632138-17980205260071626427282-0-0-1600-2560-crop-1798020582551294982325.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-tan-son-nhat-ngoc-duong-1771043013218203632138-17980205260071626427282-0-0-1600-2560-crop-1798020582551294982325.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-tan-son-nhat-ngoc-duong-1771043013218203632138-17980205260071626427282-0-0-1600-2560-crop-1798020582551294982325.jpg"
  },
  {
   "id": "a913b5847e1aa498",
@@ -3498,7 +3544,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-14732-17980223006531336891087-28-0-1258-1968-crop-17980223676681552395251.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-14732-17980223006531336891087-28-0-1258-1968-crop-17980223676681552395251.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-14732-17980223006531336891087-28-0-1258-1968-crop-17980223676681552395251.jpg"
  },
  {
   "id": "3dfcd938027d959a",
@@ -3596,7 +3643,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/anh1-17980167700071412489449-0-0-1250-2000-crop-17980167762451415092105.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/anh1-17980167700071412489449-0-0-1250-2000-crop-17980167762451415092105.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/anh1-17980167700071412489449-0-0-1250-2000-crop-17980167762451415092105.jpg"
  },
  {
   "id": "5ef17659e2826901",
@@ -3684,7 +3732,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Laodong.vn"
  },
  {
   "id": "699b0d9fadf8e3ed",
@@ -3821,7 +3870,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497109.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497109.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261223/1497109.jpg"
  },
  {
   "id": "ed6571c6b99833e5",
@@ -3864,7 +3914,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Techz.vn"
  },
  {
   "id": "b5f5d5ef0f814128",
@@ -3953,7 +4004,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/tu-trai-sang--huong--hang--tuyet--canh---o--thanh--trung-99203988705791023225998-59353025381969495581951.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/tu-trai-sang--huong--hang--tuyet--canh---o--thanh--trung-99203988705791023225998-59353025381969495581951.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/tu-trai-sang--huong--hang--tuyet--canh---o--thanh--trung-99203988705791023225998-59353025381969495581951.jpg"
  },
  {
   "id": "f4a6fce5e2516af0",
@@ -4111,7 +4163,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-img8149-17980151414411375911737-84-0-1684-2560-crop-17980154669731069841216.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-img8149-17980151414411375911737-84-0-1684-2560-crop-17980154669731069841216.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-img8149-17980151414411375911737-84-0-1684-2560-crop-17980154669731069841216.jpeg"
  },
  {
   "id": "93e98b7d0424b0a6",
@@ -4156,7 +4209,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://thanhnien.mediacdn.vn/zoom/1200_630/325084952045817856/2026/12/23/base64-17980167932551042743249.jpeg"
+  "image": "https://thanhnien.mediacdn.vn/zoom/1200_630/325084952045817856/2026/12/23/base64-17980167932551042743249.jpeg",
+  "image_small": "https://thanhnien.mediacdn.vn/zoom/320_200/325084952045817856/2026/12/23/base64-17980167932551042743249.jpeg"
  },
  {
   "id": "26231008b8a2bac1",
@@ -4298,7 +4352,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imgopt.asahi.com/ogp/AS20261223003362_comm.jpg"
+  "image": "https://imgopt.asahi.com/ogp/AS20261223003362_comm.jpg",
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261223003362_comm.jpg"
  },
  {
   "id": "0aa57de0d8e7be6c",
@@ -4457,7 +4512,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/phong-sat-17980148622811577846197-62-0-1662-2560-crop-17980149103831467656840.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/phong-sat-17980148622811577846197-62-0-1662-2560-crop-17980149103831467656840.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/phong-sat-17980148622811577846197-62-0-1662-2560-crop-17980149103831467656840.jpg"
  },
  {
   "id": "386bc755425e5abe",
@@ -4523,7 +4579,8 @@
   "related": [],
   "focus": true,
   "story": null,
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Người Quan Sát"
  },
  {
   "id": "2652eedff3c82672",
@@ -4568,7 +4625,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHshVAoLABJVbDWKvv56M_RCsOv5lQ8wpPzLoHRhfS8NPoTUTlAsjrZ0sF0ICxECzAzGRsQeuI3q0mmrGMc8dEXU2Xl3fjgM4npYw_mywYm8IVz5zryf0FKYuaMGV4h3V4A/ttxvn_da-nang-thi-cong-xuyen-tet-tren-cong-trinh-trong-diem-8507342.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHshVAoLABJVbDWKvv56M_RCsOv5lQ8wpPzLoHRhfS8NPoTUTlAsjrZ0sF0ICxECzAzGRsQeuI3q0mmrGMc8dEXU2Xl3fjgM4npYw_mywYm8IVz5zryf0FKYuaMGV4h3V4A/ttxvn_da-nang-thi-cong-xuyen-tet-tren-cong-trinh-trong-diem-8507342.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHshVAoLABJVbDWKvv56M_RCsOv5lQ8wpPzLoHRhfS8NPoTUTlAsjrZ0sF0ICxECzAzGRsQeuI3q0mmrGMc8dEXU2Xl3fjgM4npYw_mywYm8IVz5zryf0FKYuaMGV4h3V4A/ttxvn_da-nang-thi-cong-xuyen-tet-tren-cong-trinh-trong-diem-8507342.jpg.webp"
  },
  {
   "id": "df87e0be3e5cfbb0",
@@ -4688,7 +4746,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/67652d952c9e6cb4a56fd6ec-20-1--18312522582978284609148-46172146010416705630236.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/67652d952c9e6cb4a56fd6ec-20-1--18312522582978284609148-46172146010416705630236.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/67652d952c9e6cb4a56fd6ec-20-1--18312522582978284609148-46172146010416705630236.jpg"
  },
  {
   "id": "a5af83e3d657eded",
@@ -4721,7 +4780,8 @@
   "image_by": {
    "source_id": "vietnamplus",
    "url": "https://www.vietnamplus.vn/viet-nam-chua-ghi-nhan-truong-hop-mac-mers-cov-nhung-khong-chu-quan-post1156352.vnp"
-  }
+  },
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrXX8CwjbkG-l5iCIXdHkXU8P28OmUEcMILV0URXgM6Ip09rG_5wsyA3cseXkCDO-g/ttxvn_vs.jpg.webp"
  },
  {
   "id": "1e4d0090f16801b4",
@@ -4795,7 +4855,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F7%2F3%2F9%2F13659370-1-eng-GB%2Ff5c7e1285fb7-illust_SXM2026122300003835-.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630"
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F7%2F3%2F9%2F13659370-1-eng-GB%2Ff5c7e1285fb7-illust_SXM2026122300003835-.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_small": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F0%2F7%2F3%2F9%2F13659370-1-eng-GB%2Ff5c7e1285fb7-illust_SXM2026122300003835-.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630"
  },
  {
   "id": "7f7dfbd5ae0dea77",
@@ -4867,7 +4928,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/7-doi-tuong-17980130534001896402275-123-0-1128-1920-crop-1798013072702289487399.png"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/7-doi-tuong-17980130534001896402275-123-0-1128-1920-crop-1798013072702289487399.png",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/7-doi-tuong-17980130534001896402275-123-0-1128-1920-crop-1798013072702289487399.png"
  },
  {
   "id": "56eeb6635374bd47",
@@ -4976,7 +5038,8 @@
   "image_by": {
    "source_id": "vnexpress",
    "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html"
-  }
+  },
+  "publisher": "Báo Dân trí"
  },
  {
   "id": "63d05cb0685ddc44",
@@ -5165,7 +5228,8 @@
   "related": [],
   "focus": true,
   "story": "Vùng phát thải thấp Hà Nội",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Pháp Luật Plus"
  },
  {
   "id": "493ccf8226a5f6fc",
@@ -5231,7 +5295,8 @@
   "related": [],
   "focus": true,
   "story": null,
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "PetroTimes"
  },
  {
   "id": "9ac1245473d348c9",
@@ -5306,7 +5371,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU_fc2JBswE-EstyYKm7mCEPyk4ciIlDjBaGleylSXgveKAisXfkZXpYCGzR7d5QlqLSoFpxdib5Yh-NkNecsitNHRdQWNmlnU4hEA3bQcVMRQ/ttxvn_thuong-truc-ban-bi-thu-uy-ban-trung-uong-mttq-viet-nam-2.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU_fc2JBswE-EstyYKm7mCEPyk4ciIlDjBaGleylSXgveKAisXfkZXpYCGzR7d5QlqLSoFpxdib5Yh-NkNecsitNHRdQWNmlnU4hEA3bQcVMRQ/ttxvn_thuong-truc-ban-bi-thu-uy-ban-trung-uong-mttq-viet-nam-2.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU_fc2JBswE-EstyYKm7mCEPyk4ciIlDjBaGleylSXgveKAisXfkZXpYCGzR7d5QlqLSoFpxdib5Yh-NkNecsitNHRdQWNmlnU4hEA3bQcVMRQ/ttxvn_thuong-truc-ban-bi-thu-uy-ban-trung-uong-mttq-viet-nam-2.jpg.webp"
  },
  {
   "id": "6f81820ff06ad886",
@@ -5394,7 +5460,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Techz.vn"
  },
  {
   "id": "3442631977885727",
@@ -5603,7 +5670,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Báo Tuổi Trẻ"
  },
  {
   "id": "45b2899d2ad46452",
@@ -5638,7 +5706,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/bmt7821-1798007203673885952045-0-0-1476-2362-crop-1798007488076641378802.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/bmt7821-1798007203673885952045-0-0-1476-2362-crop-1798007488076641378802.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/bmt7821-1798007203673885952045-0-0-1476-2362-crop-1798007488076641378802.jpeg"
  },
  {
   "id": "7b8db071a381ef8a",
@@ -5796,7 +5865,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU9zVAYxTlMyAHdV0SW_CQ2DmRgTkHNb74jILsVQt8ftT3wJJJHnjiO-kxzt1inEab0/campuchia-1-dai-tuong-phan-van-giang.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU9zVAYxTlMyAHdV0SW_CQ2DmRgTkHNb74jILsVQt8ftT3wJJJHnjiO-kxzt1inEab0/campuchia-1-dai-tuong-phan-van-giang.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg4ibFNU9bRYYCyu5QrUPU9zVAYxTlMyAHdV0SW_CQ2DmRgTkHNb74jILsVQt8ftT3wJJJHnjiO-kxzt1inEab0/campuchia-1-dai-tuong-phan-van-giang.jpg.webp"
  },
  {
   "id": "fa8663ae7eb458b1",
@@ -5955,7 +6025,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-tnw-dang-ky-xe-17980039776691655602735-253-0-1593-2560-crop-17980040940162059766823-1798004110542473790397.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-tnw-dang-ky-xe-17980039776691655602735-253-0-1593-2560-crop-17980040940162059766823-1798004110542473790397.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-tnw-dang-ky-xe-17980039776691655602735-253-0-1593-2560-crop-17980040940162059766823-1798004110542473790397.jpg"
  },
  {
   "id": "205598209ec168e3",
@@ -6037,7 +6108,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/thor-and-steve-rogers-in-aveng-7134-3037-1797826232-17979991128241197480081-0-0-837-1599-crop-1797999158741731254416.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/thor-and-steve-rogers-in-aveng-7134-3037-1797826232-17979991128241197480081-0-0-837-1599-crop-1797999158741731254416.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/thor-and-steve-rogers-in-aveng-7134-3037-1797826232-17979991128241197480081-0-0-837-1599-crop-1797999158741731254416.jpg"
  },
  {
   "id": "106b20512d78f5d6",
@@ -6060,7 +6132,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/23-12-sieu-du-an-cocobay-2-17979981834171697902596-280-0-1440-2215-crop-1798002232073617112741.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/23-12-sieu-du-an-cocobay-2-17979981834171697902596-280-0-1440-2215-crop-1798002232073617112741.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/23-12-sieu-du-an-cocobay-2-17979981834171697902596-280-0-1440-2215-crop-1798002232073617112741.jpg"
  },
  {
   "id": "703d8b4264f12023",
@@ -6126,7 +6199,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-3-17980032812441446966158-89-0-696-1159-crop-17980033306511541880690-1798003339212207114744.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-3-17980032812441446966158-89-0-696-1159-crop-17980033306511541880690-1798003339212207114744.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-3-17980032812441446966158-89-0-696-1159-crop-17980033306511541880690-1798003339212207114744.jpg"
  },
  {
   "id": "0356d81d0c6ce703",
@@ -6339,7 +6413,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/hlv-kim-sang-sik-1787448737237819050319-274-530-1078-2066-crop-17980054739091898779708.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/hlv-kim-sang-sik-1787448737237819050319-274-530-1078-2066-crop-17980054739091898779708.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/hlv-kim-sang-sik-1787448737237819050319-274-530-1078-2066-crop-17980054739091898779708.jpg"
  },
  {
   "id": "ac49aa0c186e53fe",
@@ -6405,7 +6480,8 @@
   "related": [],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Báo Công Luận"
  },
  {
   "id": "c96d06e7108739f4",
@@ -6473,7 +6549,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RO07kxc6MizO5-TG4HOv2xakL95U7kfp7b4UczPphkRmadPaxv-cLMgN3LHl5Agzvo/ttxvn_dieu-tri-ung-thu-2312.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RO07kxc6MizO5-TG4HOv2xakL95U7kfp7b4UczPphkRmadPaxv-cLMgN3LHl5Agzvo/ttxvn_dieu-tri-ung-thu-2312.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RO07kxc6MizO5-TG4HOv2xakL95U7kfp7b4UczPphkRmadPaxv-cLMgN3LHl5Agzvo/ttxvn_dieu-tri-ung-thu-2312.jpg.webp"
  },
  {
   "id": "904b3eeef848f170",
@@ -6561,7 +6638,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223004800315_02_i_P4.jpg"
+  "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223004800315_02_i_P4.jpg",
+  "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223004800315_02_i_P2.jpg"
  },
  {
   "id": "8995dcd58dbfa78a",
@@ -6628,7 +6706,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/7c91500df1ea43ef9bff303279b0dc6323-9-50-28-55916208719288800492678-40636013374826192626903.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/7c91500df1ea43ef9bff303279b0dc6323-9-50-28-55916208719288800492678-40636013374826192626903.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/7c91500df1ea43ef9bff303279b0dc6323-9-50-28-55916208719288800492678-40636013374826192626903.jpg"
  },
  {
   "id": "ad9157f4b4e281c2",
@@ -6765,7 +6844,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/thi-10-toan2-17802012577371209260499-0-0-1600-2560-crop-17980026711192396608.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/thi-10-toan2-17802012577371209260499-0-0-1600-2560-crop-17980026711192396608.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/thi-10-toan2-17802012577371209260499-0-0-1600-2560-crop-17980026711192396608.jpg"
  },
  {
   "id": "352fb02eefa112ae",
@@ -6788,7 +6868,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/chuyen-ngoai-ngu-1-17979993906061320013132-214-0-1494-2048-crop-17979994948242135510164.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/chuyen-ngoai-ngu-1-17979993906061320013132-214-0-1494-2048-crop-17979994948242135510164.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/chuyen-ngoai-ngu-1-17979993906061320013132-214-0-1494-2048-crop-17979994948242135510164.jpg"
  },
  {
   "id": "37f3cedb06837e3b",
@@ -6834,7 +6915,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/avatar-17980010692181531015482-130-0-582-864-crop-1798001145207861136137.gif.png"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/avatar-17980010692181531015482-130-0-582-864-crop-1798001145207861136137.gif.png",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/avatar-17980010692181531015482-130-0-582-864-crop-1798001145207861136137.gif.png"
  },
  {
   "id": "d97540d52948c0b0",
@@ -6990,7 +7072,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Ngôi Sao VN – Chuyển động cùng Sao"
  },
  {
   "id": "b927147d3f18ca56",
@@ -7170,7 +7253,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-chung-khoan-dao-ngoc-thach-17348428604451207522789-17980002675071803551219-106-0-1706-2560-crop-1798000274083555969498.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-chung-khoan-dao-ngoc-thach-17348428604451207522789-17980002675071803551219-106-0-1706-2560-crop-1798000274083555969498.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-chung-khoan-dao-ngoc-thach-17348428604451207522789-17980002675071803551219-106-0-1706-2560-crop-1798000274083555969498.jpg"
  },
  {
   "id": "4ff52a1ca15a6aa8",
@@ -7209,7 +7293,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imgopt.asahi.com/ogp/AS20261223002197_comm.jpg"
+  "image": "https://imgopt.asahi.com/ogp/AS20261223002197_comm.jpg",
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261223002197_comm.jpg"
  },
  {
   "id": "7eed8f38dad37abd",
@@ -7265,7 +7350,8 @@
   "image_by": {
    "source_id": "thanhnien",
    "url": "https://thanhnien.vn/truong-ban-tuyen-giao-trung-uong-bao-chi-phai-dan-dat-nhan-thuc-xa-hoi-185261223100518213.htm"
-  }
+  },
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-ong-trinh-van-quyet-17979946088841630999504-81-0-1681-2560-crop-1797995163722568442746.jpg"
  },
  {
   "id": "484883d1daf11113",
@@ -7383,7 +7469,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/an-toan-giao-thong-tet-45742307597983100239899-51615864500372207730394.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/an-toan-giao-thong-tet-45742307597983100239899-51615864500372207730394.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/an-toan-giao-thong-tet-45742307597983100239899-51615864500372207730394.jpg"
  },
  {
   "id": "c6f315c76a8ada1b",
@@ -7406,7 +7493,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/vneid-tai-khoan-dinh-danh-dien-tu-qdinh-1797943104212790007544-201-0-1273-2048-crop-1797943291440257288894.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/vneid-tai-khoan-dinh-danh-dien-tu-qdinh-1797943104212790007544-201-0-1273-2048-crop-1797943291440257288894.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/vneid-tai-khoan-dinh-danh-dien-tu-qdinh-1797943104212790007544-201-0-1273-2048-crop-1797943291440257288894.jpg"
  },
  {
   "id": "601af1730876606a",
@@ -7429,7 +7517,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/556608514851731a7eafek-179505143142017317748-0-0-1072-2047-crop-17979943417971461171652.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/556608514851731a7eafek-179505143142017317748-0-0-1072-2047-crop-17979943417971461171652.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/556608514851731a7eafek-179505143142017317748-0-0-1072-2047-crop-17979943417971461171652.jpg"
  },
  {
   "id": "133b7d34a69e1647",
@@ -7481,7 +7570,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/30255-17979961536691055489463-58-0-1264-2303-crop-17979961791081705378579.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/30255-17979961536691055489463-58-0-1264-2303-crop-17979961791081705378579.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/30255-17979961536691055489463-58-0-1264-2303-crop-17979961791081705378579.jpg"
  },
  {
   "id": "ec02ece3e31cbf90",
@@ -7524,7 +7614,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Laodong.vn"
  },
  {
   "id": "cbf6d2f68139579a",
@@ -7780,7 +7871,8 @@
   "focus": false,
   "story": "Quan hệ Mỹ – Hàn",
   "perspectives": null,
-  "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216950001300_P4.jpg"
+  "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216950001300_P4.jpg",
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216950001300_P2.jpg"
  },
  {
   "id": "858d9c3c116d4512",
@@ -7938,7 +8030,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlCKHLE87P4poXrnjrYuMLUoZGhEd0vtpeZx8uMtHvRQTc6Zi9KuGpon2F6FGVndSU-e-wyJciZfSdj4YWSGeZI/2006-tang-luong-4462.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlCKHLE87P4poXrnjrYuMLUoZGhEd0vtpeZx8uMtHvRQTc6Zi9KuGpon2F6FGVndSU-e-wyJciZfSdj4YWSGeZI/2006-tang-luong-4462.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlCKHLE87P4poXrnjrYuMLUoZGhEd0vtpeZx8uMtHvRQTc6Zi9KuGpon2F6FGVndSU-e-wyJciZfSdj4YWSGeZI/2006-tang-luong-4462.jpg.webp"
  },
  {
   "id": "938debbe90d8c10f",
@@ -7984,7 +8077,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-89217165034232403385719-32051913145337182840016.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-89217165034232403385719-32051913145337182840016.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/package-media-89217165034232403385719-32051913145337182840016.png"
  },
  {
   "id": "307dbb99ad9f382f",
@@ -8029,7 +8123,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/avatar1797996229707-17979962312211140110929.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/avatar1797996229707-17979962312211140110929.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/avatar1797996229707-17979962312211140110929.jpeg"
  },
  {
   "id": "2d94bc94393a3788",
@@ -8120,7 +8215,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-dh-hoi-nha-bao-phien-chinh-thuc8-17979919737971178913923-58-0-1658-2560-crop-1797992507759938605158.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/tnw-dh-hoi-nha-bao-phien-chinh-thuc8-17979919737971178913923-58-0-1658-2560-crop-1797992507759938605158.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/tnw-dh-hoi-nha-bao-phien-chinh-thuc8-17979919737971178913923-58-0-1658-2560-crop-1797992507759938605158.jpg"
  },
  {
   "id": "36c4c5a9d8fd15fd",
@@ -8454,7 +8550,8 @@
   "focus": false,
   "story": "Kiểm soát xuất khẩu chip AI",
   "perspectives": null,
-  "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302720001300_P4.jpg"
+  "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302720001300_P4.jpg",
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302720001300_P2.jpg"
  },
  {
   "id": "2d6fcdb527f0b0ae",
@@ -8512,7 +8609,8 @@
   "focus": false,
   "story": "Vụ án Công ty Việt Trung",
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-00161776726798618690311.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/package-media-00161776726798618690311.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/package-media-00161776726798618690311.png"
  },
  {
   "id": "b73730f066bc1d99",
@@ -8535,7 +8633,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/1797934933902-1910358732692125260-1910358732692125260-18b087fc1ddcf5ff275b84ce6c2fa7f8-2200-78437363940586757175443-87987795291730063342171.jpg"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/1797934933902-1910358732692125260-1910358732692125260-18b087fc1ddcf5ff275b84ce6c2fa7f8-2200-78437363940586757175443-87987795291730063342171.jpg",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/1797934933902-1910358732692125260-1910358732692125260-18b087fc1ddcf5ff275b84ce6c2fa7f8-2200-78437363940586757175443-87987795291730063342171.jpg"
  },
  {
   "id": "ec1ffe9f17c96330",
@@ -8558,7 +8657,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/fpt-va-pasqal-trien-khai-may-tinh-luong-tu-hon-100-qubit--au-tien-tai-viet-nam-47305733010027238119788-19544225304872075345117.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/fpt-va-pasqal-trien-khai-may-tinh-luong-tu-hon-100-qubit--au-tien-tai-viet-nam-47305733010027238119788-19544225304872075345117.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/fpt-va-pasqal-trien-khai-may-tinh-luong-tu-hon-100-qubit--au-tien-tai-viet-nam-47305733010027238119788-19544225304872075345117.png"
  },
  {
   "id": "657ac7004a1fbfbf",
@@ -8581,7 +8681,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-59044840139911799673891-82482613400871427360041.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-59044840139911799673891-82482613400871427360041.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-59044840139911799673891-82482613400871427360041.png"
  },
  {
   "id": "b28243648d284b4b",
@@ -8611,7 +8712,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/30242-1797991077176645924607-120-0-713-1132-crop-17979911002631007387478.png"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/30242-1797991077176645924607-120-0-713-1132-crop-17979911002631007387478.png",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/30242-1797991077176645924607-120-0-713-1132-crop-17979911002631007387478.png"
  },
  {
   "id": "3233f33c832e2cf7",
@@ -8656,7 +8758,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/phamkhanhphonglan-17920320876901877281129-17979872827241646318567-201-0-1541-2560-crop-179799020989242345691.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/phamkhanhphonglan-17920320876901877281129-17979872827241646318567-201-0-1541-2560-crop-179799020989242345691.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/phamkhanhphonglan-17920320876901877281129-17979872827241646318567-201-0-1541-2560-crop-179799020989242345691.jpg"
  },
  {
   "id": "389cabb9f82f7925",
@@ -8679,7 +8782,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/30238-17979900661161370233080-108-0-1002-1707-crop-1797990097733541642364.png"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/23/30238-17979900661161370233080-108-0-1002-1707-crop-1797990097733541642364.png",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/23/30238-17979900661161370233080-108-0-1002-1707-crop-1797990097733541642364.png"
  },
  {
   "id": "530dd95df4fc67f0",
@@ -8845,7 +8949,8 @@
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/gen-h-xang-dau-dnt-1772761133518447810526-94-0-1694-2560-crop-17979903395401314745525.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/23/gen-h-xang-dau-dnt-1772761133518447810526-94-0-1694-2560-crop-17979903395401314745525.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/23/gen-h-xang-dau-dnt-1772761133518447810526-94-0-1694-2560-crop-17979903395401314745525.jpg"
  },
  {
   "id": "96e14f1844503973",
@@ -8868,7 +8973,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005800001300_P4.jpg"
+  "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005800001300_P4.jpg",
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005800001300_P2.jpg"
  },
  {
   "id": "d3ece5bbd9db3d42",
@@ -8938,7 +9044,8 @@
   "image_by": {
    "source_id": "france24",
    "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
-  }
+  },
+  "image_small": "https://s.france24.com/media/display/9bfac1d2-fec9-11f1-815e-216aed18483f/w:480/p:16x9/EN-20261223-120201-120638-CS.jpg"
  },
  {
   "id": "468e9f9ad408e36d",
@@ -9035,7 +9142,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrseE1qoK9iBCCYKN0D_9kiWwejVh2B_1n2E5xpEkzK4zKtIlaBKz75vcfKZ2Ck6rIOTVGQVzy1nT3zJXIdxZfSmyNKeUcQbk_0hv8mVHgkad4ZrVMImES0Mg-rcQGV6NltPnvsMiXImX0nY-GFkhnmS/ttxvn_2312-thu-tuong-trao-doi-ve-nang-luc-dieu-hanh-cho-uy-vien-du-khuyet-trung-uong-dang-3.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrseE1qoK9iBCCYKN0D_9kiWwejVh2B_1n2E5xpEkzK4zKtIlaBKz75vcfKZ2Ck6rIOTVGQVzy1nT3zJXIdxZfSmyNKeUcQbk_0hv8mVHgkad4ZrVMImES0Mg-rcQGV6NltPnvsMiXImX0nY-GFkhnmS/ttxvn_2312-thu-tuong-trao-doi-ve-nang-luc-dieu-hanh-cho-uy-vien-du-khuyet-trung-uong-dang-3.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrseE1qoK9iBCCYKN0D_9kiWwejVh2B_1n2E5xpEkzK4zKtIlaBKz75vcfKZ2Ck6rIOTVGQVzy1nT3zJXIdxZfSmyNKeUcQbk_0hv8mVHgkad4ZrVMImES0Mg-rcQGV6NltPnvsMiXImX0nY-GFkhnmS/ttxvn_2312-thu-tuong-trao-doi-ve-nang-luc-dieu-hanh-cho-uy-vien-du-khuyet-trung-uong-dang-3.jpg.webp"
  },
  {
   "id": "3c78ee33a6737b56",
@@ -9058,7 +9166,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/hinh-anh-17979510363981182876930-227-162-1366-1984-crop-17979529832792133321661.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/hinh-anh-17979510363981182876930-227-162-1366-1984-crop-17979529832792133321661.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/hinh-anh-17979510363981182876930-227-162-1366-1984-crop-17979529832792133321661.jpg"
  },
  {
   "id": "bc1a8e3b75982151",
@@ -9191,7 +9300,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-04861048372496969844073-84770910652402851015503.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-04861048372496969844073-84770910652402851015503.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-04861048372496969844073-84770910652402851015503.png"
  },
  {
   "id": "c26d1ed51f7d7ee0",
@@ -9214,7 +9324,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-98609190202827994023624-63042183415412923507333.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/package-media-98609190202827994023624-63042183415412923507333.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/package-media-98609190202827994023624-63042183415412923507333.png"
  },
  {
   "id": "1b0324ef90835feb",
@@ -9237,7 +9348,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2025/03/13/phong-benh-cum-mua-85738298686025784087601-66397775866149521296491-62760366071542429178286.webp"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2025/03/13/phong-benh-cum-mua-85738298686025784087601-66397775866149521296491-62760366071542429178286.webp",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2025/03/13/phong-benh-cum-mua-85738298686025784087601-66397775866149521296491-62760366071542429178286.webp"
  },
  {
   "id": "a125c1ba3c04a414",
@@ -9260,7 +9372,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/binh-dan-hoc-vu-so-73276135116882557464117-16656028294516311654481.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/binh-dan-hoc-vu-so-73276135116882557464117-16656028294516311654481.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/binh-dan-hoc-vu-so-73276135116882557464117-16656028294516311654481.png"
  },
  {
   "id": "632f222d06511a2f",
@@ -9283,7 +9396,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223002500320_01_i_P4.jpg"
+  "image": "https://img0.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223002500320_01_i_P4.jpg",
+  "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223002500320_01_i_P2.jpg"
  },
  {
   "id": "43fc579b5734f5cf",
@@ -9418,7 +9532,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-ong-bui-ta-hoang-vu-giam-doc-so-van-hoa-the-thao-du-lich-tphcm-sy-dong-17979349510611448827513-59-0-872-1552-crop-17979360284251511984821-179793604444150126521.png"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-ong-bui-ta-hoang-vu-giam-doc-so-van-hoa-the-thao-du-lich-tphcm-sy-dong-17979349510611448827513-59-0-872-1552-crop-17979360284251511984821-179793604444150126521.png",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-ong-bui-ta-hoang-vu-giam-doc-so-van-hoa-the-thao-du-lich-tphcm-sy-dong-17979349510611448827513-59-0-872-1552-crop-17979360284251511984821-179793604444150126521.png"
  },
  {
   "id": "2f1139d7a33e2944",
@@ -9441,7 +9556,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imgopt.asahi.com/ogp/AS20261223001191_comm.jpg"
+  "image": "https://imgopt.asahi.com/ogp/AS20261223001191_comm.jpg",
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261223001191_comm.jpg"
  },
  {
   "id": "1b95ce3a2252ea33",
@@ -9464,7 +9580,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-boi-thuong-metro-so-2-thanh-my-tay-nga-tu-hang-xanh-xo-viet-nghe-tinh-17979590650081084627144-0-255-1438-2556-crop-17979592204711944368852.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-boi-thuong-metro-so-2-thanh-my-tay-nga-tu-hang-xanh-xo-viet-nghe-tinh-17979590650081084627144-0-255-1438-2556-crop-17979592204711944368852.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-boi-thuong-metro-so-2-thanh-my-tay-nga-tu-hang-xanh-xo-viet-nghe-tinh-17979590650081084627144-0-255-1438-2556-crop-17979592204711944368852.jpg"
  },
  {
   "id": "1eb2e55e8b580367",
@@ -9487,7 +9604,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/base64-17979609085042088459042-127-228-1099-1782-crop-1797961177447755339788.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/base64-17979609085042088459042-127-228-1099-1782-crop-1797961177447755339788.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/base64-17979609085042088459042-127-228-1099-1782-crop-1797961177447755339788.jpeg"
  },
  {
   "id": "52042a1f956a8079",
@@ -9711,7 +9829,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-203330-84099935490801357218376-86782355218805396688440.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-203330-84099935490801357218376-86782355218805396688440.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-203330-84099935490801357218376-86782355218805396688440.png"
  },
  {
   "id": "31a1e01cec2abd35",
@@ -10158,7 +10277,8 @@
   "focus": false,
   "story": "Tấn công mạng tại Australia",
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-204425-24833697246100475056333-55047489612701540263079.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-204425-24833697246100475056333-55047489612701540263079.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/screenshot-2026-12-22-204425-24833697246100475056333-55047489612701540263079.png"
  },
  {
   "id": "1bf3218007184aba",
@@ -10181,7 +10301,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/khu-di-tich-chu-tich-ho-chi-minh-61405424349954650840629-24855302007558051572809.png"
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/22/khu-di-tich-chu-tich-ho-chi-minh-61405424349954650840629-24855302007558051572809.png",
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/22/khu-di-tich-chu-tich-ho-chi-minh-61405424349954650840629-24855302007558051572809.png"
  },
  {
   "id": "50d2862cf18b5463",
@@ -10226,7 +10347,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHn93D-EHzjeWcSxcrtd7MG4fh4qrObech1S-S02S-WihBrVW4K1Jq4Sqh2DHKVsFdBEvEViRDbIqep2F0E0BB8MUNUr-Ay2s4F2C20pK_b5tgvb95le5Yaw7jyT13zZYVPMVAmxxEOL-IvmTy2lvFs2nT2sb_nCzIDdyx5eQIM76/vna-potal-tong-thong-nga-phe-chuan-sac-lenh-ve-chien-luoc-vung-bac-cuc-den-nam-2035-5094833.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHn93D-EHzjeWcSxcrtd7MG4fh4qrObech1S-S02S-WihBrVW4K1Jq4Sqh2DHKVsFdBEvEViRDbIqep2F0E0BB8MUNUr-Ay2s4F2C20pK_b5tgvb95le5Yaw7jyT13zZYVPMVAmxxEOL-IvmTy2lvFs2nT2sb_nCzIDdyx5eQIM76/vna-potal-tong-thong-nga-phe-chuan-sac-lenh-ve-chien-luoc-vung-bac-cuc-den-nam-2035-5094833.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHn93D-EHzjeWcSxcrtd7MG4fh4qrObech1S-S02S-WihBrVW4K1Jq4Sqh2DHKVsFdBEvEViRDbIqep2F0E0BB8MUNUr-Ay2s4F2C20pK_b5tgvb95le5Yaw7jyT13zZYVPMVAmxxEOL-IvmTy2lvFs2nT2sb_nCzIDdyx5eQIM76/vna-potal-tong-thong-nga-phe-chuan-sac-lenh-ve-chien-luoc-vung-bac-cuc-den-nam-2035-5094833.jpg.webp"
  },
  {
   "id": "062e2c9ca9ef62f9",
@@ -10298,7 +10420,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://img5.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113006960031500_P4.jpg"
+  "image": "https://img5.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113006960031500_P4.jpg",
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113006960031500_P2.jpg"
  },
  {
   "id": "265e8b8dd3213cb9",
@@ -10321,7 +10444,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-xAxAC_XoNYz351Wb95VGkVp09rG_5wsyA3cseXkCDO-g/internet.jpg.webp"
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-xAxAC_XoNYz351Wb95VGkVp09rG_5wsyA3cseXkCDO-g/internet.jpg.webp",
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-xAxAC_XoNYz351Wb95VGkVp09rG_5wsyA3cseXkCDO-g/internet.jpg.webp"
  },
  {
   "id": "dde0947041b6e81e",
@@ -10450,7 +10574,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-sp-17979549555241220122244-55-0-871-1306-crop-17979551267081627224807.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-sp-17979549555241220122244-55-0-871-1306-crop-17979551267081627224807.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-sp-17979549555241220122244-55-0-871-1306-crop-17979551267081627224807.jpg"
  },
  {
   "id": "f0c5df9c0ee4108b",
@@ -10471,7 +10596,8 @@
   "related": [],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
-  "perspectives": null
+  "perspectives": null,
+  "publisher": "Techz.vn"
  },
  {
   "id": "c50176e430c828e3",
@@ -10540,7 +10666,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-a1-1797944475775791864851-29-0-829-1280-crop-17979445028161706420461.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-a1-1797944475775791864851-29-0-829-1280-crop-17979445028161706420461.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-a1-1797944475775791864851-29-0-829-1280-crop-17979445028161706420461.jpg"
  },
  {
   "id": "abc1966f62c89359",
@@ -10564,7 +10691,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-a1-17979442630422262746-283-0-1883-2560-crop-17979442790511661080459.jpg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/tnw-a1-17979442630422262746-283-0-1883-2560-crop-17979442790511661080459.jpg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/tnw-a1-17979442630422262746-283-0-1883-2560-crop-17979442790511661080459.jpg"
  },
  {
   "id": "e4af8d4277e8f43d",
@@ -10632,7 +10760,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/photo-1797947506146-1797947506963326599008-83-0-1333-2000-crop-17979475477261255884315.jpeg"
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/22/photo-1797947506146-1797947506963326599008-83-0-1333-2000-crop-17979475477261255884315.jpeg",
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/22/photo-1797947506146-1797947506963326599008-83-0-1333-2000-crop-17979475477261255884315.jpeg"
  },
  {
   "id": "d1a42d394aea14ca",
@@ -10688,7 +10817,8 @@
   "image_by": {
    "source_id": "vietnamplus",
    "url": "https://www.vietnamplus.vn/my-lien-tiep-phat-canh-bao-an-ninh-tai-trung-dong-post1156263.vnp"
-  }
+  },
+  "image_small": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHn1fTH2dCgMLlMvfMugX-i5exflVTn3i42oAoSD1sIexqEyBU_3LYPK8Sqgn7Zz2WQ/ttxvn-houthi-tan-cong.jpg.webp"
  },
  {
   "id": "1007da4798cca7a3",
@@ -10984,7 +11114,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://img6.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000300315_01_i_P4.jpg"
+  "image": "https://img6.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000300315_01_i_P4.jpg",
+  "image_small": "https://img6.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000300315_01_i_P4.jpg"
  },
  {
   "id": "ab2338d5d1d55755",
@@ -11200,7 +11331,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imgopt.asahi.com/ogp/AS20261216003756_comm.jpg"
+  "image": "https://imgopt.asahi.com/ogp/AS20261216003756_comm.jpg",
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261216003756_comm.jpg"
  },
  {
   "id": "865cb515e6c8290c",
@@ -11321,7 +11453,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/ret-2-17977627530691026153192-198-0-1538-2560-crop-1797935640402299114649.jpg"
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/22/ret-2-17977627530691026153192-198-0-1538-2560-crop-1797935640402299114649.jpg",
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/22/ret-2-17977627530691026153192-198-0-1538-2560-crop-1797935640402299114649.jpg"
  },
  {
   "id": "07619342fee1e0b5",
@@ -11742,7 +11875,8 @@
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg"
+  "image": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:1280/p:16x9/nimia-vierge.jpg",
+  "image_small": "https://s.france24.com/media/display/b04a88da-fe32-11f1-b86a-b345180e84f4/w:480/p:16x9/nimia-vierge.jpg"
  },
  {
   "id": "75442e2d323145d2",
@@ -11811,7 +11945,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497081.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497081.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497081.jpg"
  },
  {
   "id": "71e88b3c2b480745",
@@ -11864,7 +11999,8 @@
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497077.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497077.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497077.jpg"
  },
  {
   "id": "62da09bc60dc3812",
@@ -12253,7 +12389,8 @@
   "focus": false,
   "story": null,
   "perspectives": null,
-  "image": "https://imagenes.elpais.com/resizer/v2/TVZC6BRZGVA2HK275JKIBRVAJU.png?auth=23ad6150165d2334b49050692ca7dcbf3f231ec338bbee673e402fce32fd2645&width=1200"
+  "image": "https://imagenes.elpais.com/resizer/v2/TVZC6BRZGVA2HK275JKIBRVAJU.png?auth=23ad6150165d2334b49050692ca7dcbf3f231ec338bbee673e402fce32fd2645&width=1200",
+  "image_small": "https://imagenes.elpais.com/resizer/v2/TVZC6BRZGVA2HK275JKIBRVAJU.png?auth=23ad6150165d2334b49050692ca7dcbf3f231ec338bbee673e402fce32fd2645&width=480"
  },
  {
   "id": "6e4d3e0c7adcc240",
@@ -12378,7 +12515,8 @@
   "focus": true,
   "story": null,
   "perspectives": null,
-  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497065.jpg"
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497065.jpg",
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261222/1497065.jpg"
  },
  {
   "id": "75e8643f4ca982dc",
@@ -12447,7 +12585,8 @@
   "focus": false,
   "story": "UNIFIL rút khỏi Liban",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1280/p:16x9/EN-20261222-170229-170545-CS.jpg"
+  "image": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:1280/p:16x9/EN-20261222-170229-170545-CS.jpg",
+  "image_small": "https://s.france24.com/media/display/2b737636-fe27-11f1-af8a-216aed18483f/w:480/p:16x9/EN-20261222-170229-170545-CS.jpg"
  },
  {
   "id": "34233339fa0726bb",
@@ -12549,7 +12688,8 @@
   "focus": false,
   "story": "UNIFIL rút khỏi Liban",
   "perspectives": null,
-  "image": "https://s.france24.com/media/display/1f8842be-fe29-11f1-bbf7-216aed18483f/w:1280/p:16x9/Macron-Sot-Lebanon.jpg"
+  "image": "https://s.france24.com/media/display/1f8842be-fe29-11f1-bbf7-216aed18483f/w:1280/p:16x9/Macron-Sot-Lebanon.jpg",
+  "image_small": "https://s.france24.com/media/display/1f8842be-fe29-11f1-bbf7-216aed18483f/w:480/p:16x9/Macron-Sot-Lebanon.jpg"
  },
  {
   "id": "59fb3cfea0ce06a2",

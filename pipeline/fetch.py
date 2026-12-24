@@ -7,7 +7,7 @@ import re
 import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 import feedparser
@@ -17,6 +17,8 @@ log = logging.getLogger(__name__)
 
 _TAG_RE = re.compile(r"<[^>]+>")
 _WS_RE = re.compile(r"\s+")
+_IMG_RE = re.compile(r"<img[^>]+src=[\"']([^\"']+)", re.I)
+VN = timezone(timedelta(hours=7))
 
 
 def clean_text(s: str | None) -> str:
@@ -29,6 +31,33 @@ def clean_text(s: str | None) -> str:
     return _WS_RE.sub(" ", s).strip()
 
 
+def _odd_time(raw: str) -> datetime | None:
+    """Kiểu ngày giờ lạ của vài báo Việt: "Thu, 24 Dec 2026 10:34:00 +07" (VTV), "12/24/2026 10:58:00 AM" (Tuổi Trẻ)."""
+    raw = _WS_RE.sub(" ", raw).strip()   # Tuổi Trẻ dùng khoảng trắng đặc biệt trước AM/PM
+    if re.search(r" [+-]\d{2}$", raw):
+        try:
+            return parsedate_to_datetime(raw + "00").astimezone(timezone.utc)
+        except (TypeError, ValueError):
+            return None
+    try:
+        return datetime.strptime(raw, "%m/%d/%Y %I:%M:%S %p").replace(tzinfo=VN).astimezone(timezone.utc)
+    except ValueError:
+        return None
+
+
+def _feed_image(entry) -> str | None:
+    """Ảnh nhỏ kèm theo tin trong RSS (dùng làm ảnh trong danh sách, xem images.py)."""
+    for key in ("media_thumbnail", "media_content"):
+        for m in entry.get(key) or []:
+            if m.get("url"):
+                return html.unescape(m["url"])
+    for link in entry.get("links") or []:
+        if link.get("rel") == "enclosure" and str(link.get("type", "image")).startswith("image"):
+            return html.unescape(link.get("href", "")) or None
+    m = _IMG_RE.search(entry.get("summary") or "")
+    return html.unescape(m.group(1)) if m else None
+
+
 def _entry_time(entry) -> datetime | None:
     for key in ("published_parsed", "updated_parsed"):
         t = entry.get(key)
@@ -39,6 +68,8 @@ def _entry_time(entry) -> datetime | None:
                 pass
     for key in ("published", "updated"):
         raw = entry.get(key)
+        if raw and (odd := _odd_time(raw)):
+            return odd
         if raw:
             try:
                 dt = parsedate_to_datetime(raw)
@@ -112,6 +143,9 @@ def fetch_source(source: dict, client: httpx.Client, max_items: int) -> tuple[li
                 "description": desc[:600],
                 "published_at": published.isoformat() if published else None,
                 "source_id": source["id"],
+                "feed_image": _feed_image(entry),
+                # nguồn gom nhiều báo (multi: true) → ghi tên báo thật
+                "publisher": clean_text((entry.get("source") or {}).get("title")) or None if source.get("multi") else None,
             }
         )
     # mới nhất trước; tin không có ngày xếp cuối

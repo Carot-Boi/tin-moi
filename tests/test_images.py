@@ -1,7 +1,10 @@
 """Kiểm thử ảnh xem trước: đọc thẻ og:image, bỏ ảnh của hãng ảnh, tôn trọng báo không cho hiện ảnh."""
+from datetime import datetime, timezone
+
 import httpx
 
-from pipeline import extract, images
+from pipeline import extract, fetch, images
+from pipeline.config import source_name
 
 CFG = {"enabled": True, "skip_credits": ["Reuters", "AFP", "AP", "Getty Images"], "skip_url": ["logo"]}
 SETTINGS = {"images": CFG, "fetch": {"user_agent": "test"}, "site_url": "https://bantinmoi.pages.dev"}
@@ -62,7 +65,37 @@ def test_falls_back_to_related_paper(monkeypatch):
     item = {"id": "chan", "source_id": "b", "url": "https://b.vn/chan",
             "related": [{"source_id": "off", "url": "https://b.vn/x"}, {"source_id": "c", "url": "https://b.vn/khac"}]}
     out = _run(monkeypatch, [item], {"b": {}, "off": {"image": False}, "c": {}})
-    assert out == {"chan": {"image": "https://b.vn/khac.jpg", "image_by": {"source_id": "c", "url": "https://b.vn/khac"}}}
+    assert out == {"chan": {"image": "https://b.vn/khac.jpg", "image_by": {"source_id": "c", "url": "https://b.vn/khac"},
+                            "image_small": None}}   # ảnh thử chỉ 1 byte nên không coi là ảnh nhỏ dùng được
+
+
+def test_small_image_prefers_light_version():
+    size = {"/zoom/320_200/a.jpg": 30_000, "/zoom/1200_630/a.jpg": 200_000, "/rss.jpg": 50_000, "/nhe.jpg": 40_000}
+
+    def handler(req):
+        n = size.get(req.url.path)
+        return httpx.Response(200, headers={"content-type": "image/jpeg"}, content=b"x" * n) if n else httpx.Response(404)
+
+    cfg = {"small_max_kb": 90, "small_rules": [["/zoom/1200_630/", "/zoom/320_200/"]]}
+    with httpx.Client(transport=httpx.MockTransport(handler)) as c:
+        f = lambda img, rss=None: images.small_image(img, rss, c, cfg, "https://s.dev")
+        assert f("https://b.vn/zoom/1200_630/a.jpg") == "https://b.vn/zoom/320_200/a.jpg"
+        assert f("https://b.vn/nang.jpg", "https://b.vn/rss.jpg") == "https://b.vn/rss.jpg"
+        assert f("https://b.vn/nhe.jpg") == "https://b.vn/nhe.jpg"
+        assert f("https://b.vn/khong-co.jpg") is None
+
+
+def test_odd_dates_of_vietnamese_papers():
+    want = datetime(2026, 12, 24, 3, 34, tzinfo=timezone.utc)
+    assert fetch._entry_time({"published": "Thu, 24 Dec 2026 10:34:00 +07"}) == want          # VTV
+    assert fetch._entry_time({"published": "12/24/2026 10:34:00\u202fAM"}) == want             # Tuổi Trẻ
+    assert fetch._entry_time({"published": "Thu, 24 Dec 2026 10:34:00 +0700"}) == want
+
+
+def test_publisher_name():
+    src = {"gn": {"name": "Báo Việt Nam"}}
+    assert source_name({"source_id": "gn", "publisher": "Lao Động"}, src) == "Lao Động"
+    assert source_name({"source_id": "gn"}, src) == "Báo Việt Nam"
 
 
 def test_disabled_makes_no_request(monkeypatch):

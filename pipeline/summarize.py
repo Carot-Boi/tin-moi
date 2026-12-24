@@ -6,7 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from .ai import AIError, AIProvider
-from .config import CATEGORIES, load_prompt
+from .config import CATEGORIES, load_prompt, source_name
 
 log = logging.getLogger(__name__)
 
@@ -73,14 +73,14 @@ def _format_items(items: list[dict], sources_by_id: dict, tz: ZoneInfo | None = 
         src = sources_by_id[it["source_id"]]
         tag = " · [ĐA NGUỒN]" if multi_source(it, sources_by_id) else ""
         parts = [
-            f"[id:{it['id']}] Nguồn: {src['name']} ({src.get('country', '?')}) · Ngôn ngữ: {src['lang']}"
+            f"[id:{it['id']}] Nguồn: {source_name(it, sources_by_id)} ({src.get('country', '?')}) · Ngôn ngữ: {src['lang']}"
             f" · Điểm gợi ý: {it.get('importance', 5)}{tag}",
             f"Đăng lúc: {_posted(it.get('published_at'), tz)}",
             f"Tiêu đề: {it['title_orig']}",
         ]
         for r in it.get("related") or []:
             rs = sources_by_id.get(r["source_id"], {})
-            parts.append(f"Cùng đưa tin: {rs.get('name', r['source_id'])} ({rs.get('country', '?')}): {r.get('title_orig', '')}")
+            parts.append(f"Cùng đưa tin: {source_name(r, sources_by_id)} ({rs.get('country', '?')}): {r.get('title_orig', '')}")
         if it.get("description"):
             parts.append(f"Mô tả: {it['description']}")
         if it.get("content"):

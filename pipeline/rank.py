@@ -171,7 +171,8 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
             if m["source_id"] in used_sources:
                 continue
             used_sources.add(m["source_id"])
-            related.append({"source_id": m["source_id"], "url": m["url"], "title_orig": m["title_orig"]})
+            related.append({"source_id": m["source_id"], "url": m["url"], "title_orig": m["title_orig"],
+                            **({"publisher": m["publisher"]} if m.get("publisher") else {})})
         rep["related"] = related[:6]
         chosen.append(rep)
         per_source[rep["source_id"]] = per_source.get(rep["source_id"], 0) + 1

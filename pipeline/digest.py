@@ -12,7 +12,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from .ai import AIError, AIProvider
-from .config import ARTICLES_DIR, DATA_DIR, load_prompt
+from .config import ARTICLES_DIR, DATA_DIR, load_prompt, source_name
 
 log = logging.getLogger(__name__)
 
@@ -88,7 +88,7 @@ def parse_picks(text: str, hot_ids: set[str], focus_ids: set[str], max_hot: int,
 
 
 def _brief(a: dict, sources_by_id: dict) -> str:
-    src = sources_by_id.get(a["source_id"], {}).get("name", a["source_id"])
+    src = source_name(a, sources_by_id)
     n_rel = len(a.get("related") or [])
     also = f" · {n_rel} báo khác cùng đưa" if n_rel else ""
     return f"[{a['id']}] ({src} · {a['category']} · điểm {a['importance']}{also}) {a['title_vi']}\n{a['summary_vi']}"
@@ -116,9 +116,9 @@ def _material(picked: list[dict], sources_by_id: dict, settings: dict) -> None:
 
 
 def _write_block(a: dict, sources_by_id: dict, tz: ZoneInfo) -> str:
-    src = sources_by_id.get(a["source_id"], {}).get("name", a["source_id"])
+    src = source_name(a, sources_by_id)
     when = datetime.fromisoformat(a["published_at"]).astimezone(tz)
-    others = [sources_by_id.get(r["source_id"], {}).get("name", r["source_id"]) for r in a.get("related") or []]
+    others = [source_name(r, sources_by_id) for r in a.get("related") or []]
     lines = [
         f"[{a['id']}] {a['title_vi']}",
         f"Nguồn: {src} · đăng {when.hour} giờ {when.minute:02d} ngày {when.day} tháng {when.month}"
@@ -253,7 +253,7 @@ def make_weekly(ai: AIProvider, sources_by_id: dict, settings: dict, now: dateti
     period = f"từ ngày {start.day} tháng {start.month} đến ngày {local.day} tháng {local.month} năm {local.year}"
     blocks = []
     for a in arts:
-        src = sources_by_id.get(a["source_id"], {}).get("name", a["source_id"])
+        src = source_name(a, sources_by_id)
         t = datetime.fromisoformat(a["published_at"]).astimezone(tz)
         blocks.append(f"- [{t.day}/{t.month}] ({src}) {a['title_vi']}: {a['summary_vi']}")
     prompt = (load_prompt("weekly").replace("{{FOCUS_NAME_UPPER}}", focus_name.upper()).replace("{{FOCUS_NAME}}", focus_name).replace("{{DATE}}", date_vi)

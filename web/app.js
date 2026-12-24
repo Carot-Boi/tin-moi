@@ -54,6 +54,8 @@
     const [y, m, d] = day.split("-").map(Number);
     return new Date(Date.UTC(y, m - 1, d, 5)).toLocaleDateString("vi-VN", { timeZone: TZ, weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
   }
+  // ngày (giờ Việt Nam) của file chứa tin: data/articles/<ngày>.json
+  const dayOf = (a) => new Date(a.fetched_at || a.published_at).toLocaleDateString("en-CA", { timeZone: TZ });
   const fmtNum = (n, d = 0) => Number(n).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
   const fmtDM = (iso) => { const [, m, d] = iso.slice(0, 10).split("-"); return `${d}/${m}`; };
   function fmtDur(s) { s = Math.max(0, Math.round(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; }
@@ -107,6 +109,7 @@
 
   /* ── Tin: tra cứu ── */
   function srcOf(id) { return (state.data?.sources || {})[id] || { name: id }; }
+  const srcName = (x) => x.publisher || srcOf(x.source_id).name; // báo thật khi tin đến từ nguồn gom nhiều báo
   function catName(k) { return (state.data.categories || {})[k] || k; }
   const focus = () => state.data.focus || {};
   function countryName(cc) {
@@ -119,7 +122,7 @@
   const sortHot = (l) => { const s = new Map(l.map((a) => [a, hotScore(a)])); return [...l].sort((a, b) => s.get(b) - s.get(a)); };
   const sortNew = (l) => [...l].sort((a, b) => b.published_at.localeCompare(a.published_at));
   function haystack(a) {
-    if (!a._hay) Object.defineProperty(a, "_hay", { value: norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcOf(a.source_id).name}`) });
+    if (!a._hay) Object.defineProperty(a, "_hay", { value: norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcName(a)}`) });
     return a._hay;
   }
   function watchHit(a) { return state.watch.find((k) => haystack(a).includes(norm(k))) || null; }
@@ -232,7 +235,7 @@
   function pressCount(a) { const n = (a.related || []).length; return n ? `${n + 1} báo đưa tin` : ""; }
   function metaLine(a, withCat) {
     const t = h("time", { datetime: a.published_at, title: fmtDateTime(a.published_at) }, timeAgo(a.published_at));
-    const bits = [h("b", null, srcOf(a.source_id).name), t, withCat && catName(a.category), pressCount(a)].filter(Boolean);
+    const bits = [h("b", null, srcName(a)), t, withCat && catName(a.category), pressCount(a)].filter(Boolean);
     return h("p.meta", null, bits.flatMap((b, i) => (i ? [" · ", b] : [b])));
   }
   function kicker(a, { cat = true, link = false, hot = true } = {}) {
@@ -274,7 +277,7 @@
   }
   function figure(a, { page = false, eager = false } = {}) {
     const by = a.image_by || a;   // báo có ảnh (có thể là báo khác cùng đưa tin)
-    const src = srcOf(by.source_id).name;
+    const src = srcName(by);
     const frame = page ? h("div.frame") : h("a.frame", { href: `#/tin/${encodeURIComponent(a.id)}`, tabindex: "-1", "aria-hidden": "true" });
     const cap = h("figcaption");
     const f = h(page ? "figure.pic.pic-page" : "figure.pic", null, frame, cap);
@@ -291,14 +294,26 @@
     return f;
   }
 
+  // Ảnh nhỏ cạnh tin trong danh sách: chỉ khi báo có bản nhẹ; ảnh hỏng thì bỏ hẳn, tin trở về dạng chữ
+  function thumb(a) {
+    if (!a.image_small || !photoUrl(a) || badImg.has(a.image_small)) return null;
+    const img = h("img", { alt: "", loading: "lazy", decoding: "async" });
+    const box = h("a.thumb", { href: `#/tin/${encodeURIComponent(a.id)}`, tabindex: "-1", "aria-hidden": "true", title: `Ảnh: ${srcName(a.image_by || a)}` }, img);
+    img.onerror = () => { badImg.add(a.image_small); box.parentElement?.classList.remove("has-thumb"); box.remove(); };
+    img.src = a.image_small;
+    return box;
+  }
+
   // Tin gọn trên trang nhất: chỉ tiêu đề + nguồn, tin đầu khối có thêm tóm tắt
-  function item(a, { sum = false, cat = false, pic = false } = {}) {
-    return h(`article.item${readCls(a)}`, { "data-id": a.id }, pic ? figure(a) : null, cat ? kicker(a, { hot: false }) : null, h("h3.hl", null, titleLink(a)),
+  function item(a, { sum = false, cat = false, pic = false, small = false } = {}) {
+    const t = small && thumb(a);
+    return h(`article.item${readCls(a)}${t ? ".has-thumb" : ""}`, { "data-id": a.id }, pic ? figure(a) : null, t, cat ? kicker(a, { hot: false }) : null, h("h3.hl", null, titleLink(a)),
       sum ? h("p.sum.clamp", null, a.summary_vi) : null, metaLine(a));
   }
   // Tin trong danh sách chuyên mục: tóm tắt 3 dòng + nút nghe, lưu. Tin đầu danh sách có ảnh lớn.
   function row(a, { cat = false, pic = false } = {}) {
-    return h(`article.row${readCls(a)}`, { "data-id": a.id }, pic ? figure(a) : null, kicker(a, { cat }), h("h3.hl", null, titleLink(a)),
+    const t = !pic && thumb(a);
+    return h(`article.row${readCls(a)}${t ? ".has-thumb" : ""}`, { "data-id": a.id }, pic ? figure(a) : null, t, kicker(a, { cat }), h("h3.hl", null, titleLink(a)),
       h("p.sum.clamp", null, a.summary_vi),
       h("div.row-foot", null, metaLine(a), actBtn("listen", a), actBtn("save", a)));
   }
@@ -381,13 +396,13 @@
     f.append(h("div.front", null,
       h(`article.lead${readCls(lead)}`, { "data-id": lead.id }, figure(lead, { eager: true }), kicker(lead), h("h2.hl", null, titleLink(lead)), h("p.sum", null, lead.summary_vi), metaLine(lead),
         h("div.lead-acts", null, h("button.btn.btn-primary", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe tin chính"), actBtn("save", lead, true))),
-      h("div.second", null, second.map((a) => item(a, { cat: true }))),
+      h("div.second", null, second.map((a) => item(a, { cat: true, small: true }))),
       h("aside.rail", null, podBox(), latestRail(lead.id, 8)),
-      h("div.extra", null, extra.map((a) => item(a, { cat: true, sum: true })))));
+      h("div.extra", null, extra.map((a) => item(a, { cat: true, small: true })))));
 
     if (focus().name) {
       const list = take(hot.filter((a) => a.focus), 6, 3);
-      if (list.length) f.append(h("section.fuel-band", { "aria-label": focus().name }, bhead(focus().name, "#/xang-dau", "Bảng giá và tin"), h("div.fuel-items", null, list.map((a) => item(a)))));
+      if (list.length) f.append(h("section.fuel-band", { "aria-label": focus().name }, bhead(focus().name, "#/xang-dau", "Bảng giá và tin"), h("div.fuel-items", null, list.map((a) => item(a, { small: true })))));
     }
     const blocks = h("div.blocks");
     for (const [k, label] of Object.entries(d.categories || {})) {
@@ -536,9 +551,11 @@
   const searchHref = (q) => `#/tim${q ? `?q=${encodeURIComponent(q)}` : ""}`;
 
   /* ── Trang đọc tin ── */
-  function viewArticle(id) {
+  function viewArticle(id, params) {
     const a = state.byId.get(id) || state.saved[id];
-    if (!a) return h("div.empty", null, "Tin này đã quá 3 ngày nên không còn trên trang.", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất"));
+    const day = params && params.get("d");
+    if (!a && /^\d{4}-\d{2}-\d{2}$/.test(day || "") && !state.days[day]) return loadDay(day).then(() => viewArticle(id)); // tin cũ mở từ link chia sẻ
+    if (!a) return h("div.empty", null, "Tin này không còn trên trang (web giữ tin 90 ngày).", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất"));
     markRead(id);
     const src = srcOf(a.source_id), story = storyOf(a);
     const place = [src.label, countryName(src.country)].filter(Boolean).join(", ");
@@ -547,15 +564,15 @@
     cur.title = a.title_vi;
     const page = h("article.story-page", { "data-id": a.id },
       kicker(a, { link: true }), h("h1", null, a.title_vi),
-      h("p.meta", null, h("b", null, src.name), place ? ` (${place})` : "", " · ", h("time", { datetime: a.published_at }, `${fmtDateTime(a.published_at)}, ${timeAgo(a.published_at)}`)),
+      h("p.meta", null, h("b", null, srcName(a)), place ? ` (${place})` : "", " · ", h("time", { datetime: a.published_at }, [...new Set([fmtDateTime(a.published_at), timeAgo(a.published_at)])].join(", "))),
       h("div.acts", null, actBtn("listen", a, true), actBtn("save", a, true), actBtn("share", a, true)),
       figure(a, { page: true, eager: true }),
       h("p.body", null, a.summary_vi),
       src.lang && src.lang !== "vi" && a.title_orig ? h("p.orig", null, "Tiêu đề gốc", h("i", { lang: src.lang }, a.title_orig)) : null,
-      h("a.btn.btn-primary.read-orig", { ...ext(a.url) }, `Đọc bài gốc trên ${src.name}`, icon("out")));
+      h("a.btn.btn-primary.read-orig", { ...ext(a.url) }, `Đọc bài gốc trên ${srcName(a)}`, icon("out")));
     if (a.perspectives) page.append(h("section.sub", null, h("h2", null, "Góc nhìn các bên"), h("p", null, a.perspectives)));
     if ((a.related || []).length) page.append(h("section.sub", null, h("h2", null, `${a.related.length} báo khác cùng đưa tin`),
-      h("ul", null, a.related.map((r) => h("li", null, h("a", ext(r.url), h("b", null, srcOf(r.source_id).name), h("span", null, r.title_orig || "Mở bài")))))));
+      h("ul", null, a.related.map((r) => h("li", null, h("a", ext(r.url), h("b", null, srcName(r)), h("span", null, r.title_orig || "Mở bài")))))));
     if (story) page.append(h("section.sub", null, h("h2", null, "Diễn biến sự kiện"), eventLinks([story])));
     if ((a.keywords || []).length) page.append(h("section.sub", null, h("h2", null, "Từ khoá"), h("div.tags", null, a.keywords.map((k) => h("a.tag", { href: searchHref(k) }, k)))));
     return [h("div.crumb", null, h("button", { type: "button", onclick: goBack }, icon("back"), "Quay lại")),
@@ -651,6 +668,20 @@
     const hasRetail = r && r.items && r.items.length;
     box.append(h("div.market-head", null, h("h2", null, "Giá bán lẻ trong nước"),
       d ? h("span.market-next", null, `Kỳ điều hành tới: ${WEEKDAY[d.getUTCDay()]} ${fmtDM(m.next_cycle)} (dự kiến)`) : null));
+    const short = (n) => n.replace(/^Xăng |\s*0[,.]05S|-III|\s*180CST.*$/g, "");
+    const tile = (label, value, change, unit) => h("div.tile", null, h("span", null, label), h("b.num", null, value), change === null ? null : h(`small.num.${trendCls(change)}`, null, unit ? `${signed(change, 1)}%` : signed(change)));
+    const more = h("details.market-more", null, h("summary", null, "Bảng giá đầy đủ, biểu đồ và nguồn", icon("right")));
+    const C = m.crude || {};
+    box.append(...(hasRetail ? [h("p.market-sub", null, `Đồng mỗi lít hoặc kg, áp dụng từ ${fmtTime(r.effective)} ngày ${fmtDM(r.effective)}`), h("div.tiles", null, r.items.map((it) => tile(short(it.name), fmtNum(it.price), it.change)))] : []),
+      h("div.tiles.tiles-3", null, ["brent", "wti"].filter((k) => C[k]).map((k) => tile(`Dầu ${C[k].name}`, fmtNum(C[k].value, 2), C[k].change_pct, "%")), m.fx ? tile("USD bán ra", fmtNum(m.fx.sell), null) : null), more);
+    const wk = (state.data.digests || []).find((g) => g.kind === "weekly");
+    if (wk) box.append(h("a.market-week", { href: `#/nghe/${wk.id}` }, icon("listen"), h("span", null, wk.title), icon("right")));
+    fillMarket(more, m, r, hasRetail);
+    return box;
+  }
+
+  // Phần mở rộng của bảng giá: bảng chi tiết, biểu đồ 30 phiên, nguồn số liệu
+  function fillMarket(box, m, r, hasRetail) {
     if (hasRetail) {
       box.append(h("p.market-sub", null, `Áp dụng từ ${fmtTime(r.effective)} ngày ${fmtDM(r.effective)}`),
         h("table.retail-table", null,
@@ -677,10 +708,7 @@
       h("div.crude-val", null, h("b", null, fmtNum(m.fx.sell)), h("span.muted.small", null, " đồng (bán ra)")),
       h("div.muted.small", null, `Mua chuyển khoản ${fmtNum(m.fx.transfer)} · tiền mặt ${fmtNum(m.fx.buy)}`)));
     box.append(grid);
-    const wk = (state.data.digests || []).find((g) => g.kind === "weekly");
-    box.append(h("div.market-foot", null, wk ? h("a.btn", { href: `#/nghe/${wk.id}` }, icon("listen"), wk.title) : null,
-      h("span.muted.small", null, "Giá dầu thô: FRED/EIA, giao ngay, chậm 1–3 ngày. Báo cáo tuần có vào tối Chủ nhật.")));
-    return box;
+    box.append(h("div.market-foot", null, h("span.muted.small", null, "Giá dầu thô: FRED/EIA, giao ngay, chậm 1–3 ngày. Báo cáo tuần có vào tối Chủ nhật.")));
   }
 
   /* ── Bản tin (podcast) ── */
@@ -840,10 +868,10 @@
     return `lúc ${+p.hour} giờ ${+p.minute ? +p.minute + " " : ""}ngày ${+p.day} tháng ${+p.month}`;
   }
   function speechItem(a) {
-    const others = (a.related || []).map((r) => srcOf(r.source_id).name).filter(Boolean);
+    const others = (a.related || []).map(srcName).filter(Boolean);
     const also = others.length ? ` Cùng đưa tin: ${others.join(", ")}.` : "";
     const when = spokenTime(a.published_at);
-    return { id: a.id, title: a.title_vi, text: `Tin từ ${srcOf(a.source_id).name}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi}${also}` };
+    return { id: a.id, title: a.title_vi, text: `Tin từ ${srcName(a)}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi}${also}` };
   }
   function startPlayback(queue, start) {
     closePodcast();
@@ -969,14 +997,15 @@
 
   /* ── Nút nghe / lưu / chia sẻ trên từng tin ── */
   async function share(a) {
-    const url = safeUrl(a.url);
+    // link về trang đọc tin của Tin Mới (web/_worker.js trả tiêu đề, tóm tắt cho Zalo, Facebook)
+    const url = `${location.origin}/tin/${dayOf(a)}/${a.id}`;
     if (navigator.share) {
-      try { await navigator.share({ title: a.title_vi, text: `${a.title_vi}\n\n${a.summary_vi}`, url }); } catch { /* người dùng huỷ */ }
+      try { await navigator.share({ title: a.title_vi, text: a.title_vi, url }); } catch { /* người dùng huỷ */ }
       return;
     }
     try {
-      await navigator.clipboard.writeText(`${a.title_vi}\n${a.summary_vi}\n${url}`);
-      toast("Đã chép tin vào bộ nhớ tạm");
+      await navigator.clipboard.writeText(`${a.title_vi}\n${url}`);
+      toast("Đã chép link tin, dán vào Zalo hoặc Messenger để gửi");
     } catch { toast("Không chia sẻ được trên trình duyệt này"); }
   }
   function toggleSave(a) {

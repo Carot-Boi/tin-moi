@@ -11,6 +11,7 @@
 #   weight      độ ưu tiên khi chọn tin (1.0 = bình thường)
 #   label       nhãn tuỳ chọn, ví dụ "truyền thông nhà nước"
 #   enabled     false = tạm tắt
+#   multi       true = nguồn gom nhiều báo, lấy tên báo thật do Google News ghi kèm
 #   image       false = không hiện ảnh của báo này (mặc định: hiện nếu báo cho phép)
 #
 # Đã kiểm tra hoạt động ngày 2026-12-07. Nguồn bị loại: The Guardian (chặn 403),
@@ -259,7 +260,8 @@
 # ───────────── Chuyên mục ⛽ Xăng dầu (chủ đề theo dõi riêng, xem `focus` trong settings.yaml) ─────────────
 # Thêm ngày 2026-12-09. Tin từ các nguồn này vẫn được Claude chấm điểm và đánh dấu như mọi nguồn khác.
 - id: xangdau-vn
-  name: Google News (xăng dầu)
+  name: Báo Việt Nam (xăng dầu)   # tên dự phòng; bình thường hiện tên báo thật nhờ multi: true
+  multi: true
   country: VN
   lang: vi
   type: google_news
