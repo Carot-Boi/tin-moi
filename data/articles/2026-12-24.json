@@ -1,5 +1,455 @@
 [
  {
+  "id": "2ecad771854827b7",
+  "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria",
+  "source_id": "nikkei",
+  "published_at": "2026-12-24T10:09:45.933313+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
+  "title_vi": "Imperial Brands ủng hộ đề nghị mua lại 38 tỷ USD từ Japan Tobacco và Altria",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, hội đồng quản trị hãng thuốc lá Imperial Brands đã ủng hộ đề nghị mua lại trị giá 38 tỷ USD từ Japan Tobacco và Altria.",
+  "category": "kinh-te",
+  "keywords": [
+   "Imperial Brands",
+   "Japan Tobacco",
+   "Altria",
+   "mua lại doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "04520e25d073f342",
+  "url": "https://thanhnien.vn/thanh-hoa-lan-dau-tien-thu-ngan-sach-du-nguon-can-doi-chi-185261224164758389.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T10:07:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Thanh Hóa: Lần đầu tiên thu ngân sách đủ nguồn cân đối chi",
+  "title_vi": "Thanh Hóa: Lần đầu thu ngân sách đủ nguồn để cân đối chi",
+  "summary_vi": "Tính đến ngày 24 tháng 12 năm 2026, thu ngân sách nhà nước của tỉnh Thanh Hóa đạt hơn 70.000 tỉ đồng, bằng 135,6% dự toán. Theo Giám đốc Sở Tài chính Lê Trọng Thụ, mức này giúp tỉnh đủ nguồn để chủ động cân đối chi, với tổng chi ngân sách địa phương cả năm ước đạt 67.869 tỉ đồng. Tuy vậy, tỉnh chưa thể tự cân đối thu chi vì thuế xuất nhập khẩu được điều tiết toàn bộ về Trung ương, sau đó Trung ương trợ cấp lại. Năm 2027, Thanh Hóa đặt mục tiêu thu ngân sách vượt 90.000 tỉ đồng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Thanh Hóa",
+   "thu ngân sách",
+   "cân đối chi",
+   "Lê Trọng Thụ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/tnw-1aaaa-17981049386461316660317-0-197-1440-2501-crop-17981054534481540911740.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/tnw-1aaaa-17981049386461316660317-0-197-1440-2501-crop-17981054534481540911740.jpg",
+  "publisher": null
+ },
+ {
+  "id": "899088be43e1709c",
+  "url": "https://www.vietnamplus.vn/tu-chieu-toi-2512-khu-vuc-mien-trung-cuc-bo-co-noi-mua-rat-to-tren-200mm-post1156597.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T09:56:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Từ chiều tối 25/12, khu vực miền Trung cục bộ có nơi mưa rất to trên 200mm",
+  "title_vi": "Miền Trung mưa lớn từ chiều tối 25/12, có nơi trên 200mm",
+  "summary_vi": "Từ chiều tối 25 đến hết ngày 26 tháng 12, khu vực từ Quảng Trị đến Đà Nẵng và phía đông các tỉnh từ Quảng Ngãi đến Đắk Lắk có mưa vừa đến mưa to, cục bộ trên 200 milimét. Cơ quan khí tượng cảnh báo nguy cơ ngập úng, lũ quét và sạt lở đất. Không khí lạnh cũng ảnh hưởng đến miền Bắc từ đêm 24 tháng 12. Từ đêm 25 đến sáng 28 tháng 12, Bắc Bộ và Bắc Trung Bộ có khả năng rét đậm, vùng núi Bắc Bộ rét hại, núi cao có thể xuống dưới 5 độ C.",
+  "category": "thoi-su",
+  "keywords": [
+   "mưa lớn",
+   "miền Trung",
+   "không khí lạnh",
+   "rét đậm",
+   "lũ quét"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsq40XT2z9lypRsUPiq_SXwc0fj15oM1HCmrY9CuJHFCb_f-5nxOudqQdGnvtDgVpadPaxv-cLMgN3LHl5Agzvo/ttxvn_mua-lon-trung-bo-0112.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc3M4DTRV-TQZRK2PAyGEjziYK4X8c_0ID4kbk1p7egWk5AvKPOffvhql78UFF-oMtg/ttxvn_mua-lon-trung-bo-0112.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "74705a1ed47f50d9",
+  "url": "https://thanhnien.vn/thong-tin-moi-ve-tuyen-cao-toc-hong-ngu-tra-vinh-185261224164251343.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T09:56:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Thông tin mới về tuyến cao tốc Hồng Ngự - Trà Vinh",
+  "title_vi": "Đồng Tháp nghiên cứu làm cao tốc Dinh Bà - Cao Lãnh dài khoảng 68 km",
+  "summary_vi": "Chiều 24 tháng 12 năm 2026, tỉnh Đồng Tháp họp nghe báo cáo nghiên cứu tiền khả thi đoạn cao tốc cửa khẩu Dinh Bà - Cao Lãnh, thuộc tuyến Hồng Ngự - Trà Vinh. Đoạn tuyến dài khoảng 68 km, được đề xuất làm 4 làn xe hoàn chỉnh, vận tốc thiết kế 100 km một giờ. Dự án dự kiến khởi công vào quý 2 năm 2028 và hoàn thành trong năm 2033.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Tháp",
+   "cao tốc Hồng Ngự - Trà Vinh",
+   "cửa khẩu Dinh Bà",
+   "Cao Lãnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/hop-trien-khai-cao-toc-hong-ngu-tra-vinh-1798105165319841820792-0-44-1536-2502-crop-1798105271012873462503.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/hop-trien-khai-cao-toc-hong-ngu-tra-vinh-1798105165319841820792-0-44-1536-2502-crop-1798105271012873462503.jpg",
+  "publisher": null
+ },
+ {
+  "id": "b3e8a0ebd0e42601",
+  "url": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
+  "source_id": "france24",
+  "published_at": "2026-12-24T09:55:54+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Bethlehem: Christians fear for their future amid regional tensions",
+  "title_vi": "Người Công giáo và Kitô hữu ở Bethlehem lo ngại cho tương lai giữa căng thẳng khu vực",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026 của đài France 24, khách hành hương đến Bethlehem, thành phố ở Bờ Tây bị chiếm đóng, vẫn thưa thớt khi tình hình an ninh Trung Đông xấu đi. Nhiều Kitô hữu địa phương cho biết họ đang cân nhắc rời thành phố, nơi được tín đồ khắp thế giới tôn kính là nơi Chúa Giêsu ra đời.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bethlehem",
+   "Bờ Tây",
+   "Kitô hữu",
+   "Giáng sinh",
+   "Trung Đông"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Bờ Tây",
+  "perspectives": null,
+  "image": "https://s.france24.com/media/display/7477e04a-ff7d-11f1-9941-216aed18483f/w:1280/p:16x9/EN-20261224-100441-100637-CS.jpg",
+  "image_by": null,
+  "image_small": "https://s.france24.com/media/display/7477e04a-ff7d-11f1-9941-216aed18483f/w:480/p:16x9/EN-20261224-100441-100637-CS.jpg",
+  "publisher": null
+ },
+ {
+  "id": "48db66767548717f",
+  "url": "https://www.vietnamplus.vn/nvidia-rot-70-ty-usd-vao-ai-nhung-se-than-trong-hon-trong-nam-2027-post1156594.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T09:55:39+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Nvidia rót 70 tỷ USD vào AI nhưng sẽ thận trọng hơn trong năm 2027",
+  "title_vi": "Nvidia rót ít nhất 70 tỷ USD vào AI, dự báo thận trọng hơn trong năm 2027",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, trong năm 2026, tập đoàn chip Nvidia đã rót ít nhất 70 tỷ USD vào các doanh nghiệp trí tuệ nhân tạo và tham gia bảo đảm tài chính cho các dự án hạ tầng. Hãng đầu tư vào nhiều tên tuổi như OpenAI, Anthropic và xAI. Sang năm 2027, Nvidia được dự báo sẽ cân nhắc kỹ hơn khi rót vốn, do nhà đầu tư lo ngại làn sóng chi tiêu cho AI khó kéo dài. Hãng cũng đang bị cơ quan Mỹ điều tra và bị S&P Global Ratings hạ xếp hạng tín nhiệm dài hạn xuống AA trừ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nvidia",
+   "trí tuệ nhân tạo",
+   "đầu tư",
+   "chip"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHgfqWE8bxCfd2sXZ0YD6jIuUaczwvqV-G-TB9RCj-yU8sEpThF7d-EfmUZxaAFsIGg/ttxvn_nvidia-2711.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc_FfPHfT1jbZEULaHammyzVnrv9pBu0vOHsbg9BRaC7I/ttxvn_nvidia-2711.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "04b63055fcae375c",
+  "url": "https://thanhnien.vn/244740-can-nha-duoc-go-vuong-cap-so-hong-185261224163744093.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T09:54:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "244.740 căn nhà được gỡ vướng cấp sổ hồng",
+  "title_vi": "TP.HCM gỡ vướng cấp sổ hồng cho 244.740 căn nhà",
+  "summary_vi": "Ngày 24 tháng 12, Sở Nông nghiệp và Môi trường TP.HCM cho biết Tổ Công tác 1645 đã tháo gỡ vướng mắc tại 389 trên 422 dự án nhà ở thương mại được rà soát, đạt 92,2%. Kết quả này tạo cơ sở xem xét cấp sổ hồng cho 244.740 căn nhà. Sở cũng cho biết nhiều dự án tồn đọng và vướng mắc pháp lý đất đai vẫn cần tiếp tục xử lý.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "sổ hồng",
+   "dự án nhà ở",
+   "Tổ Công tác 1645"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/ong-le-quoc-phong-17981049353961857071441-0-0-1250-2000-crop-17981049427481672703559.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/ong-le-quoc-phong-17981049353961857071441-0-0-1250-2000-crop-17981049427481672703559.jpg",
+  "publisher": null
+ },
+ {
+  "id": "1f80f1cb88f8eb79",
+  "url": "https://www.vietnamplus.vn/nganh-ngan-hang-truoc-trong-trach-lon-trong-nam-tang-toc-but-pha-2027-post1156588.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T09:53:49+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Ngành Ngân hàng trước trọng trách lớn trong năm tăng tốc, bứt phá 2027",
+  "title_vi": "Ngành ngân hàng trước trọng trách lớn trong năm 2027",
+  "summary_vi": "Chiều 24 tháng 12, Ngân hàng Nhà nước Việt Nam tổng kết năm 2026 và triển khai nhiệm vụ năm 2027, với sự tham dự của Thủ tướng Lê Minh Hưng. Thống đốc Phạm Đức Ấn nhấn mạnh trách nhiệm của ngành trước mục tiêu GDP tăng từ 10% trong năm 2027, đồng thời yêu cầu giữ ổn định vĩ mô và đẩy mạnh chuyển đổi số. Ông cho biết giá năng lượng, chuỗi cung ứng đình trệ và xu hướng thắt chặt tiền tệ ở nhiều nước đã gây sức ép lên lạm phát, lãi suất và tỷ giá trong nước.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Nhà nước",
+   "Phạm Đức Ấn",
+   "Lê Minh Hưng",
+   "lãi suất",
+   "tăng trưởng GDP"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHoYAb9L7cfEuQ-nVyXqQ-Yj6-LOk3Oktlynqm0-XPizxuIOYQ3naiWrWFh-xGdgJnR23EE5chv_tM1taTwoLadxDnKZMSFgNe0jP1tVRr0l5xUTYErcgUs_YWBnvjZzhFyAAMLraCUHKonb6vw4IpKKaa4fu8aX6xbgh3_i8p6fL/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-9243675.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/ZVGEpksth7og6ErJ-RWw1TVgG6GhGLv7xTJSnS19uM19NcCkQcPs2kg7BOkLaD0mB5cNF4heyYmhbLAy1R67ZbCHRqLmxz86AF_lBUcSTVq1QDAJNX68vjaaw8zMoPssO4N6GEAWZXBK4GdE6QIKPjeiZ5dkOyotZRJwjPOq2fM/vna-potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-9243675.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "142d1db1cd90b047",
+  "url": "https://tass.com/politics/2240457",
+  "source_id": "tass",
+  "published_at": "2026-12-24T09:52:28+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Russia registers 346 Christmas ceasefire breaches by Ukrainian army",
+  "title_vi": "Nga cáo buộc quân đội Ukraine vi phạm lệnh ngừng bắn Giáng sinh 346 lần",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Bộ Quốc phòng Nga cho biết đã ghi nhận 346 vụ quân đội Ukraine vi phạm lệnh ngừng bắn dịp Giáng sinh của Công giáo, theo hãng tin TASS. Lệnh ngừng bắn giữa Nga và Ukraine có hiệu lực từ 0 giờ 1 phút cùng ngày, theo giờ Moskva.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn Giáng sinh",
+   "Bộ Quốc phòng Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cb2cd0fb1b33756f",
+  "url": "https://thanhnien.vn/nong-fifa-chinh-thuc-go-an-phat-nang-cho-clb-cahn-cho-phep-tro-lai-thi-truong-chuyen-nhuong-185261224164930957.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T09:52:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Nóng: FIFA chính thức gỡ án phạt nặng cho CLB CAHN, cho phép trở lại thị trường chuyển nhượng",
+  "title_vi": "FIFA gỡ án cấm đăng ký cầu thủ mới cho CLB Công an Hà Nội",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 năm 2026, câu lạc bộ Công an Hà Nội không còn nằm trong danh sách bị Liên đoàn Bóng đá thế giới FIFA cấm đăng ký cầu thủ mới. Hồi tháng 9, đội bị cấm trong 3 kỳ chuyển nhượng liên tiếp. Sau khi hoàn tất các thủ tục và nghĩa vụ liên quan, đương kim vô địch V-League có thể bổ sung lực lượng ở kỳ chuyển nhượng giữa mùa.",
+  "category": "the-thao",
+  "keywords": [
+   "CLB Công an Hà Nội",
+   "FIFA",
+   "chuyển nhượng",
+   "V-League"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/cahn-hagl-1-1797167718031841208560-157-234-1286-2390-crop-1798105755378842470480.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/cahn-hagl-1-1797167718031841208560-157-234-1286-2390-crop-1798105755378842470480.jpg",
+  "publisher": null
+ },
+ {
+  "id": "9c311983c20c9d74",
+  "url": "https://tass.com/world/2240453",
+  "source_id": "tass",
+  "published_at": "2026-12-24T09:45:17+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Beijing rejects reports of brokering chip transfers to Iran — MFA",
+  "title_vi": "Trung Quốc bác tin làm trung gian chuyển chip máy bay không người lái cho Iran",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, người phát ngôn Bộ Ngoại giao Trung Quốc Quách Gia Côn bác bỏ thông tin Bắc Kinh làm trung gian chuyển chip cho máy bay không người lái của Iran, gọi đó là vô căn cứ và ác ý. Trước đó, báo New York Times dẫn nguồn tin cho biết chip Nvidia được tìm thấy trong máy bay không người lái Iran dùng để tấn công lực lượng Mỹ ở Trung Đông. Theo tờ báo, Tehran có được số chip này qua Đông Nam Á và Trung Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Iran",
+   "chip Nvidia",
+   "máy bay không người lái",
+   "Quách Gia Côn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "386c81727ac3650d",
+  "url": "http://www.asahi.com/articles/ASVDS31LBVDSULFA008M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-24T09:45:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "日産とホンダ、出資を含めて協議へ 経営統合協議は昨年打ち切り",
+  "title_vi": "Nissan và Honda sẽ đàm phán, bao gồm khả năng góp vốn",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của báo Asahi, hai hãng ô tô Nhật Bản Nissan và Honda sẽ bước vào đàm phán, trong đó có nội dung góp vốn. Trước đó, các cuộc thương lượng sáp nhập giữa hai bên đã chấm dứt trong năm 2025.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nissan",
+   "Honda",
+   "góp vốn",
+   "ô tô Nhật Bản"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261224003454_comm.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "725b5f332e21bb61",
+  "url": "https://www.vietnamplus.vn/gia-dau-brent-giam-xuong-duoi-90-usd-moi-thung-post1156589.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T09:37:19+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Giá dầu Brent giảm xuống dưới 90 USD mỗi thùng",
+  "title_vi": "Giá dầu Brent giảm xuống dưới 90 USD mỗi thùng",
+  "summary_vi": "Chiều 24 tháng 12, tại thị trường châu Á, giá dầu Brent giảm 1,3%, xuống 89,51 USD một thùng. Dầu ngọt nhẹ Mỹ WTI giảm 0,9%, còn 80,6 USD một thùng. Đà giảm diễn ra sau khi Tổng thống Mỹ Donald Trump cho biết ông không có kế hoạch nối lại ngay hoạt động quân sự nhằm vào Iran. Tuy vậy, giới phân tích cho rằng rủi ro với vận tải biển qua eo biển Hormuz vẫn cao, khi nhiều tàu chở dầu trong khu vực tiếp tục bị tấn công.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "dầu Brent",
+   "Donald Trump",
+   "Iran",
+   "eo biển Hormuz"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg0F1WTUoYy2JZEWV3f9offkcv9BKn8qiujPgriBZy6ThYAgxUTUKYEYSo9miHOv9E0GgbkCZ0PgP3k1YwekPBI/ttxvn-xang-dau-han-quoc-resize.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eZpbl5z0qYQDS2tVDQLQomKZpH4CtCCr-UHQlAqiVw8gGrwDTfzEIi64THnjKTR9Ug/ttxvn-xang-dau-han-quoc-resize.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "f6671875ec084099",
+  "url": "https://tuoitre.vn/singapore-truy-to-cong-ty-megaspeed-bi-nghi-tuon-lau-chip-nvidia-sang-trung-quoc-100261224162445182.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T09:36:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Singapore truy tố công ty Megaspeed bị nghi tuồn lậu chip Nvidia sang Trung Quốc",
+  "title_vi": "Singapore truy tố công ty Megaspeed bị nghi tuồn lậu chip Nvidia sang Trung Quốc",
+  "summary_vi": "Theo hãng tin Reuters ngày 24 tháng 12, Singapore sẽ truy tố công ty điện toán đám mây Megaspeed vào ngày 28 tháng 12. Công ty đối mặt hai cáo buộc liên quan đến tài sản do phạm tội mà có, hiện chưa rõ gắn với giao dịch nào. Megaspeed bị cáo buộc tiếp tay tuồn chip AI tiên tiến của Nvidia sang Trung Quốc và đã bị Mỹ đưa vào danh sách đen. Công ty trước đó bác bỏ các cáo buộc vi phạm quy định kiểm soát xuất khẩu của Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Singapore",
+   "Megaspeed",
+   "Nvidia",
+   "chip AI",
+   "Trung Quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c6d320e7f629da32",
+  "url": "https://www.bbc.com/zhongwen/articles/cm2ll9ew20eqo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-24T09:35:24+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "伊朗威脅列BBC為「軍事目標」 管理層向聯合國請願",
+  "title_vi": "Iran đe dọa coi BBC là mục tiêu quân sự, BBC khiếu nại lên Liên Hợp Quốc",
+  "summary_vi": "Ngày 23 tháng 12, Đài BBC của Anh đã gửi khiếu nại lên các báo cáo viên đặc biệt của Liên Hợp Quốc về các mối đe dọa từ Iran. Theo BBC, một quan chức quân sự Iran nói đài này có thể bị đưa vào danh sách mục tiêu quân sự. BBC cho biết các nhà báo ban tiếng Ba Tư và gia đình họ đang đối mặt với đe dọa ngày càng tăng, gồm cả những lời dọa giết trên mạng. BBC đã liên hệ Bộ Ngoại giao Iran và đại sứ quán nước này tại London để đề nghị bình luận.",
+  "category": "the-gioi",
+  "keywords": [
+   "BBC",
+   "Iran",
+   "Liên Hợp Quốc",
+   "tự do báo chí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f8c0958d2b76ee74",
+  "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
+  "source_id": "france24",
+  "published_at": "2026-12-24T09:34:10+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+  "title_vi": "Liên Hợp Quốc: 340.000 người ở Haiti cần hỗ trợ khẩn cấp",
+  "summary_vi": "Ngày 23 tháng 12 (giờ địa phương), Liên Hợp Quốc cảnh báo khoảng 340.000 người ở Haiti cần hỗ trợ khẩn cấp, sau chiến dịch lớn chống băng đảng bắt đầu ba tuần trước. Hơn 39.000 người đã chạy khỏi giao tranh tại thị trấn ven biển Carrefour, gần thủ đô Port-au-Prince. Cơ quan điều phối nhân đạo của Liên Hợp Quốc công bố kế hoạch khẩn cấp 60 triệu USD để hỗ trợ 184.000 người bị ảnh hưởng tại Carrefour.",
+  "category": "the-gioi",
+  "keywords": [
+   "Haiti",
+   "Liên Hợp Quốc",
+   "Carrefour",
+   "băng đảng",
+   "viện trợ nhân đạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Khủng hoảng băng đảng Haiti",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "5123548f51cc7b75",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T09:29:08+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
+  "title_vi": "Nghi bị tấn công bằng AI, tập đoàn y tế Singapore có thể lộ dữ liệu 1,1 triệu người",
+  "summary_vi": "Ngày 24 tháng 12, tập đoàn y tế công NHG Health của Singapore cho biết họ là mục tiêu của một vụ nghi tấn công mạng sử dụng công cụ trí tuệ nhân tạo. Dữ liệu cá nhân của hơn 1 triệu người dân có thể đã bị rò rỉ. Thông tin được nêu gồm họ tên, thông tin liên lạc, số thẻ căn cước và tuổi.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Singapore",
+   "NHG Health",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "rò rỉ dữ liệu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "d538f3a4acd3b238",
   "url": "https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar",
   "source_id": "nikkei",
@@ -133,6 +583,31 @@
   "publisher": null
  },
  {
+  "id": "12d44cff938a9263",
+  "url": "http://www.asahi.com/articles/ASVDS2TF7VDSULFA00WM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-24T09:18:30+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "政府支出38兆円見込む 今後5年の日本成長戦略、官民は160兆円",
+  "title_vi": "Nhật Bản dự kiến chi 38 nghìn tỷ yên cho chiến lược tăng trưởng 5 năm",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, chiến lược tăng trưởng của Nhật Bản trong 5 năm tới dự kiến có chi tiêu chính phủ 38 nghìn tỷ yên. Tổng mức của cả khu vực công và tư là 160 nghìn tỷ yên.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "chiến lược tăng trưởng",
+   "đầu tư công tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261224003511_comm.jpg",
+  "image_by": null,
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261224003511_comm.jpg",
+  "publisher": null
+ },
+ {
   "id": "008a65effdc4c510",
   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379259/top-court-review-4-legal-issues-subversion-case-rejects-injustice-claims",
   "source_id": "scmp",
@@ -182,6 +657,115 @@
   "image": "https://imgopt.asahi.com/ogp/AS20261224003375_comm.jpg",
   "image_by": null,
   "image_small": "https://imgopt.asahi.com/ogp/AS20261224003375_comm.jpg",
+  "publisher": null
+ },
+ {
+  "id": "e8c5bf5550ee3e49",
+  "url": "https://dantri.com.vn/kinh-doanh/huong-dan-cach-tinh-thue-thu-nhap-ca-nhan-nam-2026-doi-voi-ho-kinh-doanh-20261224152906245.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T09:08:09+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Hướng dẫn cách tính thuế thu nhập cá nhân năm 2026 đối với hộ kinh doanh",
+  "title_vi": "Hướng dẫn tính thuế thu nhập cá nhân năm 2026 cho hộ kinh doanh",
+  "summary_vi": "Ngày 24 tháng 12, Cục Thuế thuộc Bộ Tài chính ban hành văn bản hướng dẫn cách tính thuế thu nhập cá nhân năm 2026 cho hộ và cá nhân kinh doanh. Người đã chọn tính thuế theo doanh thu từ đầu năm 2026 được giữ phương pháp này cả năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng. Việc áp dụng cho năm 2027 sẽ theo Luật số 33 năm 2026 của Quốc hội và nghị định hướng dẫn của Chính phủ.",
+  "category": "tai-chinh",
+  "keywords": [
+   "thuế thu nhập cá nhân",
+   "hộ kinh doanh",
+   "Cục Thuế",
+   "Bộ Tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c217d5273e2a205c",
+  "url": "https://tuoitre.vn/xe-buyt-dien-nao-loan-trung-tam-singapore-tai-xe-noi-thay-nguoi-ngoai-hanh-tinh-100261224155016253.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T09:08:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Xe buýt 'điên' náo loạn trung tâm Singapore, tài xế nói 'thấy người ngoài hành tinh'",
+  "title_vi": "Xe buýt tông 45 phương tiện ở Singapore, cảnh sát bắn chết tài xế",
+  "summary_vi": "Tối 23 tháng 12 (giờ địa phương), một tài xế xe buýt 40 tuổi ở Singapore đã tông hư hại 45 phương tiện trên nhiều tuyến cao tốc, khiến 21 người bị thương. Sau cuộc truy đuổi khoảng hai giờ, cảnh sát nổ súng bắn tài xế, người này sau đó tử vong tại bệnh viện. Bộ trưởng Nội vụ K. Shanmugam cho biết tài xế được cho là có tiền sử bệnh tâm thần. Điều tra sơ bộ chưa phát hiện dấu hiệu liên quan đến khủng bố.",
+  "category": "the-gioi",
+  "keywords": [
+   "Singapore",
+   "xe buýt",
+   "cảnh sát",
+   "K. Shanmugam"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/truy-duoi-xe-buyt-nhu-phim-hanh-dong-o-singapore-21-nguoi-bi-thuong-185261224150127172.htm",
+    "title_orig": "Truy đuổi xe buýt 'như phim hành động' ở Singapore, 21 người bị thương"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/screenshot-2026-12-24-at-153156-1798101214771453926314-240-0-1108-1658-crop-1798101275664446516710.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "06ec842b54c1770f",
+  "url": "https://tuoitre.vn/cong-bo-91-nganh-nghe-duoc-mien-100-hoc-phi-100261224152436884.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T09:05:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Công bố 91 ngành, nghề được miễn 100% học phí",
+  "title_vi": "Công bố 91 ngành, nghề được miễn 100% học phí",
+  "summary_vi": "Ngày 24 tháng 12, Bộ Giáo dục và Đào tạo công bố danh mục 91 ngành, nghề khó tuyển sinh nhưng xã hội có nhu cầu, người học được miễn 100% học phí. Hơn 300 ngành, nghề nặng nhọc, độc hại, nguy hiểm được giảm 70% học phí. Chính sách áp dụng với hệ cao đẳng, trung cấp và trung học nghề tại các cơ sở giáo dục nghề nghiệp. Thông tư có hiệu lực từ ngày 8 tháng 2 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "học phí",
+   "giáo dục nghề nghiệp"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/72141594018992504939275584581570026255135589n-1798100103131246424023-194-0-1266-2048-crop-1798100156607304776065.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/72141594018992504939275584581570026255135589n-1798100103131246424023-194-0-1266-2048-crop-1798100156607304776065.jpg",
+  "publisher": null
+ },
+ {
+  "id": "8a7cfc7d6298f9bd",
+  "url": "https://tuoitre.vn/hoc-vien-bao-chi-va-tuyen-truyen-doi-ten-tu-nam-2027-100261224145859551.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-24T09:05:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Học viện Báo chí và Tuyên truyền đổi tên từ năm 2027",
+  "title_vi": "Học viện Báo chí và Tuyên truyền đổi tên từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bộ Chính trị đã ban hành quyết định về tổ chức bộ máy Học viện Chính trị quốc gia Hồ Chí Minh, có hiệu lực từ ngày 1 tháng 1 năm 2027. Theo đó, Học viện Báo chí và Tuyên truyền đổi thành Trường Đại học Báo chí và Tuyên truyền. Học viện Hành chính và Quản trị công đổi thành Trường Đại học Hành chính và Chính sách công. So với quy định cũ, cơ cấu tổ chức của Học viện Chính trị quốc gia Hồ Chí Minh giảm 12 đầu mối.",
+  "category": "thoi-su",
+  "keywords": [
+   "Học viện Báo chí và Tuyên truyền",
+   "Bộ Chính trị",
+   "Học viện Chính trị quốc gia Hồ Chí Minh",
+   "đổi tên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/24/anhajc-1798094649104899695863-255-0-1171-1750-crop-17980987501471621313725-72-130-848-1612-crop-17981061842491523696457.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/24/anhajc-1798094649104899695863-255-0-1171-1750-crop-17980987501471621313725-72-130-848-1612-crop-17981061842491523696457.jpg",
   "publisher": null
  },
  {
@@ -475,6 +1059,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
     "title_orig": "At least 13 killed in bombing in northwest Pakistan, police say"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/pakistan-danh-bom-tai-dam-tang-nhieu-nguoi-thiet-mang-post1156591.vnp",
+    "title_orig": "Pakistan: Đánh bom tại đám tang, nhiều người thiệt mạng"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+    "title_orig": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan"
    }
   ],
   "focus": false,
@@ -502,7 +1096,13 @@
    "cổ phiếu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/vn-index-do-lua-phien-giang-sinh-lui-ve-vung-thap-nhat-hon-16-thang-100261224154101525.htm",
+    "title_orig": "VN-Index 'đỏ lửa' phiên Giáng sinh, lùi về vùng thấp nhất hơn 16 tháng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -528,7 +1128,13 @@
    "dự án tồn đọng"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-nam-2027-xu-ly-dut-diem-cac-du-an-ton-dong-keo-dai-185261224163458834.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước: Năm 2027, xử lý dứt điểm các dự án tồn đọng kéo dài"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -2096,6 +2702,58 @@
   "publisher": null
  },
  {
+  "id": "44d4353b1369f0fe",
+  "url": "https://vnexpress.net/huy-160-bang-cu-nhan-cua-dai-hoc-kinh-bac-5159714.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-24T06:27:22+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Hủy 160 bằng cử nhân của Đại học Kinh Bắc",
+  "title_vi": "Hủy 160 bằng cử nhân của Đại học Kinh Bắc",
+  "summary_vi": "Tối 23 tháng 12, Trường Đại học Kinh Bắc ở tỉnh Bắc Ninh công bố hủy 160 bằng cử nhân cấp năm 2024. Trường cho biết số bằng này do phó hiệu trưởng khi đó, ông Phạm Ngọc Trúc, ký và cấp không đúng thẩm quyền. Người học phải nộp lại bằng gốc và làm đơn đề nghị cấp bản mới, từ ngày 25 tháng 12 năm 2026 đến ngày 25 tháng 1 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đại học Kinh Bắc",
+   "bằng cử nhân",
+   "Bắc Ninh",
+   "hủy văn bằng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/24/15d34901-e982eeeae4d39c0e9b-17-1273-3856-1798094675.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=mU3lQu1VZaDyCdqsBRRCjA",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2cec9915d1b491cd",
+  "url": "https://vnexpress.net/dau-hieu-canh-bao-mers-benh-lay-nhiem-3-nguoi-o-trung-quoc-5159675.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-24T06:24:15+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Dấu hiệu cảnh báo MERS - bệnh lây nhiễm 3 người ở Trung Quốc",
+  "title_vi": "Dấu hiệu cảnh báo MERS sau khi Trung Quốc có 3 ca mắc",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bộ Y tế cảnh báo người trên 65 tuổi, người suy giảm miễn dịch và người mắc bệnh mạn tính dễ diễn tiến nặng khi nhiễm MERS, tức Hội chứng hô hấp Trung Đông. Triệu chứng điển hình là sốt, ho, khó thở, đôi khi kèm tiêu chảy. Khuyến cáo được đưa ra sau khi Trung Quốc xác nhận ngày 17 tháng 12 có 3 ca mắc tại Urumqi, trong đó một người đã tử vong. Việt Nam đến nay chưa ghi nhận ca mắc nào.",
+  "category": "suc-khoe",
+  "keywords": [
+   "MERS",
+   "Bộ Y tế",
+   "Trung Quốc",
+   "Urumqi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Dịch MERS tại Trung Quốc",
+  "perspectives": null,
+  "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/24/233a5397-1798087725-4594-1798087978.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ViNA0g4YXareQ6Q-uuIKBw",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "945e2c820ec4ebe6",
   "url": "https://en.yna.co.kr/view/AEN20261224005500315",
   "source_id": "yonhap",
@@ -2206,6 +2864,33 @@
   "publisher": null
  },
  {
+  "id": "537f68fcd3a99bfe",
+  "url": "https://vnexpress.net/gia-nha-bien-dong-the-nao-khi-thay-doi-co-che-dinh-gia-dat-5157309.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-24T06:15:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "Giá nhà biến động thế nào khi thay đổi cơ chế định giá đất?",
+  "title_vi": "Giá nhà ra sao khi thay đổi cơ chế định giá đất từ 2028?",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, từ ngày 1 tháng 1 năm 2028, tiền đất sẽ được tính theo bảng giá đất và hệ số điều chỉnh, gọi là hệ số K, thay vì định giá cụ thể cho từng dự án. Theo chuyên gia, cơ chế mới giúp doanh nghiệp giảm chi phí tài chính. Tuy nhiên, giá nhà chỉ có dư địa giảm nếu hệ số K được áp dụng linh hoạt.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá đất",
+   "giá nhà",
+   "Luật Đất đai",
+   "hệ số K",
+   "bất động sản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-dji-1797503840-4564-1797505265.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=dwFkPoGetEiFj3AK7ECclg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "5c9bebc47955ab36",
   "url": "https://dantri.com.vn/the-thao/uefa-can-nhac-cam-barcelona-tham-du-champions-league-20261224130102480.htm",
   "source_id": "dantri",
@@ -2304,6 +2989,32 @@
   "related": [],
   "focus": true,
   "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "280df062da55df5e",
+  "url": "https://vnexpress.net/el-nino-se-dat-dinh-trong-thang-1-2027-5159449.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-24T06:00:00+00:00",
+  "fetched_at": "2026-12-24T10:09:45.933313+00:00",
+  "title_orig": "El Nino sẽ đạt đỉnh trong tháng 1/2027",
+  "title_vi": "El Nino được dự báo đạt đỉnh trong tháng 1/2027",
+  "summary_vi": "Ngày 22 tháng 12, Tổ chức Khí tượng Thế giới dự báo El Nino sẽ đạt cường độ cực đại quanh tháng 1 năm 2027. Theo cơ quan này, đây là đợt El Nino mạnh nhất kể từ khi có số liệu ghi nhận vào năm 1950, làm tăng nguy cơ mưa bão, lũ lụt và thời tiết cực đoan ở nhiều nơi. Tác động đến đời sống, an ninh lương thực, nguồn nước và kinh tế nhiều khả năng kéo dài sang năm 2027. Tổng thư ký tổ chức, bà Celeste Saulo, cho biết năm 2027 dự kiến còn nóng hơn năm 2026.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "El Nino",
+   "Tổ chức Khí tượng Thế giới",
+   "khí hậu",
+   "thời tiết cực đoan"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -2610,6 +3321,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
     "title_orig": "Heavy rain and snow disrupt holiday air travel across the eastern US"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXVNYTlZanNyNjZRR1A2VHhzQnZNdjh4V0luWGtlVXNrenhMR0F5MVdxZDdFQ1J4VXJpUDRrS2lBanhjSkR5d1hMejBiWmNvOW15cTdfSDdYVXhuaTZBdlJ6V3p5MFBVZXRSY0RFVWFyNFJKMHBaWGdwN0lrQ00tdjQta2RSdVBUa1dJb0RBSFpHMkpqMEVhRHBTV0FSdFUyb092c0J3WEVjWUxIbFd2Vg?oc=5",
+    "title_orig": "Winter storm disrupts holiday travel across parts of US"
    }
   ],
   "focus": false,
@@ -4029,6 +4745,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
     "title_orig": "Malaysia king orders ministers who resigned to stay on amid political row"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/quoc-vuong-malaysia-yeu-cau-cac-bo-truong-thu-truong-tiep-tuc-tai-vi-post1156599.vnp",
+    "title_orig": "Quốc vương Malaysia yêu cầu các bộ trưởng, thứ trưởng tiếp tục tại vị"
    }
   ],
   "focus": false,
@@ -5381,7 +6102,13 @@
    "Nvidia"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+    "title_orig": "Legislation aimed at curbing chip sales to adversaries draws concerns"
+   }
+  ],
   "focus": false,
   "story": "Kiểm soát xuất khẩu chip AI",
   "perspectives": null,
@@ -7359,6 +8086,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
     "title_orig": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky appelle à prolonger la trêve de Noël et à ne pas reprendre les combats"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire"
    }
   ],
   "focus": false,
@@ -8639,6 +9371,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/chu-tich-egroup-nguyen-ngoc-thuy-bi-tuyen-phat-tu-chung-than-phai-boi-thuong-hon-5800-ty-dong-100261223152503092.htm",
     "title_orig": "Chủ tịch Egroup Nguyễn Ngọc Thủy bị tuyên phạt tù chung thân, phải bồi thường hơn 5.800 tỷ đồng"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/vi-sao-chi-2-bi-hai-duoc-lay-lai-nha-dat-da-giao-cho-shark-thuy-5159710.html",
+    "title_orig": "Vì sao chỉ 2 bị hại được lấy lại nhà đất đã giao cho Shark Thủy?"
    }
   ],
   "focus": false,
