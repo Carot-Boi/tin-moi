@@ -221,6 +221,8 @@ kbd { font: .85em ui-monospace, monospace; border: 1px solid var(--line); border
 .page-head { padding: 20px 0 12px; }
 .page-head h1 { font: 800 1.85rem/1.15 var(--serif); letter-spacing: -.02em; }
 .page-head.with-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.old-hits { margin-top: 22px; }
+.old-hits h2 { font: 800 1.2rem/1.3 var(--serif); padding-top: 12px; border-top: 2px solid var(--ink); }
 .head-acts { display: flex; align-items: center; gap: 4px; flex: none; }
 .btn-fav { color: var(--muted); }
 .page-head p { color: var(--muted); font-size: .9rem; margin-top: 4px; }

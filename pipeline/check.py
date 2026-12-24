@@ -4,7 +4,7 @@
     python -m pipeline.check --report FILE   # ghi thêm nội dung báo cáo (Markdown) ra file
 
 Kiểm tra trên bản thật người đọc đang dùng, không tin vào dấu "thành công" của lượt chạy: tháng 12/2026 giọng đọc
-mất cả tuần mà mọi lượt chạy vẫn xanh. Mã thoát 1 = có lỗi (GitHub gửi email). Ngưỡng nằm ở mục `check` trong settings.yaml.
+mất cả tuần mà mọi lượt chạy vẫn xanh. Mã thoát 1 = có lỗi (workflow kiem-tra.yml mở Issue, GitHub gửi email). Ngưỡng nằm ở mục `check` trong settings.yaml.
 """
 from __future__ import annotations
 

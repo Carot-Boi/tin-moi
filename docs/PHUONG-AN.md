@@ -563,5 +563,6 @@ jobs:
 | 2026-12-24 | Đọc thêm hai kiểu ngày giờ RSS lạ (VTV thiếu phút múi giờ, Tuổi Trẻ kiểu Mỹ) | Trước đó tin hai báo này lấy giờ quét làm giờ đăng nên nhiều tin trùng giờ. Nikkei không ghi giờ trong RSS, vẫn dùng giờ quét |
 | 2026-12-24 | **Sang tin kế tiếp trong trang đọc** (vuốt, nút, phím mũi tên) và **chuyên mục yêu thích** (`tm.fav`, lưu trên máy). Không tải phông chữ riêng | Đọc liền mạch không phải quay ra danh sách; thay địa chỉ thay vì thêm lịch sử để nút Quay lại về thẳng danh sách. Phông có sẵn của máy đủ dấu tiếng Việt, tải thêm phông chỉ làm trang mở chậm hơn |
 | 2026-12-24 | **Tự kiểm tra web** ngày 2 lần (`pipeline/check.py`, workflow `kiem-tra.yml`, Worker bấm hộ), hỏng thì mở Issue có nhắc tên chủ kho | Giọng đọc mất từ 16 đến 23/12 mà mọi lượt chạy vẫn xanh. Phải kiểm tra trên bản người đọc đang dùng, không dựa vào trạng thái lượt chạy |
+| 2026-12-24 | **Tìm tin cũ 90 ngày** bằng mục lục tĩnh `data/tim/<thứ Hai>.json` (tạo khi build, không lưu git), web tải từng tuần khi bấm | Không cần máy chủ tìm kiếm. Mục lục có tiêu đề, từ khoá và tên riêng trong tóm tắt, khoảng 300 KB nén mỗi tuần, bằng nửa so với kèm cả tóm tắt |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

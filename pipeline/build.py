@@ -5,6 +5,7 @@
 """
 from __future__ import annotations
 
+import json
 import shutil
 from datetime import datetime, timezone
 
@@ -23,6 +24,12 @@ def build() -> None:
     shutil.copy2(DATA_DIR / "stories.json", DIST_DIR / "data" / "stories.json")  # dòng thời gian (tạo cùng latest)
     for p in ARTICLES_DIR.glob("*.json"):
         shutil.copy2(p, DIST_DIR / "data" / "articles" / p.name)
+
+    # mục lục tìm tin cũ, mỗi tuần một file
+    (DIST_DIR / "data" / "tim").mkdir()
+    for week, days in store.search_index().items():
+        (DIST_DIR / "data" / "tim" / f"{week}.json").write_text(
+            json.dumps(days, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # podcast MP3 (không có trong git → tải lại từ web nếu máy chưa có)
     settings = load_settings()

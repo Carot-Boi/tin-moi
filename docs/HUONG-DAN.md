@@ -26,7 +26,7 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 | **Xăng dầu** | Bảng giá và tin xăng dầu (xem dưới) |
 | **Nghe** | Bản tin sáng/tối, báo cáo tuần, nghe nhanh 20 tin nổi bật của từng mục |
 | **Của tôi** | Tin đã lưu, từ khoá theo dõi, nút Cài đặt |
-| Nút kính lúp | Tìm tin, không cần gõ dấu ("gia vang" vẫn ra "giá vàng"), có sẵn các từ khoá được nhắc nhiều |
+| Nút kính lúp | Tìm tin, không cần gõ dấu ("gia vang" vẫn ra "giá vàng"), có sẵn các từ khoá được nhắc nhiều. Kết quả đầu tiên là tin 3 ngày gần nhất; bấm **Tìm cả trong tin cũ** để tìm lùi dần từng tuần, tới 90 ngày (web bắt đầu lưu tin từ 07/12/2026) |
 | Nút hai thanh trượt | Cài đặt: giọng đọc, tốc độ, cỡ chữ, giao diện sáng/tối, tình trạng nguồn tin |
 
 - **Bấm vào tiêu đề** để mở trang đọc tin: tóm tắt đầy đủ, nút Nghe / Lưu / Chia sẻ, link bài gốc, góc nhìn các bên, các báo cùng đưa, diễn biến sự kiện, từ khoá.

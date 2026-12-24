@@ -2,8 +2,9 @@
 from __future__ import annotations
 
 import json
+import re
 import unicodedata
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -172,6 +173,30 @@ def prune_archive(settings: dict, now: datetime) -> None:
     for p in ARTICLES_DIR.glob("*.json"):
         if p.stem < cutoff:
             p.unlink()
+
+
+_NAME_RE = re.compile(r"[^\W\d_a-zà-ỹ][\w.&-]*(?: [^\W\d_a-zà-ỹ][\w.&-]*)*")
+
+
+def _names(text: str) -> str:
+    """Tên riêng trong tóm tắt (Petrolimex, Bộ Công Thương…) để tìm được tin mà tiêu đề không nhắc tới."""
+    found = (m.group().rstrip(".") for m in _NAME_RE.finditer(text or ""))
+    return " ".join(dict.fromkeys(x for x in found if len(x) > 1))
+
+
+def search_index() -> dict[str, dict[str, list]]:
+    """Mục lục tìm tin cũ: thứ Hai đầu tuần → ngày → [mã, tiêu đề, nguồn, tên báo, giờ đăng, chủ đề, từ khoá, tên riêng].
+
+    Không kèm tóm tắt để nhẹ (khoảng 300 KB nén mỗi tuần); web chỉ tải từng tuần khi người dùng bấm tìm tin cũ.
+    """
+    weeks: dict[str, dict[str, list]] = {}
+    for path in sorted(ARTICLES_DIR.glob("*.json"), reverse=True):
+        d = date.fromisoformat(path.stem)
+        monday = (d - timedelta(days=d.weekday())).isoformat()
+        weeks.setdefault(monday, {})[path.stem] = [
+            [a["id"], a["title_vi"], a["source_id"], a.get("publisher") or "", a["published_at"], a.get("category"),
+             ", ".join(a.get("keywords") or []), _names(a.get("summary_vi"))] for a in _read(path, [])]
+    return weeks
 
 
 STATUS_FILE = DATA_DIR / "status.json"   # nhỏ, lưu trong git

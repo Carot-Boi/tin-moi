@@ -118,3 +118,23 @@ def test_due_weekly_only_sunday_evening(tmp_path, monkeypatch):
     assert not digest.due_weekly(s, datetime(2026, 12, 12, 11, 0, tzinfo=timezone.utc))  # thứ Bảy
     (tmp_path / "2026-12-13-tuan.json").write_text("{}", encoding="utf-8")
     assert not digest.due_weekly(s, sun_evening)
+
+
+def test_search_index_groups_by_week(tmp_path, monkeypatch):
+    import json
+
+    from pipeline import store
+
+    monkeypatch.setattr(store, "ARTICLES_DIR", tmp_path)
+    art = {"id": "x1", "title_vi": "Giá xăng giảm", "source_id": "vtv", "published_at": "2026-12-20T01:00:00+00:00",
+           "category": "kinh-te", "keywords": ["giá xăng", "RON 95"],
+           "summary_vi": "Theo Bộ Công Thương, Petrolimex giảm giá. Đơn vị PVOIL cũng giảm."}
+    for day in ("2026-12-20", "2026-12-21"):   # Chủ nhật và thứ Hai: hai tuần khác nhau
+        (tmp_path / f"{day}.json").write_text(json.dumps([art]), encoding="utf-8")
+    idx = store.search_index()
+    assert list(idx) == ["2026-12-21", "2026-12-14"]
+    row = idx["2026-12-14"]["2026-12-20"][0]
+    assert row[0] == "x1" and row[6] == "giá xăng, RON 95"
+    for name in ("Bộ Công Thương", "Petrolimex", "PVOIL"):
+        assert name in row[7]
+    assert "giảm" not in row[7]

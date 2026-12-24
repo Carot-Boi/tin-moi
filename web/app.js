@@ -1,5 +1,6 @@
 /* Giao diện Tin Mới
- * - Dữ liệu: data/latest.json (tin 3 ngày + bản tin + bảng giá), data/articles/<ngày>.json, data/stories.json.
+ * - Dữ liệu: data/latest.json (tin 3 ngày + bản tin + bảng giá), data/articles/<ngày>.json, data/stories.json,
+ *   data/tim/<thứ Hai>.json (mục lục tìm tin cũ, mỗi tuần một file).
  * - Điều hướng bằng địa chỉ (#/muc/the-gioi, #/tin/<mã>…): nút Quay lại của điện thoại dùng được, giữ chỗ đang cuộn.
  *     #/ trang nhất · #/tat-ca · #/muc · #/muc/<chủ đề> · #/xang-dau · #/tin/<mã> · #/su-kien[/<mã>]
  *     #/nghe[/<mã bản tin>] · #/cua-toi[/theo-doi] · #/chua-xem · #/tim
@@ -29,6 +30,8 @@
     data: null,
     articles: [],
     byId: new Map(),
+    old: [],                                 // tin cũ đã tải để tìm kiếm (từng tuần, mới trước)
+    oldWeeks: 0,                             // số tuần đã tải
     days: {},                                // ngày → tin của ngày đó (đã tải)
     visible: [],                             // các tin trên trang đang mở, đúng thứ tự (để đọc liên tục)
     flow: [],                                // mã các tin của danh sách vừa mở: để sang tin trước / tin sau
@@ -125,7 +128,7 @@
   const sortHot = (l) => { const s = new Map(l.map((a) => [a, hotScore(a)])); return [...l].sort((a, b) => s.get(b) - s.get(a)); };
   const sortNew = (l) => [...l].sort((a, b) => b.published_at.localeCompare(a.published_at));
   function haystack(a) {
-    if (!a._hay) Object.defineProperty(a, "_hay", { value: norm(`${a.title_vi} ${a.summary_vi} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcName(a)}`) });
+    if (!a._hay) Object.defineProperty(a, "_hay", { value: norm(`${a.title_vi} ${a.summary_vi || a.names} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcName(a)}`) });
     return a._hay;
   }
   function watchHit(a) { return state.watch.find((k) => haystack(a).includes(norm(k))) || null; }
@@ -260,7 +263,7 @@
   }
 
   /* ── Mảnh ghép dùng chung ── */
-  const titleLink = (a) => h("a", { href: `#/tin/${encodeURIComponent(a.id)}` }, a.title_vi);
+  const titleLink = (a) => h("a", { href: `#/tin/${encodeURIComponent(a.id)}${a.day ? `?d=${a.day}` : ""}` }, a.title_vi);
   function pressCount(a) { const n = (a.related || []).length; return n ? `${n + 1} báo đưa tin` : ""; }
   function metaLine(a, withCat) {
     const t = h("time", { datetime: a.published_at, title: fmtDateTime(a.published_at) }, timeAgo(a.published_at));
@@ -541,11 +544,33 @@
   }
 
   /* ── Tìm kiếm ── */
+  // khớp cả cụm trước, không có thì khớp đủ từng chữ
+  function searchIn(list, q) {
+    const hit = list.filter((a) => haystack(a).includes(q));
+    if (hit.length) return sortNew(hit);
+    const ws = q.split(/\s+/);
+    return sortNew(list.filter((a) => ws.every((w) => haystack(a).includes(w))));
+  }
+  // Các tuần có tin (thứ Hai đầu tuần), mới trước
+  function weeksOf(days) {
+    return [...new Set(days.map((d) => { const t = new Date(`${d}T00:00:00Z`); t.setUTCDate(t.getUTCDate() - (t.getUTCDay() + 6) % 7); return t.toISOString().slice(0, 10); }))].sort().reverse();
+  }
+  async function loadOldWeek() {
+    const week = weeksOf(state.data.days || [])[state.oldWeeks];
+    if (!week) return false;
+    const days = await fetchJSON(`data/tim/${week}.json`);
+    const recent = new Set(state.articles.map((a) => a.id));
+    for (const [day, rows] of Object.entries(days)) for (const [id, title_vi, source_id, publisher, published_at, category, kw, names] of rows) {
+      if (!recent.has(id)) state.old.push({ id, title_vi, source_id, publisher, published_at, category, keywords: [kw], names, day });
+    }
+    state.oldWeeks++;
+    return true;
+  }
   function viewSearch(_, params) {
     const vs = cur.vs;
     if (vs.q === undefined) vs.q = params.get("q") || "";
     const box = h("div");
-    const inp = h("input.field", { type: "search", id: "search", placeholder: "Tìm trong tin 3 ngày gần nhất", "aria-label": "Tìm kiếm", autocomplete: "off", enterkeyhint: "search" });
+    const inp = h("input.field", { type: "search", id: "search", placeholder: "Tìm tin, không cần gõ dấu", "aria-label": "Tìm kiếm", autocomplete: "off", enterkeyhint: "search" });
     inp.value = vs.q;
     const draw = () => {
       const q = norm(vs.q.trim());
@@ -557,16 +582,36 @@
         box.replaceChildren(h("section.sub", null, h("h2", null, "Được nhắc nhiều"), h("div.tags", null, top.map(([k]) => h("a.tag", { href: searchHref(k) }, k)))));
         return;
       }
-      // khớp cả cụm trước, không có thì khớp đủ từng chữ
-      let list = state.articles.filter((a) => haystack(a).includes(q));
-      if (!list.length) { const ws = q.split(/\s+/); list = state.articles.filter((a) => ws.every((w) => haystack(a).includes(w))); }
-      list = sortNew(list);
+      const list = searchIn(state.articles, q);
       state.visible = list;
-      box.replaceChildren(h("div.tools", { style: "padding-top:12px" }, h("span.muted", { role: "status", style: "margin-right:auto" }, `${list.length} kết quả`),
+      box.replaceChildren(h("div.tools", { style: "padding-top:12px" }, h("span.muted", { role: "status", style: "margin-right:auto" }, `${list.length} tin trong 3 ngày gần nhất`),
         list.length ? h("button.btn", { type: "button", onclick: () => playFrom(0) }, icon("listen"), "Nghe") : null),
-        ...(list.length ? list.slice(0, 60).map((a) => row(a, { cat: true })) : [h("div.empty", null, "Không có tin phù hợp. Thử từ khoá ngắn hơn, không cần gõ dấu.")]));
+        ...(list.length ? list.slice(0, 60).map((a) => row(a, { cat: true })) : [h("div.empty", null, "3 ngày gần nhất không có tin phù hợp.")]), oldBox(q));
       highlightReading();
     };
+    // Tin cũ hơn 3 ngày: chỉ tải khi bấm, mỗi lần tìm lùi dần từng tuần tới khi có thêm kết quả
+    function oldBox(q) {
+      const weeks = weeksOf(state.data.days || []), days = state.data.days || [];
+      const hits = state.oldWeeks ? searchIn(state.old, q) : [];
+      const done = state.oldWeeks >= weeks.length;
+      const to = days.length ? fmtDM(days[days.length - 1]) : "";
+      const btn = done ? null : h("button.btn.more-btn", { type: "button", onclick: async (e) => {
+        const b = e.currentTarget;
+        b.disabled = true;
+        b.textContent = "Đang tìm…";
+        try {
+          for (let i = 0; i < 3 && await loadOldWeek(); i++) if (searchIn(state.old, q).length >= hits.length + 10) break;
+        } catch { toast("Không tải được tin cũ, kiểm tra kết nối mạng"); }
+        if (cur.name !== "search") return;
+        const y = window.scrollY;
+        draw();
+        window.scrollTo(0, y);
+      } }, state.oldWeeks ? `Tìm tiếp tin trước ngày ${fmtDM(weeks[state.oldWeeks - 1])}` : `Tìm cả trong tin cũ (từ ${to})`);
+      return h("section.old-hits", { "aria-label": "Tin cũ hơn" },
+        state.oldWeeks ? h("h2", null, "Tin cũ hơn") : null,
+        state.oldWeeks ? h("p.muted.small", { role: "status" }, `${hits.length} tin từ ${done ? to : fmtDM(weeks[state.oldWeeks - 1])}${hits.length > 100 ? ", hiện 100 tin mới nhất" : ""}`) : null,
+        hits.slice(0, 100).map((a) => item(a, { cat: true })), btn);
+    }
     let timer;
     inp.oninput = () => {
       clearTimeout(timer);
