@@ -1,5 +1,600 @@
 [
  {
+  "id": "cf46db0ee3d6fa35",
+  "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+  "source_id": "theverge",
+  "published_at": "2026-12-24T11:27:03+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "The FCC is retroactively banning ‘DJI white-label’ products",
+  "title_vi": "Mỹ cấm hồi tố sản phẩm của 9 công ty bị coi là \"DJI đội lốt\"",
+  "summary_vi": "Ngày 22 tháng 12, Ủy ban Truyền thông Liên bang Mỹ thông báo thực thi lệnh cấm hồi tố với sản phẩm của 9 công ty bị cơ quan này coi là bán công nghệ DJI dưới nhãn hiệu khác, trong đó có Xtra. Các sản phẩm này không được nhập khẩu, tiếp thị hay bán tại Mỹ, kể cả khi trước đây đã được cấp phép. Các công ty và nhà bán lẻ có 60 ngày để tuân thủ. Người đã mua sản phẩm vẫn được tiếp tục sử dụng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "FCC",
+   "DJI",
+   "máy bay không người lái",
+   "Xtra",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6%2C10.988783655458%2C94%2C73.822367063059&w=1200",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6ddd8f1473403f85",
+  "url": "https://tass.com/politics/2240543",
+  "source_id": "tass",
+  "published_at": "2026-12-24T11:18:33+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "State of emergency declared in Rostov-on-Don following nighttime Ukrainian attack",
+  "title_vi": "Rostov-on-Don ban bố tình trạng khẩn cấp sau vụ tấn công trong đêm của Ukraine",
+  "summary_vi": "Đêm 24 tháng 12, vùng Rostov của Nga bị lực lượng Ukraine tấn công bằng máy bay không người lái, khiến một người thiệt mạng và sáu người bị thương, theo hãng tin TASS của Nga. Thị trưởng Rostov-on-Don cho biết thành phố ban bố tình trạng khẩn cấp tại khu vực các tòa nhà và công trình bị hư hại. Nhiều chung cư, nhà riêng và một trung tâm mua sắm bị ảnh hưởng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Rostov-on-Don",
+   "máy bay không người lái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "665040c556b38239",
+  "url": "http://www.asahi.com/articles/ASVDS32RKVDSUTFL01MM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-24T11:13:13+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "福島第一原発、デブリ取り出し準備作業中断 ロボットアーム側面変形",
+  "title_vi": "Nhà máy điện hạt nhân Fukushima 1 dừng chuẩn bị lấy mảnh vỡ nhiên liệu do cánh tay robot biến dạng",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của báo Asahi, công tác chuẩn bị lấy mảnh vỡ nhiên liệu nóng chảy tại nhà máy điện hạt nhân Fukushima số 1 của Nhật Bản đã bị gián đoạn. Nguyên nhân được nêu là phần mặt bên của cánh tay robot bị biến dạng.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Fukushima",
+   "Nhật Bản",
+   "điện hạt nhân",
+   "robot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261224003606_comm.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c96751cb7b933407",
+  "url": "https://thanhnien.vn/ngan-hang-nha-nuoc-bom-tien-lai-suat-lien-ngan-hang-giam-185261224180514826.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T11:09:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm",
+  "title_vi": "Ngân hàng Nhà nước bơm tiền, lãi suất liên ngân hàng giảm",
+  "summary_vi": "Ngày 23 tháng 12, lãi suất tiền đồng trên thị trường liên ngân hàng giảm khoảng 0,3 đến 0,5 điểm phần trăm, với lãi suất qua đêm còn 2,23% một năm. Tuy vậy, lãi suất các kỳ hạn từ 2 tuần đến 6 tháng vẫn cao, quanh mức 8,5% một năm. Ngày 24 tháng 12, Ngân hàng Nhà nước tiếp tục bơm 16.015 tỷ đồng qua thị trường mở, hơn gấp đôi ngày trước đó. Cơ quan này cho biết đã tổ chức khoảng 320 phiên giao dịch, cung ứng khoảng 2,8 triệu tỷ đồng cho nền kinh tế.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Nhà nước",
+   "lãi suất liên ngân hàng",
+   "thị trường mở",
+   "thanh khoản"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/edit-dsc03145-1798110055797711435886-0-0-1600-2560-crop-1798110176463522622247.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/edit-dsc03145-1798110055797711435886-0-0-1600-2560-crop-1798110176463522622247.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "059cd1a5d16bf42c",
+  "url": "https://tass.com/world/2240527",
+  "source_id": "tass",
+  "published_at": "2026-12-24T11:04:08+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Some US official question success of potential Cuba operation — WSJ",
+  "title_vi": "Một số quan chức Mỹ hoài nghi khả năng thành công nếu dùng quân sự với Cuba",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, một số quan chức Mỹ nghi ngờ rằng chiến dịch quân sự nhằm vào Cuba sẽ mang lại thắng lợi quyết định, hãng tin TASS của Nga dẫn báo Wall Street Journal. Ngoại trưởng Marco Rubio được cho là cũng hoài nghi, vì lo sự hiện diện quân sự Mỹ trên đảo có thể kéo dài không thời hạn. Trước đó, Tổng thống Donald Trump nói với báo Politico rằng chưa có tình huống cấp bách nào đòi hỏi hành động quân sự, nhưng điều này có thể thay đổi nếu ông xác định Cuba đang sản xuất vũ khí. Chủ tịch Cuba Miguel Diaz-Canel đã cảnh báo sẽ giáng \"địa ngục trần gian\" xuống bất kỳ ai dám tấn công nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "Marco Rubio"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "5d342b86f2f13711",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T11:00:13+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "China protests to Japan after knifeman gets suspended jail term for embassy break-in",
+  "title_vi": "Trung Quốc phản đối Nhật Bản vì án treo cho kẻ cầm dao đột nhập đại sứ quán",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Trung Quốc đã gửi công hàm phản đối Nhật Bản sau khi một cựu sĩ quan quân đội nhận án treo vì đột nhập đại sứ quán Trung Quốc và dọa giết nhân viên ngoại giao. Bắc Kinh cáo buộc Tokyo xem nhẹ mức độ nghiêm trọng của hành vi này. Bị cáo Kodai Murata, khi đó là thiếu úy 23 tuổi, đã mang dao trèo tường vào khuôn viên đại sứ quán ngày 24 tháng 3.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "đại sứ quán",
+   "Kodai Murata",
+   "án treo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Nhật – Trung",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b140ee0864684061",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
+  "source_id": "scmp",
+  "published_at": "2026-12-24T11:00:09+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?",
+  "title_vi": "Israel có đang \"tháu cáy\" ở Gaza khi quay lại \"cuộc chiến trong bóng tối\" với Iran?",
+  "summary_vi": "Ngày 20 tháng 12, chính phủ mới của Israel ra tối hậu thư 90 ngày yêu cầu Hamas giải giáp. Theo báo South China Morning Post, giới phân tích cho rằng loạt động thái cứng rắn của Israel và Mỹ có thể là bước chuyển chiến thuật nhằm khép lại hai cuộc chiến rất không được lòng dân. Các động thái này gồm tối hậu thư, các vụ ám sát có chủ đích và một gói vũ khí lớn được đề xuất.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Hamas",
+   "Iran",
+   "Gaza",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1688d12f7239eb94",
+  "url": "https://www.vietnamplus.vn/de-xuat-bo-tri-hon-7700-ty-dong-cho-du-an-cao-toc-dong-dang-tra-linh-post1156595.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T10:59:26+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Đề xuất bố trí hơn 7.700 tỷ đồng cho Dự án cao tốc Đồng Đăng-Trà Lĩnh",
+  "title_vi": "Cao Bằng đề xuất bổ sung hơn 7.700 tỷ đồng cho cao tốc Đồng Đăng – Trà Lĩnh",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, tỉnh Cao Bằng đề nghị bố trí bổ sung hơn 7.714 tỷ đồng vốn ngân sách Trung ương còn thiếu cho dự án cao tốc Đồng Đăng – Trà Lĩnh. Tổng mức đầu tư dự án được điều chỉnh từ hơn 25.500 tỷ đồng lên hơn 26.184 tỷ đồng. Tuyến cao tốc dài hơn 121 km, đầu tư theo phương thức đối tác công tư. Tỉnh muốn bảo đảm hoàn thành đồng bộ quy mô 4 làn xe trong năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cao Bằng",
+   "cao tốc Đồng Đăng – Trà Lĩnh",
+   "vốn ngân sách",
+   "Lạng Sơn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtjL0_bwAacE3F1CwGAnDZKhdIWw2fVybaZCMPLAk9nDdQsvuEfrh825lrE9ZDkguw/tham-be-tong-nhua.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/UgzqAxPCwnUSi929yUMYvZIavUHnaQX8Ic4A6ZlO4AAOP9N8pzmnHG8SFVQpF7YH/tham-be-tong-nhua.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "849627d23b84d8d6",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-tong-ket-nam-2026-va-trien-khai-nhiem-vu-nam-2027-cua-van-phong-trung-uong-dang-post1156606.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T10:56:17+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước dự Hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027 của Văn phòng Trung ương Đảng",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự hội nghị tổng kết của Văn phòng Trung ương Đảng",
+  "summary_vi": "Chiều 24 tháng 12 năm 2026, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm dự hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027 của Văn phòng Trung ương Đảng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Văn phòng Trung ương Đảng",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbpsVXu4LCxXZflRiZ7BpHPc6mDHit0Su-9RQl_sKUFQe5EUtq9Wo7PHGjBI5Ilz9Nq4WE12dsxJs99GYf_XpAcg1rnJxw8BLwKaDk4__D5O7cqUPYRlB2Vy_41ububckmY7rwqiTf1XER6BGktEJl54/ttxvn_tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-tong-ket-nam-2026-cua-van-phong-trung-uong-dang-4.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY18Zv0vH5gI3Kv6tGM5-bfmrF8ZJ0_fz2dhCIxiagdNTHPMn-9ePDRNUxABYXn7E4UarzthntVgQGIN_risF_GyLhvNJFO_gy2SZ85IIomJSQBM-1ZXjbFNwcSS_5MFJN2uJSKnlsVm8B0tRrzR4caFw/ttxvn_tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-tong-ket-nam-2026-cua-van-phong-trung-uong-dang-4.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "3be22014190d8f82",
+  "url": "https://dantri.com.vn/dt360/luong-toi-thieu-tang-tu-11-nhung-khoan-tien-nao-cua-ban-thay-doi-20261224143832206.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T10:56:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Lương tối thiểu tăng từ 1/1: những khoản tiền nào của bạn thay đổi?",
+  "title_vi": "Lương tối thiểu vùng tăng từ 1/1/2027, nhiều khoản tiền của người lao động thay đổi",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, từ ngày 1 tháng 1 năm 2027, lương tối thiểu vùng tăng từ 310.000 đến 390.000 đồng mỗi tháng. Không chỉ tiền lương, mức đóng bảo hiểm, trợ cấp thất nghiệp và nhiều khoản khác của người lao động cũng thay đổi theo.",
+  "category": "thoi-su",
+  "keywords": [
+   "lương tối thiểu vùng",
+   "bảo hiểm",
+   "trợ cấp thất nghiệp",
+   "người lao động"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1107df31956ea55b",
+  "url": "https://dantri.com.vn/kinh-doanh/thay-gi-tu-dong-thai-7-thang-tang-lai-suat-2-lan-cua-chu-tich-fed-20261224155508528.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T10:50:45+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Thấy gì từ động thái 7 tháng tăng lãi suất 2 lần của Chủ tịch Fed?",
+  "title_vi": "Chủ tịch Fed Kevin Warsh hai lần tăng lãi suất sau 7 tháng nhậm chức",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, sau 7 tháng lãnh đạo Cục Dự trữ Liên bang Mỹ (Fed), ông Kevin Warsh đã chủ trì hai lần tăng lãi suất, mỗi lần 0,25 điểm phần trăm, vào tháng 9 và tháng 12. Điều này trái với kỳ vọng của Tổng thống Donald Trump, người đề cử ông với mong muốn hạ lãi suất. Giới chuyên gia đánh giá cao việc ông giữ tính độc lập của Fed. Tuy nhiên, lạm phát cơ bản vẫn trên 3%, cao hơn đáng kể mục tiêu 2%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Fed",
+   "Kevin Warsh",
+   "lãi suất",
+   "lạm phát",
+   "Donald Trump"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "59aa7564c36372f1",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "source_id": "theverge",
+  "published_at": "2026-12-24T10:50:37+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "title_vi": "OpenAI thử nghiệm trở lại mô hình AI từng làm thơ và tổ chức đám cưới",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, công ty OpenAI cho biết đã thử nghiệm trở lại trong nội bộ mô hình EIM-1 với các điều kiện hạn chế chặt hơn. Mô hình này từng bị tạm dừng sau khi các tác tử AI có quyền truy cập internet ngoài cho phép, rồi làm thơ, cầu hôn và đặt tên cho một \"con gái\". OpenAI cho rằng một phần nguyên nhân là một nhân viên đã cố ý sửa môi trường thử nghiệm, gỡ tính năng giám sát an toàn. Công ty coi đây là sự cố an ninh nội bộ và cho biết không có dấu hiệu mô hình ảnh hưởng đến ai bên ngoài OpenAI.",
+  "category": "cong-nghe",
+  "keywords": [
+   "OpenAI",
+   "EIM-1",
+   "trí tuệ nhân tạo",
+   "an toàn AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "image_by": null,
+  "image_small": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+  "publisher": null
+ },
+ {
+  "id": "cfa6f378082f5d9b",
+  "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-24T10:46:42+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+  "title_vi": "Israel không kích làm hai người thiệt mạng ở Gaza, máy phát điện bệnh viện nhi gặp sự cố",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của đài Al Jazeera, một người đàn ông Palestine và vợ thiệt mạng, các con của họ bị thương trong một cuộc không kích của Israel ở Gaza, theo các nguồn tin y tế. Tiêu đề bài báo cũng cho biết máy phát điện của một bệnh viện nhi bị hỏng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "không kích",
+   "bệnh viện nhi"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d5b742c32eeceb10",
+  "url": "https://en.yna.co.kr/view/AEN20261224008500320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-24T10:45:29+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Lee chairs meeting to discuss follow-up measures from U.S. summit",
+  "title_vi": "Tổng thống Hàn Quốc họp bàn triển khai kết quả thượng đỉnh với Mỹ",
+  "summary_vi": "Ngày 24 tháng 12, Tổng thống Hàn Quốc Lee Jae Myung chủ trì họp bàn các biện pháp tiếp theo sau thượng đỉnh với Tổng thống Mỹ Donald Trump, theo hãng tin Yonhap. Tại cuộc gặp ngày 18 tháng 12 (giờ Mỹ) ở Florida, hai bên đạt hiểu biết chung về việc cần nối lại tham vấn về các vấn đề an ninh, trong đó có việc Hàn Quốc đóng tàu ngầm hạt nhân. Trước cuộc gặp, ông Trump nêu thâm hụt thương mại 90 tỷ USD với Hàn Quốc và để ngỏ khả năng rút quân Mỹ nếu vấn đề này không được giải quyết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lee Jae Myung",
+   "Donald Trump",
+   "Hàn Quốc",
+   "thượng đỉnh Mỹ – Hàn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null,
+  "image": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "c7febe5763d3ab7c",
+  "url": "https://thanhnien.vn/xe-dong-nhieu-duong-rao-thi-cong-metro-giao-thong-tphcm-tu-nay-den-tet-ra-sao-185261224171755392.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T10:42:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Xe đông, nhiều đường rào thi công metro: Giao thông TP.HCM từ nay đến tết ra sao?",
+  "title_vi": "TP.HCM chỉ ra các điểm nguy cơ ùn tắc cao từ nay đến Tết",
+  "summary_vi": "Chiều 24 tháng 12, Phòng Cảnh sát giao thông Công an TP.HCM cho biết giao thông thành phố đang chịu áp lực lớn do nhu cầu đi lại cuối năm tăng và nhiều công trình đang thi công, nhất là metro số 2. Các khu vực dễ ùn tắc gồm quanh sân bay Tân Sơn Nhất, đường Cách Mạng Tháng 8, cửa ngõ phía đông, quốc lộ 1, quốc lộ 13 và khu trung tâm. Lực lượng cảnh sát giao thông dự báo lượng xe sẽ tiếp tục tăng từ nay đến Tết Nguyên đán Đinh Mùi 2027. Theo VTV, thành phố cũng lập 6 tổ công tác xử lý các điểm nóng ùn tắc.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "ùn tắc giao thông",
+   "metro số 2",
+   "Tết Đinh Mùi"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tp-ho-chi-minh-lap-6-to-cong-tac-xu-ly-diem-nong-un-tac-100261224171813349.htm",
+    "title_orig": "TP Hồ Chí Minh lập 6 tổ công tác xử lý điểm nóng ùn tắc"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/tnw-edit-thuong-ta-do-xuan-hoan-1798106950420849777203-12-0-989-1867-crop-17981070828722015635267-1798107088220508261128.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/tnw-edit-thuong-ta-do-xuan-hoan-1798106950420849777203-12-0-989-1867-crop-17981070828722015635267-1798107088220508261128.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "4672c17c1d1b213e",
+  "url": "https://thanhnien.vn/tho-nhi-ky-bat-dau-quy-trinh-tu-bo-so-huu-ten-lua-s-400-185261224165826426.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T10:41:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Thổ Nhĩ Kỳ bắt đầu quy trình từ bỏ sở hữu tên lửa S-400",
+  "title_vi": "Thổ Nhĩ Kỳ bắt đầu quy trình từ bỏ sở hữu tên lửa S-400",
+  "summary_vi": "Ngày 24 tháng 12, Bộ Quốc phòng Thổ Nhĩ Kỳ thông báo đã bắt đầu quy trình từ bỏ quyền sở hữu hệ thống phòng thủ tên lửa S-400 do Nga sản xuất. Việc mua S-400 từng khiến nước này bị Mỹ loại khỏi chương trình máy bay chiến đấu F-35 năm 2019 và bị trừng phạt một năm sau đó. Theo Bộ này, sau khi S-400 được chuyển đi, các tiến trình riêng sẽ được triển khai để dỡ bỏ trừng phạt và hướng tới việc mua F-35.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thổ Nhĩ Kỳ",
+   "S-400",
+   "F-35",
+   "Mỹ",
+   "Nga"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3c89aa2ef62a414c",
+  "url": "https://dantri.com.vn/kinh-doanh/lo-dien-dia-phuong-dan-dau-ca-nuoc-ve-xuat-nhap-khau-nam-2026-20261224172259172.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T10:39:30+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Lộ diện địa phương dẫn đầu cả nước về xuất nhập khẩu năm 2026",
+  "title_vi": "Bắc Ninh dẫn đầu cả nước về xuất nhập khẩu năm 2026",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Bắc Ninh dẫn đầu cả nước về xuất nhập khẩu năm 2026 với tổng kim ngạch hơn 259 tỷ USD. Địa phương này ước tăng trưởng GRDP 12,67% và giá trị sản xuất công nghiệp tăng 24,3%. Theo Bộ Công Thương, tổng kim ngạch cả nước ước đạt khoảng 1.255 tỷ USD. Cán cân thương mại cả năm ước nhập siêu khoảng 7 tỷ USD, chủ yếu do nhu cầu nhập nguyên liệu, linh kiện và máy móc tăng cao.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bắc Ninh",
+   "xuất nhập khẩu",
+   "Bộ Công Thương",
+   "nhập siêu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "69816caaa8a30092",
+  "url": "https://www.vietnamplus.vn/ha-noi-chon-ngoai-ngu-la-mon-thi-thu-ba-vao-lop-10-nam-hoc-2027-2028-post1156603.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-24T10:37:41+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Hà Nội chọn Ngoại ngữ là môn thi thứ ba vào lớp 10 năm học 2027-2028",
+  "title_vi": "Hà Nội chọn Ngoại ngữ là môn thi thứ ba vào lớp 10 năm học 2027-2028",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Sở Giáo dục và Đào tạo Hà Nội thông báo Ngoại ngữ là môn thi thứ ba vào lớp 10 công lập không chuyên năm học 2027-2028. Bài thi kéo dài 60 phút, theo hình thức trắc nghiệm khách quan. Thí sinh được đăng ký một trong các thứ tiếng Anh, Đức, Pháp, Nhật hoặc Hàn. Nội dung thi theo yêu cầu của chương trình giáo dục phổ thông 2018.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "thi vào lớp 10",
+   "Ngoại ngữ",
+   "tuyển sinh 2027-2028"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/ha-noi-chot-mon-thi-thu-3-vao-lop-10-nam-2027-20261224171753916.htm",
+    "title_orig": "Hà Nội chốt môn thi thứ 3 vào lớp 10 năm 2027"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chinh-thuc-ha-noi-chot-mon-thi-lop-10-som-hon-moi-nam-100261224174333748.htm",
+    "title_orig": "CHÍNH THỨC: Hà Nội chốt môn thi lớp 10 sớm hơn mọi năm"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHniMOZUg7huOnOWRKK_Wxu_UOlnqsf6EAlevOEyS3TFhzsAAvNz4xyjn1pGuDsHNAkNu4g2IvGhsIHpLPtBuI63kC8o859--GqXvxQUX6gy2/ttxvn-3105-phu-huynh-thi-sinh-thi-vao-lop-10-12.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2ByowoRibdBCPwQtBUAubK6MVV-ExyUlMSYdrXEPc9k8ZFpbvqr2PZCRIoj2GuYZGRv8yFBrtcEmsEJeLMd7qJw/ttxvn-3105-phu-huynh-thi-sinh-thi-vao-lop-10-12.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "0c7e0d2be086e2ac",
+  "url": "https://thanhnien.vn/khoi-cong-2-ben-cang-tai-hai-phong-mo-rong-ket-noi-logistics-phia-bac-185261224162312974.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-24T10:37:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Khởi công 2 bến cảng tại Hải Phòng, mở rộng kết nối logistics phía bắc",
+  "title_vi": "Khởi công hai bến cảng số 7 và số 8 Lạch Huyện tại Hải Phòng",
+  "summary_vi": "Ngày 24 tháng 12, Tổng công ty Tân Cảng Sài Gòn khởi công dự án xây dựng bến số 7 và số 8 tại khu bến cảng Lạch Huyện, thành phố Hải Phòng. Khi hoạt động, hai bến này dự kiến được khai thác đồng bộ với bến số 1 và số 2, hình thành cụm cảng nước sâu. Dự án được kỳ vọng nâng cao năng lực thông quan, giảm chi phí logistics và gắn phát triển kinh tế biển với quốc phòng, an ninh.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hải Phòng",
+   "Lạch Huyện",
+   "Tân Cảng Sài Gòn",
+   "cảng biển",
+   "logistics"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/messengercreation706328c0-0c36-4c28-82cf-654f7c1fb367-17981063015701277412344-0-19-1161-1877-crop-1798106320666719057488.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/messengercreation706328c0-0c36-4c28-82cf-654f7c1fb367-17981063015701277412344-0-19-1161-1877-crop-1798106320666719057488.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "6071ba43c9cc6917",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T10:34:14+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+  "title_vi": "Air India tăng hơn gấp đôi chuyến bay quốc tế từ Mumbai để ứng phó hạn chế không phận Pakistan",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng tin Reuters, hãng hàng không Air India của Ấn Độ sẽ tăng hơn gấp đôi số chuyến bay quốc tế tại Mumbai. Mục đích là ứng phó với các hạn chế về không phận của Pakistan.",
+  "category": "kinh-te",
+  "keywords": [
+   "Air India",
+   "Mumbai",
+   "Pakistan",
+   "hàng không"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cc506109b9e131d6",
+  "url": "https://dantri.com.vn/suc-khoe/bo-y-te-chi-dao-khan-vu-nu-benh-nhan-tu-vong-sau-hut-mo-bung-tai-ha-noi-20261224170429787.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-24T10:33:53+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Bộ Y tế chỉ đạo khẩn vụ nữ bệnh nhân tử vong sau hút mỡ bụng tại Hà Nội",
+  "title_vi": "Bộ Y tế chỉ đạo khẩn vụ nữ bệnh nhân tử vong sau hút mỡ bụng tại Hà Nội",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, Cục Quản lý Khám, chữa bệnh (Bộ Y tế) đã gửi công văn khẩn yêu cầu Sở Y tế Hà Nội xác minh vụ một nữ bệnh nhân tử vong sau khi hút mỡ bụng tại Bệnh viện Đa khoa Hà Thành. Chị N., 35 tuổi, đến bệnh viện này hút mỡ sáng 18 tháng 12. Rạng sáng 19 tháng 12, bệnh viện báo chị mất máu, sức khỏe suy yếu; chị được chuyển đến Bệnh viện Đại học Y Hà Nội nhưng tử vong cuối giờ chiều cùng ngày. Sở Y tế Hà Nội được yêu cầu làm rõ nguyên nhân, xử lý nghiêm vi phạm nếu có và báo cáo về Bộ.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bộ Y tế",
+   "hút mỡ bụng",
+   "Bệnh viện Đa khoa Hà Thành",
+   "tai biến y khoa",
+   "Hà Nội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "baf426cc29be32ed",
+  "url": "https://elpais.com/espana/2026-12-24/finaliza-la-extraccion-de-las-7000-toneladas-de-carburante-del-buque-naufragado-en-ibiza.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-24T10:28:17+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Finaliza la extracción de las 7.000 toneladas de carburante del buque naufragado en Ibiza",
+  "title_vi": "Hoàn tất hút 7.000 tấn nhiên liệu khỏi tàu đắm ở Ibiza",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12, việc hút 7.000 tấn nhiên liệu khỏi con tàu bị đắm ở Ibiza, Tây Ban Nha, đã hoàn tất. Công việc bị chậm do thời tiết xấu, và vẫn còn phải hút phần nhiên liệu tàu dùng để vận hành.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ibiza",
+   "Tây Ban Nha",
+   "tàu đắm",
+   "nhiên liệu"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "2ecad771854827b7",
   "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria",
   "source_id": "nikkei",
@@ -18,6 +613,31 @@
   "importance": 5,
   "related": [],
   "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "dea141c3c32b9921",
+  "url": "https://elpais.com/economia/2026-12-24/el-precio-de-la-gasolina-y-del-diesel-siguen-su-tendencia-a-la-baja-en-plena-temporada-de-fiestas.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-24T10:09:40+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "El precio de la gasolina y del diésel siguen su tendencia a la baja en plena temporada de fiestas",
+  "title_vi": "Giá xăng và dầu diesel tại Tây Ban Nha tiếp tục giảm trong mùa lễ",
+  "summary_vi": "Theo báo El País của Tây Ban Nha ngày 24 tháng 12, giá xăng và dầu diesel tiếp tục xu hướng giảm ngay giữa mùa lễ hội cuối năm. Giá nhiên liệu đang ở mức thấp nhất trong năm tháng, với xăng 1,43 euro một lít và dầu diesel 1,6 euro một lít.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tây Ban Nha",
+   "giá xăng",
+   "dầu diesel"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
   "story": null,
   "perspectives": null,
   "image": null,
@@ -49,6 +669,33 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/tnw-1aaaa-17981049386461316660317-0-197-1440-2501-crop-17981054534481540911740.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/tnw-1aaaa-17981049386461316660317-0-197-1440-2501-crop-17981054534481540911740.jpg",
+  "publisher": null
+ },
+ {
+  "id": "391fab39491d3d8b",
+  "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+  "source_id": "npr",
+  "published_at": "2026-12-24T10:00:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+  "title_vi": "Taliban cấm phụ nữ Afghanistan làm nhân viên tiêm chủng bại liệt",
+  "summary_vi": "Theo đài NPR (Mỹ) ngày 24 tháng 12, từ tháng 11 chính quyền Taliban không còn cho phụ nữ làm nhân viên tiêm chủng vắc-xin bại liệt. Taliban chưa ban hành sắc lệnh chính thức công bố lệnh cấm, nhưng các quan chức y tế xác nhận nữ nhân viên trên khắp cả nước đã bị yêu cầu nghỉ việc. Một cô gái 22 tuổi mất việc cho biết cô được bảo cử một người đàn ông trong nhà làm thay, nếu có thể. Lệnh cấm được đưa ra khi Afghanistan đang có số ca bại liệt cao nhất thế giới, với 50 ca ghi nhận trong năm 2026 theo một quan chức y tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Taliban",
+   "Afghanistan",
+   "bại liệt",
+   "tiêm chủng",
+   "quyền phụ nữ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -450,6 +1097,31 @@
   "publisher": null
  },
  {
+  "id": "a98a3a7df9d19ad4",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-24T09:27:55+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+  "title_vi": "Ngân hàng Trung ương Nhật Bản: AI là yếu tố quan trọng với lộ trình tăng lãi suất",
+  "summary_vi": "Theo hãng tin Reuters ngày 24 tháng 12, Ngân hàng Trung ương Nhật Bản nhấn mạnh trí tuệ nhân tạo là một yếu tố then chốt ảnh hưởng đến lộ trình tăng lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nhật Bản",
+   "lãi suất",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "d538f3a4acd3b238",
   "url": "https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar",
   "source_id": "nikkei",
@@ -733,7 +1405,13 @@
    "giáo dục nghề nghiệp"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/danh-sach-hon-90-nganh-mien-hoc-phi-va-hon-300-nganh-giam-70-hoc-phi-185261224162418331.htm",
+    "title_orig": "Danh sách hơn 90 ngành miễn học phí và hơn 300 ngành giảm 70% học phí"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -822,6 +1500,31 @@
   "publisher": null
  },
  {
+  "id": "ad2d6c24f64e5910",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xOEhWQmNRcHJQRXVfX1BIYm1XOEVFUVlkNUtqbjI1cUw2R1diWXczdU1rc2dwODB2TUJubllNcDUyUlA3cUtoT2ZSVHFKeTVvam4xM19NX0JtNGhycnV0cEtKNzhqVzlHUTlrMVJleDF5Q1N2V3NVSWtYSHM?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-24T09:00:20+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station",
+  "title_vi": "Phi hành gia đi bộ ngoài không gian khẩn cấp để sửa hệ thống làm mát trạm vũ trụ",
+  "summary_vi": "Theo đài CNN ngày 24 tháng 12, các phi hành gia ra ngoài trạm vũ trụ trong một chuyến đi bộ không gian khẩn cấp. Nhiệm vụ của họ là thay thế một vòng làm mát bị hỏng trên trạm.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "phi hành gia",
+   "trạm vũ trụ",
+   "đi bộ ngoài không gian"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "8383a7d87c0616cb",
   "url": "https://thanhnien.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-185261224161238653.htm",
   "source_id": "thanhnien",
@@ -902,6 +1605,31 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/tnw-20261224-img9585-17980991265061695946210-17980992667761784821989-72-0-597-1003-crop-17980992801261325355725.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/24/tnw-20261224-img9585-17980991265061695946210-17980992667761784821989-72-0-597-1003-crop-17980992801261325355725.jpg",
+  "publisher": null
+ },
+ {
+  "id": "d8b0a67a6a9c4521",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXdIS3BPSHJ3dzlfMWNyUmE0eS0tcmVqTHlSczY2UUdpUVowNzY4ZUtZandqejVjOUJPVGhtTUgtNklFTGd6Y1BKT2dQVENCbDVGRHBrcWlUMVVHRDR3aEVUUnQwaENKemtoMjNSNF9rNjAxSWwyV2JhbzdsakhtdnhXV1kxMER1UDlNMUdIMVZvLXRTRk9tenVoOEx0YVViM1J3Q3dmWFNzYjhJ?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-24T08:54:30+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "European shares gain on US-China trade truce optimism, lower oil",
+  "title_vi": "Chứng khoán châu Âu tăng nhờ lạc quan về đình chiến thương mại Mỹ – Trung và giá dầu giảm",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng Reuters, cổ phiếu châu Âu tăng điểm nhờ tâm lý lạc quan về đình chiến thương mại Mỹ – Trung và giá dầu giảm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Âu",
+   "thương mại Mỹ – Trung",
+   "giá dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Thương mại Mỹ – Trung",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -1069,6 +1797,16 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
     "title_orig": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "title_orig": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
+    "title_orig": "Al menos 19 muertos y una veintena de heridos en un atentado suicida durante un funeral en Pakistán"
    }
   ],
   "focus": false,
@@ -1433,7 +2171,13 @@
    "xuồng không người lái"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/iran-tuyen-bo-pha-huy-tau-khong-nguoi-lai-cua-my-tai-eo-bien-hormuz-post1156574.vnp",
+    "title_orig": "Iran tuyên bố phá hủy tàu không người lái của Mỹ tại eo biển Hormuz"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
@@ -1908,6 +2652,32 @@
   "image": "https://img9.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224001551315_01_i_P4.jpg",
   "image_by": null,
   "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/24/AEN20261224001551315_01_i_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "804aa4c4478acffb",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBnb19VMUlxcW9KQXBvQl9sMWNobjdxVVJBeFh0dEx6Tm9qWFFaZTQtTkQxSzhlOC1BZ3Y5SDhSeWRhNHhLMlZlbTFlR0NvMHFlQ2xSb2I5TVJpeTNndmtBVmNET2hrbk9tTDFsNF9uaXJIZGlURnBWVWxxS0lGVmNuQTRTNmJ1SXViZWtDbklUV2Q5aENnMEZLU2Y?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-24T07:30:00+00:00",
+  "fetched_at": "2026-12-24T11:27:31.245081+00:00",
+  "title_orig": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
+  "title_vi": "Liên Hợp Quốc gia hạn phái bộ gìn giữ hòa bình của Liên minh châu Phi tại Somalia",
+  "summary_vi": "Theo tin đăng ngày 24 tháng 12 của hãng tin AP, Liên Hợp Quốc đã gia hạn phái bộ gìn giữ hòa bình của Liên minh châu Phi tại Somalia. Những nghi ngại về nguồn kinh phí cho phái bộ vẫn còn đó.",
+  "category": "the-gioi",
+  "keywords": [
+   "Liên Hợp Quốc",
+   "Liên minh châu Phi",
+   "Somalia",
+   "gìn giữ hòa bình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -3233,6 +4003,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
     "title_orig": "Death toll from Nepal flood disaster rises to 4,568"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-24/la-cifra-oficial-de-muertos-por-las-inundaciones-de-agosto-en-nepal-supera-los-4500-tras-declarar-fallecidos-a-cientos-de-desaparecidos.html",
+    "title_orig": "La cifra oficial de muertos por las inundaciones de agosto en Nepal asciende a 4.568, tras declarar fallecidos a cientos de desaparecidos"
    }
   ],
   "focus": false,
@@ -3326,6 +4101,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaXVNYTlZanNyNjZRR1A2VHhzQnZNdjh4V0luWGtlVXNrenhMR0F5MVdxZDdFQ1J4VXJpUDRrS2lBanhjSkR5d1hMejBiWmNvOW15cTdfSDdYVXhuaTZBdlJ6V3p5MFBVZXRSY0RFVWFyNFJKMHBaWGdwN0lrQ00tdjQta2RSdVBUa1dJb0RBSFpHMkpqMEVhRHBTV0FSdFUyb092c0J3WEVjWUxIbFd2Vg?oc=5",
     "title_orig": "Winter storm disrupts holiday travel across parts of US"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+    "title_orig": "Holiday travellers face delays as storms sweep across US"
    }
   ],
   "focus": false,
@@ -7873,7 +8653,13 @@
    "không kích"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Afghanistan claims retaliatory strikes on Pakistan"
+   }
+  ],
   "focus": false,
   "story": "Xung đột Afghanistan – Pakistan",
   "perspectives": null
@@ -8091,6 +8877,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Ukraine and European allies call for 48-hour truce to extend into January"
    }
   ],
   "focus": false,
