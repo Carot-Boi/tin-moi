@@ -1238,6 +1238,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/gia-vang-ngay-giang-sinh-hoi-phuc-gan-43-usd-ounce-sjc-tang-1-trieu-dong-luong-100261224205335413.htm",
     "title_orig": "Giá vàng ngày Giáng sinh hồi phục gần 43 USD/ounce, SJC tăng 1 triệu đồng/lượng"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-huong-toi-tuan-giam-thu-ba-lien-tiep-post1156668.vnp",
+    "title_orig": "Giá vàng thế giới hướng tới tuần giảm thứ ba liên tiếp"
    }
   ],
   "focus": false,
@@ -2228,7 +2233,13 @@
    "doanh thu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/cuc-thue-lam-ro-cach-tinh-thue-voi-ho-kinh-doanh-trong-nam-2026-100261225063511668.htm",
+    "title_orig": "Cục Thuế làm rõ cách tính thuế với hộ kinh doanh trong năm 2026"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
