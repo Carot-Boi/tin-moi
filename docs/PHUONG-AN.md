@@ -569,5 +569,6 @@ jobs:
 | 2026-12-24 | **Đọc giọng ngay sau mỗi lượt lấy tin**: Worker hẹn giờ xem 2 phút/lần, có lượt lấy tin mới xong thì bấm chạy kho giọng; kho giọng chia tin cho tối đa 6 máy và tải giọng cũ song song; web đang mở hỏi lại danh sách giọng mỗi phút | Trước đó tin mới phải chờ 30 phút mới có giọng Hải Đăng, và web đang mở không nhận giọng vừa đọc xong nên vẫn đọc giọng máy |
 | 2026-12-24 | **Bộ giọng dùng chung mặc định chạy trên GitHub Actions**, có mẫu chép vào là chạy (`giong-doc/mau-github/`) và hướng dẫn cho agent (`giong-doc/CHO-AGENT.md`) | Chủ dự án ít mở máy, muốn mọi thứ tự tạo tự chạy, không dùng tài nguyên máy |
 | 2026-12-24 | **Gói mở đầu `data/dau.json`** (122 KB nén thay vì 702 KB): trang nhất hiện ngay, `latest.json` tải ngầm; trang chuyên mục chờ đủ tin. Đầu trang nhất trên máy tính tự thêm tin vào cột ngắn cho kín | Số tin tăng nên lần mở đầu tải nặng trên 4G yếu; cột giữa và cột trái trên máy tính bị hở |
+| 2026-12-25 | **Thứ Năm lấy tin thêm lượt 15:10** (Worker hẹn giờ), lượt 15:27 vẫn chạy | Kỳ điều hành giá 15 giờ thứ Năm: biết giá mới sớm hơn 15–20 phút nếu Bộ Công Thương đã đăng |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

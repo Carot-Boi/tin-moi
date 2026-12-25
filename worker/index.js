@@ -4,6 +4,8 @@
  * Lịch tự chạy của GitHub Actions có lúc trễ hoặc bỏ qua. Worker này đến giờ thì hỏi GitHub
  * lần chạy gần nhất của workflow; nếu đã lâu chưa chạy thì bấm "Run workflow" thay (workflow_dispatch).
  * Cứ 2 phút còn xem web vừa có tin mới chưa: có thì gọi kho tin-moi-giong đọc ngay, không đợi lịch 30 phút.
+ * Thứ Năm 15 giờ là kỳ điều hành giá xăng dầu: lấy tin thêm một lượt lúc 15:10, rồi vẫn chạy lượt 15:27 như thường
+ * (phòng khi Bộ Công Thương đăng giá sau 15:10).
  * Khoá GitHub (GH_TOKEN) chỉ có quyền Actions trên 2 kho tin-moi và tin-moi-giong.
  */
 const JOBS = {
@@ -14,6 +16,14 @@ const JOBS = {
 };
 
 const AFTER_NEWS = "*/2 * * * *";
+const NEWS = "27 * * * *";
+const PRICE_GAP_MIN = 10;
+
+// Đang trong giờ công bố giá: thứ Năm, 15 giờ Việt Nam (8 giờ UTC). Đổi ngày thì đổi cả market.cycle_weekday trong settings.yaml
+function priceHour(ms) {
+  const d = new Date(ms);
+  return d.getUTCDay() === 4 && d.getUTCHours() === 8;
+}
 
 const gh = (env, path, init = {}) =>
   fetch(`https://api.github.com/repos/${env.OWNER}/${path}`, {
@@ -60,8 +70,14 @@ async function voicesAfterNews(env) {
 
 export default {
   async scheduled(event, env, ctx) {
-    if (event.cron === AFTER_NEWS) return ctx.waitUntil(voicesAfterNews(env).then((msg) => console.log(msg)));
-    const job = JOBS[event.cron];
+    const price = priceHour(event.scheduledTime);
+    if (event.cron === AFTER_NEWS) {
+      if (price && new Date(event.scheduledTime).getUTCMinutes() === 10)
+        ctx.waitUntil(maybeDispatch(env, "tin-moi", "update.yml", PRICE_GAP_MIN).then((msg) => console.log("giá thứ Năm", msg)));
+      return ctx.waitUntil(voicesAfterNews(env).then((msg) => console.log(msg)));
+    }
+    let job = JOBS[event.cron];
+    if (price && event.cron === NEWS) job = [job[0], job[1], PRICE_GAP_MIN];
     if (job) ctx.waitUntil(maybeDispatch(env, ...job).then((msg) => console.log(event.cron, msg)));
   },
   async fetch() {
