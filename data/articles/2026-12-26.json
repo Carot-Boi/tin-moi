@@ -1,5 +1,30 @@
 [
  {
+  "id": "237a5dc32c489375",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XOFJaWUxacHYxbXRzZ2NveTFib3hlczAwVXpqOTBmVTlsYm5HUlpmT0pPdnhsUDhVVHFyLVJ4Ym04ZFFJTHRXOWVtZzlPbFNyRUtJU1dBanlHSjR5Q0xyLUVzNXlDNF9EZmFaZ0R4T01VWDRiV0VKWTkyd2dhTTQ?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-25T17:30:28+00:00",
+  "fetched_at": "2026-12-25T17:40:31.072652+00:00",
+  "title_orig": "Vàng thế giới trở lại mốc 3,650 USD",
+  "title_vi": "Vàng thế giới trở lại mốc 3.650 USD",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 năm 2026, giá vàng thế giới đã trở lại mốc 3.650 đô la Mỹ.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng thế giới",
+   "thị trường vàng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Fili.vn"
+ },
+ {
   "id": "7df164977c46a4f8",
   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
   "source_id": "nikkei",
@@ -384,6 +409,32 @@
   "related": [],
   "focus": false,
   "story": "UNIFIL rút khỏi Liban",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1862e52b145e0b75",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-25T15:35:00+00:00",
+  "fetched_at": "2026-12-25T17:40:31.072652+00:00",
+  "title_orig": "Japan defense minister admits communication failures as army death scandal widens",
+  "title_vi": "Bộ trưởng Quốc phòng Nhật thừa nhận sai sót liên lạc khi bê bối quân nhân tử vong lan rộng",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, Bộ trưởng Quốc phòng Nhật Bản đã thừa nhận có sai sót trong khâu liên lạc, thông tin. Diễn biến này xảy ra khi vụ bê bối liên quan đến cái chết trong lục quân đang lan rộng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Bộ trưởng Quốc phòng",
+   "quân nhân tử vong",
+   "bê bối"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null,
   "image": null,
   "image_by": null,
