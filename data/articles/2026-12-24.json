@@ -593,7 +593,14 @@
    "Trung Đông"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVc1amw5SFpaV1RvV0NoQTBNS01HUEFIS3pPOWVtRF9qdEpERFlDd2tULXM1MmJsSXhGWUZ6VjVDUlNJckxGdFpxTjZ5V1ExTmJvdkhUZXBIaHo2c0VxQ0F1TVJkbXdZcW9tcGQ3MG9HN3lSclZKMTk0eTZWTHdja0IwUkRUckYxdURiSFVHbi0xa2l4YXNLdnA4YlozS2haaEVwX1Fn?oc=5",
+    "title_orig": "Cập nhật giá xăng dầu ngày 25.12: Giá dầu thế giới tiếp đà giảm",
+    "publisher": "Laodong.vn"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
@@ -2207,6 +2214,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
     "title_orig": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+    "title_orig": "Russia and Ukraine swap accusations over Christmas ceasefire"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-krieg-kyjiw-meldet-zahlreiche-angriffe-zu-weihnachten-a-33ca19f4-d42b-4aef-be8f-f9fdb621f0b9#ref=rss",
+    "title_orig": "Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten"
    }
   ],
   "focus": false,
@@ -3451,6 +3468,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2240937",
     "title_orig": "Musk says Ukraine intentionally violated terms of Starlink use"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+    "title_orig": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives"
    }
   ],
   "focus": false,
@@ -3788,6 +3810,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/tho-nhi-ky-bat-dau-tu-bo-rong-lua-s-400-mua-tu-nga-20261224212518106.htm",
     "title_orig": "Thổ Nhĩ Kỳ bắt đầu từ bỏ \"rồng lửa\" S-400 mua từ Nga"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDT3JQHVDTUHBI01SM.html?ref=rss",
+    "title_orig": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整"
    }
   ],
   "focus": false,

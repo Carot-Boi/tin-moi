@@ -1,5 +1,779 @@
 [
  {
+  "id": "99c47768a0b40785",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR3BsaHNNVDBLSWpzSHhKNnJqOXNlNDAwMjVaS3huaDFoRUYyYVo4MUduOURONkFUa1NBYi1JcUxacWx5cDFZak9STnhheWRqck14UnFSbzlFVXNzMEZ3QkQ0bGpJWTFvdERYN2pvM3N1QnRMMTVYRmhta0ZDVjJUM3ZnY2JKeGY5QWc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-25T12:19:52+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Ổn định nguồn cung xăng dầu cho Phú Quốc",
+  "title_vi": "Ổn định nguồn cung xăng dầu cho Phú Quốc",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, vấn đề được đề cập là ổn định nguồn cung xăng dầu cho Phú Quốc.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "Phú Quốc",
+   "nguồn cung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Laodong.vn"
+ },
+ {
+  "id": "3ce00d36270668a6",
+  "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
+  "source_id": "scmp",
+  "published_at": "2026-12-25T12:10:54+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+  "title_vi": "Phần Lan: Vật thể bị bắn hạ nhiều khả năng là tên lửa Nga, khó có chuyện cố ý",
+  "summary_vi": "Ngày 25 tháng 12, Tổng thống Phần Lan Alexander Stubb cho biết vật thể bay không người lái bị không quân nước này bắn hạ nhiều khả năng là tên lửa Nga. Ông nói đây dường như không phải hành động cố ý nhằm vào Phần Lan. Trước đó, ngày 23 tháng 12, một tiêm kích Phần Lan đã bắn hạ vật thể này ở khu vực giữa Pihtiputaa và Pyhasalmi, miền trung đất nước. Vật thể đã bay vào qua đường biên giới phía đông dài 1.340 km với Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Phần Lan",
+   "Nga",
+   "Alexander Stubb",
+   "tên lửa",
+   "không phận"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+    "title_orig": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/flugkoerper-ueber-finnland-abgeschossen-er-soll-aus-russland-stammen-a-818c6f18-88d0-404f-af45-d6a16a9c49e9#ref=rss",
+    "title_orig": "Flugkörper über Finnland abgeschossen – er soll aus Russland stammen"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+    "title_orig": "Finland's president says object shot down in Finland was a Russian cruise missile"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+    "title_orig": "Finnish president says downed object was likely a Russian cruise missile"
+   }
+  ],
+  "focus": false,
+  "story": "Tên lửa Nga vào Phần Lan",
+  "perspectives": "South China Morning Post (Hong Kong) nhấn mạnh đánh giá của Tổng thống Phần Lan rằng đây nhiều khả năng là tên lửa Nga và khó có chuyện cố ý. Tiêu đề của Reuters (Anh) gọi thẳng là tên lửa hành trình Nga, còn AP (Mỹ) dùng thêm chữ \"nhiều khả năng\". Le Monde (Pháp) lưu ý vật thể mang theo chất nổ, trong khi Der Spiegel (Đức) tập trung vào việc nó bị bắn hạ và được cho là đến từ Nga.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2ad16ebe19bc4b44",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkRMQkI1d1kzMmtXUU93SDhrTExBUFZ3SWJoeWU4Vl85Y2VGQkF6bl9iVm54U2tfeWQyazVqUXljYUZ4TWhvdHhmSTVtWDlGdk5BN1NpUUxUbG1vSTBEZFZmd29hTnZfazBHNjdaYm50ZC1wSEFXVldFMndBMjV3aENxalYwdmxQZDVSRVRIeUdMRGNUZGo0WVduMVI1eFBlZzlqNnpVYWc2cmR2QUNEN092Zzc?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-25T12:09:57+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Ngày 25-12, vàng miếng SJC giữ mốc 135,5 triệu đồng/lượng, vàng thế giới giảm",
+  "title_vi": "Ngày 25/12, vàng miếng SJC giữ mốc 135,5 triệu đồng/lượng, vàng thế giới giảm",
+  "summary_vi": "Ngày 25 tháng 12 năm 2026, giá vàng miếng SJC giữ mốc 135,5 triệu đồng mỗi lượng. Trong khi đó, giá vàng thế giới giảm.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng miếng SJC",
+   "vàng thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Gia Lai"
+ },
+ {
+  "id": "ccdaa5b3df1eeda8",
+  "url": "https://www.vietnamplus.vn/ngoai-giao-viet-nam-2026-dau-an-tu-chu-chien-luoc-post1156802.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T12:07:16+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Ngoại giao Việt Nam 2026: Dấu ấn tự chủ chiến lược",
+  "title_vi": "Chuyên gia Nhật Bản: Ngoại giao Việt Nam 2026 đề cao tự chủ chiến lược",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, ông Shoji Tomotaka thuộc Viện Nghiên cứu Quốc phòng Nhật Bản nhận định Việt Nam ngày càng đề cao \"tự chủ chiến lược\" trong đối ngoại. Theo đó, đối ngoại, quốc phòng và an ninh được gắn chặt hơn với mục tiêu phát triển kinh tế. Bài viết cho biết từ khi Tổng Bí thư, Chủ tịch nước Tô Lâm đảm nhiệm cương vị cao nhất, số đối tác chiến lược toàn diện của Việt Nam đã tăng từ 7 lên 16. Việc duy trì cân bằng quan hệ với các nước lớn vẫn còn nhiều thách thức.",
+  "category": "thoi-su",
+  "keywords": [
+   "ngoại giao Việt Nam",
+   "tự chủ chiến lược",
+   "Nhật Bản",
+   "Tô Lâm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHJYgWKzfjhv_JmJciswDfxamDVQzUTGUzMPZo5g-RlqnFTDBm9n18hAsxK0flcbasqv604k52emIu4X-b5bvZYMjf6HiirORwOLUBPR-dR8dQS38wWzKD0mX08J_3fEwBG1JwTnxYETdyLl1PtDT77Y/ttxvn-viet-nam-nhat-ban-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-lan-thu-hai-9241987-3.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6jeV6dlwt5tZCtuzfHoce4o3kl4Ob06uWp-Wj8X1gxfkddZXqKAlCCX9AdeXxI-knw8WZCuDyRtgWHU5ltCgG_yyDcf4b9AHtuRxzv7VB8HT-ElZNEMuk5y_My0mKajnhdaZtAQcDYx1cJxCUa-C6WQ/ttxvn-viet-nam-nhat-ban-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-lan-thu-hai-9241987-3.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "2dead6ee9df7355e",
+  "url": "https://thanhnien.vn/xuat-khau-thuy-san-tang-ky-luc-doanh-nghiep-van-nhieu-noi-lo-185261225183416129.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T12:05:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Xuất khẩu thủy sản tăng kỷ lục, doanh nghiệp vẫn nhiều nỗi lo",
+  "title_vi": "Xuất khẩu thủy sản đạt kỷ lục, doanh nghiệp vẫn nhiều nỗi lo",
+  "summary_vi": "Chiều 25 tháng 12, Hiệp hội Chế biến và Xuất khẩu thủy sản Việt Nam (VASEP) cho biết xuất khẩu thủy sản năm 2026 ước đạt 12,5 tỷ USD, mức cao kỷ lục, tăng gần 11%. Tôm vẫn là mặt hàng chủ lực với khoảng 5 tỷ USD, cá tra gần 2,4 tỷ USD và cá ngừ khoảng 1 tỷ USD. Tuy vậy, ngành còn đối mặt với chi phí đầu vào, thiếu lao động, bảo hộ thương mại và yêu cầu truy xuất nguồn gốc ngày càng cao. VASEP kiến nghị bảo đảm nguồn nhân lực, khắc phục cảnh báo thẻ vàng về khai thác thủy sản bất hợp pháp của Ủy ban châu Âu và hỗ trợ doanh nghiệp tại các thị trường xuất khẩu.",
+  "category": "kinh-te",
+  "keywords": [
+   "thủy sản",
+   "xuất khẩu",
+   "VASEP",
+   "thẻ vàng IUU",
+   "tôm"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/img1230-1798198318147513930218-0-0-1600-2560-crop-17981984208611960235157.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/25/img1230-1798198318147513930218-0-0-1600-2560-crop-17981984208611960235157.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "dd1f9cb147dab796",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026",
+  "source_id": "scmp",
+  "published_at": "2026-12-25T12:00:09+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
+  "title_vi": "Năm 2026, nhiều lãnh đạo thế giới tìm đến các trung tâm công nghiệp của Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, hơn 50 lãnh đạo nước ngoài đã thăm Trung Quốc trong 12 tháng qua. Đáng chú ý, nhiều người không chỉ dừng ở Bắc Kinh mà đến thẳng các trung tâm sản xuất, nhất là đồng bằng sông Dương Tử, theo nhu cầu và tham vọng công nghiệp của nước mình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "lãnh đạo thế giới",
+   "đồng bằng sông Dương Tử",
+   "công nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e16b53a4ec1d9f72",
+  "url": "https://www.vietnamplus.vn/el-nino-tac-dong-manh-nam-bo-co-the-trai-qua-mua-kho-khoc-liet-nam-2027-post1156731.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T11:45:22+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "El Nino tác động mạnh, Nam Bộ có thể trải qua mùa khô khốc liệt năm 2027",
+  "title_vi": "El Nino tác động mạnh, Nam Bộ có thể trải qua mùa khô khốc liệt năm 2027",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Nam Bộ được dự báo có thể xuất hiện nắng nóng diện rộng từ đầu tháng 2 năm 2027, mạnh hơn trong tháng 3 và tháng 4, có nơi lên 38 đến 39 độ C. El Nino làm thiếu hụt mưa, tăng nguy cơ hạn hán và thiếu nước cho sinh hoạt, sản xuất. Xâm nhập mặn ở Đồng bằng sông Cửu Long từ tháng 2 đến tháng 4 cũng cần theo dõi sát. Mùa mưa năm 2027 được dự báo đến muộn, nên người dân cần chủ động tích trữ nước ngọt.",
+  "category": "thoi-su",
+  "keywords": [
+   "El Nino",
+   "Nam Bộ",
+   "hạn hán",
+   "xâm nhập mặn",
+   "nắng nóng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHl6zlNHVt_LPhE11qDQrbv7ZRQ20gHjsNVjOqw4bkJun/nam-bo.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/6gkPoNtoBjg3b_YCo-n5Vf8n9ETsn_O1NagcTyt3F2RPnvsMiXImX0nY-GFkhnmS/nam-bo.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "3e17fc10aa17f785",
+  "url": "https://www.vietnamplus.vn/nga-dap-tra-goi-trung-phat-thu-22-cua-lien-minh-chau-au-post1156779.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T11:44:42+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Nga đáp trả gói trừng phạt thứ 22 của Liên minh châu Âu",
+  "title_vi": "Nga đáp trả gói trừng phạt thứ 22 của Liên minh châu Âu",
+  "summary_vi": "Ngày 24 tháng 12, Nga công bố danh sách 146 người châu Âu bị cấm nhập cảnh vào nước này. Đây là động thái đáp trả gói trừng phạt thứ 22 của Liên minh châu Âu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Liên minh châu Âu",
+   "trừng phạt",
+   "cấm nhập cảnh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "120a2bc02dc4469c",
+  "url": "https://tuoitre.vn/pho-phap-chu-truong-lao-hoa-thuong-thich-thanh-dung-vien-tich-100261225183047077.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T11:37:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Phó Pháp chủ, Trưởng lão Hòa thượng Thích Thanh Dũng viên tịch",
+  "title_vi": "Phó Pháp chủ, Trưởng lão Hòa thượng Thích Thanh Dũng viên tịch",
+  "summary_vi": "Ngày 25 tháng 12 năm 2026, Trưởng lão Hòa thượng Thích Thanh Dũng, Phó Pháp chủ Hội đồng Chứng minh Giáo hội Phật giáo Việt Nam, đã viên tịch. Ngài sinh năm 1932, là viện chủ, trụ trì chùa Hàm Long ở Bắc Ninh. Ngài đảm nhiệm nhiều chức vụ quan trọng trong Giáo hội qua các nhiệm kỳ và có công lớn trong việc khôi phục chùa Hàm Long sau chiến tranh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thích Thanh Dũng",
+   "Giáo hội Phật giáo Việt Nam",
+   "Bắc Ninh",
+   "chùa Hàm Long"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/truong-lao-hoa-thuong-thich-thanh-dung-pho-phap-chu-giao-hoi-phat-giao-viet-nam-vien-tich-185261225181807944.htm",
+    "title_orig": "Trưởng lão hòa thượng Thích Thanh Dũng, Phó Pháp chủ Giáo hội Phật giáo Việt Nam viên tịch"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/thich-thanh-dung-edit-17981989218781015525151-347-315-1364-2258-crop-17981990210341460602547.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/thich-thanh-dung-edit-17981989218781015525151-347-315-1364-2258-crop-17981990210341460602547.jpg",
+  "publisher": null
+ },
+ {
+  "id": "cdaf9a80c563f4f4",
+  "url": "https://www.spiegel.de/wissenschaft/ebola-in-der-demokratischen-republik-kongo-was-wenn-das-virus-die-17-millionen-metropole-kinshasa-erreicht-a-2b872acf-3f99-4e3a-ab14-6e1c7454d470#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-25T11:35:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Ebola in der Demokratischen Republik Kongo: Was, wenn das Virus die 17-Millionen-Metropole Kinshasa erreicht?",
+  "title_vi": "Ebola tại CHDC Congo: Lo ngại virus lan tới thủ đô Kinshasa 17 triệu dân",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của báo Der Spiegel (Đức), Cộng hòa Dân chủ Congo đang trải qua đợt bùng phát Ebola lớn nhất trong lịch sử nước này. Bài báo đặt vấn đề điều gì sẽ xảy ra nếu virus lan tới Kinshasa, đô thị 17 triệu dân, đồng thời đề cập lo ngại của giới chuyên gia và mức độ nguy cơ đối với châu Âu.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "CHDC Congo",
+   "Kinshasa",
+   "dịch bệnh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Dịch Ebola",
+  "perspectives": null,
+  "image": "https://cdn.prod.www.spiegel.de/images/840419eb-cab9-416d-8789-3517c837677a_w1200_r1.778_fpx64_fpy50.jpg",
+  "image_by": null,
+  "image_small": "https://cdn.prod.www.spiegel.de/images/840419eb-cab9-416d-8789-3517c837677a_w520_r2.08_fpx64_fpy50.jpg",
+  "publisher": null
+ },
+ {
+  "id": "038de2bcb7cd2e5d",
+  "url": "https://www.vietnamplus.vn/he-thong-dich-vu-cong-tai-phap-nhat-ban-gap-su-co-an-ninh-mang-post1156797.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T11:27:01+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Hệ thống dịch vụ công tại Pháp, Nhật Bản gặp sự cố an ninh mạng",
+  "title_vi": "Cổng dịch vụ công tại Pháp và Nhật Bản gặp sự cố an ninh mạng",
+  "summary_vi": "Ngày 25 tháng 12, Bộ Nội vụ Pháp tạm đình chỉ trang thanh toán tiền phạt trực tuyến amendes.gouv.fr để phòng nguy cơ bị tấn công mạng. Phía Pháp chưa xác nhận có truy cập trái phép và chưa ghi nhận dữ liệu cá nhân nào bị ảnh hưởng. Cùng ngày, Nhật Bản cho biết thông tin cá nhân của khoảng 300.000 người có thể đã bị rò rỉ sau khi các hệ thống liên kết với cổng dịch vụ hành chính Mynaportal bị truy cập trái phép. Trong đó có mã số định danh cá nhân của khoảng 9.000 người và số tài khoản ngân hàng của khoảng 11.000 người.",
+  "category": "cong-nghe",
+  "keywords": [
+   "an ninh mạng",
+   "Pháp",
+   "Nhật Bản",
+   "Mynaportal",
+   "rò rỉ dữ liệu"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yVkdDQmN6V1owMkxKSzVFUHFCVHMyYWpONzhoeEh1aW9QWmxFQWxYVTlISHJKVU8yTzdUOTZCSktseGJidWJidVZQaHI5SHVJY01RME9iV0FKUQ?oc=5",
+    "title_orig": "Personal info of 300,000 may have leaked from Japan's national ID portal"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-ymAhCNqanQN6y3OGkwN5SgPPR7SA_fbSfuHJKAIPcrg8TtX3HGqzXAxgG-mWtzYDo-tUqjv3A6wK0URMz-oRtv/ttxvn_paris-nhung-nhip-cau-ke-chuyen-song-seine-6.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eXYOoKUg1x7AAdJMSYB9aQqKFGD2a5aLxncDrDORPzMp-rLIPMO0WodYK4Kgaqm5xe9xAFs2kMnVhvCBSE20M8E/ttxvn_paris-nhung-nhip-cau-ke-chuyen-song-seine-6.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "3f3331968d617a22",
+  "url": "https://tuoitre.vn/chung-khoan-2027-nhan-dien-ba-bien-so-lon-nhom-co-phieu-nao-dang-chu-y-100261225175616774.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T11:26:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Chứng khoán 2027: Nhận diện ba biến số lớn, nhóm cổ phiếu nào đáng chú ý?",
+  "title_vi": "Chứng khoán 2027: Ba biến số lớn là lãi suất, tỉ giá và trái phiếu đáo hạn",
+  "summary_vi": "Chiều 25 tháng 12, tại tọa đàm do Chứng khoán Yuanta Việt Nam tổ chức, các chuyên gia dự báo thị trường năm 2027 sẽ phân hóa mạnh. Áp lực lãi suất, tỉ giá và trái phiếu doanh nghiệp đáo hạn có thể khiến thị trường tiếp tục gặp khó trong nửa đầu năm. Cơ hội đầu tư được kỳ vọng rõ nét hơn từ giữa năm, với mục tiêu chỉ số VN-Index hướng tới vùng 1.900 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "VN-Index",
+   "lãi suất",
+   "tỉ giá",
+   "trái phiếu doanh nghiệp"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/qdi6399-17981956332191821763571-608-0-4931-8256-crop-17981956597141957507482.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/qdi6399-17981956332191821763571-608-0-4931-8256-crop-17981956597141957507482.jpg",
+  "publisher": null
+ },
+ {
+  "id": "cbbe25a3a932e3ae",
+  "url": "https://tuoitre.vn/triet-pha-duong-day-cho-vay-nang-lai-xuyen-quoc-gia-quy-mo-hon-10000-ti-dong-100261225171010067.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T11:22:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Triệt phá đường dây cho vay nặng lãi xuyên quốc gia, quy mô hơn 10.000 tỉ đồng",
+  "title_vi": "Triệt phá đường dây cho vay nặng lãi xuyên quốc gia, giao dịch hơn 10.000 tỷ đồng",
+  "summary_vi": "Ngày 17 tháng 12, công an triển khai 50 tổ công tác trên cả nước để phá chuyên án cho vay nặng lãi trực tuyến xuyên quốc gia do Công an thành phố Bắc Ninh xác lập, và triệu tập 50 người liên quan. Kết quả điều tra ban đầu cho thấy từ năm 2023, nhóm do Đào Thị Trà My, 26 tuổi, cùng khoảng 200 người khác cho vay qua 54 ứng dụng. Đường dây đã giải ngân hơn 4 triệu lượt, tổng giao dịch hơn 10.000 tỷ đồng và thu lời bất chính trên 2.000 tỷ đồng. Lãi suất có gói lên tới 2.500% mỗi năm, người chậm trả bị đe dọa và bôi nhọ.",
+  "category": "thoi-su",
+  "keywords": [
+   "cho vay nặng lãi",
+   "Bắc Ninh",
+   "ứng dụng vay tiền",
+   "Đào Thị Trà My",
+   "an ninh mạng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/co-quan-ca-lam-viet-voi-tra-my-edit-17981981121201230431237-283-0-1623-2560-crop-1798198191294539331363.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/co-quan-ca-lam-viet-voi-tra-my-edit-17981981121201230431237-283-0-1623-2560-crop-1798198191294539331363.jpg",
+  "publisher": null
+ },
+ {
+  "id": "b68778cab048fe22",
+  "url": "https://tuoitre.vn/tam-cam-xe-qua-ham-song-sai-gon-vao-ban-dem-de-kiem-dinh-sau-15-nam-khai-thac-tu-toi-nay-100261225171657957.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T11:19:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Tạm cấm xe qua hầm sông Sài Gòn vào ban đêm để kiểm định sau 15 năm khai thác từ tối nay",
+  "title_vi": "TP.HCM tạm cấm xe qua hầm sông Sài Gòn ban đêm để kiểm định",
+  "summary_vi": "Từ tối 25 đến ngày 28 tháng 12 năm 2026, TP.HCM cấm mọi phương tiện qua hầm sông Sài Gòn, còn gọi là hầm Thủ Thiêm, từ 23 giờ đến 4 giờ sáng hôm sau. Việc này nhằm kiểm định kết cấu, khả năng chịu lực và mức độ an toàn của công trình sau 15 năm khai thác. Người dân có thể đi đường thay thế qua cầu Ba Son theo hướng dẫn của cơ quan chức năng.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "hầm Thủ Thiêm",
+   "hầm sông Sài Gòn",
+   "cấm xe"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/base64-1796025388272904411490-1798193007433215977702-104-0-1151-2000-crop-1798193517381964222426.jpeg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/base64-1796025388272904411490-1798193007433215977702-104-0-1151-2000-crop-1798193517381964222426.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "c7ccf543b3695f2e",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVZMVWpSamYwTWlNeEpqc0ctLU11cGF4elFCMDdKX0l0YnlWMFRSYVQ0eERhSklINlpaLXAxaDdTd0tyd1JEenc2TmlNUjJlWjEyenhuUjRCMU1kbUVOVGZfU3ptQm1SQVhKcUZUNVBsMXdPdFhCbk9LWUdFa1ZWTzNoZkNFYVkwR3pxYzRwc3dfSEpfc3Vlb2dhV0ZRT1NuR2VoZmtTNGREZjNCTDlGdVZneE8?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-25T11:04:43+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Vụ xăng dầu Petimex: Cơ quan điều tra đề nghị truy tố 1 bị can về tội buôn lậu",
+  "title_vi": "Vụ xăng dầu Petimex: Đề nghị truy tố một bị can về tội buôn lậu",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, trong vụ án xăng dầu Petimex, cơ quan điều tra đề nghị truy tố một bị can về tội buôn lậu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Petimex",
+   "xăng dầu",
+   "buôn lậu",
+   "truy tố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Tiền Phong"
+ },
+ {
+  "id": "71aedb599bf5788d",
+  "url": "https://dantri.com.vn/bat-dong-san/tphcm-go-vuong-389-du-an-mo-duong-xet-so-hong-cho-hon-244700-can-nha-20261225173716157.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T10:58:34+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "TPHCM gỡ vướng 389 dự án, mở đường xét sổ hồng cho hơn 244.700 căn nhà",
+  "title_vi": "TP.HCM gỡ vướng 389 dự án, tạo cơ sở xét cấp sổ hồng cho hơn 244.700 căn nhà",
+  "summary_vi": "Ngày 25 tháng 12 năm 2026, Tổ Công tác 1645 của TP.HCM thống nhất cấp sổ hồng cho người mua 1.846 căn hộ tại hai dự án Lexington Residence và chung cư Bình Thắng. Tổ công tác đã gỡ vướng cho 389 trên 422 dự án nhà ở thương mại được rà soát, tạo cơ sở xem xét cấp sổ cho 244.740 căn nhà. Đây là số căn đủ cơ sở xem xét, chưa phải toàn bộ đã được cấp sổ. Tổ công tác cũng cam kết trong năm 2027 sẽ gỡ vướng toàn bộ 85 dự án còn vướng sổ hồng thuộc 5 nhóm nguyên nhân.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "sổ hồng",
+   "Tổ Công tác 1645",
+   "nhà ở thương mại"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d74818953dd31541",
+  "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-nguong-doanh-thu-mien-thue-1-ty-dong-la-phu-hop-20261225174525841.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T10:57:13+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Bộ Tài chính: Ngưỡng doanh thu miễn thuế 1 tỷ đồng là phù hợp",
+  "title_vi": "Bộ Tài chính: Ngưỡng doanh thu miễn thuế 1 tỷ đồng là phù hợp",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Bộ Tài chính cho rằng ngưỡng doanh thu miễn thuế 1 tỷ đồng mỗi năm hiện hành là phù hợp. Đây là phản hồi trước kiến nghị của cử tri tỉnh Đồng Tháp muốn nâng ngưỡng lên 3 tỷ đồng. Theo Bộ, ngưỡng này đã tăng từ 100 triệu đồng lên 1 tỷ đồng từ ngày 1 tháng 1 năm 2026. Khoảng 2,6 triệu trên tổng số 2,7 triệu hộ kinh doanh được miễn thuế, tương đương 96,29%.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Tài chính",
+   "miễn thuế",
+   "hộ kinh doanh",
+   "thuế thu nhập cá nhân"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "71e18da1053523f0",
+  "url": "https://vtv.vn/174-bi-cao-trong-vu-mr-pips-khang-cao-xin-giam-nhe-hinh-phat-100261225164351847.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-25T10:26:00+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "174 bị cáo trong vụ Mr Pips kháng cáo xin giảm nhẹ hình phạt",
+  "title_vi": "Vụ Mr Pips: 174 bị cáo kháng cáo, phần lớn xin giảm nhẹ hình phạt",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, còn 174 trong số 188 bị cáo vụ Phó Đức Nam, tức Mr Pips, kháng cáo bản án sơ thẩm, trong đó 161 người xin giảm nhẹ hình phạt. Tòa án nhân dân TP Hà Nội nhận đơn của 176 bị cáo, sau đó hai người xin rút. Phó Đức Nam và Lê Khắc Ngọ, tức Mr Hunter, cùng bị tuyên tù chung thân ở cấp sơ thẩm và đều xin giảm nhẹ. Ngoài ra, 5 bị hại và 2 người có quyền lợi, nghĩa vụ liên quan cũng kháng cáo.",
+  "category": "thoi-su",
+  "keywords": [
+   "Mr Pips",
+   "Phó Đức Nam",
+   "kháng cáo",
+   "lừa đảo",
+   "Hà Nội"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Mr Pips",
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/25/bibi6459-17485390156870608009948-44563132789047346089968.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/25/bibi6459-17485390156870608009948-44563132789047346089968.jpg",
+  "publisher": null
+ },
+ {
+  "id": "c2e61fca4cdae485",
+  "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-25T10:04:12+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+  "title_vi": "Quân đội Sudan giao tranh với lực lượng RSF vượt biên từ Ethiopia",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, quân đội Sudan cho biết đang giao tranh với các tay súng Lực lượng Hỗ trợ Nhanh (RSF) vượt biên từ Ethiopia. Quân đội Sudan nói đã ngăn chặn một cuộc tấn công xuyên biên giới của lực lượng này gần biên giới Ethiopia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "RSF",
+   "Ethiopia",
+   "giao tranh"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+    "title_orig": "Sudan's military says RSF crossed border from Ethiopia and fighting continues"
+   }
+  ],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "7e3c3af9b2124968",
+  "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-25T09:54:06+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Israel finds its military most likely killed captive soldier in Gaza",
+  "title_vi": "Israel: Binh sĩ bị bắt giữ ở Gaza nhiều khả năng thiệt mạng do quân đội nước này",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Israel kết luận một binh sĩ bị Hamas bắt cóc nhiều khả năng đã thiệt mạng do chính các cuộc không kích của Israel. Hãng Al Jazeera cho biết Trung sĩ Tamir Nimrodi thiệt mạng ngày 9 tháng 10 năm 2023, trong đợt ném bom mà hãng này mô tả là bừa bãi của quân đội Israel xuống Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Hamas",
+   "Tamir Nimrodi"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+    "title_orig": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b2ec4c3fadd24ab5",
+  "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+  "source_id": "npr",
+  "published_at": "2026-12-25T09:47:23+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+  "title_vi": "Bà Catherine Pollard sẽ là nữ Tổng Thư ký Liên Hợp Quốc đầu tiên, nhưng chỉ tạm quyền",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của đài NPR (Mỹ), bà Catherine Pollard sẽ trở thành người phụ nữ đầu tiên giữ chức Tổng Thư ký Liên Hợp Quốc. Tuy nhiên, bà chỉ đảm nhiệm vị trí này tạm thời, trong hai tháng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Catherine Pollard",
+   "Liên Hợp Quốc",
+   "Tổng Thư ký"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+  "image_by": null,
+  "image_small": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+  "publisher": null
+ },
+ {
+  "id": "977c7ab55e6bc227",
+  "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source_id": "cointelegraph",
+  "published_at": "2026-12-25T09:42:25+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+  "title_vi": "Bitcoin chạm 50.000 USD lần đầu sau hai tuần trong ngày Giáng sinh",
+  "summary_vi": "Ngày 25 tháng 12 năm 2026, giá Bitcoin lên tới 50.200 USD trên sàn Bitstamp, cao nhất kể từ ngày 10 tháng 12, trong phiên giao dịch thưa thớt dịp lễ. Trước đó, ngày 24 tháng 12, các quỹ ETF Bitcoin giao ngay tại Mỹ hút ròng 281,7 triệu USD, mức tốt nhất kể từ ngày 8 tháng 12. Tuy nhiên, chuyên gia Keith Alan của nền tảng Material Indicators cảnh báo tín hiệu kỹ thuật tiêu cực gọi là \"giao cắt tử thần\" trên khung tuần có thể xuất hiện vào tháng 1.",
+  "category": "tien-so",
+  "keywords": [
+   "Bitcoin",
+   "tiền điện tử",
+   "quỹ ETF Bitcoin",
+   "Keith Alan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "8f6eb18bac5305a4",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-25T08:49:21+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Pope Leo XIV calls for peace around the world at Christmas mass",
+  "title_vi": "Giáo hoàng Leo XIV kêu gọi hòa bình trên thế giới dịp Giáng sinh",
+  "summary_vi": "Tối 24 tháng 12 (giờ Vatican), Giáo hoàng Leo XIV gửi đi thông điệp hy vọng và hòa bình trong thánh lễ đêm Giáng sinh. Theo các báo quốc tế đưa tin về dịp Giáng sinh này, ông cũng nhắc đến nỗi khổ của dân thường và trẻ em tại Ukraine, Gaza và Sudan, đồng thời lên tiếng về trí tuệ nhân tạo và các cuộc chiến trên thế giới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo XIV",
+   "Giáng sinh",
+   "hòa bình",
+   "Vatican"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+    "title_orig": "Le pape prie pour « les victimes civiles de plus en plus nombreuses » en Ukraine et pour les enfants au Soudan et à Gaza"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+    "title_orig": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5#ref=rss",
+    "title_orig": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
+    "title_orig": "Pope Leo issues Christmas 'wake-up' call over AI and global wars"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Al Jazeera (Qatar) nhấn mạnh thông điệp hy vọng và hòa bình. Le Monde (Pháp) và El País (Tây Ban Nha) tập trung vào dân thường, trẻ em ở Ukraine, Gaza, Sudan, trong đó El País nêu cả việc vi phạm luật nhân đạo. Der Spiegel (Đức) nhấn vào lời kêu gọi thêm tính nhân văn, còn Reuters (Anh) làm nổi bật lời \"cảnh tỉnh\" về trí tuệ nhân tạo và các cuộc chiến toàn cầu.",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798188553.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6df359f0c5a59c88",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T08:40:47+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis'",
+  "title_vi": "Kyrgyzstan hạn chế hoạt động kinh tế và dùng điện để đối phó khủng hoảng nhiên liệu",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Kyrgyzstan hạn chế hoạt động kinh tế và việc sử dụng điện nhằm ứng phó với tình trạng được gọi là khủng hoảng nhiên liệu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kyrgyzstan",
+   "khủng hoảng nhiên liệu",
+   "tiết kiệm điện"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b332edf80a3e8280",
+  "url": "https://vnexpress.net/dua-trai-tim-hien-vuot-nghin-km-dem-giang-sinh-ve-tp-hcm-cuu-be-trai-5160154.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-25T07:35:20+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Đưa trái tim hiến vượt nghìn km đêm Giáng sinh về TP HCM cứu bé trai",
+  "title_vi": "Đưa trái tim hiến vượt hơn 1.500 km đêm Giáng sinh vào TP HCM cứu bé trai",
+  "summary_vi": "Đêm 24, rạng sáng 25 tháng 12, trái tim của một người chết não hiến tạng ở Phú Thọ được đưa bằng đường hàng không vào TP HCM, ghép cho bé trai 13 tuổi quê An Giang. Bệnh viện Nhi đồng Thành phố phối hợp với Bệnh viện Hữu nghị Việt Đức hoàn tất ca mổ lúc 4 giờ 19 phút ngày 25 tháng 12. Đây là ca ghép tạng đầu tiên tại Bệnh viện Nhi đồng Thành phố. Sáng cùng ngày, huyết động của bệnh nhi tạm ổn định nhưng em vẫn cần hồi sức tích cực.",
+  "category": "suc-khoe",
+  "keywords": [
+   "ghép tim",
+   "hiến tạng",
+   "Bệnh viện Nhi đồng Thành phố",
+   "Bệnh viện Việt Đức",
+   "TP HCM"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/a-nh-viber-1798179919-6561-1798180307.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7CJu88qF2TG-Rx2Ord5D8w",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "87f0eab913d53b74",
+  "url": "https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-25T07:30:38+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Nỗi lo sinh viên ngành bán dẫn khó tìm việc",
+  "title_vi": "Nỗi lo sinh viên ngành bán dẫn khó tìm việc",
+  "summary_vi": "Sáng 25 tháng 12, tại một tọa đàm về bán dẫn, các chuyên gia bày tỏ lo ngại sinh viên ngành này khó tìm việc. Phó Giáo sư Nguyễn Đức Minh, Đại học Bách khoa Hà Nội, cho biết cơ hội tuyển dụng tại doanh nghiệp thiết kế chip ở Hà Nội thời gian qua chỉ tính bằng hàng chục. Trí tuệ nhân tạo cũng đang làm thay nhiều việc của kỹ sư mới vào nghề. Đại diện FPT Semiconductor cho rằng nhân lực vẫn cần đi trước nửa bước, và chỉ ra khoảng cách giữa đào tạo với yêu cầu thực tế.",
+  "category": "cong-nghe",
+  "keywords": [
+   "bán dẫn",
+   "thiết kế chip",
+   "việc làm",
+   "trí tuệ nhân tạo",
+   "sinh viên"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/25/wm1-wm1-lq-03792-1798182855-5867-1798183156.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=t_RtmPdHpJTIf0HvFNFrcw",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1d74b3ea860ee735",
+  "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-25T07:26:31+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+  "title_vi": "Nga không kích lớn vào Ukraine trước lệnh ngừng bắn, khẳng định đang thắng thế",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Nga mở các đợt không kích lớn vào Ukraine, nhắm vào Kyiv và nhiều thành phố khác, trước lệnh ngừng bắn Giáng sinh dự kiến. Nga cũng khẳng định mình đang thắng thế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kyiv",
+   "không kích",
+   "ngừng bắn Giáng sinh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "df35a7f084231a14",
   "url": "https://thanhnien.vn/ba-pham-khanh-phong-lan-noi-gi-ve-nhung-ngay-cuoi-cung-cua-so-an-toan-thuc-pham-185261225134201688.htm",
   "source_id": "thanhnien",
@@ -80,6 +854,32 @@
   "publisher": null
  },
  {
+  "id": "ebfe816d6b5b9213",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T07:14:35+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027",
+  "title_vi": "Ấn Độ gia hạn yêu cầu nhà máy điện Mundra của Tata Power chạy hết công suất đến tháng 5/2027",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, Ấn Độ đã gia hạn lệnh yêu cầu nhà máy điện Mundra của công ty Tata Power vận hành hết công suất đến tháng 5 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Ấn Độ",
+   "Tata Power",
+   "nhà máy điện Mundra",
+   "năng lượng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "f4f891c0748e7aea",
   "url": "https://vtv.vn/giai-ngan-von-dau-tu-cong-dat-905-ke-hoach-100261225064042105.htm",
   "source_id": "vtv",
@@ -136,6 +936,32 @@
   "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/01/31/gia-vang-2--36914923989574956514094-14207033508481547626347.jpg",
   "image_by": null,
   "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/01/31/gia-vang-2--36914923989574956514094-14207033508481547626347.jpg",
+  "publisher": null
+ },
+ {
+  "id": "c0bbb937324e6c07",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-25T07:12:07+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit",
+  "title_vi": "Eneos của Nhật Bản dừng đột xuất một tổ máy chưng cất dầu thô tại Negishi",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, công ty lọc dầu Eneos của Nhật Bản đã dừng ngoài kế hoạch một tổ máy chưng cất dầu thô tại cơ sở Negishi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Eneos",
+   "Nhật Bản",
+   "Negishi",
+   "lọc dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -294,6 +1120,38 @@
   "story": "Tinh gọn bộ máy",
   "perspectives": null,
   "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1a5a0f53391feba3",
+  "url": "https://vnexpress.net/thit-lon-ca-kho-o-tiem-banh-mi-nhiem-khuan-salmonella-khien-gan-200-nguoi-ngo-doc-5160152.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-25T07:00:31+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Thịt lợn, cá khô ở tiệm bánh mì nhiễm khuẩn Salmonella khiến gần 200 người ngộ độc",
+  "title_vi": "Gần 200 người ngộ độc ở Hà Tĩnh do thịt lợn, cá khô nhiễm Salmonella",
+  "summary_vi": "Ngày 25 tháng 12, Sở Y tế Hà Tĩnh cho biết thịt lợn và cá khô tẩm ướp tại tiệm bánh mì Tứ Quý 2, xã Đức Minh, dương tính với vi khuẩn Salmonella. Từ ngày 20 đến 22 tháng 12, có 197 người xuất hiện triệu chứng ngộ độc sau khi ăn bánh mì, bánh bao tại tiệm này. Các bệnh nhân điều trị tại Bệnh viện Đa khoa Hồng Lĩnh cơ sở 2 đã ổn định và được xuất viện. Tiệm đã dừng hoạt động để phục vụ điều tra.",
+  "category": "suc-khoe",
+  "keywords": [
+   "ngộ độc thực phẩm",
+   "Salmonella",
+   "Hà Tĩnh",
+   "bánh mì"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/suc-khoe/vu-gan-200-nguoi-ngo-doc-thit-lon-ca-kho-tai-tiem-banh-mi-nhiem-khuan-20261225163524285.htm",
+    "title_orig": "Vụ gần 200 người ngộ độc: Thịt lợn, cá khô tại tiệm bánh mì nhiễm khuẩn"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/benh-nhan-dieu-tri-tai-benh-vi-8395-6268-1798179644.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Ndc9ayL0LB3wFJ7KKRuQdQ",
   "image_by": null,
   "image_small": null,
   "publisher": null
@@ -800,7 +1658,13 @@
    "Ban Bí thư"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-huong-manh-cong-tac-dan-van-vao-giai-quyet-van-de-thiet-than-cua-nhan-dan-100261225153122982.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Hướng mạnh công tác dân vận vào giải quyết vấn đề thiết thân của nhân dân"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1324,7 +2188,33 @@
    "Kramatorsk"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ba-dot-ngung-ban-mot-cau-hoi-lon-ve-trien-vong-hoa-binh-nga-ukraine-100261225163107891.htm",
+    "title_orig": "Ba đợt ngừng bắn, một câu hỏi lớn về triển vọng hòa bình Nga - Ukraine"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/nguoi-linh-ukraine-don-giang-sinh-nghi-gi-ve-lenh-ngung-ban-185261225165359801.htm",
+    "title_orig": "Người lính Ukraine đón Giáng sinh nghĩ gì về lệnh ngừng bắn?"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+    "title_orig": "Kyiv, Moscow trade blame over ceasefire violations"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine: Christmas ceasefire largely holding despite minor violations"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2241139",
+    "title_orig": "Kremlin comments on ceasefire between Russia, Ukraine, cooperation in Arctic"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -3412,6 +4302,16 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDQ3VxNm1ZYnRFMVpNXy1CWDdFeFc1RTFtbjN3T0hodFVtRkVBeVVnRjBHZlRZOGRiT2hIVXdaNTlQbHl5Nl9xUnY5R2JxVkp1cG1uTmxKd25Zd0ItOXpsNDVLMGRwLVRpdFZuNDc0ZHhoLXFpcmRNUHMtNA?oc=5",
     "title_orig": "Japan to boost support for US military bases by 50%"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/nhat-ban-chi-so-tien-ky-luc-de-duy-tri-luc-luong-my-don-tru-5160123.html",
+    "title_orig": "Nhật Bản chi số tiền kỷ lục để duy trì lực lượng Mỹ đồn trú"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+    "title_orig": "Japan boosts five-year spending on US troops to record $10.25bn"
    }
   ],
   "focus": false,
@@ -3728,7 +4628,18 @@
    "rửa tiền"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ba-chu-nhat-nam-phai-boi-thuong-hon-3269-ti-dong-lay-tai-san-nao-tra-cho-bi-hai-100261225165331674.htm",
+    "title_orig": "Bà chủ Nhật Nam phải bồi thường hơn 3.269 tỉ đồng, lấy tài sản nào trả cho bị hại?"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/chu-tich-cong-ty-nhat-nam-vu-thi-thuy-cung-4-dong-pham-bi-tuyen-an-tu-chung-than-100261225162531929.htm",
+    "title_orig": "Chủ tịch Công ty Nhật Nam Vũ Thị Thúy cùng 4 đồng phạm bị tuyên án tù chung thân"
+   }
+  ],
   "focus": false,
   "story": "Vụ án Nhật Nam",
   "perspectives": null,
@@ -4111,7 +5022,23 @@
    "án tử hình"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+    "title_orig": "Why is Sheikh Hasina's planned return to Bangladesh contentious?"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+    "title_orig": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+    "title_orig": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Bangladesh",
   "perspectives": null,
@@ -4991,6 +5918,33 @@
   "publisher": null
  },
  {
+  "id": "a966499954f2ac8d",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjFiTmJVd3FrZDc0bzJBdDFTczNYVXRLaDByWnVickxyY2NYQ2hZbWtQQW9kbXNNeWFUZGJtTkoyNFhfWUwxUE9JY1dKYlIyMnVTOGcxRkIwTWhmZDcycG5uam1QZXlSRVZFRzlSQXdqSUhuSk5SX0dBTUFnaEt6RHpqR0hBQ0IxdURyV18zQlpsZW9hcS1LYWkzOTVRTEpWbWZDemt2SWM3RW5USFBPanpPRkk4OWExbmc?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-24T21:53:51+00:00",
+  "fetched_at": "2026-12-25T12:27:25.588398+00:00",
+  "title_orig": "Italy's Snam to sell Agri Biomethane business to F2i, Femo Gas for $458 million",
+  "title_vi": "Snam của Italy bán mảng khí sinh học Agri Biomethane với giá 458 triệu USD",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, công ty Snam của Italy sẽ bán mảng kinh doanh khí mê-tan sinh học Agri Biomethane cho F2i và Femo Gas. Giá trị thương vụ là 458 triệu USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Snam",
+   "Italy",
+   "khí mê-tan sinh học",
+   "F2i",
+   "Femo Gas"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "21f2e74648d325ff",
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
   "source_id": "reuters",
@@ -5201,6 +6155,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
     "title_orig": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "title_orig": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
    }
   ],
   "focus": false,
@@ -5657,6 +6616,16 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Trump doesn't rule out US military action against Cuba"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trung-quoc-tuyen-bo-tiep-tuc-ung-ho-cuba-post1156794.vnp",
+    "title_orig": "Trung Quốc tuyên bố tiếp tục ủng hộ Cuba"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+    "title_orig": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba"
    }
   ],
   "focus": false,
@@ -6159,6 +7128,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
     "title_orig": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+    "title_orig": "At least 115 people killed in DR Congo after days of flooding in Kinshasa"
    }
   ],
   "focus": false,
