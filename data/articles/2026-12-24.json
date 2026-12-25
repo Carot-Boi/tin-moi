@@ -175,7 +175,13 @@
    "ACV"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/kham-pha-dan-cong-nghe-kien-truc-doc-dao-ben-trong-san-bay-long-thanh-20261225104530164.htm",
+    "title_orig": "Khám phá dàn công nghệ, kiến trúc độc đáo bên trong sân bay Long Thành"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -2175,6 +2181,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
     "title_orig": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nga-ghi-nhan-hang-tram-vu-ukraine-vi-pham-lenh-ngung-ban-post1156695.vnp",
+    "title_orig": "Nga ghi nhận hàng trăm vụ Ukraine vi phạm lệnh ngừng bắn"
    }
   ],
   "focus": false,
@@ -10546,6 +10557,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
     "title_orig": "Donald Trump s’abstient de mettre son veto à la loi restreignant les exportations de puces informatiques"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+    "title_orig": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits"
    }
   ],
   "focus": false,

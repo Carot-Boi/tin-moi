@@ -1,5 +1,559 @@
 [
  {
+  "id": "dd3d370127d75281",
+  "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange",
+  "source_id": "nikkei",
+  "published_at": "2026-12-25T04:27:51.605906+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+  "title_vi": "Việt Nam sẽ chuyển cổ phiếu từ sàn Hà Nội sang sàn TP Hồ Chí Minh",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026 của Nikkei Asia, Việt Nam sẽ chuyển các cổ phiếu trên sàn chứng khoán Hà Nội sang sở giao dịch tại TP Hồ Chí Minh.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "sàn Hà Nội",
+   "sàn TP Hồ Chí Minh"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "11ec24bec046e352",
+  "url": "https://www.vietnamplus.vn/anh-nang-nong-cuc-doan-gay-thiet-hai-hon-3-ty-usd-cho-kinh-te-thu-do-post1156711.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T04:24:51+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Anh: Nắng nóng cực đoan gây thiệt hại hơn 3 tỷ USD cho kinh tế thủ đô",
+  "title_vi": "Anh: Nắng nóng cực đoan làm kinh tế London thiệt hại hơn 3 tỷ USD",
+  "summary_vi": "Ngày 24 tháng 12, Thị trưởng London Sadiq Khan cho biết đợt nắng nóng mùa hè 2026 đã gây thiệt hại hơn 2,5 tỷ bảng Anh, khoảng 3,2 tỷ USD, cho kinh tế thủ đô. Nguyên nhân chủ yếu là năng suất lao động giảm và hoạt động kinh tế bị gián đoạn. Một báo cáo ước tính nếu không thích ứng thêm, thiệt hại do biến đổi khí hậu có thể lên tới 16 đến 36 tỷ bảng mỗi năm vào những năm 2050. Ông Khan kêu gọi đẩy nhanh phát triển điện mặt trời, điện gió và điện hạt nhân.",
+  "category": "the-gioi",
+  "keywords": [
+   "London",
+   "Sadiq Khan",
+   "nắng nóng",
+   "biến đổi khí hậu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RONAdvDkRcuVQjZr8n3PwEyt53lGpzEy6FZYmjLsuh0dqdPaxv-cLMgN3LHl5Agzvo/ttxvn_london-nang-nong-2512.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "95e3b00836b1ab68",
+  "url": "https://thanhnien.vn/de-xuat-giam-mot-nua-thoi-gian-giai-quyet-ho-so-huong-luong-huu-185261225110609674.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T04:23:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Đề xuất giảm một nửa thời gian giải quyết hồ sơ hưởng lương hưu",
+  "title_vi": "Đề xuất giảm một nửa thời gian giải quyết hồ sơ hưởng lương hưu",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, Bộ Nội vụ đang lấy ý kiến dự thảo nghị định, trong đó đề xuất rút ngắn thời gian giải quyết 11 thủ tục bảo hiểm xã hội. Hồ sơ hưởng lương hưu hằng tháng được đề xuất giảm từ 20 ngày xuống còn 10 ngày làm việc. Dự thảo cũng đề xuất dùng dữ liệu liên thông thay cho một số giấy tờ và bổ sung tài khoản hưởng an sinh xã hội để người dân nhận chi trả.",
+  "category": "thoi-su",
+  "keywords": [
+   "lương hưu",
+   "bảo hiểm xã hội",
+   "Bộ Nội vụ",
+   "thủ tục hành chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/edit-edit-edit-edit-luong-huu-17981710656561402655657-37-0-813-1242-crop-1798171083163592571681.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "27cc39f3e6136606",
+  "url": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-25T04:22:15+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
+  "title_vi": "Khớp nối bị kẹt làm gián đoạn chuyến đi bộ ngoài không gian đêm Giáng sinh trên trạm ISS",
+  "summary_vi": "Ngày 24 tháng 12, hai phi hành gia Anil Menon của Cơ quan Hàng không Vũ trụ Mỹ NASA và Joshua Kutryk của Canada ra ngoài Trạm Vũ trụ Quốc tế để thay một máy bơm làm mát bị hỏng. Họ chỉ tháo được hai trong bốn đường ống dẫn amoniac vì gặp một thiết bị kẹp bị kẹt. Việc sửa chữa được hoãn sang chuyến đi bộ thứ hai đã lên kế hoạch vào ngày 26 tháng 12. NASA cho biết máy bơm hỏng hiện ở trạng thái an toàn.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trạm Vũ trụ Quốc tế",
+   "NASA",
+   "đi bộ ngoài không gian",
+   "phi hành gia"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+    "title_orig": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+  "publisher": null
+ },
+ {
+  "id": "afd991345bb774df",
+  "url": "https://thanhnien.vn/hai-phong-cong-bo-mon-thi-thu-3-vao-lop-10-185261225105500107.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T04:19:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Hải Phòng công bố môn thi thứ 3 vào lớp 10",
+  "title_vi": "Hải Phòng công bố môn thi thứ 3 vào lớp 10",
+  "summary_vi": "Sáng 25 tháng 12, Sở Giáo dục và Đào tạo Hải Phòng công bố môn thi thứ ba vào lớp 10 công lập năm học 2027 - 2028 tiếp tục là ngoại ngữ. Thí sinh thi toán, ngữ văn và ngoại ngữ, trong đó được chọn tiếng Anh, Pháp, Nhật hoặc Hàn. Số học sinh lớp 9 tăng mạnh những năm gần đây đang tạo thêm áp lực cho cuộc đua vào trường công.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hải Phòng",
+   "thi vào lớp 10",
+   "môn ngoại ngữ",
+   "tuyển sinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/edit-truong-thanh-ha1-17981707600001382182534-0-55-1181-1945-crop-17981707945651534393006.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/25/edit-truong-thanh-ha1-17981707600001382182534-0-55-1181-1945-crop-17981707945651534393006.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "8d93a9aab8f895cf",
+  "url": "https://www.vietnamplus.vn/cac-ho-nuoc-o-vung-amazon-dang-can-kiet-do-el-nino-post1156701.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T04:10:18+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Các hồ nước ở vùng Amazon đang cạn kiệt do El Niño",
+  "title_vi": "Các hồ ở vùng Amazon đang cạn kiệt do El Niño",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, nhiều hồ trong rừng Amazon của Brazil đang cạn kiệt vì hạn hán kéo dài, riêng hồ Lagoa da Salina ở bang Pará đã khô hoàn toàn. Một nghiên cứu về 572 hồ cho thấy hơn một phần năm đã bị thu hẹp từ 50% trở lên. Ngày 22 tháng 12, Liên hợp quốc cảnh báo siêu El Niño sẽ đạt đỉnh vào tháng 1 năm 2027. Hạn hán đang đe dọa nguồn thực phẩm và lối sống của người dân địa phương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Amazon",
+   "El Niño",
+   "hạn hán",
+   "Brazil"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RNhb31Em1iuzHmKOxOEKDJrwgPraluY0TtpRcsCl22dv1BRv9_QXHWhJR9Z7qMEQfFPnvsMiXImX0nY-GFkhnmS/ttxvn_nguon-nuoc-tai-rung-amazon-brazil-2512.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc58WUQoVLmLJ5nV0SgXWPUzUjAOQaVYwQps4TT7oaLGr7sTAV6effUNkrIj0lvVMJAVEK536p6Gad_xVzmKtIMw/ttxvn_nguon-nuoc-tai-rung-amazon-brazil-2512.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "f1ebe6ca18e85d1e",
+  "url": "https://vnexpress.net/gia-usd-ngan-hang-giam-5-phien-lien-tiep-5160065.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-25T04:01:41+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
+  "title_vi": "Giá USD ngân hàng giảm 5 phiên liên tiếp",
+  "summary_vi": "Sáng 25 tháng 12 năm 2026, giá USD tại các ngân hàng giảm phiên thứ năm liên tiếp, với tổng mức giảm gần 1%. Vietcombank niêm yết 25.670 đến 26.080 đồng một USD, giảm 70 đồng so với ngày 24 tháng 12. Ngân hàng Nhà nước công bố tỷ giá trung tâm 25.701 đồng, giảm 12 đồng. Ngân hàng Techcombank kỳ vọng tỷ giá tiếp tục hạ nhiệt trong giai đoạn Tết Nguyên đán 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ giá",
+   "USD",
+   "Vietcombank",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/25/wm1-wm1-vpb-jpg-1798171594-7187-1798171604.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=GwCZfPWGLSgxbtyVWAbOfA",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "169004da9d1af5db",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmxfcG1qQUxFUU1lZHdBeEJuSFpvUnFzWTZSUkdYcDZDc3VpYTQ4SVRrZmEycUc4U1pKbDRfWHhQVlhQOG5BWXZuREhXVnZEZmpfXzFWYzVCZTZJZzIxa1NNZHEzZEZhR2JweFRaOFlYRG1iY3hETjFEeWw3LWVFa3hLSzlDUU5CTy1wem1TVFg4SFlmbjc4NGZWVm4tTnZfVFhyNjlnSERBNTRG?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-25T03:59:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Giá vàng trong nước cao hơn thế giới 20 triệu đồng/lượng",
+  "title_vi": "Giá vàng trong nước cao hơn thế giới 20 triệu đồng/lượng",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, giá vàng trong nước cao hơn giá vàng thế giới 20 triệu đồng mỗi lượng.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng trong nước",
+   "vàng thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tin tức 24h"
+ },
+ {
+  "id": "3120bdc528f20cc4",
+  "url": "https://dantri.com.vn/the-gioi/ukraine-pha-nghi-an-rut-ruot-cong-trinh-bao-ve-co-so-nang-luong-trong-yeu-20261225105245399.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T03:56:19+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Ukraine phá nghi án \"rút ruột\" công trình bảo vệ cơ sở năng lượng trọng yếu",
+  "title_vi": "Ukraine phanh phui nghi án \"rút ruột\" công trình bảo vệ cơ sở năng lượng",
+  "summary_vi": "Ngày 24 tháng 12, Cơ quan Chống tham nhũng Quốc gia Ukraine cho biết đã phát hiện một đường dây bị cáo buộc biển thủ tiền xây công trình bảo vệ cơ sở năng lượng ở tỉnh Kiev. Theo cơ quan này, 24 hợp đồng trị giá hơn 33,4 triệu USD đã được giao cho nhà thầu mà không đấu thầu cạnh tranh. Một nghi phạm được xác định là phó lãnh đạo Cơ quan Hành chính Nhà nước tỉnh Kiev. Việc bảo vệ hạ tầng năng lượng đang là ưu tiên cấp bách của Ukraine trước các đợt tấn công của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "tham nhũng",
+   "NABU",
+   "cơ sở năng lượng",
+   "Kiev"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "39b8c0188f04c03f",
+  "url": "https://thanhnien.vn/cuu-tong-thong-han-quoc-yoon-suk-yeol-duoc-tha-bong-trong-mot-vu-an-185261225105144692.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T03:55:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Cựu Tổng thống Hàn Quốc Yoon Suk-yeol được tha bổng trong một vụ án",
+  "title_vi": "Cựu Tổng thống Hàn Quốc Yoon Suk Yeol được tha bổng trong một vụ án",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, Tòa án Tối cao Hàn Quốc đã giữ nguyên phán quyết tha bổng cựu Tổng thống Yoon Suk Yeol về cáo buộc vi phạm luật tài trợ chính trị.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yoon Suk Yeol",
+   "Hàn Quốc",
+   "Tòa án Tối cao"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "68c5e801a856c666",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWU85dm1RR0FFbEw3YThlYWxHYkx1X3JQSWtXNTJLeUQ3Y1FHVHh3YmJxaUthZm5Od25PNk1PYnBPT2c5Yy1mTHAtSzJuaVlscDJpNk1HRklTSWZfcWVSN0JVbFZVVnROYjhYSHNBTGV1ZXhzejJ2Mk94MTU4eURDdUs2VzNPUXhVZ191Y3V3S3ZENDZhQXRpYnVKTnBHZTlBY1l6MXFkeXRUaGVtMDlTN0tHcEgtVnJqUkM1S1ZVX1J4SV9XYW90eE54N1VnMExuYXNJZklQQUpPb196ZzUzWkNuWk13Xy03Umsyalp5SQ?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-25T03:53:39+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Dự kiến kéo dài ưu đãi thuế nhập khẩu, thuế bảo vệ môi trường đối với xăng, dầu đến hết 31/3/2027",
+  "title_vi": "Dự kiến kéo dài ưu đãi thuế với xăng dầu đến hết ngày 31/3/2027",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, ưu đãi thuế nhập khẩu và thuế bảo vệ môi trường đối với xăng, dầu dự kiến được kéo dài đến hết ngày 31 tháng 3 năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "thuế nhập khẩu",
+   "thuế bảo vệ môi trường"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "LuatVietnam"
+ },
+ {
+  "id": "d0ab9b9982d337c4",
+  "url": "https://dantri.com.vn/kinh-doanh/nhu-cau-dien-cho-ai-tang-manh-petrovietnam-co-co-hoi-gi-20261225102447020.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T03:52:26+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Nhu cầu điện cho AI tăng mạnh, Petrovietnam có cơ hội gì?",
+  "title_vi": "Nhu cầu điện cho AI tăng mạnh, Petrovietnam có thêm cơ hội",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam) đang chủ động ứng phó biến động nguồn dầu thô và có cơ hội mở rộng vai trò khi nhu cầu điện cho trí tuệ nhân tạo, trung tâm dữ liệu tăng mạnh. Nhờ được phép kinh doanh dầu thô, tập đoàn có thể mua bán trên thị trường quốc tế để bảo đảm nguyên liệu cho Nhà máy lọc hóa dầu Nghi Sơn khi xảy ra xung đột Trung Đông. Năm 2026, doanh thu hợp nhất của tập đoàn ước vượt 1 triệu tỷ đồng, lợi nhuận trước thuế gần 120.000 tỷ đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Petrovietnam",
+   "dầu thô",
+   "trí tuệ nhân tạo",
+   "lọc hóa dầu Nghi Sơn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c748ee9d9cabfcb9",
+  "url": "https://vnexpress.net/dan-it-hoc-lam-tho-dien-sua-oto-5159942.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-25T03:51:12+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Dân IT học làm thợ điện, sửa ôtô",
+  "title_vi": "Dân công nghệ chuyển sang học làm thợ điện, sửa ô tô",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, trước làn sóng sa thải và sự phát triển của trí tuệ nhân tạo, nhiều nhân viên công nghệ ở Anh và Mỹ chấp nhận giảm thu nhập để học nghề chân tay. Khảo sát của CNBC và SurveyMonkey công bố tháng 8 cho thấy 20% người lao động Mỹ cân nhắc hoặc đang chuyển sang nghề thợ vì AI. Cục Thống kê Lao động Mỹ dự báo việc làm của lập trình viên giảm 7% trong giai đoạn 2025 đến 2035.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "sa thải",
+   "nhân viên công nghệ",
+   "nghề thợ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i1-giadinh.vnecdn.net/2026/12/25/screenshot-at-1798137507-1556-1798137536.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=t6Tj50iMb_XdfTQRUboczA",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "612d0a6d45f5522b",
+  "url": "https://www.vietnamplus.vn/se-khoi-cong-som-mot-so-du-an-thanh-phan-duong-sat-toc-do-cao-du-dieu-kien-post1156703.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T03:40:33+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Sẽ khởi công sớm một số dự án thành phần đường sắt tốc độ cao đủ điều kiện",
+  "title_vi": "Sẽ khởi công sớm một số dự án thành phần đường sắt tốc độ cao Bắc - Nam",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, Bộ Xây dựng yêu cầu Ban Quản lý dự án Thăng Long khẩn trương chọn tư vấn thẩm tra, giám sát việc lập báo cáo nghiên cứu khả thi dự án đường sắt tốc độ cao Bắc - Nam. Theo kế hoạch, báo cáo giữa kỳ sẽ được trình vào tháng 11 năm 2027 để sớm thiết kế, giải phóng mặt bằng và khởi công một số dự án thành phần đủ điều kiện. Dự thảo báo cáo nghiên cứu khả thi dự kiến có vào tháng 11 năm 2028.",
+  "category": "thoi-su",
+  "keywords": [
+   "đường sắt tốc độ cao",
+   "Bắc - Nam",
+   "Bộ Xây dựng",
+   "Ban Quản lý dự án Thăng Long"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Đường sắt Bắc – Nam",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpvFCWTYR964zO03uVrD0LIBd-M4PGTEFnURIDMushaRzAcXNSGBW2dqLbqQwonAGw/vnp-duong-sat-chau-au.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/UgzqAxPCwnUSi929yUMYvT13kgjv_bwGqyDbyAqv8fHB4n4pOk43AOFDZm0K_MCOp09rG_5wsyA3cseXkCDO-g/vnp-duong-sat-chau-au.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "c69b287e430dc93f",
+  "url": "https://www.vietnamplus.vn/nga-dap-tra-goi-trung-phat-moi-nhat-cua-lien-minh-chau-au-post1156704.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T03:36:47+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Nga đáp trả gói trừng phạt mới nhất của Liên minh châu Âu",
+  "title_vi": "Nga cấm nhập cảnh 146 người châu Âu để đáp trả trừng phạt của EU",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Nga công bố danh sách 146 người châu Âu bị cấm nhập cảnh, nhằm đáp trả gói trừng phạt thứ 22 của Liên minh châu Âu (EU). Người phát ngôn Bộ Ngoại giao Nga Maria Zakharova cho biết những người này liên quan đến các quyết định như viện trợ quân sự cho Ukraine và áp đặt trừng phạt. Bà khẳng định Nga sẽ tiếp tục đáp trả bằng các biện pháp chính trị và kinh tế. Trước đó, ngày 17 tháng 12, EU đã thông qua gói trừng phạt nhằm vào lĩnh vực tài chính, năng lượng và quân sự của Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Liên minh châu Âu",
+   "trừng phạt",
+   "Maria Zakharova"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHk4lh9SwD7zaz_UUSMFkBoPgfSS51iNTCfaRYagvpoNoNJxrcyVgFPtP5D9cFIJt1SUlXdaXVhGyJqoLKM4u8as/ttxvn_nga-estonia-bien-gioi-1611.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc1MkZ_eUn8cEQJtnPPlkkkK1ImIG2LWB5SrjH5rijxH9l6iEzK-IYjdl2O_MMJcJYg/ttxvn_nga-estonia-bien-gioi-1611.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "10573aa97d32a845",
+  "url": "https://vnexpress.net/cham-dut-tinh-trang-mot-mam-com-3-bo-quan-ly-tu-thang-4-2027-5160016.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-25T03:36:43+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Chấm dứt tình trạng 'một mâm cơm 3 bộ quản lý' từ tháng 4/2027",
+  "title_vi": "Từ 1/4/2027, Bộ Y tế là đầu mối thống nhất quản lý an toàn thực phẩm",
+  "summary_vi": "Ngày 22 tháng 12 năm 2026, Phó Thủ tướng Phạm Thị Thanh Trà ký quyết định phê duyệt kế hoạch thực hiện Kết luận của Bộ Chính trị về thống nhất một đầu mối quản lý an toàn thực phẩm. Từ ngày 1 tháng 4 năm 2027, Bộ Y tế là cơ quan đầu mối trên toàn bộ chuỗi cung ứng, còn Bộ Nông nghiệp và Môi trường cùng Bộ Công thương quản lý chuyên ngành và phối hợp. Thay đổi này nhằm chấm dứt tình trạng phân tán, chồng chéo, được ví là \"một mâm cơm, ba bộ quản lý\". Tại TP Hồ Chí Minh, Sở An toàn thực phẩm thí điểm sẽ được tổ chức lại thành chi cục thuộc Sở Y tế.",
+  "category": "thoi-su",
+  "keywords": [
+   "an toàn thực phẩm",
+   "Bộ Y tế",
+   "Phạm Thị Thanh Trà",
+   "Bộ Chính trị"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tu-142027-mot-dau-moi-quan-ly-nha-nuoc-ve-an-toan-thuc-pham-185261225102535279.htm",
+    "title_orig": "Từ 1.4.2027: Một đầu mối quản lý nhà nước về an toàn thực phẩm"
+   }
+  ],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": "https://i1-suckhoe.vnecdn.net/2026/12/25/anh-chup-man-hinh-luc-17981656-8926-5613-1798165709.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=9Ti6xAM1KBP5fhbw6Q5zwA",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b243f27adb77ceac",
+  "url": "https://thanhnien.vn/afc-cong-bo-lich-thi-dau-vong-loai-world-cup-2030-viet-nam-chay-dua-tu-thang-92027-185261225102857987.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T03:31:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "AFC công bố lịch thi đấu vòng loại World Cup 2030, Việt Nam chạy đua từ tháng 9.2027",
+  "title_vi": "AFC công bố lịch vòng loại World Cup 2030, Việt Nam đá từ tháng 9.2027",
+  "summary_vi": "Ngày 25 tháng 12 năm 2026, Liên đoàn Bóng đá châu Á công bố các mốc thời gian của vòng loại World Cup 2030 khu vực châu Á. Đội tuyển Việt Nam chắc chắn vào thẳng vòng loại thứ hai, lễ bốc thăm vòng này diễn ra ngày 11 tháng 5 năm 2027. Vòng hai gồm 36 đội chia 9 bảng, lượt trận đầu tiên đá ngày 30 tháng 9 năm 2027. Hai đội đứng đầu mỗi bảng sẽ vào vòng loại thứ ba.",
+  "category": "the-thao",
+  "keywords": [
+   "AFC",
+   "vòng loại World Cup 2030",
+   "đội tuyển Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/hlv-kim-sang-sik-1793756097634610077128-274-757-1078-2293-crop-17981692872531754509758.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/25/hlv-kim-sang-sik-1793756097634610077128-274-757-1078-2293-crop-17981692872531754509758.jpg",
+  "publisher": null
+ },
+ {
+  "id": "0d5b2d067d0e5239",
+  "url": "https://tuoitre.vn/vietjet-australia-don-tau-bay-boeing-737-8-dau-tien-100261225101903652.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T03:25:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Vietjet Australia đón tàu bay Boeing 737-8 đầu tiên",
+  "title_vi": "Vietjet Australia đón tàu bay Boeing 737-8 đầu tiên",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, chiếc Boeing 737-8 đầu tiên của Vietjet Australia đã hạ cánh xuống sân bay quốc tế Brisbane dịp Giáng sinh. Tàu bay mang số đăng ký VH-T8A, được đặt tên Wattle theo quốc hoa của Australia. Hãng dự kiến khai thác thương mại nội địa tại Australia trong năm 2027, sau khi hoàn tất thủ tục cấp phép. Hiện hãng có khoảng 100 nhân sự nòng cốt tại nước này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vietjet Australia",
+   "Boeing 737-8",
+   "Brisbane",
+   "hàng không"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/photo-3-1798167522555360279713-144-0-1484-2560-crop-1798168362409600347796.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/photo-3-1798167522555360279713-144-0-1484-2560-crop-1798168362409600347796.jpg",
+  "publisher": null
+ },
+ {
+  "id": "09a6bed7c1d12b3b",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNci1NSGk1NWZkdDRYTTVJRTZuWTJuQmh2X3ItMDltS3pFRFpJUXdjSk5NU21jMm9JVEtBa2VpZERRbi15RDF6TENDa0Y3bzU2YzF0NzU5RFROMjNOd2VzU1N0YUFlZEZEV2drcTR0YWV6Sk1YQnhRYnplTHVfQ3NkcWRhb3J3TDc4ZFM3THRxUjIwMVdYWTU1QTFJS2hsWUJPLXFubEstRUowLTF3YXdxSUstVnVVVXpVTWVSbUZWYm9KMXpEVUtmWDdPbE40aVd6Wm13?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-25T03:19:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Giá vàng bạc 25/12: SJC, Phú Quý, Bảo Tín Mạnh Hải, Doji tăng rất mạnh, giá bạc vượt 42,3 triệu đồng/kg",
+  "title_vi": "Giá vàng bạc ngày 25/12 tăng mạnh, bạc vượt 42,3 triệu đồng/kg",
+  "summary_vi": "Ngày 25 tháng 12, giá vàng bạc tại SJC, Phú Quý, Bảo Tín Mạnh Hải và Doji tăng rất mạnh. Giá bạc vượt 42,3 triệu đồng một kilôgam.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "giá bạc",
+   "SJC",
+   "Doji",
+   "Phú Quý"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "CafeF"
+ },
+ {
+  "id": "798af816c9ec3d9d",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWZJVkFtWVhRMmRCM2VLZi0wbEZ5VUE4UzdYZEVlUE5wSmsxcGQ5YW5UX1pEWHZGZ0l1NHdSM2FjeGdqTEtHdlBtSklUb3ZQZTQtdEFaUlZUNy1EZW15TUhOdmg4Z2dfZEZaUmNmMlRoLWZlRnpHZ3phSU5xQ09JX3hURE5sOHRlcTJfLU5WMmJ5TGUzTGtYdldvQnI0N1Bwcm1DcUViOEo5M2tfVnV6b1ozT2ZhZk50Unc?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-25T03:10:13+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Rời \"vàng giấy\", lực mua 144 tấn tại Trung Quốc đỡ giá vàng ra sao?",
+  "title_vi": "Rời \"vàng giấy\", lực mua 144 tấn tại Trung Quốc đỡ giá vàng ra sao?",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, bài viết đặt vấn đề lực mua 144 tấn vàng tại Trung Quốc, khi rời \"vàng giấy\", đang hỗ trợ giá vàng như thế nào.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "Trung Quốc",
+   "vàng giấy"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Dân trí"
+ },
+ {
+  "id": "09f36d4122a58981",
+  "url": "https://tuoitre.vn/ve-may-bay-tang-cao-gia-tour-du-lich-dip-tet-nhu-the-nao-100261225100016481.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T03:08:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Vé máy bay tăng cao, giá tour du lịch dịp Tết như thế nào?",
+  "title_vi": "Vé máy bay tăng cao, giá tour du lịch dịp Tết ra sao?",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026, giá vé máy bay tăng cao khiến một số tour trong nước kém cạnh tranh so với tour nước ngoài. Thị trường phân hóa rõ: Kiwi Travel ghi nhận khách đặt tour Giáng sinh và Tết dương lịch giảm khoảng 40%. Trong khi đó, tính đến đầu tháng 12, Vietluxtour có lượng khách đăng ký tour Tết dương lịch tăng 15 đến 20% so với cùng kỳ. Theo Vietluxtour, giá tour Tết dương lịch 2027 cao hơn ngày thường khoảng 10 đến 15%.",
+  "category": "kinh-te",
+  "keywords": [
+   "vé máy bay",
+   "tour du lịch",
+   "Tết dương lịch",
+   "Vietluxtour"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/179816525700334798897734917640293479889773491764029d39f229c5a29895a6e6dd62980e9a13d-1798167018175952134626-337-0-1677-2560-crop-179816742533451512086.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/179816525700334798897734917640293479889773491764029d39f229c5a29895a6e6dd62980e9a13d-1798167018175952134626-337-0-1677-2560-crop-179816742533451512086.jpg",
+  "publisher": null
+ },
+ {
   "id": "4de107c2267e5493",
   "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
   "source_id": "scmp",
@@ -104,6 +658,32 @@
   "publisher": null
  },
  {
+  "id": "bdb4f46627b01d02",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iNGZxaDMwMElhYzJKOEhJY29MNURCVFNXREM0SnFnTWlhSmhndkFEcHJQUndvSjh0RnJxWHJDQ1YyVS1SYkRzdnMwSm93cEM4N2Q2Zm9sc1Jtdw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-25T02:57:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Japan, U.S. consider relocation of U.S. Forces Japan headquarters",
+  "title_vi": "Nhật Bản và Mỹ cân nhắc di dời trụ sở Lực lượng Mỹ tại Nhật",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Nhật Bản và Mỹ đang xem xét việc di dời trụ sở Bộ Chỉ huy Lực lượng Mỹ tại Nhật Bản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Mỹ",
+   "Lực lượng Mỹ tại Nhật",
+   "trụ sở"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "cd4c9ad9fda463a6",
   "url": "https://thanhnien.vn/benh-vien-nhi-dong-thanh-pho-thuc-hien-ca-ghep-tim-tre-em-dau-tien-185261225093820209.htm",
   "source_id": "thanhnien",
@@ -126,6 +706,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/suc-khoe/giam-doc-so-y-te-thong-tin-ca-ghep-tim-tre-em-xuyen-viet-dau-tien-o-tphcm-20261225092058617.htm",
     "title_orig": "Giám đốc Sở Y tế thông tin ca ghép tim trẻ em xuyên Việt đầu tiên ở TPHCM"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/sang-nay-lan-dau-tien-benh-vien-nhi-dong-thanh-pho-ghep-tim-thanh-cong-cho-benh-nhi-13-tuoi-100261225093827016.htm",
+    "title_orig": "Sáng nay, lần đầu tiên Bệnh viện Nhi đồng Thành phố ghép tim thành công cho bệnh nhi 13 tuổi"
    }
   ],
   "focus": false,
@@ -180,7 +765,13 @@
    "Bộ Công an"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/de-xuat-va-cham-xe-nhe-khong-bao-cong-an-bao-hiem-co-chi-tra-khi-khong-co-bien-ban-10026122415471765.htm",
+    "title_orig": "Đề xuất va chạm xe nhẹ không báo công an: Bảo hiểm có chi trả khi không có biên bản?"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -640,7 +1231,13 @@
    "đề nghị truy tố"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/cuu-bi-thu-tinh-binh-duong-cu-nhan-418000-usd-va-233-ti-dong-tu-nu-dai-gia-dia-oc-pham-thi-huong-100261225094415391.htm",
+    "title_orig": "Cựu bí thư tỉnh Bình Dương cũ nhận 418.000 USD và 2,33 tỉ đồng từ nữ 'đại gia địa ốc' Phạm Thị Hường"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -971,6 +1568,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDT0DVCVDTUTFK01WM.html?ref=rss",
     "title_orig": "在日米軍への「思いやり予算」、大幅増で合意 年度平均3320億円"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+    "title_orig": "Japan agrees record $10 bln in US troop hosting payment"
    }
   ],
   "focus": false,
@@ -982,6 +1584,57 @@
    "url": "http://www.asahi.com/articles/ASVDT0DVCVDTUTFK01WM.html?ref=rss"
   },
   "image_small": "https://imgopt.asahi.com/ogp/AS20261225001491_comm.jpg",
+  "publisher": null
+ },
+ {
+  "id": "2e7caa166e849fe2",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-25T01:28:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Trump questions suspected Russian sabotage behind Serbia blasts",
+  "title_vi": "Ông Trump nghi ngờ giả thuyết Nga phá hoại gây ra các vụ nổ ở Serbia",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Tổng thống Mỹ Donald Trump tỏ ý hoài nghi về nghi vấn Nga phá hoại đứng sau các vụ nổ ở Serbia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Nga",
+   "Serbia",
+   "vụ nổ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ nổ nhà máy Serbia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ec9b1f78727b3ab4",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEdCY2kyUXlVaEVibWEzX2dncV9EdVBWTkl6UlA3LWFQdHJvdU91YTZvczNSTkFpN0pCaG1hb3FBS0U3TTFoaFFkdko5TFp4SUc2WFA4Yl9MeWY4d3ktY1hYLW10RFNILTNab0hVMDlEQkRXZmpUOXVCZk50MWJ2RFYza0tkS3dwZUVGZzFTSGFNeDZUTl9xX1BzbDE?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-25T01:26:00+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
+  "title_vi": "Lãi suất thế chấp 30 năm tại Mỹ nhích lên 7,21%",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026 (giờ Việt Nam), lãi suất trung bình của khoản vay mua nhà kỳ hạn 30 năm tại Mỹ tuần này nhích lên 7,21%. Mức này tiếp tục là rào cản đối với người mua nhà.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Mỹ",
+   "lãi suất thế chấp",
+   "bất động sản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -1290,7 +1943,13 @@
    "Bộ Y tế"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/mers-cov-co-the-gay-ra-dai-dich-nhu-covid-19-hay-khong-post1156697.vnp",
+    "title_orig": "MERS-CoV có thể gây ra đại dịch như Covid-19 hay không?"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1492,6 +2151,31 @@
   "publisher": null
  },
  {
+  "id": "e38b1c2c5cdc158f",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T00:30:13+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+  "title_vi": "Nhật Bản lên kế hoạch chi 2,3 tỷ USD thúc đẩy đất hiếm tại đảo xa ở Thái Bình Dương",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Nhật Bản lên kế hoạch đầu tư 2,3 tỷ USD để thúc đẩy phát triển đất hiếm tại một hòn đảo xa xôi ở Thái Bình Dương.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "đất hiếm",
+   "Thái Bình Dương"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "00f205e8dd341edb",
   "url": "https://dantri.com.vn/the-gioi/iran-canh-bao-dap-tra-khong-gioi-han-20261225072659974.htm",
   "source_id": "dantri",
@@ -1572,6 +2256,32 @@
   "publisher": null
  },
  {
+  "id": "b4f94f99cd634acb",
+  "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-25T00:22:28+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+  "title_vi": "Bà Sheikh Hasina tuyên bố sắp về nước, người dân Bangladesh lo bạo lực",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 năm 2026 của BBC, cựu Thủ tướng Bangladesh Sheikh Hasina khẳng định sẽ về nước trong khoảng từ ngày 25 đến 27 tháng 12. Bà đã bị một tòa án Bangladesh tuyên án tử hình vì tội ác chống lại loài người, và chính quyền cam kết bắt giữ bà ngay khi đến nơi. Bà chạy sang Ấn Độ hai năm trước, sau cuộc trấn áp biểu tình mà Liên Hợp Quốc ước tính khiến tới 1.400 người thiệt mạng. Nhiều người lo bất ổn lan rộng nếu bà trở về, khi ít nhất 9 người đã chết trong các vụ đụng độ ở Gopalganj và Madharipur vào tuần trước thời điểm đăng tin.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sheikh Hasina",
+   "Bangladesh",
+   "Awami League",
+   "án tử hình"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Bangladesh",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "f07e9c3ca160f208",
   "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc-zh",
@@ -1586,6 +2296,31 @@
    "mang thai hộ",
    "lệnh cấm",
    "thụ tinh ống nghiệm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f4ccd2a2c079b98e",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzdWclU2UFVaTkNYUHBBMDZTZ3k5N2hISlpTa19ib0tDMDFpVUxIUE95eFNONWJuZnk2NEFuZDdrZFpmdWFMek9xUGxucnUxckJ0R2swMnFyY0tSVjRWdUJvcERjelczMWt6NU5VbXNKUFJOYWFCaHg5VllRR3VYdVhLUFdIVlc0NnBaRFhseGdUWkp6NVdpcGNaSzQ2Q0tzbWVHOGtLQndVVm42bm03c3EwTkFQZ00?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T00:18:32+00:00",
+  "fetched_at": "2026-12-25T04:27:51.605906+00:00",
+  "title_orig": "Australia's east coast battered by rare Christmas Day storms",
+  "title_vi": "Bờ đông Australia hứng bão hiếm gặp đúng ngày Giáng sinh",
+  "summary_vi": "Ngày 25 tháng 12 năm 2026, bờ đông Australia hứng chịu những cơn bão hiếm gặp đúng dịp Giáng sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Australia",
+   "bão",
+   "Giáng sinh"
   ],
   "importance": 5,
   "related": [],
@@ -2607,6 +3342,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/tong-thong-trump-se-ky-du-luat-siet-kiem-soat-xuat-khau-chip-ai-sang-trung-quoc-post1156666.vnp",
     "title_orig": "Tổng thống Trump sẽ ký dự luật siết kiểm soát xuất khẩu chip AI sang Trung Quốc"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/economy/2240957",
+    "title_orig": "Tightening of US controls on chip exports to undermine economic order — Chinese embassy"
    }
   ],
   "focus": false,
@@ -2830,6 +3570,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2240929",
     "title_orig": "S-400 components ready for being supplied to Indonesia from Turkey — portal"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/tho-nhi-ky-sap-chuyen-to-hop-s-400-cho-indonesia-5159981.html",
+    "title_orig": "Thổ Nhĩ Kỳ sắp 'chuyển tổ hợp S-400 cho Indonesia'"
    }
   ],
   "focus": false,
@@ -2949,6 +3694,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oNTdaTWsweVRrckFqSGZHcTY1bWo1VGpMRFZia1FWWXpEb0NwVmJvbjhTeXhkNEIxbmw3MGswd285aE1DTVNiaU43Ym5MSlR3X0hmS1MwQm9IQQ?oc=5",
     "title_orig": "Japan gov't approves record 151 tril. yen budget, tax cut funding unclear"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5",
+    "title_orig": "Japan's record budget rides tax windfall, but long-term fiscal risks loom"
    }
   ],
   "focus": false,
@@ -3535,6 +4285,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
     "title_orig": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+    "title_orig": "Cars swept away by flash floods in DR Congo amid deadly torrential rains"
    }
   ],
   "focus": false,
@@ -3699,7 +4454,13 @@
    "giám sát liên bang"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/ceo-openai-canh-bao-nguy-co-ai-vuot-tam-kiem-soat-keu-goi-my-can-thiep-185261225104553002.htm",
+    "title_orig": "CEO OpenAI cảnh báo nguy cơ AI vượt tầm kiểm soát, kêu gọi Mỹ can thiệp"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
