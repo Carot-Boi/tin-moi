@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-25T01:27:26.590981+00:00",
+ "updated_at": "2026-12-25T02:27:26.361834+00:00",
  "run": {
-  "fetched": 425,
-  "new": 70,
-  "ranked": 70,
-  "selected": 21,
-  "summarized": 21,
+  "fetched": 485,
+  "new": 125,
+  "ranked": 125,
+  "selected": 29,
+  "summarized": 29,
   "provider": "claude_cli",
   "source_errors": 0,
-  "merged_into_existing": 6,
-  "images": 8,
+  "merged_into_existing": 3,
+  "images": 15,
   "podcasts": [],
-  "duration_s": 78.7
+  "duration_s": 117.9
  },
  "source_status": {
   "vnexpress": {
@@ -127,6 +127,22 @@
    "error": null
   },
   "oilprice": {
+   "count": 15,
+   "error": null
+  },
+  "coin68": {
+   "count": 15,
+   "error": null
+  },
+  "cointelegraph": {
+   "count": 15,
+   "error": null
+  },
+  "theblock": {
+   "count": 15,
+   "error": null
+  },
+  "giavang-vn": {
    "count": 15,
    "error": null
   }
