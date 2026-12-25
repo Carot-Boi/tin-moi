@@ -432,7 +432,7 @@
     const bar = sjcBar();
     if (bar) cell("Vàng SJC (triệu)", fmtNum(bar.sell / 1e6, 1), sjcChange(bar), 1, `#/muc/${MONEY}`);
     live("Bitcoin (USD)", "BTC", `#/muc/${MONEY}`);
-    if (m.fx) cell("USD bán ra", fmtNum(m.fx.sell), null);
+    if (m.fx) cell("USD Vietcombank", fmtNum(m.fx.sell), null);
     return cells.length ? h("div.strip", { role: "group", "aria-label": "Giá xăng dầu, vàng, Bitcoin và tỷ giá" }, cells) : null;
   }
 
@@ -995,7 +995,7 @@
     box.append(...(hasRetail ? [h("p.market-sub", null, `Đồng mỗi lít hoặc kg, áp dụng từ ${fmtTime(r.effective)} ngày ${fmtDM(r.effective)}`), h("div.tiles", null, r.items.map((it) => tile(short(it.name), fmtNum(it.price), it.change)))] : []),
       more,
       h("div.world", null, h("div.market-head", null, h("h3", null, "Dầu thô trên sàn điện tử"), liveStatus("BZ")),
-        h("div.tiles.tiles-3", null, liveTile("Brent", "BZ", crudeAlt("brent")), liveTile("WTI", "CL", crudeAlt("wti")), m.fx ? tile("USD bán ra", fmtNum(m.fx.sell), null) : null),
+        h("div.tiles.tiles-3", null, liveTile("Brent", "BZ", crudeAlt("brent")), liveTile("WTI", "CL", crudeAlt("wti")), m.fx ? h("div.tile", null, h("span", null, "USD Vietcombank"), h("b.num", null, fmtNum(m.fx.sell)), h("small.muted", null, "bán ra")) : null),
         compareTable([["BZ", "Brent"], ["CL", "WTI"]], ["binance", "okx", "bybit"]),
         h("details.market-more", { ontoggle: (e) => { if (e.target.open && !e.target.dataset.done) { e.target.dataset.done = 1; e.target.append(h("div.market-grid", null, liveChart("BZ", "Dầu Brent", 2), liveChart("CL", "Dầu WTI", 2)),
           h("p.muted.small.market-src", null, "USD/thùng. Đây là hợp đồng vĩnh cửu trên sàn điện tử, chạy 24/7 cả ngày nghỉ, có thể lệch nhẹ so với giá đóng cửa của sàn ICE và NYMEX.")); } } },
