@@ -266,10 +266,10 @@
   }
  },
  "fx": {
-  "buy": 25740.0,
-  "transfer": 25770.0,
-  "sell": 26150.0,
-  "as_of": "12/25/2026 9:23:09 AM"
+  "buy": 25700.0,
+  "transfer": 25730.0,
+  "sell": 26110.0,
+  "as_of": "12/25/2026 9:49:39 AM"
  },
  "next_cycle": "2026-12-31",
  "sources": {
@@ -277,7 +277,7 @@
   "fx": "Vietcombank",
   "retail": "thông báo của Bộ Công Thương, hoặc bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-25T02:27:26.361834+00:00",
+ "updated_at": "2026-12-25T03:00:57.865646+00:00",
  "retail": {
   "effective": "2026-12-24T15:00:00+07:00",
   "items": [
@@ -821,21 +821,6 @@
   }
  ],
  "gold": {
-  "sjc": {
-   "as_of": "08:39 25/12/2026",
-   "items": [
-    {
-     "name": "Vàng miếng SJC",
-     "buy": 131500000,
-     "sell": 135500000
-    },
-    {
-     "name": "Vàng nhẫn SJC 99,99%",
-     "buy": 131300000,
-     "sell": 135300000
-    }
-   ]
-  },
   "pnj": {
    "as_of": "25/12/2026 08:43:08",
    "items": [
