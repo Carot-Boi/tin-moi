@@ -863,7 +863,13 @@
    "an ninh mạng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/cho-vay-qua-app-voi-lai-suat-toi-2000-nam-boc-tran-duong-day-tin-dung-den-nghin-ti-185261225213621952.htm",
+    "title_orig": "Cho vay qua app với lãi suất tới 2.000%/năm: Bóc trần đường dây tín dụng đen nghìn tỉ"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -4482,6 +4488,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/de-nghi-truy-to-loat-cuu-lanh-dao-tinh-binh-duong-cu-trong-vu-phu-hong-thinh-185261225112051841.htm",
     "title_orig": "Đề nghị truy tố loạt cựu lãnh đạo tỉnh Bình Dương cũ trong vụ Phú Hồng Thịnh"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/cuu-bi-thu-binh-duong-tran-van-nam-bi-cao-buoc-uu-ai-doanh-nghiep-than-quen-5160105.html",
+    "title_orig": "Cựu Bí thư Bình Dương Trần Văn Nam bị cáo buộc 'ưu ái' doanh nghiệp thân quen"
    }
   ],
   "focus": false,
@@ -5606,6 +5617,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
     "title_orig": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTllxLUFPcjUtdUlfdHkyenVkdzBwRVd2Nk9NRThjb3hQSkxzSFRRYmt6R2dLdHhWYkI2U2pUMlhhM0lrTzBUUFRoMjVDeG83S21xWTlNamZ6T0xEOVNyWmJGamVnYTNZS2xOVHVFMzNEOExCOGFZZ0FNejlqTDZsVlg3VElZMmlEN0l5WU1nbWhhT1VnR3c?oc=5",
+    "title_orig": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks"
    }
   ],
   "focus": false,

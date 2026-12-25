@@ -1,5 +1,551 @@
 [
  {
+  "id": "52f1c8546a65dabc",
+  "url": "https://thanhnien.vn/sua-he-thong-lam-mat-giua-khong-gian-185261225205223086.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T22:26:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Sửa hệ thống làm mát giữa không gian",
+  "title_vi": "Phi hành gia ra ngoài Trạm vũ trụ quốc tế sửa hệ thống làm mát",
+  "summary_vi": "Ngày 24 tháng 12, phi hành gia Anil Menon của NASA và Joshua Kutryk người Canada đã ra ngoài Trạm vũ trụ quốc tế hơn 6 giờ để sửa một trong hai hệ thống làm mát bên ngoài bị hỏng. Họ tháo được 2 trong 4 đường ống khỏi máy bơm hỏng, hai đường còn lại chưa tháo được do một thanh nẹp bị kẹt. NASA cho biết cả 7 người trên trạm vẫn an toàn, và cần thêm hơn một chuyến đi bộ ngoài không gian mới thay xong thiết bị.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trạm vũ trụ quốc tế",
+   "NASA",
+   "đi bộ ngoài không gian",
+   "hệ thống làm mát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d641aa3fbebdb68b",
+  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-25T22:23:34+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+  "title_vi": "Kết thúc lệnh ngừng bắn Giáng sinh giữa Nga và Ukraine",
+  "summary_vi": "Lệnh ngừng bắn Giáng sinh kéo dài hai ngày giữa Nga và Ukraine đã kết thúc lúc 21 giờ 01 ngày 25 tháng 12 theo giờ GMT, tức rạng sáng 26 tháng 12 giờ Việt Nam. Hai bên không ghi nhận cuộc tập kích lớn nào, nhưng cáo buộc nhau vi phạm nhiều lần: Nga nói Ukraine vi phạm 3.210 lần trong 24 giờ, còn Ukraine ghi nhận hơn 1.300 vi phạm của Nga trong hai ngày. Đây là lệnh đầu tiên trong ba đợt ngừng bắn do Mỹ làm trung gian, gồm Giáng sinh, Năm mới và Giáng sinh Chính thống giáo ngày 7 tháng 1. Moscow đã từ chối đề nghị của Kiev và các đồng minh về một lệnh ngừng bắn liên tục giữa hai dịp Giáng sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn Giáng sinh",
+   "Mỹ"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-48-hour-christmas-ceasefire-with-russia-comes-to-an-end/live-80289926?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine: 48-hour Christmas ceasefire with Russia comes to an end"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/defense/2241419",
+    "title_orig": "Christmas truce announced by Russian president ends"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+    "title_orig": "Ukrainians fear renewed attacks as Christmas ceasefire ends"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-a-quelques-heures-de-la-fin-de-la-treve-l-ukraine-denonce-des-attaques-russes_6823647_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : la trêve de quarante-huit heures à l’occasion de Noël a pris fin"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862#ref=rss",
+    "title_orig": "Ukraine-Krieg: Weihnachts-Waffenruhe offiziell beendet"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
+    "title_orig": "Tregua de Navidad en Ucrania: “Es la primera vez que veo un árbol iluminado”"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": "BBC (Anh) nhấn mạnh không có cuộc tập kích lớn, hai bên cáo buộc nhau vi phạm và lệnh ngừng bắn do Mỹ làm trung gian, trong khi tiêu đề của TASS (Nga) gọi đây là lệnh ngừng bắn do Tổng thống Nga công bố. DW và Der Spiegel (Đức) cùng Le Monde (Pháp) chủ yếu đưa tin lệnh ngừng bắn đã kết thúc. Al Jazeera (Qatar) tập trung vào nỗi lo của người Ukraine về các đợt tấn công trở lại, còn El País (Tây Ban Nha) khai thác góc độ đời sống với lời kể về lần đầu nhìn thấy cây thông được thắp sáng.",
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261226/1497355.jpg",
+  "image_by": {
+   "source_id": "tass",
+   "url": "https://tass.com/defense/2241419"
+  },
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6466c9b63152f837",
+  "url": "https://www.vietnamplus.vn/chinh-phu-ban-hanh-chinh-sach-dac-thu-nham-thao-go-kho-khan-cho-nguoi-nop-thue-post1156825.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T22:22:31+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Chính phủ ban hành chính sách đặc thù nhằm tháo gỡ khó khăn cho người nộp thuế",
+  "title_vi": "Chính phủ ban hành chính sách đặc thù tháo gỡ khó khăn cho người nộp thuế",
+  "summary_vi": "Ngày 25 tháng 12, Chính phủ ban hành Nghị quyết 51 năm 2026 về chính sách thuế đặc thù, có hiệu lực từ ngày ký đến hết ngày 30 tháng 6 năm 2028. Nghị quyết gồm năm nhóm chính sách liên quan đến hồ sơ khai thuế và hóa đơn, mức phạt tiền, mã số thuế tồn đọng và tạm hoãn xuất cảnh. Hộ và cá nhân kinh doanh nộp thuế khoán thuộc diện áp dụng không bị phạt vi phạm thủ tục thuế, còn hộ nộp theo kê khai chỉ chịu 15% mức phạt quy định. Mã số thuế tồn đọng từ đủ 10 năm trở lên sẽ được chấm dứt hiệu lực nếu đáp ứng các điều kiện, trong đó có không còn nợ thuế.",
+  "category": "kinh-te",
+  "keywords": [
+   "Chính phủ",
+   "thuế",
+   "Nghị quyết 51",
+   "tạm hoãn xuất cảnh",
+   "mã số thuế"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqfSucpnBwns-lyx6COZojjUZRAPcLFwTik0Aq60S2waLGTR5csC_dfct1BqXHfn2w/khach-bay-noi-bai.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/UgzqAxPCwnUSi929yUMYvdGRY_5B6H7xeTfjVcOvffyc26nNnY0zQMaiduJ_O9Xz/khach-bay-noi-bai.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "d2a3e8ee2b3263e0",
+  "url": "https://tass.com/world/2241423",
+  "source_id": "tass",
+  "published_at": "2026-12-25T22:17:42+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Iraq-based militia says it attacked US base in Kuwait",
+  "title_vi": "Nhóm vũ trang ở Iraq tuyên bố tấn công căn cứ Mỹ tại Kuwait",
+  "summary_vi": "Nhóm vũ trang dòng Shiite Kataib Hezbollah ở Iraq tuyên bố đã tấn công một căn cứ Mỹ tại Kuwait vào ngày 24 tháng 12. Nhóm này nói đây là hành động đáp trả vụ tấn công một phương tiện ở tỉnh Dhi Qar của Iraq, mà theo họ được phát động từ chính căn cứ đó. Ngày 21 tháng 12, bốn người, trong đó có ba công dân Iran, thiệt mạng khi một chiếc xe bốc cháy trên đường cao tốc Baghdad – Basra thuộc tỉnh này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kataib Hezbollah",
+   "Iraq",
+   "Kuwait",
+   "căn cứ Mỹ"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
+    "title_orig": "Un groupe irakien pro-Iran revendique l’attaque menée jeudi au Koweït"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6b16a9e089ef84fe",
+  "url": "https://thanhnien.vn/nhieu-ho-o-rung-amazon-kho-can-vi-el-nino-185261225205945101.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T22:15:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Nhiều hồ ở rừng Amazon khô cạn vì El Nino",
+  "title_vi": "Nhiều hồ ở rừng Amazon khô cạn vì El Nino",
+  "summary_vi": "Ngày 24 tháng 12, hãng tin Reuters đưa tin nắng nóng và hạn hán kéo dài, một phần do El Nino, đang làm cạn nhiều hồ trong rừng Amazon ở Brazil. Hồ Lago Grande de Monte Alegre, rộng hơn 800 kilômét vuông, đã mất 70% diện tích. Nghiên cứu trên 572 hồ ở trung tâm Amazon cho thấy hơn một phần năm số hồ mất từ 50% diện tích trở lên. Tại Philippines, thiệt hại nông nghiệp do đợt El Nino này ước tính lên đến 11 tỉ peso, khoảng 172 triệu USD.",
+  "category": "the-gioi",
+  "keywords": [
+   "El Nino",
+   "Amazon",
+   "Brazil",
+   "hạn hán",
+   "Philippines"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a628ff4dbe3d4598",
+  "url": "https://thanhnien.vn/tphcm-du-kien-khoi-cong-cung-luc-3-tuyen-metro-vao-ngay-412027-185261225170317939.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T22:13:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro vào ngày 4.1.2027",
+  "title_vi": "TP.HCM dự kiến khởi công cùng lúc 3 tuyến metro ngày 4/1/2027",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 năm 2026, TP.HCM dự kiến khởi công cùng lúc ba dự án metro vào ngày 4 tháng 1 năm 2027. Ba dự án gồm tuyến số 1 từ thành phố mới Bình Dương đến Suối Tiên, tuyến số 2 Thủ Dầu Một – TP.HCM, và giai đoạn 1 tuyến số 6 từ sân bay Tân Sơn Nhất đến Phú Hữu. Thành phố phấn đấu thi công cả ba trong quý 3 năm 2027, sau khi đáp ứng đủ điều kiện. Vướng mắc chủ yếu hiện nay là giải phóng mặt bằng, di dời hạ tầng, tổ chức giao thông, đồng bộ công nghệ và phương án đi qua khu vực sân bay Tân Sơn Nhất.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "metro",
+   "sân bay Tân Sơn Nhất",
+   "đường sắt đô thị"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/phuong-tam-binh-giao-dat-metro-so-2-1798192775473304162320-0-61-1242-2048-crop-1798192992633251372966.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/25/phuong-tam-binh-giao-dat-metro-so-2-1798192775473304162320-0-61-1242-2048-crop-1798192992633251372966.jpg",
+  "publisher": null
+ },
+ {
+  "id": "13c9cdfc571540fe",
+  "url": "https://thanhnien.vn/loat-diem-nong-ket-xe-o-tphcm-dip-tet-2027-di-qua-nhung-khu-vuc-nay-can-luu-y-185261225150951887.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T22:12:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Loạt 'điểm nóng' kẹt xe ở TP.HCM dịp Tết 2027: Đi qua những khu vực này cần lưu ý",
+  "title_vi": "TP.HCM: Cảnh báo các điểm nóng kẹt xe dịp Tết Đinh Mùi 2027",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, áp lực giao thông cuối năm tại TP.HCM tăng cao do nhu cầu đi lại và việc thi công tuyến metro số 2. Trước Tết Đinh Mùi 2027, cảnh sát giao thông đã chỉ ra loạt điểm nóng ùn tắc và thí điểm 6 tổ công tác liên ngành để điều tiết, ứng phó.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "kẹt xe",
+   "Tết Đinh Mùi 2027",
+   "cảnh sát giao thông",
+   "metro số 2"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/avatar1798200635840-1798200636816761972870.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/25/avatar1798200635840-1798200636816761972870.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "494b80f45ea0a240",
+  "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+  "source_id": "france24",
+  "published_at": "2026-12-25T22:07:57+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+  "title_vi": "Pakistan đình chỉ hoạt động của đài Al Jazeera, đài này phản đối",
+  "summary_vi": "Ngày 25 tháng 12, Pakistan dừng hoạt động của đài Al Jazeera, đóng văn phòng tại Islamabad. Đài của Qatar lên án mạnh mẽ, gọi đây là bước leo thang nghiêm trọng làm tổn hại tự do báo chí và yêu cầu hủy lệnh cấm ngay. Bộ Thông tin Pakistan nói đài nhiều lần không nộp đủ giấy tờ và không đáp ứng yêu cầu để tiếp tục hoạt động. Bộ này cũng chỉ trích cách Al Jazeera đưa tin về vụ tấn công chết người vào một dự án khai mỏ trong tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "Al Jazeera",
+   "tự do báo chí",
+   "Islamabad"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "title_orig": "Pakistan shuts Al Jazeera bureau in Islamabad"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaG5Jcnl5UzBNQXJTdHNqeXlGMTExZHQ5WXZ4M19hT19XVXkzbFFxdU1EOHlpRzFoRUo3VWhuTXNWVmFFUUYySDBkZW9tYjJIZUJfRTBlX28xZXlSMjRESkFfOWtCZ3JRZEFSOThtUmdqQWNIdHRCakRIUkNIRGxiczVNci1ySGxoZlpHbktWYmZtY2EzT0ZmdXZ5N1hiY1BKS1JYQlczeGVrY0xSREQtQWln?oc=5",
+    "title_orig": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "France 24 (Pháp) nêu cả hai phía: Al Jazeera coi đây là đòn leo thang chống tự do báo chí, còn chính phủ Pakistan viện dẫn giấy tờ và cách đưa tin về vụ tấn công. Al Jazeera (Qatar), bên trong cuộc, đặt tiêu đề rằng Pakistan đóng cửa văn phòng của đài tại Islamabad. AP (Mỹ) nhấn vào lý do là các vấn đề về quy định.",
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798227785.jpg?resize=1920%2C1080&quality=80",
+  "image_by": {
+   "source_id": "aljazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss"
+  },
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4c5ea8b64030e6c7",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcEZTcjJNdU0tU1BwU2ZiV093azJXckF4LVY2eGNOR3E0OGswaTNoUGY0aWM4RlRWRzNLWVd2TWJvTzByeTNFbzFIZjU2eUg2eWgwRUlUXzByUlZvY3ptZVBDMnYzRU5xRktnRjJlUnQxQUF3eTFrRm9TOHU5MHpHNXFvaWdVUVpxWDhjLWVrOTBFRGFYS1JTZVJfelFsb3VUTzk0Mmd4VXotWmpOUl9VXzd5MmoyNl9BS2x2WnhtOFdtZw?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-25T22:00:01+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Giá vàng hôm nay 26/12/2026: Giá vàng SJC BTMC BTMH PNJ DOJI, giá nhẫn 9999 và vàng quốc tế",
+  "title_vi": "Giá vàng ngày 26/12/2026: Vàng SJC, vàng nhẫn 9999 và vàng quốc tế",
+  "summary_vi": "Ngày 26 tháng 12 năm 2026, Báo Nghệ An cập nhật giá vàng SJC tại các thương hiệu trong nước, giá vàng nhẫn 9999 và giá vàng quốc tế.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "vàng nhẫn 9999",
+   "vàng quốc tế"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Nghệ An"
+ },
+ {
+  "id": "7628e92d30248594",
+  "url": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-25T22:00:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "World’s Largest Wind Farm Begins Operations in North Sea",
+  "title_vi": "Trang trại điện gió lớn nhất thế giới bắt đầu phát điện ở Biển Bắc",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, dự án điện gió ngoài khơi Hornsea 3, được mô tả là lớn nhất thế giới, đã phát những dòng điện đầu tiên ngoài khơi hạt Norfolk của Anh. Dự án do công ty Ørsted của Đan Mạch và các quỹ do Apollo quản lý đồng sở hữu. Khi vận hành đầy đủ với 197 tua-bin, trang trại có công suất 2,9 gigawatt, đủ cấp điện cho hơn 3,3 triệu hộ gia đình Anh. Sản lượng sẽ tăng dần khi có thêm tua-bin đi vào hoạt động.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hornsea 3",
+   "Ørsted",
+   "điện gió ngoài khơi",
+   "Anh",
+   "năng lượng tái tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "39d7a5d8a94a921a",
+  "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source_id": "cointelegraph",
+  "published_at": "2026-12-25T21:50:46+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+  "title_vi": "Launchnodes rút toàn bộ trình xác thực Ethereum của Lido sau sự cố bảo mật",
+  "summary_vi": "Ngày 25 tháng 12 (giờ quốc tế), Lido cho biết việc chuyển đổi sau sự cố bảo mật tại Launchnodes, đơn vị vận hành trình xác thực cho nền tảng này, sẽ mất khoảng 20 ngày. Launchnodes đã bắt đầu rút toàn bộ trình xác thực đang chạy cho Lido, phần lớn số Ether bị ảnh hưởng sẽ chuyển sang đơn vị khác. BlockPinned ước tính 1.164 trình xác thực, giữ khoảng 289 triệu USD Ether, đã ngừng hoạt động từ ngày 23 tháng 12, song Lido chưa xác nhận con số này. Tiền phạt và phần thưởng bị mất ước khoảng 48 Ether và có thể còn tăng.",
+  "category": "tien-so",
+  "keywords": [
+   "Lido",
+   "Launchnodes",
+   "Ethereum",
+   "sự cố bảo mật",
+   "staking"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "17dc57a9e88d0ef9",
+  "url": "https://tass.com/world/2241411",
+  "source_id": "tass",
+  "published_at": "2026-12-25T21:23:14+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Student List presidential candidate slams rumors of explosion in Serbia as ‘immoral’",
+  "title_vi": "Ứng viên tổng thống Serbia: Đồn đoán về vụ nổ nhà máy quốc phòng là vô đạo đức",
+  "summary_vi": "Theo tin ngày 25 tháng 12 của hãng TASS, ứng viên tổng thống Serbia Radomir Saicic cho rằng việc đồn đoán ai gây ra vụ nổ nhà máy quốc phòng ở Baric, gần Belgrade, là vô đạo đức khi điều tra chưa kết thúc. Ông nói với Reuters rằng nguyên nhân vụ nổ còn chưa được biết. Vụ nổ xảy ra sớm ngày 12 tháng 12, làm 20 người thiệt mạng. Quyền Bộ trưởng Quốc phòng Bratislav Gasic thừa nhận nguyên nhân có thể là phá hoại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Radomir Saicic",
+   "vụ nổ Baric",
+   "Nga",
+   "bầu cử tổng thống"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/serbien-praesidentschaftskandidat-radomir-saicic-warnt-nach-explosion-in-sprengstoffwerk-nahe-belgrad-vor-vorwuerfen-gegen-russland-a-add44133-81be-4ab3-84f9-0c650d062142#ref=rss",
+    "title_orig": "Serbien: Präsidentschaftskandidat Radomir Saicic warnt nach Explosion in Sprengstoffwerk nahe Belgrad vor Vorwürfen gegen Russland"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
+    "title_orig": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia"
+   }
+  ],
+  "focus": false,
+  "story": "Vụ nổ nhà máy Serbia",
+  "perspectives": "Ba báo đều đưa phát biểu của ông Saicic nhưng nhấn mạnh khác nhau ở tiêu đề. Reuters (Anh) gọi ông là ứng viên tổng thống dẫn đầu và nêu rõ ý còn quá sớm để đổ lỗi cho Nga. Der Spiegel (Đức) cũng tập trung vào việc ông cảnh báo trước những cáo buộc nhằm vào Nga. TASS (Nga) nêu bật việc ông gọi các đồn đoán là vô đạo đức, đồng thời nhắc rằng Moscow mong có cuộc điều tra khách quan và sẵn sàng tham gia.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "dc1c6a79e0f4e1d6",
+  "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-25T20:54:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+  "title_vi": "Sudan: Hai phe giao tranh gần biên giới Ethiopia, cùng tuyên bố thắng",
+  "summary_vi": "Ngày 25 tháng 12, quân đội Sudan và lực lượng bán quân sự Hỗ trợ Nhanh đụng độ gần biên giới Ethiopia, cả hai đều tuyên bố thắng nhưng chưa thể kiểm chứng độc lập. Pháo kích cũng trúng nhà dân và trạm xăng bên trong Ethiopia, một người dân cho biết thấy khoảng 50 dân thường bị thương tại bệnh viện. Sudan cáo buộc Ethiopia hậu thuẫn Lực lượng Hỗ trợ Nhanh và đề nghị Liên minh châu Phi cùng Liên đoàn Ả Rập họp khẩn. Ethiopia khẳng định trung lập và đề nghị đứng ra tổ chức hòa đàm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "Lực lượng Hỗ trợ Nhanh",
+   "nội chiến"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "5f0261c5d8748ab4",
+  "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+  "source_id": "france24",
+  "published_at": "2026-12-25T20:29:56+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+  "title_vi": "Wembanyama ghi 41 điểm, Spurs thắng Knicks trong trận tái đấu chung kết NBA",
+  "summary_vi": "Ngày 25 tháng 12 (giờ Mỹ), Victor Wembanyama ghi 41 điểm và có 13 lần bắt bóng bật bảng, giúp San Antonio Spurs thắng New York Knicks 93-91 tại Madison Square Garden. Đây là lần đầu hai đội gặp lại kể từ loạt chung kết NBA hồi tháng 6, khi Knicks giành chức vô địch. Phía Knicks, Jalen Brunson ghi 32 điểm, và đội đã thua trận thứ tư liên tiếp.",
+  "category": "the-thao",
+  "keywords": [
+   "Victor Wembanyama",
+   "San Antonio Spurs",
+   "New York Knicks",
+   "NBA"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWs0bjZtbW00TngtSUxLVVV0Zncxd3pMVWxMcTQyeHdOMzItR0x0V2ZCMmdmTVp3dUtHSkc3TUtLSWQ1cUIyVHlsODljZV82Y2RjZ0Zmd3FhaTZtNlg0WVUxNzlCS282Mks0dnQ0QXo2U1RzbEtNNGg0WnFFdjNid3QzM0pNVkFYMG5FcWYxNjRuS0VESVBIV1ZLZkhNMUVZOHh1VjZxMllZSUU?oc=5",
+    "title_orig": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "9a4bc1f736730cc2",
+  "url": "https://tass.com/world/2241395",
+  "source_id": "tass",
+  "published_at": "2026-12-25T20:24:33+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Ukraine receives $1.4 billion from World Bank — PM",
+  "title_vi": "Ukraine nhận hơn 1,4 tỷ USD từ Ngân hàng Thế giới",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của hãng thông tấn Nga TASS, Thủ tướng Ukraine Sergey Koretsky cho biết nước này đã nhận hơn 1,4 tỷ USD từ Ngân hàng Thế giới. Số tiền đã được chuyển vào ngân sách nhà nước để hỗ trợ giáo dục, y tế, bảo trợ xã hội và ngành đường sắt. Trong đó, khoản lớn nhất là 460 triệu USD nhằm duy trì vận tải hành khách và củng cố tài chính cho hệ thống đường sắt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Ngân hàng Thế giới",
+   "Sergey Koretsky",
+   "viện trợ tài chính"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f24a7744e4a77155",
+  "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-25T20:12:52+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+  "title_vi": "Ông Trump lại đe dọa Iran: Triển vọng chiến sự năm 2027 ra sao?",
+  "summary_vi": "Theo bài đăng ngày 26 tháng 12 (giờ Việt Nam) của Al Jazeera, ông Trump lại đe dọa Iran. Bài viết dự đoán triển vọng chiến sự năm 2027, trong đó có khả năng đột phá ngoại giao và thêm các tác động tiêu cực đến thương mại năng lượng toàn cầu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Iran",
+   "Mỹ",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e6dd620bffd20b3f",
+  "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-25T20:00:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+  "title_vi": "Nigeria đặt mục tiêu vừa mở rộng dầu khí, vừa phát triển năng lượng sạch",
+  "summary_vi": "Theo bài đăng ngày 26 tháng 12, Nigeria đang tăng dần sản lượng dầu khí, đồng thời theo đuổi mục tiêu dài hạn về năng lượng tái tạo. Nước này muốn thu hút 30 đến 50 tỷ USD đầu tư dầu khí ngoài khơi và đạt sản lượng 3 triệu thùng dầu mỗi ngày vào cuối thập kỷ. Chính phủ cũng đặt mục tiêu đến năm 2030 đưa toàn bộ dầu thô khai thác trong nước vào lọc tại chỗ. Trước đó, vào tháng 8, Tổng thống Bola Ahmed Tinubu đã ký lệnh ưu đãi thuế cho các dự án dầu khí nước sâu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nigeria",
+   "dầu khí",
+   "năng lượng tái tạo",
+   "Bola Tinubu",
+   "lọc dầu Dangote"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d95ebbe5e6960cd9",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-25T19:49:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+  "title_vi": "Trinidad và Tobago rút nhà ngoại giao khỏi Cuba vì lo ngại Mỹ can thiệp quân sự",
+  "summary_vi": "Theo tin của AP đăng ngày 26 tháng 12, Trinidad và Tobago rút các nhà ngoại giao của mình khỏi Cuba. Động thái này diễn ra giữa những lo ngại về khả năng Mỹ can thiệp quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trinidad và Tobago",
+   "Cuba",
+   "Mỹ",
+   "ngoại giao"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "288291611c8ec539",
   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
   "source_id": "nikkei",
@@ -119,7 +665,13 @@
    "Tổ chức Khí tượng Thế giới"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+    "title_orig": "Peru's mudslide death toll rises to more than 70, with scores still missing"
+   }
+  ],
   "focus": false,
   "story": "Hiện tượng El Nino",
   "perspectives": null,
@@ -213,6 +765,32 @@
   "publisher": null
  },
  {
+  "id": "bad2a96656d6c660",
+  "url": "https://tuoitre.vn/tin-tuc-sang-26-12-tphcm-mo-rong-dien-ho-tro-khi-van-dong-hien-dat-mo-hem-100261225223451818.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T18:29:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Tin tức sáng 26-12: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm",
+  "title_vi": "TP.HCM mở rộng diện hỗ trợ khi vận động người dân hiến đất, mở hẻm",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Ủy ban nhân dân TP.HCM đã ban hành văn bản triển khai phong trào vận động người dân hiến đất mở rộng đường, hẻm, trên nguyên tắc tự nguyện, tuyệt đối không ép buộc. Thành phố yêu cầu xem xét hỗ trợ thêm cho các hộ ở đầu hẻm. Cũng trong bản tin, ngày 25 tháng 12 tại Hà Nội, Cục Dân số trao giải các cuộc thi tìm hiểu chính sách dân số, với hơn 191.000 thí sinh đăng ký hợp lệ.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "hiến đất",
+   "mở hẻm",
+   "chính sách dân số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/hien-dat-1717217340488799294824-20-0-1025-1920-crop-17982124545111630805508.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/hien-dat-1717217340488799294824-20-0-1025-1920-crop-17982124545111630805508.jpg",
+  "publisher": null
+ },
+ {
   "id": "bdf0b726bcee2f9f",
   "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
   "source_id": "dw",
@@ -236,6 +814,33 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0f7bf9297c8be33f",
+  "url": "https://tuoitre.vn/mr-pips-shark-binh-va-170-bi-cao-khac-xin-giam-an-bo-me-mr-pips-xin-huong-an-treo-10026122523361698.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T18:26:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Mr Pips, Shark Bình và 170 bị cáo khác xin giảm án, bố mẹ Mr Pips xin hưởng án treo",
+  "title_vi": "Mr Pips, Shark Bình cùng nhiều bị cáo kháng cáo xin giảm án",
+  "summary_vi": "Tính đến hết ngày 25 tháng 12, Tòa án nhân dân TP Hà Nội nhận đơn kháng cáo của 176 trong số 188 bị cáo vụ lừa đảo đầu tư chứng khoán, ngoại hối liên quan Phó Đức Nam, tức Mr Pips. Sau khi hai người rút đơn, còn 174 bị cáo kháng cáo. Phó Đức Nam, người bị tuyên tù chung thân, và Nguyễn Hòa Bình, tức Shark Bình, bị tuyên 10 năm tù về tội rửa tiền, đều xin giảm nhẹ hình phạt. Bố mẹ Mr Pips xin hưởng án treo và đề nghị hoàn trả nhiều tài sản.",
+  "category": "thoi-su",
+  "keywords": [
+   "Mr Pips",
+   "Shark Bình",
+   "kháng cáo",
+   "rửa tiền",
+   "Hà Nội"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Mr Pips",
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/mr-pips-e-17947618351801049251129-19-151-304-696-crop-17982158180722067626370.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/mr-pips-e-17947618351801049251129-19-151-304-696-crop-17982158180722067626370.jpg",
   "publisher": null
  },
  {
@@ -291,6 +896,32 @@
   "publisher": null
  },
  {
+  "id": "6fe1603ee49de5a7",
+  "url": "https://tuoitre.vn/phe-chuan-khoi-to-dai-gia-nguyen-van-chien-o-hai-phong-ve-toi-tron-thue-100261225195220174.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-25T18:23:00+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Phê chuẩn khởi tố đại gia buôn lợn Nguyễn Văn Chiến ở Hải Phòng về tội trốn thuế",
+  "title_vi": "Khởi tố đại gia buôn lợn Nguyễn Văn Chiến ở Hải Phòng về tội trốn thuế",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Công an TP Hải Phòng đã khởi tố ông Nguyễn Văn Chiến, sinh năm 1977, để điều tra tội trốn thuế, và Viện kiểm sát đã phê chuẩn. Ông bị cáo buộc lập hộ kinh doanh, để doanh thu ngoài sổ sách nhằm che giấu. Số thuế bị trốn bước đầu xác định khoảng 8,7 tỉ đồng. Ông Chiến được biết đến là đại gia buôn lợn với biệt thự dát vàng và bộ sưu tập xe sang.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nguyễn Văn Chiến",
+   "Hải Phòng",
+   "trốn thuế",
+   "khởi tố"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/dai-gia-chien-2-17982029536491438797270-37-0-372-640-crop-17982030392191480365459.png",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/dai-gia-chien-2-17982029536491438797270-37-0-372-640-crop-17982030392191480365459.png",
+  "publisher": null
+ },
+ {
   "id": "873d6c47e8280702",
   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
   "source_id": "aljazeera",
@@ -337,6 +968,31 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c0faa4083212a9c2",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcVdfb2VxaVNrb09FNVlHNDRzQW1kbDE5V0NjeHFfVy1WUTdLRWp5WVNFN0x3WERmMTdWZFE2T0ZTX1BHcjRqeDB0eXp1aFFQSjRmY0RfYVR2TDA1Ukc4Z2dLUC15TnF6YWwxdkdkMFhsQ2p2SzlHQmt4dlllQ0JJUUFUU0pWYW9OVEFldzV1WGdrZVBFMnc?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-25T18:00:59+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+  "title_vi": "Đảng Dân chủ và Bộ Tư pháp Mỹ đấu khẩu quanh hồ sơ Epstein",
+  "summary_vi": "Ngày 24 tháng 12 (giờ Mỹ), đêm trước Giáng sinh, các nghị sĩ, chính khách Đảng Dân chủ và Bộ Tư pháp Mỹ lời qua tiếng lại trong cuộc tranh cãi về hồ sơ Epstein.",
+  "category": "the-gioi",
+  "keywords": [
+   "hồ sơ Epstein",
+   "Đảng Dân chủ",
+   "Bộ Tư pháp Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Hồ sơ Epstein",
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -574,6 +1230,32 @@
   "publisher": null
  },
  {
+  "id": "576cf745b0459ef5",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T16:35:43+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+  "title_vi": "Tin tặc đánh cắp dữ liệu thanh toán trong sự cố mạng tại công ty Nexi của Italy",
+  "summary_vi": "Theo tin của Reuters đăng ngày 25 tháng 12, tin tặc đã đánh cắp dữ liệu thanh toán trong một sự cố mạng tại công ty Nexi của Italy. Thông tin này được dẫn từ bài đăng trên blog của công ty.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nexi",
+   "Italy",
+   "tin tặc",
+   "dữ liệu thanh toán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "0757f2238684b1e8",
   "url": "https://tass.com/world/2241331",
   "source_id": "tass",
@@ -590,6 +1272,32 @@
    "quần đảo Kuril"
   ],
   "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ec3fcda53a8eace8",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T16:24:03+00:00",
+  "fetched_at": "2026-12-25T22:27:32.587452+00:00",
+  "title_orig": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+  "title_vi": "Nổ mỏ than ở Ấn Độ, ít nhất 5 công nhân thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của hãng Reuters, ít nhất 5 công nhân đã thiệt mạng trong một vụ nổ mỏ than ở bang Meghalaya, Ấn Độ. Thông tin này được Reuters dẫn lại từ truyền thông địa phương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ấn Độ",
+   "Meghalaya",
+   "nổ mỏ than",
+   "tai nạn lao động"
+  ],
+  "importance": 5,
   "related": [],
   "focus": false,
   "story": null,
