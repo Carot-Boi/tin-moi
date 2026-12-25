@@ -131,6 +131,10 @@
     if (!a._hay) Object.defineProperty(a, "_hay", { value: norm(`${a.title_vi} ${a.summary_vi || a.names} ${(a.keywords || []).join(" ")} ${a.title_orig} ${srcName(a)}`) });
     return a._hay;
   }
+  // Mục Tiền số & Vàng: tin xếp vào mục đó, thêm tin ở mục khác có nói rõ tiền số hoặc giá vàng
+  const MONEY = "tien-so";
+  const MONEY_RE = /\b(bitcoin|crypto|ethereum|stablecoin|blockchain|binance|coinbase|tien (ma hoa|so|dien tu|ao)|tai san (ma hoa|so)|gia vang|vang (mieng|nhan|sjc|the gioi)|thi truong vang)\b/;
+  function moneyHit(a) { return a.category === MONEY || MONEY_RE.test(norm(`${a.title_vi} ${(a.keywords || []).join(" ")}`)); }
   function watchHit(a) { return state.watch.find((k) => haystack(a).includes(norm(k))) || null; }
   function isNew(a) { return !!state.lastVisit && a.fetched_at > state.lastVisit; }
   const storyKey = (s) => (s || "").toLowerCase().replace(/[–—]/g, "-").split(/\s+/).join(" ");
@@ -262,6 +266,7 @@
     state.articles.forEach((a) => { counts[a.category] = (counts[a.category] || 0) + 1; });
     const out = [{ href: "#/tat-ca", label: "Mới nhất", n: state.articles.length }];
     if (focus().name) out.push({ href: "#/xang-dau", label: focus().name, n: state.articles.filter((a) => a.focus).length });
+    counts[MONEY] = state.articles.filter(moneyHit).length || 1; // luôn hiện: có bảng giá trực tiếp dù chưa có tin
     catOrder().forEach((k) => { if (counts[k]) out.push({ href: `#/muc/${k}`, label: catName(k), n: counts[k], cat: k }); });
     if ((state.data.stories || []).length) out.push({ href: "#/su-kien", label: "Dòng sự kiện", n: state.data.stories.length });
     return out;
@@ -332,7 +337,7 @@
     s.setAttribute("class", "drawing");
     s.setAttribute("aria-hidden", "true");
     const u = document.createElementNS(NS, "use");
-    const known = ["the-gioi", "thoi-su", "kinh-te", "tai-chinh", "cong-nghe", "khoa-hoc", "suc-khoe", "the-thao", "giai-tri"];
+    const known = ["the-gioi", "thoi-su", "kinh-te", "tai-chinh", "tien-so", "cong-nghe", "khoa-hoc", "suc-khoe", "the-thao", "giai-tri"];
     u.setAttribute("href", `minh-hoa.svg#${a.focus ? "xang-dau" : known.includes(a.category) ? a.category : "khac"}`);
     s.append(u);
     return s;
@@ -418,12 +423,17 @@
   function priceStrip() {
     const m = state.data.market || {};
     const cells = [];
-    const cell = (label, value, change, dec, unit = "") => cells.push(h("a.strip-cell", { href: "#/xang-dau" }, h("span", null, label),
-      h("b.num", null, value), change === null ? null : h(`small.num.${trendCls(change)}`, null, `${signed(change, dec)}${unit}`)));
+    const cell = (label, value, change, dec, href = "#/xang-dau") => cells.push(h("a.strip-cell", { href }, h("span", null, label),
+      h("b.num", null, value), change === null ? null : h(`small.num.${trendCls(change)}`, null, signed(change, dec))));
+    const live = (label, q, href, alt) => cells.push(h("a.strip-cell", { href }, h("span", null, label), liveNum(q, alt), livePct(q)));
     ((m.retail || {}).items || []).slice(0, 3).forEach((it) => cell(it.name.replace(/^Xăng |\s*0[,.]05S|-III/g, ""), fmtNum(it.price), it.change, 0));
-    ["brent", "wti"].forEach((k) => { const c = (m.crude || {})[k]; if (c) cell(`Dầu ${c.name}`, fmtNum(c.value, 2), c.change_pct, 1, "%"); });
+    live("Dầu Brent", "BZ", "#/xang-dau", crudeAlt("brent"));
+    live("Dầu WTI", "CL", "#/xang-dau", crudeAlt("wti"));
+    const bar = sjcBar();
+    if (bar) cell("Vàng SJC (triệu)", fmtNum(bar.sell / 1e6, 1), sjcChange(bar), 1, `#/muc/${MONEY}`);
+    live("Bitcoin (USD)", "BTC", `#/muc/${MONEY}`);
     if (m.fx) cell("USD bán ra", fmtNum(m.fx.sell), null);
-    return cells.length ? h("div.strip", { role: "group", "aria-label": "Giá xăng dầu và tỷ giá" }, cells) : null;
+    return cells.length ? h("div.strip", { role: "group", "aria-label": "Giá xăng dầu, vàng, Bitcoin và tỷ giá" }, cells) : null;
   }
 
   function podBox() {
@@ -566,7 +576,8 @@
   }
 
   const viewAll = () => listPage({ title: "Mới nhất", sort: "new", cat: true, days: true, rail: podBox() });
-  const viewCat = (k) => ((state.data.categories || {})[k] ? listPage({ title: catName(k), fav: k === "khac" ? null : k, lead: true, sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
+  const viewMoney = () => listPage({ title: catName(MONEY), fav: MONEY, sort: "new", cat: true, days: true, filter: moneyHit, top: moneyBoard() });
+  const viewCat = (k) => (k === MONEY ? viewMoney() : (state.data.categories || {})[k] ? listPage({ title: catName(k), fav: k === "khac" ? null : k, lead: true, sort: "hot", days: true, filter: (a) => a.category === k }) : viewLost());
   const viewNew = () => listPage({ title: "Tin bạn chưa xem", sub: "từ lần ghé trước", sort: "new", cat: true, filter: isNew, empty: "Bạn đã xem hết tin mới." });
   const viewFocus = () => listPage({ title: focus().name || "Theo dõi riêng", sort: "new", cat: true, days: true, filter: (a) => a.focus, top: marketBoard() });
   function viewLost() { return h("div.empty", null, "Không tìm thấy trang này.", h("br"), h("a.btn", { href: "#/" }, "Về trang nhất")); }
@@ -806,17 +817,18 @@
   function trendCls(n) { return n > 0 ? "up" : n < 0 ? "down" : "flat"; }
 
   // Đường giá 30 ngày (một chuỗi, một trục), rê chuột/chạm để xem giá từng ngày
-  function sparkline(c) {
+  // o: when (cách ghi thời điểm), span (độ dài), dec (số lẻ), unit
+  function sparkline(c, { when = fmtDM, span = `${(c.series || []).length} phiên`, dec = 2, unit = "USD/thùng" } = {}) {
     const pts = c.series || [];
     const box = h("div.spark");
     if (pts.length < 2) return box;
     const W = 220, H = 52, P = 5;
     const vals = pts.map((p) => p[1]);
-    const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+    const lo = Math.min(...vals), hi = Math.max(...vals), range = hi - lo || 1;
     const x = (i) => P + (i * (W - 2 * P)) / (pts.length - 1);
-    const y = (v) => H - P - ((v - lo) * (H - 2 * P)) / span;
+    const y = (v) => H - P - ((v - lo) * (H - 2 * P)) / range;
     const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v)); return e; };
-    const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Giá ${c.name} ${pts.length} phiên gần nhất: thấp nhất ${fmtNum(lo, 2)}, cao nhất ${fmtNum(hi, 2)} USD/thùng` });
+    const svg = mk("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Giá ${c.name} ${span} gần nhất: thấp nhất ${fmtNum(lo, dec)}, cao nhất ${fmtNum(hi, dec)} ${unit}` });
     const line = mk("polyline", { class: "spark-line", points: pts.map((p, i) => `${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ") });
     const guide = mk("line", { class: "spark-guide", y1: 0, y2: H });
     const dot = mk("circle", { class: "spark-dot", r: 4 });
@@ -827,9 +839,9 @@
       dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(v));
       guide.setAttribute("x1", x(i)); guide.setAttribute("x2", x(i));
       guide.style.opacity = i === pts.length - 1 ? 0 : 1;
-      tip.textContent = `${fmtDM(d)}: ${fmtNum(v, 2)} USD`;
+      tip.textContent = `${when(d)}: ${fmtNum(v, dec)} USD`;
     };
-    const reset = () => { show(pts.length - 1); tip.textContent = `${pts.length} phiên · thấp ${fmtNum(lo, 2)} · cao ${fmtNum(hi, 2)}`; };
+    const reset = () => { show(pts.length - 1); tip.textContent = `${span} · thấp ${fmtNum(lo, dec)} · cao ${fmtNum(hi, dec)}`; };
     svg.addEventListener("pointermove", (e) => {
       const r = svg.getBoundingClientRect();
       const i = Math.round(((e.clientX - r.left) / r.width * W - P) / ((W - 2 * P) / (pts.length - 1)));
@@ -839,6 +851,133 @@
     reset();
     box.append(svg, tip);
     return box;
+  }
+
+  /* ── Giá trực tiếp từ các sàn (gia.js) ── */
+  const decOf = (v) => (v >= 1000 ? 0 : v >= 1 ? 2 : 4);
+  // `alt`: số dự phòng khi mọi sàn đều không trả lời
+  const liveNum = (q, alt) => h("b.num", { "data-q": q, "data-alt": alt }, "…");
+  const livePct = (q) => h("small.num", { "data-q": q, "data-f": "pct" });
+  const liveStatus = (q) => h("p.live-status", { "data-live": q }, "Đang nối tới sàn…");
+  const crudeAlt = (k) => { const c = ((state.data.market || {}).crude || {})[k]; return c ? `${fmtNum(c.value, 2)} (${fmtDM(c.date)})` : null; };
+  const liveTile = (label, q, alt) => h("div.tile", null, h("span", null, label), liveNum(q, alt), livePct(q));
+  // Cùng một mã trên nhiều sàn
+  const compareTable = (rows, exs) => h("table.retail-table.cmp-table", null,
+    h("thead", null, h("tr", null, h("th", { scope: "col" }, "USD"), exs.map((e) => h("th", { scope: "col" }, GIA.EX[e].name)))),
+    h("tbody", null, rows.map(([k, name]) => h("tr", null, h("td", null, name), exs.map((e) => h("td.num", { "data-q": `${k}@${e}`, "data-alt": "–" }, "…"))))));
+  function liveChart(k, name, dec) {
+    const box = h("div.crude", null, h("div.crude-top", null, h("span.crude-name", null, name), h("span.muted.small", null, "7 ngày qua")));
+    const slot = h("div.spark-wait", null, "Đang tải biểu đồ…");
+    box.append(slot);
+    GIA.candles(k).then((pts) => slot.replaceWith(sparkline({ name, series: pts }, { when: (t) => fmtDateTime(new Date(t).toISOString()), span: "7 ngày", dec, unit: "USD" })))
+      .catch(() => { slot.textContent = "Chưa tải được biểu đồ."; });
+    return box;
+  }
+
+  function paintLive() {
+    $$("[data-q]").forEach((e) => {
+      const x = GIA.find(e.dataset.q), pct = e.dataset.f === "pct";
+      if (!x) { if (GIA.asked.has(e.dataset.q)) e.textContent = pct ? "" : e.dataset.alt || "–"; return; }
+      if (pct) {
+        e.className = `num ${x.pct === null ? "" : trendCls(+x.pct.toFixed(1))}`;
+        e.textContent = x.pct === null ? "" : `${signed(+x.pct.toFixed(1), 1)}%`;
+        return;
+      }
+      const was = +e.dataset.v || 0;
+      e.dataset.v = x.last;
+      e.textContent = fmtNum(x.last, decOf(x.last));
+      if (was && was !== x.last) { e.classList.remove("tick"); void e.offsetWidth; e.classList.add("tick"); } // nháy nhẹ khi giá đổi
+    });
+    $$("[data-live]").forEach((e) => {
+      const x = GIA.find(e.dataset.live), on = GIA.fresh(e.dataset.live);
+      if (!x && !GIA.asked.has(e.dataset.live)) return;
+      const at = x && new Date(x.at).toLocaleTimeString("vi-VN", { timeZone: TZ });
+      e.classList.toggle("on", on);
+      e.textContent = on ? `Trực tiếp từ sàn ${GIA.EX[x.ex].name}, lúc ${at}` : x ? `Mất kết nối với sàn, giá lúc ${at}` : "Chưa nối được tới sàn. Web tự thử lại.";
+    });
+    paintGold();
+  }
+
+  /* ── Vàng ── */
+  const OZ_PER_LUONG = 37.5 / 31.1034768; // 1 lượng = 37,5 g; 1 ounce = 31,1035 g
+  const goldNow = () => state.gold || (state.data.market || {}).gold || {};
+  const sjcBar = () => ((goldNow().sjc || {}).items || []).find((x) => x.name === "Vàng miếng SJC");
+  // tăng giảm giá bán ra so với hôm trước (triệu đồng/lượng)
+  function sjcChange(bar) {
+    const today = new Date().toLocaleDateString("en-CA", { timeZone: TZ });
+    const old = ((state.data.market || {}).gold_history || []).filter((d) => d[0] < today).pop();
+    return old ? +((bar.sell - old[2]) / 1e6).toFixed(1) : null;
+  }
+  function paintGold() {
+    const e = $("[data-gold-world]"), x = GIA.find("XAU"), fx = ((state.data.market || {}).fx || {}).sell, bar = sjcBar();
+    if (!e || !x || !fx) return;
+    const world = x.last * OZ_PER_LUONG * fx;
+    const gap = bar && (bar.sell - world) / 1e6;
+    e.textContent = `Quy đổi ${fmtNum(world / 1e6, 1)} triệu đồng/lượng theo tỷ giá Vietcombank, chưa tính thuế, phí.` +
+      (gap ? ` Vàng miếng SJC đang ${gap > 0 ? "cao" : "thấp"} hơn ${fmtNum(Math.abs(gap), 1)} triệu.` : "");
+  }
+  let goldAt = 0;
+  async function refreshGold(redraw) {
+    if (Date.now() - goldAt < 5 * 60 * 1000) return;
+    goldAt = Date.now();
+    const g = await GIA.gold();
+    if (g.sjc || g.pnj) { state.gold = { ...goldNow(), ...g }; redraw(); paintGold(); }
+  }
+  function goldTable() {
+    const g = goldNow();
+    const rows = ["sjc", "pnj"].flatMap((k) => (g[k] || {}).items || []);
+    if (!rows.length) return h("p.muted.small", null, "Chưa tải được giá vàng trong nước.");
+    const at = [["SJC", "https://sjc.com.vn/", g.sjc], ["PNJ", "https://www.pnj.com.vn/site/gia-vang", g.pnj]].filter((x) => x[2]);
+    return h("div", null, h("table.retail-table.gold-table", null,
+      h("thead", null, h("tr", null, ["Triệu đồng/lượng", "Mua vào", "Bán ra"].map((t) => h("th", { scope: "col" }, t)))),
+      h("tbody", null, rows.map((x) => h("tr", null, h("td", null, x.name), h("td.num", null, fmtNum(x.buy / 1e6, 1)), h("td.num", null, fmtNum(x.sell / 1e6, 1)))))),
+      h("p.muted.small.market-src", null, "Giá tại TP.HCM. ", at.flatMap(([n, url, x], i) => [i ? "; " : "", h("a", ext(url), n), ` cập nhật ${x.as_of}`]), "."));
+  }
+
+  function moneyBoard() {
+    const dom = h("div", null, goldTable());
+    const gold = h("section.market", { "aria-label": "Giá vàng" }, h("div.market-head", null, h("h2", null, "Giá vàng"), liveStatus("XAU")),
+      h("div.tiles", null, liveTile("Vàng thế giới (USD/ounce)", "XAU"), sjcTile()),
+      h("p.muted.small.gold-world", { "data-gold-world": true }), dom,
+      h("details.market-more", { ontoggle: (e) => { if (e.target.open && !e.target.dataset.done) { e.target.dataset.done = 1;
+        e.target.append(compareTable([["XAU", "Vàng"]], ["binance", "okx", "bybit"]), h("div.market-grid", null, liveChart("XAU", "Vàng thế giới", 0)),
+          h("p.muted.small.market-src", null, "Vàng thế giới là hợp đồng vĩnh cửu trên sàn điện tử, chạy 24/7, có thể lệch nhẹ so với giá giao ngay.")); GIA.start(); } } },
+        h("summary", null, "Giá từng sàn và biểu đồ vàng", icon("right"))));
+    function sjcTile() {
+      const bar = sjcBar(), ch = bar && sjcChange(bar);
+      return h("div.tile", null, h("span", null, "Vàng miếng SJC bán ra (triệu)"), h("b.num", null, bar ? fmtNum(bar.sell / 1e6, 1) : "–"),
+        ch === null || ch === undefined ? null : h(`small.num.${trendCls(ch)}`, null, signed(ch, 1)));
+    }
+    const coins = h("section.market", { "aria-label": "Giá tiền số" }, h("div.market-head", null, h("h2", null, "Giá tiền số"), liveStatus("BTC")),
+      h("table.retail-table.coin-table", null,
+        h("thead", null, h("tr", null, ["Đồng tiền", "Giá (USD)", "24 giờ"].map((t) => h("th", { scope: "col" }, t)))),
+        h("tbody", null, Object.entries(GIA.COINS).map(([k, name]) => h("tr", null, h("td", null, name, name === k ? null : h("span.muted.small", null, ` ${k}`)),
+          h("td.num", null, liveNum(k)), h("td.num", null, livePct(k)))))),
+      h("details.market-more", { ontoggle: (e) => { if (e.target.open && !e.target.dataset.done) { e.target.dataset.done = 1;
+        e.target.append(compareTable([["BTC", "Bitcoin"], ["ETH", "Ethereum"], ["SOL", "Solana"]], ["binance", "okx", "bybit", "coinbase"]),
+          h("div.market-grid", null, liveChart("BTC", "Bitcoin", 0), liveChart("ETH", "Ethereum", 0))); GIA.start(); } } },
+        h("summary", null, "So giá các sàn và biểu đồ", icon("right"))),
+      h("p.muted.small.market-src.money-note", null, "Giá giao ngay theo USDT, để tham khảo, không phải lời khuyên đầu tư."));
+    refreshGold(() => { dom.replaceChildren(goldTable()); $(".tiles", gold).lastChild.replaceWith(sjcTile()); });
+    return h("div.money", null, gold, coins);
+  }
+
+  // Giá thành phẩm thế giới bình quân mỗi kỳ, Bộ Công Thương ghi trong thông báo điều hành giá
+  function worldPrices(m) {
+    const hist = (m.retail_history || []).filter((x) => x.world), now = hist[0];
+    if (!now) return null;
+    const from = (m.retail_history || [])[(m.retail_history || []).indexOf(now) + 1];
+    const short = (n) => n.replace(/^Xăng |\s*0[,.]05S|\s*180CST/g, "");
+    const names = now.world.map((x) => x.name);
+    return h("div.world", null, h("h3", null, "Giá thành phẩm thế giới"),
+      h("p.market-sub", null, `USD/thùng (mazut: USD/tấn), bình quân ${from ? `từ ${fmtDM(from.effective)} đến ${fmtDM(now.effective)}` : `kỳ ${fmtDM(now.effective)}`}`),
+      h("div.tiles", null, now.world.map((x) => h("div.tile", null, h("span", null, short(x.name)), h("b.num", null, fmtNum(x.price, 2)), h(`small.num.${trendCls(x.change)}`, null, signed(x.change, 2))))),
+      h("details.market-more", null, h("summary", null, "Giá thành phẩm các kỳ trước", icon("right")),
+        h("table.retail-table.hist-table.world-table", null,
+          h("thead", null, h("tr", null, h("th", { scope: "col" }, "Kỳ"), names.map((n) => h("th", { scope: "col" }, short(n))))),
+          h("tbody", null, hist.map((x) => h("tr", null, h("td", null, x.url ? h("a", ext(x.url), fmtDM(x.effective)) : fmtDM(x.effective)),
+            names.map((n) => { const it = x.world.find((w) => w.name === n); return h("td.num", null, it ? fmtNum(it.price, n.includes("mazut") ? 0 : 1) : "–"); }))))),
+        h("p.muted.small.market-src", null, "Theo ", h("a", ext(now.url), "Bộ Công Thương"), ", cơ sở để tính giá bán lẻ trong nước.")));
   }
 
   function marketBoard() {
@@ -853,9 +992,15 @@
     const short = (n) => n.replace(/^Xăng |\s*0[,.]05S|-III|\s*180CST.*$/g, "");
     const tile = (label, value, change, unit) => h("div.tile", null, h("span", null, label), h("b.num", null, value), change === null ? null : h(`small.num.${trendCls(change)}`, null, unit ? `${signed(change, 1)}%` : signed(change)));
     const more = h("details.market-more", null, h("summary", null, "Bảng giá đầy đủ, biểu đồ và nguồn", icon("right")));
-    const C = m.crude || {};
     box.append(...(hasRetail ? [h("p.market-sub", null, `Đồng mỗi lít hoặc kg, áp dụng từ ${fmtTime(r.effective)} ngày ${fmtDM(r.effective)}`), h("div.tiles", null, r.items.map((it) => tile(short(it.name), fmtNum(it.price), it.change)))] : []),
-      h("div.tiles.tiles-3", null, ["brent", "wti"].filter((k) => C[k]).map((k) => tile(`Dầu ${C[k].name}`, fmtNum(C[k].value, 2), C[k].change_pct, "%")), m.fx ? tile("USD bán ra", fmtNum(m.fx.sell), null) : null), more);
+      more,
+      h("div.world", null, h("div.market-head", null, h("h3", null, "Dầu thô trên sàn điện tử"), liveStatus("BZ")),
+        h("div.tiles.tiles-3", null, liveTile("Brent", "BZ", crudeAlt("brent")), liveTile("WTI", "CL", crudeAlt("wti")), m.fx ? tile("USD bán ra", fmtNum(m.fx.sell), null) : null),
+        compareTable([["BZ", "Brent"], ["CL", "WTI"]], ["binance", "okx", "bybit"]),
+        h("details.market-more", { ontoggle: (e) => { if (e.target.open && !e.target.dataset.done) { e.target.dataset.done = 1; e.target.append(h("div.market-grid", null, liveChart("BZ", "Dầu Brent", 2), liveChart("CL", "Dầu WTI", 2)),
+          h("p.muted.small.market-src", null, "USD/thùng. Đây là hợp đồng vĩnh cửu trên sàn điện tử, chạy 24/7 cả ngày nghỉ, có thể lệch nhẹ so với giá đóng cửa của sàn ICE và NYMEX.")); } } },
+          h("summary", null, "Biểu đồ 7 ngày", icon("right")))),
+      worldPrices(m) || "");
     const wk = (state.data.digests || []).find((g) => g.kind === "weekly");
     if (wk) box.append(h("a.market-week", { href: `#/nghe/${wk.id}` }, icon("listen"), h("span", null, wk.title), icon("right")));
     if (!store.get(LS.push, []).includes("gia")) box.append(h("button.market-week", { type: "button", onclick: openNotify }, icon("bell"), h("span", null, "Báo cho tôi khi có giá mới"), icon("right")));
@@ -882,7 +1027,7 @@
       if (!c) return;
       const wk = c.week_change_pct;
       grid.append(h("div.crude", null,
-        h("div.crude-top", null, h("span.crude-name", null, `Dầu ${c.name}`), h("span.muted.small", null, `giá ngày ${fmtDM(c.date)}`)),
+        h("div.crude-top", null, h("span.crude-name", null, `Dầu ${c.name}`), h("span.muted.small", null, `giao ngay ${fmtDM(c.date)}`)),
         h("div.crude-val", null, h("b", null, fmtNum(c.value, 2)), h("span.muted.small", null, " USD/thùng")),
         h("div.crude-chg.small", null, h(`span.${trendCls(c.change)}`, null, `${signed(c.change, 2)} (${fmtNum(c.change_pct, 1)}%)`),
           wk === null || wk === undefined ? null : h("span.muted", null, ` · 7 ngày ${wk > 0 ? "+" : ""}${fmtNum(wk, 1)}%`)),
@@ -1326,6 +1471,7 @@
     syncNav();
     syncPlayer();
     highlightReading();
+    if ($("[data-q]")) { paintLive(); GIA.start(); }
     if (depth > 1) $("#view").focus({ preventScroll: true });
     if (mine.after) mine.after();
     window.scrollTo(0, fresh ? 0 : mine.vs.y || 0);
@@ -1538,7 +1684,8 @@
     }, { passive: true });
     ["touchmove", "wheel"].forEach((ev) => window.addEventListener(ev, () => { lastTouch = Date.now(); }, { passive: true }));
     $("#to-top").onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
-    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { syncWakeLock(); refresh(); refreshVoices(); } });
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { syncWakeLock(); refresh(); refreshVoices(); GIA.tick(true); } });
+    GIA.onChange = paintLive;
     setInterval(refreshVoices, 60 * 1000);
 
     loadLatest();

@@ -286,3 +286,42 @@
   url: https://oilprice.com/rss/main
   fulltext: true
   weight: 0.9   # chuyên trang thị trường dầu khí
+
+# ───────────── Chuyên mục Tiền số & Vàng ─────────────
+# Thêm ngày 2026-12-25. Loại: CoinDesk (chặn 429), Cointelegraph tiếng Việt (ngừng, 410), Tạp chí Bitcoin (RSS trống).
+- id: coin68
+  name: Coin68
+  country: VN
+  lang: vi
+  type: rss
+  url: https://coin68.com/rss/trang-chu.rss
+  fulltext: true
+  weight: 0.9
+
+- id: cointelegraph
+  name: Cointelegraph
+  country: US
+  lang: en
+  type: rss
+  url: https://cointelegraph.com/rss
+  fulltext: true
+  weight: 0.9
+
+- id: theblock
+  name: The Block
+  country: US
+  lang: en
+  type: rss
+  url: https://www.theblock.co/rss.xml
+  fulltext: false
+  weight: 0.9
+
+- id: giavang-vn
+  name: Báo Việt Nam (giá vàng)   # tên dự phòng; bình thường hiện tên báo thật nhờ multi: true
+  multi: true
+  country: VN
+  lang: vi
+  type: google_news
+  url: https://news.google.com/rss/search?q=%22gi%C3%A1+v%C3%A0ng%22+when:1d&hl=vi&gl=VN&ceid=VN:vi
+  fulltext: false
+  weight: 0.9

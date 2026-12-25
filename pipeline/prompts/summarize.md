@@ -8,7 +8,7 @@ Dưới đây là các bài báo (nhiều ngôn ngữ). Với MỖI bài, hãy v
   - Viết để có thể ĐỌC THÀNH TIẾNG trôi chảy: câu ngắn vừa phải, tránh ký hiệu lạ, tránh viết tắt khó đọc (lần đầu nhắc tổ chức nước ngoài thì ghi tên tiếng Việt hoặc giải thích ngắn).
   - Tên riêng nước ngoài giữ nguyên dạng Latin; tên tiếng Trung, Nhật, Hàn dùng cách gọi phổ biến trên báo chí Việt Nam nếu có.
   - Tiền tệ, số liệu giữ chính xác; có thể quy đổi gần đúng sang tiếng Việt dễ hiểu (ví dụ "2,5 tỷ USD").
-- `category`: một trong thoi-su (thời sự trong nước Việt Nam), the-gioi, kinh-te, tai-chinh, cong-nghe, khoa-hoc, suc-khoe, the-thao, giai-tri, khac.
+- `category`: một trong thoi-su (thời sự trong nước Việt Nam), the-gioi, kinh-te, tai-chinh, tien-so (tiền điện tử, blockchain và thị trường vàng), cong-nghe, khoa-hoc, suc-khoe, the-thao, giai-tri, khac.
 - `keywords`: 2–5 từ khoá tiếng Việt (tên người, tổ chức, địa danh, chủ đề chính).
 - `importance`: điểm 1–10 (giữ hoặc điều chỉnh điểm gợi ý sau khi đọc nội dung).
 - `story`: nếu bài thuộc một **dòng sự kiện kéo dài nhiều ngày** (chiến sự, xung đột, bầu cử, đàm phán thương mại, vụ án lớn, thiên tai đang diễn biến, kỳ điều hành giá xăng dầu, chính sách thuế quan…), ghi tên ngắn của dòng sự kiện đó, 2–6 chữ, ví dụ "Chiến sự Nga – Ukraine", "Thuế quan Mỹ", "Giá xăng dầu trong nước". **Ưu tiên dùng đúng nguyên văn một tên trong danh sách dòng sự kiện đang theo dõi bên dưới** nếu bài thuộc dòng đó. Tin đơn lẻ, không có diễn biến tiếp nối thì để chuỗi rỗng "".

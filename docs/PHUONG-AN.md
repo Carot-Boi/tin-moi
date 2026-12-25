@@ -161,7 +161,7 @@ Mỗi lần chạy (`python -m pipeline.main`):
 | ⑦ Save | Ghi `articles/<ngày>.json`, cập nhật `latest.json`, `seen.json`; dọn tin > 30 ngày khỏi `latest` | Python | Actions commit lại repo |
 | ⑧ Deploy | Copy `web/` + `data/` ra thư mục build, deploy lên Cloudflare Pages | `wrangler` | |
 
-**Chủ đề chuẩn** (cố định để giao diện lọc được): `thoi-su`, `the-gioi`, `kinh-te`, `tai-chinh`, `cong-nghe`, `khoa-hoc`, `suc-khoe`, `the-thao`, `giai-tri`, `khac`.
+**Chủ đề chuẩn** (cố định để giao diện lọc được): `thoi-su`, `the-gioi`, `kinh-te`, `tai-chinh`, `tien-so`, `cong-nghe`, `khoa-hoc`, `suc-khoe`, `the-thao`, `giai-tri`, `khac`.
 
 **Múi giờ:** mọi thời gian lưu dạng ISO 8601 UTC; giao diện hiển thị giờ Việt Nam (UTC+7). Lưu ý cron của GitHub Actions dùng **UTC**.
 
@@ -570,5 +570,7 @@ jobs:
 | 2026-12-24 | **Bộ giọng dùng chung mặc định chạy trên GitHub Actions**, có mẫu chép vào là chạy (`giong-doc/mau-github/`) và hướng dẫn cho agent (`giong-doc/CHO-AGENT.md`) | Chủ dự án ít mở máy, muốn mọi thứ tự tạo tự chạy, không dùng tài nguyên máy |
 | 2026-12-24 | **Gói mở đầu `data/dau.json`** (122 KB nén thay vì 702 KB): trang nhất hiện ngay, `latest.json` tải ngầm; trang chuyên mục chờ đủ tin. Đầu trang nhất trên máy tính tự thêm tin vào cột ngắn cho kín | Số tin tăng nên lần mở đầu tải nặng trên 4G yếu; cột giữa và cột trái trên máy tính bị hở |
 | 2026-12-25 | **Thứ Năm lấy tin thêm lượt 15:10** (Worker hẹn giờ), lượt 15:27 vẫn chạy | Kỳ điều hành giá 15 giờ thứ Năm: biết giá mới sớm hơn 15–20 phút nếu Bộ Công Thương đã đăng |
+| 2026-12-25 | **Giá trực tiếp từ sàn** (Brent, WTI, vàng, tiền số): trình duyệt hỏi thẳng dữ liệu công khai của Binance, OKX, Bybit, Coinbase; vàng SJC, PNJ. Thêm mục **Tiền số & Vàng** và 4 nguồn tin | Miễn phí, không cần máy chủ hay khoá; sàn này lỗi thì tự sang sàn khác |
+| 2026-12-25 | **Không lấy giá Platts Singapore**, thay bằng giá thành phẩm thế giới bình quân mỗi kỳ do Bộ Công Thương công bố | Platts là dữ liệu bán bản quyền của S&P Global; số của Bộ là công khai và là cơ sở tính giá trong nước |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

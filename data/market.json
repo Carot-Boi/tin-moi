@@ -304,7 +304,33 @@
   ],
   "source": "Bộ Công Thương",
   "official": true,
-  "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-24-12-2026.html"
+  "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-24-12-2026.html",
+  "world": [
+   {
+    "name": "Xăng RON 92",
+    "unit": "USD/thùng",
+    "price": 96.322,
+    "change": 3.424
+   },
+   {
+    "name": "Xăng RON 95",
+    "unit": "USD/thùng",
+    "price": 99.972,
+    "change": 3.792
+   },
+   {
+    "name": "Dầu diesel 0,05S",
+    "unit": "USD/thùng",
+    "price": 122.928,
+    "change": 1.988
+   },
+   {
+    "name": "Dầu mazut 180CST",
+    "unit": "USD/tấn",
+    "price": 524.522,
+    "change": 4.032
+   }
+  ]
  },
  "retail_history": [
   {
@@ -333,7 +359,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-24-12-2026.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-24-12-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 96.322,
+     "change": 3.424
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 99.972,
+     "change": 3.792
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 122.928,
+     "change": 1.988
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 524.522,
+     "change": 4.032
+    }
+   ]
   },
   {
    "effective": "2026-12-17T15:00:00+07:00",
@@ -361,7 +413,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/cong-van-ve-viec-thong-bao-dieu-hanh-gia-ban-xang-dau-ngay-17-12-2026.html"
+   "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/cong-van-ve-viec-thong-bao-dieu-hanh-gia-ban-xang-dau-ngay-17-12-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 92.898,
+     "change": -3.604
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 96.18,
+     "change": -4.512
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 120.94,
+     "change": -10.878
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 520.49,
+     "change": -35.304
+    }
+   ]
   },
   {
    "effective": "2026-12-10T15:00:00+07:00",
@@ -389,7 +467,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-10-12-2026.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-10-12-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 96.502,
+     "change": 3.89
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 100.692,
+     "change": 4.572
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 131.818,
+     "change": -6.08
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 555.794,
+     "change": -12.962
+    }
+   ]
   },
   {
    "effective": "2026-12-03T15:00:00+07:00",
@@ -417,7 +521,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-dieu-hanh-gia-xang-dau-ngay-3-12-2026.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-dieu-hanh-gia-xang-dau-ngay-3-12-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 92.612,
+     "change": 1.19
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 96.12,
+     "change": 1.806
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 137.898,
+     "change": 1.26
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 568.756,
+     "change": 36.116
+    }
+   ]
   },
   {
    "effective": "2026-11-26T15:00:00+07:00",
@@ -445,7 +575,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-26-11-2026.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-26-11-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 91.422,
+     "change": -9.362
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 94.314,
+     "change": -8.902
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 136.638,
+     "change": -12.092
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 532.64,
+     "change": -51.832
+    }
+   ]
   },
   {
    "effective": "2026-11-19T15:00:00+07:00",
@@ -473,7 +629,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hang-gia-xang-dau-ngay-19-11-2026.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hang-gia-xang-dau-ngay-19-11-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 100.784,
+     "change": -3.189
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 103.216,
+     "change": -2.812
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 148.73,
+     "change": -3.55
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 584.472,
+     "change": -36.073
+    }
+   ]
   },
   {
    "effective": "2026-11-12T15:00:00+07:00",
@@ -501,7 +683,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-12-11.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-12-11.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 103.973,
+     "change": -8.642
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 106.028,
+     "change": -7.837
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 152.28,
+     "change": -11.315
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 620.545,
+     "change": -112.24
+    }
+   ]
   },
   {
    "effective": "2026-11-05T15:00:00+07:00",
@@ -529,7 +737,33 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/mot-so-thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-5-11.html"
+   "url": "https://moit.gov.vn/tin-tuc/mot-so-thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-5-11.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 112.615,
+     "change": -14.798
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 113.865,
+     "change": -14.048
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 163.595,
+     "change": -0.722
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 732.785,
+     "change": -93.218
+    }
+   ]
   },
   {
    "effective": "2026-11-03T22:00:00+07:00",
@@ -557,7 +791,72 @@
    ],
    "source": "Bộ Công Thương",
    "official": true,
-   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-dieu-hanh-gia-xang-dau-ngay-3-11-2026.html"
+   "url": "https://moit.gov.vn/tin-tuc/thong-tin-ve-dieu-hanh-gia-xang-dau-ngay-3-11-2026.html",
+   "world": [
+    {
+     "name": "Xăng RON 92",
+     "unit": "USD/thùng",
+     "price": 127.413,
+     "change": -11.141
+    },
+    {
+     "name": "Xăng RON 95",
+     "unit": "USD/thùng",
+     "price": 127.913,
+     "change": -11.205
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "unit": "USD/thùng",
+     "price": 164.317,
+     "change": -8.253
+    },
+    {
+     "name": "Dầu mazut 180CST",
+     "unit": "USD/tấn",
+     "price": 826.003,
+     "change": 15.569
+    }
+   ]
   }
+ ],
+ "gold": {
+  "sjc": {
+   "as_of": "08:39 25/12/2026",
+   "items": [
+    {
+     "name": "Vàng miếng SJC",
+     "buy": 131500000,
+     "sell": 135500000
+    },
+    {
+     "name": "Vàng nhẫn SJC 99,99%",
+     "buy": 131300000,
+     "sell": 135300000
+    }
+   ]
+  },
+  "pnj": {
+   "as_of": "25/12/2026 08:43:08",
+   "items": [
+    {
+     "name": "Vàng miếng SJC tại PNJ",
+     "buy": 131500000,
+     "sell": 135500000
+    },
+    {
+     "name": "Vàng nhẫn PNJ 999.9",
+     "buy": 126000000,
+     "sell": 130500000
+    }
+   ]
+  }
+ },
+ "gold_history": [
+  [
+   "2026-12-25",
+   131500000,
+   135500000
+  ]
  ]
 }

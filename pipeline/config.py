@@ -18,6 +18,7 @@ CATEGORIES = {
     "the-gioi": "Thế giới",
     "kinh-te": "Kinh tế",
     "tai-chinh": "Tài chính",
+    "tien-so": "Tiền số & Vàng",
     "cong-nghe": "Công nghệ",
     "khoa-hoc": "Khoa học",
     "suc-khoe": "Sức khoẻ",

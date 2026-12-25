@@ -47,6 +47,10 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
   - **Kỳ điều hành tới**: thứ Năm tuần tới (dự kiến, theo Nghị định 80/2023).
   - **Dầu thô Brent, WTI**: giá mới nhất, tăng giảm so với phiên trước và 7 ngày, đường giá 30 phiên (rê chuột hoặc chạm vào đường để xem giá từng ngày). Số liệu giao ngay của EIA Mỹ qua FRED, chậm 1–3 ngày.
   - **Tỷ giá USD** Vietcombank (mua, bán).
+- **Dầu thô trên sàn điện tử**: giá Brent, WTI trực tiếp từ Binance, OKX, Bybit, tự đổi mỗi 5 giây khi đang mở trang, có biểu đồ 7 ngày. Chấm xanh là đang nối với sàn. Đây là hợp đồng chạy 24/7 cả ngày nghỉ, có thể lệch nhẹ so với sàn ICE, NYMEX.
+- **Giá thành phẩm thế giới** (RON 92, RON 95, diesel, mazut): số bình quân mỗi kỳ do Bộ Công Thương công bố khi điều hành giá, có bảng các kỳ trước. Giá Platts Singapore hằng ngày là dữ liệu bán bản quyền nên web không có.
+- Mục **Tiền số & Vàng**: giá 12 đồng tiền số lớn trực tiếp từ sàn, so giá giữa Binance, OKX, Bybit, Coinbase; giá vàng SJC, PNJ trong nước (hỏi lại mỗi 5 phút), giá vàng thế giới trực tiếp, mức quy đổi ra đồng/lượng và chênh lệch với SJC; kèm tin tiền số và giá vàng.
+- Màu trên cả web: xanh là tăng, đỏ là giảm.
 - **📊 Báo cáo tuần xăng dầu**: tối Chủ nhật (17–23 giờ), Claude tổng kết tuần: giá dầu thế giới, các kỳ điều hành giá trong nước, sự kiện chính, doanh nghiệp và chính sách, tuần tới cần theo dõi. Có podcast giọng Hải Đăng, mở bằng nút báo cáo tuần trong bảng giá hoặc trong mục Nghe. Muốn tạo ngay: Actions → **Cập nhật tin** → **Run workflow**, ô "Bản tin" chọn `tuan`.
 
 ### Dòng sự kiện

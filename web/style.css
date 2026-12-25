@@ -12,8 +12,8 @@
   --accent: #b01c1c;
   --accent-ink: #ffffff;
   --accent-soft: #fbeceb;
-  --up: #b01c1c;
-  --down: #1d7544;
+  --up: #1d7544;
+  --down: #b01c1c;
   --shadow: 0 6px 24px rgba(22, 24, 27, .14);
   --il-bg: #e9ecef; --il-a: #353b43; --il-b: #b01c1c; --il-c: #bcc3cb; --il-d: #f7f8f9;
   /* Không dùng Georgia: thiếu ký tự tiếng Việt có dấu kép (ế, ộ...) → dấu bị lệch */
@@ -32,14 +32,14 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #131417; --soft: #1d1f23; --ink: #eceef0; --ink-2: #c4c8ce; --muted: #979da6; --line: #2f3338;
-    --accent: #f0776e; --accent-ink: #1b0d0c; --accent-soft: #33201f; --up: #f0776e; --down: #67bf8c;
+    --accent: #f0776e; --accent-ink: #1b0d0c; --accent-soft: #33201f; --up: #67bf8c; --down: #f0776e;
     --shadow: 0 6px 24px rgba(0, 0, 0, .5); color-scheme: dark;
     --il-bg: #23262b; --il-a: #aeb5bf; --il-b: #d9645b; --il-c: #4a505a; --il-d: #1a1c20;
   }
 }
 :root[data-theme="dark"] {
   --bg: #131417; --soft: #1d1f23; --ink: #eceef0; --ink-2: #c4c8ce; --muted: #979da6; --line: #2f3338;
-  --accent: #f0776e; --accent-ink: #1b0d0c; --accent-soft: #33201f; --up: #f0776e; --down: #67bf8c;
+  --accent: #f0776e; --accent-ink: #1b0d0c; --accent-soft: #33201f; --up: #67bf8c; --down: #f0776e;
   --shadow: 0 6px 24px rgba(0, 0, 0, .5); color-scheme: dark;
   --il-bg: #23262b; --il-a: #aeb5bf; --il-b: #d9645b; --il-c: #4a505a; --il-d: #1a1c20;
 }
@@ -364,6 +364,27 @@ button.market-week { width: 100%; text-align: left; }
 .market-week span { flex: 1; }
 .market-week:hover { color: var(--accent); }
 .market-week .ic { width: 19px; height: 19px; color: var(--accent); }
+/* giá trực tiếp */
+
+.live-status { font-size: .8rem; color: var(--muted); }
+.live-status::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: var(--muted); vertical-align: 1px; }
+.live-status.on::before { background: var(--up); }
+.tick { animation: tick .7s ease-out; border-radius: 3px; }
+@keyframes tick { from { background: var(--line); } to { background: transparent; } }
+
+
+.world { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 2px; }
+.world h3 { font: 700 1.02rem/1.3 var(--serif); }
+.world .market-more { border: 0; }
+.cmp-table, .world-table, .coin-table, .gold-table { font-size: .9rem; }
+.cmp-table td, .coin-table td, .gold-table td, .world-table td { padding: 8px 0; }
+.cmp-table td:nth-child(2), .world-table td:nth-child(2) { font-weight: 600; }
+.cmp-table td.num { font-weight: 600; }
+.coin-table b { font-weight: inherit; }
+.gold-table td.num { font-weight: 700; }
+.spark-wait { padding: 18px 0; font-size: .85rem; color: var(--muted); }
+.gold-world:not(:empty) { margin-top: 8px; }
+.money-note { padding-bottom: 10px; }
 .market-foot { margin-top: 14px; }
 
 /* ── Trang nghe ── */
@@ -470,6 +491,9 @@ legend { font-weight: 700; padding: 0 10px 0 0; }
   .fuel-items { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
   .fuel-items .item { border-bottom: 1px solid var(--line); }
   .market-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .money { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; align-items: start; }
+  .money .tiles { grid-template-columns: 1fr 1fr; }
+  .money .market-grid { grid-template-columns: 1fr; }
   .tiles { grid-template-columns: repeat(4, 1fr); }
   .tiles-3 { grid-template-columns: repeat(4, 1fr); }
   .tiles-3 .tile small { display: inline; }

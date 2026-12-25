@@ -5,6 +5,9 @@
 - Tỷ giá USD: bảng tỷ giá công khai (XML) của Vietcombank.
 - Giá bán lẻ trong nước: đọc thẳng thông báo của Bộ Công Thương (moit.gov.vn). Dự phòng: Claude đọc từ các bài báo
   về kỳ điều chỉnh giá khi tóm tắt tin (trường `gia_ban_le`, xem summarize.py). Giữ lịch sử 60 kỳ để vẽ biểu đồ.
+- Giá thành phẩm thế giới (cơ sở tính giá trong nước): Bộ Công Thương ghi số bình quân mỗi kỳ trong chính thông báo đó.
+  Giá Platts Singapore hằng ngày là dữ liệu bán bản quyền của S&P Global, không lấy.
+- Vàng trong nước: bảng giá công khai của SJC và PNJ. Giá trực tiếp trên sàn (dầu, vàng thế giới, tiền số) do web tự hỏi sàn (web/gia.js).
 - Kỳ điều hành tới: theo Nghị định 80/2023, giá điều chỉnh vào thứ Năm hằng tuần (ghi "dự kiến").
 
 Mọi bước đều "lỗi thì giữ số cũ": mất mạng không làm hỏng lần chạy.
@@ -198,7 +201,7 @@ def merge_history(entries: list[dict], keep: int = 60) -> list[dict]:
         elif not old.get("official") and e["effective"] < old["effective"] and e["effective"][11:16] != "00:00":
             old["effective"] = e["effective"]
     out.sort(key=lambda h: h["effective"], reverse=True)
-    return out[:keep]
+    return fill_world(out[:keep])
 
 
 def add_cycles(entries: list[dict]) -> bool:
@@ -263,6 +266,41 @@ def notice_links(page: str, today: date) -> list[tuple[date, str]]:
     return sorted(out.items(), reverse=True)
 
 
+_WORLD_ITEMS = (
+    ("Xăng RON 92", "USD/thùng", r"xăng RON\s*92"),
+    ("Xăng RON 95", "USD/thùng", r"xăng RON\s*95"),
+    ("Dầu diesel 0,05S", "USD/thùng", r"dầu điêzen 0[.,]05S"),
+    ("Dầu mazut 180CST", "USD/tấn", r"dầu mazut 180\s*CST"),
+)
+
+
+def parse_world(text: str) -> list[dict]:
+    """Giá thành phẩm thế giới bình quân giữa hai kỳ: "96,322 USD/thùng xăng RON92 dùng để … (tăng 3,424 USD/thùng, …)"."""
+    start = re.search(r"Giá thành phẩm xăng dầu thế giới bình quân giữa", text)
+    if not start:
+        return []
+    part, out = text[start.start():start.start() + 1200], []
+    for name, unit, pat in _WORLD_ITEMS:
+        m = re.search(r"(\d{2,4}[.,]\d{1,3}) " + re.escape(unit) + r"\s+" + pat + r"[^;(]*\((tăng|giảm) (\d{1,3}[.,]\d{1,3})", part, re.I)
+        if not m:
+            continue
+        price, change = (float(x.replace(",", ".")) for x in (m[1], m[3]))
+        if change < price:
+            out.append({"name": name, "unit": unit, "price": price, "change": round(change if m[2].lower() == "tăng" else -change, 3)})
+    return out
+
+
+def fill_world(history: list[dict]) -> list[dict]:
+    """Kỳ nào Bộ chỉ đăng công văn không ghi giá thế giới: tính ngược từ mức tăng giảm ghi ở kỳ kế tiếp. `history` mới trước."""
+    for new, cur, old in zip(history, history[1:], history[2:]):
+        if cur.get("world") or not cur.get("official") or not new.get("world") or not old.get("world"):
+            continue
+        before = {x["name"]: x["price"] for x in old["world"]}
+        cur["world"] = [{**x, "price": (p := round(x["price"] - x["change"], 3)), "change": round(p - before[x["name"]], 3)}
+                        for x in new["world"] if x["name"] in before]
+    return history
+
+
 def parse_notice(page: str, day: date, tz: ZoneInfo, previous: dict | None = None) -> dict | None:
     """Đọc giá tối đa trong thông báo của Bộ. Thông báo không ghi mức tăng giảm thì tính từ kỳ liền trước."""
     text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", page)))
@@ -288,7 +326,10 @@ def parse_notice(page: str, day: date, tz: ZoneInfo, previous: dict | None = Non
         if (int(d), int(mo), int(y)) == (day.day, day.month, day.year) and int(h) < 24:
             eff = eff.replace(hour=int(h), minute=int(mi or 0))
             break
-    return {"effective": eff.isoformat(), "items": items, "source": "Bộ Công Thương", "official": True}
+    entry = {"effective": eff.isoformat(), "items": items, "source": "Bộ Công Thương", "official": True}
+    if world := parse_world(text):
+        entry["world"] = world
+    return entry
 
 
 def update_official(client: httpx.Client, cfg: dict, local: datetime, days: int = 14) -> bool:
@@ -317,6 +358,60 @@ def update_official(client: httpx.Client, cfg: dict, local: datetime, days: int 
     return changed
 
 
+# ── Vàng trong nước ──
+GOLD_MIN, GOLD_MAX = 20_000_000, 1_000_000_000   # đồng/lượng; ngoài khoảng này coi là đọc sai
+
+
+def _gold_items(rows: list[tuple[str, float, float]]) -> list[dict]:
+    return [{"name": n, "buy": round(b), "sell": round(s)} for n, b, s in rows if GOLD_MIN <= b <= s <= GOLD_MAX]
+
+
+def parse_sjc(data: dict) -> dict | None:
+    """Bảng giá của Công ty SJC (đồng/lượng): vàng miếng và nhẫn tại TP.HCM."""
+    want = (("Vàng miếng SJC", r"^Vàng SJC 1L"), ("Vàng nhẫn SJC 99,99%", r"^Vàng nhẫn SJC 99,99% 1 chỉ"))
+    rows = []
+    for name, pat in want:
+        x = next((r for r in data.get("data") or [] if r.get("BranchName") == "Hồ Chí Minh" and re.match(pat, r.get("TypeName", ""))), None)
+        if x:
+            rows.append((name, float(x.get("BuyValue") or 0), float(x.get("SellValue") or 0)))
+    items = _gold_items(rows)
+    return {"as_of": data.get("latestDate"), "items": items} if items else None
+
+
+def parse_pnj(data: dict) -> dict | None:
+    """Bảng giá của PNJ tại TP.HCM (nghìn đồng/chỉ → đồng/lượng)."""
+    by = {r.get("masp"): r for r in data.get("data") or []}
+    items = _gold_items([(name, float(by[k].get("giamua") or 0) * 10_000, float(by[k].get("giaban") or 0) * 10_000)
+                         for k, name in (("SJC", "Vàng miếng SJC tại PNJ"), ("N24K", "Vàng nhẫn PNJ 999.9")) if k in by])
+    return {"as_of": data.get("updateDate"), "items": items} if items else None
+
+
+def fetch_gold(client: httpx.Client, cfg: dict) -> dict:
+    out = {}
+    for key, parse in (("sjc", parse_sjc), ("pnj", parse_pnj)):
+        url = cfg.get(f"gold_{key}_url")
+        if not url:
+            continue
+        try:
+            r = client.get(url)
+            r.raise_for_status()
+            if g := parse(r.json()):
+                out[key] = g
+            else:
+                log.warning("Giá vàng %s: không đọc được bảng giá", key.upper())
+        except (httpx.HTTPError, ValueError, AttributeError, TypeError) as e:
+            log.warning("Giá vàng %s: không tải được (%s)", key.upper(), e)
+    return out
+
+
+def add_gold(data: dict, gold: dict, day: str, keep: int = 90) -> None:
+    """Ghi bảng giá mới và giá vàng miếng SJC cuối mỗi ngày (để biết tăng giảm so với hôm trước)."""
+    data["gold"] = {**data.get("gold", {}), **gold}
+    if bar := next((x for x in gold.get("sjc", {}).get("items", []) if x["name"] == "Vàng miếng SJC"), None):
+        hist = [h for h in data.get("gold_history") or [] if h[0] != day]
+        data["gold_history"] = sorted([*hist, [day, bar["buy"], bar["sell"]]])[-keep:]
+
+
 # ── Kỳ điều hành tới ──
 def next_cycle(last_effective: str | None, now_local: datetime, weekday: int = 3, hour: int = 15) -> str:
     """Ngày kỳ điều hành tới (mặc định thứ Năm, 15 giờ): thứ Năm đầu tiên sau kỳ gần nhất và chưa qua."""
@@ -343,12 +438,15 @@ def update_market(settings: dict, now: datetime) -> dict:
     with httpx.Client(timeout=cfg.get("timeout_seconds", 20), follow_redirects=True, headers={"User-Agent": ua}) as client:
         crude = fetch_crude(client, cfg, local.date())
         fx = fetch_fx(client, cfg)
+        gold = fetch_gold(client, cfg)
         update_official(client, cfg, local)
     data = _read()
     if crude:
         data["crude"] = {**data.get("crude", {}), **crude}
     if fx:
         data["fx"] = fx
+    if gold:
+        add_gold(data, gold, local.date().isoformat())
     data["next_cycle"] = next_cycle((data.get("retail") or {}).get("effective"), local,
                                     cfg.get("cycle_weekday", 3), cfg.get("cycle_hour", 15))
     data["sources"] = {"crude": "FRED/EIA (giá giao ngay, chậm 1–3 ngày)", "fx": "Vietcombank",
