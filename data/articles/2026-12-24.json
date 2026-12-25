@@ -122,7 +122,13 @@
    "thủy lôi"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/india-news-indian-sailors-missing-after-attack-off-oman/live-80290669?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "India news: Indian sailors missing after attack off Oman"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
@@ -180,6 +186,16 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/kham-pha-dan-cong-nghe-kien-truc-doc-dao-ben-trong-san-bay-long-thanh-20261225104530164.htm",
     "title_orig": "Khám phá dàn công nghệ, kiến trúc độc đáo bên trong sân bay Long Thành"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/trai-nghiem-lam-hanh-khach-khoi-hanh-tu-san-bay-long-thanh-sang-bangkok-18526122510421752.htm",
+    "title_orig": "Trải nghiệm làm hành khách khởi hành từ sân bay Long Thành sang Bangkok"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/san-bay-long-thanh-lan-dau-thu-nghiem-van-hanh-voi-tau-bay-thuc-te-post1156737.vnp",
+    "title_orig": "Sân bay Long Thành lần đầu thử nghiệm vận hành với tàu bay thực tế"
    }
   ],
   "focus": false,
@@ -2186,6 +2202,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/nga-ghi-nhan-hang-tram-vu-ukraine-vi-pham-lenh-ngung-ban-post1156695.vnp",
     "title_orig": "Nga ghi nhận hàng trăm vụ Ukraine vi phạm lệnh ngừng bắn"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+    "title_orig": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce"
    }
   ],
   "focus": false,
@@ -5865,6 +5886,11 @@
     "source_id": "vnexpress",
     "url": "https://vnexpress.net/gia-xang-dau-cung-tang-5159735.html",
     "title_orig": "Giá xăng, dầu cùng tăng"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/nguyen-nhan-gia-xang-dau-dong-loat-tang-xang-e10-len-hon-18600-donglit-20261225115804953.htm",
+    "title_orig": "Nguyên nhân giá xăng dầu đồng loạt tăng, xăng E10 lên hơn 18.600 đồng/lít"
    }
   ],
   "focus": true,
