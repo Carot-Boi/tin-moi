@@ -901,7 +901,8 @@
   /* ── Vàng ── */
   const OZ_PER_LUONG = 37.5 / 31.1034768; // 1 lượng = 37,5 g; 1 ounce = 31,1035 g
   const goldNow = () => state.gold || (state.data.market || {}).gold || {};
-  const sjcBar = () => ((goldNow().sjc || {}).items || []).find((x) => x.name === "Vàng miếng SJC");
+  // Giá của chính SJC; chưa hỏi được SJC thì dùng giá vàng miếng SJC mà PNJ niêm yết
+  const sjcBar = () => ["sjc", "pnj"].flatMap((k) => (goldNow()[k] || {}).items || []).find((x) => x.name.startsWith("Vàng miếng SJC"));
   // tăng giảm giá bán ra so với hôm trước (triệu đồng/lượng)
   function sjcChange(bar) {
     const today = new Date().toLocaleDateString("en-CA", { timeZone: TZ });

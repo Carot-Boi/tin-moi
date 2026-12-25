@@ -7,7 +7,7 @@
   về kỳ điều chỉnh giá khi tóm tắt tin (trường `gia_ban_le`, xem summarize.py). Giữ lịch sử 60 kỳ để vẽ biểu đồ.
 - Giá thành phẩm thế giới (cơ sở tính giá trong nước): Bộ Công Thương ghi số bình quân mỗi kỳ trong chính thông báo đó.
   Giá Platts Singapore hằng ngày là dữ liệu bán bản quyền của S&P Global, không lấy.
-- Vàng trong nước: bảng giá công khai của SJC và PNJ. Giá trực tiếp trên sàn (dầu, vàng thế giới, tiền số) do web tự hỏi sàn (web/gia.js).
+- Vàng trong nước: bảng giá công khai của PNJ (có cả giá vàng miếng SJC). SJC từ chối máy chủ (403) nên chỉ web hỏi SJC, từ máy người đọc. Giá trực tiếp trên sàn (dầu, vàng thế giới, tiền số) do web tự hỏi sàn (web/gia.js).
 - Kỳ điều hành tới: theo Nghị định 80/2023, giá điều chỉnh vào thứ Năm hằng tuần (ghi "dự kiến").
 
 Mọi bước đều "lỗi thì giữ số cũ": mất mạng không làm hỏng lần chạy.
@@ -366,18 +366,6 @@ def _gold_items(rows: list[tuple[str, float, float]]) -> list[dict]:
     return [{"name": n, "buy": round(b), "sell": round(s)} for n, b, s in rows if GOLD_MIN <= b <= s <= GOLD_MAX]
 
 
-def parse_sjc(data: dict) -> dict | None:
-    """Bảng giá của Công ty SJC (đồng/lượng): vàng miếng và nhẫn tại TP.HCM."""
-    want = (("Vàng miếng SJC", r"^Vàng SJC 1L"), ("Vàng nhẫn SJC 99,99%", r"^Vàng nhẫn SJC 99,99% 1 chỉ"))
-    rows = []
-    for name, pat in want:
-        x = next((r for r in data.get("data") or [] if r.get("BranchName") == "Hồ Chí Minh" and re.match(pat, r.get("TypeName", ""))), None)
-        if x:
-            rows.append((name, float(x.get("BuyValue") or 0), float(x.get("SellValue") or 0)))
-    items = _gold_items(rows)
-    return {"as_of": data.get("latestDate"), "items": items} if items else None
-
-
 def parse_pnj(data: dict) -> dict | None:
     """Bảng giá của PNJ tại TP.HCM (nghìn đồng/chỉ → đồng/lượng)."""
     by = {r.get("masp"): r for r in data.get("data") or []}
@@ -387,27 +375,23 @@ def parse_pnj(data: dict) -> dict | None:
 
 
 def fetch_gold(client: httpx.Client, cfg: dict) -> dict:
-    out = {}
-    for key, parse in (("sjc", parse_sjc), ("pnj", parse_pnj)):
-        url = cfg.get(f"gold_{key}_url")
-        if not url:
-            continue
-        try:
-            r = client.get(url)
-            r.raise_for_status()
-            if g := parse(r.json()):
-                out[key] = g
-            else:
-                log.warning("Giá vàng %s: không đọc được bảng giá", key.upper())
-        except (httpx.HTTPError, ValueError, AttributeError, TypeError) as e:
-            log.warning("Giá vàng %s: không tải được (%s)", key.upper(), e)
-    return out
+    if not (url := cfg.get("gold_pnj_url")):
+        return {}
+    try:
+        r = client.get(url)
+        r.raise_for_status()
+        if g := parse_pnj(r.json()):
+            return {"pnj": g}
+        log.warning("Giá vàng PNJ: không đọc được bảng giá")
+    except (httpx.HTTPError, ValueError, AttributeError, TypeError) as e:
+        log.warning("Giá vàng PNJ: không tải được (%s)", e)
+    return {}
 
 
 def add_gold(data: dict, gold: dict, day: str, keep: int = 90) -> None:
     """Ghi bảng giá mới và giá vàng miếng SJC cuối mỗi ngày (để biết tăng giảm so với hôm trước)."""
-    data["gold"] = {**data.get("gold", {}), **gold}
-    if bar := next((x for x in gold.get("sjc", {}).get("items", []) if x["name"] == "Vàng miếng SJC"), None):
+    data["gold"] = gold
+    if bar := next((x for x in gold.get("pnj", {}).get("items", []) if x["name"] == "Vàng miếng SJC tại PNJ"), None):
         hist = [h for h in data.get("gold_history") or [] if h[0] != day]
         data["gold_history"] = sorted([*hist, [day, bar["buy"], bar["sell"]]])[-keep:]
 

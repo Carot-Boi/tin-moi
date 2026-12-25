@@ -27,17 +27,12 @@ def test_missing_cycle_is_worked_out_from_the_next_one():
 
 
 def test_gold_tables():
-    row = lambda t, b, s, br="Hồ Chí Minh": {"TypeName": t, "BranchName": br, "BuyValue": b, "SellValue": s}
-    sjc = market.parse_sjc({"latestDate": "08:39 25/12/2026", "data": [
-        row("Vàng SJC 1L, 10L, 1KG", 1, 2, "Huế"), row("Vàng SJC 1L, 10L, 1KG", 131_500_000.0, 135_500_000.0),
-        row("Vàng nhẫn SJC 99,99% 1 chỉ, 2 chỉ, 5 chỉ", 131_300_000.0, 135_300_000.0)]})
-    assert [(x["buy"], x["sell"]) for x in sjc["items"]] == [(131_500_000, 135_500_000), (131_300_000, 135_300_000)]
     pnj = market.parse_pnj({"updateDate": "25/12/2026 08:43:08", "data": [
         {"masp": "SJC", "giaban": 13550, "giamua": 13150}, {"masp": "N24K", "giaban": "", "giamua": 12600}]})
     assert pnj["items"] == [{"name": "Vàng miếng SJC tại PNJ", "buy": 131_500_000, "sell": 135_500_000}]   # dòng thiếu giá bán thì bỏ
-    assert market.parse_sjc({}) is None and market.parse_pnj({"data": []}) is None
+    assert market.parse_pnj({"data": []}) is None
 
-    data = {"gold": {"pnj": pnj}, "gold_history": [["2026-12-24", 130_000_000, 134_000_000], ["2026-12-25", 1, 2]]}
-    market.add_gold(data, {"sjc": sjc}, "2026-12-25")
-    assert data["gold"].keys() == {"sjc", "pnj"}                    # nguồn tải hỏng thì giữ số cũ
+    data = {"gold": {"sjc": {"items": []}}, "gold_history": [["2026-12-24", 130_000_000, 134_000_000], ["2026-12-25", 1, 2]]}
+    market.add_gold(data, {"pnj": pnj}, "2026-12-25")
+    assert data["gold"].keys() == {"pnj"}                           # máy chủ không hỏi được SJC: bỏ số SJC cũ
     assert data["gold_history"] == [["2026-12-24", 130_000_000, 134_000_000], ["2026-12-25", 131_500_000, 135_500_000]]
