@@ -1,5 +1,424 @@
 [
  {
+  "id": "701e2f968b5d48a9",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFRMTVlLVGYxQnRBSzh6LWNDQm45Nm5hZXMxeEtSTHVPZ25WRk5MME5ZRzF1bDNBdVpyMFNORjJUOXNSWWgxR0VDZC1DZXZkc1NJSjFzTGdEVGxhdUdlMk43emcxUzZITkFWZ1FmN3J2cFVKVlp3SUdmOEZNRzRhb2U5VDlRRmxXVzVIWWFqc0hBMVFXRnpSaTd2ZW9GNzhvZ1VPZ0JWcXVnVUFsTkI2Yw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-25T13:07:00+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Phú Quốc khôi phục nguồn cung xăng dầu, thị trường cơ bản ổn định trở lại",
+  "title_vi": "Phú Quốc khôi phục nguồn cung xăng dầu, thị trường cơ bản ổn định trở lại",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Phú Quốc đã khôi phục nguồn cung xăng dầu và thị trường cơ bản ổn định trở lại.",
+  "category": "kinh-te",
+  "keywords": [
+   "Phú Quốc",
+   "xăng dầu",
+   "nguồn cung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "kinhtemoitruong.vn"
+ },
+ {
+  "id": "40045a0ad5b21ba6",
+  "url": "https://dantri.com.vn/noi-vu/da-quy-tap-1323-hai-cot-liet-si-o-cong-vien-le-thi-rieng-20261225190849203.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T13:02:16+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Đã quy tập 1.323 hài cốt liệt sĩ ở Công viên Lê Thị Riêng",
+  "title_vi": "Đã quy tập 1.323 hài cốt liệt sĩ ở Công viên Lê Thị Riêng",
+  "summary_vi": "Tối 25 tháng 12, Bộ Tư lệnh TPHCM cho biết đã tìm thấy thêm 2 bộ hài cốt liệt sĩ ở Công viên Lê Thị Riêng. Tổng số hài cốt được quy tập qua hai giai đoạn là 1.323 bộ, gồm 731 bộ ở giai đoạn một và 592 bộ ở giai đoạn hai đang diễn ra. Trong đó có 33 hài cốt được tìm thấy tại 8 mộ tập thể.",
+  "category": "thoi-su",
+  "keywords": [
+   "hài cốt liệt sĩ",
+   "Công viên Lê Thị Riêng",
+   "TPHCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f3a055aa4994fa7f",
+  "url": "https://www.lemonde.fr/international/article/2026/12/25/otan-a-la-base-de-norfolk-aux-etats-unis-les-allies-ont-les-yeux-rives-sur-la-peninsule-russe-de-kola-et-le-groenland_6825264_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-25T13:00:08+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "OTAN : à la base de Norfolk, aux Etats-Unis, les alliés ont les yeux rivés sur la péninsule russe de Kola et le Groenland",
+  "title_vi": "NATO tại căn cứ Norfolk theo dõi sát bán đảo Kola của Nga và Greenland",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của báo Le Monde, NATO trong năm 2025 đã lập lại một bộ chỉ huy đang ngày càng lớn mạnh tại Norfolk, Mỹ, nơi có căn cứ không quân hải quân lớn nhất thế giới. Mục tiêu là giám sát tốt hơn sức mạnh quân sự Nga trên khu vực rộng lớn từ Phần Lan đến Bắc Đại Tây Dương và Bắc Cực.",
+  "category": "the-gioi",
+  "keywords": [
+   "NATO",
+   "Norfolk",
+   "Nga",
+   "Greenland",
+   "Bắc Cực"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "897ccf73c122f184",
+  "url": "https://dantri.com.vn/kinh-doanh/petrovietnam-2026-but-pha-tang-truong-vung-tru-cot-nang-luong-20261225151355272.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T13:00:00+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Petrovietnam 2026: Bứt phá tăng trưởng, vững trụ cột năng lượng",
+  "title_vi": "Petrovietnam 2026: Doanh thu ước đạt 1,61 triệu tỷ đồng, tăng 46%",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam (Petrovietnam) ước đạt tổng doanh thu 1,61 triệu tỷ đồng trong năm 2026. Con số này vượt 47% kế hoạch năm và tăng 46% so với năm 2025. Sản lượng điện đạt 40,63 tỷ kilowatt giờ, tăng 29,7%. Tập đoàn cũng ghi nhận các phát hiện dầu khí mới tại bể Cửu Long và bể Nam Côn Sơn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Petrovietnam",
+   "doanh thu",
+   "dầu khí",
+   "an ninh năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f11d32401e973880",
+  "url": "https://tass.com/world/2241213",
+  "source_id": "tass",
+  "published_at": "2026-12-25T12:58:36+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Iran designates Australian Navy as terrorist organization",
+  "title_vi": "Iran liệt Hải quân Australia vào danh sách tổ chức khủng bố",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Iran đã liệt Hải quân Hoàng gia Australia vào danh sách tổ chức khủng bố. Bộ Ngoại giao Iran cho biết đây là biện pháp đáp trả việc Australia xếp Lực lượng Vệ binh Cách mạng Hồi giáo Iran vào danh sách tương tự. Quyết định dựa trên một đạo luật năm 2019 của Iran về hành động đáp trả.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Australia",
+   "Hải quân Australia",
+   "Vệ binh Cách mạng Iran",
+   "khủng bố"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6fdb460829019dd8",
+  "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-25T12:58:13+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz, malgré le blocus américain",
+  "title_vi": "Iran nói đã cho tàu Trung Quốc qua eo biển Hormuz bất chấp Mỹ phong tỏa",
+  "summary_vi": "Ngày 25 tháng 12, Chủ tịch Quốc hội Iran Mohammad Bagher Ghalibaf cho biết nước này đã cho phép tàu Trung Quốc đi qua eo biển Hormuz, bất chấp lệnh phong tỏa của Mỹ. Ông nói Iran đã áp dụng các biện pháp đặc biệt để tạo thuận lợi và giúp các tàu này đi qua eo biển an toàn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "Trung Quốc",
+   "Mỹ",
+   "Ghalibaf"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0341b5965b0248a8",
+  "url": "https://dantri.com.vn/the-gioi/tinh-trang-cau-crimea-huyet-mach-cua-nga-sau-loat-tran-tap-kich-20261225194334209.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T12:56:17+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Tình trạng cầu Crimea huyết mạch của Nga sau loạt trận tập kích",
+  "title_vi": "Nga khôi phục giao thông đường bộ trên cầu Crimea sau loạt tập kích",
+  "summary_vi": "Ngày 25 tháng 12, giới chức Nga thông báo giao thông đường bộ trên cầu Crimea đã được khôi phục, sau khi đóng từ tháng 11 do các cuộc tấn công của Ukraine. Ô tô, xe máy và xe khách cỡ nhỏ được qua cầu sau khi kiểm tra an ninh, còn xe tải, xe điện và xe hybrid vẫn bị cấm. Đây là công trình huyết mạch dài 19 kilômét nối bán đảo Crimea với đất liền Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "cầu Crimea",
+   "Nga",
+   "Ukraine",
+   "Marat Khusnullin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "5a1768fc13f82b16",
+  "url": "https://thanhnien.vn/cong-an-hai-phong-bat-dai-gia-chien-lon-1852612251925304.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-25T12:56:00+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Công an Hải Phòng bắt đại gia Chiến 'lợn'",
+  "title_vi": "Công an Hải Phòng bắt đại gia Chiến 'lợn' về tội trốn thuế",
+  "summary_vi": "Ngày 25 tháng 12, Công an thành phố Hải Phòng đã khởi tố và bắt tạm giam Nguyễn Văn Chiến, 49 tuổi, thường được gọi là đại gia Chiến \"lợn\", để điều tra về tội trốn thuế. Theo điều tra ban đầu, ông Chiến lập 3 hộ kinh doanh và để doanh thu ngoài sổ sách kế toán, với số thuế trốn khoảng 8,7 tỷ đồng. Ông là người buôn lợn được nhiều người biết đến, từng gây chú ý với biệt thự dát vàng và dàn xe sang mạ vàng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hải Phòng",
+   "Nguyễn Văn Chiến",
+   "trốn thuế",
+   "bắt tạm giam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/25/iex-cdncom-chatluongvacuocsongvn-files-content-2024-03-21-a1-165055328503554578175-1745-17982011863691849229708-14-0-439-680-crop-1798201283687413206182.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/25/iex-cdncom-chatluongvacuocsongvn-files-content-2024-03-21-a1-165055328503554578175-1745-17982011863691849229708-14-0-439-680-crop-1798201283687413206182.jpg",
+  "publisher": null
+ },
+ {
+  "id": "e23ff61ea0062a4c",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-ban-chi-dao-trung-uong-post1156805.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-25T12:48:54+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì Phiên họp Ban Chỉ đạo Trung ương",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì họp Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế",
+  "summary_vi": "Chiều 25 tháng 12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì phiên họp của Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế. Phiên họp tổng kết công tác năm 2026 và bàn phương hướng năm 2027, trong đó có việc tổ chức Năm APEC Việt Nam 2027. Ông đánh giá kết quả đối ngoại năm 2026 rất to lớn, đáng ghi nhận.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "đối ngoại",
+   "hội nhập quốc tế",
+   "APEC 2027"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvi__AANyVbGotREpU59VsdQN35lzIg5dXNr9Htvhi9ct7GeRMoCHozOT3K__jz4TDC7-TElqHkWC4IzQhIQMloNbaASVkuRKP4NXaNTM7_mbbDwhnZ7-MN0v_QosMyTdA/ttxvn_ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-3.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFcZWRN_rJPBif-3nHagLqWRMRlgQeRgRS8WK2DLJMsvSAjo5HtfCyCO3QoX31daeCVBp7Pn7m9t0WJexWFz4F1NaaS_mtvW2aT4BQ6Wa09_O/ttxvn_ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-3.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "979d6f9ede2533b6",
+  "url": "https://tass.com/world/2241181",
+  "source_id": "tass",
+  "published_at": "2026-12-25T12:37:48+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "US-linked security architecture in Persian Gulf has collapsed — Iranian MFA",
+  "title_vi": "Ngoại trưởng Iran: Cấu trúc an ninh Vùng Vịnh dựa vào Mỹ đã sụp đổ",
+  "summary_vi": "Theo tin ngày 25 tháng 12 của hãng thông tấn TASS từ Tashkent, Ngoại trưởng Iran Abbas Araghchi tuyên bố cấu trúc an ninh Vùng Vịnh dựa trên sự hiện diện quân sự của Mỹ đã sụp đổ. Ông cho rằng cần lập một cấu trúc an ninh khu vực mới gồm tất cả các nước trong vùng, không có lực lượng quân sự nước ngoài. Về eo biển Hormuz, ông nói các vấn đề ở đây sẽ được giải quyết khi Mỹ chấm dứt điều ông gọi là hành động gây hấn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Abbas Araghchi",
+   "Mỹ",
+   "Vùng Vịnh",
+   "eo biển Hormuz"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b920e90c53721c11",
+  "url": "http://www.asahi.com/articles/ASVDT42KLVDTULFA034M.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-25T12:37:12+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "ホンダが日産に少額出資へ、数%前後か 日産もホンダ合弁に出資検討",
+  "title_vi": "Honda dự kiến góp vốn thiểu số vào Nissan, có thể khoảng vài phần trăm",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của báo Asahi, Honda sẽ góp một phần vốn nhỏ vào Nissan, tỷ lệ có thể vào khoảng vài phần trăm. Nissan cũng đang xem xét góp vốn vào liên doanh của Honda.",
+  "category": "kinh-te",
+  "keywords": [
+   "Honda",
+   "Nissan",
+   "góp vốn",
+   "Nhật Bản",
+   "ô tô"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261225004961_comm.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "403d4bebf42bcbc2",
+  "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+  "source_id": "scmp",
+  "published_at": "2026-12-25T12:30:08+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "US-China AI rivalry spreads to training data as American suppliers exit market",
+  "title_vi": "Cạnh tranh AI Mỹ - Trung lan sang dữ liệu huấn luyện, nhiều nhà cung cấp Mỹ rút lui",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, ngày càng nhiều nhà cung cấp dữ liệu trí tuệ nhân tạo của Mỹ rút khỏi Trung Quốc do áp lực chính trị gia tăng. Công ty khởi nghiệp SourceX của Mỹ cho báo South China Morning Post biết đã ngừng giao dịch với các công ty Trung Quốc. Cạnh tranh công nghệ giữa hai nước đang lan từ chip tiên tiến sang cả chuyên môn con người cần để huấn luyện mô hình AI.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "Mỹ",
+   "Trung Quốc",
+   "SourceX",
+   "dữ liệu huấn luyện"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Trung",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a381ab120634ef2d",
+  "url": "http://www.asahi.com/articles/ASVDT428FVDTULFA02MM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-25T12:26:21+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣",
+  "title_vi": "Niềm tin vào thẻ My Number của Nhật lại lung lay sau vụ rò rỉ",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của báo Asahi, niềm tin vào hệ thống My Number, mã số định danh cá nhân của Nhật Bản, lại bị lung lay sau một vụ rò rỉ. Một chuyên gia nhận xét rằng những điều cơ bản trong khâu thiết kế đã không được làm đúng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhật Bản",
+   "My Number",
+   "rò rỉ dữ liệu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261225005029_comm.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4802a2fc5fb0e316",
+  "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+  "source_id": "npr",
+  "published_at": "2026-12-25T12:21:37+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+  "title_vi": "Giáo hoàng Leo XIV xót thương trẻ em Ukraine, Gaza, Sudan trong thông điệp Giáng sinh",
+  "summary_vi": "Ngày 25 tháng 12, Giáo hoàng Leo XIV kêu gọi thức tỉnh lương tâm thế giới trong thông điệp Giáng sinh truyền thống trước khoảng 25.000 tín hữu tại Quảng trường Thánh Peter, Vatican. Ông xót xa trước nỗi khổ của trẻ em ở Ukraine, Gaza và Sudan. Trong bài giảng lễ Giáng sinh, ông cũng cảnh báo về việc đặt lợi ích kinh tế lên trên mạng người và nêu những thách thức từ trí tuệ nhân tạo.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo XIV",
+   "Vatican",
+   "Giáng sinh",
+   "Ukraine",
+   "Gaza"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+    "title_orig": "Pope seeks end to humanity's darkness"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Pope Leo XIV marks Christmas with AI warning, hope for peace"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+    "title_orig": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZklXNFM4dXpWbDRKdHExX3BuNXVXVHRPVkV3Z0cyTkxOQjdsa2RQZ09ZMFhZVEJWUVpsdmFvNGhFdTdydmg2Qk42STV1azJLXzBnNEhGUnZVb0lBU0JTSVFPNUxnbmRwREtUTDFsTWNDcDR1NUdQLU5Xaw?oc=5",
+    "title_orig": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "NPR (Mỹ), dùng bài của hãng AP, nhấn mạnh nỗi khổ của trẻ em ở Ukraine, Gaza và Sudan. Tiêu đề của AP News và CNN (Mỹ) cùng DW (Đức) làm nổi bật cảnh báo về trí tuệ nhân tạo, trong đó DW nhắc thêm hy vọng hòa bình. France 24 (Pháp) đặt tiêu đề theo hướng khái quát hơn, về việc chấm dứt bóng tối của nhân loại.",
+  "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1280/p:16x9/EN-20261225-130157-130658-CS.jpg",
+  "image_by": {
+   "source_id": "france24",
+   "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness"
+  },
+  "image_small": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:480/p:16x9/EN-20261225-130157-130658-CS.jpg",
+  "publisher": null
+ },
+ {
+  "id": "35b223656d516bac",
+  "url": "https://dantri.com.vn/kinh-doanh/de-xuat-ap-thue-tieu-thu-dac-biet-dong-muc-voi-xang-khoang-e5-va-e10-20261225181146981.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-25T12:19:57+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Đề xuất áp thuế tiêu thụ đặc biệt đồng mức với xăng khoáng, E5 và E10",
+  "title_vi": "Đề xuất áp cùng mức thuế tiêu thụ đặc biệt cho xăng khoáng, E5 và E10",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, Hiệp hội Xăng dầu Việt Nam đề xuất áp cùng một mức thuế tiêu thụ đặc biệt với xăng khoáng, xăng sinh học E5 và E10. Mục đích là tránh vướng mắc khi hoàn và khấu trừ thuế. Hiện thuế tiêu thụ đặc biệt với các loại xăng là 0%, áp dụng từ ngày 1 tháng 11 năm 2026 đến hết ngày 31 tháng 3 năm 2027. Về dài hạn, hiệp hội còn kiến nghị giảm thuế nhập khẩu ưu đãi đối với xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hiệp hội Xăng dầu Việt Nam",
+   "thuế tiêu thụ đặc biệt",
+   "xăng E5",
+   "xăng E10",
+   "Bộ Tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "99c47768a0b40785",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR3BsaHNNVDBLSWpzSHhKNnJqOXNlNDAwMjVaS3huaDFoRUYyYVo4MUduOURONkFUa1NBYi1JcUxacWx5cDFZak9STnhheWRqck14UnFSbzlFVXNzMEZ3QkQ0bGpJWTFvdERYN2pvM3N1QnRMMTVYRmhta0ZDVjJUM3ZnY2JKeGY5QWc?oc=5",
   "source_id": "xangdau-vn",
@@ -121,6 +540,32 @@
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHJYgWKzfjhv_JmJciswDfxamDVQzUTGUzMPZo5g-RlqnFTDBm9n18hAsxK0flcbasqv604k52emIu4X-b5bvZYMjf6HiirORwOLUBPR-dR8dQS38wWzKD0mX08J_3fEwBG1JwTnxYETdyLl1PtDT77Y/ttxvn-viet-nam-nhat-ban-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-lan-thu-hai-9241987-3.jpg.webp",
   "image_by": null,
   "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6jeV6dlwt5tZCtuzfHoce4o3kl4Ob06uWp-Wj8X1gxfkddZXqKAlCCX9AdeXxI-knw8WZCuDyRtgWHU5ltCgG_yyDcf4b9AHtuRxzv7VB8HT-ElZNEMuk5y_My0mKajnhdaZtAQcDYx1cJxCUa-C6WQ/ttxvn-viet-nam-nhat-ban-doi-thoai-ngoai-giao-va-quoc-phong-cap-thu-truong-lan-thu-hai-9241987-3.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "18b80cc2df61bbb2",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-25T12:05:27+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "Sudan accuses RSF of launching attacks from Ethiopia",
+  "title_vi": "Sudan cáo buộc Lực lượng Hỗ trợ Nhanh tấn công từ lãnh thổ Ethiopia",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12, quân đội Sudan cho biết các tay súng của Lực lượng Hỗ trợ Nhanh, một nhóm bán quân sự, đã vượt qua từ lãnh thổ Ethiopia để tấn công tại bang Gadarif.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Lực lượng Hỗ trợ Nhanh",
+   "Ethiopia",
+   "Gadarif"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798200313.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -398,6 +843,31 @@
   "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/25/base64-1796025388272904411490-1798193007433215977702-104-0-1151-2000-crop-1798193517381964222426.jpeg",
   "image_by": null,
   "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/25/base64-1796025388272904411490-1798193007433215977702-104-0-1151-2000-crop-1798193517381964222426.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "f0eec48127b2cd1a",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-25T11:06:20+00:00",
+  "fetched_at": "2026-12-25T13:27:31.391921+00:00",
+  "title_orig": "China's central bank vows to maintain financial market stability",
+  "title_vi": "Ngân hàng trung ương Trung Quốc cam kết giữ ổn định thị trường tài chính",
+  "summary_vi": "Theo tin đăng ngày 25 tháng 12 của hãng Reuters, ngân hàng trung ương Trung Quốc cam kết duy trì sự ổn định của thị trường tài chính.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Trung Quốc",
+   "ngân hàng trung ương",
+   "thị trường tài chính"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -1434,7 +1904,13 @@
    "Bộ Quốc phòng Nhật Bản"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5",
+    "title_orig": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1604,6 +2080,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
     "title_orig": "South Korea flags suspected AI hack that exposed data of 860,000 travellers"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/hai-quan-han-quoc-bi-tan-cong-mang-860000-nguoi-co-nguy-co-lo-du-lieu-185261225193044312.htm",
+    "title_orig": "Hải quan Hàn Quốc bị tấn công mạng, 860.000 người có nguy cơ lộ dữ liệu"
    }
   ],
   "focus": false,
@@ -2213,6 +2694,11 @@
     "source_id": "tass",
     "url": "https://tass.com/politics/2241139",
     "title_orig": "Kremlin comments on ceasefire between Russia, Ukraine, cooperation in Arctic"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+    "title_orig": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
    }
   ],
   "focus": false,
@@ -4638,6 +5124,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/chu-tich-cong-ty-nhat-nam-vu-thi-thuy-cung-4-dong-pham-bi-tuyen-an-tu-chung-than-100261225162531929.htm",
     "title_orig": "Chủ tịch Công ty Nhật Nam Vũ Thị Thúy cùng 4 đồng phạm bị tuyên án tù chung thân"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/xem-nhanh-20h-ngay-2512-ba-chu-nhat-nam-nhan-an-chung-than-xe-may-lai-ram-rap-leo-le-o-tphcm-185261225195739078.htm",
+    "title_orig": "Xem nhanh 20h ngày 25.12: Bà chủ Nhật Nam nhận án chung thân | Xe máy lại rầm rập leo lề ở TP.HCM"
    }
   ],
   "focus": false,
@@ -5210,6 +5701,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/panorama/usa-schneesturm-sorgt-an-ostkueste-fuer-reisechaos-und-stromausfaelle-a-3ba478af-6980-46c7-bf7f-970029323387#ref=rss",
     "title_orig": "USA: Schneesturm sorgt an Ostküste für Reisechaos und Stromausfälle"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+    "title_orig": "Christmas travel disrupted as storms, floods hit US: What’s the latest?"
    }
   ],
   "focus": false,
@@ -5881,6 +6377,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/20-tinh-thanh-pho-ret-dam-ret-hai-185261225075049689.htm",
     "title_orig": "20 tỉnh, thành phố rét đậm, rét hại"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-tiet/vung-nui-bac-bo-co-the-xuong-duoi-3-do-c-va-co-bang-gia-20261225164534086.htm",
+    "title_orig": "Vùng núi Bắc Bộ có thể xuống dưới 3 độ C và có băng giá"
    }
   ],
   "focus": false,
