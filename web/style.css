@@ -385,6 +385,8 @@ button.market-week { width: 100%; text-align: left; }
 .spark-wait { padding: 18px 0; font-size: .85rem; color: var(--muted); }
 .gold-world:not(:empty) { margin-top: 8px; }
 .money-note { padding-bottom: 10px; }
+.money .market-more[open] { padding-bottom: 10px; }
+.money .market-grid { grid-template-columns: 1fr; }
 .market-foot { margin-top: 14px; }
 
 /* ── Trang nghe ── */
@@ -493,7 +495,6 @@ legend { font-weight: 700; padding: 0 10px 0 0; }
   .market-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .money { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; align-items: start; }
   .money .tiles { grid-template-columns: 1fr 1fr; }
-  .money .market-grid { grid-template-columns: 1fr; }
   .tiles { grid-template-columns: repeat(4, 1fr); }
   .tiles-3 { grid-template-columns: repeat(4, 1fr); }
   .tiles-3 .tile small { display: inline; }
