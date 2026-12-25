@@ -5513,7 +5513,13 @@
    "eo biển Hormuz"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+    "title_orig": "Iran threatens US AI infrastructure if war resumes. What is at stake?"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
