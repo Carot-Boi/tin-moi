@@ -1660,6 +1660,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
     "title_orig": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/belarus-dong-vai-tro-trung-gian-ho-tro-nga-va-ukraine-trao-tra-thi-the-binh-sy-post1156658.vnp",
+    "title_orig": "Belarus đóng vai trò trung gian hỗ trợ Nga và Ukraine trao trả thi thể binh sỹ"
    }
   ],
   "focus": false,
@@ -2711,6 +2716,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/pho-thu-tuong-pham-gia-tuc-thao-go-kho-khan-day-nhanh-tien-do-cac-du-an-nang-luong-trong-diem-100261224211148093.htm",
     "title_orig": "Phó Thủ tướng Phạm Gia Túc: Tháo gỡ khó khăn, đẩy nhanh tiến độ các dự án năng lượng trọng điểm"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/pho-thu-tuong-yeu-cau-khong-de-thieu-dien-trong-moi-tinh-huong-20261225064628583.htm",
+    "title_orig": "Phó Thủ tướng yêu cầu không để thiếu điện trong mọi tình huống"
    }
   ],
   "focus": true,
@@ -3382,6 +3392,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
     "title_orig": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2240937",
+    "title_orig": "Musk says Ukraine intentionally violated terms of Starlink use"
    }
   ],
   "focus": false,
@@ -4614,6 +4629,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/el-nino-day-nang-nong-o-nam-bo-len-dinh-diem-trong-3-thang-toi-100261224190538619.htm",
     "title_orig": "El Nino đẩy nắng nóng ở Nam Bộ lên đỉnh điểm trong 3 tháng tới"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/nang-nong-o-nam-bo-co-the-gay-gat-tu-thang-2-2027-cao-diem-vao-thang-3-4-100261224195930109.htm",
+    "title_orig": "Nắng nóng ở Nam Bộ có thể gay gắt từ tháng 2/2027, cao điểm vào tháng 3 - 4"
    }
   ],
   "focus": false,
@@ -5073,7 +5093,13 @@
    "sách giáo khoa"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/giao-duc/chu-dong-de-xuat-chinh-sach-tien-luong-giao-vien-theo-luat-nha-giao-20261224232517632.htm",
+    "title_orig": "Chủ động đề xuất chính sách tiền lương giáo viên theo Luật Nhà giáo"
+   }
+  ],
   "focus": false,
   "story": "Tinh gọn bộ máy",
   "perspectives": null,
