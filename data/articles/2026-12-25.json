@@ -225,7 +225,18 @@
    "APEC 2027"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-ban-chi-dao-trung-uong-ve-doi-ngoai-va-hoi-nhap-quoc-te-100261225201153771.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm chủ trì phiên họp Ban Chỉ đạo Trung ương về đối ngoại và hội nhập quốc tế"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/moi-buoc-doi-ngoai-hoi-nhap-phai-giup-dat-nuoc-manh-len-giau-len-185261225215958603.htm",
+    "title_orig": "Mỗi bước đối ngoại, hội nhập phải giúp đất nước mạnh lên, giàu lên"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -279,7 +290,13 @@
    "ô tô"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByUlEwSVN2VkFXcFU5eDhRLWF4am9rQzVaRGNOdXdLRm5CcTZVUEpVb2doS3p1Y1R5SU5EbUNCRnpxU2xwTmlKWGVQS0xlSmUyVWdGamdaLWNUQQ?oc=5",
+    "title_orig": "BREAKING NEWS: Honda considering acquiring small stake in Nissan: source"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -481,6 +498,26 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
     "title_orig": "Finnish president says downed object was likely a Russian cruise missile"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/phan-lan-ban-ha-vat-the-la-bay-gan-kho-dan-trieu-dai-su-nga-yeu-cau-giai-thich-100261225210246922.htm",
+    "title_orig": "Phần Lan bắn hạ vật thể lạ bay gần kho đạn, triệu đại sứ Nga yêu cầu giải thích"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV3BTQWdWRFJtRjNrZ3RWSzByQUp4c2ZfbVBiRFdMZGVSV3N3ank3UzItT19tRmhHWDV0ekRQZ1duMWs2SXRYTGtsRXh2ZWN1MUctOWstWGU0emNlZDYxaEtMYWpURVlTUGI4cnBMemJTVk4yWkFreFFTdFJEUEU3ZVZOTTk2VnF4RjdzTmlMUHI?oc=5",
+    "title_orig": "Finland says it shot down a Russian cruise missile that violated its airspace"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+    "title_orig": "Finland says it likely shot down an armed Russian cruise missile"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+    "title_orig": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace"
    }
   ],
   "focus": false,
@@ -586,7 +623,18 @@
    "tôm"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/xuat-khau-thuy-san-huong-toi-tang-truong-bang-chat-luong-va-gia-tri-post1156812.vnp",
+    "title_orig": "Xuất khẩu thủy sản hướng tới tăng trưởng bằng chất lượng và giá trị"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/pho-thu-tuong-nganh-thuy-san-phai-canh-tranh-bang-cong-nghe-chat-luong-20261225201756338.htm",
+    "title_orig": "Phó Thủ tướng: Ngành thủy sản phải cạnh tranh bằng công nghệ, chất lượng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -2085,6 +2133,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/hai-quan-han-quoc-bi-tan-cong-mang-860000-nguoi-co-nguy-co-lo-du-lieu-185261225193044312.htm",
     "title_orig": "Hải quan Hàn Quốc bị tấn công mạng, 860.000 người có nguy cơ lộ dữ liệu"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+    "title_orig": "Suspected AI hack compromises data of 860,000 travellers to South Korea"
    }
   ],
   "focus": false,
@@ -2699,6 +2752,16 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
     "title_orig": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "title_orig": "Russia says ceasefire holding as both sides report thousands of violations"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ukraine-zweitaegige-waffenruhe-bringt-familien-in-charkiw-kurze-atempause-a-998bece8-9a1f-4f51-9852-71c9ee9aaac1#ref=rss",
+    "title_orig": "Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause"
    }
   ],
   "focus": false,
@@ -5528,6 +5591,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
     "title_orig": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Bangladesh braces for possible return of ex-PM Sheikh Hasina"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says",
+    "title_orig": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says"
    }
   ],
   "focus": false,
@@ -5706,6 +5779,26 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
     "title_orig": "Christmas travel disrupted as storms, floods hit US: What’s the latest?"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
+    "title_orig": "Storms continue interrupting travel as the holidays provide no break from winter’s grasp"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "title_orig": "US storms leave over 200,000 without power and travel disrupted on Christmas Day"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+    "title_orig": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
+    "title_orig": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année"
    }
   ],
   "focus": false,
@@ -6661,6 +6754,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
     "title_orig": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "title_orig": "China warns of global economic chaos over US chip law"
    }
   ],
   "focus": false,
@@ -7634,6 +7732,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
     "title_orig": "At least 115 people killed in DR Congo after days of flooding in Kinshasa"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "DR Congo floods kill at least 115 in Kinshasa"
    }
   ],
   "focus": false,
@@ -7808,6 +7911,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/ceo-openai-canh-bao-ai-vuot-qua-nang-luc-cua-con-nguoi-post1156714.vnp",
     "title_orig": "CEO OpenAI cảnh báo AI vượt qua năng lực của con người"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/sam-altman-ai-thong-minh-hon-con-nguoi-o-mot-so-khia-canh-5160007.html",
+    "title_orig": "Sam Altman: 'AI thông minh hơn con người ở một số khía cạnh'"
    }
   ],
   "focus": false,
