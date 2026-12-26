@@ -1,5 +1,122 @@
 [
  {
+  "id": "afd3ed68b8324e08",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
+  "source_id": "scmp",
+  "published_at": "2026-12-26T20:24:59+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Man kills 4, including 3 children, in Florida stabbing",
+  "title_vi": "Đâm dao ở Florida, một phụ nữ và ba trẻ em thiệt mạng",
+  "summary_vi": "Sáng 26 tháng 12 (giờ Mỹ), một người đàn ông đâm chết một phụ nữ và ba trẻ em trong một căn hộ ở bang Florida rồi tìm cách tự sát, theo cảnh sát. Hai trẻ em khác sống sót và đang được điều trị tại bệnh viện. Nghi phạm cũng còn sống và đang nằm viện. Cảnh sát thành phố St Petersburg cho biết người này đã gọi số khẩn cấp vào khoảng 6 giờ sáng và nói sẽ giết gia đình mình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Florida",
+   "đâm dao",
+   "St Petersburg",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
+    "title_orig": "Three children, one adult killed in Florida mass stabbing"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw?oc=5",
+    "title_orig": "Four killed, including three children, in stabbing in Florida apartment"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo đưa tin tương đồng về số nạn nhân là bốn người, trong đó có ba trẻ em. South China Morning Post (Hong Kong) nhấn vào việc một người đàn ông là thủ phạm, Reuters (Anh) gọi đây là vụ đâm dao hàng loạt, còn AP News (Mỹ) nêu địa điểm là một căn hộ ở Florida.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "397f38124447e5fe",
+  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-26T20:00:00+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "The Hidden Cost of the World’s Nuclear Revival",
+  "title_vi": "Cái giá ít được chú ý của làn sóng phục hưng điện hạt nhân",
+  "summary_vi": "Theo bài đăng ngày 27 tháng 12 trên OilPrice.com, nhiều nước đang thúc đẩy điện hạt nhân, nhưng việc tháo dỡ lò phản ứng rất phức tạp và tốn kém. Quá trình này có thể kéo dài từ 10 năm đến 60 năm hoặc hơn, chi phí từ hàng trăm triệu đến hơn 1 tỷ USD. Tại Anh, năm 2024, cơ quan phụ trách tháo dỡ hạt nhân ước tính việc khắc phục toàn bộ khu Sellafield kéo dài đến năm 2125, với chi phí 136 tỷ bảng.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "điện hạt nhân",
+   "tháo dỡ lò phản ứng",
+   "Sellafield",
+   "Anh",
+   "năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2afc317a85c4a6a8",
+  "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T19:31:34+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+  "title_vi": "Paraguay thông báo sơ tán một thị trấn trước nguy cơ lũ do El Nino",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Paraguay thông báo sơ tán một thị trấn trước đợt lũ được dự báo do El Nino. Việc sơ tán mang tính tự nguyện, trong lúc El Nino mạnh tiếp tục gây thời tiết cực đoan và lũ lụt khắp Mỹ Latinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Paraguay",
+   "El Nino",
+   "lũ lụt",
+   "sơ tán",
+   "Mỹ Latinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "77229d06cdc30406",
+  "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-26T19:31:12+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+  "title_vi": "Serbia bầu tổng thống: phép thử đầu tiên với phong trào sinh viên",
+  "summary_vi": "Ngày 27 tháng 12, Serbia bầu cử tổng thống, chức vụ chủ yếu mang tính đại diện. Hai tháng sau chiến thắng lịch sử trong bầu cử quốc hội, phong trào sinh viên bước vào cuộc đua với vị thế ứng viên sáng giá nhất, đại diện là giáo sư Radomir Saicic. Vấn đề chính của cuộc bầu cử là tỷ lệ cử tri đi bỏ phiếu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "bầu cử tổng thống",
+   "phong trào sinh viên",
+   "Radomir Saicic"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Bầu cử tổng thống Serbia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "05afc35d558b08ef",
   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
   "source_id": "nikkei",
@@ -79,6 +196,33 @@
   "publisher": null
  },
  {
+  "id": "264e820c382a9255",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T19:04:00+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Can the US block China’s access to AI chips?",
+  "title_vi": "Mỹ có thể ngăn Trung Quốc tiếp cận chip AI?",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của đài Al Jazeera, Tổng thống Mỹ Donald Trump cho biết ông sẽ ký một dự luật siết chặt kiểm soát xuất khẩu. Bài báo đặt câu hỏi liệu Mỹ có thể ngăn Trung Quốc tiếp cận chip trí tuệ nhân tạo hay không.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Mỹ",
+   "Trung Quốc",
+   "chip AI",
+   "Donald Trump",
+   "kiểm soát xuất khẩu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "6f31c0b8c4379143",
   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc",
@@ -123,7 +267,18 @@
    "nghèo đói"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+    "title_orig": "20 women killed in second Nigeria stampede during Christmas food distribution: officials"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-im-gedraenge-bei-ansturm-auf-lebensmittel-a-45371ed9-07e2-47ce-8bd5-b64463a18aff#ref=rss",
+    "title_orig": "Nigeria: Etwa 40 Menschen sterben im Gedränge bei Ansturm auf Lebensmittel"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -184,6 +339,58 @@
   "publisher": null
  },
  {
+  "id": "d8c034dbc39cc71f",
+  "url": "https://www.spiegel.de/ausland/suedsudan-15-tote-bei-absturz-von-armeehubschrauber-a-cb901b25-547b-4f49-a039-c7a3c68cecac#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-26T18:59:00+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Südsudan: 15 Tote bei Absturz von Armeehubschrauber",
+  "title_vi": "Rơi trực thăng quân đội ở Nam Sudan, 15 người chết",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, một trực thăng quân đội chở các quân nhân bị thương đã nổ trên không và rơi ở Nam Sudan, làm 15 người chết. Nguyên nhân dường như là lỗi kỹ thuật.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nam Sudan",
+   "trực thăng",
+   "tai nạn máy bay",
+   "quân đội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "194affad3abbb96d",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-26T18:51:00+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
+  "title_vi": "Tổ chức an ninh châu Âu thoát bế tắc lãnh đạo, điều có thể cản trở giám sát tại Ukraine",
+  "summary_vi": "Theo tin của hãng AP đăng ngày 27 tháng 12 năm 2026 (giờ Việt Nam), một cơ quan an ninh châu Âu đã phá vỡ được thế bế tắc về vấn đề lãnh đạo. Bế tắc này có thể cản trở công tác giám sát tại Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "an ninh châu Âu",
+   "Ukraine",
+   "bế tắc lãnh đạo",
+   "giám sát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "914a6acc6f118148",
   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
   "source_id": "aljazeera",
@@ -201,9 +408,42 @@
    "Kyiv"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-moscou-a-utilise-des-missiles-balistiques-nord-coreens-contre-une-centrale-electrique-a-kiev-selon-volodymyr-zelensky_6823647_3210.html",
+    "title_orig": "EN DIRECT, guerre en Ukraine : Moscou a utilisé des « missiles balistiques nord-coréens contre une centrale électrique à Kiev », selon Volodymyr Zelensky"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "231a4fe268ab6f65",
+  "url": "https://www.scmp.com/news/world/americas/article/3379418/brazils-lula-return-davos-after-20-years-push-multilateralism",
+  "source_id": "scmp",
+  "published_at": "2026-12-26T18:40:20+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Brazil’s Lula to return to Davos after 20 years in push for multilateralism",
+  "title_vi": "Tổng thống Brazil Lula sẽ trở lại Davos sau 20 năm",
+  "summary_vi": "Ngày 26 tháng 12, Tổng thống Brazil Luiz Inacio Lula da Silva cho biết ông sẽ dự hội nghị thường niên của Diễn đàn Kinh tế Thế giới tại Davos, Thụy Sĩ. Đây là lần đầu tiên sau hai thập kỷ ông trở lại, lần gần nhất là năm 2007. Theo một người nắm được kế hoạch, ông dự định cổ vũ chủ nghĩa đa phương tại đây.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lula",
+   "Brazil",
+   "Davos",
+   "Diễn đàn Kinh tế Thế giới",
+   "chủ nghĩa đa phương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -307,6 +547,64 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "aae859246da7dea9",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWRsaDdiX2ppdmd2cWQwRDd1VTJtWVBLZDRVSHFCVEtSY0dQOTdYV0h2MDVYdVBfcHlPVnhsb1p5R1NZNHotekZ1OF80ZU1aM0JWbWljT1dTa1FKR2tVWHNxd1RTcjRvYmNsVFlzWmRzazF6OXVZVldTMmdrMjRkcGIxN290NVV5dXVPLXpuNkUxdw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-26T18:21:28+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Brazil retirement home fire kills at least 14 on Christmas Day",
+  "title_vi": "Cháy viện dưỡng lão ở Brazil, ít nhất 14 người thiệt mạng",
+  "summary_vi": "Ngày 25 tháng 12, đúng lễ Giáng sinh, một vụ cháy tại một viện dưỡng lão ở Brazil đã làm ít nhất 14 người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Brazil",
+   "cháy",
+   "viện dưỡng lão",
+   "Giáng sinh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "81a98a3a0a059ffd",
+  "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+  "source_id": "france24",
+  "published_at": "2026-12-26T18:17:40+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Israeli strikes on Gaza kill at least 11, including child",
+  "title_vi": "Israel không kích, pháo kích Gaza, ít nhất 11 người thiệt mạng",
+  "summary_vi": "Ngày 26 tháng 12, các cuộc tấn công của Israel tại Gaza làm ít nhất 11 người thiệt mạng, trong đó có một trẻ em, theo lực lượng cứu hộ. Quân đội Israel cho biết họ nhắm vào các phần tử \"khủng bố\" và nói không nắm được vụ việc nào ở Jabalia hay Khan Yunis. Theo thống kê của hãng tin AFP dựa trên số liệu của cơ quan y tế Gaza, ít nhất 78 người Palestine đã thiệt mạng kể từ khi chính phủ mới của ông Gadi Eisenkot nhậm chức ngày 10 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "Hamas",
+   "Gadi Eisenkot"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/gaza-mindestens-zehn-menschen-bei-israelischen-angriffen-getoetet-a-5e010c8e-7f78-4a84-b291-11f2a8bdab99#ref=rss",
+    "title_orig": "Gaza: Mindestens zehn Menschen bei israelischen Angriffen getötet"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Gaza",
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -479,6 +777,32 @@
   "story": null,
   "perspectives": null,
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/anh-chatgpt-164457-26-thg-12-2026-17982785912411083580778-0-166-941-1672-crop-17982786316611099544009.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2e606c41676b676a",
+  "url": "https://www.spiegel.de/ausland/polen-faengt-aufklaerungsflieger-russlands-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-26T17:18:00+00:00",
+  "fetched_at": "2026-12-26T20:27:31.654470+00:00",
+  "title_orig": "Polen fängt Aufklärungsflieger Russlands über der Ostsee ab",
+  "title_vi": "Ba Lan chặn máy bay trinh sát Nga trên biển Baltic",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, không quân Ba Lan đã chặn một máy bay trinh sát của Nga ở khu vực biển Baltic. Bộ trưởng Quốc phòng Ba Lan gọi đây là hành động khiêu khích.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ba Lan",
+   "Nga",
+   "biển Baltic",
+   "máy bay trinh sát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
   "image_by": null,
   "image_small": null,
   "publisher": null
