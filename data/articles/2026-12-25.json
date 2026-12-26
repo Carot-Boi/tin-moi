@@ -1245,7 +1245,13 @@
    "TP HCM"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/suc-khoe/hanh-trinh-van-chuyen-trai-tim-xuyen-viet-de-ghep-cho-benh-nhi-o-tphcm-20261225161957387.htm",
+    "title_orig": "Hành trình vận chuyển trái tim xuyên Việt để ghép cho bệnh nhi ở TPHCM"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -5654,6 +5660,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5",
     "title_orig": "Bangladesh’s ousted leader Hasina to return home Monday as tensions rise in the country"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+    "title_orig": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil"
    }
   ],
   "focus": false,
