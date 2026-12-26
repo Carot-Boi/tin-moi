@@ -1,5 +1,64 @@
 [
  {
+  "id": "97ddd9879b5a21a1",
+  "url": "https://tass.com/world/2241541",
+  "source_id": "tass",
+  "published_at": "2026-12-26T20:31:25+00:00",
+  "fetched_at": "2026-12-26T20:49:12.626941+00:00",
+  "title_orig": "Israeli army strikes high-profile Hezbollah military official",
+  "title_vi": "Israel tấn công một chỉ huy quân sự cấp cao của Hezbollah",
+  "summary_vi": "Tối 26 tháng 12 (giờ địa phương), quân đội Israel cho biết đã tấn công một thành viên cấp cao trong cánh quân sự của Hezbollah tại khu vực núi Liban. Phía Israel gọi người này là phần tử khủng bố và nói đòn đánh nhằm loại bỏ một mối đe dọa trước mắt. Theo hãng tin Kan, mục tiêu là Tham mưu trưởng Hezbollah Bilal Abu Issa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Hezbollah",
+   "Liban",
+   "Bilal Abu Issa"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+    "title_orig": "Israeli military says it struck senior Hezbollah member"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Israel – Hezbollah",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b43dfbd8b2a07ac3",
+  "url": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-26T20:31:00+00:00",
+  "fetched_at": "2026-12-26T20:49:12.626941+00:00",
+  "title_orig": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
+  "title_vi": "Máy bay không người lái Nga xâm phạm không phận Ba Lan",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, quân đội Ba Lan cho biết một máy bay không người lái đã xâm phạm không phận nước này. Thiết bị rơi xuống gần Hrubieszow, ở vùng đông nam Ba Lan. Báo Der Spiegel của Đức gọi đây là máy bay không người lái của Nga, và cho rằng cuộc chiến của Nga chống Ukraine lại tác động đến một nước thành viên NATO.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ba Lan",
+   "Nga",
+   "máy bay không người lái",
+   "NATO",
+   "Hrubieszow"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "afd3ed68b8324e08",
   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing",
   "source_id": "scmp",
