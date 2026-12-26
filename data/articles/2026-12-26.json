@@ -59,6 +59,16 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
     "title_orig": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVRydlgxa0xqRjR0TnZHOWVfX0RaYWRQbEd3b1NUVDhpY2hiLWRQLTl0UHgzN253NV90LVlsdmwyVTJkTllpTnRfZDF1V3NVQlVQeE1kdUdXMUtCaU1LLUppOTFGcUQ1SHVjbm9iN3p2NF9EcnBUMlJTNGc0Y1FEejNXMXI?oc=5",
+    "title_orig": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Two women killed in Riyadh as Yemen fighting escalates"
    }
   ],
   "focus": true,
@@ -272,7 +282,13 @@
    "thuế"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/khan-truong-pho-bien-chinh-sach-thue-giup-kieu-bao-yen-tam-ve-que-don-tet-20261226231429282.htm",
+    "title_orig": "Khẩn trương phổ biến chính sách thuế giúp kiều bào yên tâm về quê đón Tết"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1025,6 +1041,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
     "title_orig": "Hezbollah supporters block Beirut airport road as protests resume"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
+    "title_orig": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access"
    }
   ],
   "focus": false,
@@ -1080,7 +1101,13 @@
    "Mỹ"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+    "title_orig": "Iran says oil tanker ablaze after sea mine collision in Hormuz"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
@@ -9595,6 +9622,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbW1Oay03X1dUeld4Y0l0RGNsa0Q3VmFZYlpxUHRTWWFPRVlJeE1IYkdCUE9kS2xhUWxLY1JwTm1adWJNcGhObGZQeFJsV0VlSmZaNWlEQVd5SkpsdjNwTjllNU5hdWNzQUVRRnNVWWxvTVFvOEEwTjktcEFyV3d6V05B?oc=5",
     "title_orig": "Two crowd crushes at Christmas events in Nigeria leave dozens dead"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+    "title_orig": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts"
    }
   ],
   "focus": false,
