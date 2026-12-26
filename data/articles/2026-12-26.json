@@ -1736,6 +1736,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Iraq vows 'iron fist' response as militia threatens US embassy"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/iraq-dat-an-ninh-va-quan-doi-trong-tinh-trang-san-sang-chien-dau-cao-nhat-post1156943.vnp",
+    "title_orig": "Iraq đặt an ninh và quân đội trong tình trạng sẵn sàng chiến đấu cao nhất"
    }
   ],
   "focus": false,
@@ -3305,6 +3310,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
     "title_orig": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/dich-ebola-tiep-tuc-dien-bien-nghiem-trong-hon-7000-nguoi-tu-vong-post1156944.vnp",
+    "title_orig": "Dịch Ebola tiếp tục diễn biến nghiêm trọng, hơn 7.000 người tử vong"
    }
   ],
   "focus": false,
@@ -5786,7 +5796,13 @@
    "giám sát"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tang-cuong-vai-tro-lanh-dao-cua-dang-doi-voi-hoat-dong-giam-sat-cua-quoc-hoi-hdnd-10026122622215121.htm",
+    "title_orig": "Tăng cường vai trò lãnh đạo của Đảng đối với hoạt động giám sát của Quốc hội, HĐND"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
