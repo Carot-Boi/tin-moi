@@ -692,7 +692,13 @@
    "nắng nóng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/khoa-hoc/chuyen-gia-noi-dieu-dang-lo-ve-thoi-tiet-cuc-doan-o-viet-nam-dau-nam-2027-20261225144326551.htm",
+    "title_orig": "Chuyên gia nói điều đáng lo về thời tiết cực đoan ở Việt Nam đầu năm 2027"
+   }
+  ],
   "focus": false,
   "story": "Hiện tượng El Nino",
   "perspectives": null,
@@ -3312,6 +3318,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/gia-usd-ngan-hang-giam-5-phien-lien-tiep-ty-gia-trung-tam-ha-nhiet-20261225131148854.htm",
     "title_orig": "Giá USD ngân hàng giảm 5 phiên liên tiếp, tỷ giá trung tâm hạ nhiệt"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-usd-hom-nay-26122026-ngan-hang-giam-sau-do-la-my-185261226081203306.htm",
+    "title_orig": "Giá USD hôm nay 26.12.2026: Ngân hàng giảm sâu đô la Mỹ"
    }
   ],
   "focus": false,
