@@ -1,5 +1,282 @@
 [
  {
+  "id": "dd65060a27dfb36b",
+  "url": "https://thanhnien.vn/trieu-cuong-gay-ngap-thanh-da-nguoi-dan-giat-minh-thuc-day-tu-5-gio-sang-don-do-185261226153508727.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T09:27:00+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Triều cường gây ngập Thanh Đa, người dân giật mình thức dậy từ 5 giờ sáng dọn đồ",
+  "title_vi": "Triều cường gây ngập khu cư xá Thanh Đa ở TP.HCM",
+  "summary_vi": "Sáng 26 tháng 12, triều cường làm ngập một số khu vực quanh cư xá và chợ Thanh Đa, phường Bình Quới, TP.HCM. Đến trưa cùng ngày nước rút, người dân dọn dẹp nhà cửa và phơi đồ đạc. Lúc 7 giờ sáng, ba trạm trên sông Sài Gòn ghi nhận mực nước vượt báo động 3. Dự báo đỉnh triều sẽ xuống chậm nhưng còn ở mức cao trong những ngày tới.",
+  "category": "thoi-su",
+  "keywords": [
+   "triều cường",
+   "Thanh Đa",
+   "TP.HCM",
+   "sông Sài Gòn",
+   "ngập lụt"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Triều cường TP.HCM",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2582712131a2b7b6",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFNpaG90Y0Y1VTBsYzRieElsWFpsc2hleVVLSzhRN3ZvbjN0dXEweWdiNi1lQURZVTVHaUZPYktLQnVkaWd5ajlKV0h3MC1tWmE1TjR4b2tpX3dvdjBFYkxLYTBYR25PdllUMERxTTZla2UzRW16cVdGcE5RczlmZjJVRTBhMnA1YnFYWlNxMUxkXzhUUzEyRTdHcll6Yi1wek9qV0NuamkwS2ZnckpLczBWeVpfbEU?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T09:19:01+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Giá vàng còn xa đỉnh cũ, chuyên gia đánh giá khó phục hồi trở lại trong 3 năm tới",
+  "title_vi": "Chuyên gia: Giá vàng khó phục hồi về đỉnh cũ trong 3 năm tới",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, giá vàng hiện còn cách xa đỉnh cũ. Chuyên gia đánh giá giá vàng khó phục hồi trở lại trong 3 năm tới.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "dự báo",
+   "chuyên gia"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Người Quan Sát"
+ },
+ {
+  "id": "e1c93df433065b25",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQencxX2Q2MmdoeU1vYWlwdWpnYXFBSFFZTmNpQWhKMU9kem1VSFRYUnZQcjUxSGRRbDRZZUo3dmFiSFB6aTRKeHFlQWpjTVlOVmFvSUJxZkdiNHJjWjVGTGk2MnlZcFNXLWhZOXBBbWF3b1EyZFRkNDUyTEdMbHN1b3pqMnNKTmlld2NFRXA3cHE2NlJVdHBxUzJMZUVETzZXZ21YUFF5bFpWdw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-26T09:06:00+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Bộ Tài chính nói về việc giá xăng giảm nhưng hàng hóa chậm 'nhúc nhích'",
+  "title_vi": "Bộ Tài chính nói về việc giá xăng giảm nhưng giá hàng hóa chậm giảm",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Bộ Tài chính đã lên tiếng về tình trạng giá xăng giảm nhưng giá hàng hóa chậm thay đổi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Bộ Tài chính",
+   "giá xăng",
+   "giá hàng hóa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Tiền Phong"
+ },
+ {
+  "id": "8a2dfa052ff56b17",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNV9BWmJEWWdBbmxvSjZTNmNzUmhEb2h2eDBpaWhZdTQtMVVIMlk3ZG84LW5CclEzMktGNWVrOGh1cHM3VkxoaGRZa2JqUy1ERm85dUFiYVpCTXVrbWRlZUVMQ1VnOTFxUm9tWFg5WXNCNndqVm4yX1daLUtER2VVaEZTQUQ5azVfOUJ0amZxaFFlelh1SUZlVm9MRXIwOG9CZ01RWUk1VkYxQnNTTThOTGF6ZHROMHkzM3gzVEdGN1VyeXlRQzRSYjIxdnMtOGJ2NHVYSGM1RWlEc0hockpjVzdCanRjM0lXcXZfak1PTG5EcW8?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-26T09:05:42+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Giá xăng dầu chiều nay 26/12: xăng E10 RON 95 ‘rẻ như rau’, E5 RON 92 chỉ hơn 17.000 đồng/lít, giá lăn bánh VinFast VF 9",
+  "title_vi": "Giá xăng dầu ngày 26/12: Xăng E5 RON 92 hơn 17.000 đồng/lít",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, giá xăng E5 RON 92 ở mức hơn 17.000 đồng một lít, còn xăng E10 RON 95 được mô tả là rẻ. Bài báo cũng đề cập giá lăn bánh của xe VinFast VF 9.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E5 RON 92",
+   "xăng E10 RON 95",
+   "VinFast VF 9"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Techz.vn"
+ },
+ {
+  "id": "bc9c8c2ec976bd1b",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLUtlVE9FZWJXV2ZLUm5DNjRTZ0N4RGJHb2RueXp6YkRjYlNCQ1NtUWNuNGpHQUd4MTdzN3dWbkt0TjhlbmJNZXhQeWdWRGQzOHZETHZrZXYzRWVmZkdXQU1NUFhvVzBjLWVIYldmTU9zS1hJUUVwb2tOWG1nQWJOVENPVk9xY2lCdFRaRy16a1lhUEdDNmlpa3FzRUxIU0NP?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T08:54:48+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Dự báo giá vàng 27/12: Giá vàng nhẫn, vàng miếng giữ đà tăng",
+  "title_vi": "Dự báo giá vàng ngày 27/12: Vàng nhẫn, vàng miếng giữ đà tăng",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, giá vàng nhẫn và vàng miếng được dự báo tiếp tục giữ đà tăng trong ngày 27 tháng 12.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng nhẫn",
+   "vàng miếng",
+   "dự báo"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tạp chí Doanh nghiệp và Hội nhập"
+ },
+ {
+  "id": "94d36e87052f6f49",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-26T08:49:44+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Congo Ebola death toll surpasses 7,000, government data shows",
+  "title_vi": "Số người chết vì Ebola tại Congo vượt 7.000",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, số người tử vong vì dịch Ebola tại Congo đã vượt 7.000, dựa trên dữ liệu của chính phủ.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Ebola",
+   "Congo",
+   "dịch bệnh"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Dịch Ebola",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ec268503dd64b4a4",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T08:46:41+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+  "title_vi": "Tòa án Hà Lan cấm bán kính thông minh của Meta",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, một tòa án Hà Lan đã cấm bán kính thông minh của Meta, trong lúc lo ngại về quyền riêng tư ngày càng tăng. Nhiều kệ trưng bày tại các cửa hàng ở Hà Lan đã bị bỏ trống sau phán quyết.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "kính thông minh",
+   "Hà Lan",
+   "quyền riêng tư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798274697.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "21f0408716a4a5cb",
+  "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-26T08:34:20+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+  "title_vi": "Boko Haram tấn công gần biên giới Niger, 56 binh sĩ Chad thiệt mạng",
+  "summary_vi": "Ngày 24 tháng 12 (giờ địa phương), phiến quân Boko Haram tấn công lực lượng Chad ở khu vực hồ Chad, gần biên giới Niger. Quân đội Chad cho biết 56 binh sĩ thiệt mạng và hơn 100 người bị thương. Phía Boko Haram có hơn 200 tay súng bị tiêu diệt, trong đó có 4 chỉ huy cấp cao. Pháp và Chủ tịch Ủy ban Liên minh châu Phi đã lên án vụ tấn công.",
+  "category": "the-gioi",
+  "keywords": [
+   "Chad",
+   "Boko Haram",
+   "hồ Chad",
+   "Niger",
+   "thánh chiến"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+    "title_orig": "Chad says 56 soldiers killed in Boko Haram attack"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
+    "title_orig": "An attack by Boko Haram killed 56 Chadian soldiers and some 200 militia members"
+   }
+  ],
+  "focus": false,
+  "story": "Nổi dậy Boko Haram",
+  "perspectives": "Các báo đưa tin khá tương đồng về con số 56 binh sĩ Chad thiệt mạng. BBC News (Anh) và Al Jazeera (Qatar) ghi rõ đây là thông tin do phía Chad công bố, trong đó BBC nhấn thêm địa điểm gần biên giới Niger. AP News (Mỹ) nêu ngay trên tiêu đề cả tổn thất của phía đối phương, khoảng 200 thành viên dân quân.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "388a6540cf776392",
+  "url": "https://vtv.vn/chu-tich-quoc-hoi-tap-doan-kinh-te-tu-nhan-can-phat-huy-vai-tro-tien-phong-thuc-day-doanh-nghiep-viet-phat-trien-100261226152934219.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-26T08:33:00+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Chủ tịch Quốc hội: Tập đoàn kinh tế tư nhân cần phát huy vai trò tiên phong, thúc đẩy doanh nghiệp Việt phát triển",
+  "title_vi": "Chủ tịch Quốc hội đề nghị tập đoàn tư nhân lớn phát huy vai trò tiên phong",
+  "summary_vi": "Ngày 26 tháng 12, tại TP.HCM, Chủ tịch Quốc hội Trần Thanh Mẫn dự lễ kỷ niệm 30 năm thành lập Tập đoàn Masan, dịp doanh nghiệp đón nhận Huân chương Lao động hạng Nhất. Ông đề nghị các tập đoàn kinh tế tư nhân lớn như Masan tiên phong, tạo sức lan tỏa cho cộng đồng doanh nghiệp trong nước. Ông cũng đề nghị đẩy mạnh ứng dụng khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Quốc hội",
+   "Masan",
+   "kinh tế tư nhân"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/tap-doan-masan-don-nhan-huan-chuong-lao-dong-hang-nhat-20261226151046170.htm",
+    "title_orig": "Tập đoàn Masan đón nhận Huân chương Lao động hạng Nhất"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/chu-tich-quoc-hoi-cong-ty-masan-66964896924433556377987-57196260177929019012042.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/chu-tich-quoc-hoi-cong-ty-masan-66964896924433556377987-57196260177929019012042.png",
+  "publisher": null
+ },
+ {
+  "id": "a442ac7f81d28cb8",
+  "url": "https://dantri.com.vn/phap-luat/tong-giam-doc-dat-xanh-mien-nam-bi-cao-buoc-giup-suc-de-ba-trum-bat-dong-san-pham-toi-20261226102551156.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T08:30:14+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Tổng giám đốc Đất Xanh Miền Nam bị cáo buộc giúp sức để \"bà trùm\" bất động sản phạm tội",
+  "title_vi": "Tổng giám đốc Đất Xanh Miền Nam bị đề nghị truy tố trong vụ \"bà trùm\" bất động sản",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 năm 2026, Cơ quan Cảnh sát điều tra Bộ Công an đề nghị truy tố bà Phạm Thị Hường, cựu Chủ tịch Hội đồng quản trị Công ty Phú Hồng Thịnh, về ba tội danh, trong đó có lạm dụng tín nhiệm chiếm đoạt tài sản. Ông Đỗ Văn Mạnh, Tổng giám đốc Đất Xanh Miền Nam, và ông Lê Văn Hân, nguyên nhân viên công ty, bị đề nghị truy tố về tội vi phạm quy định về kế toán gây hậu quả nghiêm trọng. Theo kết luận điều tra, năm 2019, ông Mạnh chỉ đạo ông Hân đứng tên ký hợp đồng đặt cọc nhận chuyển nhượng hai dự án, tổng giá trị hơn 1.123 tỷ đồng. Hơn 786,2 tỷ đồng tiền thu hộ từ khách hàng sau đó được chuyển vào tài khoản cá nhân của bà Hường.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Thị Hường",
+   "Đất Xanh Miền Nam",
+   "Đỗ Văn Mạnh",
+   "Phú Hồng Thịnh",
+   "Bộ Công an"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Phạm Thị Hường",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "61c29d18a9328af0",
   "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
   "source_id": "france24",
@@ -180,6 +457,33 @@
   "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/fis09893-263-copy--1--52132899411965084228520-16911784846909445550017.jpg",
   "image_by": null,
   "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/fis09893-263-copy--1--52132899411965084228520-16911784846909445550017.jpg",
+  "publisher": null
+ },
+ {
+  "id": "dca2693d74730a6f",
+  "url": "https://dantri.com.vn/bat-dong-san/hon-nua-du-an-tren-200-trieu-dongm2-o-tphcm-ha-gia-rao-thanh-khoan-van-yeu-20261225160230502.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T08:07:47+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Hơn nửa dự án trên 200 triệu đồng/m2 ở TPHCM hạ giá rao, thanh khoản vẫn yếu",
+  "title_vi": "Hơn nửa dự án chung cư trên 200 triệu đồng/m2 ở TPHCM giảm giá rao, vẫn khó bán",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 năm 2026, báo cáo quý 4 của Batdongsan.com.vn cho thấy 53% dự án chung cư giá trên 200 triệu đồng mỗi mét vuông tại TPHCM cũ dự kiến giảm giá rao so với quý 3. Trong nhóm này, 26% dự án giữ giá và 21% tăng giá. Giá rao hạ nhưng sức mua chưa trở lại, khi lãi vay còn cao và nguồn cung lệch về phân khúc đắt tiền. Theo công ty Savills, tỷ lệ hấp thụ căn hộ mới tại TPHCM trong quý 3 chỉ còn 25%, tương đương khoảng 1.400 căn bán được trên 5.800 căn sơ cấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "bất động sản TPHCM",
+   "chung cư cao cấp",
+   "giá rao",
+   "thanh khoản",
+   "lãi vay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -426,6 +730,31 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "55f196026a132857",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWEJFd00xWVBQZUJ6endGWnJwVE4weXJmYV9rTDN0b0dRZ3NRMnloN2c0LWltcjZSSFI2dnllcmJVd282U3Jjd0x4LWd1c0dvdkhUUTRpckJDUlpiN050YVVpamNzYmtYdWZWUHE4eXJVbGNucTNINWk2bUQ0TG5fNVNOMmpPRk1TNVdsZ2Q1Sy1vQWNVa1pVb1lRZFBSOHJLUWx6QmFFMXBtZXAyZVRXVG9B?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-26T07:49:31+00:00",
+  "fetched_at": "2026-12-26T09:27:51.386554+00:00",
+  "title_orig": "Thu hồi giấy phép phân phối xăng dầu của một doanh nghiệp",
+  "title_vi": "Một doanh nghiệp bị thu hồi giấy phép phân phối xăng dầu",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, một doanh nghiệp đã bị thu hồi giấy phép phân phối xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "thu hồi giấy phép",
+   "doanh nghiệp phân phối"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Dân trí"
  },
  {
   "id": "f0cd99576cf3bb34",
@@ -719,7 +1048,13 @@
    "logistics"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/giai-doan-2-san-bay-long-thanh-acv-khong-nhat-thiet-lam-chu-dau-tu-20261226145640338.htm",
+    "title_orig": "\"Giai đoạn 2 sân bay Long Thành, ACV không nhất thiết làm chủ đầu tư\""
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1327,7 +1662,13 @@
    "logistics"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thu-tuong-le-minh-hung-dua-ket-cau-ha-tang-tro-thanh-dong-luc-tang-truong-100261226151230069.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng: Đưa kết cấu hạ tầng trở thành động lực tăng trưởng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -6666,6 +7007,11 @@
     "source_id": "cointelegraph",
     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "title_orig": "Coinbase confirms exploit on Christmas, says user funds safe"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/san-tien-so-lon-nhat-nuoc-my-bi-hack-5160514.html",
+    "title_orig": "Sàn tiền số lớn nhất nước Mỹ bị hack"
    }
   ],
   "focus": false,
