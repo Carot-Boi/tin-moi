@@ -1,5 +1,363 @@
 [
  {
+  "id": "7299af7bb0341660",
+  "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+  "source_id": "nikkei",
+  "published_at": "2026-12-26T22:27:33.461328+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Middle East LNG shipping recovers to 50% of precrisis level",
+  "title_vi": "Vận chuyển LNG từ Trung Đông phục hồi bằng 50% mức trước khủng hoảng",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của Nikkei Asia, hoạt động vận chuyển khí thiên nhiên hóa lỏng (LNG) từ Trung Đông đã phục hồi lên mức 50% so với trước khủng hoảng.",
+  "category": "kinh-te",
+  "keywords": [
+   "LNG",
+   "Trung Đông",
+   "vận tải biển",
+   "năng lượng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "30c5d93977e90c1c",
+  "url": "https://thanhnien.vn/malaysia-tang-cuong-an-ninh-bien-o-sabah-sau-tuyen-bo-chu-quyen-cua-philippines-185261226204338039.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T22:10:00+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Malaysia tăng cường an ninh biển ở Sabah sau tuyên bố chủ quyền của Philippines",
+  "title_vi": "Malaysia tăng cường an ninh biển ở Sabah sau khi Philippines nhắc lại yêu sách chủ quyền",
+  "summary_vi": "Ngày 26 tháng 12, đài CNA đưa tin Malaysia đang tăng cường an ninh biển ngoài khơi bang Sabah, sau khi Philippines ngày 23 tháng 12 tái khẳng định yêu sách đối với một số khu vực tại bang này. Tổng tư lệnh Lực lượng Quốc phòng Malaysia Malek Razak Sulaiman khẳng định chủ quyền đối với Sabah là không thể thương lượng. Ngày 25 tháng 12, Bộ Ngoại giao Malaysia cũng đã bác bỏ tuyên bố của Philippines là vô căn cứ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Philippines",
+   "Sabah",
+   "chủ quyền",
+   "an ninh biển"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Tranh chấp Sabah",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "ca82c7a089bf64dd",
+  "url": "https://elpais.com/us/2026-12-26/el-gobernante-de-cuba-afirma-que-no-habra-rendicion-si-ee-uu-ataca-la-isla.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-26T22:02:57+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Díaz-Canel afirma que “no habrá rendición” si EE UU ataca Cuba",
+  "title_vi": "Chủ tịch Cuba Díaz-Canel: Sẽ không đầu hàng nếu Mỹ tấn công",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của báo El País, Chủ tịch Cuba Díaz-Canel khẳng định sẽ \"không có đầu hàng\" nếu Mỹ tấn công Cuba. Ông cũng thừa nhận đất nước đang chịu \"nhiều sức ép kinh tế\".",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Díaz-Canel",
+   "Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "effe332920f55c7e",
+  "url": "https://en.yna.co.kr/view/AEN20261222005500320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-26T22:00:16+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "(Yearender) S. Korean stocks see record rally, sharp reversal in 2026",
+  "title_vi": "Chứng khoán Hàn Quốc năm 2026: Tăng kỷ lục rồi đảo chiều mạnh",
+  "summary_vi": "Theo bài tổng kết đăng ngày 27 tháng 12 của hãng tin Yonhap, chỉ số KOSPI của Hàn Quốc lập đỉnh trong phiên 9.385,59 điểm ngày 19 tháng 6 năm 2026, sau khi tăng 101,4% trong nửa đầu năm. Đà tăng đến từ cổ phiếu bán dẫn và nhu cầu hạ tầng trí tuệ nhân tạo. Sang nửa cuối năm, chỉ số lao dốc, gần như xóa hết mức tăng của cả năm. Nguyên nhân gồm giá dầu tăng do chiến tranh Mỹ – Iran kéo dài, lãi suất tăng và lo ngại về khả năng sinh lời của các khoản đầu tư lớn vào trí tuệ nhân tạo.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Hàn Quốc",
+   "Samsung Electronics",
+   "SK hynix",
+   "chứng khoán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://img9.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222005500320_01_i_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/22/AEN20261222005500320_01_i_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "d09376bb57b03985",
+  "url": "https://en.yna.co.kr/view/AEN20261222005300320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-26T22:00:12+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "(Yearender) S. Korea reaps benefits of AI boom in 2026 but worries grow over what comes next",
+  "title_vi": "Hàn Quốc hưởng lợi từ cơn sốt AI năm 2026 nhưng lo ngại về chặng đường tiếp theo",
+  "summary_vi": "Theo bài tổng kết đăng ngày 27 tháng 12 của Yonhap, xuất khẩu của Hàn Quốc trong năm 2026 đã vượt mốc 1.000 tỷ USD nhờ chất bán dẫn. Riêng 11 tháng đầu năm, kim ngạch đạt 1.050 tỷ USD, và trong tháng 11, chip lần đầu chiếm hơn một nửa tổng xuất khẩu. Chính phủ dự báo tăng trưởng xuất khẩu năm 2027 chậm lại còn 16,9%. Nước này đang chịu sức ép phải chuẩn bị cho thời điểm chu kỳ tăng của ngành bán dẫn kết thúc.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "xuất khẩu",
+   "chất bán dẫn",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://img0.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515520005100_P4.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "92febd8472824841",
+  "url": "https://en.yna.co.kr/view/AEN20261223000800315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-26T22:00:07+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "(Yearender) From trial to trial: ex-president gets life sentence, chief justice is impeached",
+  "title_vi": "Hàn Quốc 2026: Cựu Tổng thống Yoon Suk Yeol lãnh án chung thân, Chánh án Tòa án Tối cao bị luận tội",
+  "summary_vi": "Theo bài tổng kết đăng ngày 27 tháng 12 của Yonhap, hồi tháng 2 năm 2026, tòa sơ thẩm ở Seoul tuyên cựu Tổng thống Yoon Suk Yeol án tù chung thân vì tội nổi loạn, liên quan việc ban bố thiết quân luật tháng 12 năm 2024. Phán quyết phúc thẩm dự kiến được đưa ra vào tháng 1, các công tố viên đặc biệt đã đề nghị án tử hình. Đến tháng 12 năm 2026, Quốc hội do Đảng Dân chủ cầm quyền dẫn dắt đã thông qua kiến nghị luận tội Chánh án Tòa án Tối cao Jo Hee-de.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Yoon Suk Yeol",
+   "Jo Hee-de",
+   "luận tội",
+   "thiết quân luật"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Hàn Quốc",
+  "perspectives": null,
+  "image": "https://img5.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000800315_01_i_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/23/AEN20261223000800315_01_i_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "7347e1cdb0816fad",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZW0zcXEzeVFaSVJNRHpzY2V5T3p1ZDlLenp5OGJRamF2b0FhUGpQMjhmZktQVFEzV2hGUGJoX0JJMlhDZXdMc3NJVWZvcTRoS25mcVc0bGl0Yk1vZFNyWVRqZEljSnRxX1Exb2RuampWUElkVWRJUTYzTFlKOFR6ellzVi1XVFBYcGIzbHYwU2JzRDhhTGVkYW1sb3p6ZFNOelFnSDFYU08tZ1U5ak1fWHdaS2U?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T22:00:01+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Giá vàng sáng nay 27/12/2026: Vàng miếng SJC, nhẫn trơn 9999 BTMC và vàng thế giới",
+  "title_vi": "Giá vàng sáng 27/12: Vàng miếng SJC, nhẫn trơn 9999 BTMC và vàng thế giới",
+  "summary_vi": "Sáng 27 tháng 12 năm 2026, Báo Đà Nẵng đưa tin về giá vàng miếng SJC, vàng nhẫn trơn 9999 của Bảo Tín Minh Châu và giá vàng thế giới.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "vàng nhẫn",
+   "Bảo Tín Minh Châu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Đà Nẵng"
+ },
+ {
+  "id": "683db6bd0096d91c",
+  "url": "https://thanhnien.vn/trai-phieu-chinh-phu-don-ky-han-10-nam-no-den-han-nam-2035-tang-dot-bien-185261226211524292.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T22:00:00+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Trái phiếu Chính phủ dồn kỳ hạn 10 năm, nợ đến hạn năm 2035 'tăng đột biến'",
+  "title_vi": "Trái phiếu Chính phủ dồn vào kỳ hạn 10 năm, nợ đến hạn năm 2035 tăng đột biến",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Kiểm toán Nhà nước cho biết năm 2035 ngân sách phải trả 461.893 tỉ đồng nợ trái phiếu Chính phủ đến hạn, gấp 2 đến 3,2 lần mức trung bình giai đoạn 2025 đến 2033. Nguyên nhân là trái phiếu phát hành năm 2025 chủ yếu tập trung ở kỳ hạn 10 năm. Tổng nợ công năm 2025 là hơn 4,28 triệu tỉ đồng, bằng 33,35% GDP, vẫn trong giới hạn Quốc hội cho phép.",
+  "category": "tai-chinh",
+  "keywords": [
+   "trái phiếu Chính phủ",
+   "nợ công",
+   "Kiểm toán Nhà nước",
+   "ngân sách nhà nước"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/tnw-ngan-hang-vang-tien-5-17935210050811570600300-0-0-1524-2439-crop-1798294025216704123149.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/26/tnw-ngan-hang-vang-tien-5-17935210050811570600300-0-0-1524-2439-crop-1798294025216704123149.jpg",
+  "publisher": null
+ },
+ {
+  "id": "6fa94a9e8d812766",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaXJZZ2VfNjJ4LUFwQTEtRXRPazNCWDE1MDNQd09lRC1rSVhqU1BobGtYSU0zMG1tdkNPM3dFZUx6Y3d1Nm9MUWlNdWhzRW1TSUpOOTN3b2pJR0Z6dUI5dENvZEJZNDFab1g4eGJ6aEt3NlZqX1c4eTR1UHRhQ0hPZXUzMjdXZ3k1N05iOS1xNWt6Rmk5aHR1RmFFajh0b2YwQUtVeFk1TkpqQ3VuOE5zMkF0dmYyd29tWXlaZkEwMUJxa1ZfZGJKc3dmaVdhTk5wSndYcGxBMm95V1dhTzlzSVFic1kwRWp4YUJ6T0VucFowTm1tWlVv?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-26T21:45:05+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Giá xăng dầu sáng nay 27/12: E5 RON92 và E10 RON95 cận kề mốc đáy, Diesel có thể giảm cực sâu? Giá đầy bình xe máy Honda",
+  "title_vi": "Giá xăng dầu ngày 27/12: E5 RON92, E10 RON95 gần mốc đáy, dầu diesel được đặt khả năng giảm sâu",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của Techz.vn, giá xăng E5 RON92 và E10 RON95 đang cận kề mốc đáy. Bài báo cũng đặt câu hỏi liệu giá dầu diesel có thể giảm rất sâu hay không.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "E5 RON92",
+   "E10 RON95",
+   "dầu diesel"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Techz.vn"
+ },
+ {
+  "id": "8778c75abbe43c19",
+  "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
+  "source_id": "scmp",
+  "published_at": "2026-12-26T21:43:38+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Israel’s new PM warns against incitement as anti-government protest turns violent",
+  "title_vi": "Biểu tình chống chính phủ mới ở Israel biến thành bạo lực, Thủ tướng cảnh báo hành vi kích động",
+  "summary_vi": "Tối 26 tháng 12 (giờ Israel), hàng nghìn người Israel xuống đường phản đối chính phủ của Thủ tướng Gadi Eisenkot, một số người đốt lửa và ném chai lọ. Ông Eisenkot cảnh báo về \"sự kích động nguy hiểm\" và cho biết nhiều người đã bị bắt vì đe dọa các quan chức dân cử và \"âm mưu giết người\". Các cuộc biểu tình, đôi khi có bạo lực, mang đậm tâm lý chống người Ả Rập.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu",
+   "biểu tình",
+   "Tel Aviv"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+    "title_orig": "Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss",
+    "title_orig": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+    "title_orig": "Pro-Netanyahu protesters clash with Israeli police, set fires"
+   }
+  ],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": "South China Morning Post (Hong Kong) nhấn mạnh lời cảnh báo của Thủ tướng mới về sự kích động, đồng thời nêu tâm lý chống người Ả Rập trong các cuộc biểu tình. El País (Tây Ban Nha) tập trung vào ông Netanyahu, cho biết ông kêu gọi đấu tranh \"cho đến khi chính phủ sụp đổ\", và nêu việc một đường cao tốc ở Tel Aviv bị chặn. Reuters (Anh) gọi rõ đây là người biểu tình ủng hộ ông Netanyahu đụng độ cảnh sát và đốt lửa, còn Der Spiegel (Đức) mô tả đó là bạo loạn trong các cuộc biểu tình phản đối chính phủ mới.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "58b0bc072e70caab",
+  "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+  "source_id": "theblock",
+  "published_at": "2026-12-26T21:23:08+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+  "title_vi": "'Sheikh tình báo' của UAE từ bỏ 49% cổ phần tại World Liberty Financial được ông Trump hậu thuẫn",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của trang The Block, dẫn các báo cáo truyền thông, một sheikh của Các Tiểu vương quốc Ả Rập Thống nhất (UAE), được gọi là \"sheikh tình báo\", đã từ bỏ 49% cổ phần tại World Liberty Financial và ngân hàng mà công ty này đề xuất thành lập. World Liberty Financial là công ty được ông Trump hậu thuẫn. Thượng nghị sĩ Dân chủ Richard Blumenthal, người sắp làm chủ tịch một ủy ban điều tra của Thượng viện, gọi việc hiến tặng này là \"chiêu trò truyền thông\".",
+  "category": "tien-so",
+  "keywords": [
+   "World Liberty Financial",
+   "UAE",
+   "Donald Trump",
+   "Richard Blumenthal"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b70756dd29026881",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNzZMNFNET1pIMVJTajI4SVVnNEVIc3hUNUZwamdQRTJvblhmT3FyTF90VkM5NzRlLXJNYWNqT0Jic1BDOHR1dkJlZjllMmE1QWtwZXdldFNycng2eTRoSVl1cmdjdFFhYVdPSUdkclJIMUJxVU5ZdnJrQmhBaFEyQV9FQjdOS1E3VjZNNVFpRHROTWo1aTBLZmowSWk?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T21:06:01+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Giá vàng tuần tới: “Phép thử” thanh khoản thấp cuối năm",
+  "title_vi": "Giá vàng tuần tới: “Phép thử” thanh khoản thấp cuối năm",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, Tạp chí Diễn đàn Doanh nghiệp đề cập triển vọng giá vàng tuần tới, với “phép thử” là thanh khoản thấp dịp cuối năm.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "dự báo giá vàng",
+   "thanh khoản",
+   "cuối năm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tạp chí Diễn đàn Doanh nghiệp"
+ },
+ {
+  "id": "02800fed48bd3e93",
+  "url": "https://tass.com/world/2241543",
+  "source_id": "tass",
+  "published_at": "2026-12-26T21:02:01+00:00",
+  "fetched_at": "2026-12-26T22:27:33.461328+00:00",
+  "title_orig": "Group of US lawmakers cautions Trump against military action targeting Cuba",
+  "title_vi": "Nhiều nghị sĩ Mỹ cảnh báo ông Trump không nên hành động quân sự với Cuba",
+  "summary_vi": "Theo bản tin ngày 26 tháng 12 (giờ Mỹ) của hãng tin Nga TASS, một nhóm nghị sĩ Mỹ thuộc cả hai đảng phản đối việc chính quyền Tổng thống Donald Trump mở chiến dịch quân sự chống Cuba. Họ cho rằng Cuba không đe dọa an ninh Mỹ và mọi hành động như vậy sẽ là bất hợp pháp nếu Quốc hội không phê chuẩn. Trước đó, ngày 24 tháng 12, ông Trump nói Washington sẽ quyết định trong những tuần tới về việc có cần hành động quân sự hay không. Chủ tịch Cuba Miguel Diaz-Canel cảnh báo bất cứ ai dám tấn công nước này sẽ phải đối mặt với “địa ngục trần gian”.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "Quốc hội Mỹ",
+   "Miguel Diaz-Canel"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "97ddd9879b5a21a1",
   "url": "https://tass.com/world/2241541",
   "source_id": "tass",
@@ -21,6 +379,36 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
     "title_orig": "Israeli military says it struck senior Hezbollah member"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
+    "title_orig": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Hezbollah's top military commander targeted in air strike, Israel says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5",
+    "title_orig": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+    "title_orig": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+    "title_orig": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss",
+    "title_orig": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef"
    }
   ],
   "focus": false,
@@ -49,7 +437,18 @@
    "Hrubieszow"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
+    "title_orig": "Poland says Russian drone crashed on its territory"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+    "title_orig": "Poland and Finland report new Russian military airspace violations"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -245,7 +644,13 @@
    "tiền điện tử"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "techcrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "title_orig": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,

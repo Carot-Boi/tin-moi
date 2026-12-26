@@ -750,7 +750,13 @@
    "Paraguay"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/mua-lu-bao-tuyet-nang-nong-ky-luc-do-el-nino-185261226221920838.htm",
+    "title_orig": "Mưa lũ, bão tuyết, nắng nóng kỷ lục do El Nino"
+   }
+  ],
   "focus": false,
   "story": "Hiện tượng El Nino",
   "perspectives": null,
