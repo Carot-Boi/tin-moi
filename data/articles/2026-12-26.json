@@ -1,5 +1,540 @@
 [
  {
+  "id": "9e477ff9319c4a82",
+  "url": "https://thanhnien.vn/them-hang-ngan-hoc-sinh-tphcm-nghi-tet-16-ngay-mung-10-am-lich-di-hoc-lai-185261226122325016.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T06:17:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Thêm hàng ngàn học sinh TP.HCM nghỉ tết 16 ngày, mùng 10 âm lịch đi học lại",
+  "title_vi": "Thêm hàng ngàn học sinh TP.HCM được nghỉ Tết Nguyên đán 16 ngày",
+  "summary_vi": "Trưa 26 tháng 12, hiệu trưởng Trường Trung học phổ thông Trường Chinh, TP.HCM, xác nhận học sinh trường nghỉ Tết chính thức từ ngày 1 đến hết ngày 12 tháng 2 năm 2027. Tính cả cuối tuần, kỳ nghỉ kéo dài 16 ngày, từ 23 tháng Chạp đến hết mùng 9 tháng Giêng âm lịch. Học sinh đi học lại ngày 15 tháng 2, tức mùng 10 âm lịch. Một số trường khác tại thành phố cũng cho học sinh nghỉ 16 ngày.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "nghỉ Tết 2027",
+   "học sinh",
+   "Trường THPT Trường Chinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/thpt-truong-chinh-nghi-tet-16-ngay-17982644311481265513784-288-0-1360-2048-crop-17982645124391084363946.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/26/thpt-truong-chinh-nghi-tet-16-ngay-17982644311481265513784-288-0-1360-2048-crop-17982645124391084363946.jpg",
+  "publisher": null
+ },
+ {
+  "id": "009f1b8c17a37063",
+  "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-chi-dao-trien-khai-muc-thue-vat-10-tu-dau-nam-2027-20261226123803597.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T06:13:29+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Bộ Tài chính chỉ đạo triển khai mức thuế VAT 10% từ đầu năm 2027",
+  "title_vi": "Từ ngày 1/1/2027, nhiều hàng hóa, dịch vụ trở lại mức thuế VAT 10%",
+  "summary_vi": "Ngày 26 tháng 12, Bộ Tài chính cho biết từ ngày 1 tháng 1 năm 2027, các hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng sẽ không còn áp dụng mức 8% mà trở lại mức 10%. Chính sách giảm 2% thuế theo nghị quyết của Quốc hội hết hiệu lực vào cuối ngày 31 tháng 12 năm 2026. Bộ nhấn mạnh đây không phải là chính sách tăng thuế mới. Cơ quan thuế và hải quan được yêu cầu tuyên truyền, hướng dẫn người nộp thuế chuẩn bị hóa đơn và áp dụng đúng thuế suất.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế giá trị gia tăng",
+   "Bộ Tài chính",
+   "thuế VAT 10%",
+   "doanh nghiệp"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tu-1-1-2027-nhieu-hang-hoa-dich-vu-tro-lai-thue-vat-10-100261226121733049.htm",
+    "title_orig": "Từ 1/1/2027, nhiều hàng hóa, dịch vụ trở lại thuế VAT 10%"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/nguoi-tieu-dung-mua-sam-tai-he-thong-sieu-thi-winmart-06627480298576995916363-69041931131133208632829.jpg",
+  "image_by": {
+   "source_id": "vtv",
+   "url": "https://vtv.vn/tu-1-1-2027-nhieu-hang-hoa-dich-vu-tro-lai-thue-vat-10-100261226121733049.htm"
+  },
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/nguoi-tieu-dung-mua-sam-tai-he-thong-sieu-thi-winmart-06627480298576995916363-69041931131133208632829.jpg",
+  "publisher": null
+ },
+ {
+  "id": "b97a0175abd23191",
+  "url": "https://vtv.vn/serbia-chuan-bi-bau-cu-tong-thong-100261226100217786.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-26T06:11:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Serbia chuẩn bị bầu cử tổng thống",
+  "title_vi": "Serbia chuẩn bị bầu cử tổng thống",
+  "summary_vi": "Ngày 27 tháng 12, Serbia sẽ tổ chức bầu cử tổng thống với 3 ứng cử viên, sau khi chiến dịch vận động đã kết thúc. Các điểm bỏ phiếu trong nước mở cửa từ 7 giờ đến 22 giờ theo giờ địa phương. Ứng cử viên cần hơn 50% số phiếu để thắng ngay vòng đầu, nếu không, hai người dẫn đầu sẽ vào vòng hai trong vòng 15 ngày.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "bầu cử tổng thống",
+   "bỏ phiếu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Bầu cử tổng thống Serbia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6fc9e9068fc920f7",
+  "url": "https://dantri.com.vn/giao-duc/them-tinh-phia-bac-cong-bo-mon-thi-thu-3-vao-lop-10-nam-2027-20261226121130725.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T06:09:43+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Thêm tỉnh phía Bắc công bố môn thi thứ 3 vào lớp 10 năm 2027",
+  "title_vi": "Phú Thọ chọn tiếng Anh là môn thi thứ ba vào lớp 10 năm học 2027-2028",
+  "summary_vi": "Ngày 26 tháng 12, Sở Giáo dục và Đào tạo tỉnh Phú Thọ công bố tiếng Anh là môn thi thứ ba vào lớp 10 năm học 2027-2028, bên cạnh toán và ngữ văn. Trước đó, một số địa phương phía Bắc cũng đã công bố môn thi thứ ba. Theo quy chế mới, từ năm học 2028-2029, kỳ thi vào lớp 10 sẽ chỉ còn hai môn toán và ngữ văn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phú Thọ",
+   "thi lớp 10",
+   "tiếng Anh",
+   "môn thi thứ ba"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6f58d25fc0e30cd9",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2MyTDNhc2c1NktHTVNFd24tNlR3RVBoT1pHLWpWS194Vk5zdy1hSVJCZmUxbHBmR2k1V0pYNTFzLWVWZGVPZDBRdlNHaExZYzJsU2Z4QVZxYmpyODRrRllvYk1oMldPa2R3QUFQVlhfM0lROXpYWVVlUEFDWThieUlGQkV0WEdnaUNybXRqLUJ6a01jN2V1Q0NDNGNQbWNQXzk5cktDWjcwb3c?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T06:08:30+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Giá vàng thế giới phục hồi bất ngờ, kỳ vọng lãi suất đảo chiều",
+  "title_vi": "Giá vàng thế giới phục hồi bất ngờ, kỳ vọng lãi suất đảo chiều",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, giá vàng thế giới phục hồi bất ngờ, trong khi kỳ vọng về lãi suất đảo chiều.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng thế giới",
+   "lãi suất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Laodong.vn"
+ },
+ {
+  "id": "6cf8e5fc45a470a4",
+  "url": "https://dantri.com.vn/dt360/mua-lu-sat-lo-dat-tai-ecuador-khien-it-nhat-8-nguoi-thiet-mang-20261226122241290.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T06:06:25+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Mưa lũ, sạt lở đất tại Ecuador khiến ít nhất 8 người thiệt mạng",
+  "title_vi": "Mưa lũ, sạt lở đất tại Ecuador làm nhiều người thiệt mạng",
+  "summary_vi": "Từ đêm Giáng sinh 24 tháng 12, mưa lớn kéo dài gây ngập lụt và sạt lở đất tại tỉnh Esmeraldas, Ecuador, khiến ít nhất 8 người thiệt mạng và nhiều nhà cửa bị vùi lấp. Trong khi đó, hãng tin TASS của Nga đưa tin có ít nhất 17 người chết do sạt lở đất tại Ecuador.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ecuador",
+   "Esmeraldas",
+   "mưa lũ",
+   "sạt lở đất"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2241469",
+    "title_orig": "At least 17 killed by landslides in Ecuador"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "36adf895cccf364b",
+  "url": "https://dantri.com.vn/giao-duc/dai-hoc-quoc-gia-ha-noi-dieu-chinh-lich-thi-danh-gia-nang-luc-giam-le-phi-20261226125753232.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T06:04:27+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Đại học Quốc gia Hà Nội điều chỉnh lịch thi đánh giá năng lực, giảm lệ phí",
+  "title_vi": "Đại học Quốc gia Hà Nội đổi lịch thi đánh giá năng lực 2027, giảm lệ phí",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Đại học Quốc gia Hà Nội dự kiến tổ chức 5 đợt thi đánh giá năng lực năm 2027, từ ngày 13 tháng 3 đến ngày 9 tháng 5, giảm một đợt so với năm 2026. Lệ phí giảm từ 600.000 đồng xuống 520.000 đồng mỗi lượt. Cấu trúc đề cơ bản giữ ổn định, gồm 3 phần, làm trong 195 phút trên máy tính, thang điểm 150.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đại học Quốc gia Hà Nội",
+   "thi đánh giá năng lực",
+   "lệ phí thi",
+   "tuyển sinh 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e0108f2a9b355892",
+  "url": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+  "source_id": "scmp",
+  "published_at": "2026-12-26T06:00:07+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Pope Leo urges awakening of the world’s conscience in Christmas message",
+  "title_vi": "Giáo hoàng Leo kêu gọi thức tỉnh lương tri thế giới trong thông điệp Giáng sinh",
+  "summary_vi": "Ngày 25 tháng 12, trong thông điệp Giáng sinh truyền thống, Giáo hoàng Leo kêu gọi thức tỉnh lương tri của thế giới. Ông xót xa trước cảnh tăm tối và giá lạnh mà trẻ em ở Ukraine, Gaza và Sudan đang phải chịu. Khoảng 25.000 tín hữu đã tụ họp tại Quảng trường Thánh Phêrô để nghe thông điệp. Vị Giáo hoàng người Mỹ đầu tiên cũng lên án việc dân thường thương vong tại Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Giáo hoàng Leo",
+   "Vatican",
+   "Giáng sinh",
+   "Ukraine",
+   "Gaza"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "8de6a0bf0704abad",
+  "url": "https://thanhnien.vn/doi-tuyen-viet-nam-phai-than-trong-cao-do-khong-de-mat-loi-the-o-vong-loai-world-cup-185261225025503275.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T05:56:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Đội tuyển Việt Nam phải thận trọng cao độ, không để mất lợi thế ở vòng loại World Cup",
+  "title_vi": "Tuyển Việt Nam cần giữ vị trí hạt giống số 2 trước bốc thăm vòng loại World Cup",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, đội tuyển Việt Nam đang xếp hạng 99 thế giới, hạng 17 châu Á, thuộc nhóm hạt giống số 2 trước lễ bốc thăm vòng loại thứ hai World Cup 2030 khu vực châu Á. Vị trí này chưa chắc chắn vì đội xếp sau là Kyrgyzstan chỉ kém 20,75 điểm. Đội tuyển cần thi đấu tốt trong đợt trận quốc tế tháng 3 năm 2027, trước lễ bốc thăm ngày 11 tháng 5.",
+  "category": "the-thao",
+  "keywords": [
+   "đội tuyển Việt Nam",
+   "vòng loại World Cup 2030",
+   "bảng xếp hạng FIFA",
+   "Kyrgyzstan"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-thao/bao-indonesia-chi-ra-dieu-dang-lo-voi-tuyen-viet-nam-o-vong-loai-world-cup-20261226123857447.htm",
+    "title_orig": "Báo Indonesia chỉ ra điều đáng lo với tuyển Việt Nam ở vòng loại World Cup"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/24/vn3minhtutn24-12-26-17981413860581917912805-0-0-452-723-crop-17981420789851319944221.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b6e3a417d7f48ae3",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNa2JUYzhhaVhqZDRrNk1ZRS1HdVNRcWlqeVQ0YjdwQkh5U1RqMU1nSF93dVR2eGEwci1seVFXVGxmT1A4YVpiRDJWYm9kU2lvVEp2Mll0aWJDVkpmWDBObnU5X0N6U2ZIM0NaRDgyYW5OV2lXUVl0b2lkY0xBYXRVUGU3QkswTEFoLXA4UjBKZ1F2Mjd4RktkTmdMWVloYVhXeXNGbTc3WHdwRXZETzlTS2xVM1lNOXlEaXNiWkNHenNGajZDSHRKS243M2Y1dDZRUVJ0X210NWlxTS1iNXpLYmF2MGxNNXdndnowZnMzOURoZlVuVzN0S3dmUEItWmtXRXcw?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T05:52:49+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Giá vàng hôm nay trưa 26/12: Vàng SJC, vàng 9999 đi ngang, người 'đu đỉnh' có thể lỗ tới 65 triệu đồng/lượng",
+  "title_vi": "Giá vàng trưa 26/12: Vàng SJC, vàng 9999 đi ngang, người mua đỉnh có thể lỗ tới 65 triệu đồng/lượng",
+  "summary_vi": "Trưa 26 tháng 12, giá vàng SJC và vàng 9999 đi ngang. Người mua vào lúc giá đỉnh có thể lỗ tới 65 triệu đồng mỗi lượng.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "vàng 9999"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Ngôi Sao VN – Chuyển động cùng Sao"
+ },
+ {
+  "id": "64a8633b5c62862f",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-dua-ket-cau-ha-tang-tro-thanh-dong-luc-tang-truong-post1156873.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-26T05:45:04+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Đưa kết cấu hạ tầng trở thành động lực tăng trưởng",
+  "title_vi": "Thủ tướng Lê Minh Hưng: Đưa kết cấu hạ tầng trở thành động lực tăng trưởng",
+  "summary_vi": "Sáng 26 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự hội nghị tổng kết năm 2026 và triển khai nhiệm vụ năm 2027 của Bộ Xây dựng. Thủ tướng đề nghị Bộ cụ thể hóa chỉ đạo của Tổng Bí thư, Chủ tịch nước Tô Lâm, coi hạ tầng giao thông chiến lược và logistics hiện đại là khâu đột phá để nâng cao năng lực cạnh tranh quốc gia. Theo báo cáo tại hội nghị, giá trị tăng thêm toàn ngành năm 2026 ước tăng trên 11,8%. Cả nước đưa vào khai thác thêm 395 km đường cao tốc, nâng tổng chiều dài lên 3.345 km.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Bộ Xây dựng",
+   "hạ tầng giao thông",
+   "cao tốc",
+   "logistics"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrsw0p0HPNnm4n3BWw5d-h9WDpYRV_jKxzTgBOw0jiI_u7gHextzHEcMHkUEw629OWsdF1BY2aWdTiEQDdtBxUxF/ttxvn_2612-thu-tuong-hoi-nghi-bo-xay-dung-12.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2GO3dnbC5QCZfWEA3Ywk4ZgxWRPZ0Ekg-KxsUDr7uvckBEaZBSVT9uCQzwPtReQrR_ZyZWdxeV2wbZDw8adlrrs/ttxvn_2612-thu-tuong-hoi-nghi-bo-xay-dung-12.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "8351ab53d5dfa92b",
+  "url": "https://thanhnien.vn/highlight-clb-cong-an-ha-noi-5-2-clb-bac-ninh-dinh-bac-ruc-sang-ngoi-dau-vuot-mat-185261226124341456.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T05:43:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Highlight CLB Công an Hà Nội 5-2 CLB Bắc Ninh: Đình Bắc rực sáng, ngôi đầu vuột mất",
+  "title_vi": "Đình Bắc tỏa sáng, Công an Hà Nội thắng Bắc Ninh 5-2 nhưng vuột ngôi đầu lượt đi",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, câu lạc bộ Công an Hà Nội thắng đậm Bắc Ninh 5-2, trong đó Đình Bắc lập cú đúp và có một pha kiến tạo. Tuy nhiên, bàn thua ở phút 68 khiến thầy trò huấn luyện viên Mano Polking để ngôi đầu lượt đi V-League vào tay câu lạc bộ Nam Định.",
+  "category": "the-thao",
+  "keywords": [
+   "Đình Bắc",
+   "Công an Hà Nội",
+   "Bắc Ninh",
+   "Nam Định",
+   "V-League"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c968ac69a7ebd132",
+  "url": "https://en.yna.co.kr/view/AEN20261226001400315",
+  "source_id": "yonhap",
+  "published_at": "2026-12-26T05:42:30+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Lee says S. Korea began process to build nuclear-powered submarines",
+  "title_vi": "Tổng thống Hàn Quốc: Đã khởi động quá trình đóng tàu ngầm hạt nhân",
+  "summary_vi": "Ngày 26 tháng 12, Tổng thống Hàn Quốc Lee Jae Myung cho biết nước này đã bắt đầu quá trình tự phát triển tàu ngầm chạy bằng năng lượng hạt nhân. Theo ông, Hàn Quốc đang bố trí ngân sách, bắt đầu thiết kế chi tiết và thảo luận thủ tục nhập nhiên liệu uranium làm giàu từ Mỹ. Tàu sẽ mang vũ khí thông thường, chiếc đầu tiên dự kiến hạ thủy vào giữa thập niên 2030. Ông Lee nhấn mạnh tầm quan trọng của năng lực quốc phòng tự chủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Lee Jae Myung",
+   "tàu ngầm hạt nhân",
+   "Mỹ",
+   "quốc phòng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+    "title_orig": "South Korea to begin work on nuclear-powered submarine, seeks US fuel"
+   }
+  ],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null,
+  "image": "https://img5.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052613930001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052613930001300_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "d327f14ff0b43841",
+  "url": "https://thanhnien.vn/tim-thay-hai-cot-liet-si-va-lo-penicillin-ghi-thong-tin-le-van-truong-o-campuchia-185261226102507592.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-26T05:38:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Tìm thấy hài cốt liệt sĩ và lọ penicillin ghi thông tin Lê Văn Trường ở Campuchia",
+  "title_vi": "Tìm thấy hài cốt liệt sĩ cùng lọ thuốc ghi tên Lê Văn Trường ở Campuchia",
+  "summary_vi": "Sáng 26 tháng 12, Đội K91 thuộc Bộ Chỉ huy quân sự tỉnh Đồng Tháp phát hiện một bộ hài cốt liệt sĩ tại tỉnh Pursat, Campuchia. Cạnh đó có lọ thuốc penicillin chứa mảnh giấy ghi tên Lê Văn Trường, sinh năm 1958, trung úy, hy sinh ngày 4 tháng 3 năm 1985, quê được ghi ở Nông Cống, Thanh Hóa. Đây chưa phải kết luận về danh tính. Đội K91 mong thân nhân, cựu chiến binh và cơ quan liên quan cung cấp thông tin để xác minh.",
+  "category": "thoi-su",
+  "keywords": [
+   "hài cốt liệt sĩ",
+   "Đội K91",
+   "Lê Văn Trường",
+   "Campuchia",
+   "Thanh Hóa"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/quy-tap-hai-cot-liet-si-3-17982547563421239571599-117-0-1397-2048-crop-17982550552991817176482.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/26/quy-tap-hai-cot-liet-si-3-17982547563421239571599-117-0-1397-2048-crop-17982550552991817176482.jpg",
+  "publisher": null
+ },
+ {
+  "id": "c320ee4640566acc",
+  "url": "https://tuoitre.vn/ha-tinh-dua-du-an-mo-sat-thach-khe-vao-danh-muc-thu-hoi-dat-tu-nam-2027-100261226112637714.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T05:33:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Hà Tĩnh đưa dự án mỏ sắt Thạch Khê vào danh mục thu hồi đất từ năm 2027",
+  "title_vi": "Hà Tĩnh đưa dự án mỏ sắt Thạch Khê vào danh mục thu hồi đất từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Hội đồng nhân dân tỉnh Hà Tĩnh đã thông qua nghị quyết về danh mục dự án phải thu hồi đất từ năm 2027, trong đó có dự án khai thác và chế biến sâu quặng sắt Thạch Khê. Riêng phần dự án này tại xã Thạch Khê cần thu hồi hơn 1.814 ha, tại xã Thạch Lạc gần 224 ha. Theo lãnh đạo xã Thạch Khê, đất trước đây giao cho Công ty cổ phần sắt Thạch Khê nay được thu hồi để giao nhà đầu tư mới. Mỏ có trữ lượng được đánh giá hơn 544 triệu tấn, từng được xem là mỏ sắt lớn nhất Đông Nam Á.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hà Tĩnh",
+   "mỏ sắt Thạch Khê",
+   "thu hồi đất",
+   "quặng sắt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/179825866895235436606176285262503543660617628526250a6b4592a6f155e1d3acf4e33ad6f91bf-17982587415621911643315-199-0-1527-2536-crop-17982588725411219933239.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/26/179825866895235436606176285262503543660617628526250a6b4592a6f155e1d3acf4e33ad6f91bf-17982587415621911643315-199-0-1527-2536-crop-17982588725411219933239.jpg",
+  "publisher": null
+ },
+ {
+  "id": "6a11d50742dc6293",
+  "url": "https://tuoitre.vn/bo-noi-vu-huong-dan-bo-nhiem-pho-truong-phong-thuoc-so-xep-luong-voi-cong-chuc-100261226105623921.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T05:25:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Bộ Nội vụ hướng dẫn bổ nhiệm phó trưởng phòng thuộc sở, xếp lương với công chức",
+  "title_vi": "Bộ Nội vụ hướng dẫn bổ nhiệm phó trưởng phòng thuộc sở",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Bộ Nội vụ đã trả lời kiến nghị của tỉnh Ninh Bình về tiêu chuẩn bổ nhiệm phó trưởng phòng thuộc sở theo Nghị định 334 năm 2025. Bộ cho biết người được bổ nhiệm lần đầu vào chức danh lãnh đạo, quản lý không nhất thiết phải đáp ứng đủ yêu cầu đã kinh qua chức danh cấp dưới. Tỉnh được đề nghị căn cứ quy định để quyết định từng trường hợp theo thẩm quyền.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Nội vụ",
+   "bổ nhiệm",
+   "công chức",
+   "Ninh Bình"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/anh-cong-chuc-1756113524242235106276-220-0-1560-2560-crop-17982565423791610621656.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/26/anh-cong-chuc-1756113524242235106276-220-0-1560-2560-crop-17982565423791610621656.jpg",
+  "publisher": null
+ },
+ {
+  "id": "145f76001269ce3b",
+  "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-26T05:23:39+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "At least 14 elderly killed in retirement home fire in southern Brazil",
+  "title_vi": "Cháy viện dưỡng lão ở miền nam Brazil, ít nhất 14 người thiệt mạng",
+  "summary_vi": "Tối 25 tháng 12 (giờ địa phương), hỏa hoạn bùng phát tại viện dưỡng lão Lírio do Campo ở thị trấn Porto Belo, bang Santa Catarina, miền nam Brazil. Chính quyền địa phương xác nhận 14 người thiệt mạng, và trang tin O Globo cho biết tất cả đều là người cao tuổi. Một số người khác được cứu, đám cháy đã được khống chế, còn việc tìm kiếm người có thể mất tích vẫn tiếp tục. Nguyên nhân cháy chưa rõ, chính quyền bang cam kết điều tra pháp y.",
+  "category": "the-gioi",
+  "keywords": [
+   "Brazil",
+   "cháy viện dưỡng lão",
+   "Santa Catarina",
+   "Porto Belo"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+    "title_orig": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+  "publisher": null
+ },
+ {
+  "id": "63208c0311d149c4",
+  "url": "https://tuoitre.vn/chu-tich-phuong-binh-quoi-thong-tin-ve-viec-trieu-cuong-tran-vao-khu-dan-cu-100261226114623381.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T05:19:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Chủ tịch phường Bình Quới thông tin về việc triều cường tràn vào khu dân cư",
+  "title_vi": "Triều cường tràn vào khu dân cư Bình Quới – Thanh Đa, TP.HCM",
+  "summary_vi": "Sáng 26 tháng 12, triều cường từ sông Sài Gòn tràn vào khu Bình Quới – Thanh Đa, TP.HCM, gây ngập đường, khu chợ Thanh Đa và một số nhà tầng trệt. Chủ tịch phường Bình Quới Đặng Minh Nguyên cho biết tại một vị trí đang thi công kè, nước theo các cống cũ tràn lên mặt đường. Đơn vị thi công đã bơm thoát nước và xử lý tạm hệ thống cống. Tại một khu đất thấp trũng khác, dân quân hỗ trợ đắp bao chống tràn.",
+  "category": "thoi-su",
+  "keywords": [
+   "triều cường",
+   "Bình Quới",
+   "Thanh Đa",
+   "TP.HCM",
+   "ngập lụt"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/trieu-cuong-tran-vao-chung-cu-thanh-da-hang-loat-nha-dan-bi-ngap-luc-rang-sang-185261226120603539.htm",
+    "title_orig": "Triều cường tràn vào chung cư Thanh Đa, hàng loạt nhà dân bị ngập lúc rạng sáng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/trieu-cuong-02-edit-17982630020911424324318-367-0-1707-2560-crop-1798263061683120224430.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/26/trieu-cuong-02-edit-17982630020911424324318-367-0-1707-2560-crop-1798263061683120224430.jpg",
+  "publisher": null
+ },
+ {
+  "id": "de463c9b34894fa4",
+  "url": "https://vtv.vn/iraq-thiet-hai-700-trieu-usd-do-cac-vu-tan-cong-tau-cho-dau-10026122609253089.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-26T05:15:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Iraq thiệt hại 700 triệu USD do các vụ tấn công tàu chở dầu",
+  "title_vi": "Iraq thiệt hại hơn 700 triệu USD do các vụ tấn công tàu chở dầu",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, chính phủ Iraq công bố các vụ tấn công tàu chở dầu liên tiếp bằng máy bay không người lái đã gây thiệt hại hơn 700 triệu USD. Người phát ngôn chính phủ cho biết 13 máy bay không người lái đã được sử dụng và đều được phóng từ bên ngoài lãnh thổ Iraq. Riêng ngày 23 tháng 12, ba tàu chở dầu bị tấn công ở vùng biển phía nam cảng Basra. Thủ tướng Iraq đã chỉ đạo lập hai ủy ban chuyên trách để điều tra động cơ và xác định thủ phạm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "tàu chở dầu",
+   "máy bay không người lái",
+   "Basra"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Tấn công tàu dầu Iraq",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "466a752cb4b4b7ab",
   "url": "https://thanhnien.vn/nguoi-dan-ong-dieu-khien-xe-may-o-tphcm-bi-can-cau-nga-de-dut-lia-chan-185261226115456928.htm",
   "source_id": "thanhnien",
@@ -896,6 +1431,41 @@
   "publisher": null
  },
  {
+  "id": "ef96f056f069c36d",
+  "url": "https://vtv.vn/nhat-ban-don-dot-khong-khi-lanh-manh-nhat-mua-dong-100261226085140636.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-26T03:05:00+00:00",
+  "fetched_at": "2026-12-26T06:27:30.957476+00:00",
+  "title_orig": "Nhật Bản đón đợt không khí lạnh mạnh nhất mùa đông",
+  "title_vi": "Nhật Bản đón đợt không khí lạnh mạnh nhất từ đầu mùa đông",
+  "summary_vi": "Trong hai ngày 26 và 27 tháng 12, một khối không khí lạnh mạnh được dự báo bao trùm Nhật Bản, gây tuyết dày trên diện rộng. Đợt tuyết đến đúng lúc người dân bắt đầu về quê đón năm mới, làm tăng nguy cơ gián đoạn giao thông. Chính phủ Nhật Bản đã lập bộ phận thu thập thông tin tại Văn phòng Thủ tướng để ứng phó. Cơ quan khí tượng khuyến cáo người dân cân nhắc lịch trình và hạn chế ra ngoài khi tuyết rơi dày.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "không khí lạnh",
+   "tuyết rơi",
+   "giao thông"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss",
+    "title_orig": "帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261226001528_comm.jpg",
+  "image_by": {
+   "source_id": "asahi",
+   "url": "http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss"
+  },
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "6cff094b22ccc952",
   "url": "https://tuoitre.vn/yeu-cau-bao-dam-du-thuoc-cap-cuu-dieu-tri-benh-trong-dip-tet-dinh-mui-100261226075941372.htm",
   "source_id": "tuoitre",
@@ -1536,6 +2106,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
     "title_orig": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-und-usa-im-konflikt-touristen-sichten-us-kriegsschiff-vor-inselstaat-a-c6206d16-99d7-4de9-9936-f830d27f3fda#ref=rss",
+    "title_orig": "Kuba und USA im Konflikt: Touristen sichten US-Kriegsschiff vor Inselstaat"
    }
   ],
   "focus": false,
@@ -2250,6 +2825,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY19QWEZZaFFnNlJXSERKX3RJUUJsOFZ6WUhrMl9ocEN0RXllY0hzeHJacFctbEdMblZEd0ZNcVhzTDdtLU52bVRCcHlBb2E5elFMVmJwdl9yQXlwLTE0R0JtV1FLc2FBblBpZEdZUzZzV3FBZjM0X2MzMkpFNkEtaEZNWmFwdUlVV19BRA?oc=5",
     "title_orig": "Russian missiles and drones pummel Ukraine as Christmas truce ends"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+    "title_orig": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends"
    }
   ],
   "focus": false,
@@ -2886,7 +3466,13 @@
    "thông xe"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/dt360/huong-dan-luu-thong-tren-cau-can-vanh-dai-3-tphcm-tu-2812-20261226102741775.htm",
+    "title_orig": "Hướng dẫn lưu thông trên cầu cạn Vành đai 3 TPHCM từ 28/12"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
