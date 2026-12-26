@@ -352,7 +352,14 @@
    "giảm thuế"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDJSMzAtSGJseVU1RWFNdVBkb19HWUVaZGwwU0NIZUlUTUpnRzZzMVg3ZXhYQ1VSMlJzQUpVMHJEaEZtUm5WWVh4dUdRaU1ZODF0X0ZrMUxST0l6cXZ5VFUxTHFJYzRUbHNVRWZkcC1lWUI3dHhwRFhqdkxReHlCNjJqaVFNRFJxV3V0SVNuOVoyandJeEQ2UkJ6eFBPRU91azdJb1FR?oc=5",
+    "title_orig": "VAT trở lại mức 10% từ 2027, xăng dầu cũng được đề xuất thu thuế",
+    "publisher": "Báo Tri thức và Cuộc sống"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1848,6 +1855,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
     "title_orig": "Ukraine: Is there any chance of an extension to the ceasefire?"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ukraine-de-xuat-ngung-ban-lien-tuc-trong-2-tuan-10026122520323184.htm",
+    "title_orig": "Ukraine đề xuất ngừng bắn liên tục trong 2 tuần"
    }
   ],
   "focus": false,
