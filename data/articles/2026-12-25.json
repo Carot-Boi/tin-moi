@@ -8304,7 +8304,13 @@
    "giảm giá"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-26122026-giam-dong-loat-dau-brent-roi-moc-90-usd-thung-185261226072635544.htm",
+    "title_orig": "Giá xăng dầu hôm nay 26.12.2026: Giảm đồng loạt, dầu Brent rời mốc 90 USD/thùng"
+   }
+  ],
   "focus": true,
   "story": "Giá xăng dầu trong nước",
   "perspectives": null,
