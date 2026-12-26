@@ -1,5 +1,344 @@
 [
  {
+  "id": "8893567b161f2c63",
+  "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T13:13:59+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+  "title_vi": "Israel tấn công Gaza, ít nhất 4 người Palestine thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, các cuộc tấn công của Israel tại Dải Gaza làm ít nhất 4 người Palestine thiệt mạng và một bé gái bị thương. Theo đài Al Jazeera, số người chết vì các cuộc tấn công của Israel tại Gaza kể từ lệnh \"ngừng bắn\" năm ngoái đã vượt quá 1.830.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "Palestine",
+   "ngừng bắn"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825499_3210.html",
+    "title_orig": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6cb423eef5ac04cf",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmQ4YlR5WkpJcVFqdG5sZ21zUG5DVzYwRkx6d01uMFEyRGY0LS1yTkpYbVV3VDZQQ2xZMnhNQ2dFTUVqaldqMjYza0R2bXZzUEZxRUNfRVNMRmlIdHNybnUxYmxVTnRJUVlZcVFuU0RUUlFUVTZWSWFjTnAwWmpjbGRFZDRpY2NvS203Z3BrSXlZcU9uOWhET1dB?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T13:06:00+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Chốt giá vàng hôm nay ngày 26/12 tăng hay giảm?",
+  "title_vi": "Giá vàng ngày 26 tháng 12: tăng hay giảm?",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, báo Sức khỏe & Đời sống đề cập việc chốt giá vàng trong ngày, với câu hỏi giá tăng hay giảm. Dữ liệu chỉ có tiêu đề, không nêu mức giá cụ thể.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "thị trường vàng"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Sức khỏe & Đời sống"
+ },
+ {
+  "id": "3ed62876c462d94a",
+  "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+  "source_id": "scmp",
+  "published_at": "2026-12-26T13:04:25+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+  "title_vi": "Tuyết lớn \"hiếm gặp trong một thập kỷ\" ở Nhật Bản làm gián đoạn nhiều chuyến bay",
+  "summary_vi": "Ngày 26 tháng 12, hơn 100 chuyến bay tại Nhật Bản bị hủy khi nước này chuẩn bị đón đợt tuyết rơi được gọi là \"mười năm mới có một lần\". Hơn 80 chuyến thuộc hãng Japan Airlines và khoảng 30 chuyến do All Nippon Airways khai thác. Nhiều du khách Hong Kong bị ảnh hưởng, một số chuyến bay giữa Hong Kong và Sapporo bị hoãn lâu hoặc phải chuyển hướng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "bão tuyết",
+   "hủy chuyến bay",
+   "Sapporo",
+   "Hong Kong"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6b765e4417a6bdf1",
+  "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T13:00:57+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "What to expect as Serbia heads to key presidential election?",
+  "title_vi": "Serbia hướng tới cuộc bầu cử tổng thống quan trọng",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Serbia đang hướng tới một cuộc bầu cử tổng thống quan trọng. Trước đó, hồi tháng 10, một liên minh mới do sinh viên dẫn dắt đã giành đa số ghế tại Quốc hội, chấm dứt thế áp đảo của đảng cầm quyền.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "bầu cử tổng thống",
+   "liên minh sinh viên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "397bf214ddc783f9",
+  "url": "https://vtv.vn/khu-bao-ton-thien-nhien-van-hoa-dong-nai-duoc-cong-nhan-la-vuon-di-san-asean-100261226191232222.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-26T13:00:00+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Khu Bảo tồn Thiên nhiên - Văn hóa Đồng Nai được công nhận là Vườn Di sản ASEAN",
+  "title_vi": "Khu Bảo tồn Thiên nhiên - Văn hóa Đồng Nai là Vườn Di sản ASEAN",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Ủy ban nhân dân thành phố Đồng Nai đã tổ chức lễ công bố danh hiệu Vườn Di sản ASEAN cho Khu Bảo tồn Thiên nhiên - Văn hóa Đồng Nai. Khu bảo tồn quản lý hơn 100.000 héc-ta, có hệ sinh thái rừng tự nhiên, vùng đất ngập nước hồ Trị An và nhiều loài quý hiếm như voi châu Á, bò tót. Theo Bộ Nông nghiệp và Môi trường, Việt Nam hiện có 15 Vườn Di sản ASEAN, nhiều nhất khu vực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đồng Nai",
+   "Vườn Di sản ASEAN",
+   "đa dạng sinh học",
+   "hồ Trị An"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/voi-1-14291613360184364013642-31893218531827309115946.webp",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/voi-1-14291613360184364013642-31893218531827309115946.webp",
+  "publisher": null
+ },
+ {
+  "id": "b53fef626f0302ad",
+  "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+  "source_id": "theverge",
+  "published_at": "2026-12-26T13:00:00+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "One company says Congress just gave it a green light for deep-sea mining",
+  "title_vi": "Công ty khai thác đáy biển cho rằng luật mới của Mỹ bảo vệ giấy phép của mình",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, chính quyền Tổng thống Trump vừa chứng nhận kế hoạch khai thác đáy biển sâu của công ty The Metals Company tại khu vực Thái Bình Dương giữa Hawaii và Mexico. Công ty cho rằng luật cấp phép hạ tầng mới được Quốc hội Mỹ thông qua có thể khiến chính quyền sau này khó thu hồi giấy phép, nhưng các chuyên gia pháp lý chưa bị thuyết phục. Dự án vẫn phải qua đánh giá môi trường, trong khi vùng biển này nằm ngoài quyền tài phán của Mỹ và đàm phán quốc tế về quy tắc khai thác còn đang diễn ra.",
+  "category": "the-gioi",
+  "keywords": [
+   "khai thác đáy biển",
+   "The Metals Company",
+   "chính quyền Trump",
+   "Thái Bình Dương",
+   "khoáng sản quan trọng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "34ead5fca258ec39",
+  "url": "https://www.vietnamplus.vn/thu-tuong-ra-chi-thi-ve-to-chuc-tet-dinh-mui-2027-vui-tuoi-an-toan-tiet-kiem-post1156925.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-26T12:58:05+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Thủ tướng ra Chỉ thị về tổ chức Tết Đinh Mùi 2027 vui tươi, an toàn, tiết kiệm",
+  "title_vi": "Thủ tướng ra Chỉ thị tổ chức Tết Đinh Mùi 2027 vui tươi, an toàn, tiết kiệm",
+  "summary_vi": "Ngày 26 tháng 12, Thủ tướng Lê Minh Hưng ký Chỉ thị số 43 về tổ chức Tết Nguyên đán Đinh Mùi năm 2027 vui tươi, lành mạnh, an toàn, tiết kiệm. Thủ tướng yêu cầu bảo đảm hàng hóa cung ứng liên tục, chất lượng, giá cả hợp lý, không để thiếu hàng hay tăng giá bất hợp lý. Bộ Công Thương được giao theo dõi sát thị trường và bảo đảm nguồn cung xăng dầu, nhất là trước, trong và sau Tết.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Tết Đinh Mùi 2027",
+   "Chỉ thị 43",
+   "Bộ Công Thương",
+   "bình ổn giá"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thu-tuong-yeu-cau-khong-de-thieu-hang-tang-gia-bat-hop-ly-dip-tet-100261226195617152.htm",
+    "title_orig": "Thủ tướng yêu cầu không để thiếu hàng, tăng giá bất hợp lý dịp Tết"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHn7Vv8-Mu7U-6X2qzMRyU4ucopoe7XQ0MjeGfC6fj1d2O68Kok39VxEegRpLRCZeeA/vnp-daotet.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/_ztUFzSMd1M1IncBVAqc8W9J6JIyTTYtKd3lJv1Feo63mMhPDh3_mcdKX7q_MPEj/vnp-daotet.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "3857af0252adfc9b",
+  "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+  "source_id": "scmp",
+  "published_at": "2026-12-26T12:53:10+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
+  "title_vi": "Trung Quốc được cho là mua máy bay tiếp dầu Il-78MK-90A của Nga",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 của báo South China Morning Post, không quân Trung Quốc được cho là đã đặt mua máy bay tiếp dầu trên không Il-78MK-90A nâng cấp của Nga. Bắc Kinh muốn tăng tầm bay và thời gian hoạt động cho phi đội chiến đấu cơ ngày càng lớn. Thông tin được hãng tình báo quốc phòng Janes đưa ra, dẫn một nguồn tin giấu tên trong ngành công nghiệp Nga.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nga",
+   "Il-78MK-90A",
+   "máy bay tiếp dầu",
+   "không quân"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d75c54fc70ecbba7",
+  "url": "https://www.vietnamplus.vn/canh-sat-israel-tang-cuong-an-ninh-doi-pho-bieu-tinh-post1156922.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-26T12:48:12+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Cảnh sát Israel tăng cường an ninh đối phó biểu tình",
+  "title_vi": "Cảnh sát Israel tăng cường an ninh đối phó biểu tình",
+  "summary_vi": "Ngày 26 tháng 12, cảnh sát Israel tăng cường an ninh trước các cuộc biểu tình dự kiến diễn ra vào buổi tối tại Tel Aviv và nhiều địa phương khác, với thêm 2.000 nhân viên an ninh tại Tel Aviv. Các cuộc tuần hành phản đối chính phủ của Thủ tướng Gadi Eisenkot trong tuần qua liên tiếp xảy ra đụng độ, bạo lực và đe dọa nhằm vào chính trị gia. Theo báo Le Monde, ông Benjamin Netanyahu đã kêu gọi một cuộc biểu tình mới tại Tel Aviv chống người kế nhiệm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Tel Aviv",
+   "biểu tình",
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+    "title_orig": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot"
+   }
+  ],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmErjwbytgbXibkPiW_oJeLMyaNZErsKxVhQ4b7fBpMpi2yGjKz049CgAhyFYM2bKN2ryjw9KkUAqMIT8qvL4mZDs_33gHWrrmPPRkQVc1fvE0-e-wyJciZfSdj4YWSGeZI/vna-potal-israel-huy-dong-2000-canh-sat-bao-dam-an-ninh-tai-tel-aviv-9243419.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36bm4CySzm-tByfK2s8meF8AdYJ5zgebvXsmUlhCxyVIJyiENbYk5EGRDwncVMnntK7bdXTiO3_PdklGKnpe7e7WaMlqgN1WInDfIkhc_-R7JxETtBGlIsZY6NRGx5FwD5w/vna-potal-israel-huy-dong-2000-canh-sat-bao-dam-an-ninh-tai-tel-aviv-9243419.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "af2376ce8b8a80d8",
+  "url": "https://vtv.vn/thu-tuong-tao-dot-pha-ve-ngoai-giao-kinh-te-khoa-hoc-va-cong-nghe-100261226192147394.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-26T12:47:00+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Thủ tướng: Tạo đột phá về ngoại giao kinh tế, khoa học và công nghệ",
+  "title_vi": "Thủ tướng: Tạo đột phá về ngoại giao kinh tế, khoa học và công nghệ",
+  "summary_vi": "Chiều 26 tháng 12, Thủ tướng Lê Minh Hưng dự hội nghị tổng kết công tác ngành ngoại giao năm 2026 và triển khai nhiệm vụ năm 2027. Thủ tướng đề nghị toàn ngành lấy lợi ích quốc gia, dân tộc làm mục tiêu cao nhất, chuyển trọng tâm từ mở rộng quan hệ sang nâng cao chất lượng quan hệ. Ông cũng yêu cầu nỗ lực cao nhất để tổ chức thành công Năm APEC 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "ngoại giao",
+   "APEC 2027",
+   "Bộ Ngoại giao"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nganh-ngoai-giao-nam-2027-1-96717939514982655302199-14849386988336882513227.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nganh-ngoai-giao-nam-2027-1-96717939514982655302199-14849386988336882513227.png",
+  "publisher": null
+ },
+ {
+  "id": "cc452220385a80a9",
+  "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T12:38:46+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+  "title_vi": "Iraq siết an ninh sau khi Kataib Hezbollah cảnh báo người dân tránh xa Đại sứ quán Mỹ",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, Bộ trưởng Nội vụ Iraq ra lệnh triển khai các đơn vị an ninh. Trước đó, nhóm vũ trang Kataib Hezbollah do Iran hậu thuẫn cảnh báo người dân tránh xa khu vực Đại sứ quán Mỹ. Theo hãng tin Reuters, an ninh tại thủ đô Baghdad đã được siết chặt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Kataib Hezbollah",
+   "Đại sứ quán Mỹ",
+   "Baghdad",
+   "Iran"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+    "title_orig": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "52adf58e476b9847",
+  "url": "https://www.vietnamplus.vn/tu-quan-ly-bao-ve-bien-gioi-den-kien-tao-khong-gian-phat-trien-post1156916.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-26T12:27:14+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Từ quản lý, bảo vệ biên giới đến kiến tạo không gian phát triển",
+  "title_vi": "Từ quản lý, bảo vệ biên giới đến kiến tạo không gian phát triển",
+  "summary_vi": "Ngày 26 tháng 12, Hội nghị công tác biên giới đất liền năm 2026 diễn ra tại Hà Nội do Phó Thủ tướng, Bộ trưởng Bộ Quốc phòng Phan Văn Giang chủ trì. Ông nhấn mạnh phải đặt nhiệm vụ quản lý, bảo vệ biên giới trong tổng thể chiến lược phát triển, coi khu vực biên giới là không gian phát triển và kết nối chiến lược. Tham dự có đại diện các bộ, ngành và 22 tỉnh, thành phố có biên giới đất liền.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phan Văn Giang",
+   "biên giới đất liền",
+   "Bộ Quốc phòng",
+   "Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvi__AANyVbGotREpU59VsfPsZbhcuFvS8bbGC7xvOS66I5q9vnQr03ChZsm4wvN2uGUuEIakW6-aCTTScH0KRc/ttxvn_dai-tuong-phan-van-giang-3584.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFexdSA7WjWHp2I-MkOzKhrqZGBOQc1vviMguxVC3x-1PHlbMn8vt1wo-5JHOqDXVew/ttxvn_dai-tuong-phan-van-giang-3584.jpg.avif",
+  "publisher": null
+ },
+ {
   "id": "bd424c164970af6d",
   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
   "source_id": "aljazeera",
@@ -48,6 +387,59 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/26/edit-gen-h-hoa-don-ngoc-thach-1784628796489195381928-320-0-1920-2560-crop-1798286569365863663823.jpeg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/26/edit-gen-h-hoa-don-ngoc-thach-1784628796489195381928-320-0-1920-2560-crop-1798286569365863663823.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "862db1f0391d941b",
+  "url": "https://dantri.com.vn/doi-song/nhieu-ky-su-cong-nghe-o-anh-my-bo-viec-chuyen-nghe-tho-dien-sua-xe-20261226000435419.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T12:07:00+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Nhiều kỹ sư công nghệ ở Anh, Mỹ, bỏ việc chuyển nghề thợ điện, sửa xe",
+  "title_vi": "Một số nhân viên công nghệ ở Anh, Mỹ chuyển sang làm thợ điện, sửa xe",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, trước làn sóng sa thải và sự phát triển của trí tuệ nhân tạo, một số nhân viên công nghệ ở Anh và Mỹ đã chuyển sang học nghề điện, sửa ô tô. Tại London, chị Millie Mercedes Chhetri, cựu kỹ sư phần mềm, chuyển làm thợ điện sau hơn 300 hồ sơ xin việc không thành và đạt thu nhập khoảng 50.000 bảng mỗi năm. Tại Mỹ, anh Kevin Brough, cựu lập trình viên bị cho thôi việc tháng 5 năm 2024, đã đăng ký học công nghệ ô tô từ mùa hè năm 2025.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "sa thải công nghệ",
+   "chuyển nghề",
+   "Anh",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "bce45fcce35d01d2",
+  "url": "https://dantri.com.vn/the-gioi/phong-thi-nghiem-trung-quoc-thap-hy-vong-thu-nghiem-thuoc-dieu-tri-ung-thu-20261226190401600.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-26T12:05:33+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Phòng thí nghiệm Trung Quốc thắp hy vọng thử nghiệm thuốc điều trị ung thư",
+  "title_vi": "Phòng thí nghiệm robot Trung Quốc thử thuốc ung thư trên tế bào của bệnh nhân",
+  "summary_vi": "Theo bài báo công bố trên tạp chí Nature Communications đầu tháng 12 năm 2026, các nhà khoa học Trung Quốc đã phát triển một nền tảng tự động nuôi cấy các cụm tế bào khối u của chính bệnh nhân để thử thuốc. Nhóm nghiên cứu cho biết hệ thống giữ được cấu trúc ba chiều của khối u và cho phép đánh giá phản ứng với thuốc trong vòng 3 ngày. Công nghệ này có thể giúp cá nhân hóa việc điều trị ung thư và hỗ trợ phát triển thuốc mới.",
+  "category": "suc-khoe",
+  "keywords": [
+   "ung thư",
+   "Trung Quốc",
+   "phòng thí nghiệm robot",
+   "điều trị cá nhân hóa"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -221,6 +613,32 @@
    "Boko Haram",
    "Hồ Chad",
    "Emmanuel Macron"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b6188336c029f23b",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-26T11:28:46+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+  "title_vi": "Pakistan đình chỉ hoạt động của Al Jazeera vì đưa tin vụ tấn công mỏ Barrick",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 của hãng Reuters, Pakistan đã đình chỉ hoạt động của đài Al Jazeera liên quan đến việc đưa tin về vụ tấn công mỏ của công ty Barrick.",
+  "category": "the-gioi",
+  "keywords": [
+   "Pakistan",
+   "Al Jazeera",
+   "Barrick",
+   "tự do báo chí"
   ],
   "importance": 6,
   "related": [],
@@ -412,6 +830,31 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "c0eeb42433a7aa3a",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNREotVWFZdVdIdnZvQlhzNTRUS2dEVHFjTzVxTDJfMU9SOUR3QVp3Y2dteXdoX2xNWjUxQl9jVmlLTWo5WU9xWEhFclhGUmIzTnBsOUNkNzFnMFA3SVN6SXFpbWZxUWtSVkNkYlZJVXRNcXB2UmhLbGhhemhEcnRpZTVQRVVaM2R3SlZTT0RoYXN1d0NWSVh5YWVoVlZsanRVTVViWTBFdmxSand6Y3VQUEtVQ1VXM2lJa2FOYzU1SlZDSVliMmU2VlUxQW1Fd3FPZ1kzMHNwQkRjVmQ1?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-26T10:45:00+00:00",
+  "fetched_at": "2026-12-26T13:27:29.410047+00:00",
+  "title_orig": "Giá xăng dầu trong nước tăng đồng loạt, so với các nước lân cận có đang chênh lệch nhiều?",
+  "title_vi": "Giá xăng dầu trong nước tăng đồng loạt, có chênh lệch nhiều so với các nước lân cận?",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 của báo Gia đình và Xã hội, giá xăng dầu trong nước tăng đồng loạt. Bài báo đặt vấn đề giá này có chênh lệch nhiều so với các nước lân cận hay không.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "Việt Nam",
+   "các nước lân cận"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Gia đình & Xã hội"
  },
  {
   "id": "4bde3280fac75a99",
@@ -1361,6 +1804,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
     "title_orig": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN29wWm4wN3dkb0pIb3EzdzRXNHlJX2NvVEdKOTV2QkRGRFRUbTVacGlTNXVWUS05bmZZQ2MxYTU3ajhFemRQN2RvOVB5eDgwdjRoVEs3WlFJdkM4YS16dUp0dGU4X0hjbGlJSURRaXJZZk5vREYxQ0dSbzdlbXBiTVUyV1pXZ2M?oc=5",
+    "title_orig": "Death toll in Congo’s Ebola outbreak surpasses 7,000 people"
    }
   ],
   "focus": false,
@@ -3030,6 +3478,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
     "title_orig": "South Korea to begin work on nuclear-powered submarine, seeks US fuel"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWJWWmZ1YVl2b3p0VHh4U3ZxS1RIR0tmaGlVblh6V05UQnJtSko0RklCb3FTYWowejZidldoSV9BaHh5eU9USmFETUZNSjdmN0VUMEoyektTMzlTaW45eUVfWlpiTTV6TjZlRzZoUVFuZy1wbjY4NmZma3ZlXzJONWt5ZHlRZTUwVmNOWTZwbkpkUjdxSTU0TVRSbG1iUQ?oc=5",
+    "title_orig": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved"
    }
   ],
   "focus": false,
@@ -6638,7 +7091,13 @@
    "chứng khoán"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/them-22-co-phieu-tu-san-hnx-chuyen-sang-hose-duoc-dua-vao-bang-chinh-20261226195049144.htm",
+    "title_orig": "Thêm 22 cổ phiếu từ sàn HNX chuyển sang HoSE được đưa vào Bảng chính"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
