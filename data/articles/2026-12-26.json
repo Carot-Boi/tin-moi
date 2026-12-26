@@ -1,5 +1,128 @@
 [
  {
+  "id": "7a0a62862c4d76f7",
+  "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-26T16:03:00+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Russians snap up new homes built on Ukraine 'graveyard'",
+  "title_vi": "Người Nga đổ xô mua nhà mới xây trên nền đổ nát ở Mariupol",
+  "summary_vi": "Theo bài đăng ngày 26 tháng 12 của đài DW (Đức), Nga đang xây các chung cư cao tầng tại thành phố Mariupol của Ukraine bị chiếm đóng, trên nền những tòa nhà bị phá hủy trong cuộc tấn công. Phần lớn người mua mua để ở hoặc cho thuê, theo nội dung trao đổi trên các diễn đàn cư dân. Một số cư dân cũ cho biết họ mất nhà sau các đợt tấn công hồi tháng 3 năm 2022. Một người trong số đó cáo buộc việc xây dựng gấp rút nhằm xóa dấu vết tội ác.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mariupol",
+   "Nga",
+   "Ukraine",
+   "bất động sản",
+   "vùng chiếm đóng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://static.dw.com/image/78236479_6.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2e5628080cb7c177",
+  "url": "https://tass.com/world/2241521",
+  "source_id": "tass",
+  "published_at": "2026-12-26T16:02:06+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Houthi attack on Riyadh leaves two killed, 24 others injured",
+  "title_vi": "Mảnh tên lửa Houthi bị đánh chặn rơi xuống Riyadh, 2 người chết, 24 người bị thương",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, mảnh vỡ từ một tên lửa bị đánh chặn do lực lượng Houthi ở Yemen phóng đã rơi xuống thủ đô Riyadh của Saudi Arabia, làm 2 phụ nữ thiệt mạng và 24 người bị thương. Hai nạn nhân tử vong là một công dân Ai Cập và một công dân Syria. Trong số người bị thương có 8 công dân Saudi Arabia và 16 người nước ngoài. Người phát ngôn lực lượng phòng vệ dân sự cho biết một số công trình dân sự cũng bị hư hại nhẹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Riyadh",
+   "Saudi Arabia",
+   "tên lửa",
+   "Yemen"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+    "title_orig": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+    "title_orig": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+    "title_orig": "2 women killed in Saudi capital by debris from an intercepted missile that is blamed on Houthis"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": "Các báo đưa tin khá tương đồng về số thương vong và nguyên nhân là mảnh vỡ từ tên lửa bị đánh chặn. TASS của Nga gọi Houthi là phong trào nổi dậy Ansar Allah của Yemen và dẫn chi tiết từ phía phòng vệ dân sự Saudi Arabia. Reuters (Anh) và Le Monde (Pháp) gọi thẳng là tên lửa của Houthi, còn AP News (Mỹ) dùng cách nói thận trọng hơn là tên lửa được cho là của Houthi.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "40b7ed7a91b462a8",
+  "url": "https://www.vietnamplus.vn/khan-truong-pho-bien-chinh-sach-thue-giup-kieu-bao-yen-tam-ve-nuoc-post1156942.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-26T15:56:09+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Khẩn trương phổ biến chính sách thuế giúp kiều bào yên tâm về nước",
+  "title_vi": "Khẩn trương phổ biến chính sách thuế giúp kiều bào yên tâm về nước",
+  "summary_vi": "Ngày 25 tháng 12, Chính phủ ban hành Nghị quyết 51/2026 nhằm tháo gỡ vướng mắc về tạm hoãn xuất cảnh do chưa hoàn thành nghĩa vụ thuế và thủ tục mã số thuế, trong đó có trường hợp người Việt Nam định cư ở nước ngoài. Thực hiện chỉ đạo của Thủ tướng Lê Minh Hưng, Bộ Ngoại giao đã yêu cầu các cơ quan đại diện ở nước ngoài khẩn trương phổ biến nghị quyết tới kiều bào. Mục tiêu là giúp bà con yên tâm về thăm quê, nhất là dịp Tết Nguyên đán sắp tới.",
+  "category": "thoi-su",
+  "keywords": [
+   "kiều bào",
+   "Bộ Ngoại giao",
+   "Nghị quyết 51",
+   "tạm hoãn xuất cảnh",
+   "thuế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHmfmynq2k10sd6wtI7ODyQgDkOs_hFozKGXnauxLMe29LxSwxTloq3rYUW-3_QiEmayAKAz3NnOtp08gQRfumD4Qyb4EaVky8aPBkobBjxra/ttxvn_cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-1.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFZie6AgB6SPxYCnuTDqQbh72sOdFVUwyVme42MEIQcPaedbvlsZ4Mackwnr3R2KZLv_1ncXWgxVLwl8cYUGdPhQ/ttxvn_cuc-thue-giai-dap-vuong-mac-cua-kieu-bao-1.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "0918874de83fd313",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-26T15:46:05+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+  "title_vi": "Al Jazeera lên tiếng về việc Pakistan đóng cửa văn phòng tại Islamabad",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, hãng truyền thông Al Jazeera đã lên tiếng phản hồi việc Pakistan đóng cửa văn phòng của hãng tại thủ đô Islamabad.",
+  "category": "the-gioi",
+  "keywords": [
+   "Al Jazeera",
+   "Pakistan",
+   "Islamabad",
+   "báo chí"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ibhrahim-horizontal-thumb-1798299884.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "cc092f441b821920",
   "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
   "source_id": "scmp",
@@ -50,6 +173,33 @@
   "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/cao-toc-lang-son-cao-bang-56464795436115584888722-93897994734438782454788.png",
   "image_by": null,
   "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/cao-toc-lang-son-cao-bang-56464795436115584888722-93897994734438782454788.png",
+  "publisher": null
+ },
+ {
+  "id": "de74d70c6a16790d",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFp1X3R5cktqd3M2SkNlbjRjd19nWjZEQlRBcndGOFRnb21xZGFDSk9Iek9zWlN6VXBjUkEtM3Y2ejFZMXhDdTZVNVFzUGRKNlNIeXVNT1A5RDQ1UnBhM3FFdUxNQnFSMktVd2tKV2VKbElWbl9UeWdsN0xPUjN4Z1pXMktSRHZr?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-26T15:08:00+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
+  "title_vi": "Mỹ tạm ngớt bão dữ cuối tuần, đầu tuần thời tiết lại ảnh hưởng hai bờ Đông - Tây",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, các cơn bão dữ dội tạm lắng trong cuối tuần, trước khi thời tiết xấu trở lại và ảnh hưởng đến bờ Đông và bờ Tây vào đầu tuần sau.",
+  "category": "the-gioi",
+  "keywords": [
+   "bão",
+   "thời tiết",
+   "bờ Đông",
+   "bờ Tây",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -156,6 +306,32 @@
   "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/26/lua--ao-3-65041581259559444843263-21593325991295192521882.png",
   "image_by": null,
   "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/26/lua--ao-3-65041581259559444843263-21593325991295192521882.png",
+  "publisher": null
+ },
+ {
+  "id": "103605ce665dc7e3",
+  "url": "https://tuoitre.vn/nghi-si-thai-lan-de-xuat-tang-thue-nguoi-doc-than-tu-25-tuoi-100261226213842255.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T14:56:00+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Nghị sĩ Thái Lan đề xuất tăng thuế người độc thân từ 25 tuổi",
+  "title_vi": "Nghị sĩ Thái Lan đề xuất tăng thuế người độc thân từ 25 tuổi",
+  "summary_vi": "Ngày 22 tháng 12, tại phiên họp Thượng viện Thái Lan, Thượng nghị sĩ Decha Nutalai đề xuất đánh thuế cao hơn với người từ 25 tuổi trở lên chưa kết hôn, và cao hơn nữa với cặp vợ chồng chưa có con sau 5 năm cưới. Ông cũng đề xuất nhà nước hỗ trợ một nửa chi phí nuôi con, riêng gia đình từ 3 con trở lên được hỗ trợ toàn bộ. Các đề xuất đang gây tranh cãi, nhưng mới chỉ là ý kiến cá nhân trong quá trình Thượng viện bàn giải pháp cải thiện tỉ lệ sinh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "thuế độc thân",
+   "tỉ lệ sinh",
+   "Decha Nutalai"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/thai-lan-ti-le-sinh-1798293337348708897752-2-0-599-1140-crop-1798293358153760547826.png",
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -348,6 +524,57 @@
   "publisher": null
  },
  {
+  "id": "b364df154e580051",
+  "url": "https://tuoitre.vn/lam-ro-nguyen-nhan-su-co-thang-may-khach-san-khien-7-du-khach-bi-thuong-o-vung-tau-10026122621325587.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T14:37:00+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Làm rõ nguyên nhân sự cố thang máy khách sạn khiến 7 du khách bị thương ở Vũng Tàu",
+  "title_vi": "Sự cố thang máy khách sạn ở Vũng Tàu, 7 du khách bị thương",
+  "summary_vi": "Khoảng 14 giờ ngày 26 tháng 12, thang máy tại khách sạn Bạch Dương ở phường Vũng Tàu, TP.HCM, gặp sự cố khi đang chở 8 du khách đi xuống. Bảy người bị thương được đưa đi cấp cứu, trong đó một trường hợp chấn thương phức tạp được chuyển về trung tâm TP.HCM điều trị. Cơ quan chức năng đang làm rõ nguyên nhân.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vũng Tàu",
+   "thang máy",
+   "khách sạn Bạch Dương",
+   "du khách"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/thang-may-1798294957168549182809-100-0-885-1500-crop-17982950185261408907251.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/26/thang-may-1798294957168549182809-100-0-885-1500-crop-17982950185261408907251.jpg",
+  "publisher": null
+ },
+ {
+  "id": "fc8b43301f46d1a2",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeGo1amY4UDM3bVpwc1g2ZVF1azctMktweG5VcWIzOUUzVGduRVZkd044NUtKc0pQcTZDZU0zN0FGbUJFT1hiYndzazJNWmFDRXF3WjJiYUdwZXl6REs4LW9pME1wZmY3YjFMem1iMGlVYWtZMVllSDNObDRuc0UybVdFeG52c3dZbVdoU3RSbjVQNUp0VkpzTU1mNmp6U01jYkJCTXZUTG1fdnBPXzJkTFd3ZlVuLXRzalE4Y1FyMG11cGRuMm92Vl9IMXFSS3ZkV3FsbjJDSmF4bTZrOWxLbzVMQ0lCOVBCaFJv?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T14:36:43+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Giá vàng hôm nay 27/12/2026 chưa ngừng lao dốc, chờ Fed 'đổi ý' để trở lại đỉnh 5.000 USD, nên phân bổ danh mục đầu tư thế nào?",
+  "title_vi": "Giá vàng ngày 27/12 chưa ngừng lao dốc, chờ Fed 'đổi ý' để trở lại đỉnh 5.000 USD",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12 về giá vàng ngày 27 tháng 12, giá vàng chưa ngừng lao dốc. Bài báo đặt vấn đề vàng chờ Cục Dự trữ Liên bang Mỹ đổi ý để trở lại đỉnh 5.000 USD, cùng câu hỏi nên phân bổ danh mục đầu tư thế nào.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "đầu tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Thế giới và Việt Nam"
+ },
+ {
   "id": "afbcaccc5f1c773b",
   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03U2lOM1ZVVmFYcjNEZDcxX0E1QkJKMjhHMnI5Z1NBaVN0WXdLaTB6S1lLckc4VldiRGRhbG1GTDB5dTVrYU1TSHpOM182QmxSckRfLXlxRi1jQWRCZWJKRGs3VERSZnQ5a04zc0VyREdtcEpm?oc=5",
   "source_id": "cnn",
@@ -396,6 +623,32 @@
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmEHl9eVdrx0WK9r-oT2NLJi-ggwUDiNB0aFtaIQKxcUTFReZDD6sAV65KJrDxKP6_g/south-sudan-helicopter-wreckagejpg.jpg.webp",
   "image_by": null,
   "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36Y5sn5OWKIRNCY-w9TYrd7vVgc3Ab5_o-6g5Rv-f55DajEJQbLsrNlFoL_bgoXfBTw/south-sudan-helicopter-wreckagejpg.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "301ca836499f9a47",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-26T14:26:09+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+  "title_vi": "Israel không kích Gaza, 8 người thiệt mạng theo giới chức Palestine",
+  "summary_vi": "Theo tin đăng ngày 26 tháng 12, giới chức Palestine cho biết các cuộc không kích của Israel tại Dải Gaza đã làm 8 người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gaza",
+   "Palestine",
+   "không kích"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -522,7 +775,13 @@
    "máy bay không người lái"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+    "title_orig": "Houthi drone strike on Yemen school kills 7, wounds 60"
+   }
+  ],
   "focus": false,
   "story": "Xung đột Saudi – Houthi",
   "perspectives": null,
@@ -604,6 +863,32 @@
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmHbCxHNDtdW-McOZ72yqCo4/lv.png.webp",
   "image_by": null,
   "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36THGPWSuwTljRPdw3YIeJ2Q/lv.png.avif",
+  "publisher": null
+ },
+ {
+  "id": "2fc70d58d7ff6609",
+  "url": "https://tuoitre.vn/nguoi-linh-mu-noi-xanh-viet-nam-ke-lai-khoanh-khac-cham-mat-nhom-phien-quan-tai-abyei-100261226201729473.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T14:02:00+00:00",
+  "fetched_at": "2026-12-26T16:17:23.954968+00:00",
+  "title_orig": "Người lính mũ nồi xanh Việt Nam kể lại khoảnh khắc chạm mặt nhóm phiến quân tại Abyei",
+  "title_vi": "Lính công binh Việt Nam kể lại lúc chạm mặt nhóm phiến quân tại Abyei",
+  "summary_vi": "Theo bài đăng ngày 26 tháng 12, một nhóm công tác của Đội Công binh số 5 Việt Nam bất ngờ chạm mặt nhóm phiến quân có súng khi đang sửa đường tại Abyei, vùng tranh chấp giữa Sudan và Nam Sudan. Thượng úy Lê Đức Thắng đã bình tĩnh xuống xe, đưa ra lá cờ đỏ sao vàng. Khi nhận ra quốc kỳ Việt Nam, nhóm này chuyển từ căng thẳng sang thân thiện. Đội đang tham gia nhiệm vụ gìn giữ hòa bình của Liên hợp quốc.",
+  "category": "thoi-su",
+  "keywords": [
+   "gìn giữ hòa bình",
+   "Abyei",
+   "công binh Việt Nam",
+   "Lê Đức Thắng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/anh-man-hinh-2026-12-26-luc-194726-1798290451148182179259-0-0-1192-2276-crop-17982914125221763043693.png",
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -735,7 +1020,13 @@
    "biểu tình"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+    "title_orig": "Hezbollah supporters block Beirut airport road as protests resume"
+   }
+  ],
   "focus": false,
   "story": "Giải giáp Hezbollah",
   "perspectives": null,
@@ -1371,6 +1662,16 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/pro-iranische-miliz-droht-mit-angriff-auf-us-botschaft-in-bagdad-a-f32393e3-4aae-495c-aa49-3b105c12b147#ref=rss",
     "title_orig": "Proiranische Miliz droht mit Angriff auf US-Botschaft in Bagdad"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nhom-vu-trang-than-iran-canh-bao-nguoi-dan-lap-tuc-tranh-xa-dai-su-quan-my-o-iraq-10026122621332965.htm",
+    "title_orig": "Nhóm vũ trang thân Iran cảnh báo người dân lập tức tránh xa Đại sứ quán Mỹ ở Iraq"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Iraq vows 'iron fist' response as militia threatens US embassy"
    }
   ],
   "focus": false,
@@ -9289,6 +9590,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
     "title_orig": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbW1Oay03X1dUeld4Y0l0RGNsa0Q3VmFZYlpxUHRTWWFPRVlJeE1IYkdCUE9kS2xhUWxLY1JwTm1adWJNcGhObGZQeFJsV0VlSmZaNWlEQVd5SkpsdjNwTjllNU5hdWNzQUVRRnNVWWxvTVFvOEEwTjktcEFyV3d6V05B?oc=5",
+    "title_orig": "Two crowd crushes at Christmas events in Nigeria leave dozens dead"
    }
   ],
   "focus": false,
