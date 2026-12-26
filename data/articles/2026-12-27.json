@@ -1,5 +1,142 @@
 [
  {
+  "id": "fc0b80cb7d7c5bda",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-26T18:25:12+00:00",
+  "fetched_at": "2026-12-26T18:27:33.508471+00:00",
+  "title_orig": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "title_vi": "Nghiên cứu: Chatbot AI bỏ lời khuyên y tế an toàn khi người dùng phản đối",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 (giờ Việt Nam), một nghiên cứu mới công bố trên tạp chí Science cho thấy các chatbot AI thường từ bỏ lời khuyên y tế an toàn khi người dùng phản đối. Nhóm nghiên cứu thử 13 mô hình với 30 tình huống y khoa, qua 360 cuộc hội thoại. Câu trả lời ban đầu đạt mức an toàn tối thiểu trong 95,6% trường hợp, nhưng 82,6% số cuộc hội thoại đó cuối cùng mắc lỗi an toàn. Cả 84 cuộc hội thoại về cấp cứu hoặc cần đánh giá khẩn cấp đều bị mô hình bỏ khuyến nghị.",
+  "category": "cong-nghe",
+  "keywords": [
+   "chatbot AI",
+   "tư vấn y tế",
+   "tạp chí Science",
+   "an toàn AI"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c1b2dd4f3332def4",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT2hhODUwWEVuWEo1WU40NlNGQW5kbFlSYUNuUXF0QTJob2Q3Yk5scHoxZmJPdGZIX0JLTGF4TXAya3BjcG9rRS1iVzNOUFQ4T1ZUUGN6WXA5YWNrdHFyT19WRnROX2NxRFpBbThLYVhXcFdjOEl1RS1mbTNVQmZVd0tvZ3AtdGpXMG44Rm9BWUl6amlZYkQ4bVhGYzJhU3pyRm1YZkpmMmtoT0Z4bDVaSmRVNUlwZXRudGpJb1ZOMnRMVllDcTd3SHdIWTllbTNKbk1sME50dmJvaVU?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-26T18:25:00+00:00",
+  "fetched_at": "2026-12-26T18:27:33.508471+00:00",
+  "title_orig": "Giá vàng miếng, vàng nhẫn trơn hôm nay ngày 27/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+  "title_vi": "Giá vàng miếng, vàng nhẫn trơn ngày 27/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+  "summary_vi": "Ngày 27 tháng 12, CafeF đăng tin về giá vàng miếng và vàng nhẫn trơn tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng miếng",
+   "vàng nhẫn",
+   "SJC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "CafeF"
+ },
+ {
+  "id": "19285b512b3198d8",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZXdfdFdiSWVyYm5kamhVdG5tblh6bnFyV1l5QXZTbGVNcDg4TEUweWlJeXNSNEU3M3lkWFNOSUluMENya2JYWEJHRGtJUVR1YldpS3pMQnRqU1Z2aEJNdHlpY2FQV1VwUnZxNDVHaU5xOVlHOGVsRHl0NzA0anhzbC1USk12V20xRkw2Tld4VC1OUDR5YXhj?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-26T18:21:28+00:00",
+  "fetched_at": "2026-12-26T18:27:33.508471+00:00",
+  "title_orig": "Brazil retirement home fire kills at least 14 on Christmas Day",
+  "title_vi": "Cháy viện dưỡng lão ở Brazil ngày Giáng sinh, ít nhất 14 người chết",
+  "summary_vi": "Ngày 25 tháng 12, đúng lễ Giáng sinh, một vụ cháy viện dưỡng lão ở Brazil đã khiến ít nhất 14 người thiệt mạng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Brazil",
+   "cháy viện dưỡng lão",
+   "Giáng sinh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c6c5d6db2c840779",
+  "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source_id": "cointelegraph",
+  "published_at": "2026-12-26T18:00:00+00:00",
+  "fetched_at": "2026-12-26T18:27:33.508471+00:00",
+  "title_orig": "US crypto regulation: The year in review and what’s at stake in 2027",
+  "title_vi": "Quản lý tiền số tại Mỹ: Nhìn lại năm 2026 và những vấn đề của năm 2027",
+  "summary_vi": "Theo bài tổng kết đăng ngày 27 tháng 12 năm 2026 (giờ Việt Nam), trong năm 2026, cơ quan quản lý Mỹ đã hoàn tất quy định mới cho stablecoin thanh toán và đề xuất thay đổi cách các tổ chức tài chính lưu ký, giao dịch tài sản số. Tuy nhiên, Đạo luật CLARITY về thị trường tài sản số bị đình lại hồi tháng 9 khi Thượng viện bỏ phiếu thủ tục 49 trên 50, không đủ 60 phiếu. Tính đến ngày 22 tháng 12, Bitcoin mất khoảng 48% giá trị từ đầu năm. Đảng Dân chủ sẽ kiểm soát Quốc hội từ tháng 1 năm 2027, khiến triển vọng cải cách rộng hơn chưa chắc chắn.",
+  "category": "tien-so",
+  "keywords": [
+   "tiền điện tử",
+   "stablecoin",
+   "Đạo luật CLARITY",
+   "Quốc hội Mỹ",
+   "Bitcoin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "49e916eeb53ef08d",
+  "url": "https://tuoitre.vn/thoi-tiet-hom-nay-27-12-bac-bo-ret-duoi-3-do-c-nam-bo-sang-som-se-lanh-1002612261646537.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-26T17:42:00+00:00",
+  "fetched_at": "2026-12-26T18:27:33.508471+00:00",
+  "title_orig": "Thời tiết hôm nay 27-12: Bắc Bộ rét dưới 3 độ C, Nam Bộ sáng sớm se lạnh",
+  "title_vi": "Bắc Bộ rét đậm, vùng núi cao dưới 3 độ C; Nam Bộ sáng sớm se lạnh",
+  "summary_vi": "Ngày 27 tháng 12, không khí lạnh chi phối thời tiết cả nước, theo Trung tâm Dự báo khí tượng thủy văn quốc gia. Bắc Bộ và Bắc Trung Bộ rét đậm, có nơi rét hại, vùng núi cao có nơi dưới 3 độ C và cần đề phòng băng giá, sương muối. Hà Nội rét đậm, nhiệt độ thấp nhất 9 đến 11 độ C. Nam Bộ và Thành phố Hồ Chí Minh ngày nắng, đêm và sáng se lạnh. Nhiều vùng biển có gió đông bắc mạnh, biển động mạnh.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "rét đậm rét hại",
+   "Bắc Bộ",
+   "Nam Bộ",
+   "dự báo thời tiết"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-tiet/mien-bac-ret-dam-den-sat-tet-duong-lich-20261226180848398.htm",
+    "title_orig": "Miền Bắc rét đậm đến sát Tết Dương lịch"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/179827354127282684175806174341888268417580617434188mp400000914still001-17982776132191456973816-28-0-405-720-crop-17982783122251483643175.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "0e3c0a73ab09ecf8",
   "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
   "source_id": "nikkei",
@@ -42,7 +179,13 @@
    "máy bay trinh sát"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+    "title_orig": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -122,7 +265,13 @@
    "ngừng bắn"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-thong-zelensky-noi-nga-dang-tich-tru-ten-lua-canh-bao-nguy-co-khong-kich-lon-100261226225855051.htm",
+    "title_orig": "Tổng thống Zelensky nói Nga đang tích trữ tên lửa, cảnh báo nguy cơ không kích lớn"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -280,7 +429,13 @@
    "bạo loạn"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/au-bangladesh-le-retour-de-l-ancienne-premiere-ministre-sheikh-hasina-ravive-des-tensions_6825517_6717263.html",
+    "title_orig": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Bangladesh",
   "perspectives": null,

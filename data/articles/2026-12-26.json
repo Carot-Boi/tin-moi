@@ -69,6 +69,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Two women killed in Riyadh as Yemen fighting escalates"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+    "title_orig": "Missile debris kills two women in Riyadh as Yemen fighting intensifies"
    }
   ],
   "focus": true,
@@ -97,7 +102,13 @@
    "thuế"
   ],
   "importance": 6,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-khan-truong-thao-go-vuong-mac-ve-thue-de-kieu-bao-yen-tam-ve-nuoc-don-tet-100261226223447866.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng: Khẩn trương tháo gỡ vướng mắc về thuế để kiều bào yên tâm về nước đón Tết"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1046,6 +1057,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
     "title_orig": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+    "title_orig": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access"
    }
   ],
   "focus": false,
@@ -9627,6 +9643,16 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
     "title_orig": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-bei-gedraenge-um-spendenausgabe-a-45371ed9-07e2-47ce-8bd5-b64463a18aff#ref=rss",
+    "title_orig": "Nigeria: Etwa 40 Menschen sterben bei Gedränge um Spendenausgabe"
    }
   ],
   "focus": false,
@@ -10362,6 +10388,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/cong-nghe/san-tien-so-lon-cua-my-bi-tan-cong-nghi-that-thoat-hang-chuc-trieu-usd-20261226162616096.htm",
     "title_orig": "Sàn tiền số lớn của Mỹ bị tấn công, nghi thất thoát hàng chục triệu USD"
+   },
+   {
+    "source_id": "theblock",
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "title_orig": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data"
    }
   ],
   "focus": false,
