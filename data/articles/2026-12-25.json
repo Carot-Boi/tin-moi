@@ -3037,7 +3037,13 @@
    "hạ tầng trọng yếu"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/australia-tam-dong-hon-100-dich-vu-de-phong-tan-cong-mang-100261226201554126.htm",
+    "title_orig": "Australia tạm đóng hơn 100 dịch vụ để phòng tấn công mạng"
+   }
+  ],
   "focus": false,
   "story": "Tấn công mạng tại Australia",
   "perspectives": null,
