@@ -1,5 +1,300 @@
 [
  {
+  "id": "40b90987327a57e0",
+  "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T10:14:17+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Cuba approves homegrown Alzheimer’s drug",
+  "title_vi": "Cuba phê duyệt thuốc điều trị Alzheimer tự phát triển",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Cuba đã phê duyệt NeuralCIM, một loại thuốc điều trị bệnh Alzheimer do nước này tự phát triển. Việc phê duyệt diễn ra khi hệ thống y tế Cuba đang chật vật dưới lệnh phong tỏa nhiên liệu của Mỹ.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Cuba",
+   "Alzheimer",
+   "NeuralCIM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
+  "image_by": null,
+  "image_small": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
+  "publisher": null
+ },
+ {
+  "id": "6f8d53d1327c8f95",
+  "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+  "source_id": "france24",
+  "published_at": "2026-12-27T10:08:35+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+  "title_vi": "Cameroon: Giẫm đạp trước buổi diễn của rapper Pháp, ít nhất 9 người chết",
+  "summary_vi": "Tối 26 tháng 12 (giờ địa phương), ít nhất 9 phụ nữ trẻ thiệt mạng do chen lấn khi khán giả vào một sân vận động quân đội ở thủ đô Yaounde của Cameroon, theo đài truyền hình nhà nước. Sân này là nơi rapper người Pháp Tiakola, 27 tuổi, dự kiến biểu diễn. Theo các nhân chứng, nghệ sĩ đã không diễn sau thảm kịch. Bộ trưởng Quản lý Lãnh thổ Cameroon xác nhận có chen lấn ở lối vào, nhưng chưa xác nhận số thương vong.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cameroon",
+   "Yaounde",
+   "giẫm đạp",
+   "Tiakola"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+    "title_orig": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss",
+    "title_orig": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Ba báo đưa tin tương đồng, đều gắn thảm kịch với buổi diễn của rapper Tiakola. France 24 (Pháp) và Le Monde (Pháp) nêu ngay trên tiêu đề con số ít nhất 9 người chết do chen lấn. Der Spiegel (Đức) dùng cách gọi \"hoảng loạn đám đông\" và chỉ viết có người chết, không nêu con số trên tiêu đề.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "bf2db2540eb4694f",
+  "url": "https://www.vietnamplus.vn/pho-thu-tuong-pham-gia-tuc-du-le-khoi-cong-du-an-kho-cang-lng-vung-ang-post1157001.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T10:07:15+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Phó Thủ tướng Phạm Gia Túc dự lễ khởi công Dự án Kho cảng LNG Vũng Áng",
+  "title_vi": "Khởi công Dự án Kho cảng LNG Vũng Áng hơn 30.000 tỷ đồng",
+  "summary_vi": "Ngày 27 tháng 12, Tổng công ty Khí Việt Nam phối hợp với tỉnh Hà Tĩnh khởi công Dự án Kho cảng khí thiên nhiên hóa lỏng (LNG) Vũng Áng, với sự tham dự của Phó Thủ tướng Thường trực Phạm Gia Túc. Dự án có tổng mức đầu tư khoảng 30.228 tỷ đồng, công suất 3 triệu tấn LNG mỗi năm, dự kiến vận hành trong quý 1 năm 2030. Trước mắt, kho cảng cấp khí cho ba nhà máy điện Vũng Áng 3, Quảng Trạch 2 và Quảng Trạch 3, góp phần bảo đảm an ninh năng lượng quốc gia.",
+  "category": "kinh-te",
+  "keywords": [
+   "Kho cảng LNG Vũng Áng",
+   "Hà Tĩnh",
+   "Phạm Gia Túc",
+   "Tổng công ty Khí Việt Nam",
+   "an ninh năng lượng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHqp8EpeHNkexrzxEXiGoDiSSdFrp4tUj-7cDf-B66765PnjI3NmDUeoCntmJ5A1PPqzfj8F1OTSOWnj5nQGjY8NPnvsMiXImX0nY-GFkhnmS/ttxvn_khoi-cong-du-an-kho-cang-lng-vung-ang-3.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb5AnmaL2PEP2FH3nvvDT6Ijamq5jy-XY2as6sYowv7qoM-9S-2ztjQd-A-bRAhh5sAA1g8O172CXATnP4vSE6y0/ttxvn_khoi-cong-du-an-kho-cang-lng-vung-ang-3.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "01ea65e7250113b7",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTlBQ2tmbTZlLUZpaUQ1V1JfbVBZX3Z2eVlSYkltaVFYaEU0bjg2NnY0WWNzbkM5b1RzTzBTWFFYbTlLb1N1ajZ6Wl9XSTg0S29PTmVuMWprLXdOdmRpRGVlMVdjZ2lrTHo1SDdBdWJnUGZ5NnlYRlo4WDM0SFIxYm90VjJYZndEanhISWRMQi1GV0M5QUxYU25GbjZoNGx0V2o4?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T10:06:52+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Cập nhật giá xăng dầu trong nước, thế giới hôm nay 27.12.2026",
+  "title_vi": "Cập nhật giá xăng dầu trong nước và thế giới ngày 27 tháng 12",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, báo Lao Động đăng bản cập nhật giá xăng dầu trong nước và thế giới.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "thị trường trong nước",
+   "giá dầu thế giới"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Laodong.vn"
+ },
+ {
+  "id": "3672e649f4e139ab",
+  "url": "https://thanhnien.vn/tphcm-chinh-thuc-khanh-thanh-du-an-chong-ngap-lich-su-sau-10-nam-185261227134032319.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T10:03:00+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "TP.HCM chính thức khánh thành dự án chống ngập lịch sử sau 10 năm",
+  "title_vi": "TP.HCM khánh thành dự án chống ngập do triều sau 10 năm",
+  "summary_vi": "Ngày 27 tháng 12, Ủy ban nhân dân TP.HCM cùng Tập đoàn Trung Nam tổ chức khánh thành giai đoạn 1 dự án giải quyết ngập do triều, có xét đến biến đổi khí hậu. Công trình kiểm soát ngập cho vùng rộng khoảng 570 kilômét vuông, bảo vệ trực tiếp khoảng 6,5 triệu người dân ở bờ hữu sông Sài Gòn và trung tâm thành phố. Dự án gồm 8 cống lớn, 41 cống nhỏ, 6 kilômét đê kè cùng hệ thống bơm công suất lớn. Công trình từng đình trệ từ năm 2018 do vướng mắc thủ tục, giải ngân và thanh toán.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "dự án chống ngập",
+   "Tập đoàn Trung Nam",
+   "triều cường"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/cong-phu-xuan-4-17983607096311210299172-288-0-1888-2560-crop-1798360843338549903882.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/cong-phu-xuan-4-17983607096311210299172-288-0-1888-2560-crop-1798360843338549903882.jpg",
+  "publisher": null
+ },
+ {
+  "id": "43fca4cc3cb157c4",
+  "url": "https://www.vietnamplus.vn/buoc-ngoat-quan-trong-nhat-trong-lich-su-an-ninh-mang-nhat-ban-post1157003.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T09:57:54+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "\"Bước ngoặt quan trọng nhất\" trong lịch sử an ninh mạng Nhật Bản",
+  "title_vi": "Nhật Bản: Hơn 630 triệu hồ sơ dữ liệu cá nhân có thể đã bị rò rỉ trong năm 2026",
+  "summary_vi": "Ngày 27 tháng 12, công ty an ninh mạng Macnica công bố khảo sát cho thấy hơn 630 triệu hồ sơ dữ liệu cá nhân tại Nhật Bản có thể đã bị rò rỉ trong năm 2026. Con số này cao gấp 19 lần mức khoảng 33 triệu hồ sơ của năm 2025. Nhiều cuộc tấn công mạng được cho là đã sử dụng trí tuệ nhân tạo. Một chuyên gia gọi đây là \"bước ngoặt quan trọng nhất\" trong lịch sử an ninh mạng và kêu gọi tăng cường bảo mật.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Nhật Bản",
+   "an ninh mạng",
+   "rò rỉ dữ liệu",
+   "Macnica",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbpMNp9zEL8PTyl5vrf4ug17QRx_tB_bO_RYVBFpPMMDHM21f-uQGuqGjlbopAI1anM/vnp-tin-tac-tan-cong-mang.png.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY15CzokK2zsEYcZHiNd1LpQKyHupNVrDANmd0ja1rkNc6r3AlPJoIbbvPWB60rsLcqQ/vnp-tin-tac-tan-cong-mang.png.avif",
+  "publisher": null
+ },
+ {
+  "id": "0adf211f018af190",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-27T09:53:40+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+  "title_vi": "Israel không kích dồn dập miền đông Liban, leo thang tấn công Hezbollah",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của hãng Reuters, Israel đã mở một đợt không kích vào miền đông Liban, trong đà leo thang tấn công nhằm vào lực lượng Hezbollah.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Liban",
+   "Hezbollah",
+   "không kích"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Israel – Hezbollah",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d9d698f233869d99",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFUySk40ZWJVZjczU1JVUDdMSzhvSG5zdzNPZkp1NEo4SDQ1TmZ3LTZxRlVBU1dSMDdXRUNXR1NaNkdIOGdNNEZhSk05NEhPZkJ0bHpFMnNxcXdsOXRUVE1PMWhvSmNNVzZWbHN0ZWVFV1g0RWpIdVcxNUptczhiTS1Lb2xtVjN4MFhtX3FIZ0FZU3BVSWR4bmRhemVLTzU2MXV5eVl3?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T09:47:33+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Xăng dầu trước bước chuyển chính sách thuế từ đầu năm 2027",
+  "title_vi": "Xăng dầu trước bước chuyển chính sách thuế từ đầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, mặt hàng xăng dầu đang đứng trước bước chuyển về chính sách thuế từ đầu năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "xăng dầu",
+   "chính sách thuế",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tạp chí Doanh nghiệp & Kinh tế xanh"
+ },
+ {
+  "id": "65474cf350cc81be",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb28xczREcDlmakV6eEE3Rm5zT00tUXJkTTFudVRPWGp3UHlWa1lXenFWaGN4Z2xfUVFUdDdoY3J2Z2prTFZtNlg5N0hYMC0xOXY0UnZXT2JHS3psVktsM3FhYUVGR1p3aFUzVFlzbUZqREFvSHJmQTROU3JZMVduY0Z2QnlNVTFQRllicmRoTVFDWnIwTC01SHloTU5SRmZvTnRFRTVYN25QRXFDX0RYZmVoVklvLWtYRVVTSEVvM1FJVldHdHJPakhsUmZ5MWs?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T09:46:36+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Giá vàng hôm nay 27/12: Vàng miếng SJC biến động liên tục, dự báo tuần mới tăng dựng đứng?",
+  "title_vi": "Giá vàng ngày 27/12: Vàng miếng SJC biến động liên tục",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, giá vàng miếng SJC biến động liên tục. Bài báo cũng đặt câu hỏi liệu giá vàng có tăng mạnh trong tuần mới hay không.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng miếng SJC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Techz.vn"
+ },
+ {
+  "id": "4fe1915883a5213e",
+  "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T09:41:08+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+  "title_vi": "Lực lượng chính phủ Yemen không kích mục tiêu Houthi tại nhiều tỉnh",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, lực lượng chính phủ Yemen đã không kích các mục tiêu của Houthi tại nhiều tỉnh. Lực lượng này được liên quân do Saudi Arabia dẫn đầu hậu thuẫn và tuyên bố đã tiến hành một loạt cuộc tấn công.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yemen",
+   "Houthi",
+   "Saudi Arabia",
+   "không kích"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0acea015f3ad13a6",
+  "url": "https://tass.com/economy/2241633",
+  "source_id": "tass",
+  "published_at": "2026-12-27T09:27:43+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "New European Central Bank chief to face risk of EU debt crisis in February — newspaper",
+  "title_vi": "Tân Chủ tịch Ngân hàng Trung ương châu Âu có thể đối mặt nguy cơ khủng hoảng nợ",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, hãng tin TASS dẫn báo Financial Times cho biết ông Pablo Hernandez de Cos, Chủ tịch mới của Ngân hàng Trung ương châu Âu, có thể đối mặt khủng hoảng tài chính công tại Liên minh châu Âu khi nhậm chức vào tháng 2. Trong khảo sát 81 nhà kinh tế, hơn 60% coi nợ công tăng thiếu bền vững và nguy cơ một nước thành viên vỡ nợ là các mối đe dọa chính. Có 49% nhắc đến lạm phát vượt mục tiêu 2%. Sau ba lần tăng lãi suất trong năm 2026, từ 2% lên 2,75%, có 78% người được hỏi dự báo lãi suất đến cuối năm 2027 sẽ bằng hoặc cao hơn mức này.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương châu Âu",
+   "Pablo Hernandez de Cos",
+   "nợ công",
+   "lạm phát",
+   "lãi suất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261227/1497443.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "3ab20bcb3c1e5735",
   "url": "https://vtv.vn/dai-hoc-quoc-gia-ha-noi-giam-so-dot-thi-danh-gia-nang-luc-nam-2027-100261226232128681.htm",
   "source_id": "vtv",
@@ -96,7 +391,13 @@
    "cửa khẩu thông minh"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-hop-tac-giua-quang-tay-voi-cac-dia-phuong-viet-nam-o-thoi-diem-dac-biet-thuan-loi-100261227144750136.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng: Hợp tác giữa Quảng Tây với các địa phương Việt Nam ở thời điểm đặc biệt thuận lợi"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -185,6 +486,31 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "7656bd80de2cac2d",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTVhRG9CN0xwZ3dxeVdWcmsxN2M0Wm41Q21vbWNsTmNkam5WQnlqTXI1dDB3MEJGODVaU3IyUWNrRGExTW9wMXNwX1hwSGJadUl3YTJNRWxFdDdzNGxyWjdTbEk3WURqSEhWZFQzVG54STNfak1IbnFiSjdIVnktTWN2cld1NW1jbjM5RTFpQ2FPQ19CTnVtTHJRVHh1RmNxaF9J?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T08:58:02+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 9/12: Dầu thế giới bật tăng, Brent vượt 90 USD/thùng",
+  "title_vi": "Giá dầu thế giới bật tăng, Brent vượt 90 USD/thùng",
+  "summary_vi": "Theo bản tin giá xăng dầu đề ngày 9 tháng 12, được đăng ngày 27 tháng 12 năm 2026, giá dầu thế giới bật tăng, trong đó dầu Brent vượt 90 USD một thùng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu thế giới",
+   "dầu Brent",
+   "xăng dầu"
+  ],
+  "importance": 2,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "tin.skydoor.net"
  },
  {
   "id": "a67f50e779829a4b",
@@ -1752,6 +2078,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/ket-luan-thanh-tra-ve-mot-so-vi-pham-tai-3-truong-dai-hoc-post1156989.vnp",
     "title_orig": "Kết luận thanh tra về một số vi phạm tại 3 trường đại học"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thanh-tra-chinh-phu-ket-luan-vi-pham-cua-3-truong-dai-hoc-100261227114348479.htm",
+    "title_orig": "Thanh tra Chính phủ kết luận vi phạm của 3 trường đại học"
    }
   ],
   "focus": false,
@@ -3117,6 +3448,16 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
     "title_orig": "Serbia votes in presidential election in the wake of deadly factory blasts"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWE90bHYyNURjN0haMkdXejFpdlI0NGxCSTQya2xiMEIyS2Zsb1ppaFFqdWZlX2t0VHhNNEEwNWc2a0ZRM1ZCMzVWa3hsMkJBVFpxcXZRYXIyT200NzNqQXFUNlRxZEVqSWc2SVF3a09YSVdlZVdFVVhVYXYyUWsxN0dJS2dodXA0X2RoN0I0NjI0MGNYaXJBY3k4bWlLUE1NN1JxWWtn?oc=5",
+    "title_orig": "Serbia votes in presidential election in the wake of deadly factory blasts"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Serbia votes for president in shadow of factory blasts"
    }
   ],
   "focus": false,
@@ -3225,6 +3566,32 @@
   "related": [],
   "focus": false,
   "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c2aad16cc44afcb9",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXVFMnNocDctYXUwZEg3V3ptSW9BTTBXY3pWa1F3S0Ixd1NiNnVVSDBHWmhKM1BFRzU0eTlWV2lZdG1qbDh2LTFLNmZHUGhYajA4RnlzUFREbUdCQlQ1LVgxWWJlNGpSMEthU0dsSlJ6QlZUUlhRNjgtUDVEUXFJTHdmTkllUnEzbDJ4dnQyUHZfaThJU3lXNGs1Y3lZdnBBN2xQSnRvOVh0dnQx?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-27T03:36:27+00:00",
+  "fetched_at": "2026-12-27T10:27:34.979012+00:00",
+  "title_orig": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+  "title_vi": "Bão mạnh đe dọa gây mưa lớn, tuyết và gió ở vùng Đông Bắc Mỹ",
+  "summary_vi": "Theo tin của đài CNN đăng ngày 27 tháng 12 năm 2026 (giờ Việt Nam), một cơn bão mạnh từ hướng đông bắc có nguy cơ gây mưa lớn, tuyết và gió trên khắp vùng Đông Bắc nước Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "bão mùa đông",
+   "vùng Đông Bắc",
+   "thời tiết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -4144,7 +4511,13 @@
    "Bộ Xây dựng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/suc-mua-yeu-gia-nha-giam-15-30-van-kho-ban-185261227160337182.htm",
+    "title_orig": "Sức mua yếu, giá nhà giảm 15 - 30% vẫn khó bán"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
