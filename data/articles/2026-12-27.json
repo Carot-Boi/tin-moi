@@ -1,5 +1,107 @@
 [
  {
+  "id": "ff6faa0a28fdda38",
+  "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+  "source_id": "nikkei",
+  "published_at": "2026-12-27T07:05:28.534762+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "Japan automakers double lineup of foreign-built cars sold at home",
+  "title_vi": "Hãng xe Nhật tăng gấp đôi số mẫu xe sản xuất ở nước ngoài bán tại thị trường nội địa",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của Nikkei Asia, các hãng ô tô Nhật Bản đã tăng gấp đôi danh mục xe sản xuất ở nước ngoài được bán tại Nhật.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nhật Bản",
+   "hãng ô tô",
+   "xe nhập khẩu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F2%2F7%2F9%2F13649721-2-eng-GB%2F468a16c4430c-photo_SXM2026121400014434.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "36f7339e544448ca",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3V1ZmpPMzFJcmNTd3QwbEZSV1JtTTRYZWp1MEgxUjA2eUMxSTVkOXpQOFNhSk1vLUJFcFdLODZUQ1lBVVdWcXVMSUpKRzc3UklfNjVac0tYbC1ES0o1TGplWHhvWlFNSTZCOXR2WV9BWXdMbHlhRGtvSW1iSjNjYkJMWVZPMEJGQXBhMHVfU3lCN1pFc3VObU4zT0FaQlk1Z3JBVnhWMHViN19n?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T06:54:37+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "Giá vàng hôm nay mới nhất (27/12) giữ mức thấp: \"Phố vàng\" vẫn ế ẩm dịp cuối năm",
+  "title_vi": "Giá vàng ngày 27/12 giữ mức thấp, \"phố vàng\" vẫn ế ẩm dịp cuối năm",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của báo Dân Việt, giá vàng vẫn giữ ở mức thấp. Các \"phố vàng\" tiếp tục ế ẩm trong dịp cuối năm.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "phố vàng",
+   "cuối năm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Dân Việt"
+ },
+ {
+  "id": "19ef74901344932a",
+  "url": "https://thanhnien.vn/metro-so-2-tphcm-xong-tuong-vay-ga-pham-van-bach-sap-ha-sieu-quai-dao-ham-185261227132609357.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T06:32:00+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "Metro số 2 TP.HCM xong tường vây ga Phạm Văn Bạch, sắp đưa 'siêu quái' đào hầm xuống thi công",
+  "title_vi": "Metro số 2 TP.HCM xong tường vây thân chính ga Phạm Văn Bạch, chuẩn bị cho máy đào hầm",
+  "summary_vi": "Rạng sáng 25 tháng 12, tổng thầu đã đổ bê tông xong tấm tường vây cuối cùng của thân chính ga ngầm Phạm Văn Bạch, thuộc tuyến metro số 2 Bến Thành - Tham Lương. Đây là nơi sẽ lắp ráp và vận hành hai máy đào hầm TBM. Ban Quản lý Đường sắt đô thị TP.HCM yêu cầu phấn đấu đưa máy xuống giếng phóng vào tháng 6 năm 2027, sớm hơn một tháng so với kế hoạch.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 2",
+   "TP.HCM",
+   "ga Phạm Văn Bạch",
+   "máy đào hầm TBM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/maur9-17983525832901409794845-0-0-1600-2560-crop-17983527157491511482969.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/maur9-17983525832901409794845-0-0-1600-2560-crop-17983527157491511482969.jpg",
+  "publisher": null
+ },
+ {
+  "id": "cc6ce21074c98744",
+  "url": "https://thanhnien.vn/tphcm-chot-hon-5100-ti-mo-tuyen-duong-huyet-mach-phia-tay-bac-len-10-lan-xe-185261227131555607.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T06:30:00+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "TP.HCM 'chốt' hơn 5.100 tỉ mở tuyến đường huyết mạch phía tây bắc lên 10 làn xe",
+  "title_vi": "TP.HCM duyệt dự án hơn 5.100 tỉ đồng mở rộng quốc lộ 22 lên 10 làn xe",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Ủy ban nhân dân TP.HCM vừa phê duyệt dự án cải tạo, nâng cấp quốc lộ 22, đoạn từ nút giao An Sương đến đường Vành đai 3, theo hợp đồng BOT. Đoạn đường dài khoảng 8,03 km sẽ được mở rộng lên 10 làn xe. Tổng mức đầu tư của dự án thành phần này là hơn 5.137 tỉ đồng, toàn bộ do nhà đầu tư tự thu xếp. Công trình dự kiến đưa vào khai thác vào tháng 6 năm 2029.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "quốc lộ 22",
+   "BOT",
+   "hạ tầng giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/tnw-mo-rong-quoc-lo-22-tran-quang-dao-tp-hcm-17846072935372090485941-17983520698081314956443-17983520844231301202271-18-0-418-640-crop-1798352122809234942479.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/tnw-mo-rong-quoc-lo-22-tran-quang-dao-tp-hcm-17846072935372090485941-17983520698081314956443-17983520844231301202271-18-0-418-640-crop-1798352122809234942479.jpg",
+  "publisher": null
+ },
+ {
   "id": "831decb3e615157f",
   "url": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss",
   "source_id": "spiegel",
@@ -26,6 +128,31 @@
   "publisher": null
  },
  {
+  "id": "b2b4e51cd0edbd20",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcl90MGtGQ2Z5c2Y1aHBVb2dMbUFGZTdnSVJYR0duOUM3ZnVYWm1GdnpCak9nNFkwb2FPZF9rRG5rZTkyVWc3TGVHblYxeDJGNlR2cnJ2eksxZFc1azFLcF9TSUItNDlPR0xGUTFwOHIzTkxqdnh1UWpqR1R6MzZBdk5hSFZrZWREN0x1NmVoRXFPQXpyMEhhMVVNaG95SmFRcWVNeVhHbkUwb1BRS0lxTGRjNWNDTmoxY2dJZ1lLXzUtdXU2UUZwdlRZVW1Oc3lLdnFlVnpPVTFRZDhObXF4N0lxbFo4MEZuTmd3QUJJUG1UV0g1?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T06:16:26+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "Giá xăng dầu chiều nay 27/12: Đồng loạt tăng mạnh, xăng vẫn rẻ hơn đỉnh 12.000 đồng, iPhone 17 Pro M",
+  "title_vi": "Giá xăng dầu chiều 27/12: Đồng loạt tăng mạnh",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của Techz.vn, giá xăng dầu trong nước chiều cùng ngày đồng loạt tăng mạnh. Tiêu đề bài báo cũng cho biết giá xăng vẫn rẻ hơn mức đỉnh 12.000 đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng",
+   "điều hành giá"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Techz.vn"
+ },
+ {
   "id": "febbc375cc8f5edb",
   "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-trung-quoc-post1156986.vnp",
   "source_id": "vietnamplus",
@@ -42,13 +169,46 @@
    "Mekong - Lan Thương"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-trung-quoc-20261227132258824.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng tiếp Bí thư Khu ủy Quảng Tây (Trung Quốc)"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHn-es9zsmNzUJ6Jc-6ZZQAhqk-6N0M0uBb5o3L6x2WcMh6HJPr2JV872TNKKa2zPVuBmuUgB9XaQv6FtwHFSmeQK77x0s7v1nEf1UOI22VnRhoBkWYHh1QzuOdj97s4Qvg/ttxvn_thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248564-1.jpg.webp",
   "image_by": null,
   "image_small": "https://media.vietnamplus.vn/images/kpYwUNVIdmktOA6PhcDOMdGJfCo6D3YixgbQ5AahzHNv_Z5FahKe_u28T3eHPlNky8XaKBam2WspuUrpGGyKN1Mue2mEPIrTGiST_pVSiomtuhsBvN3TAJrMIQLUdBkc/ttxvn_thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-9248564-1.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "b968edbb0b1b9508",
+  "url": "https://dantri.com.vn/phap-luat/ba-trum-bat-dong-san-ban-dat-2-gia-chong-cu-che-giau-doanh-thu-nghin-ty-20261227120804916.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T06:11:39+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "\"Bà trùm\" bất động sản bán đất 2 giá, chồng cũ che giấu doanh thu nghìn tỷ",
+  "title_vi": "Cựu chủ tịch Công ty Phú Hồng Thịnh bán đất 2 giá, để ngoài sổ sách hơn 1.584 tỷ đồng",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Cơ quan Cảnh sát điều tra Bộ Công an vừa đề nghị truy tố bà Phạm Thị Hường, cựu Chủ tịch Hội đồng quản trị Công ty Phú Hồng Thịnh, về ba tội danh. Chồng cũ của bà là ông Phạm Hữu Đức, Tổng giám đốc công ty, bị đề nghị truy tố tội vi phạm quy định về kế toán. Ông Đức biết các giao dịch bất động sản có hai mức giá nhưng vẫn ký hợp đồng và báo cáo, giúp bà Hường để ngoài sổ sách hơn 1.584 tỷ đồng doanh thu.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Thị Hường",
+   "Phú Hồng Thịnh",
+   "bất động sản",
+   "Bình Dương",
+   "Bộ Công an"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -75,6 +235,31 @@
   "image_by": null,
   "image_small": null,
   "publisher": "Laodong.vn"
+ },
+ {
+  "id": "9d6920f9f4c23567",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHpNZnR0ZU8xaklCeTN0T2cxUmUwUDZ6cWhzb3pHdVdnNXBFelM1UWtKbkxFaGIzRGlsRmpCSV8xNVRFREVMS19GSXd1VFJVTkZoSC1YVGY2bERERTcxRG93VzVtTVVZRWkzeHd3bGxhQ2lmNzNUTzJCNF9HNUQxeGdKd0RSVTRZTm5NVEhxLUNkOWIxZ0Z4aEJwUDhBU3Z3WVMwbE81R1d1dXVOZjBCbm9hZ3ZCeHpCNWtVeUZ6cnAxVkhMbzd3UHNtQWNoSUU3YUU1cmxLajBBbFRITW5v?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T06:08:21+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "Giá vàng tuần cuối năm 2026: Ủy ban Thị trường Mở Liên bang Mỹ(FOMC) có thể tạo sóng trong lúc thanh khoản cạn",
+  "title_vi": "Giá vàng tuần cuối năm 2026: Ủy ban Thị trường Mở của Mỹ có thể tạo sóng khi thanh khoản cạn",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Ủy ban Thị trường Mở Liên bang Mỹ, cơ quan quyết định chính sách tiền tệ, có thể tạo biến động cho giá vàng trong tuần cuối năm 2026. Điều này diễn ra trong lúc thanh khoản thị trường cạn dần.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "FOMC",
+   "thanh khoản"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Pháp Luật Việt Nam"
  },
  {
   "id": "0e04d672bd2fa9f0",
@@ -127,6 +312,32 @@
   "image_by": null,
   "image_small": null,
   "publisher": "Báo Dân trí"
+ },
+ {
+  "id": "094bedd570566f64",
+  "url": "https://dantri.com.vn/kinh-doanh/loat-ngan-hang-neu-kich-ban-moi-nhat-cua-gia-vang-cho-nam-2027-20261227124019338.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T06:05:30+00:00",
+  "fetched_at": "2026-12-27T07:05:28.534762+00:00",
+  "title_orig": "Loạt ngân hàng nêu kịch bản mới nhất của giá vàng cho năm 2027",
+  "title_vi": "Nhiều ngân hàng đưa ra kịch bản giá vàng năm 2027",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, giá vàng thế giới đóng cửa tuần ở mức 3.637 USD một ounce, giảm 15% so với đầu năm do sức ép lãi suất từ Mỹ. Vàng miếng SJC trong nước ở mức 131,5 đến 135,5 triệu đồng một lượng, chiều mua vào và bán ra. Nhiều ngân hàng quốc tế dự báo giá vàng sẽ vượt 5.000 USD một ounce. Trong khi đó, khảo sát của báo Financial Times cho mức dự báo trung vị là 4.500 USD vào cuối năm 2027.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "dự báo 2027",
+   "Fed",
+   "vàng SJC"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
  },
  {
   "id": "ab72f91f36695338",
@@ -251,7 +462,13 @@
    "tuyển sinh"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/dai-hoc-duy-tan-thu-hoi-huy-bo-van-bang-khong-thuoc-dien-thu-hoi-20261227105203281.htm",
+    "title_orig": "Đại học Duy Tân thu hồi, hủy bỏ văn bằng không thuộc diện thu hồi"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -986,7 +1203,13 @@
    "Anh hùng lực lượng vũ trang Nhân dân"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-yeu-cau-tuyet-doi-khong-di-sau-toi-pham-20261227131645797.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu “tuyệt đối không đi sau tội phạm”"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1757,6 +1980,16 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/thu-tuong-le-minh-hung-toi-trung-quoc-bat-dau-chuyen-cong-tac-du-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-100261227112627928.htm",
     "title_orig": "Thủ tướng Lê Minh Hưng tới Trung Quốc, bắt đầu chuyến công tác dự Hội nghị cấp cao Hợp tác Mekong - Lan Thương"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-bat-dau-chuyen-cong-tac-trung-quoc-dau-tien-100261226234646999.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng bắt đầu chuyến công tác Trung Quốc đầu tiên"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/thu-tuong-le-minh-hung-bat-dau-du-hoi-nghi-cap-cao-me-kong-lan-thuong-185261227131525894.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng bắt đầu dự Hội nghị cấp cao Mê Kông - Lan Thương"
    }
   ],
   "focus": false,
@@ -2738,6 +2971,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
     "title_orig": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/sk-hynix-san-xuat-hang-loat-chip-nho-hbm4e-the-he-moi-post1156987.vnp",
+    "title_orig": "SK Hynix sản xuất hàng loạt chip nhớ HBM4E thế hệ mới"
    }
   ],
   "focus": false,
