@@ -1772,7 +1772,13 @@
    "Luật Thương mại điện tử"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vuot-moc-37-ty-usd-thuong-mai-dien-tu-viet-dan-buoc-qua-vung-xam-100261228055133462.htm",
+    "title_orig": "Vượt mốc 37 tỷ USD: Thương mại điện tử Việt dần bước qua \"vùng xám\""
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,

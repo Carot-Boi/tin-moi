@@ -1,5 +1,88 @@
 [
  {
+  "id": "3fd00e9524cf461f",
+  "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+  "source_id": "france24",
+  "published_at": "2026-12-27T23:43:00+00:00",
+  "fetched_at": "2026-12-27T23:45:00.025307+00:00",
+  "title_orig": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+  "title_vi": "Cựu Thủ tướng Bangladesh Sheikh Hasina định hồi hương dù bị tuyên án tử hình",
+  "summary_vi": "Ngày 28 tháng 12, cựu Thủ tướng Bangladesh Sheikh Hasina xúc tiến kế hoạch rời nơi lưu vong ở Ấn Độ để về nước qua cửa khẩu Benapole, dù đang chịu án tử hình. Chính quyền Dhaka ngày 27 tháng 12 cảnh báo sẽ bắt giữ bà ngay khi trở về, đồng thời an ninh tại biên giới được siết chặt. Đảng Liên đoàn Awami của bà kêu gọi người ủng hộ tập trung đông đảo, làm dấy lên lo ngại bất ổn. Theo cảnh sát và các nhóm nhân quyền, ít nhất 26 người đã thiệt mạng trong các vụ đụng độ giữa các phe phái chính trị kể từ tháng 11.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sheikh Hasina",
+   "Bangladesh",
+   "Liên đoàn Awami",
+   "Ấn Độ",
+   "án tử hình"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+    "title_orig": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
+   }
+  ],
+  "focus": false,
+  "story": "Chính trường Bangladesh",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4b95af89867c0bd3",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQU1HNkZneHJhZVgwU3VRT3BxYi1LTUhrNm13QzJ4bUtNSmNORnphNzhFSi1lMGVWa2NpbTVrWV9pSFlPZmhHT2dpVHI1R0xWM2ZReEZ2eUR3blJKaGE0QXg2NENpT1Jod19UVHVaZmFXUS1wV0Y1Zl80eUhjMGEtMWt2WEx6b0VaZzZEREFKOUJKMExMX3JxVHVQUkUwdFoyYVdmS05sZ2w3ang4SGpKZVRUU0NLbFpjbENoZw?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T23:39:01+00:00",
+  "fetched_at": "2026-12-27T23:45:00.025307+00:00",
+  "title_orig": "Cập nhật giá vàng sáng 28/12/2026 mới nhất: SJC, nhẫn 9999 BTMC DOJI PNJ Phú Quý thứ Hai",
+  "title_vi": "Cập nhật giá vàng sáng 28/12: SJC, vàng nhẫn 9999 các thương hiệu",
+  "summary_vi": "Sáng 28 tháng 12, giá vàng miếng SJC và vàng nhẫn 9999 được cập nhật tại các thương hiệu như Bảo Tín Minh Châu, DOJI, PNJ và Phú Quý.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "vàng nhẫn 9999"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Lâm Đồng"
+ },
+ {
+  "id": "2b2f9bebd3b10e33",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRld2OVRaZFFGSHE1bHRvZHN2Y2lUdXg2NG5ycWlJZHlMVHNtdTlfaWttcG5Ddkd6Z1JKVE1MS1BCbC1aRmxKZ2ZPZ3BiMmxHWkpUUTlaMkp4LWVIVUROVDBQTEJxVnBXQURHSDZTWVVQXzZ0QmZ1WEkycGRwYmsxa2FQMHpDNHJjZEx4Um9wb2l3SXFpSXc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T23:38:01+00:00",
+  "fetched_at": "2026-12-27T23:45:00.025307+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 28/12: Tín hiệu giảm trước kỳ điều hành cuối năm",
+  "title_vi": "Giá xăng dầu ngày 28/12: Tín hiệu giảm trước kỳ điều hành cuối năm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, giá xăng dầu đang có tín hiệu giảm trước kỳ điều hành cuối năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "kỳ điều hành",
+   "cuối năm"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Vietnam.vn"
+ },
+ {
   "id": "b01217a0fad07b89",
   "url": "https://www.vietnamplus.vn/chau-a-doi-mat-lan-song-tan-cong-mang-quy-mo-lon-trong-ky-nghi-le-cuoi-nam-post1157039.vnp",
   "source_id": "vietnamplus",
@@ -137,6 +220,58 @@
   "publisher": null
  },
  {
+  "id": "00059968f60ff72c",
+  "url": "https://dantri.com.vn/thoi-su/hon-15-nam-tu-quy-hoach-den-ngay-thong-xe-17km-vanh-dai-3-tphcm-20261227202430433.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T23:09:00+00:00",
+  "fetched_at": "2026-12-27T23:45:00.025307+00:00",
+  "title_orig": "Hơn 15 năm từ quy hoạch đến ngày thông xe 17km Vành đai 3 TPHCM",
+  "title_vi": "Hơn 15 năm từ quy hoạch đến ngày thông xe 17km Vành đai 3 TPHCM",
+  "summary_vi": "Ngày 28 tháng 12, đoạn dài 17 km của đường Vành đai 3 Thành phố Hồ Chí Minh được đưa vào khai thác. Ban tổ chức dự kiến làm lễ thông xe vào buổi sáng và mở cửa cho người dân lưu thông từ đầu giờ chiều.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vành đai 3",
+   "TPHCM",
+   "thông xe",
+   "giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "218658ec16b81467",
+  "url": "https://dantri.com.vn/thoi-su/khong-khi-lanh-tang-cuong-nam-bo-co-noi-duoi-20-do-c-20261227192657445.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T23:06:00+00:00",
+  "fetched_at": "2026-12-27T23:45:00.025307+00:00",
+  "title_orig": "Không khí lạnh tăng cường, Nam Bộ có nơi dưới 20 độ C",
+  "title_vi": "Không khí lạnh tăng cường, Nam Bộ có nơi dưới 20 độ C",
+  "summary_vi": "Ngày 28 tháng 12, không khí lạnh tăng cường khiến nhiệt độ ở Nam Bộ tiếp tục giảm nhẹ, ngày nắng, chiều tối và đêm có mưa rào, dông vài nơi. Nhiệt độ thấp nhất ở miền Đông từ 20 đến 24 độ C, phía Bắc khu vực này có nơi dưới 20 độ, còn miền Tây phổ biến 22 đến 25 độ. Từ ngày 29 tháng 12, không khí lạnh suy yếu và nhiệt độ có xu hướng tăng trở lại. Cơ quan khí tượng khuyến cáo người dân đề phòng các bệnh hô hấp do chênh lệch nhiệt độ ngày và đêm khá lớn.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "Nam Bộ",
+   "TPHCM",
+   "thời tiết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "a484c3053373cf38",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSC1GSUIwbldvUzZodlVYZzZHcUZ5aDVzX1Vpbm9QcGtnTXpUYXF0NjltOTVuVEg5NVN6ZEtVQWo2WF84TG56MGpsSElCUFRUWlUxQl9VcnpKWmc4MEVqVUg3ZmhpMXdSU19ub01ZNkxGU3BTakV3U0w5ZkF1cFd2TjhkSWlfT3RoZ2VUV2d5WFM0SnJBazV0T0xIVUNwc1dEMjBDSW53NnhiTWhxNHZUY1pYV0VWbjdCOXc?oc=5",
   "source_id": "giavang-vn",
@@ -241,6 +376,31 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "4da8fa0171428fd3",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wV1IweTMwdE9Yc214TElsZ3I2S3J6RkdZelNGSWJPdkJMZU93aWZXX0VQRWNRWTRFeWNOREhQVUVrSVRHTGpKTGwybHE4MWRfdEMycENPUnk3REtQRHhFQjk2eVJPbll2bjRKZGtJaEZmRXJRV0ZvSA?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "fetched_at": "2026-12-27T23:45:00.025307+00:00",
+  "title_orig": "Vàng diễn biến lạ cuối năm",
+  "title_vi": "Vàng diễn biến lạ cuối năm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, thị trường vàng đang có diễn biến lạ vào thời điểm cuối năm.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "thị trường vàng",
+   "cuối năm"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Thanh Niên"
  },
  {
   "id": "c2fc1a5ed83a259a",
