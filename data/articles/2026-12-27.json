@@ -27,6 +27,32 @@
   "publisher": null
  },
  {
+  "id": "92805a14f1b392dd",
+  "url": "https://dantri.com.vn/the-gioi/tong-thong-nga-he-lo-moi-quan-he-dac-biet-voi-tong-thong-my-20261227193127235.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T14:15:44+00:00",
+  "fetched_at": "2026-12-27T14:29:21.500434+00:00",
+  "title_orig": "Tổng thống Nga hé lộ mối quan hệ đặc biệt với Tổng thống Mỹ",
+  "title_vi": "Ông Putin nói có 'sự đồng điệu nhất định' với Tổng thống Trump",
+  "summary_vi": "Trong cuộc phỏng vấn được công bố ngày 27 tháng 12, Tổng thống Nga Vladimir Putin nói ông và Tổng thống Mỹ Donald Trump có \"sự đồng điệu nhất định\". Ông cho biết ông tin tưởng ông Trump và hy vọng ông Trump cũng tin tưởng mình. Ông Putin từ chối tiết lộ điều ông Trump đã thì thầm với ông khi hai người bắt đầu cuộc gặp song phương tại Thâm Quyến, Trung Quốc, bên lề hội nghị cấp cao APEC. Theo nhà lãnh đạo Nga, nhiều vấn đề chưa được giải quyết nhanh như kỳ vọng, nhưng ông hy vọng hợp tác trực tiếp với phía Mỹ sẽ mang lại kết quả tích cực.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vladimir Putin",
+   "Donald Trump",
+   "quan hệ Nga – Mỹ",
+   "APEC Thâm Quyến"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "531319d17046f800",
   "url": "https://vtv.vn/gao-an-do-neo-cao-gao-viet-nam-giam-nhe-100261227124325258.htm",
   "source_id": "vtv",
@@ -51,6 +77,32 @@
   "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/09122024-ho-tro-gao-indonesia-2-96934940489061502813532-68333892860080239879848.jpg",
   "image_by": null,
   "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/09122024-ho-tro-gao-indonesia-2-96934940489061502813532-68333892860080239879848.jpg",
+  "publisher": null
+ },
+ {
+  "id": "663d7c8841170611",
+  "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T14:02:39+00:00",
+  "fetched_at": "2026-12-27T14:29:21.500434+00:00",
+  "title_orig": "Tracking the US warship spotted off Cuba",
+  "title_vi": "Theo dõi tàu chiến Mỹ được phát hiện ngoài khơi Cuba",
+  "summary_vi": "Trong hai ngày 24 và 25 tháng 12, hãng tin Al Jazeera đã theo dõi tàu USS Hershel 'Woody' Williams của Mỹ khi tàu này tiến gần bờ biển Cuba.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "tàu chiến",
+   "USS Hershel 'Woody' Williams"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -467,6 +519,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/ket-luan-so-150-kl-tw-cua-bo-chinh-tri-giam-khoang-10-bien-che-tu-2027-2031-khong-cao-bang-100261227201405797.htm",
     "title_orig": "Kết luận số 150-KL/TW của Bộ Chính trị: Giảm khoảng 10% biên chế từ 2027 - 2031, không cào bằng"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/chi-dao-moi-cua-bo-chinh-tri-ve-vi-tri-viec-lam-va-tinh-gian-bien-che-20261227205747591.htm",
+    "title_orig": "Chỉ đạo mới của Bộ Chính trị về vị trí việc làm và tinh giản biên chế"
    }
   ],
   "focus": false,
