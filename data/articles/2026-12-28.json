@@ -1,5 +1,245 @@
 [
  {
+  "id": "ae15168dc998b808",
+  "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
+  "source_id": "nikkei",
+  "published_at": "2026-12-27T18:27:36.206135+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "US popularity among Japanese falls to record low amid Iran war",
+  "title_vi": "Thiện cảm của người Nhật với Mỹ xuống thấp kỷ lục giữa chiến tranh Iran",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, mức độ thiện cảm của người Nhật đối với Mỹ đã giảm xuống thấp kỷ lục trong bối cảnh chiến tranh Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Mỹ",
+   "chiến tranh Iran",
+   "dư luận"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F2%2F0%2F4%2F7%2F13677402-1-eng-GB%2Fdd9a5616637e-photo_SXM2026121700002644.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "519fa82d695818a8",
+  "url": "https://tass.com/world/2241717",
+  "source_id": "tass",
+  "published_at": "2026-12-27T18:15:29+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "Over 20 people killed in concert stampede in Cameroon — authorities",
+  "title_vi": "Giẫm đạp tại buổi hòa nhạc ở Cameroon, ít nhất 20 người thiệt mạng",
+  "summary_vi": "Tối 26 tháng 12 (giờ địa phương), một vụ giẫm đạp xảy ra trước buổi diễn của rapper người Pháp Tiakola tại thủ đô Yaounde của Cameroon. Văn phòng Tổng thống Cameroon cho biết ít nhất 20 người chết và 31 người bị thương, con số tử vong có thể còn tăng. Theo ban tổ chức, lượng người đến vượt xa mức dự kiến 15.000, khiến đám đông phá vỡ hàng rào an ninh. Buổi hòa nhạc đã bị hủy.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cameroon",
+   "Yaounde",
+   "giẫm đạp",
+   "Tiakola"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/27/le-cameroun-sidere-apres-la-bousculade-meurtriere-lors-d-un-concert-du-rappeur-francais-tiakola_6825902_3210.html",
+    "title_orig": "Le Cameroun sidéré après la bousculade meurtrière lors d’un concert du rappeur français Tiakola"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "67fd639a76797d43",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzNZSnFvZEpwUUdyY0xFdHh1enV6MnpZbEdLX25ZdFhwR0V4bnFqc1p0SDBJRy1HY2IxOFlhUWdjRjBuWnp2Zl9xenNaSjFYZXNfR0ZFTnFLUzFJcFZjTldCb180Znczc19VUDJhRUkxa0VQcnBIdGhfSEJDeENxOTFULUc2WWxXWDR4ZlJudUhwUHhNRGhQX0JpaXZ4WERGOV94MzhsQnRXRXplaVZuSS1HOU4wMTJLQlFVN2ljRTliakRFbHBWbWdRbVBWNXJtVTZkcWh1Vm9KVGM?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T18:03:00+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "Giá vàng miếng, vàng nhẫn trơn đầu giờ sáng 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+  "title_vi": "Giá vàng miếng, vàng nhẫn đầu giờ sáng 28/12 tại các thương hiệu lớn",
+  "summary_vi": "Sáng 28 tháng 12, có cập nhật giá vàng miếng và vàng nhẫn trơn đầu giờ tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng miếng",
+   "vàng nhẫn",
+   "SJC"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "CafeF"
+ },
+ {
+  "id": "f64776b4d164e7e3",
+  "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source_id": "cointelegraph",
+  "published_at": "2026-12-27T18:00:00+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "The $10B question: Where is crypto safe after 2026?",
+  "title_vi": "Tiền mã hóa bị đánh cắp hơn 10 tỷ USD, cất giữ ở đâu cho an toàn?",
+  "summary_vi": "Theo bài đăng ngày 28 tháng 12, thiệt hại do trộm tiền mã hóa đã vượt 10 tỷ USD tính đến đầu tháng 12, so với 4,34 tỷ USD của cả năm 2025, theo công ty phân tích Chainalysis. Riêng vụ tấn công sàn Binance hồi tháng 10 lên tới 6,3 tỷ USD. Cả sàn giao dịch lẫn ví phần cứng đều lộ điểm yếu. Trí tuệ nhân tạo đang làm các cuộc tấn công nhanh và tinh vi hơn, nhưng cũng có thể giúp bảo vệ tài sản số.",
+  "category": "tien-so",
+  "keywords": [
+   "tiền mã hóa",
+   "tấn công mạng",
+   "Binance",
+   "Chainalysis",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "8504e9e4aaa6e6b2",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-27T17:55:02+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "Trump seeks to ban remittances from US to Somalia",
+  "title_vi": "Ông Trump tìm cách cấm chuyển kiều hối từ Mỹ về Somalia",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Tổng thống Mỹ Donald Trump đang tìm cách cấm chuyển kiều hối từ Mỹ về Somalia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Somalia",
+   "kiều hối",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "213c9ae9c087a2aa",
+  "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T17:54:48+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "Wartime budget leaves Iranian workers facing runaway inflation",
+  "title_vi": "Ngân sách thời chiến khiến người lao động Iran đối mặt lạm phát phi mã",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, lương ở Iran được tăng mạnh theo ngân sách thời chiến nhưng vẫn không theo kịp lạm phát. Tỷ lệ lạm phát của nước này thuộc nhóm cao nhất thế giới.",
+  "category": "kinh-te",
+  "keywords": [
+   "Iran",
+   "lạm phát",
+   "ngân sách thời chiến",
+   "tiền lương"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "9b39df0f8279a85f",
+  "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-kiev-affirme-avoir-abattu-127-des-161-drones-russes-envoyes-dimanche_6825724_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-27T17:51:39+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : Kiev affirme avoir abattu 127 des 161 drones russes envoyés dimanche",
+  "title_vi": "Ukraine cho biết bắn hạ 127 trong số 161 máy bay không người lái của Nga",
+  "summary_vi": "Ngày 27 tháng 12, Ukraine cho biết đã bắn hạ 127 trong số 161 máy bay không người lái do Nga phóng đi, và không quân nước này nói cuộc tấn công vẫn đang tiếp diễn. Cùng ngày, Nga tuyên bố đã đánh chặn 16 máy bay không người lái của Ukraine.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "máy bay không người lái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "dc8e40281f680105",
+  "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+  "source_id": "scmp",
+  "published_at": "2026-12-27T17:42:39+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+  "title_vi": "Các nước Caribe đề nghị làm trung gian hòa giải giữa Mỹ và Cuba",
+  "summary_vi": "Ngày 27 tháng 12 (giờ địa phương), Cộng đồng Caribe (Caricom), khối thương mại gồm 15 nước, đề nghị làm trung gian giữa Cuba và Mỹ. Khối này cho biết sẵn sàng làm cầu nối để thúc đẩy một tiến trình ngoại giao mang tính xây dựng. Đề nghị được đưa ra khi chính quyền Tổng thống Trump gia tăng sức ép lên lãnh đạo Cuba, làm dấy lên câu hỏi về khả năng can thiệp quân sự.",
+  "category": "the-gioi",
+  "keywords": [
+   "Caricom",
+   "Cuba",
+   "Mỹ",
+   "hòa giải"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "efcfb41fd088b984",
+  "url": "https://www.lemonde.fr/international/article/2026/12/27/a-gaza-des-bombardements-israeliens-tuent-quatre-palestiniens-selon-la-defense-civile_6825899_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-27T17:34:35+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "A Gaza, des bombardements israéliens tuent quatre Palestiniens, selon la défense civile",
+  "title_vi": "Israel không kích Gaza, bốn người Palestine thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, lực lượng phòng vệ dân sự Gaza cho biết các đợt ném bom của Israel đã làm bốn người Palestine thiệt mạng. Lực lượng cứu hộ cho biết một bé gái 11 tuổi chết do hỏa lực của quân đội Israel ở phía đông Deir Al-Balah, miền trung Dải Gaza.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "Palestine",
+   "Deir Al-Balah"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "42b319763db84e78",
   "url": "https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss",
   "source_id": "spiegel",
@@ -154,6 +394,32 @@
   "publisher": null
  },
  {
+  "id": "3d9981041a4bcee0",
+  "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-chuyen-tu-ret-kho-sang-mua-ret-20261227220137402.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T17:00:00+00:00",
+  "fetched_at": "2026-12-27T18:27:36.206135+00:00",
+  "title_orig": "Miền Bắc sắp chuyển từ rét khô sang mưa rét",
+  "title_vi": "Miền Bắc sắp chuyển từ rét khô sang mưa rét",
+  "summary_vi": "Ngày 28 tháng 12, Bắc Bộ và Bắc Trung Bộ tiếp tục rét đậm, có nơi rét hại, theo Trung tâm Dự báo khí tượng thủy văn quốc gia. Từ ngày 29 tháng 12, không khí lạnh suy yếu dần và nhiệt độ có xu hướng tăng. Từ đêm 31 tháng 12 năm 2026 đến ngày 1 tháng 1 năm 2027, không khí lạnh có khả năng được tăng cường. Khi đó, Bắc Bộ, Thanh Hóa và Nghệ An có thể có mưa rải rác, trời chuyển sang mưa rét, một số nơi rét đậm, rét hại.",
+  "category": "thoi-su",
+  "keywords": [
+   "không khí lạnh",
+   "miền Bắc",
+   "Tết Dương lịch 2027",
+   "rét đậm, rét hại"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "1af4461a6862135d",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
   "source_id": "ap",
@@ -254,7 +520,13 @@
    "Moscow"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2241713",
+    "title_orig": "Slovak government’s special flight lands in Moscow — portal"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -279,7 +551,13 @@
    "dịch bệnh"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+    "title_orig": "Ebola cases soar to 14,000 in DR Congo"
+   }
+  ],
   "focus": false,
   "story": "Dịch Ebola",
   "perspectives": null,

@@ -132,6 +132,21 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
     "title_orig": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ukraine-lan-dau-dung-ten-lua-dan-dao-nha-lam-danh-trung-muc-tieu-tren-dat-nga-100261227230503884.htm",
+    "title_orig": "Ukraine lần đầu dùng tên lửa đạn đạo 'nhà làm' đánh trúng mục tiêu trên đất Nga"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5",
+    "title_orig": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Ukraine strikes Russia with domestic ballistic missiles for first time"
    }
   ],
   "focus": false,
@@ -8831,6 +8846,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
     "title_orig": "Why have US lawmakers warned Trump over attacking Cuba?"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
+    "title_orig": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba"
    }
   ],
   "focus": false,
