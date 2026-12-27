@@ -1,5 +1,439 @@
 [
  {
+  "id": "fbfd6dee47e3dc2e",
+  "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
+  "source_id": "nikkei",
+  "published_at": "2026-12-27T21:27:36.323122+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+  "title_vi": "Đồng USD mạnh, lãi suất tăng và lo ngại về AI sẽ định hình thị trường châu Á năm 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của Nikkei Asia, đồng đô la Mỹ mạnh, lãi suất tăng và những lo ngại về trí tuệ nhân tạo được dự báo sẽ định hình các thị trường châu Á trong năm 2027.",
+  "category": "tai-chinh",
+  "keywords": [
+   "thị trường châu Á",
+   "đồng USD",
+   "lãi suất",
+   "trí tuệ nhân tạo",
+   "2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3f94870d64185592",
+  "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
+  "source_id": "nikkei",
+  "published_at": "2026-12-27T21:27:36.323122+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "A year since truce, Thai cluster bombs still threaten Cambodia",
+  "title_vi": "Một năm sau ngừng bắn, bom chùm của Thái Lan vẫn đe dọa Campuchia",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của Nikkei Asia, một năm sau thỏa thuận ngừng bắn, bom chùm của Thái Lan vẫn đang đe dọa Campuchia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Campuchia",
+   "Thái Lan",
+   "bom chùm",
+   "ngừng bắn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Thái Lan – Campuchia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d5eed9736cce90ac",
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+  "source_id": "theblock",
+  "published_at": "2026-12-27T21:20:35+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+  "title_vi": "Độ khó đào Bitcoin giảm 5,9%, năm 2026 lần đầu ghi nhận cả năm đi xuống",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, độ khó đào Bitcoin đã giảm 5,9%, khiến 2026 trở thành năm đầu tiên chỉ số này giảm tính theo cả năm. Theo ước tính chỉ số hashprice của công ty Luxor, doanh thu của thợ đào đã chạm mức thấp kỷ lục hồi đầu tháng 12. Ngày càng nhiều thợ đào Bitcoin đang chuyển hướng sang trí tuệ nhân tạo.",
+  "category": "tien-so",
+  "keywords": [
+   "Bitcoin",
+   "đào tiền điện tử",
+   "Luxor",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2f718647b194b63a",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3379473/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk",
+  "source_id": "scmp",
+  "published_at": "2026-12-27T21:14:30+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "ISS astronauts partially repair cooling system during second spacewalk",
+  "title_vi": "Phi hành gia trên trạm ISS sửa được một phần hệ thống làm mát",
+  "summary_vi": "Ngày 27 tháng 12, hai phi hành gia đã đi bộ ngoài không gian lần thứ hai để sửa hệ thống làm mát bị hỏng trên Trạm Vũ trụ Quốc tế ISS. Một máy bơm thuộc một trong hai hệ thống làm mát của trạm đã hỏng từ ngày 21 tháng 12. Đến nay, các phi hành gia đã làm việc hơn 12 giờ bên ngoài trạm. Cơ quan Hàng không Vũ trụ Mỹ NASA cho biết cần thêm lần đi bộ thứ ba để lắp xong cụm máy bơm thay thế.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trạm ISS",
+   "NASA",
+   "đi bộ ngoài không gian",
+   "hệ thống làm mát"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Sự cố làm mát trạm ISS",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b6e9c58fef6658d4",
+  "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-27T21:08:48+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Serbia's student-led movement declares victory in presidential election",
+  "title_vi": "Ứng viên của phong trào sinh viên Serbia tuyên bố thắng cử tổng thống",
+  "summary_vi": "Tối 27 tháng 12 (giờ Serbia), phong trào do sinh viên dẫn dắt tuyên bố ứng viên Radomir Saičić đã thắng cử tổng thống. Theo số liệu sơ bộ của tổ chức thăm dò CRTA, ông được 83,7% số phiếu, còn Bộ trưởng Nội vụ sắp mãn nhiệm Ivica Dačić được 9,2%. Tỷ lệ cử tri đi bầu là 33,2%. Cuộc bầu cử nhằm chọn người thay ông Aleksandar Vučić, người đã rời chức vụ này để tranh cử quốc hội hồi tháng 10 và bị phe Danh sách Sinh viên đánh bại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Serbia",
+   "Radomir Saičić",
+   "bầu cử tổng thống",
+   "phong trào sinh viên",
+   "Aleksandar Vučić"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Serbia: Student List's Radomir Saicic set to win presidential election"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+    "title_orig": "Serbia’s student-backed Saicic projected to win presidential election"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+    "title_orig": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/27/en-serbie-radomir-saicic-le-candidat-des-etudiants-elu-president-selon-des-resultats-preliminaires_6825908_3210.html",
+    "title_orig": "En Serbie, Radomir Saicic, le candidat des étudiants, élu président, selon des résultats préliminaires"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+    "title_orig": "El candidato de la Lista Estudiantil arrasa en las presidenciales de Serbia, según las primeras proyecciones"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5#ref=rss",
+    "title_orig": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn"
+   }
+  ],
+  "focus": false,
+  "story": "Bầu cử tổng thống Serbia",
+  "perspectives": "BBC News (Anh) và South China Morning Post (Hong Kong) nhấn mạnh việc phong trào sinh viên tuyên bố chiến thắng, còn DW (Đức) và Al Jazeera (Qatar) dùng cách nói thận trọng hơn là ông Saičić được dự báo sẽ thắng. Le Monde (Pháp) viết ông đã đắc cử theo kết quả sơ bộ, El País (Tây Ban Nha) nhấn mạnh thắng lợi áp đảo theo các dự báo đầu tiên. Der Spiegel (Đức) gọi ông là ứng viên đối lập đang dẫn trước rõ rệt.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a5971eabb7059684",
+  "url": "https://tass.com/world/2241743",
+  "source_id": "tass",
+  "published_at": "2026-12-27T21:02:57+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Vance sends letter to Iran calling for talks to prevent escalation — Axios",
+  "title_vi": "Axios: Ông Vance gửi thư kêu gọi Iran đàm phán trực tiếp để tránh leo thang",
+  "summary_vi": "Ngày 5 tháng 12, Phó Tổng thống Mỹ JD Vance và Bộ trưởng Tài chính Scott Bessent gửi thư cho lãnh đạo Iran, đề nghị đàm phán trực tiếp trong vài ngày để tránh leo thang, theo trang Axios được hãng tin TASS dẫn lại. Thư viết rằng Mỹ sẽ không còn liên lạc qua trung gian. Iran cũng sẽ không được nới lỏng ngay lệnh trừng phạt hay phong tỏa. Theo Axios, thư được chuyển đến ngày 10 tháng 12, và chưa rõ Iran đã trả lời hay chưa.",
+  "category": "the-gioi",
+  "keywords": [
+   "JD Vance",
+   "Iran",
+   "Mỹ",
+   "Scott Bessent",
+   "đàm phán trực tiếp"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+    "title_orig": "US asked Iran for direct talks, says senior Iranian official"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c26dfc2f8b5aef63",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOejBsNzZ3WGE1NDdNb2M4RmNNUlc4SVViWTRydjVra1Q3MmJ4WUFRSHFpWms3eFhvSlZvclBwZDNhUTZ4aXNOVXFCN3U3UUpCbEtudW9hR0t2N2FOWHMwM2hDVFduX2c3NzFnc1ZydE05TEdhWlhXVXgyUkFleVFWSlNST3AtQ0tDckdQTnBucGVTSnhsM19rUm9HdTNTVU51?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T21:00:01+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Giá vàng sáng 28/12/2026: Vàng SJC, nhẫn 9999 BTMC DOJI PNJ Phú Quý",
+  "title_vi": "Giá vàng sáng 28/12/2026: Vàng SJC, nhẫn 9999 tại BTMC, DOJI, PNJ, Phú Quý",
+  "summary_vi": "Sáng 28 tháng 12, Báo Lâm Đồng đưa tin về giá vàng miếng SJC và vàng nhẫn 9999 tại các thương hiệu Bảo Tín Minh Châu, DOJI, PNJ và Phú Quý.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "vàng nhẫn 9999"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Lâm Đồng"
+ },
+ {
+  "id": "3664992e2e1d3ae5",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3ZSSHBvdWw4YVZ3MXZRNjU2dFdvMHFpRS1aZVU1Mll4QVlhRy14V2JTbWlGZVdUakhBa0VTLW9XRnFnaHRkLTJvS1ZiLVE1Z3d5eVZtZmtYanFKUnV1eVR4S1J5RmZIRF9vSWtJUVhabkJYekxWQW4yU0w2QkdmcmtaZw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T21:00:00+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Người Việt tăng mua ôtô điện, giảm xăng, dầu",
+  "title_vi": "Người Việt tăng mua ôtô điện, giảm xăng, dầu",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 trên VnExpress, người Việt đang tăng mua ô tô điện và giảm mua ô tô chạy xăng, dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "ô tô điện",
+   "xe xăng dầu",
+   "thị trường ô tô",
+   "Việt Nam"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "VnExpress"
+ },
+ {
+  "id": "eb3e6431134698ce",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV0JwUXdaNkppQzNwQlpsUWxiSUJhRXlzWjBzWVpRNml0MXdvUldDa0tES0J0bzl1RFJEdXdfbDR1ZklpejlzY0pYSXd6Sng4Sk5Ddlh1NkR3SEpnWWJCMFlSVDNTNlVlWU5KOF9RYXVvWEU1d3Z5OGdTUVRfemJWUnUxRFA0c3JjbGhuY1ROekZJdw?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-27T20:58:26+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Dominican Republic seizes more than 70,000 gallons of diesel bound for Cuba amid rising US pressure",
+  "title_vi": "Dominica thu giữ hơn 70.000 gallon dầu diesel đang trên đường đến Cuba",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của đài CNN, Cộng hòa Dominica đã thu giữ hơn 70.000 gallon, tức khoảng 265.000 lít, dầu diesel được chuyển đến Cuba. Vụ việc diễn ra trong lúc sức ép từ Mỹ đang gia tăng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cộng hòa Dominica",
+   "Cuba",
+   "dầu diesel",
+   "sức ép của Mỹ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b7850956af89382e",
+  "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T20:45:19+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+  "title_vi": "Ông Trump dọa cấm kiều hối từ Mỹ để ngăn cái gọi là “kẻ lừa đảo” Somalia",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của Al Jazeera, Tổng thống Mỹ Donald Trump đe dọa cấm chuyển kiều hối nhằm ngăn những người mà ông cáo buộc là lừa đảo gốc Somalia. Ông cho rằng người nhập cư Somalia gửi tiền phúc lợi bị đánh cắp về cho các nhóm vũ trang ở quê nhà, nhưng không đưa ra bằng chứng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Somalia",
+   "kiều hối",
+   "người nhập cư"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ?oc=5",
+    "title_orig": "Trump targets Somali remittances in new national security move"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6c783cdc58165c68",
+  "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T20:37:26+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+  "title_vi": "Houthi phóng 14 tên lửa đạn đạo cùng máy bay không người lái về phía Taiz của Yemen",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của Al Jazeera, lực lượng Houthi đã phóng 14 tên lửa đạn đạo cùng máy bay không người lái về phía thành phố Taiz của Yemen. Giao tranh tại thành phố đang bị bao vây này tiếp tục gia tăng, và giới chức kêu gọi tăng cường bảo vệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Houthi",
+   "Taiz",
+   "Yemen",
+   "tên lửa đạn đạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e5451753cbd59a43",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzlWbVdFOFJERVBLdEtMWUhsdkl3V3RYSXNsSmgwckJwclNqdWpONUVSLW5QZi0yeGdWb3JBSzdYT1Y4eURMbFVJRnBkQV9pV2dneDdYMTFHZ3lzOUtMa0VBRFltZjdxUXAteFZiSWFIQlNhU3BjVUtGbVEwajFFcG92LXhVSWZHanBhcUVn?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-27T20:07:10+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba",
+  "title_vi": "Khối Caribe đề nghị làm trung gian, cảnh báo tác động nghiêm trọng nếu Mỹ hành động với Cuba",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của đài CNN, khối các nước Caribe đề nghị đứng ra làm trung gian hòa giải. Khối này cũng cảnh báo về “tác động nghiêm trọng” nếu Mỹ có hành động đối với Cuba.",
+  "category": "the-gioi",
+  "keywords": [
+   "khối Caribe",
+   "Cuba",
+   "Mỹ",
+   "trung gian hòa giải"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "20e93059a9b72408",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T19:53:49+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Can Iraq’s PM bring armed factions under government control?",
+  "title_vi": "Thủ tướng Iraq có đưa được các phe vũ trang vào vòng kiểm soát của chính phủ?",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Thủ tướng Iraq đã cam kết chấm dứt hoạt động của các phe vũ trang trong vòng sáu tháng. Đài Al Jazeera đặt câu hỏi liệu ông có thể đưa các lực lượng này vào sự kiểm soát của chính phủ hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "Thủ tướng Iraq",
+   "phe vũ trang"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798397570.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "8edf12d4ba2b216f",
+  "url": "https://www.spiegel.de/ausland/mosambik-34-menschen-von-islamisten-enthauptet-a-79ac866a-e756-498f-90fb-dfe35602bc39#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-27T19:52:00+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Mosambik: 34 Menschen von Islamisten enthauptet",
+  "title_vi": "Mozambique: Phần tử Hồi giáo cực đoan chặt đầu 34 người",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của báo Der Spiegel, giới chức cho biết các phần tử Hồi giáo cực đoan ở Mozambique đã chặt đầu 34 người. Lực lượng này đã nhiều lần tấn công tàn bạo vào dân thường.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mozambique",
+   "phiến quân Hồi giáo",
+   "thảm sát"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6d182869b85a2de0",
+  "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-27T19:48:54+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+  "title_vi": "Phần Lan xác nhận vật thể bay bị bắn hạ là tên lửa Kh-101 của Nga",
+  "summary_vi": "Ngày 23 tháng 12, một tên lửa mang thuốc nổ từ Nga bay vào không phận Phần Lan và bị chặn hạ tại Pyhäjärvi, miền trung nước này. Cuộc điều tra kỹ thuật nay xác nhận đó là tên lửa Kh-101 của Nga. Trước khi đánh chặn, các tiêm kích F/A-18 Hornet đã theo dõi nó trong 35 phút.",
+  "category": "the-gioi",
+  "keywords": [
+   "Phần Lan",
+   "Nga",
+   "tên lửa Kh-101",
+   "F/A-18 Hornet",
+   "không phận"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Tên lửa Nga vào Phần Lan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "ee7dbe58634772cf",
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
   "source_id": "techcrunch",
@@ -491,6 +925,31 @@
   "publisher": null
  },
  {
+  "id": "0ff196b038234b1e",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeDVhZlFMeWwzZ3MxOC1pUE9mcnQzV1lkWWsxVUJXVGI5X2xuVjRaQ2EyWWtxaXFWYU5oTktmMUN0VGJVNjlNTDlORFdtd2tYZzJNUklrcVc5OVZzRHpFUWJsNjVRTnNVUlhIR28xSXVTb19kWVBrQVQwX3VtdVBzaE9Yd1hYWnBlbmtGWnJ2NmtGYlBCbHFZVTlqSm5wZFFTNXpmSkkzbzVMZ21veF9maWhzWXlLZG5WRHZ6cFZJdzM3SE04cjhveS1RSEVPWVVuOXc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-27T17:23:43+00:00",
+  "fetched_at": "2026-12-27T21:27:36.323122+00:00",
+  "title_orig": "Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say",
+  "title_vi": "Máy bay không người lái chứa thuốc nổ đánh vào trại của nhóm đối lập người Kurd Iran tại Iraq",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của hãng Reuters, một máy bay không người lái mang thuốc nổ đã đánh trúng trại của một nhóm đối lập người Kurd Iran tại Iraq. Thông tin này được dẫn từ các nguồn tin.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iraq",
+   "người Kurd Iran",
+   "máy bay không người lái"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "42b319763db84e78",
   "url": "https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss",
   "source_id": "spiegel",
@@ -744,6 +1203,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
     "title_orig": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+    "title_orig": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions"
    }
   ],
   "focus": false,
