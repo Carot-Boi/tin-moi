@@ -1,5 +1,174 @@
 [
  {
+  "id": "b208c67fa8ee5d90",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+  "source_id": "nikkei",
+  "published_at": "2026-12-27T16:27:30.256422+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
+  "title_vi": "DeepSeek, Moonshot AI của Trung Quốc dùng chip Huawei để giảm phụ thuộc Nvidia",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của Nikkei Asia, hai công ty trí tuệ nhân tạo Trung Quốc là DeepSeek và Moonshot AI đã sử dụng chip của Huawei. Mục đích là giảm phụ thuộc vào hãng chip Nvidia của Mỹ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "DeepSeek",
+   "Moonshot AI",
+   "Huawei",
+   "Nvidia",
+   "chip AI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "18d49b6c50434a8f",
+  "url": "https://tass.com/defense/2241703",
+  "source_id": "tass",
+  "published_at": "2026-12-27T16:03:15+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Over 160 houses damaged in Ukrainian missile attack on Bryansk Region",
+  "title_vi": "Hơn 160 ngôi nhà ở Bryansk của Nga hư hại do tên lửa Ukraine",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của hãng tin TASS, Thống đốc vùng Bryansk Yegor Kovalchuk cho biết hơn 160 nhà dân ở thị trấn Karachev bị hư hại do Ukraine tấn công bằng tên lửa, trong đó 4 nhà không thể sửa chữa. Hai trường mẫu giáo, hai trường học và một tòa nhà đại học cũng bị hư hại. Trước đó, ông cho biết có ba người bị thương.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bryansk",
+   "Karachev",
+   "tên lửa Ukraine",
+   "Nga"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cdace73e16832974",
+  "url": "https://www.lemonde.fr/international/article/2026/12/27/au-yemen-dans-la-ville-assiegee-de-taez-le-systeme-de-sante-au-bord-de-la-paralysie-d-ici-a-dix-jours-les-blocs-operatoires-vont-devoir-etre-fermes-faute-d-anesthesiant_6825889_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-27T16:00:07+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Au Yémen, dans la ville assiégée de Taëz, le système de santé au bord de la paralysie : « D’ici à dix jours, les blocs opératoires vont devoir être fermés, faute d’anesthésiant »",
+  "title_vi": "Yemen: Thành phố Taez bị vây hãm, hệ thống y tế bên bờ tê liệt",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của báo Le Monde, Taez, thành phố lớn thứ ba của Yemen, vẫn bị cô lập sau đợt tiến công giúp lực lượng Houthi kiểm soát phần lớn tỉnh này, đến tận eo biển Bab Al-Mandab. Con đường cuối cùng để đưa lương thực, nhiên liệu và thuốc men vào thành phố đã bị đóng. Hệ thống y tế bên bờ tê liệt, với cảnh báo rằng trong mười ngày tới các phòng mổ sẽ phải đóng cửa vì thiếu thuốc gây mê.",
+  "category": "the-gioi",
+  "keywords": [
+   "Yemen",
+   "Taez",
+   "Houthi",
+   "khủng hoảng y tế",
+   "Bab Al-Mandab"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Saudi – Houthi",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "4ee650363a24b9bc",
+  "url": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-27T16:00:00+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
+  "title_vi": "Israel: Vì sao sự thù ghét khó biến mất dù có chính phủ mới",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của tạp chí Der Spiegel, Israel dưới thời ông Gadi Eisenkot đang thể hiện một bộ mặt thân thiện hơn. Bài viết đặt câu hỏi liệu thế giới có nhìn nước này bằng con mắt khác hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Gadi Eisenkot",
+   "chính phủ mới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "928360f0b385ff3a",
+  "url": "https://dantri.com.vn/the-gioi/ukraine-tuyen-bo-lan-dau-tap-kich-lanh-tho-nga-bang-ten-lua-tu-san-xuat-20261227224456734.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T15:50:10+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Ukraine tuyên bố lần đầu tập kích lãnh thổ Nga bằng tên lửa tự sản xuất",
+  "title_vi": "Ukraine tuyên bố lần đầu tập kích lãnh thổ Nga hoàn toàn bằng tên lửa tự sản xuất",
+  "summary_vi": "Ngày 27 tháng 12, Tổng thống Ukraine Volodymyr Zelensky tuyên bố nước này lần đầu tấn công thành công một cơ sở công nghiệp quốc phòng Nga hoàn toàn bằng tên lửa tự chế tạo. Mục tiêu là nhà máy Elektrodetal ở Karachev, vùng Bryansk, được cho là sản xuất linh kiện cho tên lửa Iskander và Kinzhal. Chiến dịch dùng bốn loại tên lửa, gồm Flamingo, Neptune, Sapsan và FP-7. Thống đốc Bryansk cho biết cuộc tấn công làm 3 người bị thương và hư hại nhiều công trình dân sự, nhưng không nói rõ nhà máy có trúng đạn hay không.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Volodymyr Zelensky",
+   "tên lửa đạn đạo",
+   "Bryansk",
+   "Nga"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss",
+    "title_orig": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+    "title_orig": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
+   }
+  ],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": "Dân Trí (Việt Nam) và Reuters (Anh) cùng nhấn mạnh việc Ukraine lần đầu tấn công lãnh thổ Nga chỉ bằng vũ khí tự sản xuất, dựa trên tuyên bố của ông Zelensky. Der Spiegel (Đức) lại tập trung vào việc ông Zelensky thông báo một loại tên lửa đạn đạo mới đã đánh trúng mục tiêu tại Nga. Dân Trí còn nêu thiệt hại dân sự theo lời thống đốc vùng Bryansk và cho biết Nga chưa bình luận về tuyên bố của ông Zelensky.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3969db3388c578bd",
+  "url": "https://tass.com/world/2241701",
+  "source_id": "tass",
+  "published_at": "2026-12-27T15:45:49+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Those who profit from Ukrainian conflict want it to continue — Slovak PM Fico",
+  "title_vi": "Thủ tướng Slovakia: Những kẻ trục lợi muốn xung đột Ukraine tiếp diễn",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 của hãng tin TASS, Thủ tướng Slovakia Robert Fico cho rằng xung đột Ukraine sẽ còn kéo dài khi các nhóm doanh nhân và chính trị gia trục lợi từ nó còn chi phối việc ra quyết định. Ông khẳng định Slovakia không tham gia các khoản vay của Liên minh châu Âu cho Ukraine, mà ông coi thực chất là quà tặng không hoàn lại. Nước này sẵn sàng bàn về hỗ trợ nhân đạo như máy phát điện hay khí đốt. Ông cũng kêu gọi Nga và Ukraine đàm phán trực tiếp và cùng nhượng bộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Robert Fico",
+   "Slovakia",
+   "Ukraine",
+   "Liên minh châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "f9506381a305d49b",
   "url": "https://tass.com/politics/2241699",
   "source_id": "tass",
@@ -47,6 +216,43 @@
   "focus": false,
   "story": null,
   "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "63b46aa47831092e",
+  "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T15:21:37+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+  "title_vi": "Giẫm đạp trước buổi diễn của rapper Tiakola ở Cameroon, ít nhất 21 người chết",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, ít nhất 21 người đã thiệt mạng trong vụ chen lấn, giẫm đạp trước buổi biểu diễn của rapper Tiakola tại Cameroon. Nhà chức trách đang điều tra vụ việc. Một tuần trước đó, buổi diễn của rapper này tại Bờ Biển Ngà đã bị cắt ngắn do đám đông gây náo loạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cameroon",
+   "Tiakola",
+   "giẫm đạp",
+   "buổi hòa nhạc"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+    "title_orig": "At least 21 killed in Cameroon crowd crush before French rapper’s show"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+    "title_orig": "At least 21 killed in Cameroon stadium crush ahead of concert"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Ba báo đưa tin tương đồng về con số ít nhất 21 người thiệt mạng. Al Jazeera (Qatar) nêu tên rapper Tiakola và nhắc đến sự cố trước đó ở Bờ Biển Ngà. South China Morning Post (Hong Kong) gọi anh là rapper người Pháp, còn Reuters (Anh) nhấn mạnh vụ giẫm đạp xảy ra tại sân vận động.",
   "image": null,
   "image_by": null,
   "image_small": null,
@@ -324,6 +530,64 @@
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
   "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2fdd2f29ec4d873e",
+  "url": "https://tuoitre.vn/iran-danh-nhieu-tien-cho-quoc-phong-tuyen-bo-khong-giam-toc-hat-nhan-100261227202224024.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T14:21:00+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "Iran dành nhiều tiền cho quốc phòng, tuyên bố không giảm tốc hạt nhân",
+  "title_vi": "Iran dành gần 13% ngân sách cho quốc phòng, tuyên bố không giảm tốc hạt nhân",
+  "summary_vi": "Ngày 27 tháng 12, Tổng thống Iran Masoud Pezeshkian trình Quốc hội dự thảo ngân sách tài khóa mới, dành 12,9% ngân sách công cho quốc phòng. Quan chức ngành hạt nhân Iran tuyên bố nước này sẽ tiếp tục hoạt động hạt nhân mạnh mẽ hơn trước. Dự thảo ngân sách khoảng 38 tỷ USD, được đưa ra khi tài chính Iran eo hẹp sau gần 10 tháng chiến sự với Mỹ. Lạm phát tăng vọt, giá tiêu dùng tháng 11 tăng 91% so với cùng kỳ. Lệnh phong tỏa của hải quân Mỹ cũng khiến xuất khẩu dầu của Iran gần như tê liệt.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Masoud Pezeshkian",
+   "ngân sách quốc phòng",
+   "hạt nhân",
+   "lạm phát"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+    "title_orig": "Iran says it will continue nuclear activities 'stronger than before'"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "82d91eb84715119b",
+  "url": "https://tuoitre.vn/tphcm-ban-phao-hoa-8-diem-don-tet-duong-lich-2027-100261227204342085.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T14:18:00+00:00",
+  "fetched_at": "2026-12-27T16:27:30.256422+00:00",
+  "title_orig": "TP.HCM bắn pháo hoa 8 điểm đón Tết dương lịch 2027",
+  "title_vi": "TP.HCM bắn pháo hoa tại 8 điểm đón Tết dương lịch 2027",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, TP.HCM sẽ bắn pháo hoa tại 8 điểm, từ 0 giờ đến 0 giờ 15 phút ngày 1 tháng 1 năm 2027. Bốn điểm tầm cao kết hợp tầm thấp gồm đầu đường hầm sông Sài Gòn, Trung tâm Thành phố mới ở phường Bình Dương, quảng trường Tam Thắng ở Vũng Tàu và Địa đạo Củ Chi. Bốn điểm còn lại bắn tầm thấp. Công an thành phố sẽ bố trí lực lượng bảo đảm an toàn và phối hợp phân luồng giao thông.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "pháo hoa",
+   "Tết dương lịch 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/27/phao-hoa-1798382256752635752073-9-0-951-1800-crop-17983822727731454944765.png",
   "image_by": null,
   "image_small": null,
   "publisher": null
@@ -852,6 +1116,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/chi-dao-moi-cua-bo-chinh-tri-ve-vi-tri-viec-lam-va-tinh-gian-bien-che-20261227205747591.htm",
     "title_orig": "Chỉ đạo mới của Bộ Chính trị về vị trí việc làm và tinh giản biên chế"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/bo-chinh-tri-ket-luan-moi-ve-vi-tri-viec-lam-va-phuong-an-bien-che-100261227203151871.htm",
+    "title_orig": "Bộ Chính trị kết luận mới về vị trí việc làm và phương án biên chế"
    }
   ],
   "focus": false,
@@ -5960,7 +6229,13 @@
    "lở đất"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+    "title_orig": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador"
+   }
+  ],
   "focus": false,
   "story": "Hiện tượng El Nino",
   "perspectives": null,
