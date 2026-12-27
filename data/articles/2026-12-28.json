@@ -1,5 +1,58 @@
 [
  {
+  "id": "ee7dbe58634772cf",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-27T19:32:22+00:00",
+  "fetched_at": "2026-12-27T19:40:06.358627+00:00",
+  "title_orig": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "title_vi": "Google bổ sung rào chắn ngăn Gemini làm suy yếu mật mã",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 (giờ Việt Nam), Google cho biết đang thực hiện các bước để ngăn những mô hình trí tuệ nhân tạo Gemini mới nhất bị dùng để phá các hệ mật mã được sử dụng rộng rãi. Công ty cập nhật chính sách và các mô hình, bắt đầu với Carbon và Neon. Google nói các hạn chế chỉ ảnh hưởng đến một số ít yêu cầu rất cụ thể. Người dùng vẫn có thể chuyển mã sang mật mã hậu lượng tử, tức loại mật mã chống được máy tính lượng tử.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Gemini",
+   "mật mã",
+   "trí tuệ nhân tạo",
+   "an ninh mạng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "43e8a47252d65454",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T19:27:35+00:00",
+  "fetched_at": "2026-12-27T19:40:06.358627+00:00",
+  "title_orig": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+  "title_vi": "Sudan tuyên bố Ethiopia là quốc gia xâm lược",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 (giờ Việt Nam), Sudan đã tuyên bố Ethiopia là quốc gia xâm lược. Sudan cáo buộc Ethiopia tiến hành các cuộc tấn công từ lãnh thổ nước này vào ngày 25 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "quốc gia xâm lược",
+   "tấn công"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "7e8f88edd602fb1f",
   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
   "source_id": "bbc",
@@ -183,7 +236,13 @@
    "can thiệp quân sự"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+    "title_orig": "CARICOM offers to mediate between Cuba and the US amid rising tensions"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -694,6 +753,30 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "91fa7f89da523716",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXRRVTFIa3haZEIzTkVNMktsdDVIeml2ak5SUDZCUVFSdmZZdWctMVVRbEhOZnhNbmVXclE1V0dvTmIzdEEzQll5MWszOGFzMUp6QldtLUVzdjJjLTRCbFFfbnVvNFdPNE5WT1pCMERPd1pvMHA0TVM4bTBlOG1FQk00YWo0Ymc0RVNwSTNndzk3QU10M3Z5RkVDdGNzeTRWSlNZQ2U5Smdia0RmQk1RZWNwcTVkdmU3TkE?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T15:46:09+00:00",
+  "fetched_at": "2026-12-27T19:40:06.358627+00:00",
+  "title_orig": "Giá vàng hôm nay (26/12): Vàng trong nước ổn định, quanh mức 131,5-135,5 triệu đồng/lượng - Faculdade de Ciências da Universidade de Lisboa",
+  "title_vi": "Giá vàng ngày 26/12: Vàng trong nước ổn định quanh 131,5–135,5 triệu đồng/lượng",
+  "summary_vi": "Ngày 26 tháng 12, giá vàng trong nước ổn định, quanh mức 131,5 đến 135,5 triệu đồng một lượng.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng trong nước"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Faculdade de Ciências da Universidade de Lisboa"
  },
  {
   "id": "b1ad199b07db919f",
