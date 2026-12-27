@@ -1,5 +1,475 @@
 [
  {
+  "id": "09d8b93a5db2b47f",
+  "url": "https://tass.com/emergencies/2241629",
+  "source_id": "tass",
+  "published_at": "2026-12-27T08:23:45+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Kiev, four Ukraine’s regions experience power outages due to damage to energy sites",
+  "title_vi": "Kiev và bốn vùng của Ukraine mất điện do hạ tầng năng lượng hư hại",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, hãng tin Nga TASS dẫn thông báo của Bộ Năng lượng Ukraine cho biết một số khách hàng tại Kiev và bốn vùng khác bị mất điện do hạ tầng điện bị hư hại. Các vùng Vinnitsa, Dnepropetrovsk, Zhitomir và Khmelnitsky mất điện một phần, cùng một số khách hàng ở phần vùng Zaporozhye do Kiev kiểm soát. Theo bộ này, tình hình nghiêm trọng nhất ở vùng Kiev và Dnepropetrovsk.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Kiev",
+   "mất điện",
+   "hạ tầng năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0c87e18708ae0efc",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81Rnd0S3JaV0JNM3pYU0t4Y2NGbjlEcFRVUGVjSHhtNmItWGgxOXExbEdtYkhnSFBQanRBb05lc0dJWGJicXpWd1JNbmZhZ0lQWWFRdlNCZG5wdzBiWktHeU5CTGg0N1puVlJmVzlSRFJtSjFVZmNWUQ?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T08:16:29+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Giá vàng ngày 27/12: Vàng trong nước đi ngang",
+  "title_vi": "Giá vàng ngày 27/12: Vàng trong nước đi ngang",
+  "summary_vi": "Ngày 27 tháng 12, giá vàng trong nước đi ngang.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng trong nước"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "tieudung.vn"
+ },
+ {
+  "id": "ec28aa8b51e7d6f7",
+  "url": "https://thanhnien.vn/hai-quan-lai-dat-tau-ca-xuyen-dem-cuu-10-ngu-dan-gap-nan-185261227125310645.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T08:15:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Hải quân lai dắt tàu cá xuyên đêm, cứu 10 ngư dân gặp nạn",
+  "title_vi": "Hải quân lai dắt tàu cá xuyên đêm, cứu 10 ngư dân gặp nạn",
+  "summary_vi": "Sáng 27 tháng 12, tàu 951 của Vùng 1 Hải quân đã đưa tàu cá bị nạn cùng 10 ngư dân về đảo Bạch Long Vĩ, thành phố Hải Phòng, an toàn. Tàu cá của Đà Nẵng bị thủng ván, nước tràn vào khoang máy khi đang ở cách đảo khoảng 7 hải lý, và được báo nạn sáng 26 tháng 12. Do sóng to, gió lớn, lực lượng hải quân đã quyết định lai dắt tàu, mất 19 giờ kể từ khi tiếp cận.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vùng 1 Hải quân",
+   "Bạch Long Vĩ",
+   "cứu nạn",
+   "ngư dân"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/cuu-ho-thanh-cong-10-thuyen-vien-gap-nan-o-khu-vuc-bien-bach-long-vi-post1156990.vnp",
+    "title_orig": "Cứu hộ thành công 10 thuyền viên gặp nạn ở khu vực biển Bạch Long Vĩ"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/edit-4-2-1798350674963428321882-0-0-1210-1936-crop-17983510000211335914656.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/edit-4-2-1798350674963428321882-0-0-1210-1936-crop-17983510000211335914656.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "a0204d6ff867cf1c",
+  "url": "https://thanhnien.vn/vi-sao-mua-he-o-chau-au-ngay-cang-tro-nen-chet-choc-hon-185261226185653862.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T08:15:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Vì sao mùa hè ở châu Âu ngày càng trở nên chết chóc hơn?",
+  "title_vi": "Vì sao mùa hè ở châu Âu ngày càng chết chóc hơn?",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, các đợt nắng nóng gia tăng khắp châu Âu, đặc biệt từ năm 2018 và 2019, khiến số người gặp vấn đề sức khỏe trong mùa hè tăng đáng kể. Bài viết cho biết nắng nóng đã cướp đi sinh mạng của khoảng 43.600 người châu Âu trong mùa hè gần nhất được đề cập.",
+  "category": "suc-khoe",
+  "keywords": [
+   "châu Âu",
+   "nắng nóng",
+   "sức khỏe"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/avatar1798358917187-17983589177462070000215.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/avatar1798358917187-17983589177462070000215.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "41048bdc746dd06b",
+  "url": "https://thanhnien.vn/hai-phong-phan-dau-giam-10-bien-che-den-nam-2031-185261227130452135.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T08:11:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Hải Phòng phấn đấu giảm 10% biên chế đến năm 2031",
+  "title_vi": "Hải Phòng phấn đấu giảm 10% biên chế đến năm 2031",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Ban Thường vụ Thành ủy Hải Phòng đã yêu cầu các đơn vị, địa phương khẩn trương xây dựng phương án tinh giản biên chế giai đoạn 2027 đến 2031. Thành phố phấn đấu đến năm 2031 giảm 10% so với biên chế được giao năm 2026, riêng năm 2027 giảm 4%. Việc tinh giản phải dựa trên vị trí việc làm, không giảm cơ học số trường học và cơ sở y tế. Trong năm 2026, Hải Phòng đã giảm 4.945 chỉ tiêu biên chế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hải Phòng",
+   "tinh giản biên chế",
+   "Thành ủy Hải Phòng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/edit-cong-chuc-17983513490451850810455-0-76-1139-1898-crop-17983513849231930294302.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/edit-cong-chuc-17983513490451850810455-0-76-1139-1898-crop-17983513849231930294302.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "725022d0256b78c7",
+  "url": "https://www.vietnamplus.vn/trung-quoc-phong-thanh-cong-chum-12-ve-tinh-len-quy-dao-post1156994.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T07:58:13+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Trung Quốc phóng thành công chùm 12 vệ tinh lên quỹ đạo",
+  "title_vi": "Trung Quốc phóng thành công chùm 12 vệ tinh lên quỹ đạo",
+  "summary_vi": "Sáng 27 tháng 12, Trung Quốc đã dùng tên lửa đẩy Smart Dragon-3 đưa 12 vệ tinh chùm Geely-07 lên quỹ đạo, từ vùng biển gần thành phố Hải Dương, tỉnh Sơn Đông. Các vệ tinh thuộc Geespace, công ty con của Tập đoàn Geely. Chúng sẽ thử nghiệm Internet vạn vật qua vệ tinh, liên lạc giữa các vệ tinh và quan sát Trái Đất để giám sát môi trường.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Trung Quốc",
+   "vệ tinh",
+   "Geely",
+   "Smart Dragon-3"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHvKWD2kPggEXM6QuZXE-Q3ROWAOjVdMVuJVyW2_45F6p5Gc5-oYtNlskUuAYcLmNvw/ttxvn-ten-lua-day.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/_RfA0Lv7xigOosrBfIuLk6YhzdObVd--8jvaVsep45DpQkdwPVjzeiXReCsbr8LL/ttxvn-ten-lua-day.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "ac2e6207aa8a4999",
+  "url": "https://www.vietnamplus.vn/cu-soc-nang-luong-thuc-day-chau-a-thai-binh-duong-chuyen-minh-post1156991.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T07:53:36+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Cú sốc năng lượng thúc đẩy châu Á - Thái Bình Dương chuyển mình",
+  "title_vi": "Cú sốc năng lượng thúc đẩy châu Á - Thái Bình Dương chuyển mình",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, xung đột kéo dài tại Trung Đông đã trở thành phép thử lớn với các nền kinh tế châu Á - Thái Bình Dương trong năm 2026, do chi phí năng lượng cao, chuỗi cung ứng gián đoạn và lạm phát dai dẳng. Ngân hàng Phát triển châu Á cho biết giá dầu Brent giảm còn 91 USD một thùng vào ngày 20 tháng 11, nhưng vẫn cao hơn khoảng 33% so với trung bình năm 2025. Ngân hàng này dự báo lạm phát tại các nền kinh tế đang phát triển trong khu vực là 4,3% năm 2026 và 3,7% năm 2027. Những thách thức này cũng đang thúc đẩy khu vực đa dạng hóa nguồn cung, phát triển năng lượng tái tạo, liên kết năng lượng xuyên biên giới và điện hóa giao thông.",
+  "category": "kinh-te",
+  "keywords": [
+   "năng lượng",
+   "châu Á - Thái Bình Dương",
+   "Ngân hàng Phát triển châu Á",
+   "giá dầu",
+   "lạm phát"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlL07sCAhafE-QSrmt5ASgSRjjakVajahcPWOTL49soog-g62EVi4IabGJAkT2TkXA/ttxvn_eo-bien-hormuz-2610.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc-lQvKlO6N_voOvnfVZZhsMaePnUhSpp_etjssW4rYkEO68Kok39VxEegRpLRCZeeA/ttxvn_eo-bien-hormuz-2610.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "5ca8d1028985effc",
+  "url": "https://www.vietnamplus.vn/thi-truong-nong-san-gia-caphe-tang-manh-tuan-thu-hai-lien-tiep-post1156992.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T07:49:20+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Thị trường nông sản: Giá càphê tăng mạnh tuần thứ hai liên tiếp",
+  "title_vi": "Giá cà phê trong nước tăng mạnh tuần thứ hai liên tiếp",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, giá cà phê trong nước tăng tuần thứ hai liên tiếp, thêm 2.500 đến 2.800 đồng mỗi kg, lên mức 74.600 đến 75.000 đồng. Nông dân chưa vội bán vì kỳ vọng giá còn tăng khi vụ thu hoạch dần kết thúc. Trên thị trường thế giới, phiên ngày 24 tháng 12, cà phê robusta tại London tăng 1,1%, còn arabica tại New York giảm 0,8%. Giá lúa tại An Giang hầu hết đi ngang.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá cà phê",
+   "nông sản",
+   "Tây Nguyên",
+   "lúa gạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHJ5bvWbvEwJm-YcgTjaZNNnpkKanEfu-ywBaNCZyDyX7-fmfQjBMI2u--0Ymq5ujnfyRWYk7pVoN2Prn36lfDhW/ttxvn-dak-lak-thu-hoach-ca-phe-nien-vu-2023-2024-7055252.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6ldE6oR0IKNzH5F8bYDos2GqlFfReBMO2ECP8aPVf7oYde_OWLEWWeWWSMcIBNTBl4u4tsT1dUM6pbSs6KOnGL87rwqiTf1XER6BGktEJl54/ttxvn-dak-lak-thu-hoach-ca-phe-nien-vu-2023-2024-7055252.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "faeed064a12c6b2f",
+  "url": "https://vnexpress.net/cuc-an-ninh-dieu-tra-nhan-danh-hieu-anh-hung-luc-luong-vu-trang-nhan-dan-5160730.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-27T07:41:27+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Cục An ninh điều tra nhận danh hiệu Anh hùng Lực lượng vũ trang nhân dân",
+  "title_vi": "Cục An ninh điều tra nhận danh hiệu Anh hùng Lực lượng vũ trang nhân dân",
+  "summary_vi": "Sáng 27 tháng 12 năm 2026, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm trao danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho Cục An ninh điều tra, Bộ Công an. Lễ trao diễn ra trong dịp kỷ niệm 75 năm Ngày truyền thống lực lượng An ninh điều tra. Đây là lần thứ hai đơn vị nhận danh hiệu này, sau lần đầu năm 2020. Ông Tô Lâm yêu cầu lực lượng chuyển mạnh từ xử lý sang phòng ngừa tội phạm và \"tuyệt đối không đi sau tội phạm\".",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Cục An ninh điều tra",
+   "Bộ Công an",
+   "Anh hùng Lực lượng vũ trang nhân dân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/27/wm1-wm1-img-jpg-1798356527-1240-1798356541.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=zQcuMmvylv4J87lWQ5ysxg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "bd1e845851e9c49f",
+  "url": "https://tuoitre.vn/cac-quy-dinh-moi-co-loi-cho-nguoi-huong-luong-huu-tu-1-3-2027-100261227132404568.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T07:40:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Các quy định mới có lợi cho người hưởng lương hưu từ 1-3-2027",
+  "title_vi": "Các quy định mới có lợi cho người hưởng lương hưu từ ngày 1/3/2027",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội sẽ có hiệu lực từ ngày 1 tháng 3 năm 2027. Văn bản ủy quyền nhận lương hưu, trợ cấp không còn bị giới hạn tối đa 12 tháng, mà thời hạn do hai bên thỏa thuận theo pháp luật dân sự. Luật cũng quy định mức lương hưu thấp nhất bằng mức tham chiếu với một số nhóm đã đóng bảo hiểm trước ngày 1 tháng 7 năm 2025 và có từ 20 năm đóng bắt buộc trở lên. Ngoài ra, luật bổ sung cách tính trợ cấp một lần cho nam đóng trên 35 năm và nữ đóng trên 30 năm.",
+  "category": "thoi-su",
+  "keywords": [
+   "lương hưu",
+   "bảo hiểm xã hội",
+   "Luật Bảo hiểm xã hội",
+   "ủy quyền nhận lương hưu"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/27/luong-huu-17983579736421168317100-95-0-1100-1920-crop-1798357993751873796980.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "924339a94351d62d",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdzdvTWFsTlZqVEo4ZEpaR25SZkp2SXFVRmpWNmpwdG5zS1VKd2h3YVFUMDUxMTA4V2VYWkhvYlozVUNhOC1ndFZFN3lJcllRdWZvMXRSWExUWnVWN29JZWNXXzJ1WDh4Wlk2eHFSNXdZZzVjRjRMR1gyZkdxMVFoeUN4bEhHV251NVdjbkpZRlZ3VFJ0c0xjdWgzVjFDY243YUlXR1dQbUZkSWVXeFJ5Rl82NFNqTE1kanRvbFN3RXQ1X0tVTThBV0RMX1Fkbm1HbHhnMVdYUjRFVzRRZm1ZOTBXZy1uMlFBTHk2ZHd4TGZYdVltV0Y0?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T07:38:05+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Giá xăng dầu chiều nay 27/12: E10 RON95 và E5 RON92 chuẩn bị giảm mạnh? Diesel sẽ rẻ hơn nữa? Giá đầy bình xe máy Suzuki",
+  "title_vi": "Dự báo giá xăng dầu chiều 27/12: Xăng E10 RON 95 và E5 RON 92 có thể giảm",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, báo Techz đặt vấn đề khả năng giá xăng E10 RON 95 và E5 RON 92 sắp giảm mạnh, cùng việc dầu diesel có rẻ hơn nữa hay không. Đây mới là dự đoán, chưa phải giá công bố chính thức.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10 RON 95",
+   "xăng E5 RON 92",
+   "dầu diesel"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Techz.vn"
+ },
+ {
+  "id": "9da5e80897cadcf1",
+  "url": "https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-27T07:37:38+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Israel pugna por cambiar de rumbo",
+  "title_vi": "Israel giằng co trong việc đổi hướng đi",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026 của báo Tây Ban Nha El País, Israel đang giằng co để thay đổi hướng đi. Thủ tướng Netanyahu là người cổ súy mạnh mẽ nhất cho ý tưởng rằng đây là một bước ngoặt triệt để, trong khi ông Eisenkot hành động hết sức thận trọng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Israel",
+   "Netanyahu",
+   "Eisenkot"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Israel",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "422e53ae2f04f9ac",
+  "url": "https://vtv.vn/tp-ho-chi-minh-thang-may-khach-san-roi-tu-tang-9-7-nguoi-bi-thuong-100261227121322467.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T07:37:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "TP Hồ Chí Minh: Thang máy khách sạn rơi từ tầng 9, 7 người bị thương",
+  "title_vi": "Thang máy khách sạn ở Vũng Tàu rơi từ tầng 9, 7 người bị thương",
+  "summary_vi": "Khoảng 14 giờ ngày 26 tháng 12 năm 2026, thang máy chở 8 du khách tại khách sạn Bạch Dương, phường Vũng Tàu, TP Hồ Chí Minh, rơi từ tầng 9 xuống tầng trệt, làm 7 người bị thương. Một người bị thương nhẹ đã xuất viện, 6 người còn lại bị chấn thương xương khớp. Nguyên nhân bước đầu được nhận định có thể do thang máy quá tải và công an đang phối hợp điều tra.",
+  "category": "thoi-su",
+  "keywords": [
+   "thang máy rơi",
+   "Vũng Tàu",
+   "khách sạn Bạch Dương",
+   "du khách"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/package-media-96817594776168378814673-75326595395925913122798.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/package-media-96817594776168378814673-75326595395925913122798.png",
+  "publisher": null
+ },
+ {
+  "id": "4defa006adbf59c3",
+  "url": "https://tuoitre.vn/nam-dinh-mui-2027-khong-co-ngay-30-tet-mung-1-tet-co-nhat-thuc-10026122713505986.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T07:34:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Năm Đinh Mùi 2027: Không có ngày 30 Tết, mùng 1 Tết có nhật thực",
+  "title_vi": "Tết Đinh Mùi 2027 không có ngày 30, mùng 1 trùng ngày nhật thực",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, Tết Đinh Mùi năm 2027 sẽ không có ngày 30 Tết, do tháng Chạp năm Bính Ngọ chỉ có 29 ngày. Người dân đón giao thừa tối 29 tháng Chạp, tức ngày 5 tháng 2 năm 2027, và mùng 1 Tết là ngày 6 tháng 2. Năm âm lịch Đinh Mùi cũng không có tiết Lập xuân. Ngoài ra, mùng 1 Tết trùng với ngày có nhật thực hình khuyên.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Tết Đinh Mùi 2027",
+   "lịch âm",
+   "nhật thực hình khuyên",
+   "Lập xuân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/27/minhhoatet-17983538740361378878557-172-0-976-1536-crop-17983540899581967533905.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "08a519c9876cb215",
+  "url": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-27T07:16:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+  "title_vi": "Tổng Thư ký đảng SPD của Đức báo hiệu đổi hướng chính sách đối ngoại",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026 của tạp chí Der Spiegel, ông Tim Klüssendorf, Tổng Thư ký đảng Dân chủ Xã hội Đức (SPD), thông báo sẽ có sự thay đổi trong chính sách đối ngoại. Một bản \"tuyên ngôn\" kêu gọi đối thoại với Nga và xem xét lại việc tăng cường vũ trang từng gây chấn động trong đảng cách đây một năm rưỡi. Theo báo này, văn bản đó có thể tạo hệ quả tại đại hội đảng sắp tới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "đảng SPD",
+   "Tim Klüssendorf",
+   "Nga",
+   "chính sách đối ngoại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "6731c7f396eaca5f",
+  "url": "https://vtv.vn/san-tmdt-da-khau-tru-va-nop-thay-thue-ca-nhan-co-phai-ke-khai-lai-100261227123222066.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T07:15:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Sàn TMĐT đã khấu trừ và nộp thay thuế, cá nhân có phải kê khai lại?",
+  "title_vi": "Sàn thương mại điện tử đã nộp thay thuế, cá nhân không phải kê khai lại",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, cá nhân kinh doanh trên sàn thương mại điện tử đã được khấu trừ, nộp thay thuế giá trị gia tăng và thuế thu nhập cá nhân thì không phải kê khai, nộp lại cho các giao dịch này. Vấn đề được nêu từ trường hợp một người ở Phú Thọ làm tiếp thị liên kết trên Shopee, có 3 giao dịch với tổng hoa hồng 51.000 đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế thương mại điện tử",
+   "Shopee",
+   "tiếp thị liên kết",
+   "thuế thu nhập cá nhân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/images-1-17980190465051994629740-0-0-424-678-crop-179801905102131596143-47638054013691116140492-37534140718947052504972.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/images-1-17980190465051994629740-0-0-424-678-crop-179801905102131596143-47638054013691116140492-37534140718947052504972.jpg",
+  "publisher": null
+ },
+ {
+  "id": "b498c11ed1d75cb4",
+  "url": "https://vtv.vn/nam-2027-phan-dau-hoan-thanh-tren-176000-can-nha-o-xa-hoi-100261227123006422.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T07:15:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Năm 2027, phấn đấu hoàn thành trên 176.000 căn nhà ở xã hội",
+  "title_vi": "Năm 2027, phấn đấu hoàn thành trên 176.000 căn nhà ở xã hội",
+  "summary_vi": "Sáng 26 tháng 12 năm 2026, tại hội nghị tổng kết công tác, Bộ Xây dựng đặt mục tiêu hoàn thành trên 176.000 căn nhà ở xã hội trong năm 2027. Bộ cũng sẽ xây dựng nghị quyết thí điểm trình Quốc hội về cơ chế Nhà nước mua lại dự án nhà ở thương mại. Ngoài ra, Bộ phấn đấu đưa tỷ lệ đô thị hóa cả nước đạt 54% trong năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Xây dựng",
+   "nhà ở xã hội",
+   "đô thị hóa",
+   "bất động sản"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/noxh-55154915140903344554152-17396090454099352601316-75932480683936543311187.webp",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/noxh-55154915140903344554152-17396090454099352601316-75932480683936543311187.webp",
+  "publisher": null
+ },
+ {
+  "id": "3f3a18e5fcf101d6",
+  "url": "https://vtv.vn/giam-dap-o-nigeria-khien-it-nhat-20-phu-nu-thiet-mang-100261227135124598.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T07:11:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Giẫm đạp ở Nigeria khiến ít nhất 20 phụ nữ thiệt mạng",
+  "title_vi": "Giẫm đạp ở Nigeria khiến ít nhất 20 phụ nữ thiệt mạng",
+  "summary_vi": "Ngày 26 tháng 12, ít nhất 20 phụ nữ thiệt mạng và nhiều người bị thương trong vụ giẫm đạp tại một chương trình phát quà cứu trợ sau Giáng sinh ở một bang miền Bắc Nigeria. Hàng nghìn người, phần lớn là phụ nữ và trẻ em, đã phá cổng tràn vào và giẫm lên những người bị ngã. Thống đốc bang đã ra lệnh dừng sự kiện, còn cảnh sát đang điều tra số người thương vong. Trước đó một ngày, một vụ giẫm đạp khác ở miền Nam nước này cũng khiến ít nhất 19 người chết.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nigeria",
+   "giẫm đạp",
+   "cứu trợ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "ff6faa0a28fdda38",
   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
   "source_id": "nikkei",
@@ -20,6 +490,83 @@
   "story": null,
   "perspectives": null,
   "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F1%2F2%2F7%2F9%2F13649721-2-eng-GB%2F468a16c4430c-photo_SXM2026121400014434.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d9044a08ab489b65",
+  "url": "https://vnexpress.net/nguoi-dan-so-tan-hang-hoa-khi-chay-loat-kho-xuong-o-ha-noi-5160716.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-27T07:00:55+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Người dân sơ tán hàng hóa khi cháy loạt kho xưởng ở Hà Nội",
+  "title_vi": "Cháy loạt kho xưởng ở Hà Nội, người dân sơ tán hàng hóa",
+  "summary_vi": "Sáng 27 tháng 12 năm 2026, lửa bùng lên từ một xưởng sản xuất giấy tại khu công nghiệp làng nghề xã Hồng Vân, Hà Nội. Đám cháy lan nhanh sang 5 kho xưởng liền kề, thiêu rụi nhiều tài sản.",
+  "category": "thoi-su",
+  "keywords": [
+   "cháy kho xưởng",
+   "Hà Nội",
+   "xã Hồng Vân"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/27/Sequence021ezgifcomoptimize-17-9035-6012-1798353622.gif?w=1200&h=675&q=100&dpr=1&fit=crop&s=qwvJShPXnPDmQXgp-dqs_A&t=image",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0cd1fbc8786935e5",
+  "url": "https://dantri.com.vn/giao-duc/nhung-nganh-nghe-dao-tao-nao-sinh-vien-duoc-mien-100-hoc-phi-tu-nam-2027-20261227115418423.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T07:00:06+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Những ngành, nghề đào tạo nào sinh viên được miễn 100% học phí từ năm 2027?",
+  "title_vi": "91 ngành, nghề đào tạo được miễn 100% học phí từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12, Bộ Giáo dục và Đào tạo đã ban hành Thông tư 117 năm 2026, theo đó người học 91 ngành, nghề khó tuyển sinh nhưng xã hội có nhu cầu được miễn học phí từ ngày 8 tháng 2 năm 2027. Các ngành này thuộc 14 lĩnh vực, nhiều nhất là nghệ thuật với 25 ngành, nghề, tiếp đến là nông, lâm nghiệp và thủy sản với 18. Theo quy định hiện hành, người học các ngành, nghề nặng nhọc, độc hại, nguy hiểm được giảm 70% học phí.",
+  "category": "thoi-su",
+  "keywords": [
+   "miễn học phí",
+   "Bộ Giáo dục và Đào tạo",
+   "giáo dục nghề nghiệp",
+   "Thông tư 117"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f11df1896494466d",
+  "url": "https://dantri.com.vn/giao-duc/ai-duoc-quyen-khai-thac-du-lieu-hoc-tap-cua-hoc-sinh-20261227082818840.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-27T07:00:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Ai được quyền khai thác dữ liệu học tập của học sinh?",
+  "title_vi": "Ai được quyền khai thác dữ liệu học tập của học sinh?",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, Thông tư 111 của Bộ Giáo dục và Đào tạo về quản lý dữ liệu giáo dục sẽ có hiệu lực từ ngày 5 tháng 2 năm 2027. Người học được truy cập dữ liệu của mình qua ứng dụng định danh quốc gia VNeID hoặc phương thức khác theo quy định; với người chưa thành niên, người đại diện hợp pháp được thực hiện quyền này. Quyền truy cập Cơ sở dữ liệu quốc gia về giáo dục do Bộ phân quyền theo chức năng, nhiệm vụ, và việc khai thác dữ liệu phải được lưu vết.",
+  "category": "thoi-su",
+  "keywords": [
+   "Thông tư 111",
+   "Bộ Giáo dục và Đào tạo",
+   "dữ liệu học tập",
+   "VNeID"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
   "image_by": null,
   "image_small": null,
   "publisher": null
@@ -48,6 +595,117 @@
   "image_by": null,
   "image_small": null,
   "publisher": "Báo Dân Việt"
+ },
+ {
+  "id": "14dae2b0da6a0d69",
+  "url": "https://tuoitre.vn/mot-so-nuoc-tang-kiem-soat-y-te-vi-mers-cov-viet-nam-danh-gia-nguy-co-ra-sao-100261227121310087.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T06:49:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Một số nước tăng kiểm soát y tế vì MERS-CoV, Việt Nam đánh giá nguy cơ ra sao?",
+  "title_vi": "Một số nước tăng kiểm soát y tế vì MERS-CoV, Việt Nam đánh giá nguy cơ rất thấp",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, lãnh đạo Cục Phòng bệnh, Bộ Y tế, cho biết nguy cơ lây truyền MERS-CoV, vi rút gây hội chứng hô hấp Trung Đông, hiện ở mức rất thấp và Việt Nam chưa ghi nhận ca mắc. Trước đó, ngày 18 tháng 12, thành phố Urumqi, Trung Quốc, thông báo có 3 ca nhiễm, trong đó 1 người tử vong. Singapore, Hàn Quốc và một số nước Trung Á đã tăng cường giám sát, kiểm dịch y tế. Tổ chức Y tế Thế giới khuyến cáo các nước không áp dụng hạn chế giao thông quốc tế.",
+  "category": "suc-khoe",
+  "keywords": [
+   "MERS-CoV",
+   "Bộ Y tế",
+   "Urumqi",
+   "Trung Quốc",
+   "kiểm dịch"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Dịch MERS-CoV",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b8502483f021ae26",
+  "url": "https://vnexpress.net/tp-hcm-de-xuat-tang-loi-nhuan-cho-doanh-nghiep-lam-nha-o-xa-hoi-5160706.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-27T06:48:25+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "TP HCM đề xuất tăng lợi nhuận cho doanh nghiệp làm nhà ở xã hội",
+  "title_vi": "TP HCM đề xuất tăng lợi nhuận cho doanh nghiệp làm nhà ở xã hội",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, Sở Xây dựng TP HCM đang lấy ý kiến dự thảo nghị quyết nâng lợi nhuận định mức tối đa với nhà ở xã hội từ 10% lên 12% cho nhà để bán, cho thuê mua, và 15% cho nhà cho thuê. Dự thảo cũng đề xuất hỗ trợ 50% kinh phí hạ tầng kỹ thuật trong dự án, riêng đặc khu Côn Đảo có thể tới 100% nhưng không quá 10 tỷ đồng. Cơ quan soạn thảo tính toán giá bán có thể tăng khoảng 1,8% và giá thuê tăng khoảng 4,5%.",
+  "category": "kinh-te",
+  "keywords": [
+   "TP HCM",
+   "nhà ở xã hội",
+   "lợi nhuận định mức",
+   "Sở Xây dựng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/27/1796280012824f736a5470c8cb4db3-8200-7266-1798351792.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ZFdN3rIqnPsj8S8ONHVHqA",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f844642a48d34e7d",
+  "url": "https://tuoitre.vn/dong-ma-so-thue-doanh-nghiep-bo-troi-nguoi-nop-thue-can-lam-gi-100261227114622197.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T06:46:00+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Đóng mã số thuế doanh nghiệp 'bỏ trôi', người nộp thuế cần làm gì?",
+  "title_vi": "Gần 180.000 trường hợp ngừng hoạt động lâu năm sẽ được tự động đóng mã số thuế",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, gần 180.000 trường hợp đã ngừng hoạt động trên 10 năm và không nợ thuế thuộc diện được tự động đóng mã số thuế theo nghị quyết 51 của Chính phủ. Cơ quan thuế sẽ công khai danh sách đợt đầu trước ngày 31 tháng 1 năm 2027. Sau 30 ngày, nếu không có phản đối bằng văn bản hay đề nghị khôi phục, mã số thuế sẽ được đóng. Người còn nợ thuế hoặc không còn sổ sách, chứng từ được khuyên chủ động liên hệ cơ quan thuế quản lý trực tiếp.",
+  "category": "kinh-te",
+  "keywords": [
+   "mã số thuế",
+   "Cục Thuế",
+   "nghị quyết 51",
+   "hộ kinh doanh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/27/qd-thue-coso14-41-1795479586584644333825-210-256-1123-2000-crop-1798354582007708064163.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/27/qd-thue-coso14-41-1795479586584644333825-210-256-1123-2000-crop-1798354582007708064163.jpg",
+  "publisher": null
+ },
+ {
+  "id": "ab8f4671e6756153",
+  "url": "https://vnexpress.net/hoan-thanh-hon-500-m-tuong-vay-ga-ngam-dau-tien-metro-ben-thanh-tham-luong-5160713.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-27T06:34:09+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "Hoàn thành hơn 500 m tường vây ga ngầm đầu tiên metro Bến Thành - Tham Lương",
+  "title_vi": "Hoàn thành tường vây ga ngầm đầu tiên của metro Bến Thành - Tham Lương",
+  "summary_vi": "Trưa 27 tháng 12, Ban Quản lý đường sắt đô thị TP.HCM cho biết tổng thầu đã đổ bê tông tấm tường vây cuối cùng ở phần thân chính ga ngầm Phạm Văn Bạch, thuộc tuyến metro số 2. Sau hơn 5 tháng thi công, 86 tấm tường vây dài tổng cộng khoảng 512 mét đã hoàn thành. Đây là nơi sẽ lắp ráp và đưa hai máy đào hầm xuống lòng đất. Mục tiêu là đưa máy xuống vào tháng 6 năm 2027, sớm hơn kế hoạch một tháng.",
+  "category": "thoi-su",
+  "keywords": [
+   "metro số 2",
+   "Bến Thành - Tham Lương",
+   "ga Phạm Văn Bạch",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/metro-so-2-tphcm-hoan-thanh-tuong-vay-ga-ngam-pham-van-bach-20261227133121835.htm",
+    "title_orig": "Metro số 2 TPHCM hoàn thành tường vây ga ngầm Phạm Văn Bạch"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/27/MAUR11-1798352866-2296-1798352893.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=RMYXN7foNkFvUBDZUVhWgw",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
  },
  {
   "id": "19ef74901344932a",
@@ -467,6 +1125,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/dai-hoc-duy-tan-thu-hoi-huy-bo-van-bang-khong-thuoc-dien-thu-hoi-20261227105203281.htm",
     "title_orig": "Đại học Duy Tân thu hồi, hủy bỏ văn bằng không thuộc diện thu hồi"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ket-luan-thanh-tra-ve-mot-so-vi-pham-tai-3-truong-dai-hoc-post1156989.vnp",
+    "title_orig": "Kết luận thanh tra về một số vi phạm tại 3 trường đại học"
    }
   ],
   "focus": false,
@@ -494,7 +1157,13 @@
    "Techcombank International"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/hai-ngan-hang-dau-tien-duoc-trao-giay-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-100261227125354495.htm",
+    "title_orig": "Hai ngân hàng đầu tiên được trao giấy phép thành lập tại Trung tâm Tài chính quốc tế"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -624,6 +1293,33 @@
    "virus"
   ],
   "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "541297c241ac2c6f",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-27T05:35:44+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+  "title_vi": "Tin tặc dùng AI tấn công hơn 50 công ty thanh toán Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 năm 2026, hãng Reuters dẫn báo Caixin của Trung Quốc cho biết một vụ tấn công mạng có sử dụng trí tuệ nhân tạo đã nhắm vào hơn 50 công ty thanh toán của Trung Quốc.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tin tặc",
+   "trí tuệ nhân tạo",
+   "công ty thanh toán",
+   "Trung Quốc",
+   "Caixin"
+  ],
+  "importance": 7,
   "related": [],
   "focus": false,
   "story": null,
@@ -899,6 +1595,31 @@
   "title_orig": "How the Gulf’s big bet on Trump turned into a costly gamble",
   "title_vi": "Canh bạc lớn của các nước vùng Vịnh vào ông Trump trở nên đắt giá",
   "summary_vi": "Theo tin đăng ngày 27 tháng 12, đài CNN có bài viết về việc khoản đặt cược lớn của các nước vùng Vịnh vào ông Trump đã trở thành một canh bạc tốn kém.",
+  "category": "the-gioi",
+  "keywords": [
+   "vùng Vịnh",
+   "Donald Trump",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f77c9154848aabe9",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nUnhlVmlqaHFsc1VqUVZHQlZma0RsaC1URlV2ZGx5OGdiMm83MmRmUC1vNmdNN1E0bmJNWjRpMnRxTi1CdXJ4UHFnZGVtWWVCSjBrRmRZb1JpZzBHUVFxbHZiV29yTFlKVVNzT0x2dXJLVWtfLW5JZlA4ZDg?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-27T05:01:22+00:00",
+  "fetched_at": "2026-12-27T08:27:28.886314+00:00",
+  "title_orig": "How the Gulf’s big bet on Trump turned into a costly gamble",
+  "title_vi": "Canh bạc lớn của vùng Vịnh vào ông Trump trở nên đắt giá ra sao",
+  "summary_vi": "Theo tin đăng ngày 27 tháng 12 (giờ Việt Nam), đài CNN của Mỹ có bài viết về việc vùng Vịnh đặt cược lớn vào ông Trump và vì sao đó trở thành một canh bạc tốn kém.",
   "category": "the-gioi",
   "keywords": [
    "vùng Vịnh",
@@ -1208,6 +1929,16 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-to-lam-yeu-cau-tuyet-doi-khong-di-sau-toi-pham-20261227131645797.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu “tuyệt đối không đi sau tội phạm”"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-le-ky-niem-75-nam-ngay-truyen-thong-luc-luong-an-ninh-dieu-tra-100261227122055939.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự Lễ kỷ niệm 75 năm Ngày truyền thống lực lượng An ninh điều tra"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/tong-bi-thu-chu-tich-nuoc-luc-luong-an-ninh-dieu-tra-tuyet-doi-khong-di-sau-toi-pham-185261227134418284.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước: Lực lượng An ninh điều tra tuyệt đối không đi sau tội phạm"
    }
   ],
   "focus": false,
@@ -1744,6 +2475,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
     "title_orig": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+    "title_orig": "Serbia votes in presidential election in the wake of deadly factory blasts"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+    "title_orig": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign"
    }
   ],
   "focus": false,
@@ -2282,6 +3023,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/nga-dong-cua-tat-ca-cac-san-bay-thu-do-post1156965.vnp",
     "title_orig": "Nga đóng cửa tất cả các sân bay thủ đô"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nga-tam-dong-cua-tat-ca-cac-san-bay-thu-do-moscow-20261227112212024.htm",
+    "title_orig": "Nga tạm đóng cửa tất cả các sân bay thủ đô Moscow"
    }
   ],
   "focus": false,
@@ -2518,7 +3264,18 @@
    "lương tối thiểu vùng"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/loat-quy-dinh-moi-ve-thue-co-hieu-luc-tu-dau-nam-2027-20261227121759215.htm",
+    "title_orig": "Loạt quy định mới về thuế có hiệu lực từ đầu năm 2027"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/cac-chinh-sach-kinh-te-tai-chinh-thue-co-hieu-luc-tu-1-1-2027-100261227122211806.htm",
+    "title_orig": "Các chính sách kinh tế, tài chính, thuế có hiệu lực từ 1/1/2027"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -5499,6 +6256,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/au-bangladesh-le-retour-de-l-ancienne-premiere-ministre-sheikh-hasina-ravive-des-tensions_6825517_6717263.html",
     "title_orig": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+    "title_orig": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence"
    }
   ],
   "focus": false,

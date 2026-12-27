@@ -1751,6 +1751,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/iraq-dat-an-ninh-va-quan-doi-trong-tinh-trang-san-sang-chien-dau-cao-nhat-post1156943.vnp",
     "title_orig": "Iraq đặt an ninh và quân đội trong tình trạng sẵn sàng chiến đấu cao nhất"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/iraq-dat-quan-doi-trong-tinh-trang-bao-dong-cao-100261227140033384.htm",
+    "title_orig": "Iraq đặt quân đội trong tình trạng báo động cao"
    }
   ],
   "focus": false,
@@ -2815,7 +2820,13 @@
    "Jimmy Panetta"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/starlink-gian-doan-ukraine-doi-mat-thach-thuc-moi-tren-chien-truong-20261227121848171.htm",
+    "title_orig": "Starlink gián đoạn, Ukraine đối mặt thách thức mới trên chiến trường"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
