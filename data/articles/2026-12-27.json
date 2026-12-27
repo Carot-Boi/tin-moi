@@ -1,5 +1,66 @@
 [
  {
+  "id": "4cffbeb627919c56",
+  "url": "https://vtv.vn/iran-canh-bao-tan-cong-ha-tang-ai-cua-my-100261226091707635.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T00:31:00+00:00",
+  "fetched_at": "2026-12-27T00:39:07.788164+00:00",
+  "title_orig": "Iran cảnh báo tấn công hạ tầng AI của Mỹ",
+  "title_vi": "Iran cảnh báo tấn công hạ tầng AI của Mỹ tại Trung Đông",
+  "summary_vi": "Ngày 25 tháng 12, Iran cảnh báo sẽ nhắm vào hạ tầng trí tuệ nhân tạo của Mỹ tại Trung Đông nếu xung đột giữa hai bên tái diễn. Người phát ngôn Lực lượng Vệ binh Cách mạng Hồi giáo nói các trung tâm AI mà Mỹ đầu tư hàng trăm tỷ USD trong khu vực có thể thành mục tiêu. Phía Iran cũng cảnh báo xung đột mới có thể làm gián đoạn xuất khẩu 25 triệu thùng dầu mỗi ngày từ Trung Đông trong nhiều năm. Tuyên bố được đưa ra một ngày sau khi Tổng thống Mỹ Donald Trump cảnh báo có thể tiếp tục hành động quân sự nhằm vào Iran.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "trí tuệ nhân tạo",
+   "Trung Đông",
+   "dầu mỏ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "882b134944525ca8",
+  "url": "https://thanhnien.vn/gia-vang-hom-nay-27122026-nguoi-mua-sau-mot-tuan-van-thua-lo-du-sjc-khong-doi-gia-185261226173305026.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T00:30:00+00:00",
+  "fetched_at": "2026-12-27T00:39:07.788164+00:00",
+  "title_orig": "Giá vàng hôm nay 27.12.2026: Người mua sau một tuần vẫn thua lỗ dù SJC không đổi giá",
+  "title_vi": "Giá vàng ngày 27/12: Vàng SJC đứng yên sau một tuần, người mua vẫn lỗ",
+  "summary_vi": "Sáng 27 tháng 12, giá vàng miếng của Công ty SJC không đổi so với một tuần trước, mua vào 131,5 triệu đồng và bán ra 135,5 triệu đồng một lượng. Do chênh lệch giữa giá mua và giá bán là 4 triệu đồng, người mua vẫn thua lỗ dù giá đứng yên. Vàng nhẫn của Công ty Phú Nhuận, tức PNJ, ở mức 126 triệu đồng mua vào và 130 triệu đồng bán ra, rẻ nhất thị trường. Giá vàng thế giới xuống 3.636 USD một ounce, giảm 20 USD sau một tuần, trong bối cảnh đồng USD vẫn neo cao.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "SJC",
+   "PNJ",
+   "vàng thế giới",
+   "Fed"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "giavang-vn",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaE5NTUJabHNENFlORUJfY09BWFI1d2lDX0lvX19aLUJXOGVoUXNzUXlreHJ6YUhVa1pHRHlPZ3VOWXZjRXk5ZzkzMm56ZTZuTFI1b2VnZ2RoVnFSdmhDZmdOd2NGNGt4Y1NBcnl5UUs0TEVIRW9sNTR1ekRUYW9CMnRXeVdHVVhQNUpKT3Q2UHBmdExDeC1DUVp6U29BWDFLT0Vn?oc=5",
+    "title_orig": "Giá vàng ngày 27/12: Vàng SJC cao hơn thế giới 21,1 triệu đồng/lượng",
+    "publisher": "VIETTIMES"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/tnw-thi-truong-vang1-2283-1766880658992144196634-179833073706326192911-0-0-1600-2560-crop-17983307430121119282330.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/tnw-thi-truong-vang1-2283-1766880658992144196634-179833073706326192911-0-0-1600-2560-crop-17983307430121119282330.jpg",
+  "publisher": null
+ },
+ {
   "id": "a798b5c269874c10",
   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
   "source_id": "nikkei",
