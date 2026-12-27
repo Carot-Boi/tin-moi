@@ -74,6 +74,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
     "title_orig": "Missile debris kills two women in Riyadh as Yemen fighting intensifies"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
    }
   ],
   "focus": true,
@@ -2825,6 +2830,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/starlink-gian-doan-ukraine-doi-mat-thach-thuc-moi-tren-chien-truong-20261227121848171.htm",
     "title_orig": "Starlink gián đoạn, Ukraine đối mặt thách thức mới trên chiến trường"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2241671",
+    "title_orig": "Ukraine says say Starlink’s speed restrictions hinder its ability to fight — newspaper"
    }
   ],
   "focus": false,
@@ -3336,6 +3346,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/dich-ebola-tiep-tuc-dien-bien-nghiem-trong-hon-7000-nguoi-tu-vong-post1156944.vnp",
     "title_orig": "Dịch Ebola tiếp tục diễn biến nghiêm trọng, hơn 7.000 người tử vong"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/dich-ebola-dien-bien-nghiem-trong-so-ca-tu-vong-tang-cao-100261227144330384.htm",
+    "title_orig": "Dịch Ebola diễn biến nghiêm trọng, số ca tử vong tăng cao"
    }
   ],
   "focus": false,
@@ -4692,6 +4707,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/tu-1-1-2027-thue-vat-doi-voi-hang-hoa-dich-vu-tro-lai-muc-10-100261226130239484.htm",
     "title_orig": "Từ 1-1-2027, thuế VAT đối với hàng hóa, dịch vụ trở lại mức 10%"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/doanh-nghiep-can-lam-gi-truoc-khi-thue-gia-tri-gia-tang-tro-lai-10-185261227182936545.htm",
+    "title_orig": "Doanh nghiệp cần làm gì trước khi thuế giá trị gia tăng trở lại 10%?"
    }
   ],
   "focus": false,
