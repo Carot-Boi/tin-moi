@@ -1,5 +1,381 @@
 [
  {
+  "id": "b01217a0fad07b89",
+  "url": "https://www.vietnamplus.vn/chau-a-doi-mat-lan-song-tan-cong-mang-quy-mo-lon-trong-ky-nghi-le-cuoi-nam-post1157039.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T23:21:34+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Châu Á đối mặt làn sóng tấn công mạng quy mô lớn trong kỳ nghỉ lễ cuối năm",
+  "title_vi": "Châu Á đối mặt làn sóng tấn công mạng quy mô lớn dịp nghỉ lễ cuối năm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, làn sóng tấn công mạng đang lan rộng tại châu Á, nhắm vào ngân hàng, hệ thống thanh toán, cơ quan chính phủ và doanh nghiệp. Tin tặc dùng công cụ trí tuệ nhân tạo để khai thác lỗ hổng, khiến các vụ tấn công tăng về quy mô và độ tinh vi. Tại Singapore, vụ tấn công hệ thống y tế NHG Health làm lộ thông tin của khoảng 1,1 triệu người. Ở Hàn Quốc, một vụ tấn công trang web hải quan có thể đã làm lộ dữ liệu khoảng 860.000 người, còn tại Nhật Bản, một vụ nhằm vào cổng thông tin chính phủ có thể ảnh hưởng khoảng 300.000 người.",
+  "category": "cong-nghe",
+  "keywords": [
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "châu Á",
+   "rò rỉ dữ liệu",
+   "ngân hàng"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/hy-lap-bi-tan-cong-mang-bang-ai-vao-he-thong-ngan-hang-10026122720202171.htm",
+    "title_orig": "Hy Lạp bị tấn công mạng bằng AI vào hệ thống ngân hàng"
+   }
+  ],
+  "focus": false,
+  "story": "Làn sóng tấn công mạng AI",
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/package-media-46257483344222631324644-00259137078853139726262.png",
+  "image_by": {
+   "source_id": "vtv",
+   "url": "https://vtv.vn/hy-lap-bi-tan-cong-mang-bang-ai-vao-he-thong-ngan-hang-10026122720202171.htm"
+  },
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/package-media-46257483344222631324644-00259137078853139726262.png",
+  "publisher": null
+ },
+ {
+  "id": "f278cd8e0eff90b2",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObmhBNHpqdjhVVEtmYzZ3MmdKdGtjMnU2SURNejI4R3ZhYUgwVHNvVmFhOWNLTnJJbGV0bmlGVWo1SkRRY2dncUJTXzAzei1xektOc2Z3SkQ5NnhZb1dwY0RrMjUzZFpVSE9TaElsUHFsUFRWVmt5NVdjZGhMUHBrTFlnVi16YkREZnRERTV4UDlGVDE1ZHYxeDM2czBfUjBjZXlyYkE0MA?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T23:21:01+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Giá vàng hôm nay 28/12/2026: Vàng miếng và vàng nhẫn đồng loạt đi ngang",
+  "title_vi": "Giá vàng ngày 28/12: Vàng miếng và vàng nhẫn đồng loạt đi ngang",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, giá vàng miếng và vàng nhẫn đồng loạt đi ngang.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng miếng",
+   "vàng nhẫn"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "PetroTimes"
+ },
+ {
+  "id": "7083e97009e95680",
+  "url": "https://www.vietnamplus.vn/to-chuc-tet-nguyen-dan-dinh-mui-2027-vui-tuoi-an-toan-tiet-kiem-post1157037.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T23:20:59+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Tổ chức Tết Nguyên đán Đinh Mùi 2027 vui tươi, an toàn, tiết kiệm",
+  "title_vi": "Thủ tướng chỉ thị tổ chức Tết Đinh Mùi 2027 vui tươi, an toàn, tiết kiệm",
+  "summary_vi": "Ngày 26 tháng 12 năm 2026, Thủ tướng Lê Minh Hưng ký Chỉ thị số 43 về việc tổ chức Tết Nguyên đán Đinh Mùi 2027 vui tươi, lành mạnh, an toàn, tiết kiệm. Chỉ thị yêu cầu các bộ, ngành và địa phương triển khai đồng bộ các nhiệm vụ để chuẩn bị chu đáo cho người dân đón Tết. Việc chăm lo cho người có công và đối tượng chính sách là một trong những nội dung được chú trọng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tết Nguyên đán 2027",
+   "Thủ tướng Lê Minh Hưng",
+   "Chỉ thị 43"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHI9mJ0R6s3HVuvp0C7YG6ZxYaGZqfYbaq_p59wgbYj6fg/tet-nguyen-dan.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c406746aa8103ed8",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFROHAwdURxQVBHREM4OHNPYWt0TDZqNzdPT2xlZ25mNXdSem44dlphUndFRWVtOHlacVA1Y1ZMYm95Qmp5ZzkxMFByMklfRDZiWTYxRDcwV2NVM0RxRzlYQjFJTUxOa2tpbS1JWFFpNENQUk9iSnd6MWVmWUZGWnlIRV8yRUxaQ0M4SzBsUmROaTNmY2dyZA?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T23:12:02+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 28/12: Giá dầu thế giới đối mặt áp lực giảm",
+  "title_vi": "Giá dầu thế giới đối mặt áp lực giảm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, giá dầu thế giới đang đối mặt với áp lực giảm.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu thế giới",
+   "xăng dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Việt Báo"
+ },
+ {
+  "id": "00e233dd8cbdc905",
+  "url": "https://vtv.vn/khanh-hoa-thuc-day-chuyen-doi-xe-buyt-taxi-sang-phuong-tien-xanh-100261223222615763.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T23:09:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Khánh Hòa thúc đẩy chuyển đổi xe buýt, taxi sang phương tiện xanh",
+  "title_vi": "Khánh Hòa thúc đẩy chuyển đổi xe buýt, taxi sang phương tiện xanh",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, tỉnh Khánh Hòa đặt mục tiêu từ năm 2030, toàn bộ taxi thay thế và đầu tư mới phải dùng điện hoặc năng lượng xanh. Với xe buýt, lộ trình này đã áp dụng từ năm 2025 cho phương tiện thay thế và đầu tư mới. Tỉnh cũng sẽ rà soát nhu cầu trạm sạc và dùng dữ liệu số để phát hiện xe hợp đồng chạy tuyến cố định trá hình.",
+  "category": "thoi-su",
+  "keywords": [
+   "Khánh Hòa",
+   "xe điện",
+   "taxi",
+   "xe buýt",
+   "giao thông xanh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/23/1768980193414-390507246916207046-390507246916207046-a6878b355e45a45c11ac2115e333cb24-49875201749922168899747-34596498150661699547520.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/23/1768980193414-390507246916207046-390507246916207046-a6878b355e45a45c11ac2115e333cb24-49875201749922168899747-34596498150661699547520.jpg",
+  "publisher": null
+ },
+ {
+  "id": "a484c3053373cf38",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSC1GSUIwbldvUzZodlVYZzZHcUZ5aDVzX1Vpbm9QcGtnTXpUYXF0NjltOTVuVEg5NVN6ZEtVQWo2WF84TG56MGpsSElCUFRUWlUxQl9VcnpKWmc4MEVqVUg3ZmhpMXdSU19ub01ZNkxGU3BTakV3U0w5ZkF1cFd2TjhkSWlfT3RoZ2VUV2d5WFM0SnJBazV0T0xIVUNwc1dEMjBDSW53NnhiTWhxNHZUY1pYV0VWbjdCOXc?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-27T23:04:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Giá bạc hôm nay 28/12: Bạc trong nước neo cao, thế giới vượt 42 USD/ounce",
+  "title_vi": "Giá bạc ngày 28/12: Trong nước neo cao, thế giới vượt 42 USD/ounce",
+  "summary_vi": "Ngày 28 tháng 12, giá bạc trong nước neo ở mức cao. Giá bạc thế giới vượt 42 USD một ounce.",
+  "category": "tien-so",
+  "keywords": [
+   "giá bạc",
+   "bạc trong nước",
+   "bạc thế giới"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Thuonghieucongluan.com.vn"
+ },
+ {
+  "id": "a8aa822e618be303",
+  "url": "https://thanhnien.vn/sieu-el-nino-sap-dat-dinh-nam-bo-han-man-gay-gat-185261227214300832.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Siêu El Nino sắp đạt đỉnh, Nam bộ hạn mặn gay gắt",
+  "title_vi": "Siêu El Nino sắp đạt đỉnh, Nam Bộ đối mặt mùa khô gay gắt",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, siêu El Nino đang vào giai đoạn đỉnh điểm và tác động mạnh đến mùa khô ở Nam Bộ. Từ ngày 29 tháng 12, nắng nóng được dự báo tăng trở lại và kéo dài đến khoảng ngày 2 tháng 1 năm 2027. Đỉnh điểm có thể rơi vào ngày 31 tháng 12 và ngày 1 tháng 1, khi nhiều phường ở TP.HCM có thể đạt và vượt 35 độ C. Từ ngày 3 đến 5 tháng 1, thời tiết có thể dịu mát hơn nhờ không khí lạnh tăng cường.",
+  "category": "thoi-su",
+  "keywords": [
+   "El Nino",
+   "Nam Bộ",
+   "nắng nóng",
+   "hạn mặn",
+   "TP.HCM"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/tnw-a1-dung-17983824062331111008960-208-0-1808-2560-crop-17983824172721009593170.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/tnw-a1-dung-17983824062331111008960-208-0-1808-2560-crop-17983824172721009593170.jpg",
+  "publisher": null
+ },
+ {
+  "id": "674b12e66c5ae439",
+  "url": "https://thanhnien.vn/vang-dien-bien-la-cuoi-nam-18526122721480583.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Vàng diễn biến lạ cuối năm",
+  "title_vi": "Thị trường vàng trầm lắng bất thường dịp cuối năm",
+  "summary_vi": "Từ ngày 28 tháng 12 năm 2026, Eximbank ngừng giao dịch vàng miếng SJC trực tuyến, khách muốn mua bán phải đến trực tiếp điểm giao dịch. Thị trường vàng cuối năm vắng khách, nhiều tiệm vàng phải tạm đóng cửa hoặc rút ngắn giờ bán. Ngày 26 tháng 12, công ty PNJ bán vàng nhẫn giá 130,5 triệu đồng một lượng, thấp hơn vàng nhẫn SJC khoảng 5 triệu đồng.",
+  "category": "tien-so",
+  "keywords": [
+   "vàng",
+   "vàng miếng SJC",
+   "Eximbank",
+   "PNJ",
+   "vàng nhẫn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/tnw-a1-dung-17983827383851353580111-95-0-787-1107-crop-1798382745150600594299-1798382753970322180134.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/tnw-a1-dung-17983827383851353580111-95-0-787-1107-crop-1798382745150600594299-1798382753970322180134.jpg",
+  "publisher": null
+ },
+ {
+  "id": "d44774a6027a397e",
+  "url": "https://thanhnien.vn/the-gioi-trai-qua-mot-nam-oan-minh-vi-thoi-tiet-cuc-doan-18526122719551625.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T23:00:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Thế giới trải qua một năm oằn mình vì thời tiết cực đoan",
+  "title_vi": "Năm 2026, thế giới oằn mình vì thời tiết cực đoan",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, thế giới đã trải qua một năm nhiều nắng nóng, cháy rừng và bão lụt nghiêm trọng. Tổ chức Khí tượng Thế giới cho biết năm 2026 đang trên đà thuộc nhóm 4 năm nóng nhất từng ghi nhận. Một nghiên cứu ước tính nắng nóng từ cuối tháng 5 đến tháng 8 gây khoảng 50.000 ca tử vong vượt mức thông thường tại 854 thành phố châu Âu. El Nino đợt này được đánh giá mạnh nhất kể từ năm 1950 và có thể còn chi phối thời tiết trong năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "thời tiết cực đoan",
+   "nắng nóng",
+   "El Nino",
+   "biến đổi khí hậu",
+   "WMO"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c2fc1a5ed83a259a",
+  "url": "https://vtv.vn/10-su-kien-noi-bat-cua-kinh-te-viet-nam-nam-2026-100261227122732548.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-27T22:49:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "10 sự kiện nổi bật của kinh tế Việt Nam năm 2026",
+  "title_vi": "10 sự kiện nổi bật của kinh tế Việt Nam năm 2026",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, VTV điểm lại 10 sự kiện nổi bật của kinh tế Việt Nam trong năm. Trong đó có Đại hội Đảng lần thứ 14 xác lập mô hình tăng trưởng mới, và việc lập thêm ba thành phố trực thuộc Trung ương là Đồng Nai, Quảng Ninh, Bắc Ninh. Xuất nhập khẩu vượt 1.200 tỷ USD, còn vốn đầu tư nước ngoài đăng ký vượt 58 tỷ USD, cao nhất 17 năm. Danh sách cũng nêu việc Việt Nam và Mỹ ra tuyên bố chung kết thúc đàm phán hiệp định thương mại đối ứng, và ký hiệp định thương mại tự do với Khối EFTA, tức Hiệp hội Mậu dịch Tự do châu Âu.",
+  "category": "kinh-te",
+  "keywords": [
+   "kinh tế Việt Nam 2026",
+   "tăng trưởng GDP",
+   "Đại hội Đảng XIV",
+   "Trung tâm Tài chính Quốc tế",
+   "FTA Việt Nam - EFTA"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cb64bf2454fd1c6c",
+  "url": "https://thanhnien.vn/tphcm-tinh-toan-mo-rong-xet-tuyen-lop-10-185261227192726051.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-27T22:45:00+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "TP.HCM tính toán mở rộng xét tuyển lớp 10",
+  "title_vi": "TP.HCM tính mở rộng xét tuyển vào lớp 10",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Sở Giáo dục và Đào tạo TP.HCM đang nghiên cứu mở rộng phương thức xét tuyển lớp 10 trong năm 2027. Số thí sinh dự tuyển dự kiến khoảng 186.000 em, tăng khoảng 35.000 em so với năm trước. Sở đang xây dựng 3 tiêu chí xác định trường được xét tuyển, như số đăng ký nguyện vọng 1 thấp hơn chỉ tiêu. Kỳ thi 3 môn gồm toán, ngữ văn và ngoại ngữ dự kiến diễn ra ngày 1 và 2 tháng 6 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh lớp 10",
+   "TP.HCM",
+   "xét tuyển",
+   "giáo dục"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3691d801fb85b2e5",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-27T22:41:07+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+  "title_vi": "Bác sĩ Gaza Hussam Abu Safia bước sang năm thứ ba bị Israel giam giữ",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, bác sĩ Hussam Abu Safia ở Gaza đã bước sang năm thứ ba bị Israel giam giữ. Ông không bị buộc tội và cũng chưa được đưa ra xét xử.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hussam Abu Safia",
+   "Gaza",
+   "Israel",
+   "giam giữ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798411200.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d04aabee2fcc4833",
+  "url": "https://www.vietnamplus.vn/nha-dau-tu-chau-au-dat-cuoc-vao-thi-truong-my-va-trien-vong-bung-no-ai-post1157033.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T22:34:15+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Nhà đầu tư châu Âu đặt cược vào thị trường Mỹ và triển vọng bùng nổ AI",
+  "title_vi": "Nhà đầu tư châu Âu đổ vốn mạnh vào Mỹ, đặt cược vào làn sóng AI",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, nhà đầu tư châu Âu, đặc biệt là Đức, vẫn mạnh tay mua chứng khoán Mỹ bất chấp lo ngại bong bóng trí tuệ nhân tạo và nợ công. Theo ngân hàng Commerzbank, riêng trong tháng 10, họ mua 60,5 tỷ USD cổ phiếu Mỹ, trong đó nhà đầu tư Đức chiếm 37,8 tỷ USD, mức kỷ lục. Ngược lại, nhà đầu tư Canada bán ra 40 tỷ USD cổ phiếu Mỹ trong cùng tháng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Mỹ",
+   "nhà đầu tư châu Âu",
+   "trí tuệ nhân tạo",
+   "Đức",
+   "Canada"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHLhWVxBsh-nzagB3uv-jLDuUBODOACghOza6ZLTYWs_mw/ttxvn-chung-khoan-my.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6mGxrlOxLTw38hFU0j5f-tYmh-IfW924F44aadjSmlhizbV_65Aa6oaOVuikAjVqcw/ttxvn-chung-khoan-my.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "2dd6043ab2c99bc1",
+  "url": "https://www.vietnamplus.vn/caricom-de-nghi-lam-trung-gian-hoa-giai-giua-my-va-cuba-post1157030.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-27T22:31:51+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "CARICOM đề nghị làm trung gian hòa giải giữa Mỹ và Cuba",
+  "title_vi": "CARICOM đề nghị làm trung gian hòa giải giữa Mỹ và Cuba",
+  "summary_vi": "Ngày 27 tháng 12, Cộng đồng Caribe, gọi tắt là CARICOM, đề nghị làm trung gian hòa giải giữa Mỹ và Cuba. Đề nghị được đưa ra khi chính quyền Tổng thống Donald Trump gia tăng sức ép lên Cuba, làm dấy lên lo ngại Washington can thiệp quân sự. CARICOM cũng kêu gọi các thế lực bên ngoài kiềm chế, không gây bất ổn cho khu vực. Trước đó, ngày 26 tháng 12, Chủ tịch Cuba Miguel Diaz-Canel tuyên bố La Habana sẽ không bao giờ lùi bước.",
+  "category": "the-gioi",
+  "keywords": [
+   "CARICOM",
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "hòa giải"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHLg3QkAzOilD9N4rhJAzjw4p09rG_5wsyA3cseXkCDO-g/ttxvn-cuba.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6r7ENhyQB8E9RWnsOV5JzkSXVyD38Wn_0Jd0dNOTbGRM/ttxvn-cuba.jpg.avif",
+  "publisher": null
+ },
+ {
   "id": "9b831044f8d229da",
   "url": "https://thanhnien.vn/ha-noi-xen-via-he-mo-rong-long-duong-nguoi-dan-mong-du-an-som-hoan-thien-185261226152103414.htm",
   "source_id": "thanhnien",
@@ -24,6 +400,31 @@
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/26/avatar1798273259573-17982732603761248117092.jpeg",
   "publisher": null
+ },
+ {
+  "id": "53cec914183cc1d4",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTDlCVFo2X3BOZlIzWjBfOTVpLXFfZHNkcmtES1VoYk0xYjhhdEhlcWpBNFZzdlNZUHVJVkhvYnlTb1l0dmFIcTR3RF9odWFTMkxhNTR4SmV0UTRDWHpZT20tb2syZTZXaVN5QTVlbW5aVExzOHpkbExXWjFxaDAxblJwbEtUZ0h5XzQyVTk0dFpRSHdwalRWVXM3M0MyMjdiNVN0SHlMRGhjVFdQNFl3bnYwYjY3ZjZHWFJqRUJ5TzlXUmI1ck42N0U3d0psTTVMUVlFSjFsVzRYUTNEU3o2YTRzb3ZiOTJCMi1RdEFBNUpncUky?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-27T22:25:02+00:00",
+  "fetched_at": "2026-12-27T23:27:33.354230+00:00",
+  "title_orig": "Vững mạch nguồn sức mạnh ngành xăng dầu Quân đội - Bài 1: Dòng xăng tiếp sức những đoàn quân ra trận",
+  "title_vi": "Ngành xăng dầu Quân đội - Bài 1: Dòng xăng tiếp sức những đoàn quân ra trận",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, báo Quân đội nhân dân có loạt bài về ngành xăng dầu Quân đội. Bài đầu tiên nói về dòng xăng tiếp sức cho những đoàn quân ra trận.",
+  "category": "thoi-su",
+  "keywords": [
+   "xăng dầu Quân đội",
+   "Quân đội nhân dân",
+   "lịch sử quân sự"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Quân đội nhân dân"
  },
  {
   "id": "c33a1e2c9c175a98",
@@ -103,6 +504,31 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
     "title_orig": "Trump says he won’t sign chip export bill, but will allow it to take effect"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "title_orig": "Trump won't sign China AI chip bill but will let it become law"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+    "title_orig": "Trump says he won’t sign chips export control bill but it can become law without him"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+    "title_orig": "Trump says he will not sign bill tightening AI chip export restrictions"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
+    "title_orig": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss",
+    "title_orig": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt in Kraft"
    }
   ],
   "focus": false,
@@ -371,6 +797,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/serbien-oppositionskandidat-radomir-saicic-liegt-bei-praesidentenwahl-klar-vorn-a-ed257543-9e9e-409e-bb46-8354ba0fb0c5#ref=rss",
     "title_orig": "Serbien: Oppositionskandidat Radomir Saičić liegt bei Präsidentenwahl klar vorn"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ung-cu-vien-duoc-sinh-vien-ung-ho-dan-dau-ap-dao-trong-bau-cu-tong-thong-serbia-post1157035.vnp",
+    "title_orig": "Ứng cử viên được sinh viên ủng hộ dẫn đầu áp đảo trong bầu cử tổng thống Serbia"
    }
   ],
   "focus": false,
@@ -404,6 +835,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
     "title_orig": "US asked Iran for direct talks, says senior Iranian official"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/ro-tin-my-gui-thu-cho-iran-de-nghi-dam-phan-hoa-binh-khan-cap-20261228055128880.htm",
+    "title_orig": "Rộ tin Mỹ gửi thư cho Iran đề nghị đàm phán hòa bình khẩn cấp"
    }
   ],
   "focus": true,

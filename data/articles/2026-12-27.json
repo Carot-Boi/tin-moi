@@ -572,6 +572,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
     "title_orig": "Iran says it will continue nuclear activities 'stronger than before'"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/iran-khang-dinh-khong-thay-doi-chinh-sach-hat-nhan-cam-ket-tuan-thu-npt-post1157032.vnp",
+    "title_orig": "Iran khẳng định không thay đổi chính sách hạt nhân, cam kết tuân thủ NPT"
    }
   ],
   "focus": false,
@@ -2574,6 +2579,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-van-hanh-he-thong-kiem-soat-trieu-gan-10000-ty-dong-post1157021.vnp",
     "title_orig": "Thành phố Hồ Chí Minh vận hành hệ thống kiểm soát triều gần 10.000 tỷ đồng"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tp-ho-chi-minh-khanh-thanh-dua-cong-trinh-chong-ngap-phuc-vu-65-trieu-dan-vao-hoat-dong-100261227202442321.htm",
+    "title_orig": "TP Hồ Chí Minh khánh thành, đưa công trình chống ngập phục vụ 6,5 triệu dân vào hoạt động"
    }
   ],
   "focus": false,
@@ -5259,7 +5269,13 @@
    "Thông tư 116"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/bo-nhiem-gs-pgs-tu-chu-la-phep-thu-ve-ban-linh-va-trach-nhiem-185261227173310794.htm",
+    "title_orig": "Bổ nhiệm GS, PGS: Tự chủ là phép thử về bản lĩnh và trách nhiệm"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -6248,6 +6264,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
     "title_orig": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/cuba-tuyen-bo-khong-khuat-phuc-truoc-suc-ep-cua-my-100261227210155966.htm",
+    "title_orig": "Cuba tuyên bố không khuất phục trước sức ép của Mỹ"
    }
   ],
   "focus": false,
@@ -8882,6 +8903,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
     "title_orig": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
+    "title_orig": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération"
    }
   ],
   "focus": false,
