@@ -2655,6 +2655,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Israel hits east Lebanon after strike kills Hezbollah leader"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2241707",
+    "title_orig": "Israeli warplanes deliver at least 10 strikes on Lebanon’s eastern regions"
    }
   ],
   "focus": false,
@@ -3184,7 +3189,13 @@
    "an ninh hàng hải"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/tau-cho-dau-bi-tan-cong-boc-chay-ngoai-khoi-a-rap-xe-ut-20261227175940474.htm",
+    "title_orig": "Tàu chở dầu bị tấn công, bốc cháy ngoài khơi Ả rập Xê út"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null,
