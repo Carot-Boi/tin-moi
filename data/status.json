@@ -1,17 +1,18 @@
 {
- "updated_at": "2026-12-28T08:27:28.270461+00:00",
+ "updated_at": "2026-12-28T09:27:31.710151+00:00",
  "run": {
-  "fetched": 485,
-  "new": 151,
-  "ranked": 151,
-  "selected": 29,
-  "summarized": 29,
+  "fetched": 620,
+  "new": 233,
+  "ranked": 233,
+  "selected": 32,
+  "summarized": 33,
   "provider": "claude_cli",
   "source_errors": 0,
-  "merged_into_existing": 15,
-  "images": 15,
+  "merged_into_existing": 32,
+  "rewritten": 2,
+  "images": 21,
   "podcasts": [],
-  "duration_s": 113.0
+  "duration_s": 225.9
  },
  "source_status": {
   "vnexpress": {
@@ -143,6 +144,42 @@
    "error": null
   },
   "giavang-vn": {
+   "count": 15,
+   "error": null
+  },
+  "vnexpress-tg": {
+   "count": 15,
+   "error": null
+  },
+  "tuoitre-tg": {
+   "count": 15,
+   "error": null
+  },
+  "vietnamnet-tg": {
+   "count": 15,
+   "error": null
+  },
+  "vietnamnet-kd": {
+   "count": 15,
+   "error": null
+  },
+  "tienphong-kt": {
+   "count": 15,
+   "error": null
+  },
+  "znews-kd": {
+   "count": 15,
+   "error": null
+  },
+  "vneconomy": {
+   "count": 15,
+   "error": null
+  },
+  "congthuong": {
+   "count": 15,
+   "error": null
+  },
+  "cna": {
    "count": 15,
    "error": null
   }
