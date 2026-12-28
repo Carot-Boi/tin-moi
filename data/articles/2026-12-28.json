@@ -1,5 +1,629 @@
 [
  {
+  "id": "6160fe3f057065f2",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWV9TYjhaN3o4Z0sxeGF3US14STBiYWdONmNzdXVNU0gtZ2ExT244a2lrTmd6REZwZDFjQ0U5Z1dOV3VodHFVVlJJNGIwQ1FGeGR3QV9uOFcwSUNTY3V6R2FsMGd1N3pqM0NOSTlGQm9Fc2xSSE5udnplQzdLUVlNS0ZRVVo5NnE5LUxwV3JIMFpJTy1pUVhyOXdUMUxBVDRzYjdPNHhPTVZNdzBpb1hUV0hZZTN2YkE2Qlk0c2x5Wk4?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-28T01:21:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
+  "title_vi": "Người dân Cuba bất an khi căng thẳng với Mỹ gia tăng gần bờ biển Havana",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của đài CNN, người dân Cuba đang cảm thấy bất an khi căng thẳng giữa Mỹ và Cuba gia tăng gần bờ biển thủ đô Havana.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Havana"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a25396fcc5c19eb6",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVVEcHZPZWludTJOZzd6XzRTX0JHdmNLTHBDaTZBZXFEdmpPcXQzLUJia0xORGxsQjh5WXRseW5NbGhXdUdLM1hHTU9mTVdhUkx5bG1JYUM0S1loYVpCX21wN3BzenZYekRnQXp3NkUtTDlGaDEtQ2R4dk8zTWpoaHU3TjUxN0pRRTJsS0RPVl8zY0haZkJFOVBGcGY3aUdhSDh5RFpFSmRib2lzaDVRSVBLZUxkRXh3VUVCeEVDWEx4eG1mUVY4?oc=5",
+  "source_id": "giavang-vn",
+  "published_at": "2026-12-28T01:09:01+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Cập nhật giá vàng sáng hôm nay 28/12/2026 mới nhất: SJC, nhẫn 9999 BTMC DOJI PNJ Phú Quý thứ Hai",
+  "title_vi": "Cập nhật giá vàng sáng 28/12: Vàng SJC và vàng nhẫn 9999",
+  "summary_vi": "Sáng 28 tháng 12 năm 2026, Báo Lâm Đồng cập nhật giá vàng SJC và vàng nhẫn 9999 tại các thương hiệu Bảo Tín Minh Châu, DOJI, PNJ và Phú Quý.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "vàng nhẫn 9999"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Lâm Đồng"
+ },
+ {
+  "id": "d79f9b3e722b7e1e",
+  "url": "https://dantri.com.vn/noi-vu/nhung-con-so-noi-bat-ve-buc-tranh-nganh-noi-vu-nam-2026-20261227202122125.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T01:02:21+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Những con số nổi bật vẽ \"bức tranh\" ngành Nội vụ năm 2026",
+  "title_vi": "Những con số nổi bật của ngành Nội vụ năm 2026",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, trong năm 2026, số thôn, tổ dân phố đã giảm 46,33%. Hơn 2 triệu cán bộ, công chức, viên chức và lực lượng vũ trang được tăng lương 8%. Ngoài ra, có trên 143.000 lao động xuất cảnh đi làm việc ở nước ngoài.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Nội vụ",
+   "thôn, tổ dân phố",
+   "tăng lương",
+   "lao động đi nước ngoài"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Tinh gọn bộ máy",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a4c1761e74726ed8",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORkxMVHNiTDdCOFN4ZWI4OUZQMnFiM2xwUmgxUU1mOUMwLWl0VVlYV3dNMGZtSXVzQTE1dWxnRnJDUzllSzNVLW94WU5QTURxRGpTVUFUdnRidw?oc=5",
+  "source_id": "kyodo",
+  "published_at": "2026-12-28T01:02:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "FOCUS: China to focus on domestic priorities in 2027, Taiwan invasion improbable",
+  "title_vi": "Trung Quốc sẽ ưu tiên đối nội năm 2027, khó tấn công Đài Loan",
+  "summary_vi": "Theo bài phân tích của hãng tin Kyodo đăng ngày 28 tháng 12, Trung Quốc sẽ tập trung vào các ưu tiên trong nước trong năm 2027. Bài viết nhận định khả năng Trung Quốc tấn công Đài Loan là khó xảy ra.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Đài Loan",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "65299650af8c8ed3",
+  "url": "https://thanhnien.vn/tong-thong-trump-canh-bao-my-tra-gia-dat-vi-luat-siet-xuat-khau-chip-185261228065948051.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T00:56:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Tổng thống Trump cảnh báo Mỹ trả giá đắt vì luật siết xuất khẩu chip",
+  "title_vi": "Ông Trump không ký nhưng để luật siết xuất khẩu chip có hiệu lực",
+  "summary_vi": "Ngày 27 tháng 12 (giờ Mỹ), Tổng thống Donald Trump tuyên bố sẽ không ký dự luật siết xuất khẩu chip do Quốc hội Mỹ thông qua, nhưng vẫn để dự luật thành luật. Ông cho rằng dự luật tồi tệ, nguy hiểm cho an ninh quốc gia và cảnh báo nông dân Mỹ sẽ phải trả giá đắt. Các quy định mới cũng yêu cầu đối tác thương mại áp dụng biện pháp kiểm soát tương tự, vấp phải phản đối từ Trung Quốc và một số đối tác châu Âu. Luật dự kiến có hiệu lực vào ngày 2 tháng 1 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Quốc hội Mỹ",
+   "xuất khẩu chip",
+   "Trung Quốc",
+   "NVIDIA"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tong-thong-trump-thay-doi-lap-truong-khong-ky-luat-kiem-soat-xuat-khau-chip-post1157042.vnp",
+    "title_orig": "Tổng thống Trump thay đổi lập trường, không ký luật kiểm soát xuất khẩu chip"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+    "title_orig": "Trump refuses to sign US Congress’s effort to restrict chip sales to China"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+    "title_orig": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques"
+   },
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it",
+    "title_orig": "Trump says he will let China chip curb bill become law without signing it"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDW7WRTVDWUHBI03RM.html?ref=rss",
+    "title_orig": "トランプ氏、半導体輸出規制強化法案への署名拒否 自動成立は容認へ"
+   }
+  ],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": "Thanh Niên nhấn mạnh lời cảnh báo của ông Trump về cái giá phải trả, nhất là với nông dân, còn VietnamPlus gọi đây là sự thay đổi lập trường. Al Jazeera (Qatar) và Nikkei Asia (Nhật Bản) nêu rõ mục tiêu của dự luật là hạn chế chip sang Trung Quốc; Al Jazeera dùng cách nói ông Trump \"từ chối ký\". Le Monde (Pháp) làm nổi bật lời ông Trump gọi luật này là cực kỳ có hại và nguy hiểm. Asahi Shimbun (Nhật Bản) nhấn mạnh việc ông từ chối ký nhưng chấp nhận để dự luật tự động thành luật.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "844c3a0448436178",
+  "url": "http://www.asahi.com/articles/ASVDW3TFKVDWUTIL00CM.html?ref=rss",
+  "source_id": "asahi",
+  "published_at": "2026-12-28T00:54:55+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "相模原殺傷事件の植松聖死刑囚ら2人の死刑を執行 法務省",
+  "title_vi": "Nhật Bản thi hành án tử hình 2 người, có thủ phạm vụ thảm sát Sagamihara",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Bộ Tư pháp Nhật Bản đã thi hành án tử hình đối với hai tử tù. Một trong số đó là Uematsu Satoshi, người gây ra vụ sát hại hàng loạt ở Sagamihara.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Uematsu Satoshi",
+   "Sagamihara",
+   "án tử hình"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261228001008_comm.jpg",
+  "image_by": null,
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261228001008_comm.jpg",
+  "publisher": null
+ },
+ {
+  "id": "53d8b7b1a800e011",
+  "url": "https://www.scmp.com/news/asia/east-asia/article/3379476/japans-education-minister-quits-second-cabinet-exit-under-takaichi",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T00:53:50+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Japan’s education minister quits in second cabinet exit under Takaichi",
+  "title_vi": "Bộ trưởng Giáo dục Nhật Bản từ chức vì bê bối gây quỹ chính trị",
+  "summary_vi": "Ngày 28 tháng 12, Bộ trưởng Giáo dục Nhật Bản Yoshihiro Seki cho biết đã nộp đơn từ chức lên Thủ tướng Sanae Takaichi. Ông chịu chỉ trích và sức ép ngày càng lớn liên quan đến hoạt động gây quỹ chính trị. Đây là bộ trưởng thứ hai rời nội các của bà Takaichi, sau Bộ trưởng Nông nghiệp Kazuo Yana từ chức hồi tháng 10.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "Yoshihiro Seki",
+   "Sanae Takaichi",
+   "từ chức",
+   "gây quỹ chính trị"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/politics/japan-education-minister-seki-resigns-over-political-fundraising-scandal",
+    "title_orig": "Japan education minister Seki resigns over political fundraising scandal"
+   },
+   {
+    "source_id": "kyodo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02cjFfbDZrS0hUanNXd083d2E1WjFCcnhfSjZaR1VXU3ZfN0VnOWlOVDRlbUVWakJRUHhDM1dJcWxzLWZUOWpDZHVFWHkzdF9TTWhOUDdXMDE5UQ?oc=5",
+    "title_orig": "BREAKING NEWS: Japan education minister Seki announces resignation amid fundraiser scandal"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDW7VG2VDWUTFK01CM.html?ref=rss",
+    "title_orig": "関文科相が辞任、政治資金パーティーで事実上の更迭 政権運営に影響"
+   }
+  ],
+  "focus": false,
+  "story": "Chính trường Nhật Bản",
+  "perspectives": "South China Morning Post (Hong Kong) nhấn mạnh đây là trường hợp thứ hai rời nội các của Thủ tướng Takaichi. Nikkei Asia và Kyodo News (Nhật Bản) gắn việc từ chức với bê bối gây quỹ chính trị. Asahi Shimbun (Nhật Bản) đi xa hơn khi gọi đây thực chất là một vụ cách chức và cho rằng nó ảnh hưởng đến việc điều hành chính quyền.",
+  "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fcms-image-bucket-productionv3-ap-northeast-1-a7d2.s3.ap-northeast-1.amazonaws.com%2Fimages%2F7%2F3%2F6%2F7%2F13677637-2-eng-GB%2Fa5a70527bb52-photo_SXM2026122800001518.jpg?fit=cover&gravity=faces&dpr=2&quality=medium&source=nar-cms&format=jpg&width=1260&height=630",
+  "image_by": {
+   "source_id": "nikkei",
+   "url": "https://asia.nikkei.com/politics/japan-education-minister-seki-resigns-over-political-fundraising-scandal"
+  },
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c029070d1d141a70",
+  "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-28T00:52:59+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Key Malaysian political coalition heeds king, agrees to stay in government",
+  "title_vi": "Liên minh chủ chốt ở Malaysia nghe lời Quốc vương, ở lại chính phủ",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, liên minh chính trị Barisan Nasional của Malaysia đã đồng ý ở lại chính phủ theo yêu cầu của Quốc vương. Quốc vương đã lệnh cho các bộ trưởng thuộc liên minh này tiếp tục tại nhiệm để bảo đảm ổn định.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Barisan Nasional",
+   "Quốc vương",
+   "chính phủ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Malaysia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f51110ae9263f687",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1dobjNCTDZhTVlpUWVwbHNmdWt2VERVSFpRZmNlN0owZEt2SGVtU0pLZ05tWFY2QnhSR0lGYmpiWWZrVkw1cW5JM1JfN1pHanlCTTNpVXlhTUlVWHpjam80TDk1Ri1aVXFNeWZwelBJbDhXS2xjdGVlYUw3Z0lVc3IxcHQ0MU5sOTRTdjIyaTdscExwQjZXNW42Zw?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-28T00:45:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 28/12: Thế giới giảm, xăng E10 ở mức thấp",
+  "title_vi": "Giá xăng dầu ngày 28/12: Thế giới giảm, xăng E10 ở mức thấp",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, giá xăng dầu thế giới giảm, còn giá xăng E10 đang ở mức thấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "giá dầu thế giới"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo VietNamNet"
+ },
+ {
+  "id": "ee3c4ff2ffc18167",
+  "url": "https://dantri.com.vn/the-gioi/iran-cong-bo-3-thanh-tuu-khoa-hoc-moi-20261228073336766.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T00:41:20+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Iran công bố 3 thành tựu khoa học mới",
+  "title_vi": "Iran công bố 3 thành tựu mới về khoa học và công nghệ hạt nhân",
+  "summary_vi": "Ngày 27 tháng 12, tại một buổi lễ ở Tehran, Iran công bố ba thành tựu mới về khoa học và công nghệ hạt nhân. Đó là tiến bộ về vật liệu cho dược phẩm phóng xạ chẩn đoán ung thư vú, một chất phóng xạ điều trị ung thư có mục tiêu, và một giống lúa mới. Người đứng đầu Tổ chức Năng lượng Nguyên tử Iran, ông Mohammad Eslami, khẳng định nước này sẽ không chậm lại hay dừng bước.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Iran",
+   "công nghệ hạt nhân",
+   "Mohammad Eslami",
+   "dược phẩm phóng xạ"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c6bb58f8c9d783a6",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-28T00:32:39+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+  "title_vi": "Ngân hàng Axis Bank phát hiện sự cố an ninh mạng, hoạt động không bị ảnh hưởng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, ngân hàng Axis Bank cho biết đã phát hiện một sự cố an ninh mạng. Ngân hàng nói sự cố không ảnh hưởng đến hoạt động.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Axis Bank",
+   "an ninh mạng",
+   "ngân hàng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "288578dccd013cc9",
+  "url": "https://thanhnien.vn/con-trai-ong-trump-khong-ung-ho-danh-iran-ly-giai-that-bai-cua-dang-cong-hoa-185261228072054246.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T00:32:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa",
+  "title_vi": "Con trai ông Trump không ủng hộ đánh Iran, lý giải thất bại của đảng Cộng hòa",
+  "summary_vi": "Ngày 27 tháng 12 (giờ Mỹ), ông Donald Trump Jr., con trai cả của Tổng thống Mỹ, nói trên một chương trình podcast rằng ông không ủng hộ cuộc chiến với Iran. Ông cho rằng cuộc chiến này và chi phí sinh hoạt tăng đã ảnh hưởng đến sự ủng hộ của cử tri dành cho đảng Cộng hòa trong bầu cử giữa kỳ tháng 11. Ông cũng chỉ trích một số ứng viên quá phụ thuộc vào sự hậu thuẫn của ông Trump.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump Jr.",
+   "Iran",
+   "đảng Cộng hòa",
+   "bầu cử giữa kỳ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "81061b0e3f881160",
+  "url": "https://www.vietnamplus.vn/dau-an-viet-nam-trong-hanh-trinh-dinh-hinh-tuong-lai-asean-post1157041.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T00:30:35+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Dấu ấn Việt Nam trong hành trình định hình tương lai ASEAN",
+  "title_vi": "Dấu ấn Việt Nam trong hành trình định hình tương lai ASEAN",
+  "summary_vi": "Theo bài đăng ngày 28 tháng 12, trong năm 2026 nhiều biến động, Việt Nam tiếp tục thể hiện vai trò thành viên chủ động, có trách nhiệm của ASEAN, tức Hiệp hội các quốc gia Đông Nam Á. Đây cũng là năm đầu tiên khối triển khai Tầm nhìn Cộng đồng 2045, với Philippines làm Chủ tịch. Các bước tiến về kinh tế số, thương mại và kết nối lưới điện được đánh giá góp phần thúc đẩy hội nhập và củng cố nội lực khu vực.",
+  "category": "thoi-su",
+  "keywords": [
+   "Việt Nam",
+   "ASEAN",
+   "Philippines",
+   "hội nhập khu vực"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrvYThxDFzr2mAa6_xE_2scy2P-xesR-y8OpeXGfcyo4xXreWstHWszDdooga_waWoItj5ZjhLSoT005rr6z9i_O1Wpf9F4wObXRRp5OibC5zbV_65Aa6oaOVuikAjVqcw/ttxvn_1511-thu-tuong-du-khai-mac-hoi-nghi-cap-cao-asean-6.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2HFNPOSdiJxNR_jHrwQGXM7_NxTnSjwgLP7ORReND3rExCHKjv0V64Nu8bZ1oaO4xFg0LMcN1Z8_nK5JrPhP68eMLsVrrrfT33dW-CgCBXTf/ttxvn_1511-thu-tuong-du-khai-mac-hoi-nghi-cap-cao-asean-6.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "be921eb3d419044c",
+  "url": "https://dantri.com.vn/the-gioi/moscow-canh-bao-truy-to-cac-ben-phong-toa-tai-san-cua-nga-20261228072146524.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T00:27:07+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Moscow cảnh báo truy tố các bên phong tỏa tài sản của Nga",
+  "title_vi": "Nga cảnh báo truy tố các bên tham gia kiểm soát tài sản bị đóng băng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Điện Kremlin cảnh báo Nga sẽ truy tố bất kỳ ai tham gia kiểm soát tài sản bị đóng băng của nước này, dù là chính phủ hay doanh nghiệp. Người phát ngôn Dmitry Peskov nói Nga sẽ theo đuổi vụ việc đến cùng và đưa họ ra tòa. Trước đó, Thủ tướng Anh Andy Burnham cho biết London đang cân nhắc cho Ukraine vay, rồi dùng lợi nhuận từ tài sản Nga bị phong tỏa để hoàn trả. Khoảng 300 tỷ USD tài sản quốc gia của Nga đã bị phương Tây phong tỏa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Dmitry Peskov",
+   "tài sản đóng băng",
+   "Anh",
+   "Ukraine"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "9825cb71ba4f1856",
+  "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-28T00:24:56+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "2026中國年終回顧：高層反腐、習特會晤、經濟與就業",
+  "title_vi": "Trung Quốc năm 2026: Chống tham nhũng cấp cao, thượng đỉnh Mỹ – Trung và khó khăn kinh tế",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, BBC tiếng Trung đăng bài tổng kết năm của Trung Quốc, nổi bật là chiến dịch chống tham nhũng của Chủ tịch Tập Cận Bình lan sâu vào quân đội và lãnh đạo địa phương. Ông Tập gặp Tổng thống Mỹ Donald Trump bốn lần trong năm, nhưng hai nước vẫn bất đồng về thuế quan, đất hiếm, chip tiên tiến và Đài Loan. Theo số liệu chính thức, GDP nửa đầu năm tăng 4,7%, còn đầu tư bất động sản giảm 18%. Tỷ lệ thất nghiệp của thanh niên từ 16 đến 24 tuổi trong tháng 10 là 17,2%.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Tập Cận Bình",
+   "Donald Trump",
+   "chống tham nhũng",
+   "kinh tế Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Trung",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1f60383aa4aa2222",
+  "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-28T00:24:43+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+  "title_vi": "Hồng Kông: Rò rỉ dữ liệu tăng mạnh, chuyên gia cảnh báo AI khiến tấn công mạng dễ hơn",
+  "summary_vi": "Theo bài đăng ngày 28 tháng 12 năm 2026 của BBC tiếng Trung, Hồng Kông ghi nhận 345 vụ rò rỉ dữ liệu cá nhân được thông báo trong 11 tháng đầu năm, tăng hơn 53% so với cùng kỳ. Gần một nửa số vụ liên quan đến tin tặc. Các chuyên gia cho rằng công cụ trí tuệ nhân tạo tự động đã làm chi phí và rào cản tấn công giảm mạnh, và cảnh báo đợt tiếp theo có thể nhắm vào ngân hàng. Chính quyền Hồng Kông đã đề xuất sửa luật quyền riêng tư, trong đó bắt buộc thông báo sự cố trong 48 giờ và phạt tối đa 8 triệu đô la Hồng Kông nếu vi phạm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hồng Kông",
+   "rò rỉ dữ liệu",
+   "tấn công mạng",
+   "trí tuệ nhân tạo",
+   "quyền riêng tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "af53d24f441ac17e",
+  "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-28T00:17:14+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+  "title_vi": "Lệnh cấm vận nhiên liệu của Mỹ tàn phá y tế Cuba",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Liên Hợp Quốc cảnh báo khủng hoảng y tế ngày càng trầm trọng dưới các lệnh trừng phạt của Mỹ đã đẩy Cuba vào năm khó khăn nhất trong lịch sử gần đây. Hãng tin Al Jazeera cho biết lệnh cấm vận nhiên liệu của Tổng thống Trump đang tàn phá ngành y tế nước này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "cấm vận nhiên liệu",
+   "Liên Hợp Quốc",
+   "y tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "901f39b407397af4",
+  "url": "https://vtv.vn/lua-dao-ve-may-bay-mat-tien-mua-ve-tiep-tuc-sap-bay-thu-hoi-tien-100261228050111747.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T00:10:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Lừa đảo vé máy bay: Mất tiền mua vé, tiếp tục sập bẫy thu hồi tiền",
+  "title_vi": "Lừa đảo vé máy bay: Mất tiền mua vé, tiếp tục sập bẫy thu hồi tiền",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026 của VTV, nhiều kẻ gian lập trang mạng giả đại lý vé máy bay, chào vé giá rẻ để lừa người mua dịp cuối năm. Sau khi nạn nhân phát hiện bị lừa, chúng còn giả danh cơ quan chức năng, hứa giúp lấy lại tiền để tiếp tục chiếm đoạt. Người mua cần kiểm tra kỹ đơn vị bán vé và xác nhận mã vé qua kênh chính thức của hãng hàng không.",
+  "category": "thoi-su",
+  "keywords": [
+   "lừa đảo trực tuyến",
+   "vé máy bay",
+   "giả danh cơ quan chức năng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/screenshot-2026-12-28-055158-63560653593995226478277-34498708137635129953351.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/screenshot-2026-12-28-055158-63560653593995226478277-34498708137635129953351.png",
+  "publisher": null
+ },
+ {
+  "id": "addfd43f5be91e12",
+  "url": "https://vtv.vn/hai-tuyen-duong-lon-phia-nam-du-kien-thong-xe-truoc-tet-duong-lich-100261228050418201.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T00:06:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Hai tuyến đường lớn phía Nam dự kiến thông xe trước Tết Dương lịch",
+  "title_vi": "Hai tuyến đường lớn phía Nam dự kiến thông xe trước Tết Dương lịch",
+  "summary_vi": "Ngày 28 tháng 12, Thành phố Hồ Chí Minh dự kiến khai thác có điều kiện khoảng 17 km Vành đai 3 phía Đông, từ nút giao cao tốc Long Thành - Dầu Giây đến nút giao Tân Vạn. Giai đoạn đầu, đoạn này cấm xe tải trên 1,5 tấn và xe khách trên 16 chỗ. Cao tốc Biên Hòa - Vũng Tàu dài 54 km cũng dự kiến thông xe đồng bộ trước Tết Dương lịch 2027, giúp giảm áp lực cho Quốc lộ 51 và tăng kết nối với sân bay Long Thành.",
+  "category": "thoi-su",
+  "keywords": [
+   "Vành đai 3",
+   "cao tốc Biên Hòa - Vũng Tàu",
+   "TP Hồ Chí Minh",
+   "giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/screenshot-2026-12-28-053708-69383314455267131819044-75234523902252976802664.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/screenshot-2026-12-28-053708-69383314455267131819044-75234523902252976802664.png",
+  "publisher": null
+ },
+ {
+  "id": "106096db12ea45d9",
+  "url": "https://www.scmp.com/week-asia/economics/article/3379305/can-southeast-asia-afford-keep-its-options-open-us-china-ai-race",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T00:00:11+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Can Southeast Asia afford to keep its options open in the US-China AI race?",
+  "title_vi": "Đông Nam Á có đủ sức giữ thế để ngỏ lựa chọn trong cuộc đua AI Mỹ – Trung?",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, giới phân tích cho rằng nỗ lực của các nước Đông Nam Á nhằm giữ quyền kiểm soát hạ tầng trí tuệ nhân tạo có thể ngày càng tốn kém. Lý do là cạnh tranh Mỹ – Trung có nguy cơ buộc họ duy trì các hệ thống công nghệ riêng biệt. Mỹ đang tìm cách đưa công nghệ của mình vào dịch vụ công trong khu vực, đồng thời siết quyền tiếp cận chip tiên tiến.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Đông Nam Á",
+   "trí tuệ nhân tạo",
+   "Mỹ",
+   "Trung Quốc",
+   "chip"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "803ad72eb8de2803",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-28T00:00:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+  "title_vi": "Nổ tại khu Hay Madi ở Beirut giữa lúc Hezbollah biểu tình",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, nhiều vụ nổ đã xảy ra tại khu Hay Madi ở Beirut, Liban, giữa lúc có các cuộc biểu tình của Hezbollah. Trước đó một ngày, lực lượng Israel đã ám sát một chỉ huy Hezbollah ở phía nam Beirut. Hãng Reuters cho biết có đám cháy lớn gần Beirut sau khi các nguồn tin Liban báo có không kích, nhưng phía Israel chưa xác nhận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Beirut",
+   "Hezbollah",
+   "Israel",
+   "Liban"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+    "title_orig": "Large fire near Beirut after Lebanese sources report strikes, no Israeli confirmation"
+   }
+  ],
+  "focus": false,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261228__E3GN9K4__v1__HighRes__LebanonPolitics-1798419220_8ef583-1798419264.jpg?resize=1200%2C630&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "f7eebdc2e6b78d87",
+  "url": "https://tass.com/politics/2241763",
+  "source_id": "tass",
+  "published_at": "2026-12-27T23:48:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Russia prepares for New Year ceasefire — Peskov",
+  "title_vi": "Nga cho biết đang chuẩn bị cho lệnh ngừng bắn dịp Năm mới",
+  "summary_vi": "Ngày 28 tháng 12, hãng tin TASS của Nga dẫn lời người phát ngôn Điện Kremlin Dmitry Peskov cho biết Nga đang chuẩn bị cho lệnh ngừng bắn dịp Năm mới. Theo công bố trước đó, lệnh này kéo dài từ ngày 31 tháng 12 đến ngày 2 tháng 1 năm 2027, theo giờ Moscow. Ông Peskov nói đợt ngừng bắn dịp Giáng sinh Công giáo vẫn diễn ra dù có khá nhiều vi phạm nhỏ. Bộ Quốc phòng Nga cáo buộc phía Ukraine vi phạm 3.556 lần trong đợt đó.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "Dmitry Peskov"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497471.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497471.jpg",
+  "publisher": null
+ },
+ {
   "id": "3fd00e9524cf461f",
   "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
   "source_id": "france24",
@@ -456,6 +1080,32 @@
   "publisher": null
  },
  {
+  "id": "294f71aa6ea8b07a",
+  "url": "https://tuoitre.vn/bi-kich-cua-nhung-nguoi-mat-nha-mat-ca-sinh-mang-khi-bi-lua-dau-tu-100261226122939724.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-27T22:44:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Bi kịch của những người mất nhà, mất cả sinh mạng khi bị lừa đầu tư",
+  "title_vi": "Bi kịch của những người mất nhà, mất cả sinh mạng vì đầu tư vào Nhật Nam",
+  "summary_vi": "Chiều 25 tháng 12, khi tuyên án sơ thẩm bà chủ bất động sản Nhật Nam Vũ Thị Thúy và đồng phạm, chủ tọa phiên tòa đã nhắc đến hậu quả nặng nề với hàng ngàn bị hại. Hội đồng xét xử nhận định hành vi phạm tội gây thiệt hại đặc biệt nghiêm trọng, phá vỡ hạnh phúc nhiều gia đình, thậm chí có bị hại đã quyên sinh. Một người đàn ông 57 tuổi đến từ Mèo Vạc kể ông đã vay 2,5 tỷ đồng để đầu tư, rồi mất nhà, gia đình tan vỡ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nhật Nam",
+   "Vũ Thị Thúy",
+   "lừa đầu tư",
+   "Tòa án Hà Nội"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Nhật Nam",
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/26/bat-dong-san-nhat-nam-2j-1797584600835426737559-117-0-965-1620-crop-1798261850733413733003.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/26/bat-dong-san-nhat-nam-2j-1797584600835426737559-117-0-965-1620-crop-1798261850733413733003.jpg",
+  "publisher": null
+ },
+ {
   "id": "3691d801fb85b2e5",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
   "source_id": "aljazeera",
@@ -526,7 +1176,13 @@
    "hòa giải"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/cong-dong-caribe-de-nghi-lam-trung-gian-hoa-giai-giua-my-va-cuba-100261228062955064.htm",
+    "title_orig": "Cộng đồng Caribe đề nghị làm trung gian hòa giải giữa Mỹ và Cuba"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -689,6 +1345,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss",
     "title_orig": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt in Kraft"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tin-tuc-the-gioi-28-12-tong-thong-trump-co-buoc-di-bat-ngo-ve-du-luat-chip-iran-noi-my-ra-de-nghi-moi-100261228045721977.htm",
+    "title_orig": "Tin tức thế giới 28-12: Tổng thống Trump có bước đi bất ngờ về dự luật chip; Iran nói Mỹ ra đề nghị mới"
    }
   ],
   "focus": false,
@@ -962,6 +1623,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/ung-cu-vien-duoc-sinh-vien-ung-ho-dan-dau-ap-dao-trong-bau-cu-tong-thong-serbia-post1157035.vnp",
     "title_orig": "Ứng cử viên được sinh viên ủng hộ dẫn đầu áp đảo trong bầu cử tổng thống Serbia"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/giao-su-hoa-hoc-radomir-saicic-dac-cu-tong-thong-serbia-185261228065808316.htm",
+    "title_orig": "Giáo sư hóa học Radomir Saicic đắc cử Tổng thống Serbia"
    }
   ],
   "focus": false,
@@ -1266,6 +1932,32 @@
   "related": [],
   "focus": false,
   "story": "Căng thẳng Sudan – Ethiopia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "a9f43f0c3121adbd",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanBTOExSYjN6RzZYMERMTDRfUV9mWVR5MkVpUHNCRjVTenhjMEFhRVVhcC1KX1JmYWFESnRPSmVEbGpmRUNrLVB2QXVxWVBFLUMxLVRyNC1EcE1GQTlMUE1NSlNLZGV5SkdzbFJGMngzRkR6ai1sM2k4TmgwckR4YlZsS3Q3ZGhLekxGeW1qcHVxWVNscHZFVnhnaTJITnU5NW9tT0ctSVlIT3prMFlRNXBnMA?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-27T19:50:00+00:00",
+  "fetched_at": "2026-12-28T01:27:32.761303+00:00",
+  "title_orig": "Cuba’s power struggle: Blackouts plague Havana as economic crisis deepens",
+  "title_vi": "Mất điện hoành hành Havana khi khủng hoảng kinh tế Cuba trầm trọng",
+  "summary_vi": "Theo tin của Reuters đăng ngày 28 tháng 12 (giờ Việt Nam), tình trạng mất điện đang hoành hành thủ đô Havana của Cuba khi khủng hoảng kinh tế ngày càng sâu sắc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Havana",
+   "mất điện",
+   "khủng hoảng kinh tế"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -1593,6 +2285,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
     "title_orig": "CARICOM offers to mediate between Cuba and the US amid rising tensions"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+    "title_orig": "US lawmakers warn against military action in Cuba as fears of attack grow"
    }
   ],
   "focus": false,
