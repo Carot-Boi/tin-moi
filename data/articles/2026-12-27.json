@@ -17,7 +17,13 @@
    "chip AI"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/cac-cong-ty-tri-tue-nhan-tao-trung-quoc-day-nhanh-chuyen-sang-dung-chip-huawei-post1157111.vnp",
+    "title_orig": "Các công ty trí tuệ nhân tạo Trung Quốc đẩy nhanh chuyển sang dùng chip Huawei"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -4814,6 +4820,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-quoc-te-20261227133438997.htm",
     "title_orig": "Hai ngân hàng đầu tiên được cấp phép ở Trung tâm tài chính quốc tế"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/hai-ngan-hang-dau-tien-duoc-cap-phep-hoat-dong-tai-vifc-hcmc-100261228095742564.htm",
+    "title_orig": "Hai ngân hàng đầu tiên được cấp phép hoạt động tại VIFC - HCMC"
    }
   ],
   "focus": false,

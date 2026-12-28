@@ -1,5 +1,602 @@
 [
  {
+  "id": "0b1009e88aa4713e",
+  "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
+  "source_id": "nikkei",
+  "published_at": "2026-12-28T07:27:31.133946+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "US to relax rules on weapons exports to Japan, South Korea",
+  "title_vi": "Mỹ sẽ nới quy định xuất khẩu vũ khí sang Nhật Bản, Hàn Quốc",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của Nikkei Asia, Mỹ sẽ nới lỏng các quy định về xuất khẩu vũ khí sang Nhật Bản và Hàn Quốc.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Nhật Bản",
+   "Hàn Quốc",
+   "xuất khẩu vũ khí"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e5a292019bf21d3d",
+  "url": "https://www.scmp.com/business/china-evs/article/3379532/byd-software-update-gives-3-million-cars-independent-navigation-chinese-streets",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T07:24:55+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "BYD software update gives 3 million cars independent navigation on Chinese streets",
+  "title_vi": "BYD nâng cấp phần mềm giúp 3 triệu xe tự di chuyển trên đường phố Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, hãng xe điện lớn nhất thế giới BYD cung cấp bản nâng cấp phần mềm tự lái cho 3 triệu khách hàng tại Trung Quốc, giúp xe tự di chuyển trên đường phố. Hãng, có trụ sở tại Thâm Quyến, sẽ hoàn tất cập nhật từ xa hệ thống hỗ trợ lái God's Eye C trong khoảng ba tháng. BYD cũng dự kiến sản xuất hàng loạt xe không cần đặt tay lên vô lăng vào năm 2028.",
+  "category": "cong-nghe",
+  "keywords": [
+   "BYD",
+   "xe điện",
+   "tự lái",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c3c22ce08002e3cb",
+  "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-28T07:24:34+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "特朗普：美國對古巴發動攻擊",
+  "title_vi": "Ông Trump tuyên bố Mỹ tấn công chính xác vào Cuba",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 (giờ Việt Nam), Tổng thống Mỹ Donald Trump cho biết quân đội Mỹ đã tấn công Cuba theo chỉ thị của ông. Ông viết trên mạng Truth Social rằng quân đội Mỹ và Bộ Tư lệnh miền Nam đã tiến hành đòn tấn công chính xác, nhằm phá hủy chương trình máy bay không người lái tấn công và tên lửa quy mô lớn của Cuba. Theo hãng tin TASS, ông Trump cũng đe dọa Cuba sẽ chịu thiệt hại lớn hơn nếu quyết định đáp trả.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Cuba",
+   "Mỹ tấn công Cuba",
+   "Havana"
+  ],
+  "importance": 10,
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2241883",
+    "title_orig": "Trump threatens Cuba with greater damage if it decides to respond to US strikes"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+    "title_orig": "US carries out precision strike against Cuba targeting drone, missile programme: Trump"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/donald-trump-verkuendet-angriff-auf-kuba-zerstoerung-von-militaereinrichtungen-in-havanna-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+    "title_orig": "Donald Trump verkündet Angriff auf Kuba: Zerstörung von Militäreinrichtungen in Havanna"
+   }
+  ],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": "BBC tiếng Trung (Anh) và South China Morning Post (Hong Kong) dẫn lời ông Trump về đòn \"tấn công chính xác\"; báo Hong Kong nêu rõ mục tiêu là chương trình máy bay không người lái và tên lửa. TASS (Nga) nhấn mạnh lời đe dọa gây thiệt hại lớn hơn nếu Cuba đáp trả. Der Spiegel (Đức) gọi đây là cuộc tấn công vào Cuba và nêu việc phá hủy các cơ sở quân sự ở Havana.",
+  "image": "https://ichef.bbci.co.uk/news/1200/branded_zhongwen/cd30/live/0b5d00d0-028f-11f2-857b-116d6e26972c.png",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd30/live/0b5d00d0-028f-11f2-857b-116d6e26972c.png",
+  "publisher": null
+ },
+ {
+  "id": "1f921bbc7ab004d7",
+  "url": "https://www.vietnamplus.vn/kinh-te-2026-du-bao-2027-dong-usd-tro-lai-thoi-ky-manh-len-post1157115.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T07:21:45+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Kinh tế 2026, dự báo 2027: Đồng USD trở lại thời kỳ mạnh lên",
+  "title_vi": "Đồng USD trở lại thời kỳ mạnh lên, được kỳ vọng giữ đà trong năm 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, chỉ số đo sức mạnh đồng USD đã tăng khoảng 8% trong năm 2026, mức tăng mạnh nhất kể từ năm 2015. Đồng tiền này được kỳ vọng tiếp tục mạnh trong năm 2027 nhờ kinh tế Mỹ tăng trưởng tốt, lập trường cứng rắn của Cục Dự trữ Liên bang Mỹ và tâm lý tìm nơi trú ẩn an toàn. Tháng 9 năm 2026, cơ quan này đã tăng lãi suất lần đầu kể từ năm 2023, và lãi suất hiện ở mức 3,75 đến 4%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng USD",
+   "Cục Dự trữ Liên bang Mỹ",
+   "lãi suất",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "938dae5fd6ba4236",
+  "url": "https://vtv.vn/thi-truong-tai-chinh-buoc-vao-tuan-giao-dich-cuoi-nam-100261228093733848.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T07:12:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Thị trường tài chính bước vào tuần giao dịch cuối năm",
+  "title_vi": "Thị trường tài chính thế giới bước vào tuần giao dịch cuối năm 2026",
+  "summary_vi": "Ngày 28 tháng 12, các thị trường tài chính thế giới bước vào tuần giao dịch cuối cùng của năm 2026, với thanh khoản dự kiến thấp do nghỉ lễ. Giới đầu tư chờ biên bản họp tháng 12 của Cục Dự trữ Liên bang Mỹ để tìm tín hiệu về lãi suất năm 2027, cùng chỉ số nhà quản trị mua hàng của Trung Quốc. Trước đó, phiên ngày 24 tháng 12 tại Mỹ, chỉ số Dow Jones tăng 0,86% lên 50.539,15 điểm, S&P 500 tăng 0,71% và Nasdaq tăng 0,63%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "Fed",
+   "Phố Wall",
+   "lãi suất"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/28/chung-khoan-my-53912176806836752595011-19817910235165337923802.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/28/chung-khoan-my-53912176806836752595011-19817910235165337923802.jpg",
+  "publisher": null
+ },
+ {
+  "id": "fad347d8fedb70fb",
+  "url": "https://thanhnien.vn/82-nguoi-viet-giu-hoac-tang-chi-tieu-don-tet-2027-sau-mot-nam-no-luc-185261228141543896.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T07:09:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "82% người Việt giữ hoặc tăng chi tiêu đón Tết 2027 sau một năm nỗ lực",
+  "title_vi": "82% người Việt giữ hoặc tăng chi tiêu đón Tết 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, khảo sát của công ty tài chính Home Credit và InsightAsia trên hơn 700 người tiêu dùng cho thấy 82% dự định giữ nguyên hoặc tăng chi tiêu cho Tết 2027. Trong khi đó, 78% nhận thấy chi phí cho các nhu cầu thiết yếu năm 2026 tăng, và 83% đã cắt giảm hoặc hoãn các khoản không thiết yếu. Thưởng cuối năm là nguồn tiền chính cho chi tiêu Tết, được 69% người khảo sát lựa chọn.",
+  "category": "kinh-te",
+  "keywords": [
+   "Tết 2027",
+   "chi tiêu",
+   "người tiêu dùng",
+   "Home Credit"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/image005-1798441922826388690733-37-0-516-914-crop-17984419537261305110147.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/image005-1798441922826388690733-37-0-516-914-crop-17984419537261305110147.jpg",
+  "publisher": null
+ },
+ {
+  "id": "c408fa85e13bdcdd",
+  "url": "https://www.spiegel.de/ausland/ukraine-krieg-moskau-bekennt-sich-zu-neujahrswaffenruhe-kyjiw-meldet-tote-bei-russischem-drohnenangriff-a-3595b2de-bde7-4ab5-858e-5c6f64a4da37#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-28T07:07:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Ukraine-Krieg: Moskau bekennt sich zu Neujahrswaffenruhe – Kyjiw meldet Tote bei russischem Drohnenangriff",
+  "title_vi": "Nga khẳng định ngừng bắn dịp Năm mới, Ukraine báo có người chết do máy bay không người lái",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Nga đã tiếp tục không kích Ukraine sau khi lệnh ngừng bắn dịp Giáng sinh hết hiệu lực, và Kyiv cho biết có người thiệt mạng. Moscow muốn giữ kế hoạch ngừng bắn dịp chuyển giao năm mới, đồng thời nhắc lại các điều kiện của mình để đạt hòa bình.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "máy bay không người lái"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d7f737e54fe132a3",
+  "url": "https://thanhnien.vn/pho-thu-tuong-ho-quoc-dung-chuyen-doi-so-khong-de-tang-them-thoi-gian-chi-phi-185261228131844704.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T07:05:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Phó thủ tướng Hồ Quốc Dũng: Chuyển đổi số không để tăng thêm thời gian, chi phí",
+  "title_vi": "Phó thủ tướng Hồ Quốc Dũng: Chuyển đổi số không để tăng thêm thời gian, chi phí",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Diễn đàn Kinh tế số Việt Nam khai mạc tại Đà Nẵng, có Phó thủ tướng Hồ Quốc Dũng tham dự. Phó thủ tướng nhấn mạnh chuyển đổi số phải giúp giảm thời gian, chi phí, tạo thuận lợi cho người dân và nâng cao hiệu quả hoạt động của chính quyền. Theo ban tổ chức, doanh thu ngành công nghệ số năm 2026 ước đạt 327 tỷ USD, tăng 52% so với năm 2025. Bộ trưởng Bộ Khoa học và Công nghệ Vũ Hải Quân cho rằng mục tiêu kinh tế số đóng góp 30% GDP vào năm 2030 là hết sức thách thức.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Hồ Quốc Dũng",
+   "chuyển đổi số",
+   "kinh tế số",
+   "Đà Nẵng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/tnw-1798430573556287308364389610077428730836438961007746f272c598127fd4d06052f23ed6a7f32-1798437331247722982031-166-0-1766-2560-crop-17984413953981111711714.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/tnw-1798430573556287308364389610077428730836438961007746f272c598127fd4d06052f23ed6a7f32-1798437331247722982031-166-0-1766-2560-crop-17984413953981111711714.jpg",
+  "publisher": null
+ },
+ {
+  "id": "b8eb6436d32a76e5",
+  "url": "https://thanhnien.vn/robot-hinh-nguoi-sap-duoc-dua-vao-lam-viec-16-tieng-moi-ngay-185261227135119132.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T07:05:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Robot hình người sắp được đưa vào làm việc 16 tiếng mỗi ngày",
+  "title_vi": "Robot hình người sắp làm việc 16 tiếng mỗi ngày tại nhà máy ở Đức",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, từ tháng 1 năm 2027, robot của công ty khởi nghiệp Anh Humanoid sẽ làm việc tại hai nhà máy ở Đức của Schaeffler, nhà cung cấp cho ngành ô tô. Robot được kỳ vọng hoạt động ổn định 16 giờ mỗi ngày trong 3 đến 6 tháng. Đợt triển khai nhằm kiểm chứng liệu trí tuệ nhân tạo có giúp robot đa năng đủ tin cậy để xử lý những công việc khó lường hay không. Schaeffler hướng tới triển khai 1.000 đến 2.000 robot vào năm 2032.",
+  "category": "cong-nghe",
+  "keywords": [
+   "robot hình người",
+   "Humanoid",
+   "Schaeffler",
+   "trí tuệ nhân tạo",
+   "Đức"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/27/robot-1798354337553259454734-46-0-1303-2400-crop-17983544021331771037990.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/27/robot-1798354337553259454734-46-0-1303-2400-crop-17983544021331771037990.jpg",
+  "publisher": null
+ },
+ {
+  "id": "f49f005fcda1565e",
+  "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+  "source_id": "theblock",
+  "published_at": "2026-12-28T07:01:42+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+  "title_vi": "Mt. Gox chuyển 1,66 tỷ USD bitcoin sang ví mới sau sáu tháng tạm dừng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Mt. Gox đã chuyển lượng bitcoin trị giá 1,66 tỷ USD sang các ví mới sau sáu tháng tạm dừng. Các ví nhận sau đó tiếp tục chuyển số bitcoin này sang những địa chỉ mới khác, chưa từng có lịch sử giao dịch.",
+  "category": "tien-so",
+  "keywords": [
+   "Mt. Gox",
+   "bitcoin",
+   "ví tiền điện tử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/mt-gox-mark.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "2a44308ca77ee031",
+  "url": "https://en.yna.co.kr/view/AEN20261228006151320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-28T06:59:10+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "(LEAD) Seoul shares fall over 2 pct on chip export curb woes",
+  "title_vi": "Chứng khoán Hàn Quốc giảm hơn 2% do lo ngại Mỹ siết xuất khẩu chip",
+  "summary_vi": "Ngày 28 tháng 12, chỉ số KOSPI của Hàn Quốc giảm 2,05%, xuống 5.139,09 điểm. Nhà đầu tư lo ngại sau khi Tổng thống Mỹ Donald Trump cho biết sẽ để dự luật siết xuất khẩu chip sang Trung Quốc trở thành luật. Cổ phiếu Samsung Electronics giảm 2,72%, còn SK hynix giảm 3,74%. Thị trường cũng chịu áp lực do nhà đầu tư bán ra để tránh bị xếp vào diện cổ đông lớn phải nộp thuế lãi vốn.",
+  "category": "tai-chinh",
+  "keywords": [
+   "KOSPI",
+   "Hàn Quốc",
+   "chip",
+   "Samsung",
+   "SK hynix"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
+  "perspectives": null,
+  "image": "https://img5.yna.co.kr/etc/inner/EN/2026/12/28/AEN20261228006151320_02_i_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/etc/inner/EN/2026/12/28/AEN20261228006151320_02_i_P2.jpg",
+  "publisher": null
+ },
+ {
+  "id": "242a9c5e784c8a8b",
+  "url": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T06:58:06+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Block of flats collapses in Germany, 11 people missing",
+  "title_vi": "Sập khu chung cư ở Đức, 11 người mất tích",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, lính cứu hỏa đang tìm kiếm trong đống đổ nát của một khu chung cư bị sập ở thành phố Leverkusen, miền tây nước Đức. Lực lượng cứu hỏa cho biết hiện có 11 người được cho là mất tích và một người đã được cứu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Leverkusen",
+   "Đức",
+   "sập chung cư",
+   "cứu hộ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b2676484e8852ec6",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJU3haWUIzdkhwVDhGQjd6RFVuMENIWnBfMWl3MjY1N08wVkM0dHlETnhxS3ZNM1RTcHJTbFJFZ3ZfVzk0bTRHWS1sN2RxSkpyYlZrWDZEeFV3MWdvdnd2SGdLRmREVTJ3YWdEVnEzcTlSOTZHMHdzWQ?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-28T06:50:39+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Six people injured in targeted shooting at California Sikh temple, authorities say",
+  "title_vi": "Xả súng có chủ đích tại đền của người Sikh ở California, 6 người bị thương",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, sáu người bị thương trong một vụ xả súng có chủ đích tại một ngôi đền của người Sikh ở bang California, Mỹ, theo giới chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "xả súng",
+   "California",
+   "đền Sikh",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0ea97486ac8bfdab",
+  "url": "https://thanhnien.vn/tu-nguy-co-dut-gay-nguon-cung-den-nhung-quyet-sach-kip-thoi-185261228135226269.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T06:48:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Từ nguy cơ đứt gãy nguồn cung đến những quyết sách kịp thời",
+  "title_vi": "Từ nguy cơ đứt gãy nguồn cung dầu khí đến những quyết sách kịp thời",
+  "summary_vi": "Theo bài đăng ngày 28 tháng 12, trước biến động của thị trường năng lượng thế giới trong năm 2026, PetroVietnam và các đơn vị thành viên đã triển khai giải pháp bảo đảm dầu thô, khí hóa lỏng và nhiên liệu cho nền kinh tế. Nhà máy Lọc hóa dầu Nghi Sơn, cung cấp khoảng 35 đến 40% nhu cầu xăng dầu trong nước, chủ yếu dùng dầu thô Kuwait vận chuyển qua tuyến có eo biển Hormuz. Từ tháng 3 năm 2026, Chính phủ đã lập Tổ công tác bảo đảm an ninh năng lượng và yêu cầu tăng cường cung ứng xăng dầu.",
+  "category": "kinh-te",
+  "keywords": [
+   "PetroVietnam",
+   "Lọc hóa dầu Nghi Sơn",
+   "an ninh năng lượng",
+   "eo biển Hormuz"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/image001-17984406069561433871683-163-0-948-1500-crop-17984407434441704383247.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/image001-17984406069561433871683-163-0-948-1500-crop-17984407434441704383247.jpg",
+  "publisher": null
+ },
+ {
+  "id": "fb42f166fba20b5b",
+  "url": "https://www.vietnamplus.vn/dau-tu-hon-1400-ty-dong-nang-cap-ha-tang-san-bay-da-nang-post1157110.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T06:47:35+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Đầu tư hơn 1.400 tỷ đồng nâng cấp hạ tầng sân bay Đà Nẵng",
+  "title_vi": "Đầu tư hơn 1.400 tỷ đồng nâng cấp hạ tầng sân bay Đà Nẵng",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Ban Quản lý dự án Thăng Long triển khai dự án cải tạo đường cất hạ cánh và đường lăn tại Cảng hàng không quốc tế Đà Nẵng. Dự án có tổng mức đầu tư 1.427 tỷ đồng, nhằm bảo đảm khai thác hiệu quả các máy bay cỡ lớn thuộc nhóm code E như Boeing 787 hay Airbus A350. Theo Bộ Xây dựng, lượng hành khách qua sân bay năm 2026 dự kiến đạt khoảng 17,6 triệu người, tăng 15,8%.",
+  "category": "thoi-su",
+  "keywords": [
+   "sân bay Đà Nẵng",
+   "Bộ Xây dựng",
+   "đường cất hạ cánh",
+   "hàng không"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHg_fla-JlC2fjqguaIA7mHIIaNqzMwAyX9XjthxFaK1gCYeoMRLxjYpbDyqHlXo6WhPvy-fhWlR2sa4t1JSVjYVKSN1NSrdF-cXtEne5urmbaZoiLXSN0EVwLFzIC-GsnyBvyR9Lb5mwCSKicGl5-oI/ttxvn_cang-hang-khong-quoc-te-da-nang-don-gan-900-chuyen-bay-trong-dip-tet-7219836.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6rX96xH_dvrBDoh1WJFLXdDw6r-_MNu3yoqD5Vlwznepg45EQHxO-Xi82i5yu97x_dhZVHp5FKMy3RGt79xxQbD2PXXrTZw-wtmFEcI6hLEUb8L899Jhzm9eFT9Yv8jjeg/ttxvn_cang-hang-khong-quoc-te-da-nang-don-gan-900-chuyen-bay-trong-dip-tet-7219836.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "fbb014eb4f9baad0",
+  "url": "https://www.vietnamplus.vn/tan-cong-mang-nham-vao-tap-doan-vien-thong-anh-vodafone-post1157108.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T06:40:47+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Tấn công mạng nhằm vào tập đoàn viễn thông Anh Vodafone",
+  "title_vi": "Tập đoàn viễn thông Anh Vodafone bị tấn công mạng",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, tập đoàn viễn thông Vodafone của Anh xác nhận đã bị tấn công mạng ngay trước lễ Giáng sinh. Tập đoàn phát hiện truy cập trái phép vào hệ thống ngày 22 tháng 12 và đã ngắt kết nối các hệ thống bị ảnh hưởng. Một lượng thông tin hạn chế của một số khách hàng đã bị truy cập, và những người này đã được thông báo. Theo Vodafone, các dịch vụ viễn thông không bị ảnh hưởng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Vodafone",
+   "tấn công mạng",
+   "an ninh mạng",
+   "dữ liệu khách hàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b9e276ce140540f2",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+  "source_id": "aljazeera",
+  "published_at": "2026-12-28T06:31:39+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Residents flee flooded homes in Paraguay as river rises to a record level",
+  "title_vi": "Người dân Paraguay rời nhà vì nước sông dâng cao kỷ lục",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, người dân ở thủ đô Asunción của Paraguay đang rời bỏ những ngôi nhà bị ngập. Mực nước sông Paraguay đã vượt mức cao kỷ lục từng ghi nhận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Paraguay",
+   "Asunción",
+   "lũ lụt",
+   "sông Paraguay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798439475.jpg?resize=1920%2C1080&quality=80",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1a969099f1f3dc9b",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-nang-tam-lien-ket-cung-kien-tao-gia-tri-va-chia-se-thanh-qua-phat-trien-hop-tac-mekong-lan-thuong-post1157105.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T06:28:24+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Nâng tầm liên kết, cùng kiến tạo giá trị và chia sẻ thành quả phát triển hợp tác Mekong-Lan Thương",
+  "title_vi": "Thủ tướng Lê Minh Hưng dự Hội nghị cấp cao Mekong – Lan Thương lần thứ 5",
+  "summary_vi": "Sáng 28 tháng 12, tại Quế Lâm, Trung Quốc, Thủ tướng Lê Minh Hưng dự và phát biểu tại Hội nghị cấp cao Hợp tác Mekong – Lan Thương lần thứ 5. Ông đề xuất các định hướng và sáng kiến hợp tác của Việt Nam. Hội nghị do Thủ tướng Trung Quốc Lý Cường và Thủ tướng Thái Lan Anutin Charnvirakul đồng chủ trì. Các nước nhất trí tăng cường hợp tác, chú trọng động lực tăng trưởng mới từ khoa học công nghệ, chuỗi cung ứng và chuyển đổi xanh.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Mekong – Lan Thương",
+   "Quế Lâm",
+   "Lý Cường"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thu-tuong-le-minh-hung-de-xuat-ba-dinh-huong-lon-va-hai-sang-kien-moi-cua-viet-nam-cho-hop-tac-mekong-lan-thuong-100261228134251526.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng đề xuất ba định hướng lớn và hai sáng kiến mới của Việt Nam cho hợp tác Mekong– Lan Thương"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHi97qV76vXBF2Tytl9kSyJFqk-6N0M0uBb5o3L6x2WcM3ZS4j2CCb7taByFjzlK4PiJbN2jq6mDbp5ETJ3hXgudcb7xKjJy6HbXkZ2Gqn8wI8hK8gHhOxudNT1PATahW2w/ttxvn_thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-mlc-11.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb90D4KvN7DHRiX3FPVpPxYNv_Z5FahKe_u28T3eHPlNk1ST5jvroO8Beb75MWmUAlytK62_SV89-sOyCNb8HsJCQN3gJZit8823ZJmWOTC96p09rG_5wsyA3cseXkCDO-g/ttxvn_thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-mlc-11.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "16c729fb741476fb",
+  "url": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-28T06:19:55+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "喜馬拉雅山區降雪及降雨量創新高 雪崩、山體滑坡風險增加",
+  "title_vi": "Tuyết và mưa kỷ lục ở dãy Himalaya, ít nhất 12 người thiệt mạng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, tuyết và mưa kỷ lục ở phía tây dãy Himalaya đã gây lở tuyết, sạt lở đất, làm ít nhất 12 người thiệt mạng trong 48 giờ và cản trở giao thông. Một số nơi ở vùng Kashmir do Ấn Độ kiểm soát có tuyết dày từ 1,8 đến 2,7 mét. Một số chuyên gia cho rằng hiện tượng El Nino rất mạnh năm nay đã làm tăng cường các hệ thống thời tiết gây mưa tuyết. Những người khác cho rằng cần nghiên cứu thêm về mối liên hệ này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Himalaya",
+   "Kashmir",
+   "lở tuyết",
+   "sạt lở đất",
+   "El Nino"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "45889888445ffc7d",
+  "url": "https://dantri.com.vn/bat-dong-san/hon-70600-can-chung-cu-ton-kho-vi-sao-gia-van-neo-cao-20261228125338439.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T06:16:18+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Hơn 70.600 căn chung cư tồn kho, vì sao giá vẫn neo cao?",
+  "title_vi": "Hơn 70.600 căn chung cư tồn kho, vì sao giá vẫn neo cao?",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, số liệu của Bộ Xây dựng cho thấy tồn kho chung cư lên tới 70.609 căn, tăng hơn 300% so với cùng kỳ năm 2025. Sức mua vẫn nghẽn do giá nhà vượt tầm tay và lãi vay cao. Hiệp hội Bất động sản Thành phố Hồ Chí Minh cho rằng thị trường đang thiếu nhà thương mại giá phù hợp, từ 25 đến 70 triệu đồng mỗi mét vuông. Một chuyên gia lưu ý không nên coi toàn bộ hàng tồn kho là hàng ế, vì một phần là nguồn cung mới đưa ra thị trường.",
+  "category": "kinh-te",
+  "keywords": [
+   "chung cư",
+   "tồn kho bất động sản",
+   "Bộ Xây dựng",
+   "giá nhà",
+   "lãi vay"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1fed4535be97df66",
+  "url": "https://dantri.com.vn/phap-luat/cuu-lanh-dao-vien-phap-y-tam-than-lam-sai-nhieu-ket-luan-giam-dinh-20261228124622309.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T06:04:06+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Cựu lãnh đạo Viện Pháp y tâm thần làm sai nhiều kết luận giám định",
+  "title_vi": "Xử phúc thẩm vụ sai phạm tại Viện Pháp y tâm thần Trung ương Biên Hòa",
+  "summary_vi": "Ngày 28 tháng 12, Tòa phúc thẩm Tòa án nhân dân Tối cao tại TP.HCM mở phiên xét kháng cáo của 21 bị cáo trong vụ án tại Viện Pháp y tâm thần Trung ương Biên Hòa, dự kiến kéo dài đến ngày 30 tháng 12. Theo cáo trạng, sai phạm dẫn đến 26 kết luận giám định sai sự thật và 3 hồ sơ bệnh án lập không đúng thực tế. Ở phiên sơ thẩm, cựu Viện trưởng Bùi Thế Hùng bị tuyên tổng cộng 19 năm 6 tháng tù. Cựu Viện trưởng Lê Văn Hùng bị tuyên 18 năm tù về tội nhận hối lộ.",
+  "category": "thoi-su",
+  "keywords": [
+   "Viện Pháp y tâm thần Biên Hòa",
+   "nhận hối lộ",
+   "phúc thẩm",
+   "Bùi Thế Hùng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Viện Pháp y tâm thần",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "7b346e4a1fd9f980",
+  "url": "https://dantri.com.vn/thoi-su/tphcm-de-xuat-phat-thu-hoi-uu-dai-neu-nha-dau-tu-chien-luoc-sai-cam-ket-20261228115329409.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T06:00:58+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "TPHCM đề xuất phạt, thu hồi ưu đãi nếu nhà đầu tư chiến lược sai cam kết",
+  "title_vi": "TP.HCM đề xuất phạt, thu hồi ưu đãi nếu nhà đầu tư chiến lược sai cam kết",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Ủy ban nhân dân TP.HCM đang lấy ý kiến để xây dựng dự thảo nghị quyết về xử lý nhà đầu tư chiến lược không thực hiện đúng cam kết. Nhà đầu tư chậm giải ngân có thể bị phạt 10% mỗi năm trên số vốn chậm, và phải hoàn trả ưu đãi đã nhận. Dự án có thể bị chấm dứt nếu sau 24 tháng chưa triển khai hoặc giải ngân chưa đạt 10% vốn. Trường hợp bất khả kháng hoặc do lỗi của cơ quan nhà nước được loại trừ trách nhiệm.",
+  "category": "kinh-te",
+  "keywords": [
+   "TP.HCM",
+   "nhà đầu tư chiến lược",
+   "ưu đãi đầu tư",
+   "dự thảo nghị quyết"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "2d67068f2da98a10",
   "url": "https://thanhnien.vn/3-vien-thuoc-bo-y-te-de-vac-xin-het-han-tieu-huy-khong-dung-cach-185261228124606834.htm",
   "source_id": "thanhnien",
@@ -99,6 +696,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/thanh-tra-chinh-phu-kien-nghi-khoi-to-vu-718-phieu-quan-trac-moi-truong-bi-lam-gia-185261228113203603.htm",
     "title_orig": "Thanh tra Chính phủ kiến nghị khởi tố vụ 718 phiếu quan trắc môi trường bị làm giả"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/thanh-tra-chinh-phu-kien-nghi-khoi-to-9-to-chuc-co-dau-hieu-vi-pham-quan-trac-moi-truong-post1157109.vnp",
+    "title_orig": "Thanh tra Chính phủ kiến nghị khởi tố 9 tổ chức có dấu hiệu vi phạm quan trắc môi trường"
    }
   ],
   "focus": false,
@@ -176,6 +778,32 @@
    "Leverkusen",
    "sập nhà",
    "cứu hộ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0bf44f9ee6da2d6a",
+  "url": "https://dantri.com.vn/the-thao/lo-dien-doi-thu-chau-au-co-the-cham-tran-doi-tuyen-viet-nam-20261228123017540.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T05:33:35+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Lộ diện đối thủ châu Âu có thể chạm trán đội tuyển Việt Nam",
+  "title_vi": "Đội tuyển Việt Nam có thể gặp Nga tại giải giao hữu ở Bahrain",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, đội tuyển Việt Nam được mời dự giải giao hữu bốn đội tại Bahrain vào tháng 3 năm 2027, cùng chủ nhà Bahrain, Kuwait và một đội châu Âu. Liên đoàn bóng đá Bahrain cho biết đang đàm phán để đội tuyển Nga tham dự. Nếu dự giải, thầy trò huấn luyện viên Kim Sang Sik có thêm cơ hội cọ xát trước vòng loại World Cup 2030.",
+  "category": "the-thao",
+  "keywords": [
+   "đội tuyển Việt Nam",
+   "Bahrain",
+   "đội tuyển Nga",
+   "Kim Sang Sik"
   ],
   "importance": 5,
   "related": [],
@@ -393,6 +1021,56 @@
   "publisher": null
  },
  {
+  "id": "3fb39eb81b5c505b",
+  "url": "/bitcoin-lan-dau-tien-lich-su-nam-sut-giam-do-kho-dao/",
+  "source_id": "coin68",
+  "published_at": "2026-12-28T05:14:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Bitcoin có năm đầu tiên sụt giảm độ khó đào, giá BTC lao dốc 2 năm liền",
+  "title_vi": "Độ khó đào Bitcoin có thể lần đầu giảm trong một năm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Bitcoin có thể khép lại năm 2026 với độ khó khai thác thấp hơn đầu năm. Đây sẽ là lần đầu tiên điều này xảy ra kể từ khi mạng lưới ra đời.",
+  "category": "tien-so",
+  "keywords": [
+   "Bitcoin",
+   "độ khó khai thác",
+   "tiền điện tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "133873dcd2f649c5",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-28T05:13:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+  "title_vi": "Chứng khoán châu Á và hợp đồng tương lai Mỹ giảm, giá dầu tăng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của hãng AP, chứng khoán châu Á và các hợp đồng tương lai chứng khoán Mỹ đi xuống, trong khi giá dầu tăng. Diễn biến này xảy ra khi một năm nhiều biến động đang dần khép lại.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán châu Á",
+   "chứng khoán Mỹ",
+   "giá dầu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "437e0f1d35803311",
   "url": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
   "source_id": "lemonde",
@@ -557,6 +1235,31 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "46748da015ef1f98",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtdGthQ3NUZC1QNU5aaG04YVNnTHRaZW1KbXBmdl9hLXJjUkVITUljM3lDbUZTS3Vxa1NHV0VJSGU5b1B4d2tuWjRvSEsyVVY1aWJ1TG5TR2U?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-28T04:59:16+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Giá xăng dầu thế giới hôm nay 28/12/2026: Dầu Brent, WTI mới nhất",
+  "title_vi": "Giá xăng dầu thế giới ngày 28/12: Cập nhật dầu Brent, WTI",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Báo Hà Tĩnh đăng tin cập nhật giá xăng dầu thế giới, gồm giá mới nhất của dầu Brent và dầu WTI.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu thế giới",
+   "dầu Brent",
+   "dầu WTI"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Báo Hà Tĩnh"
  },
  {
   "id": "59bfb4cf33414a32",
@@ -852,6 +1555,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/hose-chinh-thuc-quy-tu-712-co-phieu-von-hoa-thi-truong-tuong-duong-63-gdp-100261228110357321.htm",
     "title_orig": "HoSE chính thức quy tụ 712 cổ phiếu, vốn hóa thị trường tương đương 63% GDP"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/hose-tro-thanh-san-giao-dich-co-phieu-niem-yet-duy-nhat-tai-viet-nam-20261228123758395.htm",
+    "title_orig": "HoSE trở thành sàn giao dịch cổ phiếu niêm yết duy nhất tại Việt Nam"
    }
   ],
   "focus": false,
@@ -1116,7 +1824,18 @@
    "TASS"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nga-len-tieng-ve-chien-dich-quan-su-neu-dieu-kien-voi-ukraine-20261228134104461.htm",
+    "title_orig": "Nga lên tiếng về chiến dịch quân sự, nêu điều kiện với Ukraine"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2241843",
+    "title_orig": "Kiev’s Western backers want talks to fail, Lavrov tells TASS"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -1196,6 +1915,32 @@
   "related": [],
   "focus": false,
   "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "7c315b93fb647244",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
+  "source_id": "ap",
+  "published_at": "2026-12-28T04:04:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
+  "title_vi": "Nhà đầu tư chuẩn bị cho năm 2027 biến động khi bong bóng AI châu Á xì hơi",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của hãng AP, các nhà đầu tư đang chuẩn bị cho một năm 2027 đầy biến động. Các hạn chế của Mỹ và đà lao dốc của cổ phiếu đang làm xì hơi bong bóng trí tuệ nhân tạo ở châu Á.",
+  "category": "tai-chinh",
+  "keywords": [
+   "bong bóng AI",
+   "châu Á",
+   "chứng khoán",
+   "hạn chế của Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Kiểm soát xuất khẩu chip AI",
   "perspectives": null,
   "image": null,
   "image_by": null,
@@ -2046,6 +2791,32 @@
   "publisher": null
  },
  {
+  "id": "4e1a51a2a2d26cce",
+  "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-28T02:53:00+00:00",
+  "fetched_at": "2026-12-28T07:27:31.133946+00:00",
+  "title_orig": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+  "title_vi": "Cựu Thủ tướng Bangladesh Sheikh Hasina nói bị chặn lại khi tìm cách hồi hương",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, cựu Thủ tướng Bangladesh Sheikh Hasina cho biết bà bị buộc quay lại sau khi đến biên giới ở bang West Bengal của Ấn Độ để về nước. Bà Hasina, 79 tuổi, chạy sang Ấn Độ tháng 8 năm 2024 sau cuộc nổi dậy do sinh viên dẫn đầu. Tháng 11 năm 2025, một tòa án Bangladesh tuyên án tử hình vắng mặt đối với bà về tội ác chống lại loài người, bà bác bỏ cáo buộc này. Chính phủ Bangladesh tuyên bố sẽ bắt giữ nếu bà nhập cảnh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sheikh Hasina",
+   "Bangladesh",
+   "Ấn Độ",
+   "Liên đoàn Awami"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Bangladesh",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "d0d6eed5cd7e5ff8",
   "url": "https://tass.com/world/2241791",
   "source_id": "tass",
@@ -2135,6 +2906,21 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
     "title_orig": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "title_orig": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/megaspeed-la-societe-soupconnee-d-avoir-detourne-des-puces-nvidia-vers-la-chine-inculpee-d-infractions-financieres-a-singapour_6826036_3210.html",
+    "title_orig": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss",
+    "title_orig": "Nvidia-Affäre: Singapur klagt Cloudanbieter Megaspeed wegen Chip-Exports an"
    }
   ],
   "focus": false,
@@ -3344,6 +4130,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
     "title_orig": "Japan executes two death-row inmates, local media report"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2c4Vkl2Q2duUnBNZEFhYVhSbVNEN1FrbmRma3FnTjFJWFZkWURkN2tFUlpIQzlybURza2VERGZDUjZGMGJWdGxiRUdIT0JyVnhnbDdPekZFOERQVEZ0c1hQeW8wSkNJb2k0RkQ1Z05hNXNwWkZwaEhfMzVFMnFIWlVmMA?oc=5",
+    "title_orig": "Japan executes 2 death row inmates including 2016 care home killer"
    }
   ],
   "focus": false,
@@ -3934,6 +4725,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
     "title_orig": "Bangladesh’s ousted PM Hasina heads home as clashes kill 1, injure 20"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+    "title_orig": "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence"
    }
   ],
   "focus": false,
@@ -4474,6 +5270,11 @@
     "source_id": "cnn",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNXBBLUhaMHJ0a1ROSC1iaGpyUURJZmJVbGJaaGtBUWNDOGxBc251U2Focmxheklsc2tRQnhEb3p2VFg3ZVJobFZYVlZadE14ZFc1U1VMV0k1eDRKVDVVWkVqTExoTWNtRDBfM2lZWXJNTHJwanl2Sk43cHlyUmVaOWpmc1RMSXVBeEQyTg?oc=5",
     "title_orig": "Caribbean bloc offers to mediate, warns of ‘serious impact’ from possible US action in Cuba"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDX1DJLVDXUHBI004M.html?ref=rss",
+    "title_orig": "米国キューバの緊張にカリブ諸国が自制要求 トランプ氏はさらに圧力"
    }
   ],
   "focus": false,
