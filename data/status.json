@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-28T09:27:31.710151+00:00",
+ "updated_at": "2026-12-28T09:54:55.335272+00:00",
  "run": {
-  "fetched": 620,
-  "new": 233,
-  "ranked": 233,
-  "selected": 32,
-  "summarized": 33,
+  "fetched": 650,
+  "new": 96,
+  "ranked": 96,
+  "selected": 23,
+  "summarized": 24,
   "provider": "claude_cli",
-  "source_errors": 0,
-  "merged_into_existing": 32,
-  "rewritten": 2,
-  "images": 21,
+  "source_errors": 3,
+  "merged_into_existing": 13,
+  "rewritten": 1,
+  "images": 8,
   "podcasts": [],
-  "duration_s": 225.9
+  "duration_s": 121.2
  },
  "source_status": {
   "vnexpress": {
@@ -64,8 +64,8 @@
    "error": null
   },
   "france24": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 403"
   },
   "dw": {
    "count": 15,
@@ -180,6 +180,26 @@
    "error": null
   },
   "cna": {
+   "count": 15,
+   "error": null
+  },
+  "independent": {
+   "count": 0,
+   "error": "HTTP 429"
+  },
+  "independent-asia": {
+   "count": 0,
+   "error": "HTTP 429"
+  },
+  "gma": {
+   "count": 15,
+   "error": null
+  },
+  "trtworld": {
+   "count": 15,
+   "error": null
+  },
+  "tbs": {
    "count": 15,
    "error": null
   }
