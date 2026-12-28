@@ -728,7 +728,8 @@
       h("p.meta", null, h("b", null, srcName(a)), place ? ` (${place})` : "", " · ", h("time", { datetime: a.published_at }, [...new Set([fmtDateTime(a.published_at), timeAgo(a.published_at)])].join(", "))),
       h("div.acts", null, actBtn("listen", a, true), actBtn("save", a, true), actBtn("share", a, true)),
       figure(a, { page: true, eager: true }),
-      h("p.body", null, a.summary_vi),
+      a.summary_vi.split(/\n+/).filter(Boolean).map((t) => h("p.body", null, t)),
+      a.brief ? h("p.notice", null, "Tin nhanh: web mới lấy được tiêu đề. Bài đầy đủ sẽ có khi có báo cho đọc nội dung.") : null,
       src.lang && src.lang !== "vi" && a.title_orig ? h("p.orig", null, "Tiêu đề gốc", h("i", { lang: src.lang }, a.title_orig)) : null,
       h("a.btn.btn-primary.read-orig", { ...ext(a.url) }, `Đọc bài gốc trên ${srcName(a)}`, icon("out")));
     if (a.perspectives) page.append(h("section.sub", null, h("h2", null, "Góc nhìn các bên"), h("p", null, a.perspectives)));
@@ -1260,7 +1261,7 @@
     const others = (a.related || []).map(srcName).filter(Boolean);
     const also = others.length ? ` Cùng đưa tin: ${others.join(", ")}.` : "";
     const when = spokenTime(a.published_at);
-    return { id: a.id, title: a.title_vi, text: `Tin từ ${srcName(a)}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi}${also}` };
+    return { id: a.id, title: a.title_vi, text: `Tin từ ${srcName(a)}${when ? `, đăng ${when}` : ""}. ${a.title_vi}. ${a.summary_vi.replace(/\s+/g, " ")}${also}` };
   }
   function startPlayback(queue, start) {
     closePodcast();

@@ -14,11 +14,13 @@ select:
   min_importance: 5          # chỉ tóm tắt tin có điểm >= ngưỡng (1–10)
   max_items_per_run: 25      # tối đa số tin dịch/tóm tắt mỗi lần chạy (tiết kiệm hạn mức)
   max_per_source: 4          # mỗi nguồn tối đa N tin được chọn mỗi lần chạy (đa dạng nguồn)
+  min_material_chars: 150    # sự kiện không có báo nào đọc được nội dung, mô tả cũng ngắn hơn mức này = "chỉ có tiêu đề"
+  title_only_min: 9          # tin chỉ có tiêu đề chỉ đăng khi điểm từ mức này (tin rất nóng), có báo đọc được thì viết lại đầy đủ
   title_similarity: 90       # % giống nhau của tiêu đề để coi là trùng
 
 extract:
   enabled: true              # lấy đoạn nội dung chính của bài (chỉ nguồn có fulltext: true)
-  max_chars: 2500
+  max_chars: 5000            # đủ để viết bản tóm tắt nhiều đoạn (chỉ dùng tạm, không lưu)
   timeout_seconds: 10
   respect_robots_txt: true
 

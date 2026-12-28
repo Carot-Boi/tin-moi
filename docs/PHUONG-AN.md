@@ -572,6 +572,7 @@ jobs:
 | 2026-12-25 | **Thứ Năm lấy tin thêm lượt 15:10** (Worker hẹn giờ), lượt 15:27 vẫn chạy | Kỳ điều hành giá 15 giờ thứ Năm: biết giá mới sớm hơn 15–20 phút nếu Bộ Công Thương đã đăng |
 | 2026-12-25 | **Giá trực tiếp từ sàn** (Brent, WTI, vàng, tiền số): trình duyệt hỏi thẳng dữ liệu công khai của Binance, OKX, Bybit, Coinbase; vàng SJC, PNJ. Thêm mục **Tiền số & Vàng** và 4 nguồn tin | Miễn phí, không cần máy chủ hay khoá; sàn này lỗi thì tự sang sàn khác |
 | 2026-12-25 | Máy chủ **không hỏi giá SJC nữa**, chỉ lấy bảng PNJ (có cả giá vàng miếng SJC); trình duyệt người đọc vẫn hỏi thẳng SJC | SJC trả 403 cho máy chủ GitHub; giữ số cũ sẽ hiện giá lỗi thời và không ghi được giá mỗi ngày |
+| 2026-12-28 | **Bỏ tin chỉ có tiêu đề** (trừ tin điểm 9–10, sau đó tự viết lại khi có bài đọc được); **tóm tắt dài hơn** (110–260 từ, 2–3 đoạn, tối đa 5.000 ký tự bài gốc); thêm 9 nguồn cho đọc bài và hiện ảnh | Người dùng thấy nhiều tin chỉ vài dòng: 1/4 số tin lấy qua Google News không có nội dung. Vẫn không đăng nguyên văn vì đó là bài của các báo |
 | 2026-12-25 | **Không lấy giá Platts Singapore**, thay bằng giá thành phẩm thế giới bình quân mỗi kỳ do Bộ Công Thương công bố | Platts là dữ liệu bán bản quyền của S&P Global; số của Bộ là công khai và là cơ sở tính giá trong nước |
 
 > Khi có quyết định mới hoặc thay đổi, **thêm dòng vào bảng này** và cập nhật các mục liên quan.

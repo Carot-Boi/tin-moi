@@ -84,7 +84,8 @@ def _format_items(items: list[dict], sources_by_id: dict, tz: ZoneInfo | None = 
         if it.get("description"):
             parts.append(f"Mô tả: {it['description']}")
         if it.get("content"):
-            parts.append(f"Nội dung: {it['content']}")
+            by = f" (theo {source_name({'source_id': it['content_from']}, sources_by_id)})" if it.get("content_from") else ""
+            parts.append(f"Nội dung{by}: {it['content']}")
         blocks.append("\n".join(parts))
     return "\n\n---\n\n".join(blocks)
 

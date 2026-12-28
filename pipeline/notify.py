@@ -20,6 +20,7 @@ def _signed(n: int) -> str:
 
 
 def _cut(s: str, n: int = 160) -> str:
+    s = " ".join(s.split())
     return s if len(s) <= n else s[:n].rsplit(" ", 1)[0] + "…"
 
 

@@ -111,6 +111,12 @@ def _group_events(ranked: list[dict]) -> list[list[dict]]:
     return list(groups.values())
 
 
+def enough_material(it: dict, sources_by_id: dict, settings: dict) -> bool:
+    """Có gì để viết hơn là một dòng tiêu đề không: báo cho đọc nội dung, hoặc mô tả trong RSS đủ dài."""
+    return (bool(sources_by_id.get(it["source_id"], {}).get("fulltext"))
+            or len(it.get("description") or "") >= settings["select"].get("min_material_chars", 0))
+
+
 def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tuple[list[dict], dict[str, list[dict]]]:
     """Chọn tin để tóm tắt: mỗi sự kiện 1 bài đại diện, ưu tiên điểm cao, giới hạn số bài mỗi nguồn.
 
@@ -129,7 +135,7 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
         src = sources_by_id[it["source_id"]]
         return (bool(src.get("fulltext")), bool(it.get("description")), weight(it), it["importance"])
 
-    events = []
+    events, title_only = [], 0
     existing: dict[str, list[dict]] = {}
     for group in _group_events(ranked):
         old_id = next((it["dup_existing"] for it in group if it.get("dup_existing")), None)
@@ -139,6 +145,9 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
         importance = max(it["importance"] for it in group)
         focus = any(it.get("focus") for it in group)
         if importance < (min(f_min, cfg["min_importance"]) if focus else cfg["min_importance"]):
+            continue
+        if importance < cfg.get("title_only_min", 0) and not any(enough_material(it, sources_by_id, settings) for it in group):
+            title_only += 1
             continue
         members = sorted(group, key=rep_score, reverse=True)
         events.append((importance, focus, members))
@@ -183,7 +192,7 @@ def select_items(ranked: list[dict], sources_by_id: dict, settings: dict) -> tup
     dup_count = sum(len(m) - 1 for _, _, m in events)
     old_count = sum(len(v) for v in existing.values())
     log.info(
-        "Chọn %d tin để dịch/tóm tắt (%d tin %s; %d sự kiện mới đạt ngưỡng, gộp %d tin trùng, %d tin trùng bài đã đăng)",
-        len(chosen), n_focus, fcfg.get("name", "chủ đề riêng"), len(events), dup_count, old_count,
+        "Chọn %d tin để dịch/tóm tắt (%d tin %s; %d sự kiện mới đạt ngưỡng, gộp %d tin trùng, %d tin trùng bài đã đăng, bỏ %d tin chỉ có tiêu đề)",
+        len(chosen), n_focus, fcfg.get("name", "chủ đề riêng"), len(events), dup_count, old_count, title_only,
     )
     return chosen, existing

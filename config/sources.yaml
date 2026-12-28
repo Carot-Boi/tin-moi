@@ -325,3 +325,87 @@
   url: https://news.google.com/rss/search?q=%22gi%C3%A1+v%C3%A0ng%22+when:1d&hl=vi&gl=VN&ceid=VN:vi
   fulltext: false
   weight: 0.9
+
+# ───────────── Báo cho đọc nội dung và hiện ảnh ─────────────
+# Thêm ngày 2026-12-28 để bớt tin chỉ có tiêu đề: tin thế giới, xăng dầu, giá vàng có thêm báo đọc được bài.
+# Loại: Sky News, Japan Times, CBS (chặn 403), Người Lao Động (RSS cũ), Lao Động, Petrotimes (RSS trống).
+- id: vnexpress-tg
+  name: VnExpress
+  country: VN
+  lang: vi
+  type: rss
+  url: https://vnexpress.net/rss/the-gioi.rss
+  fulltext: true
+  weight: 1.0
+
+- id: tuoitre-tg
+  name: Tuổi Trẻ
+  country: VN
+  lang: vi
+  type: rss
+  url: https://tuoitre.vn/rss/the-gioi.rss
+  fulltext: true
+  weight: 1.0
+
+- id: vietnamnet-tg
+  name: VietNamNet
+  country: VN
+  lang: vi
+  type: rss
+  url: https://vietnamnet.vn/the-gioi.rss
+  fulltext: true
+  weight: 0.9
+
+- id: vietnamnet-kd
+  name: VietNamNet
+  country: VN
+  lang: vi
+  type: rss
+  url: https://vietnamnet.vn/kinh-doanh.rss
+  fulltext: true
+  weight: 0.9
+
+- id: tienphong-kt
+  name: Tiền Phong
+  country: VN
+  lang: vi
+  type: rss
+  url: https://tienphong.vn/rss/kinh-te-3.rss
+  fulltext: true
+  weight: 0.9
+
+- id: znews-kd
+  name: Znews
+  country: VN
+  lang: vi
+  type: rss
+  url: https://znews.vn/rss/kinh-doanh-tai-chinh.rss
+  fulltext: true
+  weight: 0.9
+
+- id: vneconomy
+  name: VnEconomy
+  country: VN
+  lang: vi
+  type: rss
+  url: https://vneconomy.vn/tin-moi.rss
+  fulltext: true
+  weight: 1.0
+
+- id: congthuong
+  name: Báo Công Thương
+  country: VN
+  lang: vi
+  type: rss
+  url: https://congthuong.vn/rss_feed/trang-chu
+  fulltext: true
+  weight: 0.9
+
+- id: cna
+  name: CNA
+  country: SG
+  lang: en
+  type: rss
+  url: https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311
+  fulltext: true
+  weight: 1.0

@@ -118,6 +118,35 @@ def test_select_focus_items_get_extra_slots_and_lower_threshold():
     assert next(c for c in chosen if c["id"] == oil_low["id"])["focus"] is True
 
 
+def test_title_only_events_are_skipped_unless_very_hot():
+    settings = dict(SETTINGS, select=dict(SETTINGS["select"], min_material_chars=150, title_only_min=9))
+    bare = item(1, source="gn", importance=8)                              # chỉ có tiêu đề
+    hot = item(2, source="gn", importance=9)                               # chỉ có tiêu đề nhưng rất nóng
+    described = item(3, source="gn", importance=6, description="x" * 200)
+    shared = item(4, source="gn", importance=8)
+    readable = item(5, source="npr", importance=5, dup_of=shared["id"])    # báo khác đọc được bài
+    chosen, _ = select_items([bare, hot, described, shared, readable], SOURCES, settings)
+    assert {c["id"] for c in chosen} == {hot["id"], described["id"], readable["id"]}
+
+
+def test_brief_article_is_rewritten_from_a_readable_source(tmp_path, monkeypatch):
+    monkeypatch.setattr(store, "ARTICLES_DIR", tmp_path)
+    now = datetime.now(timezone.utc).isoformat()
+    base = {"published_at": now, "fetched_at": now, "category": "the-gioi", "keywords": [], "image": None}
+    brief = {**base, "id": "a" * 16, "url": "https://gn/1", "source_id": "gn", "title_orig": "Reuters title", "title_vi": "T",
+             "summary_vi": "Một câu ngắn.", "importance": 9, "brief": True,
+             "related": [{"source_id": "npr", "url": "https://npr/1", "title_orig": "NPR"}, {"source_id": "x", "url": "https://x/1", "title_orig": "X"}]}
+    full = {**brief, "id": "b" * 16, "source_id": "bbc", "brief": False, "summary_vi": "từ " * 80}
+    store._write(tmp_path / "2026-12-28.json", [brief, full])
+    npr = item(1, source="npr", importance=7, url="https://npr/1")
+    gn = item(2, source="gn", importance=9)
+    out = store.rewrites({"a" * 16: [gn, npr], "b" * 16: [npr]}, SOURCES)
+    assert [(a["id"], a["source_id"], a["url"], a["importance"]) for a in out] == [("a" * 16, "npr", "https://npr/1", 9)]
+    assert [r["source_id"] for r in out[0]["related"]] == ["gn", "x"]      # báo đầu tiên chuyển xuống "cùng đưa tin"
+    assert out[0]["fetched_at"] == now
+    assert store.rewrites({"a" * 16: [gn]}, SOURCES) == []                 # chưa có báo đọc được → chờ
+
+
 # ── store ──
 def test_add_related_skips_same_source_and_duplicates(tmp_path, monkeypatch):
     monkeypatch.setattr(store, "ARTICLES_DIR", tmp_path)

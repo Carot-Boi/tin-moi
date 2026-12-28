@@ -97,6 +97,7 @@ Trang được chia như một tờ báo. **Trên điện thoại** dùng thanh 
 - Trong **Cài đặt → Tình trạng nguồn tin & hệ thống** có dòng cho biết bao nhiêu tin đã có giọng đọc sẵn.
 
 ### Nhãn và nút trên từng tin
+- **Tin nhanh** (ghi ở cuối bài): tin rất nóng mà các báo mới có tiêu đề. Khi có báo cho đọc bài, web tự viết lại đầy đủ, link cũ vẫn dùng được. Tin thường mà chỉ có tiêu đề thì web không đăng.
 - **Tin nóng**: điểm quan trọng từ 8 trở lên. **Theo dõi: …**: tin khớp từ khoá của bạn.
 - "N báo đưa tin": số báo cùng đưa sự kiện này. Mở tin ra để xem từng báo và bấm sang bài của báo đó.
 - Tai nghe = nghe từ tin này trở xuống; dấu trang = lưu hoặc bỏ lưu; **Chia sẻ** (trong trang đọc tin) = gửi qua Zalo, Messenger... hoặc chép lại. Link gửi đi là trang tin trên Tin Mới (`/tin/<ngày>/<mã>`), hiện sẵn tiêu đề và tóm tắt; link còn mở được trong 90 ngày.

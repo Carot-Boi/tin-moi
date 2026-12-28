@@ -36,7 +36,7 @@ export default {
     } catch { /* không đọc được → vẫn chuyển sang web */ }
     const to = `/#/tin/${id}?d=${day}`;
     const title = esc(a && a.title) || "Tin Mới";
-    const desc = esc(a && a.summary.slice(0, 220)) || "Tin tức trong và ngoài nước, dịch và tóm tắt sang tiếng Việt";
+    const desc = esc(a && a.summary.replace(/\s+/g, " ").slice(0, 220)) || "Tin tức trong và ngoài nước, dịch và tóm tắt sang tiếng Việt";
     const html = `<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title} | Tin Mới</title>

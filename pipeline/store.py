@@ -14,7 +14,7 @@ from .config import ARTICLES_DIR, CATEGORIES, DATA_DIR
 ARTICLE_FIELDS = (
     "id", "url", "source_id", "published_at", "fetched_at",
     "title_orig", "title_vi", "summary_vi", "category", "keywords", "importance", "related", "focus",
-    "story", "perspectives", "image", "image_by", "image_small", "publisher",
+    "story", "perspectives", "image", "image_by", "image_small", "publisher", "brief",
 )
 
 
@@ -84,6 +84,27 @@ def recent_articles(hours: int = 36, limit: int = 80) -> list[dict]:
     items = [a for a in _recent_day_articles(3) if a.get("fetched_at", "") >= cutoff]
     items.sort(key=lambda a: (a.get("importance", 0), a.get("published_at", "")), reverse=True)
     return items[:limit]
+
+
+def rewrites(existing: dict[str, list[dict]], sources_by_id: dict, hours: int = 48) -> list[dict]:
+    """Bài đã đăng mà lúc đó mới có tiêu đề, nay có báo khác đọc được nội dung → viết lại, giữ nguyên mã tin và link.
+
+    Gọi sau add_related: báo đưa tin đầu tiên chuyển xuống mục "cùng đưa tin"."""
+    def short(a: dict) -> bool:
+        return bool(a.get("brief")) or (not sources_by_id.get(a["source_id"], {}).get("fulltext")
+                                        and len(a["summary_vi"].split()) < 45)
+
+    out = []
+    for a in recent_articles(hours, 5000):
+        full = [it for it in existing.get(a["id"], []) if sources_by_id.get(it["source_id"], {}).get("fulltext")]
+        if not full or not short(a):
+            continue
+        new = max(full, key=lambda it: (sources_by_id[it["source_id"]].get("weight", 1.0), len(it.get("description") or "")))
+        first = {k: a[k] for k in ("source_id", "url", "title_orig", "publisher") if a.get(k)}
+        out.append({**a, **{k: new.get(k) for k in ("source_id", "url", "title_orig", "description", "feed_image", "publisher")},
+                    "importance": max(a["importance"], new["importance"]),
+                    "related": [first, *(r for r in a.get("related") or [] if r["source_id"] != new["source_id"])]})
+    return out
 
 
 def _story_key(name: str) -> str:

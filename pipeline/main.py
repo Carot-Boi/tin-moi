@@ -92,17 +92,26 @@ def run(argv=None) -> int:
         selected, existing = select_items(ranked, sources_by_id, settings)
         stats["selected"] = len(selected)
         stats["merged_into_existing"] = store.add_related(existing)
+        again = store.rewrites(existing, sources_by_id)   # bài trước đây mới có tiêu đề, nay viết được đầy đủ
+        again_ids = {it["id"] for it in again}
+        selected += again
 
         # ③ lấy nội dung chính cho các tin được chọn
         if selected:
             log.info("③ Lấy nội dung bài...")
             extract_all(selected, sources_by_id, settings)
+            for it in selected:
+                it["brief"] = not it.get("content") and len(it.get("description") or "") < settings["select"].get("min_material_chars", 0)
+            # không đọc được bài nào: chỉ giữ tin rất nóng; bài viết lại mà vẫn không có nội dung thì để nguyên bài cũ
+            selected = [it for it in selected if not it["brief"]
+                        or (it["id"] not in again_ids and it["importance"] >= settings["select"].get("title_only_min", 0))]
+            stats["rewritten"] = sum(it["id"] in again_ids for it in selected)
 
             # ⑤ dịch + tóm tắt
             log.info("⑤ Dịch & tóm tắt...")
             summarized = summarize_items(selected, sources_by_id, ai, settings)
             stats["summarized"] = len(summarized)
-            if not summarized:
+            if selected and not summarized:
                 ok = False
 
         # Đánh dấu đã xử lý: tin đã tóm tắt + tin đã chấm nhưng không được chọn.

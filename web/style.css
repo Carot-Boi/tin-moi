@@ -173,7 +173,7 @@ kbd { font: .85em ui-monospace, monospace; border: 1px solid var(--line); border
 @media (max-width: 639px) { .lead > .pic { margin-inline: -16px; } .lead > .pic .frame { border-radius: 0; } .lead > .pic figcaption { border-radius: 4px 0 0; } .since + .front, .strip + .front { padding-top: 0; } }
 .lead .hl { font-size: 1.72rem; line-height: 1.18; letter-spacing: -.018em; text-wrap: balance; }
 .lead .sum { font-size: 1rem; margin-top: 10px; }
-@media (max-width: 639px) { .lead .sum { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; } }
+.lead .sum { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; }
 .lead-acts { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
 .second { margin-top: 18px; border-top: 1px solid var(--line); }
 .item { padding: 13px 0; border-bottom: 1px solid var(--line); }
@@ -291,6 +291,7 @@ select.field { max-width: 100%; }
 .story-page .meta { font-size: .86rem; margin-top: 12px; }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; padding: 12px 0; border-block: 1px solid var(--line); }
 .body { font-size: 1.12rem; line-height: 1.72; }
+.body + .body { margin-top: .9em; }
 .orig { margin-top: 14px; color: var(--muted); font-size: .9rem; }
 .orig i { display: block; }
 .read-orig { width: 100%; margin-top: 18px; min-height: 50px; }
