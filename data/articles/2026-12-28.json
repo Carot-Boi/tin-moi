@@ -99,7 +99,13 @@
    "Donald Trump"
   ],
   "importance": 9,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2242473",
+    "title_orig": "UN chief warns against another military confrontation amid US strikes on Cuba"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -152,6 +158,16 @@
     "source_id": "trtworld",
     "url": "https://www.trtworld.com/article/d891a9638cff",
     "title_orig": "Putin blames technical fault for Russian missile incursion into Finland: Stubb"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+    "title_orig": "Putin confirms Russian missile crossed into Finland last week in ‘unintentional’ incident"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
+    "title_orig": "Russia's Putin admits Finland missile incursion, blames technical fault"
    }
   ],
   "focus": false,
@@ -1580,6 +1596,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/cuba-len-an-cuoc-tan-cong-cua-my-100261228204539113.htm",
     "title_orig": "Chủ tịch Miguel Diaz-Canel: Cuba không sở hữu vũ khí tấn công nhằm vào lãnh thổ Mỹ"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
+    "title_orig": "Damage and destruction at Cuban site after US strikes"
    }
   ],
   "focus": false,
@@ -2220,6 +2241,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVHMzJCS09FUUNYTEN3WFppZkRYWGdZeDJIeWY2NlYwZUxQMkJ2Y0k1RXo0NFFmQThFeDZFUklPZjZieXI0cDh5eXJHSEhjYkxuUEctNjBNRU96bXlNbFMwLXlWYXBNNTJYRnpmRENQYTRhWG5vWmdnWkVRUXJ3dEhwZ21WN2VMX2tTMlpxQ3RKblBhOVFjNmFJaTAxLTBGUkE0Z0EtOGtkUQ?oc=5",
     "title_orig": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+    "title_orig": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case"
    }
   ],
   "focus": false,
@@ -4100,6 +4126,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss",
     "title_orig": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant"
+   },
+   {
+    "source_id": "trtworld",
+    "url": "https://www.trtworld.com/article/9818839bb11e",
+    "title_orig": "US talks pointless without sanctions relief, lifting of blockade: Iran"
    }
   ],
   "focus": true,
@@ -4929,6 +4960,11 @@
     "source_id": "cointelegraph",
     "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "title_orig": "Vietnam grants first crypto exchange license to SCEX"
+   },
+   {
+    "source_id": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+    "title_orig": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape"
    }
   ],
   "focus": false,
