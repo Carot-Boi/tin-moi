@@ -147,6 +147,18 @@ def test_brief_article_is_rewritten_from_a_readable_source(tmp_path, monkeypatch
     assert store.rewrites({"a" * 16: [gn]}, SOURCES) == []                 # chưa có báo đọc được → chờ
 
 
+def test_summary_length_follows_score_and_material():
+    from pipeline.summarize import _format_items, _length, _posted
+    from zoneinfo import ZoneInfo
+    assert _length({"importance": 9, "content": "x" * 4000}).startswith("3 đoạn")
+    assert _length({"importance": 9, "content": "x" * 2600}).startswith("2 đoạn")    # bài gốc ngắn thì viết ngắn
+    assert _length({"importance": 6, "content": "x" * 5000}).startswith("2 đoạn")
+    assert _length({"importance": 9}) == "1 đoạn, 1–3 câu"
+    assert "Độ dài summary_vi: 1 đoạn" in _format_items([item(1)], {"bbc": {**SOURCES["bbc"], "lang": "en"}})
+    # có thứ trong tuần để Claude đổi đúng "on Sunday" sang ngày
+    assert "thứ Hai ngày 28 tháng 12" in _posted("2026-12-28T04:54:59+00:00", ZoneInfo("Asia/Ho_Chi_Minh"))
+
+
 # ── store ──
 def test_add_related_skips_same_source_and_duplicates(tmp_path, monkeypatch):
     monkeypatch.setattr(store, "ARTICLES_DIR", tmp_path)

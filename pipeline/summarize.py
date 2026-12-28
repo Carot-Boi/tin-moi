@@ -56,7 +56,8 @@ def _posted(iso: str | None, tz: ZoneInfo) -> str:
     if not iso:
         return "không rõ"
     t = datetime.fromisoformat(iso).astimezone(tz)
-    return f"{t.hour} giờ {t.minute:02d} ngày {t.day} tháng {t.month} năm {t.year} (giờ Việt Nam)"
+    weekday = ("thứ Hai", "thứ Ba", "thứ Tư", "thứ Năm", "thứ Sáu", "thứ Bảy", "Chủ nhật")[t.weekday()]
+    return f"{t.hour} giờ {t.minute:02d} {weekday} ngày {t.day} tháng {t.month} năm {t.year} (giờ Việt Nam)"
 
 
 def multi_source(it: dict, sources_by_id: dict) -> bool:
@@ -64,6 +65,16 @@ def multi_source(it: dict, sources_by_id: dict) -> bool:
     srcs = [it["source_id"]] + [r["source_id"] for r in it.get("related") or []]
     countries = {sources_by_id.get(s, {}).get("country") for s in srcs} - {None}
     return len(set(srcs)) >= 3 and len(countries) >= 2
+
+
+def _length(it: dict) -> str:
+    """Độ dài bài tóm tắt theo điểm và theo lượng nội dung đọc được (luôn ngắn hơn hẳn bài gốc)."""
+    n = len(it.get("content") or "")
+    if n >= 3000 and it.get("importance", 5) >= 7:
+        return "3 đoạn, tổng cộng 7–9 câu, khoảng 200 từ"
+    if n >= 1200:
+        return "2 đoạn, tổng cộng 5–6 câu, khoảng 150 từ"
+    return "1 đoạn, 3–4 câu" if n else "1 đoạn, 1–3 câu"
 
 
 def _format_items(items: list[dict], sources_by_id: dict, tz: ZoneInfo | None = None) -> str:
@@ -76,6 +87,7 @@ def _format_items(items: list[dict], sources_by_id: dict, tz: ZoneInfo | None = 
             f"[id:{it['id']}] Nguồn: {source_name(it, sources_by_id)} ({src.get('country', '?')}) · Ngôn ngữ: {src['lang']}"
             f" · Điểm gợi ý: {it.get('importance', 5)}{tag}",
             f"Đăng lúc: {_posted(it.get('published_at'), tz)}",
+            f"Độ dài summary_vi: {_length(it)}",
             f"Tiêu đề: {it['title_orig']}",
         ]
         for r in it.get("related") or []:

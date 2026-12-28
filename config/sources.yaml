@@ -409,3 +409,50 @@
   url: https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311
   fulltext: true
   weight: 1.0
+
+# Các báo hay đăng lại tin của Reuters, AFP và cho đọc bài: bù cho tin Reuters, AP chỉ lấy được tiêu đề.
+- id: independent
+  name: The Independent
+  country: GB
+  lang: en
+  type: rss
+  url: https://www.independent.co.uk/news/world/rss
+  fulltext: true
+  weight: 0.9
+
+- id: independent-asia
+  name: The Independent
+  country: GB
+  lang: en
+  type: rss
+  url: https://www.independent.co.uk/asia/rss
+  fulltext: true
+  weight: 0.9
+
+- id: gma
+  name: GMA News
+  country: PH
+  lang: en
+  type: rss
+  url: https://data.gmanetwork.com/gno/rss/news/world/feed.xml
+  fulltext: true
+  weight: 0.9
+
+- id: trtworld
+  name: TRT World
+  country: TR
+  lang: en
+  type: rss
+  url: https://www.trtworld.com/feed/rss.xml
+  fulltext: true
+  weight: 0.8
+  label: truyền thông nhà nước
+
+- id: tbs
+  name: The Business Standard
+  country: BD
+  lang: en
+  type: rss
+  url: https://www.tbsnews.net/world/rss.xml
+  fulltext: true
+  weight: 0.8
