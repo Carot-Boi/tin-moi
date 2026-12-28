@@ -1,5 +1,549 @@
 [
  {
+  "id": "9108722bb87e6efb",
+  "url": "https://www.vietnamplus.vn/thu-tuong-chinh-phu-le-minh-hung-tiep-lanh-dao-2-tap-doan-lon-cua-trung-quoc-post1157185.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T12:22:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Thủ tướng Chính phủ Lê Minh Hưng tiếp lãnh đạo 2 tập đoàn lớn của Trung Quốc",
+  "title_vi": "Thủ tướng Lê Minh Hưng tiếp lãnh đạo hai tập đoàn lớn của Trung Quốc",
+  "summary_vi": "Chiều 28 tháng 12, tại Quế Lâm, Trung Quốc, bên lề Hội nghị cấp cao Mekong – Lan Thương lần thứ 5, Thủ tướng Lê Minh Hưng tiếp lãnh đạo Tập đoàn Cơ khí Yuchai và Tập đoàn Cảng vụ quốc tế Vịnh Bắc Bộ. Thủ tướng đề nghị Yuchai tăng cường sản xuất động cơ tại Việt Nam. Ông cũng khuyến khích tập đoàn cảng vụ mở rộng kết nối cảng biển và phát triển logistics hiện đại.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Trung Quốc",
+   "Mekong – Lan Thương",
+   "Yuchai",
+   "logistics"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHpQu7R6t9cwyZXaiRttmxbppzapwE8oQpHcTP3fZy-S5Z-T2rDccs6e4sI_st1PFS9lGXHcutmYGff7X9VkOkuLR09Atqs_ycYjLHbncREzIzbV_65Aa6oaOVuikAjVqcw/ttxvn_thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay2.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY16PdJP_cwYgAIMkZBmnyWxXr5Zz_5sisZ7xj16qlqY6eBFkmqkjT7FN53FDrIQ-R1KjxsSJOKzX9NlotMMo7d7-1MipwxL24WL9wMZbcRlIq/ttxvn_thu-tuong-le-minh-hung-tiep-doanh-nghiep-quang-tay2.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "2fa022a6e547cc53",
+  "url": "https://vietnamnet.vn/woori-bank-dong-cua-hoan-toan-internet-banking-khach-hang-ca-nhan-2589357.html",
+  "source_id": "vietnamnet-kd",
+  "published_at": "2026-12-28T12:21:51+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Một ngân hàng Hàn Quốc tại Việt Nam dừng Internet Banking cho khách hàng cá nhân",
+  "title_vi": "Woori Bank Việt Nam dừng Internet Banking cho khách hàng cá nhân",
+  "summary_vi": "Từ ngày 28 tháng 12 năm 2026, Woori Bank Việt Nam, ngân hàng đến từ Hàn Quốc, ngừng hoàn toàn dịch vụ Internet Banking trên máy tính cho khách hàng cá nhân. Ứng dụng ngân hàng di động Woori Won Vietnam vẫn hoạt động bình thường.\n\nKhách hàng doanh nghiệp đăng nhập bằng mật khẩu trên máy tính phải xác thực thêm bằng mã OTP gửi qua điện thoại hoặc email, còn cách đăng nhập bằng AOTP không đổi. Ngân hàng cũng thông báo dịch vụ này không còn phục vụ suốt ngày đêm cho doanh nghiệp. Thay vào đó, họ chỉ truy cập được từ 9 giờ đến 17 giờ các ngày làm việc, từ thứ Hai đến thứ Sáu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Woori Bank",
+   "Internet Banking",
+   "ngân hàng Hàn Quốc",
+   "OTP"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/mot-ngan-hang-dung-vinh-vien-internet-banking-ca-nhan-o-viet-nam-post1706607.html",
+    "title_orig": "Một ngân hàng dừng vĩnh viễn Internet Banking cá nhân ở Việt Nam"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/28/mot-ngan-hang-han-quoc-tai-viet-nam-dung-internet-banking-cho-khach-hang-ca-nhan-2317.jpg?width=0&s=NfWgcg5x-_63NL6zsCHNGg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "07cc17c3be8e913a",
+  "url": "https://znews.vn/vingroup-cong-bo-hai-phan-khu-tai-sieu-cang-bien-204000-ty-o-tphcm-post1706281.html",
+  "source_id": "znews-kd",
+  "published_at": "2026-12-28T12:17:13+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Vingroup công bố hai phân khu tại 'siêu' cảng biển 204.000 tỷ ở TP.HCM",
+  "title_vi": "Liên danh Vingroup công bố hai phân khu tại tổ hợp cảng Cái Mép Hạ",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, liên danh do doanh nghiệp thuộc hệ sinh thái Vingroup đại diện vừa công bố báo cáo đánh giá tác động môi trường của Phân khu 7 và 8 thuộc tổ hợp cảng Cái Mép Hạ hạ lưu, TP.HCM. Phân khu 7 là trung tâm logistics rộng khoảng 906 ha, còn Phân khu 8 là khu công nghiệp, đô thị và dịch vụ rộng khoảng 851 ha.\n\nToàn tổ hợp rộng khoảng 2.537 ha, gồm ba phân khu, với tổng vốn đầu tư dự kiến khoảng 204.600 tỷ đồng. Phân khu 7 dự kiến vận hành từ năm 2033, còn Phân khu 8 hoàn thành và hoạt động trong giai đoạn 2031 đến 2035.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vingroup",
+   "Cái Mép Hạ",
+   "logistics",
+   "cảng biển",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://photo.znews.vn/w1250/Uploaded/zdhwqmjwq/2026_04_18/cang_znews_54.JPG",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "93ad0124e502662d",
+  "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source_id": "cointelegraph",
+  "published_at": "2026-12-28T12:16:09+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+  "title_vi": "Ví web Cashtab của eCash bị tấn công, người dùng có nguy cơ lộ cụm từ khôi phục",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, kẻ tấn công xâm nhập hạ tầng triển khai của Cashtab, ví web của đồng tiền điện tử eCash, và phát hành một phiên bản chứa mã độc. Cụm từ khôi phục ví của người dùng có thể đã bị lộ, khiến tài sản gặp rủi ro, và eCash đã đưa trang web ngừng hoạt động.\n\nDự án khuyến cáo những ai truy cập Cashtab.com từ khoảng 15 giờ 35 đến 20 giờ 15 ngày 27 tháng 12, theo giờ quốc tế UTC, chuyển số tiền còn lại sang ví mới. Đánh giá sơ bộ cho thấy ứng dụng di động và tiện ích trình duyệt Cashtab không bị ảnh hưởng. Việc quy đổi XECX, một token của bên thứ ba, cũng tạm dừng để ngăn kẻ tấn công rút số token có thể đã đánh cắp.",
+  "category": "tien-so",
+  "keywords": [
+   "eCash",
+   "Cashtab",
+   "tấn công mạng",
+   "ví tiền điện tử"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M523JDGKG0QK3TC6NKTCP3GA/crimes-code-tweezers-theft-hack-hacker-red-wallet-2.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "a7b1b290a15d5772",
+  "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+  "source_id": "elpais",
+  "published_at": "2026-12-28T12:09:22+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso",
+  "title_vi": "Đảng Dân chủ chỉ trích ông Trump tấn công Cuba khi chưa được Quốc hội chấp thuận",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, các thượng nghị sĩ và hạ nghị sĩ đảng Dân chủ Mỹ chỉ trích Tổng thống Donald Trump vì mở chiến dịch ở Cuba mà không có sự chấp thuận của Quốc hội, gọi quyết định này là vi hiến. Trong khi đó, một số nghị sĩ đảng Cộng hòa ủng hộ cuộc tấn công vào Havana.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Cuba",
+   "đảng Dân chủ",
+   "Quốc hội Mỹ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "c29e41025a58dac1",
+  "url": "https://www.vietnamplus.vn/ca-nuoc-da-co-3345km-duong-bo-cao-toc-post1157184.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T12:08:34+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Cả nước đã có 3.345km đường bộ cao tốc",
+  "title_vi": "Cả nước đã có 3.345 km đường bộ cao tốc",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, trong năm 2026 cả nước đưa vào khai thác thêm 395 km đường bộ cao tốc, nâng tổng chiều dài tuyến chính lên 3.345 km. Toàn tuyến cao tốc Bắc - Nam phía Đông đã được đưa vào khai thác. Khoảng 2.643 km khác đang được đầu tư, dự kiến hoàn thành trước năm 2030, góp phần đạt mục tiêu 5.000 km cao tốc vào năm 2030.",
+  "category": "thoi-su",
+  "keywords": [
+   "đường bộ cao tốc",
+   "cao tốc Bắc - Nam",
+   "hạ tầng giao thông"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-zI3H3JXQt12XQ_ZEIRhNerN0yc7xeUMxZwjv9cmt_qUw/cao-toc-avatar.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eSHFExIjs_tFrRqZQ0Dybn2Pphv_T80JHeWDlJndvHTa/cao-toc-avatar.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "1ff87d0b396e3dba",
+  "url": "https://thanhnien.vn/phu-quoc-chuan-bi-cho-cuoc-tong-duyet-ha-tang-truoc-apec-2027-185261228185537225.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T12:06:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Phú Quốc chuẩn bị cho 'cuộc tổng duyệt hạ tầng' trước APEC 2027",
+  "title_vi": "Phú Quốc tăng tốc hoàn thiện hạ tầng trước thềm APEC 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, các công trình phục vụ APEC 2027 tại Phú Quốc đã thành hình và đang gấp rút hoàn thiện. Nhà ga T2 của sân bay đạt gần 90% khối lượng, dự kiến xong ngày 31 tháng 3 năm 2027. Tuyến tàu điện đô thị dài 17,59 km đạt hơn 51,7%.\n\nTrung tâm Hội nghị APEC và tuyến tàu điện có mốc hoàn thành ngày 30 tháng 6, trong khi Tuần lễ Cấp cao diễn ra từ ngày 5 đến 11 tháng 11 năm 2027. Thách thức tiếp theo là vận hành và nhân lực, riêng Sun Group dự kiến tuyển mới hơn 14.000 lao động trên đảo trong năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phú Quốc",
+   "APEC 2027",
+   "sân bay Phú Quốc",
+   "tàu điện đô thị",
+   "Sun Group"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/screenshot-2026-12-28-at-184831-1798458575735840998724-35-0-944-1454-crop-1798458899836705468211.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "5f33354cb9bf7a9b",
+  "url": "https://znews.vn/san-thuong-mai-dien-tu-viet-nam-dong-cua-sau-20-nam-post1706614.html",
+  "source_id": "znews-kd",
+  "published_at": "2026-12-28T11:56:59+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Sàn thương mại điện tử Việt Nam đóng cửa sau 20 năm",
+  "title_vi": "Sàn thương mại điện tử Vatgia.com ngừng hoạt động sau gần 20 năm",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, website Vatgia.com thông báo chính thức ngừng hoạt động, chấm dứt toàn bộ dịch vụ, gian hàng và nội dung trên nền tảng. Đây là một trong những sàn thương mại điện tử đời đầu của Việt Nam, ra mắt tháng 6 năm 2007. Đơn vị vận hành là VNP Group từng thông báo ngừng cung cấp dịch vụ sàn từ ngày 31 tháng 3 năm 2026 để phù hợp định hướng kinh doanh mới.\n\nThời kỳ đỉnh cao, tính đến tháng 1 năm 2012, Vatgia.com có khoảng 4,6 triệu người dùng và dẫn đầu các website thương mại điện tử trong nước. Vị thế này dần suy giảm khi các nền tảng nước ngoài như Lazada và Shopee gia nhập, mở rộng. Năm 2018, doanh nghiệp quyết định rút khỏi mảng thương mại điện tử.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Vatgia.com",
+   "thương mại điện tử",
+   "VNP Group",
+   "Shopee"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/vatgiacom-chinh-thuc-ngung-hoat-dong-sau-gan-20-nam-100261228160523275.htm",
+    "title_orig": "Vatgia.com chính thức ngừng hoạt động sau gần 20 năm"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://photo.znews.vn/w1250/Uploaded/rohuoct/2026_12_28/Thong_bao_website_Vatgia_ngung_hoat_dong.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "519a7bbe18497c5a",
+  "url": "https://tass.com/world/2242215",
+  "source_id": "tass",
+  "published_at": "2026-12-28T11:54:34+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Minsk, Moscow discuss reliability of oil and gas supplies",
+  "title_vi": "Belarus và Nga bàn về độ tin cậy của nguồn cung dầu khí",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Thủ tướng Belarus Alexander Turchin đã gặp Thứ trưởng thứ nhất Bộ Năng lượng Nga Pavel Sorokin để bàn về việc bảo đảm nguồn cung dầu khí cho Belarus. Theo cơ quan báo chí chính phủ Belarus, hai bên xem xét kết quả hợp tác năm 2026 và triển vọng cho năm 2027. Hai bên khẳng định quan hệ đối tác năng lượng mang tính chiến lược và sẽ tiếp tục đối thoại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Belarus",
+   "Nga",
+   "dầu khí",
+   "Alexander Turchin"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "68fa626712d4bbe0",
+  "url": "https://thanhnien.vn/sacombank-co-tong-giam-doc-moi-185261228181339652.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T11:47:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "SACOMBANK có Tổng giám đốc mới",
+  "title_vi": "Bà Nguyễn Thị Kiều Anh làm Tổng giám đốc Sacombank",
+  "summary_vi": "Ngày 28 tháng 12, Ngân hàng Nhà nước chấp thuận bổ nhiệm bà Nguyễn Thị Kiều Anh làm Tổng giám đốc Sacombank, tức Ngân hàng Sài Gòn Tài Lộc. Bà sinh năm 1983, giữ quyền Tổng giám đốc từ ngày 2 tháng 11, có hơn 20 năm kinh nghiệm tài chính - ngân hàng và từng công tác tại VPBank, LPBank.\n\nViệc kiện toàn nhân sự diễn ra khi Sacombank đã gia nhập nhóm ngân hàng có tổng tài sản trên 1 triệu tỷ đồng. Theo báo cáo quý 3 năm 2026, tổng tài sản tăng 15,3% so với đầu năm, còn tiền gửi khách hàng tăng 25,4%. Trong 9 tháng, lợi nhuận thuần trước chi phí dự phòng đạt 18.741 tỷ đồng, tăng 42,6%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Sacombank",
+   "Nguyễn Thị Kiều Anh",
+   "Tổng giám đốc",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/sacombank-co-tong-giam-doc-moi-487077.html",
+    "title_orig": "Sacombank có Tổng giám đốc mới"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/chi-kieu-anhngang-17935868317471875247152-0-0-683-1093-crop-1798456308423313623379.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/chi-kieu-anhngang-17935868317471875247152-0-0-683-1093-crop-1798456308423313623379.jpeg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "ce6e9364eda40229",
+  "url": "https://www.vietnamplus.vn/chu-tich-quoc-hoi-tran-thanh-man-chuyen-doi-so-phai-gan-voi-ket-qua-san-pham-cu-the-post1157178.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T11:44:21+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Chủ tịch Quốc hội Trần Thanh Mẫn: Chuyển đổi số phải gắn với kết quả, sản phẩm cụ thể",
+  "title_vi": "Chủ tịch Quốc hội: Chuyển đổi số phải gắn với kết quả, sản phẩm cụ thể",
+  "summary_vi": "Chiều 28 tháng 12 năm 2026, Chủ tịch Quốc hội Trần Thanh Mẫn chủ trì họp tại Nhà Quốc hội về chuyển đổi số và ứng dụng trí tuệ nhân tạo (AI) của Quốc hội. Ông ghi nhận kết quả sau 19 tháng triển khai đề án, nhưng chỉ ra rằng trong 34 hệ thống cần nâng cấp, đến hết tháng 10 mới có 10 hệ thống vận hành và 13 hệ thống chưa triển khai.\n\nTheo ông, hiệu quả phải thể hiện ở chất lượng làm luật, giám sát và trả lời cử tri, không chỉ ở số phần mềm. Ông đề nghị nghiên cứu lập trung tâm AI và xây dựng hệ thống AI riêng của Quốc hội. Các nhiệm vụ năm 2027 cần được xếp thứ tự ưu tiên, kinh phí đầu tư phải gắn với sản phẩm cụ thể.",
+  "category": "thoi-su",
+  "keywords": [
+   "Trần Thanh Mẫn",
+   "Quốc hội",
+   "chuyển đổi số",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmruXKa6EkGmcUpecXopnUOJLDLkyLh-fqVmt-YBzKxPn4JoPFsGxZQunDN76_twm3T_VpKIb0oTBVYShaENNIi-_/ttxvn_2812-chu-tich-quoc-hoi-khung-kien-truc-so-6.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2FifKRIOSDKE7TfL3qip-oULz-tPvhqmKZpKML-bYEZ4CEhQsePvRxJzQUKGtwGyGKShwFCK6xco_6q1w-mgXZo/ttxvn_2812-chu-tich-quoc-hoi-khung-kien-truc-so-6.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "fdbaca8a338fa07b",
+  "url": "https://tuoitre.vn/trien-khai-cao-diem-cung-cap-thong-tin-va-xac-thuc-van-bang-chung-chi-tren-vneid-tu-15-1-2027-100261228174621504.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T11:42:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Triển khai cao điểm cung cấp thông tin và xác thực văn bằng, chứng chỉ trên VNeID từ 15-1-2027",
+  "title_vi": "Cao điểm xác thực văn bằng, chứng chỉ trên VNeID từ ngày 15-1-2027",
+  "summary_vi": "Ngày 28 tháng 12, Phó Thủ tướng Lê Tiến Châu ký công điện của Thủ tướng về đợt cao điểm cung cấp thông tin và xác thực văn bằng, chứng chỉ trên ứng dụng VNeID. Đợt này kéo dài từ ngày 15 tháng 1 đến hết ngày 15 tháng 2 năm 2027.\n\nTrước ngày 15 tháng 1, các đơn vị cấp bằng phải số hóa toàn bộ văn bằng, chứng chỉ đã cấp cho người sinh từ năm 1970 trở đi. Bộ Giáo dục và Đào tạo phối hợp với Bộ Công an đối sánh dữ liệu với cơ sở dữ liệu dân cư và hoàn thiện chức năng trên ứng dụng. Người dân sẽ được hướng dẫn cung cấp, kiểm tra và xác nhận thông tin bằng cấp của mình. Các cơ quan cũng phải chấn chỉnh việc đòi nộp bản giấy khi đã có dữ liệu hợp lệ và khai thác được.",
+  "category": "thoi-su",
+  "keywords": [
+   "VNeID",
+   "văn bằng chứng chỉ",
+   "số hóa",
+   "Bộ Giáo dục và Đào tạo",
+   "Bộ Công an"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/so-hoa-100-van-bang-chung-chi-da-cap-cho-nguoi-sinh-tu-nam-1970-tro-di-20261228184223688.htm",
+    "title_orig": "Số hóa 100% văn bằng, chứng chỉ đã cấp cho người sinh từ năm 1970 trở đi"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/vneid-tai-khoan-dinh-danh-dien-tu-qdinh-1797943104212790007544-17984544625856403840-158-0-1230-2048-crop-1798454480435891787274.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/vneid-tai-khoan-dinh-danh-dien-tu-qdinh-1797943104212790007544-17984544625856403840-158-0-1230-2048-crop-1798454480435891787274.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "948e7819a598217b",
+  "url": "https://www.trtworld.com/article/00d17b05564a",
+  "source_id": "trtworld",
+  "published_at": "2026-12-28T11:40:39+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Death toll in Gaza hits 75,000 as Israel kills at least 6 more Palestinians despite truce deal",
+  "title_vi": "Số người chết tại Gaza lên gần 75.000 dù đã có thỏa thuận ngừng bắn",
+  "summary_vi": "Ngày 28 tháng 12, Bộ Y tế Gaza cho biết có thêm ít nhất 6 người Palestine thiệt mạng do hỏa lực của quân đội Israel trong 24 giờ trước đó. Theo cơ quan này, số người chết từ tháng 10 năm 2023 đã lên 74.999, số người bị thương là 176.810. Riêng từ khi thỏa thuận ngừng bắn có hiệu lực ngày 10 tháng 10 năm 2025, các cuộc tấn công của Israel đã làm 1.849 người chết và 6.659 người bị thương.\n\nĐài TRT World của Thổ Nhĩ Kỳ, vốn gọi chiến dịch của Israel là diệt chủng, cho biết khoảng 90% hạ tầng Gaza đã bị phá hủy, chi phí tái thiết được Liên Hợp Quốc ước tính 71,4 tỷ USD. Tòa án Công lý Quốc tế đang xét xử vụ Nam Phi cáo buộc Israel phạm tội diệt chủng. Tòa án Hình sự Quốc tế cũng đã ra lệnh bắt ông Benjamin Netanyahu và cựu Bộ trưởng Quốc phòng Yoav Gallant từ tháng 11 năm 2024.",
+  "category": "the-gioi",
+  "keywords": [
+   "Gaza",
+   "Israel",
+   "Palestine",
+   "ngừng bắn"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Gaza",
+  "perspectives": null,
+  "image": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b324531df6c7f86757fc212/original/12a759f0-3595-4656-8430-2bb7e60740d4-1798456625872.jpg?width=1080&format=jpg&quality=80",
+  "image_by": null,
+  "image_small": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/28/6b324531df6c7f86757fc212/original/12a759f0-3595-4656-8430-2bb7e60740d4-1798456625872.jpg?width=1440&format=webp&quality=80",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "92d8c359701604bf",
+  "url": "https://dantri.com.vn/kinh-doanh/thue-vat-sap-tro-lai-10-doanh-nghiep-tranh-thu-nhap-hang-nhieu-noi-bao-tang-gia-20261228150022805.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T11:40:21+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Thuế VAT sắp trở lại 10%, doanh nghiệp tranh thủ nhập hàng, nhiều nơi báo tăng giá",
+  "title_vi": "Thuế VAT sắp trở lại 10%, doanh nghiệp tranh thủ nhập hàng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, chính sách giảm 2 điểm phần trăm thuế giá trị gia tăng, hay thuế VAT, sẽ hết hiệu lực sau ngày 31 tháng 12 năm 2026. Từ ngày 1 tháng 1 năm 2027, các nhóm hàng hóa, dịch vụ đang chịu thuế 8% sẽ trở lại mức 10%. Bộ Tài chính cho biết đây là thực hiện đúng thời hạn Quốc hội đã quyết định, không phải tăng thuế mới.\n\nMột số doanh nghiệp đang tranh thủ nhập nguyên liệu, bao bì cho mùa Tết để hưởng mức thuế thấp. Thuế suất tính theo thời điểm giao hàng, nên hàng thuộc diện này nếu giao từ đầu năm 2027 sẽ chịu 10%, dù đã đặt mua trước.\n\nTại TP.HCM, nhiều nơi cũng báo tăng giá từ đầu năm vì những lý do khác nhau, không chỉ do thuế. Chẳng hạn, một tiệm bánh mì ở phường Tân Định tăng thêm 5.000 đồng mỗi ổ do vật giá. Một số phí xét nghiệm, thuê sân cầu lông và giá bóng tennis cũng được điều chỉnh.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế VAT",
+   "Bộ Tài chính",
+   "tăng giá",
+   "TP.HCM",
+   "doanh nghiệp"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "f4f2cba6ff163362",
+  "url": "https://vneconomy.vn/con-khat-dien-trong-nam-2027-viet-nam-can-them-42-ty-kwh-nhiet-dien-dung-truoc-co-hoi-lon.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-28T11:39:15+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "\"Cơn khát\" điện trong năm 2027: Việt Nam cần thêm 42 tỷ kWh, nhiệt điện đứng trước cơ hội lớn",
+  "title_vi": "Năm 2027, hệ thống điện Việt Nam cần thêm khoảng 42 tỷ kWh",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Việt Nam được dự báo cần thêm khoảng 42 tỷ kWh điện trong năm 2027, gấp khoảng 1,3 lần mức tăng của năm 2026. Ông Phạm Hồng Sơn thuộc Chứng khoán SHS cho rằng để GDP tăng 10%, nhu cầu điện phải tăng khoảng 12 đến 14%.\n\nBộ Công Thương đã phê duyệt ba phương án cho năm 2027, với nhu cầu từ 395,4 đến 407,8 tỷ kWh. Công nghiệp và xây dựng đóng góp lớn nhất vào phần tăng thêm, chiếm 56%. Trung tâm dữ liệu và trí tuệ nhân tạo hiện chưa phải động lực chính, khi mới cần khoảng 193 MW, nhưng dự kiến tăng lên khoảng 2.100 MW vào năm 2030.\n\nTheo ông Sơn, xét cả năm thì cả nước cơ bản đủ điện, nhưng rủi ro nằm ở công suất giờ cao điểm, chủ yếu vào buổi tối mùa khô. Bộ Công Thương cho biết hệ thống có thể thiếu khoảng 4.300 MW trong những giờ này. Rủi ro tập trung chủ yếu ở miền Bắc từ tháng 5 đến tháng 8.",
+  "category": "kinh-te",
+  "keywords": [
+   "thiếu điện",
+   "năm 2027",
+   "Bộ Công Thương",
+   "trung tâm dữ liệu",
+   "SHS"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/d49090fdda43474fb155e43a1cc2a31f-147080.png?w=1200&h=630&mode=crop",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "2023552f3eda6cdc",
+  "url": "https://www.vietnamplus.vn/nhiet-do-giam-sau-bang-gia-xuat-hien-tai-khu-vuc-bien-gioi-nghe-an-post1157176.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T11:33:58+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Nhiệt độ giảm sâu, băng giá xuất hiện tại khu vực biên giới Nghệ An",
+  "title_vi": "Băng giá xuất hiện ở vùng núi biên giới Nghệ An",
+  "summary_vi": "Rạng sáng 28 tháng 12 năm 2026, băng giá xuất hiện tại khu vực núi Pu Xai Lai Leng và gần Cửa khẩu Buộc Mú, xã Na Ngoi, tỉnh Nghệ An. Nhiệt độ tại xã những ngày này phổ biến khoảng 5 đến 6 độ C, đêm và sáng sớm còn thấp hơn. Lớp băng mỏng phủ trắng cây cỏ, mái nhà, nhiều nhất ở chân cột mốc 420, rồi tan dần khi trời nắng vào buổi trưa.\n\nChính quyền xã hướng dẫn người dân chống rét cho người, vật nuôi và cây trồng, đặc biệt chú ý trẻ em và người cao tuổi. Địa phương cũng phối hợp với bộ đội biên phòng theo dõi sát thời tiết để kịp thời cảnh báo.",
+  "category": "thoi-su",
+  "keywords": [
+   "băng giá",
+   "Nghệ An",
+   "Na Ngoi",
+   "Pu Xai Lai Leng",
+   "rét hại"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhaYwysPtPOAgrSrNZdxqmU5uHqjtD-xNIsiulY15nrRQRVTxCaEE8cCreh-mACwT4wCEgWXtRgDw1Kgodocr1jR7C3GlypkGeNvB84Gs1VR/ttxvn-xuat-bien-bang-tuyet-tren-dinh-mau-son-22-3.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "8dfcc0b76d7d04e1",
+  "url": "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T11:32:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "TP.HCM kiểm đếm hiện trạng trước khi thu hồi đất từ năm 2027",
+  "title_vi": "TP.HCM áp dụng quy trình kiểm đếm đất trước khi thu hồi từ năm 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Ủy ban nhân dân TP.HCM đã ban hành Quyết định 123 năm 2026 về việc khảo sát, đo đạc, kiểm đếm đất và tài sản trước khi thu hồi đất cho dự án. Quyết định có hiệu lực từ ngày 1 tháng 1 năm 2027, quy định rõ các bước thực hiện và trách nhiệm của chính quyền hai cấp. Kết quả kiểm đếm sẽ là căn cứ lập phương án bồi thường, hỗ trợ và tái định cư.\n\nNếu người dân không phối hợp, chính quyền cấp xã sẽ vận động trong 15 ngày, sau đó có thể ra quyết định kiểm đếm bắt buộc và cưỡng chế theo quy định. Kiểm đếm trước không có nghĩa là thu hồi đất ngay, vì việc thu hồi vẫn phải đáp ứng các điều kiện về bồi thường và bố trí tái định cư hoặc tạm cư.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "thu hồi đất",
+   "kiểm đếm",
+   "bồi thường tái định cư"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/tnw-kiem-dem-dat-truoc-khi-thu-hoi-tphcm-2-sy-dong-1798453685389420917506-350-0-1690-2560-crop-179845377585834107571-17984537927341334793923.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/tnw-kiem-dem-dat-truoc-khi-thu-hoi-tphcm-2-sy-dong-1798453685389420917506-350-0-1690-2560-crop-179845377585834107571-17984537927341334793923.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "81364ea7675f48c3",
+  "url": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-28T11:30:08+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+  "title_vi": "Biến đổi khí hậu đe dọa tương lai ngành ca cao Côte d'Ivoire",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, người trồng ca cao ở Côte d'Ivoire, nước sản xuất ca cao lớn nhất thế giới, đang tìm cách thích ứng với khí hậu ngày càng khó lường và các loại virus tàn phá một phần vườn cây. Họ lo sản lượng sẽ giảm mạnh nếu nhà nước không hỗ trợ cụ thể.",
+  "category": "the-gioi",
+  "keywords": [
+   "Côte d'Ivoire",
+   "ca cao",
+   "biến đổi khí hậu",
+   "nông nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "9062dac0544b82ec",
+  "url": "https://tass.com/economy/2242201",
+  "source_id": "tass",
+  "published_at": "2026-12-28T11:29:50+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
+  "title_vi": "Phó Thủ tướng Nga: An ninh hạ tầng năng lượng đã lên tầm mức mới",
+  "summary_vi": "Ngày 28 tháng 12, hãng tin TASS dẫn lời Phó Thủ tướng Nga Alexander Novak cho biết nước này đang nhanh chóng, liên tục khôi phục các nhà máy lọc dầu và hạ tầng năng lượng bị hư hại. Trả lời chương trình thời sự Vesti, ông thừa nhận các cuộc tấn công bằng máy bay không người lái của Ukraine vẫn chưa dừng. Theo ông, mục tiêu chính của việc sửa chữa là bảo đảm thị trường trong nước được cung ứng đầy đủ.\n\nÔng Novak nói Nga đã phối hợp với Bộ Quốc phòng đưa việc bảo vệ hạ tầng năng lượng, cả thụ động lẫn chủ động, lên một tầm mức hoàn toàn mới. Trước đó, chính phủ Nga cho biết đã vận hành thêm các tổ máy mới tại nhà máy lọc dầu để tăng sản lượng chế biến dầu thô. Bộ Năng lượng Nga cũng khẳng định thị trường nhiên liệu nội địa vẫn trong tầm kiểm soát.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Alexander Novak",
+   "hạ tầng năng lượng",
+   "máy bay không người lái",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "12f90734f39d01fd",
   "url": "https://congthuong.vn/thuc-day-phat-trien-nguon-dien-luoi-dien-va-luu-tru-nang-luong-487059.html",
   "source_id": "congthuong",
@@ -24,6 +568,34 @@
   "image": "https://cdn-i2.congthuong.vn/resize/rVC6Y1xkWsTvA0J5u1e7iQ2/upload/2026/12/28/tuc-17201054.png",
   "image_by": null,
   "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "07ef3ded51a8f0a6",
+  "url": "https://tuoitre.vn/phuong-tay-tim-cach-dung-tai-san-nga-matxcova-doa-truy-to-100261228113321089.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T11:19:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Phương Tây tìm cách dùng tài sản Nga, Matxcơva dọa truy tố",
+  "title_vi": "Nga dọa truy tố những người tham gia thu giữ tài sản bị phong tỏa",
+  "summary_vi": "Ngày 27 tháng 12, người phát ngôn Điện Kremlin Dmitry Peskov cảnh báo Nga sẽ truy tố và đưa ra xét xử những ai tham gia nỗ lực thu giữ tài sản của nước này. Theo ông, cảnh báo áp dụng cho cả cấp nhà nước lẫn doanh nghiệp, và Matxcơva sẽ dùng mọi cơ sở pháp lý hiện có.\n\nTuyên bố được đưa ra sau khi Thủ tướng Anh Andy Burnham cho biết London đang cân nhắc cho Ukraine vay lần thứ hai, bảo đảm bằng nguồn thu từ tài sản Nga bị phong tỏa. Trước đó, Anh đã cho Kiev vay 2,26 tỷ bảng, tương đương 2,8 tỷ USD, theo cách tương tự để mua tên lửa phòng không. Theo báo Guardian, việc dùng tài sản này vẫn vướng rủi ro pháp lý đối với Euroclear, tổ chức lưu ký ở Bỉ đang giữ phần lớn số tài sản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Dmitry Peskov",
+   "Anh",
+   "tài sản bị phong tỏa",
+   "Ukraine"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/1497317-17984319425892100778490-38-0-572-1020-crop-17984319757381612083211.png",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/1497317-17984319425892100778490-38-0-572-1020-crop-17984319757381612083211.png",
   "publisher": null,
   "brief": false
  },
@@ -72,7 +644,19 @@
    "giá bạc"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/vang-the-gioi-mat-moc-3600-usdounce-sjc-giam-11-trieu-dongluong-20261228180534522.htm",
+    "title_orig": "Vàng thế giới mất mốc 3.600 USD/ounce, SJC giảm 1,1 triệu đồng/lượng"
+   },
+   {
+    "source_id": "giavang-vn",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tNzlYaUhzMkZkNWVfZHdqbUROLWYybGJaWHZuUWhUTVhnZDlDR2ZWNkdQOXcwWFEzRHRuVDlid0JmSEVfTVE1dUQ2Y3JDaWUtUFpnd1FUdGFHNS1Dc08yZTJuNzRzRlFVa1BJ?oc=5",
+    "title_orig": "Giá vàng thế giới lao dốc",
+    "publisher": "Znews"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -109,6 +693,16 @@
     "source_id": "congthuong",
     "url": "https://congthuong.vn/trien-khai-chi-tra-2-thang-luong-huu-tro-cap-truoc-tet-nguyen-dan-487070.html",
     "title_orig": "Triển khai chi trả 2 tháng lương hưu, trợ cấp trước Tết Nguyên đán"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/gop-chi-tra-luong-huu-thang-1-va-2-2027-cung-mot-ky-truoc-tet-nguyen-dan-10026122817405993.htm",
+    "title_orig": "Gộp chi trả lương hưu tháng 1 và 2-2027 cùng một kỳ trước Tết Nguyên đán"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/noi-vu/hai-thang-luong-huu-tro-cap-duoc-chi-tra-ngay-trong-thang-12027-20261228181056700.htm",
+    "title_orig": "Hai tháng lương hưu, trợ cấp được chi trả ngay trong tháng 1/2027"
    }
   ],
   "focus": false,
@@ -148,6 +742,83 @@
   "brief": false
  },
  {
+  "id": "73e97db36dcbe5b5",
+  "url": "https://tuoitre.vn/nhieu-quoc-gia-len-tieng-sau-cuoc-tan-cong-cua-my-nham-vao-cuba-100261228170300972.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T11:08:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Nhiều quốc gia lên tiếng sau cuộc tấn công của Mỹ nhằm vào Cuba",
+  "title_vi": "Nhiều nước phản ứng sau khi Mỹ tấn công Cuba",
+  "summary_vi": "Ngày 28 tháng 12 (giờ Việt Nam), Tổng thống Mỹ Donald Trump cho biết quân đội Mỹ đã tấn công chính xác vào thủ đô Havana của Cuba, phá hủy một cơ sở quân sự và một xưởng đóng tàu hải quân. Ông cảnh báo sẽ đánh mạnh hơn nhiều nếu Cuba có bất kỳ hành động tấn công nào nhằm vào Mỹ.\n\nIran, Nga và Nam Phi lên án cuộc tấn công, trong đó trợ lý Điện Kremlin Yuri Ushakov gọi đây là hành động gây hấn vô cớ. Ý bày tỏ lo ngại về nguy cơ khủng hoảng quốc tế. Trung Quốc chưa ra tuyên bố chính thức, nhưng Tân Hoa xã có bài xã luận chỉ trích Mỹ và kêu gọi dỡ bỏ cấm vận Cuba.\n\nNgoại trưởng Mỹ Marco Rubio cho biết mục tiêu là chương trình thiết bị không người lái của Cuba, vốn bị Washington coi là mối đe dọa an ninh. Theo hai quan chức quân sự Mỹ được đài CBS dẫn lời, chiến dịch có quy mô hạn chế, nhắm vào bốn khu nhà kho ở Havana từ bên ngoài không phận Cuba. Hiện Mỹ chưa có kế hoạch không kích thêm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "Havana",
+   "luật pháp quốc tế"
+  ],
+  "importance": 9,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/quoc-te-len-tieng-ve-cuoc-tap-kich-cua-my-vao-cuba-20261228173416622.htm",
+    "title_orig": "Quốc tế lên tiếng về cuộc tập kích của Mỹ vào Cuba"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+    "title_orig": "World reacts to US military attack on Cuba"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
+    "title_orig": "EN DIRECT, Cuba : Emmanuel Macron dénonce une « violation du droit international » et appelle les Etats-Unis à la « retenue »"
+   },
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDX3PZZVDXOXIE02NM.html?ref=rss",
+    "title_orig": "「国際法違反、強く非難する」 駐日キューバ大使、米軍攻撃を非難"
+   }
+  ],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": "Tuổi Trẻ, Dân Trí (Việt Nam) và Al Jazeera (Qatar) đều đặt trọng tâm vào phản ứng quốc tế; Dân Trí gọi sự việc là \"cuộc tập kích\", Al Jazeera gọi là \"tấn công quân sự của Mỹ\". Le Monde (Pháp) nhấn mạnh việc Tổng thống Emmanuel Macron tố cáo hành động \"vi phạm luật pháp quốc tế\" và kêu gọi Mỹ kiềm chế. Asahi Shimbun (Nhật Bản) đưa góc nhìn từ Cuba, với lời lên án mạnh mẽ của Đại sứ Cuba tại Nhật.",
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "f9bf375a2f6d987c",
+  "url": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-trien-khai-cac-du-an-duong-day-truyen-tai-tang-mua-dien-ve-mien-bac-nam-2027-100261228172914279.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T11:07:00+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Phó Thủ tướng: Nghiên cứu triển khai các dự án đường dây truyền tải, tăng mua điện về miền Bắc năm 2027",
+  "title_vi": "Phó Thủ tướng yêu cầu tính phương án tăng mua điện cho miền Bắc ngay năm 2027",
+  "summary_vi": "Ngày 28 tháng 12, Văn phòng Chính phủ thông báo kết luận của Phó Thủ tướng thường trực Phạm Gia Túc về các công trình nguồn điện và lưới điện trọng điểm. Một yêu cầu đáng chú ý là nghiên cứu triển khai ngay các đường dây truyền tải để tăng mua điện từ Lào và Trung Quốc về miền Bắc trong năm 2027.\n\nBộ Công Thương phải chịu trách nhiệm toàn diện trước Thủ tướng nếu chậm triển khai làm ảnh hưởng đến an ninh năng lượng. Bộ cũng phải báo cáo cơ chế phát triển nhanh hệ thống lưu trữ năng lượng trước ngày 15 tháng 1 năm 2027. Chính sách hỗ trợ hộ gia đình lắp điện mặt trời tự sản xuất, tự tiêu thụ cần ban hành chậm nhất trong tháng 1 năm 2027.\n\nBộ Tài chính được yêu cầu sớm hoàn tất đàm phán tín dụng cho Nhà máy Điện hạt nhân Ninh Thuận 1. Lãnh đạo các tỉnh, thành phố chịu trách nhiệm nếu dự án trong quy hoạch không được triển khai hoặc chậm vận hành. Nhà đầu tư cố tình chậm tiến độ sẽ bị xử lý nghiêm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Phạm Gia Túc",
+   "truyền tải điện",
+   "miền Bắc",
+   "Bộ Công Thương",
+   "điện hạt nhân Ninh Thuận"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/2752026tangcuongkiemtracacthietbidientaitrambienap500kv6-20260604153922091-17984531807531685505255-100-0-1440-2560-crop-17984531990331098192995.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/2752026tangcuongkiemtracacthietbidientaitrambienap500kv6-20260604153922091-17984531807531685505255-100-0-1440-2560-crop-17984531990331098192995.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "ec8493207b141fda",
   "url": "https://tass.com/politics/2242169",
   "source_id": "tass",
@@ -183,6 +854,33 @@
   "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497565.jpg",
   "image_by": null,
   "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "88ba45cc9ee27819",
+  "url": "https://znews.vn/sep-acv-noi-ve-thoi-diem-co-the-khai-thac-san-bay-long-thanh-post1706588.html",
+  "source_id": "znews-kd",
+  "published_at": "2026-12-28T11:05:09+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Sếp ACV nói về thời điểm có thể khai thác sân bay Long Thành",
+  "title_vi": "ACV đề xuất chuyển toàn bộ khai thác sang sân bay Long Thành từ cuối năm 2027",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, tại đại hội cổ đông bất thường, lãnh đạo Tổng công ty Cảng hàng không Việt Nam, viết tắt là ACV, cho biết đã trình Chính phủ phương án chuyển toàn bộ hoạt động khai thác sang sân bay Long Thành từ cuối năm 2027. Thời điểm này trùng với lúc bắt đầu lịch bay mùa đông. Các hãng bay cần khoảng 6 đến 12 tháng chuẩn bị, trong đó hãng nội địa dự kiến chuyển trước, hãng quốc tế chuyển sau.\n\nTại đại hội, ACV cũng cho biết Bamboo Airways đang nợ doanh nghiệp 2.936 tỷ đồng và đã bị khởi kiện ra tòa án ở Gia Lai. Hãng bay này từng đề xuất Chính phủ xem xét miễn tối đa 2.000 tỷ đồng nợ. ACV nói không có căn cứ và không đủ thẩm quyền để miễn nợ, nên vẫn tiếp tục vụ kiện.",
+  "category": "kinh-te",
+  "keywords": [
+   "sân bay Long Thành",
+   "ACV",
+   "Bamboo Airways",
+   "hàng không"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://photo.znews.vn/w1250/Uploaded/mrndcqjwq/2026_11_19/longthanh_znews_62.JPG",
+  "image_by": null,
+  "image_small": "https://photo.znews.vn/w660/Uploaded/mrndcqjwq/2026_11_19/longthanh_znews_62.JPG",
   "publisher": null,
   "brief": false
  },
@@ -246,7 +944,13 @@
    "Ban Chính sách, chiến lược Trung ương"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/tong-bi-thu-chu-tich-nuoc-to-lam-xay-dung-tu-chu-chien-luoc-bang-ban-linh-giu-vung-muc-tieu-va-nang-luc-thich-ung-487080.html",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng tự chủ chiến lược bằng bản lĩnh giữ vững mục tiêu và năng lực thích ứng"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -815,7 +1519,13 @@
    "Mekong – Lan Thương"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-487065.html",
+    "title_orig": "Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -990,6 +1700,33 @@
   "brief": false
  },
  {
+  "id": "ad8fdbe46cfefd74",
+  "url": "https://vneconomy.vn/nhap-sieu-tro-lai-sau-5-ky-xuat-sieu-lien-tiep.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-28T09:47:35+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Nhập siêu trở lại sau 5 kỳ xuất siêu liên tiếp",
+  "title_vi": "Việt Nam nhập siêu trở lại sau 5 kỳ xuất siêu liên tiếp",
+  "summary_vi": "Trong nửa đầu tháng 12 năm 2026, từ ngày 1 đến ngày 15, Việt Nam nhập siêu gần 995 triệu USD, chấm dứt chuỗi 5 kỳ xuất siêu liên tiếp. Theo số liệu sơ bộ của Cục Hải quan, xuất khẩu đạt gần 31,86 tỷ USD, tăng 6,48% so với nửa đầu tháng 11. Nhập khẩu khoảng 32,85 tỷ USD, tăng tới 11,06%, trong đó khí đốt hóa lỏng tăng mạnh nhất, thêm hơn 1 tỷ USD.\n\nKhu vực doanh nghiệp có vốn đầu tư nước ngoài xuất siêu khoảng 2,98 tỷ USD và chiếm gần 84,4% kim ngạch xuất khẩu cả nước. Ngược lại, doanh nghiệp trong nước nhập siêu gần 3,98 tỷ USD. Chênh lệch này cho thấy xuất khẩu vẫn phụ thuộc đáng kể vào khối vốn ngoại.",
+  "category": "kinh-te",
+  "keywords": [
+   "nhập siêu",
+   "xuất nhập khẩu",
+   "doanh nghiệp FDI",
+   "Cục Hải quan"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/b76bc718f24748df9a217469ae092c95-147062.jpg?w=1200&h=630&mode=crop",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "3dc8bb67f32a05b2",
   "url": "https://thanhnien.vn/thu-truong-ngoai-giao-cuba-len-tieng-185261228162420337.htm",
   "source_id": "thanhnien",
@@ -1053,6 +1790,34 @@
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": "Thanh Niên (Việt Nam) tổng hợp phản ứng của các nhà ngoại giao Cuba, đồng thời nêu cả phát biểu từ phía chính quyền Mỹ và các nghị sĩ Mỹ phản đối. Theo tiêu đề, TASS (Nga) nhấn mạnh quan điểm của Cuba rằng cuộc tấn công vi phạm luật pháp quốc tế. TRT World (Thổ Nhĩ Kỳ) làm nổi bật lời đại sứ Cuba tại Tây Ban Nha gọi vụ tấn công là \"hoàn toàn tội ác và bất hợp pháp\". El País (Tây Ban Nha) nêu việc chính phủ Cuba lên án, kèm khẩu hiệu \"Tổ quốc hay là chết\".",
   "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "935f9e3bca2395f5",
+  "url": "https://vneconomy.vn/ba-yeu-to-giup-ty-gia-ha-nhiet-truoc-tet-nguyen-dan.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-28T09:44:52+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Ba yếu tố giúp tỷ giá hạ nhiệt trước Tết Nguyên đán",
+  "title_vi": "Ba yếu tố được kỳ vọng giúp tỷ giá hạ nhiệt trước Tết Nguyên đán",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, tỷ giá USD/VND trên thị trường liên ngân hàng ở mức 25.892 đồng, giảm 1,01% so với một tuần trước, dù đồng USD trên thế giới vẫn mạnh lên. Cùng ngày, Ngân hàng Nhà nước giữ tỷ giá trung tâm ở 25.696 đồng một USD. Giá mua, bán USD tại các ngân hàng thương mại phổ biến giảm 20 đến 30 đồng so với phiên trước.\n\nGiới phân tích kỳ vọng tỷ giá tiếp tục hạ trước Tết Nguyên đán 2027 nhờ ba yếu tố. Đó là kiều hối tăng theo mùa, lãi suất tiền đồng cao hơn đáng kể so với USD, và doanh nghiệp đổi ngoại tệ để chi trả lương, thưởng cuối năm. Dữ liệu do Techcombank tổng hợp cũng cho thấy tỷ giá thường đi ngang hoặc giảm vào dịp cận Tết.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ giá USD/VND",
+   "Ngân hàng Nhà nước",
+   "kiều hối",
+   "lãi suất",
+   "Tết Nguyên đán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://premedia.vneconomy.vn/files/uploads/2026/09/11/ece3a2455734436c99a894f75beb0276-118250.jpg?w=1200&h=630&mode=crop",
   "image_by": null,
   "image_small": null,
   "publisher": null,
@@ -1139,6 +1904,33 @@
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
   "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "918122a9db97f648",
+  "url": "https://vneconomy.vn/sap-sua-doi-quy-dinh-can-thiep-thi-truong-bang-ngoai-te.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-28T09:38:14+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Sắp sửa đổi quy định can thiệp thị trường bằng ngoại tệ",
+  "title_vi": "Ngân hàng Nhà nước lấy ý kiến sửa quy định can thiệp thị trường ngoại tệ, vàng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Ngân hàng Nhà nước đang lấy ý kiến dự thảo thông tư về quản lý dự trữ ngoại hối nhà nước, thay thế Thông tư số 01 năm 2014. Dự thảo sửa đổi một số quy định về Quỹ bình ổn tỷ giá và quản lý thị trường vàng, hoạt động can thiệp thị trường, cách xác định tỷ giá và giá vàng quy đổi. Hạn mức của quỹ sẽ được điều chỉnh khi cần thiết, không theo định kỳ.\n\nCác hình thức can thiệp bằng ngoại tệ được giữ nguyên, gồm mua bán giao ngay, kỳ hạn, quyền chọn, hoán đổi và hình thức khác được phê duyệt. Với thị trường vàng, Ngân hàng Nhà nước vẫn có thể mua, bán hoặc hoán đổi vàng với đồng Việt Nam. Dự thảo cũng bỏ quy định về cơ sở xây dựng phương án can thiệp thị trường trong nước.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Nhà nước",
+   "dự trữ ngoại hối",
+   "tỷ giá",
+   "thị trường vàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://premedia.vneconomy.vn/files/uploads/2026/09/10/a73131f2dd4546c0810553b1b0e29b29-118074.jpg?w=1200&h=630&mode=crop",
   "image_by": null,
   "image_small": null,
   "publisher": null,
@@ -1460,6 +2252,16 @@
     "source_id": "tienphong-kt",
     "url": "https://tienphong.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-post1907126.tpo",
     "title_orig": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam"
+   },
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-post1706604.html",
+    "title_orig": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên"
+   },
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/san-giao-dich-tai-san-ma-hoa-viet-nam-dau-tien-duoc-cap-phep.htm",
+    "title_orig": "Sàn giao dịch tài sản mã hóa Việt Nam đầu tiên được cấp phép"
    }
   ],
   "focus": false,
@@ -1576,7 +2378,24 @@
    "Cuba"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+    "title_orig": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite"
+   },
+   {
+    "source_id": "giavang-vn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUQxT3RrNG1jdmFZQzYwd0pRdGpqV094MlpMMkpnUTJVUXVDYWxXUjlnbWpuVVFiYzI0bzZLd1IwbzR3aTJxMk5VS1puWDdZSUdLcTNnZEozYnVOaWNDdDMza0J1Y01FaFpfSjVkR09wWm5laXVxX1BSN0trdWNleWNxQWZmUnptT3hJLUFGRExWOHNnT09tZGttYzA?oc=5",
+    "title_orig": "Giá vàng, USD và euro đồng loạt giảm phiên đầu tuần",
+    "publisher": "Báo và Phát thanh Truyền hình Hà Nội"
+   },
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/chung-khoan-my-do-lua-post1706603.html",
+    "title_orig": "Chứng khoán Mỹ 'đỏ lửa'"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -1987,6 +2806,11 @@
     "source_id": "tuoitre",
     "url": "https://tuoitre.vn/70-co-phieu-giam-san-trong-ngay-dau-hose-phan-bang-vn-index-giam-hon-16-diem-100261228153326291.htm",
     "title_orig": "70 cổ phiếu giảm sàn trong ngày đầu HoSE phân bảng, VN-Index giảm hơn 16 điểm"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/vn-index-giam-hon-16-diem-100261228163100413.htm",
+    "title_orig": "VN-Index giảm hơn 16 điểm"
    }
   ],
   "focus": false,
@@ -3436,6 +4260,33 @@
   "publisher": null
  },
  {
+  "id": "b7101282998a802a",
+  "url": "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
+  "source_id": "vnexpress",
+  "published_at": "2026-12-28T06:38:39+00:00",
+  "fetched_at": "2026-12-28T12:27:32.045437+00:00",
+  "title_orig": "Hơn một phần tư cổ phiếu Bảng chính HoSE dưới mệnh giá",
+  "title_vi": "Hơn 1/4 cổ phiếu Bảng chính HoSE có giá dưới mệnh giá",
+  "summary_vi": "Từ ngày 28 tháng 12 năm 2026, Sở Giao dịch Chứng khoán TP HCM (HoSE) chia 712 cổ phiếu thành Bảng chính gồm 153 mã và Bảng tiêu chuẩn gồm 559 mã. Theo thống kê của VnExpress, 42 mã Bảng chính, tương đương 27%, có giá đóng cửa dưới mệnh giá 10.000 đồng, thấp nhất là HQC với 1.580 đồng.\n\nNguyên nhân là tiêu chí phân bảng dựa vào vốn điều lệ, sở hữu nước ngoài, tỷ lệ cổ phiếu tự do chuyển nhượng và tình trạng giao dịch, không xét thị giá, vốn hóa hay lợi nhuận. Sở Giao dịch Chứng khoán Việt Nam lưu ý việc vào Bảng chính không phải khuyến nghị mua. Cơ quan này để ngỏ khả năng bổ sung tiêu chí về vốn hóa, tài chính và quản trị.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HoSE",
+   "Bảng chính",
+   "cổ phiếu",
+   "chứng khoán"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm1-wm1-233a7811-1798429872-1171-1798430192.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IxsYzPKRKjVujszDLef6DA",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "b9e276ce140540f2",
   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
   "source_id": "aljazeera",
@@ -3488,6 +4339,16 @@
     "source_id": "vnexpress-tg",
     "url": "https://vnexpress.net/thu-tuong-de-xuat-3-dinh-huong-tai-hoi-nghi-cap-cao-mekong-lan-thuong-5161036.html",
     "title_orig": "Thủ tướng đề xuất 3 định hướng tại hội nghị cấp cao Mekong - Lan Thương"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/thu-tuong-le-minh-hung-de-xuat-chuoi-cung-ung-nong-san-chat-luong-cao-giua-5-nuoc-asean-va-trung-quoc-100261228171041751.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng đề xuất chuỗi cung ứng nông sản chất lượng cao giữa 5 nước ASEAN và Trung Quốc"
+   },
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/nang-tam-lien-ket-kinh-te-kien-tao-dong-luc-phat-trien-moi-cho-hop-tac-mekong-lan-thuong.htm",
+    "title_orig": "Nâng tầm liên kết kinh tế, kiến tạo động lực phát triển mới cho hợp tác Mekong - Lan Thương"
    }
   ],
   "focus": false,
@@ -3706,6 +4567,11 @@
     "source_id": "znews-kd",
     "url": "https://znews.vn/gia-vang-trong-nuoc-mat-ca-trieu-dong-sau-mot-dem-post1706446.html",
     "title_orig": "Giá vàng trong nước mất cả triệu đồng sau một đêm"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-vang-nhan-trang-suc-pnj-giam-xuong-duoi-130-trieu-dong-luong-185261228182722697.htm",
+    "title_orig": "Giá vàng nhẫn, trang sức PNJ giảm xuống dưới 130 triệu đồng/lượng"
    }
   ],
   "focus": false,
@@ -3775,6 +4641,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/ban-giao-ho-so-vi-pham-cua-4-to-chuc-quan-trac-cho-cong-an-ha-noi-tphcm-20261228155946593.htm",
     "title_orig": "Bàn giao hồ sơ vi phạm của 4 tổ chức quan trắc cho Công an Hà Nội, TPHCM"
+   },
+   {
+    "source_id": "vnexpress",
+    "url": "https://vnexpress.net/thanh-tra-chinh-phu-kien-nghi-khoi-to-sai-pham-tai-9-don-vi-quan-trac-moi-truong-5161024.html",
+    "title_orig": "Thanh tra Chính phủ kiến nghị khởi tố sai phạm tại 9 đơn vị quan trắc môi trường"
    }
   ],
   "focus": false,
@@ -4428,6 +5299,11 @@
     "source_id": "tbs",
     "url": "https://www.tbsnews.net/worldbiz/usa/trump-calls-taiwan-part-china-social-media-post-1645101",
     "title_orig": "Trump calls Taiwan part of China in social media post"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss",
+    "title_orig": "Donald Trump bezeichnet Taiwan als Teil von China"
    }
   ],
   "focus": false,
@@ -5985,6 +6861,11 @@
     "source_id": "congthuong",
     "url": "https://congthuong.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tiep-tuc-nang-tam-nhan-thuc-xay-dung-dang-hoan-thien-the-che-va-to-chuc-thuc-hien-487037.html",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tiếp tục nâng tầm nhận thức xây dựng Đảng, hoàn thiện thể chế và tổ chức thực hiện"
+   },
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/hoan-thien-the-che-va-tao-dot-pha-thuc-chat-trong-cong-tac-can-bo-trong-dung-nhan-tai.htm",
+    "title_orig": "Hoàn thiện thể chế và tạo đột phá thực chất trong công tác cán bộ, trọng dụng nhân tài"
    }
   ],
   "focus": false,
@@ -6084,6 +6965,11 @@
     "source_id": "trtworld",
     "url": "https://www.trtworld.com/article/2e8846189568",
     "title_orig": "Hasina's border appearance: Testing the waters or a genuine bid to return to Bangladesh?"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
    }
   ],
   "focus": false,
