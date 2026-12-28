@@ -1,5 +1,391 @@
 [
  {
+  "id": "ef816b55a810453f",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1dCeHhzNDZ1YjJneXBkTEFOXzFqX1Vrdmc0NWs3SW1hRlhKbzlKenBSNm42STlOb0FtcWRacXBySUdFdlFudWp2azc1dzZHTlpuX0F6NlJucWZzcUNpRnZzTkNRb1djRXk2dDNzMkhCM09GZUxtRGhuaVpsWmtsUThNZzRSZjFJMXl3TzZlc1ZHVkMwR1N3QUlNQ3ZNbW5pcGtjMGloRHp0LWFtOFQ2dUdfOXRoT3dLVU91Snpn?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-28T03:19:29+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 28/12: Thế giới giảm, xăng E10 ở mức thấp",
+  "title_vi": "Giá xăng dầu ngày 28/12: Thế giới giảm, xăng E10 ở mức thấp",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, giá xăng dầu thế giới giảm, còn xăng E10 đang ở mức thấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "giá dầu thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tin tức 24h"
+ },
+ {
+  "id": "f171117fc0e2ea17",
+  "url": "https://www.vietnamplus.vn/gia-dau-ha-nhiet-truoc-nhung-dien-bien-moi-tai-trung-dong-post1157070.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T03:19:17+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Giá dầu hạ nhiệt trước những diễn biến mới tại Trung Đông",
+  "title_vi": "Giá dầu hạ nhiệt trước những diễn biến mới tại Trung Đông",
+  "summary_vi": "Sáng 28 tháng 12, tại thị trường châu Á, dầu Brent giao tháng 2/2027 có lúc giảm 1%, còn 89,86 USD mỗi thùng, còn dầu WTI của Mỹ giảm 0,9%, còn 80,24 USD. Tổng thống Mỹ Donald Trump cho biết ông đang tập trung vào tác động kinh tế đối với Iran, trong khi các vụ tấn công tàu chở dầu vẫn tiếp diễn. Ngoại trưởng Iran Abbas Araghchi tuyên bố hiện không có đàm phán nghiêm túc nào với Mỹ và eo biển Hormuz sẽ chưa mở lại nếu yêu cầu của Iran không được đáp ứng. Đà phục hồi nguồn cung và dự báo dư thừa dầu trong năm tới đang hạn chế đà tăng giá.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "dầu Brent",
+   "Iran",
+   "eo biển Hormuz",
+   "Donald Trump"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+    "title_orig": "Oil falls as US push for direct talks with Iran reduces Middle East tensions"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtkLKM_j8cd2c--e7enYlxj_Q0v6dWdbB8iWSkOoQRzOcEXQ0oAj1oaH4yK2UQayow/ttxvn_dau-brent-0211.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_RprjcyyA-7mGkOvjkhuFU2WLfhbTmsXSAMGBuUNrhFtydwZM/ttxvn_dau-brent-0211.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "6ead8cc5cf256760",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-cap-cao-hop-tac-mekong-lan-thuong-lan-thu-5-tai-que-lam-post1157071.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T03:19:09+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng tham dự Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mekong-Lan Thương lần thứ 5 tại Quế Lâm",
+  "title_vi": "Thủ tướng Lê Minh Hưng dự Hội nghị cấp cao Mekong – Lan Thương lần thứ 5 tại Quế Lâm",
+  "summary_vi": "Sáng 28 tháng 12, Thủ tướng Lê Minh Hưng tham dự và phát biểu tại Phiên họp toàn thể Hội nghị cấp cao Hợp tác Mekong – Lan Thương lần thứ 5. Hội nghị diễn ra tại thành phố Quế Lâm, Khu tự trị dân tộc Choang Quảng Tây, Trung Quốc.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Mekong – Lan Thương",
+   "Quế Lâm",
+   "Trung Quốc"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHi97qV76vXBF2Tytl9kSyJFqk-6N0M0uBb5o3L6x2WcM3ZS4j2CCb7taByFjzlK4PiJbN2jq6mDbp5ETJ3hXgudcb7xKjJy6HbXkZ2Gqn8wIYX2sx0Lw3_3hsiN0qWlRvA/ttxvn_thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-mlc.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb90D4KvN7DHRiX3FPVpPxYNv_Z5FahKe_u28T3eHPlNk1ST5jvroO8Beb75MWmUAlytK62_SV89-sOyCNb8HsJAhofi5K7zD2oiVw7mMkT8s/ttxvn_thu-tuong-le-minh-hung-tham-du-phien-hop-toan-the-hoi-nghi-mlc.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "d926179aeffb9840",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTVRWRlZZdlk4djhvazJMYWF1WjlUTU42ZHJ1Z21DcURETGhsWHVjYVpNOERoNnBTSkdLc1hkTEhfcDZPZVJoSmJOQVFtQV9PNzgtUFpEeDdzNHE4a3dmYWx5bTZJZmVkLU9VMnlrLV94RXBnaHhRMFZzdFdnUXNKZ1U3UmMwYm9PRWpZSDdNMzZuNFE1ODNLWUlzOHVWUnhzRElFelNiY1hjQ2hFLWlPa0o0QnZ6aEVTVURDRXFXQVctemZHN3lsUC1lUzMtTXl0Z0Rvby1XUjNZaVdxTU52c2M3cGd0QUE?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-28T03:09:00+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Hezbollah supporters mourn military chief killed in Israeli strike",
+  "title_vi": "Người ủng hộ Hezbollah để tang chỉ huy quân sự thiệt mạng trong đòn không kích của Israel",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của đài CNN, những người ủng hộ Hezbollah đang để tang chỉ huy quân sự của lực lượng này, người đã thiệt mạng trong một đòn tấn công của Israel.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hezbollah",
+   "Israel",
+   "chỉ huy quân sự"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Xung đột Israel – Hezbollah",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "1f8549fd19131835",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-28T03:01:31+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Indian shares likely to open higher on steady oil",
+  "title_vi": "Chứng khoán Ấn Độ được dự báo mở cửa tăng nhờ giá dầu ổn định",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, cổ phiếu Ấn Độ nhiều khả năng mở cửa tăng điểm trong bối cảnh giá dầu ổn định.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán Ấn Độ",
+   "giá dầu"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c313c7dc644aec06",
+  "url": "https://www.vietnamplus.vn/gia-vang-sjc-giam-toi-11-trieu-dong-moi-luong-phien-dau-tuan-post1157057.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T03:00:47+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Giá vàng SJC giảm tới 1,1 triệu đồng mỗi lượng phiên đầu tuần",
+  "title_vi": "Giá vàng SJC giảm tới 1,1 triệu đồng mỗi lượng phiên đầu tuần",
+  "summary_vi": "Sáng 28 tháng 12, giá vàng miếng SJC tại Công ty Vàng bạc Đá quý Sài Gòn, Doji và Phú Quý cùng giảm 1,1 triệu đồng mỗi lượng, còn 130,4 triệu đồng chiều mua vào và 134,4 triệu đồng chiều bán ra. Vàng thế giới dao động quanh 3.608 USD mỗi ounce, quy đổi thấp hơn vàng SJC khoảng 20,9 triệu đồng mỗi lượng. Cùng ngày, Ngân hàng Nhà nước giảm tỷ giá trung tâm 5 đồng, xuống 25.696 đồng một USD.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "tỷ giá USD",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/gia-vang-the-gioi-trong-nuoc-dong-loat-di-xuong-20261228091409517.htm",
+    "title_orig": "Giá vàng thế giới, trong nước đồng loạt đi xuống"
+   },
+   {
+    "source_id": "giavang-vn",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeUE5NVRKaDllMFZmSDMyR2VuYWFOSU5yZEVmREdGYm9QdkVpTzFJVUFRU2JHLU1hUG81OTdRQjJUX0YzM1ZCYVA3cV9DdnEwWGhEeTlPRXJCclFnbE42SHBVcWZZNExuQmRCbnJ5Rl8xTWhXelhmSWNHYVdhdm1fdTVLYUpTZzdOWllVTEVtVzczdEh0NGUzV1VuSnd6NHJpWGc?oc=5",
+    "title_orig": "Giá vàng hôm nay 28.12.2026: Giảm về mức thấp nhất trong năm",
+    "publisher": "Báo Thanh Niên"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+    "title_orig": "Gold slips as firm dollar, Fed rate-hike bets weigh"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo đều đưa tin vàng đi xuống nhưng nhấn mạnh khác nhau. VietnamPlus tập trung vào mức giảm tới 1,1 triệu đồng mỗi lượng của vàng SJC, còn Dân Trí nêu việc giá thế giới và trong nước cùng giảm. Báo Thanh Niên nhấn mạnh giá đã về mức thấp nhất trong năm. Reuters (Anh) nhìn từ thị trường quốc tế, gắn đà giảm với đồng USD mạnh và kỳ vọng Cục Dự trữ Liên bang Mỹ tăng lãi suất.",
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhvye77pvJl5yhzOsso5MWqobnJ-yGt0I6Xkk6NcnrY9_DL9zRfMmSbA91KxSNxnwD6XVEoYoQu7t_Y47qhz5Oc/screenshot-2025-02-11-161913.png.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/ZVGEpksth7og6ErJ-RWw1U8PXwJy9OLZPC5NFWLs5YD6aFWSrEl_S7CDPmx_4xB4eTs_ndK8HzQ5lHe5GwI8JA/screenshot-2025-02-11-161913.png.avif",
+  "publisher": null
+ },
+ {
+  "id": "d3cb94f3180f2584",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-toan-quoc-trien-khai-nhiem-vu-to-chuc-xay-dung-dang-nam-2027-post1157062.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T02:59:13+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước dự hội nghị toàn quốc triển khai nhiệm vụ tổ chức xây dựng Đảng năm 2027",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước dự hội nghị toàn quốc về công tác tổ chức xây dựng Đảng",
+  "summary_vi": "Sáng 28 tháng 12 năm 2026, tại Trụ sở Trung ương Đảng, Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị toàn quốc tổng kết công tác tổ chức xây dựng Đảng năm 2026 và triển khai nhiệm vụ năm 2027. Hội nghị được tổ chức trực tiếp kết hợp trực tuyến với các địa phương.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "xây dựng Đảng",
+   "hội nghị toàn quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrsJxPCYvFRDiKcNrbeW--CaxfGSdP389nYQiMYmoHTUx17wRtS20pz7J26Nii2HUMouqvJMo0P16zfsNQbke_oTO68Kok39VxEegRpLRCZeeA/ttxvn_2812-tong-bi-thu-chu-tich-nuoc-hoi-nghi-xay-dung-dang-1.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2FifKRIOSDKE7TfL3qip-oVV-cjRf-TSVPgKCwc7_BBQAlwrXTtjIR3SPVj4ddlEgLr3Bzo9mAT-pe2IBVKSqMyESaTFYDZHaY3Utrx8LREY/ttxvn_2812-tong-bi-thu-chu-tich-nuoc-hoi-nghi-xay-dung-dang-1.jpg.avif",
+  "publisher": null
+ },
+ {
+  "id": "c71f07238352441f",
+  "url": "https://dantri.com.vn/suc-khoe/benh-vien-nguyen-tri-phuong-cap-nhat-tinh-hinh-sau-su-co-an-ninh-mang-20261228005512945.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T02:56:37+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Bệnh viện Nguyễn Tri Phương cập nhật tình hình sau sự cố an ninh mạng",
+  "title_vi": "Bệnh viện Nguyễn Tri Phương cập nhật tình hình sau sự cố bị mã độc tấn công",
+  "summary_vi": "Tối 27 tháng 12, Bệnh viện Nguyễn Tri Phương ở Thành phố Hồ Chí Minh cho biết chưa ghi nhận dấu hiệu mất dữ liệu hay đánh cắp dữ liệu sau sự cố trong hai ngày 24 và 25 tháng 12. Trước đó, mã độc đã xâm nhập phần mềm quản lý bệnh viện vào ngày 24 tháng 12, có lúc bệnh viện phải tạm ngưng nhận bệnh nhân ngoại trú mới. Hiện phần mềm khám chữa bệnh đã hoạt động ổn định trở lại và bệnh viện tiếp tục giám sát hệ thống.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bệnh viện Nguyễn Tri Phương",
+   "mã độc",
+   "an ninh mạng",
+   "TP Hồ Chí Minh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "d0d6eed5cd7e5ff8",
+  "url": "https://tass.com/world/2241791",
+  "source_id": "tass",
+  "published_at": "2026-12-28T02:52:01+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "UKMTO reports attack on tanker in Strait of Hormuz",
+  "title_vi": "Tàu chở dầu bị tấn công tại eo biển Hormuz",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Cơ quan Điều hành Thương mại Hàng hải Anh (UKMTO) cho biết một tàu chở dầu bị vật thể không xác định bắn trúng khi đi qua eo biển Hormuz về phía Vịnh Ba Tư. Vị trí xảy ra sự việc cách Khasab, Oman, 18 hải lý về phía đông bắc. Toàn bộ thủy thủ đoàn an toàn; tên tàu và cảng đăng ký chưa được công bố.",
+  "category": "the-gioi",
+  "keywords": [
+   "eo biển Hormuz",
+   "tàu chở dầu",
+   "UKMTO",
+   "Oman"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c807d2a820c1d598",
+  "url": "https://dantri.com.vn/lao-dong-viec-lam/ai-thu-hep-co-hoi-viec-lam-dau-doi-voi-nguoi-tre-20261224195944313.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T02:49:00+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "AI thu hẹp cơ hội việc làm đầu đời với người trẻ",
+  "title_vi": "AI thu hẹp cơ hội việc làm đầu đời của người trẻ",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Diễn đàn Kinh tế Thế giới cho biết trí tuệ nhân tạo đang thay đổi cách doanh nghiệp tuyển dụng, khiến nhiều công việc vốn dành cho sinh viên mới tốt nghiệp dần biến mất. Một nghiên cứu của Đại học Stanford công bố hồi tháng 6 cho thấy ở các ngành chịu ảnh hưởng lớn từ AI, tỷ lệ việc làm của người Mỹ từ 22 đến 25 tuổi thấp hơn 19% so với mức dự kiến. Sự chênh lệch này không xuất hiện ở nhóm lao động giàu kinh nghiệm.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "việc làm",
+   "người trẻ",
+   "Diễn đàn Kinh tế Thế giới"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "01a804c278f9d424",
+  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-28T02:47:31+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+  "title_vi": "Singapore là nước đầu tiên truy tố công ty Megaspeed trong bê bối chip Nvidia",
+  "summary_vi": "Ngày 28 tháng 12, Singapore đưa ra hai cáo buộc hình sự đối với Megaspeed, công ty công nghệ nằm ở tâm điểm bê bối của Nvidia, theo một luật nhằm chống rửa tiền. Đây là nước đầu tiên trên thế giới truy tố công ty này, vốn bị nghi giúp chuyển chip tiên tiến sang Trung Quốc và cũng đang bị Mỹ điều tra. Megaspeed gây chú ý từ tháng 10, khi lộ ra việc Giám đốc điều hành Nvidia Jensen Huang có quan hệ tình cảm với một cựu lãnh đạo công ty này, người bị nghi là gián điệp Trung Quốc, điều Bắc Kinh đã bác bỏ. Tòa đồng ý hoãn phiên xử tám tuần; nếu bị kết tội, công ty có thể bị phạt tới 1 triệu đô la Singapore hoặc gấp đôi giá trị tài sản phạm tội nếu mức này cao hơn.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Singapore",
+   "Megaspeed",
+   "Nvidia",
+   "Jensen Huang",
+   "chip AI"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Bê bối Jensen Huang",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "5e23d85fe1d8d02c",
+  "url": "https://vtv.vn/canh-bao-ngo-doc-thuoc-diet-chuot-nghi-chua-fluoroacetate-100261227232632982.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T02:47:00+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Cảnh báo ngộ độc thuốc diệt chuột nghi chứa fluoroacetate",
+  "title_vi": "Cảnh báo ngộ độc thuốc diệt chuột nghi chứa fluoroacetate",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Bệnh viện Nhi đồng Thành phố ở Thành phố Hồ Chí Minh vừa điều trị một bé gái 13 tuổi quê An Giang bị ngộ độc do uống thuốc diệt chuột mua trên mạng, nghi chứa fluoroacetate. Trẻ phải thở máy, thay huyết tương và đã cải thiện sau gần 2 tuần điều trị tích cực. Đây là chất có độc tính cao, hiện chưa có thuốc giải độc đặc hiệu được chấp nhận rộng rãi.",
+  "category": "suc-khoe",
+  "keywords": [
+   "ngộ độc",
+   "thuốc diệt chuột",
+   "fluoroacetate",
+   "Bệnh viện Nhi đồng Thành phố",
+   "An Giang"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/27/thuoc-diet-chuot-61041242332758163049810-59907758880060631555513.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/27/thuoc-diet-chuot-61041242332758163049810-59907758880060631555513.jpg",
+  "publisher": null
+ },
+ {
+  "id": "02a895151a457d32",
+  "url": "https://tass.com/politics/2241787",
+  "source_id": "tass",
+  "published_at": "2026-12-28T02:43:00+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Russia sees talks as one means of achieving special operation goals — Lavrov",
+  "title_vi": "Ngoại trưởng Lavrov: Đàm phán là một trong các phương tiện để Nga đạt mục tiêu chiến dịch quân sự",
+  "summary_vi": "Theo tin hãng TASS đăng ngày 28 tháng 12, Ngoại trưởng Nga Sergey Lavrov cho biết đàm phán về Ukraine không phải là mục đích tự thân, mà là một trong các phương tiện để đạt mục tiêu của cái mà Nga gọi là chiến dịch quân sự đặc biệt. Đàm phán hiện theo thể thức ba bên gồm Nga, Mỹ và Ukraine. Thứ trưởng Ngoại giao Nga Sergey Ryabkov trước đó cho biết chưa có tiến triển đáng kể và chưa rõ thời điểm vòng đàm phán mới.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sergey Lavrov",
+   "Nga",
+   "Ukraine",
+   "đàm phán",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "65b2ac985c7508ea",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt?oc=5",
+  "source_id": "reuters-energy",
+  "published_at": "2026-12-28T02:33:51+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency",
+  "title_vi": "Petroecuador nối lại xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau tình huống khẩn cấp",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, công ty dầu khí nhà nước Petroecuador của Ecuador đã nối lại việc xuất khẩu dầu thô từ nhà máy lọc dầu Esmeraldas sau một tình huống khẩn cấp.",
+  "category": "kinh-te",
+  "keywords": [
+   "Petroecuador",
+   "Ecuador",
+   "dầu thô",
+   "Esmeraldas"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "842b07ad9dca7dde",
   "url": "https://thanhnien.vn/viet-nam-don-24-trieu-luot-khach-quoc-te-cao-nhat-tu-truoc-toi-nay-185261228091912006.htm",
   "source_id": "thanhnien",
@@ -75,6 +461,32 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/phoi-canh-nut-giao-vanh-dai-3-voi-cao-toc-tphcm-long-thanh-dau-giay-tro-1754906090032143996131-17691602931011128770097-0-6-360-582-crop-17984239920272130546932.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/phoi-canh-nut-giao-vanh-dai-3-voi-cao-toc-tphcm-long-thanh-dau-giay-tro-1754906090032143996131-17691602931011128770097-0-6-360-582-crop-17984239920272130546932.jpg",
+  "publisher": null
+ },
+ {
+  "id": "8f0135ba6e4f017c",
+  "url": "https://dantri.com.vn/the-gioi/xung-dot-nga-ukraine-se-dien-bien-ra-sao-trong-nam-2027-20261228090242585.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T02:16:13+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Xung đột Nga - Ukraine sẽ diễn biến ra sao trong năm 2027?",
+  "title_vi": "Xung đột Nga – Ukraine sẽ diễn biến ra sao trong năm 2027?",
+  "summary_vi": "Theo bài phân tích đăng ngày 28 tháng 12 trên báo Dân Trí, năm 2026 xung đột Nga – Ukraine chưa có bước ngoặt quân sự hay thỏa thuận hòa bình toàn diện. Theo nhóm phân tích Black Bird của Phần Lan, từ tháng 1 đến tháng 11, Nga kiểm soát thêm ròng khoảng 562 kilômét vuông, so với 4.232 kilômét vuông trong cả năm 2025. Bài viết nhận định triển vọng ngừng bắn trong năm 2027 vẫn còn, nhưng nguy cơ chiến sự kéo dài còn lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "đàm phán hòa bình",
+   "năm 2027"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null
  },
  {
@@ -159,6 +571,32 @@
   "image_by": null,
   "image_small": null,
   "publisher": "Báo Lào Cai điện tử"
+ },
+ {
+  "id": "06f687b9c50392d2",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-28T02:10:14+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "France's Mistral says security incident hit sandboxes",
+  "title_vi": "Công ty AI Mistral của Pháp cho biết sự cố an ninh ảnh hưởng đến môi trường thử nghiệm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, công ty trí tuệ nhân tạo Mistral của Pháp cho biết một sự cố an ninh đã ảnh hưởng đến các môi trường chạy thử cách ly của họ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Mistral",
+   "Pháp",
+   "sự cố an ninh",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
  },
  {
   "id": "ee42f6a67b526f3b",
@@ -630,6 +1068,32 @@
   "publisher": null
  },
  {
+  "id": "3e32eb51905f5ea4",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUlFlWGJKMUZJMFdKTVQxWFp0Y2FrdGwyaVdKTjZzZ0oyVm5JTFVYTDZQU096ZDNfLXRxQkhRZXFZUXhaVm0wYlZ5aENvcUVhTzVHOVJiNzBZV1NwM1hYNXU4RG9KV1dtZFdHaDBhUW5fbFlLLUlOVHRfUzdUTkpoLUJTbVE0VS03TzAxWURpV3lfVEk2MzNtVUgxVUJRa2RIcVZSOHVYT1RCejZTSG01SmU4c2h4WGlLc0JkSjE5Qjd4NG12Vnc?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-28T01:23:22+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
+  "title_vi": "Người dân Cuba bất an khi căng thẳng Mỹ – Cuba gia tăng gần bờ biển Havana",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của đài CNN, người dân Cuba đang cảm thấy bất an khi căng thẳng giữa Mỹ và Cuba gia tăng ở khu vực gần bờ biển Havana.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Havana",
+   "căng thẳng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "6160fe3f057065f2",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWV9TYjhaN3o4Z0sxeGF3US14STBiYWdONmNzdXVNU0gtZ2ExT244a2lrTmd6REZwZDFjQ0U5Z1dOV3VodHFVVlJJNGIwQ1FGeGR3QV9uOFcwSUNTY3V6R2FsMGd1N3pqM0NOSTlGQm9Fc2xSSE5udnplQzdLUVlNS0ZRVVo5NnE5LUxwV3JIMFpJTy1pUVhyOXdUMUxBVDRzYjdPNHhPTVZNdzBpb1hUV0hZZTN2YkE2Qlk0c2x5Wk4?oc=5",
   "source_id": "cnn",
@@ -836,6 +1300,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "title_orig": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」"
    }
   ],
   "focus": false,
@@ -873,6 +1342,11 @@
     "source_id": "kyodo",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Q0VzSXBkTk4xbHpSRHBOUEtkaFEyZ1VrbXZrdTl3UTY3LXp1anVFS0lYOEF1WS02RDdOT0FoNGFxWmNGdWNTRzQwTWdkbmt1NXU0XzA4d19pQQ?oc=5",
     "title_orig": "Japan executes man for mass murder of 19 at care home in 2016"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+    "title_orig": "Japan executes killer behind care centre mass murder of 19"
    }
   ],
   "focus": false,
@@ -916,6 +1390,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDW7VG2VDWUTFK01CM.html?ref=rss",
     "title_orig": "関文科相が辞任、政治資金パーティーで事実上の更迭 政権運営に影響"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+    "title_orig": "Japanese education minister resigns over fundraising scandal"
    }
   ],
   "focus": false,
@@ -953,6 +1432,38 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "3626f45afd0cb8d8",
+  "url": "https://tuoitre.vn/sap-het-nam-nguoi-benh-bao-hiem-y-te-co-phai-xin-lai-giay-chuyen-vien-1-nam-lan-100261227161534804.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T00:52:00+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Sắp hết năm, người bệnh bảo hiểm y tế có phải xin lại giấy chuyển viện 1 năm/lần?",
+  "title_vi": "Giấy chuyển viện bảo hiểm y tế một năm có hết hạn khi sang năm mới?",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, phiếu chuyển cơ sở khám chữa bệnh bảo hiểm y tế loại một năm được tính từ ngày ký, không theo năm dương lịch, nên không tự hết hạn khi sang năm mới. Theo Thông tư 01 năm 2025 của Bộ Y tế, loại phiếu này chỉ áp dụng cho các bệnh và trường hợp thuộc Phụ lục 3; phiếu chuyển thông thường chỉ có giá trị 10 ngày làm việc. Nếu phiếu hết hạn khi người bệnh đang trong đợt khám chữa bệnh, phiếu vẫn dùng được đến hết đợt điều trị đó.",
+  "category": "suc-khoe",
+  "keywords": [
+   "bảo hiểm y tế",
+   "giấy chuyển viện",
+   "Bộ Y tế",
+   "bệnh mạn tính"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/nguoi-benh-can-luu-y-gi-ve-giay-chuyen-vien-nam-2027-185261228092712734.htm",
+    "title_orig": "Người bệnh cần lưu ý gì về giấy chuyển viện năm 2027?"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/bhyt-xin-giay-edit-1798419377507919866569-265-0-1506-2371-crop-17984194543682052828787.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/bhyt-xin-giay-edit-1798419377507919866569-265-0-1506-2371-crop-17984194543682052828787.jpg",
   "publisher": null
  },
  {
@@ -1004,6 +1515,32 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c85d06283c500765",
+  "url": "https://tuoitre.vn/ha-tang-chien-luoc-tphcm-chao-2027-ky-6-be-tru-duong-sat-ben-thanh-can-gio-hien-ro-metro-so-2-tang-toc-lam-ga-ngam-100261227212822481.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T00:41:00+00:00",
+  "fetched_at": "2026-12-28T03:27:28.704069+00:00",
+  "title_orig": "Hạ tầng chiến lược TP.HCM chào 2027 - Kỳ 6: Bệ trụ đường sắt Bến Thành - Cần Giờ hiện rõ, metro số 2 tăng tốc làm ga ngầm",
+  "title_vi": "TP.HCM tăng tốc các dự án metro và đường sắt Bến Thành – Cần Giờ",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, TP.HCM đang đẩy nhanh thủ tục để khởi công thêm 5 tuyến metro trong năm 2027, hướng đến mạng lưới 255 km vào năm 2030. Tại metro số 2 đoạn Bến Thành – Tham Lương, rạng sáng 25 tháng 12, tổng thầu đã đổ xong tấm tường vây cuối cùng thuộc thân chính ga ngầm Phạm Văn Bạch. Trên công trường đường sắt tốc độ cao Bến Thành – Cần Giờ dài 54 km, các trụ cầu đã hiện rõ, dự kiến vận hành trong năm 2029. Tổng vốn sơ bộ của 8 dự án đường sắt đô thị ưu tiên hoàn thành vào năm 2030 khoảng 27,35 tỷ USD.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "metro",
+   "Bến Thành – Cần Giờ",
+   "đường sắt đô thị"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/27/dji202612271016360187d-17983898224391010780030-132-0-1728-3048-crop-17983899128902026400200.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/27/dji202612271016360187d-17983898224391010780030-132-0-1728-3048-crop-17983899128902026400200.jpg",
   "publisher": null
  },
  {
@@ -1350,6 +1887,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
     "title_orig": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Sheikh Hasina on her way to Bangladesh border — reports"
    }
   ],
   "focus": false,

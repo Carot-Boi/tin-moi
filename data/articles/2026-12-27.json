@@ -152,6 +152,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
     "title_orig": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "澤連斯基稱讚烏克蘭單靠國產彈道及巡航導彈襲擊俄羅斯"
    }
   ],
   "focus": false,
@@ -2530,7 +2535,13 @@
    "an ninh năng lượng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTlIYUg3R3dpWlhzZmJ4d0JlaHBIX1Zkb2pGOUJSM3VUYktPUXlmZmJQaGRkVldTOEt2YzBHTEJTWVhWc1pJTmJEUGRKd0FhQWZvc3lsT2hLemFrbHhqbGJsVVFxcjdQSDN0WGRuTlVxaFhYU01JczFTbXVhRUxYQlViemRpVGNKZU9GdDhOZi1mMzlQMlBlTHZLb2kxVzRoWFdrb2xJeTE2MHpy?oc=5",
+    "title_orig": "Petrovietnam Gas starts building $1.1 billion LNG terminal"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null,
@@ -5717,6 +5728,11 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQWc5ejk1eWd2VlJ6UGNwSHFXcHZ0ek5DMU9NRVNMTmd1bmlNNlVxLUtnV1RaYmx3T2t6OGVTVjVmZUxMcWtwaF9DLTRSSFBUWURqSzhmd1JmdmJXWUlNbkJnenIzdHFVY3NNM2R3aTItTnE5WnNkRkZFUHVINUNqYy1vejYzd3huRnR2Q3Y5TTRsb19scW5RMERINWFMTmhEbVRUM19qVFhnQlVrNk1tV1BJYW80TWFRaUFSTUhnaENzMHY4R1E?oc=5",
     "title_orig": "Giá xăng vừa đi lên, có thể tăng tiếp tới 3.000 đồng/lít nếu khôi phục thuế",
     "publisher": "Báo Dân trí"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/khoi-phuc-thue-gtgt-gia-xang-dau-co-the-tang-manh-tu-0-gio-ngay-112027-185261226183347906.htm",
+    "title_orig": "Khôi phục thuế GTGT, giá xăng dầu có thể tăng mạnh từ 0 giờ ngày 1.1.2027?"
    }
   ],
   "focus": true,
