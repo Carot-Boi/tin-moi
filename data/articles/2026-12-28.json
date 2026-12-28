@@ -104,6 +104,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2242473",
     "title_orig": "UN chief warns against another military confrontation amid US strikes on Cuba"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+    "title_orig": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht"
    }
   ],
   "focus": false,
@@ -1611,6 +1616,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
     "title_orig": "Damage and destruction at Cuban site after US strikes"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/phan-ung-sau-vu-my-tan-cong-cuba-185261228221635252.htm",
+    "title_orig": "Phản ứng sau vụ Mỹ tấn công Cuba"
    }
   ],
   "focus": false,
@@ -2644,6 +2654,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2242505",
     "title_orig": "Democratic Congress members to hold emergency meeting on Cuba — WSJ"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnlvbUthTm5TQng2TnFFWERIeTRNNVVKT1R0a2RtQ1cyMHNuWU5KeVBqNlJWclFfN3pLZEpOLVJxRTl0SWlCZFp5YUlzWXFEbUstSmZ4cGU2Y3hWYkFqd3k0aUtuanhwMGJObmRadGczVW9IMEtnRmw3ekRySHdfYWVsaw?oc=5",
+    "title_orig": "Democrats vow to rein in Trump’s military might abroad after Cuba strikes"
    }
   ],
   "focus": false,
@@ -2944,6 +2959,16 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2242345",
     "title_orig": "Death toll from conflict in Gaza rises to 75,000 — Health Ministry"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+    "title_orig": "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-28/mas-de-75000-palestinos-han-muerto-en-gaza-desde-octubre-2023.html",
+    "title_orig": "Más de 75.000 palestinos han muerto en Gaza desde octubre 2023"
    }
   ],
   "focus": false,
@@ -3635,6 +3660,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
     "title_orig": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+    "title_orig": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba"
    }
   ],
   "focus": false,
@@ -4572,6 +4602,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
     "title_orig": "Israel’s Netanyahu calls for more anti-government protests"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
+    "title_orig": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf"
    }
   ],
   "focus": false,
@@ -7405,6 +7440,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/gia-vang-nhan-trang-suc-pnj-giam-xuong-duoi-130-trieu-dong-luong-185261228182722697.htm",
     "title_orig": "Giá vàng nhẫn, trang sức PNJ giảm xuống dưới 130 triệu đồng/lượng"
+   },
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/gia-vang-hom-nay-29-12-sjc-lao-doc-vang-the-gioi-chao-dao-486282.html",
+    "title_orig": "Giá vàng hôm nay (29/12): SJC lao dốc, vàng thế giới chao đảo"
    }
   ],
   "focus": false,
@@ -7871,6 +7911,11 @@
     "source_id": "tass",
     "url": "https://tass.com/economy/2242233",
     "title_orig": "IN BRIEF: Key statements by Deputy Prime Minister Novak in an interview with media"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+    "title_orig": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
    }
   ],
   "focus": true,
