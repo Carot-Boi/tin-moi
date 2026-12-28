@@ -1,5 +1,33 @@
 [
  {
+  "id": "88a70773afeb556e",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-28T16:30:00+00:00",
+  "fetched_at": "2026-12-28T16:34:23.832454+00:00",
+  "title_orig": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+  "title_vi": "Nigeria và Algeria thúc đẩy dự án đường ống khí xuyên Sahara 13 tỷ USD",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, các công ty năng lượng nhà nước của Nigeria và Algeria đang xúc tiến đường ống khí đốt xuyên Sahara trị giá 13 tỷ USD, hướng tới quyết định đầu tư cuối cùng trong năm 2027. Tuyến ống dự kiến dài 4.128 km, đưa tối đa 30 tỷ mét khối khí mỗi năm từ Nigeria qua Niger sang Algeria. Niger cũng đẩy nhanh khâu chuẩn bị kỹ thuật và có thể khởi công từ đầu năm 2027.\n\nBa nước đã thống nhất cơ cấu vốn, trong đó Sonatrach của Algeria và NNPC của Nigeria cùng nắm 90%, còn Sonidep của Niger giữ 10%. Dự án có thể mở thêm một tuyến cung cấp khí cho châu Âu, khi khu vực này tìm nguồn thay thế khí đốt Nga.",
+  "category": "kinh-te",
+  "keywords": [
+   "Nigeria",
+   "Algeria",
+   "Niger",
+   "đường ống khí xuyên Sahara",
+   "khí đốt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "e2759d46645da621",
   "url": "https://vtv.vn/nghien-cuu-thanh-lap-trung-tam-tri-tue-nhan-tao-cua-quoc-hoi-theo-mo-hinh-kieng-3-chan-100261228205557689.htm",
   "source_id": "vtv",
@@ -54,6 +82,34 @@
   "brief": false
  },
  {
+  "id": "533cd7fb42529e4a",
+  "url": "https://www.gmanetwork.com/news/topstories/world/1013960/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation/story/",
+  "source_id": "gma",
+  "published_at": "2026-12-28T16:13:09+00:00",
+  "fetched_at": "2026-12-28T16:34:23.832454+00:00",
+  "title_orig": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation",
+  "title_vi": "Tổng Thư ký Liên Hợp Quốc lên án Mỹ không kích Cuba, kêu gọi hạ nhiệt",
+  "summary_vi": "Ngày 28 tháng 12 (giờ Mỹ), Tổng Thư ký Liên Hợp Quốc Antonio Guterres lên án việc Mỹ không kích Cuba, cho rằng hành động này vi phạm luật pháp quốc tế. Phát biểu tại New York vài giờ sau vụ tấn công, ông nhắc rằng Hiến chương Liên Hợp Quốc cấm đe dọa hoặc dùng vũ lực chống lại toàn vẹn lãnh thổ hay độc lập chính trị của bất kỳ nước nào. Ông kêu gọi hai bên kiềm chế tối đa và giải quyết bất đồng bằng đối thoại.\n\nMáy bay chiến đấu Mỹ đã ném bom các cơ sở quân sự ở thủ đô Havana nhằm phá hủy máy bay không người lái và các vũ khí khác. Phía Cuba cho biết một cơ sở quân sự bị hư hại, có đám cháy ngắn và một người bị thương. Tổng thống Mỹ Donald Trump nói ông không biết về cáo buộc vụ không kích vi phạm luật quốc tế, đồng thời cho rằng chính tình trạng vi phạm nhân quyền tại Cuba mới là vi phạm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Antonio Guterres",
+   "Liên Hợp Quốc",
+   "Mỹ",
+   "Cuba",
+   "Donald Trump"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "4242ff51cad4af25",
   "url": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss",
   "source_id": "spiegel",
@@ -71,7 +127,13 @@
    "tên lửa hành trình"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+    "title_orig": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1652,6 +1714,11 @@
     "source_id": "tass",
     "url": "https://tass.com/economy/2242325",
     "title_orig": "Lufthansa Group suspends flights in Havana’s airspace"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
+    "title_orig": "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba"
    }
   ],
   "focus": false,
