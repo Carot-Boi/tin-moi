@@ -1,5 +1,625 @@
 [
  {
+  "id": "a7acb5ee7198505b",
+  "url": "https://www.scmp.com/news/world/africa/article/3379502/sudan-declares-neighbouring-ethiopia-aggressor-state",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T04:12:37+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Sudan declares neighbouring Ethiopia an ‘aggressor state’",
+  "title_vi": "Sudan tuyên bố nước láng giềng Ethiopia là 'quốc gia xâm lược'",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, Sudan tuyên bố Ethiopia là \"quốc gia xâm lược\", cáo buộc nước này để xảy ra các cuộc tấn công xuyên biên giới. Quân đội Sudan cho biết từ ngày 25 tháng 12, lực lượng bán quân sự đối địch Hỗ trợ Nhanh đã từ Ethiopia vượt biên đánh vào các vị trí của họ gần thị trấn Gallabat. Máy bay không người lái tấn công thành phố Gedaref làm ba người thiệt mạng. Hàng nghìn người đang chạy trốn giao tranh, làm dấy lên lo ngại về một mặt trận mới trong cuộc chiến đã kéo dài gần bốn năm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "Lực lượng Hỗ trợ Nhanh",
+   "Gedaref"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "cc2c51a94e2ff565",
+  "url": "https://thanhnien.vn/gmail-sap-bi-google-go-bo-hai-tinh-nang-quan-trong-185261228103428169.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T04:11:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Gmail sắp bị Google gỡ bỏ hai tính năng quan trọng",
+  "title_vi": "Google sắp gỡ hai tính năng nhận và lọc thư từ tài khoản khác trên Gmail",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Google sẽ ngừng hai tính năng trên Gmail bản web vào tháng 2 năm 2027, dù chưa công bố ngày cụ thể. Đó là tính năng kiểm tra thư từ các tài khoản khác và Gmailify, công cụ lọc thư cho tài khoản liên kết như Yahoo Mail hay Outlook. Các thư đã nhập trước đó vẫn được giữ nguyên. Người dùng bị ảnh hưởng được khuyến nghị bật tự động chuyển tiếp ở tài khoản kia nếu nhà cung cấp hỗ trợ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Gmail",
+   "Gmailify",
+   "email"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/tnw-gmail-17975780378011130823338-136-0-964-1581-crop-1798429554427979047474.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/tnw-gmail-17975780378011130823338-136-0-964-1581-crop-1798429554427979047474.jpg",
+  "publisher": null
+ },
+ {
+  "id": "715472384dbe199e",
+  "url": "https://dantri.com.vn/giao-duc/tphcm-cong-bo-cau-truc-de-thi-ba-mon-vao-lop-10-20261228110235323.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T04:07:27+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "TPHCM công bố cấu trúc đề thi ba môn vào lớp 10",
+  "title_vi": "TP.HCM công bố cấu trúc đề thi ba môn vào lớp 10",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Sở Giáo dục và Đào tạo TP.HCM đã công bố cấu trúc đề thi vào lớp 10 ba môn ngữ văn, toán và tiếng Anh. Đề thi theo hướng đánh giá năng lực, chú trọng vận dụng kiến thức vào thực tiễn. Môn ngữ văn dùng ngữ liệu ngoài sách giáo khoa, môn toán gồm 7 bài và môn tiếng Anh có 40 câu.",
+  "category": "thoi-su",
+  "keywords": [
+   "TP.HCM",
+   "thi lớp 10",
+   "cấu trúc đề thi"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c0674f9bba4ea6c8",
+  "url": "https://thanhnien.vn/nhung-tinh-thanh-nao-chon-mon-thi-thu-3-la-ngoai-ngu-vao-lop-10-nam-2027-185261228094719527.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T04:05:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Những tỉnh, thành nào chọn môn thi thứ 3 là ngoại ngữ vào lớp 10 năm 2027?",
+  "title_vi": "11 tỉnh, thành chọn ngoại ngữ là môn thi thứ 3 vào lớp 10 năm 2027",
+  "summary_vi": "Tính đến ngày 28 tháng 12 năm 2026, đã có 11 tỉnh, thành thông tin về môn thi thứ 3 vào lớp 10 năm 2027, và tất cả đều chọn ngoại ngữ. Danh sách gồm Hà Nội, Hải Phòng, TP.HCM, Đà Nẵng, Quảng Ninh, Ninh Bình, Hưng Yên, Bắc Ninh, Lạng Sơn, Nghệ An và Phú Thọ. Trong đó, năm địa phương xác định cụ thể là tiếng Anh. Tại TP.HCM, kỳ thi dự kiến diễn ra ngày 1 và 2 tháng 6 năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "thi lớp 10",
+   "môn thi thứ 3",
+   "ngoại ngữ",
+   "năm 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/tnw-tvo-lop-9-1798425709121731710261-107-0-1707-2560-crop-1798425773270806555174.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/tnw-tvo-lop-9-1798425709121731710261-107-0-1707-2560-crop-1798425773270806555174.jpg",
+  "publisher": null
+ },
+ {
+  "id": "3885a0dfc70a9322",
+  "url": "https://dantri.com.vn/kinh-doanh/gia-ca-phe-tang-tro-lai-nong-dan-tay-nguyen-cho-ban-sau-tet-20261228103354037.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T04:04:26+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Giá cà phê tăng trở lại, nông dân Tây Nguyên chờ bán sau Tết",
+  "title_vi": "Giá cà phê tăng trở lại, nông dân Tây Nguyên chờ bán sau Tết",
+  "summary_vi": "Ngày 28 tháng 12, giá cà phê nhân xô tại Tây Nguyên duy trì ở mức 74.600 đến 75.000 đồng một kg. Tính chung tuần trước đó, giá tăng 2.500 đến 2.800 đồng một kg, là tuần tăng thứ hai liên tiếp. Nhiều nông dân vẫn giữ hàng, chờ giá cao hơn sau Tết Nguyên đán 2027. Chuyên gia cảnh báo hạn hán và thiếu nước tưới có thể khiến sản lượng cà phê Việt Nam vụ tới giảm ít nhất 10%.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá cà phê",
+   "Tây Nguyên",
+   "robusta",
+   "El Niño"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "c6488a94db796331",
+  "url": "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T04:00:07+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
+  "title_vi": "Trung Quốc và Mỹ chạy đua robot hình người cho chiến trường",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, quân đội Mỹ đang đẩy mạnh phát triển và thử nghiệm robot hình người, trong khi Trung Quốc gấp rút khai thác ngành robot thương mại đang mở rộng nhanh cho quốc phòng. Giới phân tích cho rằng việc dùng rộng rãi loại robot này có thể định hình lại hoạt động quân sự và giảm phụ thuộc vào binh sĩ.",
+  "category": "cong-nghe",
+  "keywords": [
+   "robot hình người",
+   "Mỹ",
+   "Trung Quốc",
+   "quân sự"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "543333779526124b",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYW9GeTZaM1ZOQ25xdHpwQ0VzWDVFbWhpTUZrYlBhUGR5UzNnLVE4bUYzVV9sTVEtd2RMU25iTHpPazdIb0VQY0Vocmt3dVluYUREd2U1T1pJSjR4QnA4OWVVazdUZThNa2xObV93algwYUhMS1ZUT01YdFllSW9waGJhb3NKbVJEcWlqWnZEdW5sZDNsc0xvN1pQNXhrVEVYNUJqcWpWNERtVFBrWHVoZWtRd25KSkJGTnc?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-28T04:00:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Thuế VAT với xăng dầu tăng trở lại mức 10% từ đầu năm 2027",
+  "title_vi": "Thuế VAT với xăng dầu trở lại mức 10% từ đầu năm 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, thuế giá trị gia tăng đối với xăng dầu sẽ tăng trở lại mức 10% từ đầu năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế VAT",
+   "xăng dầu",
+   "năm 2027"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tin tức 24h"
+ },
+ {
+  "id": "03956733d9e9c39d",
+  "url": "https://tuoitre.vn/ha-noi-du-kien-dung-khai-thac-nuoc-ngam-tai-hang-loat-nha-may-lay-nuoc-tu-dau-thay-the-100261228094639648.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T03:59:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Hà Nội dự kiến dừng khai thác nước ngầm tại hàng loạt nhà máy, lấy nước từ đâu thay thế?",
+  "title_vi": "Hà Nội dự kiến từng bước dừng khai thác nước ngầm, chuyển sang nước mặt",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Hà Nội đang lấy ý kiến người dân về quy hoạch cấp nước tầm nhìn 100 năm. Đơn vị tư vấn đề xuất giảm dần khai thác nước ngầm do trữ lượng và chất lượng suy giảm ở một số nơi, cùng nguy cơ sụt lún. Công suất khai thác tại các nhà máy nội vùng dự kiến giảm khoảng 70,8% vào năm 2035 và về 0 vào năm 2065. Một số nhà máy sẽ chuyển sang dùng nước sông Hồng và sông Đuống.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "nước ngầm",
+   "quy hoạch cấp nước",
+   "sông Hồng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/ha-noi-nuoc-edit-179843066561710770559-99-0-1439-2560-crop-1798430746141731016968.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/ha-noi-nuoc-edit-179843066561710770559-99-0-1439-2560-crop-1798430746141731016968.jpg",
+  "publisher": null
+ },
+ {
+  "id": "da4e9457d4b00efc",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNF9JY3Z3eEVBY2V5dTVMeko2Nk4tOVdkeU1FOWd2bDFHX1haOHZRdHdZNHlyd2VNV1VoVWRJWF96ZFpoNGtZQlFwS3hyTXQteURyY0tnTGo4OHBnSU9pejRJeE1UNkwxSXBldTZGM3VpZk5CWUo0V0R3MWJIU1M5WU1nTG9FNkhFR3ZyT1ZpNmJUOUY5NUR5ODhEb3pjd3M?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-28T03:54:19+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Giá xăng dầu hôm nay 28/12/2026: Xu hướng giảm chiếm ưu thế",
+  "title_vi": "Giá xăng dầu ngày 28/12: Xu hướng giảm chiếm ưu thế",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026 về giá xăng dầu, xu hướng giảm đang chiếm ưu thế.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xu hướng giảm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "Tạp chí Doanh nghiệp và Hội nhập"
+ },
+ {
+  "id": "dd8954b18ebafe39",
+  "url": "https://thanhnien.vn/gia-vang-giam-lien-tuc-ngay-dau-tuan-185261228104714566.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T03:54:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Giá vàng giảm liên tục ngày đầu tuần",
+  "title_vi": "Giá vàng miếng SJC giảm hơn 1 triệu đồng mỗi lượng đầu tuần",
+  "summary_vi": "Sáng 28 tháng 12 năm 2026, giá vàng miếng SJC giảm hai nhịp liên tiếp, tổng cộng 1,1 triệu đồng mỗi lượng so với cuối tuần trước. Khoảng 10 giờ 45, công ty SJC mua vào 130,4 triệu đồng và bán ra 134,4 triệu đồng mỗi lượng. Giá này cao hơn giá vàng thế giới quy đổi 21,5 triệu đồng. Lúc 10 giờ 34, vàng thế giới giao ngay ở mức 3.592,5 USD một ounce, giảm 1,19%.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "giá bạc",
+   "vàng thế giới"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "giavang-vn",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbUlXQ3R6T2ZveVBqNDVLZ3BGcXJqTWFDZXJMb2ZHamkxSUlFeUtOajJyT0Z5UktJcnI5b2pza3hzNF9UcXgxaS1HNXlkMlpUN0psM0p5NTU4VTU1TnlzNnFJTXVCOUU3TEFhYTZkOENRcDA0MFdRcm9NUTBjX1dOWFM5WmJYTWNNbGN6VjlKbTdhZms0LW5LWTMyZ1JjOHJ3X3Ftd0dGdjI?oc=5",
+    "title_orig": "Giá vàng hôm nay: SJC mất hơn 1 triệu đồng/lượng ngay đầu tuần - Tạp chí Kinh tế",
+    "publisher": "Tạp chí Kinh tế - Tài chính Online"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/tnw-base64-17984273865601511434696-17984274010001472727493-43-0-833-1264-crop-1798427407021211684759.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/tnw-base64-17984273865601511434696-17984274010001472727493-43-0-833-1264-crop-1798427407021211684759.jpeg",
+  "publisher": null
+ },
+ {
+  "id": "eeb0220ecb3cd63a",
+  "url": "https://vtv.vn/tp-ho-chi-minh-de-xuat-tang-loi-nhuan-dinh-muc-nha-o-xa-hoi-len-15-100261228102844367.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T03:51:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "TP. Hồ Chí Minh đề xuất tăng lợi nhuận định mức nhà ở xã hội lên 15%",
+  "title_vi": "TP. Hồ Chí Minh đề xuất tăng lợi nhuận định mức nhà ở xã hội cho thuê lên 15%",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, TP. Hồ Chí Minh đang đề xuất tăng lợi nhuận định mức tối đa cho chủ đầu tư nhà ở xã hội cho thuê từ 10% lên 15%. Với nhà ở xã hội để bán hoặc cho thuê mua, mức đề xuất tăng từ 10% lên 12%. Dự thảo đang được lấy ý kiến. Quỹ nhà ở xã hội cho thuê tại thành phố hiện mới có khoảng 500 căn.",
+  "category": "kinh-te",
+  "keywords": [
+   "nhà ở xã hội",
+   "TP. Hồ Chí Minh",
+   "lợi nhuận định mức",
+   "nhà cho thuê"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/28/nha-o-xa-hoi-39932062528851543996371-80642592867773956857250.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/28/nha-o-xa-hoi-39932062528851543996371-80642592867773956857250.jpg",
+  "publisher": null
+ },
+ {
+  "id": "8fdd9c5e4c82ae66",
+  "url": "https://vtv.vn/phien-giao-dich-dau-tien-tren-hose-cua-299-ma-co-phieu-100261228095230438.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T03:50:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Phiên giao dịch đầu tiên trên HOSE của 299 mã cổ phiếu",
+  "title_vi": "299 mã cổ phiếu chuyển sàn có phiên giao dịch đầu tiên trên HOSE",
+  "summary_vi": "Ngày 28 tháng 12, 299 mã cổ phiếu chuyển từ Sở Giao dịch Chứng khoán Hà Nội sang Sở Giao dịch Chứng khoán TP. Hồ Chí Minh có phiên giao dịch đầu tiên. Các mã này áp dụng biên độ dao động giá 7% như những cổ phiếu đang giao dịch tại sàn TP. Hồ Chí Minh. Trước đó, trong tuần từ 21 đến 25 tháng 12, chỉ số VN-Index giảm hơn 4%, xuống 1.573,14 điểm.",
+  "category": "tai-chinh",
+  "keywords": [
+   "HOSE",
+   "chuyển sàn",
+   "cổ phiếu",
+   "VN-Index"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/28/chung-hoan-hose-250324-90144908939719571221359-07849367509214500983771.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/28/chung-hoan-hose-250324-90144908939719571221359-07849367509214500983771.jpg",
+  "publisher": null
+ },
+ {
+  "id": "3c40e6ec4faa1328",
+  "url": "https://tuoitre.vn/quy-2-2027-khoi-cong-xay-dung-trung-tam-hanh-chinh-tp-can-tho-100261228102933904.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T03:50:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Quý 2-2027 khởi công xây dựng Trung tâm hành chính TP Cần Thơ",
+  "title_vi": "Cần Thơ phấn đấu khởi công Trung tâm hành chính thành phố đầu quý 2-2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Ban Thường vụ Thành ủy Cần Thơ đã thống nhất xây dựng Trung tâm hành chính thành phố theo hình thức đối tác công tư, hợp đồng xây dựng - chuyển giao. Dự án được đề nghị phấn đấu khởi công vào đầu quý 2 năm 2027. Tổng mức đầu tư khái toán khoảng 2.500 đến 4.000 tỷ đồng, nhà đầu tư được thanh toán bằng quỹ đất.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cần Thơ",
+   "Trung tâm hành chính",
+   "đối tác công tư",
+   "hợp đồng BT"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/bat-dong-san-trung-tam-hanh-chinh-can-tho-edit-1798430114856457819438-459-889-1334-2560-crop-17984302109351989148251.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/bat-dong-san-trung-tam-hanh-chinh-can-tho-edit-1798430114856457819438-459-889-1334-2560-crop-17984302109351989148251.jpg",
+  "publisher": null
+ },
+ {
+  "id": "0c31cf58463bcd1a",
+  "url": "https://vtv.vn/tu-dong-dong-180000-ma-so-thue-ngung-hoat-dong-tren-10-nam-100261228100329991.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T03:50:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Tự động đóng 180.000 mã số thuế ngừng hoạt động trên 10 năm",
+  "title_vi": "Cơ quan thuế sẽ tự động đóng 180.000 mã số thuế ngừng hoạt động trên 10 năm",
+  "summary_vi": "Theo tin VTV đăng ngày 28 tháng 12 năm 2026, Cục Thuế dự kiến tự động chấm dứt hiệu lực gần 180.000 mã số thuế của người nộp thuế đã ngừng hoạt động trên 10 năm và không còn nợ thuế. Danh sách đợt đầu sẽ được công khai trước ngày 31 tháng 1 năm 2027, sau đó công bố hàng tháng đến hết ngày 30 tháng 6 năm 2028. Nếu các bên liên quan như ngân hàng, bảo hiểm, chủ nợ không có ý kiến, mã số thuế sẽ được tự động đóng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Cục Thuế",
+   "mã số thuế",
+   "Nghị quyết 51",
+   "doanh nghiệp"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2025/06/02/ma-so-thue-8600-55656007742517873823978-42274249777055249054982.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2025/06/02/ma-so-thue-8600-55656007742517873823978-42274249777055249054982.jpg",
+  "publisher": null
+ },
+ {
+  "id": "8576f30558d4b03e",
+  "url": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
+  "source_id": "france24",
+  "published_at": "2026-12-28T03:49:30+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
+  "title_vi": "Haiti loại hai cựu tổng thống và góa phụ Tổng thống Moise khỏi cuộc bầu cử 2027",
+  "summary_vi": "Ngày 27 tháng 12 (giờ địa phương), hội đồng bầu cử Haiti không cho hai cựu tổng thống Michel Martelly, Jocelerme Privert và bà Martine Moise ra tranh cử năm 2027. Bà Moise là góa phụ của Tổng thống Jovenel Moise, người bị ám sát năm 2021. Hội đồng chấp thuận 19 trong số 31 ứng viên tổng thống, người bị loại có thể khiếu nại trước khi danh sách cuối cùng được công bố ngày 18 tháng 1. Vòng bỏ phiếu đầu tiên dự kiến diễn ra ngày 18 tháng 7 năm 2027.",
+  "category": "the-gioi",
+  "keywords": [
+   "Haiti",
+   "bầu cử tổng thống",
+   "Michel Martelly",
+   "Martine Moise"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Bầu cử tổng thống Haiti",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "e561bb58248d0bc2",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379496/anger-laos-over-rare-earth-mine-pollution-why-are-fish-dying",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T03:49:23+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
+  "title_vi": "Người dân Lào phẫn nộ vì ô nhiễm từ khai thác đất hiếm",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, cư dân một tỉnh hẻo lánh ở Lào lên án hoạt động khai thác đất hiếm mà họ cho là đã làm ô nhiễm nước uống, gây bệnh ngoài da và khiến cá chết. Dân làng ở tỉnh Houaphanh, miền bắc nước này, cho biết đã bị quan chức địa phương đe dọa vì công khai khiếu nại, nhưng họ vẫn không im lặng.",
+  "category": "the-gioi",
+  "keywords": [
+   "Lào",
+   "đất hiếm",
+   "ô nhiễm môi trường",
+   "Houaphanh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "83df49b4ae17dbd0",
+  "url": "https://tuoitre.vn/vu-ma-tuy-vn10-bi-cao-vang-mat-toa-hoan-xu-den-25-1-2027-100261228104106903.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T03:49:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Vụ ma túy VN10: Bị cáo vắng mặt, tòa hoãn xử đến 25-1-2027",
+  "title_vi": "Hoãn phiên phúc thẩm vụ ma túy VN10 đến ngày 25/1/2027",
+  "summary_vi": "Sáng 28 tháng 12 năm 2026, tòa phúc thẩm Tòa án nhân dân tối cao tại TP.HCM hoãn xử vụ án ma túy VN10 do một số bị cáo và luật sư vắng mặt. Phiên tòa được mở lại lúc 8 giờ ngày 25 tháng 1 năm 2027 và dự kiến kéo dài đến ngày 28 tháng 1. Ở cấp sơ thẩm ngày 3 tháng 9, có 227 bị cáo bị tuyên án, trong đó 11 người lãnh án tử hình. Sau đó 38 bị cáo kháng cáo; ca sĩ Chi Dân cũng đến tòa trong vụ này.",
+  "category": "thoi-su",
+  "keywords": [
+   "vụ ma túy VN10",
+   "phiên phúc thẩm",
+   "Chi Dân",
+   "TP.HCM"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/hoan-phien-toa-phuc-tham-vu-ma-tuy-vn10-ca-si-chi-dan-xin-giam-an-185261228092940057.htm",
+    "title_orig": "Hoãn phiên tòa phúc thẩm vụ ma túy VN10, ca sĩ Chi Dân xin giảm án"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/phap-luat/chi-dan-deo-khau-trang-cui-mat-khi-den-toa-20261228102715708.htm",
+    "title_orig": "Chi Dân đeo khẩu trang, cúi mặt khi đến tòa"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/phien-toa-giua-nhung-nguoi-ao-xanh-1798428024241785420135-56-0-489-827-crop-17984291172682042040581.png",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/28/phien-toa-giua-nhung-nguoi-ao-xanh-1798428024241785420135-25-0-542-827-crop-17984291046672102789119.png",
+  "publisher": null
+ },
+ {
+  "id": "083ceaf0a2a9dc36",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNUNMWW5sZHFfaF8tMDdCb0ZHWWw2RmQyU0tUZkozejdkN3g1SkV4R3Jqc2pLUjhYbWNtQUNRRDRJRlVvQWU1X0duNV9NdjhtYmZIZ054WGpkOHhHdjJtRGNLWEwyX0ZRLTVDMmtKSzVsQUc3V3A1Zg?oc=5",
+  "source_id": "cnn",
+  "published_at": "2026-12-28T03:46:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Seven people transported to hospital after shooting at a Sikh temple in California, authorities say",
+  "title_vi": "Nổ súng tại đền thờ đạo Sikh ở California, 7 người được đưa đi bệnh viện",
+  "summary_vi": "Theo tin CNN đăng ngày 28 tháng 12 năm 2026 (giờ Việt Nam), bảy người đã được đưa đến bệnh viện sau một vụ nổ súng tại một đền thờ đạo Sikh ở bang California, Mỹ, theo giới chức.",
+  "category": "the-gioi",
+  "keywords": [
+   "nổ súng",
+   "California",
+   "đền thờ đạo Sikh",
+   "Mỹ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "b38c558533a8e689",
+  "url": "https://tuoitre.vn/vu-dai-hoc-kinh-bac-ba-tuyet-hong-chi-co-trinh-do-cao-dang-nhung-tu-cong-nhan-minh-lam-chu-tich-hoi-dong-truong-100261227233510481.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T03:41:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Vụ Đại học Kinh Bắc: Bà Tuyết Hồng chỉ có trình độ cao đẳng nhưng tự công nhận mình làm chủ tịch hội đồng trường",
+  "title_vi": "Vụ Đại học Kinh Bắc: Bà Tuyết Hồng trình độ cao đẳng vẫn tự công nhận mình làm chủ tịch hội đồng trường",
+  "summary_vi": "Theo cáo trạng được Tuổi Trẻ đưa ngày 28 tháng 12 năm 2026, bà Nguyễn Thị Tuyết Hồng ngày 25 tháng 4 năm 2024 đã ký quyết định công nhận chính mình làm Chủ tịch Hội đồng trường Đại học Kinh Bắc. Bộ Giáo dục và Đào tạo xác định bà không có thẩm quyền ký quyết định này, và trình độ cao nhất là cao đẳng nên không đủ điều kiện giữ chức vụ. Viện Kiểm sát nhân dân thành phố Bắc Ninh truy tố bà Hồng và bà Đào Thị Bích Thủy, cựu Phó Hiệu trưởng, về tội chiếm đoạt con dấu của cơ quan, tổ chức.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đại học Kinh Bắc",
+   "Nguyễn Thị Tuyết Hồng",
+   "Bắc Ninh",
+   "cáo trạng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/dai-hoc-kinh-bac-17984313612692039951485-13-0-1018-1920-crop-17984313775531869543653.png",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/dai-hoc-kinh-bac-17984313612692039951485-13-0-1018-1920-crop-17984313775531869543653.png",
+  "publisher": null
+ },
+ {
+  "id": "8fd4c0582cd6d771",
+  "url": "https://dantri.com.vn/noi-vu/cach-tinh-tro-cap-mot-lan-co-loi-hon-cho-nguoi-huong-luong-huu-20261228094339276.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T03:37:01+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Cách tính trợ cấp một lần có lợi hơn cho người hưởng lương hưu",
+  "title_vi": "Cách tính tháng lẻ mới có lợi hơn cho người nhận trợ cấp một lần khi nghỉ hưu",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Bảo hiểm xã hội Việt Nam đã hướng dẫn cách tính tháng lẻ khi xác định trợ cấp một lần lúc nghỉ hưu, áp dụng từ ngày 1 tháng 3 năm 2027. Theo quy định mới, tháng lẻ đóng trước tuổi nghỉ hưu được chuyển sang giai đoạn sau tuổi nghỉ hưu. Mức trợ cấp mỗi năm ở giai đoạn sau bằng 2 lần mức bình quân tiền lương đóng bảo hiểm, so với 0,5 lần ở giai đoạn trước.",
+  "category": "thoi-su",
+  "keywords": [
+   "bảo hiểm xã hội",
+   "lương hưu",
+   "trợ cấp một lần"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "59b7205e3ccd681f",
+  "url": "https://dantri.com.vn/bat-dong-san/can-ho-4-ty-dong-giam-600-trieu-nguoi-mua-van-can-nhac-vay-ngan-hang-20261228100819340.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T03:33:53+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Căn hộ 4 tỷ đồng giảm 600 triệu, người mua vẫn cân nhắc vay ngân hàng",
+  "title_vi": "Giá chung cư giảm 5-15%, người mua vẫn ngại lãi vay thả nổi",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, báo cáo của Bộ Xây dựng cho biết giá chung cư trong năm 2026 giảm 5 đến 15%, nhà riêng lẻ và đất nền giảm 10 đến 20%. Tuy vậy, người mua vẫn cân nhắc vay vốn vì lãi suất sau ưu đãi có thể thả nổi ở mức 13 đến 16% một năm. Chuyên gia khuyến nghị giữ tỷ lệ trả nợ dưới 30% thu nhập.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá chung cư",
+   "bất động sản",
+   "lãi vay mua nhà",
+   "Bộ Xây dựng"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gia-chung-cu-nha-rieng-le-giam-den-20-100261228102032425.htm",
+    "title_orig": "Giá chung cư, nhà riêng lẻ giảm đến 20%"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/28/nha-o-xa-hoi-baochinhphu-73341647304572953285580-32131401651451048190982.jpg",
+  "image_by": {
+   "source_id": "vtv",
+   "url": "https://vtv.vn/gia-chung-cu-nha-rieng-le-giam-den-20-100261228102032425.htm"
+  },
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/28/nha-o-xa-hoi-baochinhphu-73341647304572953285580-32131401651451048190982.jpg",
+  "publisher": null
+ },
+ {
+  "id": "3f169fd31b492723",
+  "url": "https://tass.com/politics/2241803",
+  "source_id": "tass",
+  "published_at": "2026-12-28T03:32:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Russian forces to continue operations 'on the ground' until agreements reached — Lavrov",
+  "title_vi": "Ngoại trưởng Lavrov: Nga tiếp tục chiến dịch trên thực địa cho đến khi đạt được thỏa thuận",
+  "summary_vi": "Theo tin hãng thông tấn TASS đăng ngày 28 tháng 12 năm 2026, Ngoại trưởng Nga Sergey Lavrov cho biết quân đội Nga sẽ tiếp tục hoạt động trên thực địa, bất kể đàm phán, chừng nào chưa đạt được thỏa thuận. Ông nói Kiev và các bên bảo trợ phải công nhận thực tế về quân sự, lãnh thổ và chính trị, cũng như tôn trọng lợi ích chính đáng của Nga. Theo ông, nếu không, sẽ không thể có giải pháp chính trị và Nga sẽ đạt mục tiêu bên ngoài bàn đàm phán.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sergey Lavrov",
+   "Nga",
+   "Ukraine",
+   "đàm phán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497479.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497479.jpg",
+  "publisher": null
+ },
+ {
+  "id": "4dd1b6da5b5da20d",
+  "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source_id": "cointelegraph",
+  "published_at": "2026-12-28T03:28:24+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+  "title_vi": "Bitcoin lùi về 48.500 USD khi đà tăng dịp Giáng sinh hạ nhiệt",
+  "summary_vi": "Theo Cointelegraph, ngày 28 tháng 12 năm 2026, Bitcoin giảm về quanh mức 48.500 USD sau khi vượt 50.000 USD dịp Giáng sinh. Mức này thấp hơn khoảng 4% so với đỉnh 50.681 USD ngày Giáng sinh trên sàn Coinbase. Trong 10 năm qua, có 7 năm Bitcoin giảm giá trong giai đoạn từ Giáng sinh đến đêm giao thừa. Công ty phân tích Glassnode cho biết đợt tăng dịp Giáng sinh diễn ra khi khối lượng giao dịch thấp, tương tự các mùa lễ trước.",
+  "category": "tien-so",
+  "keywords": [
+   "Bitcoin",
+   "tiền điện tử",
+   "Coinbase",
+   "Glassnode"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX951NJTWFQSMXVEZHCRM9A/bitcoin-santa-clause-rally-drop.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "ef816b55a810453f",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1dCeHhzNDZ1YjJneXBkTEFOXzFqX1Vrdmc0NWs3SW1hRlhKbzlKenBSNm42STlOb0FtcWRacXBySUdFdlFudWp2azc1dzZHTlpuX0F6NlJucWZzcUNpRnZzTkNRb1djRXk2dDNzMkhCM09GZUxtRGhuaVpsWmtsUThNZzRSZjFJMXl3TzZlc1ZHVkMwR1N3QUlNQ3ZNbW5pcGtjMGloRHp0LWFtOFQ2dUdfOXRoT3dLVU91Snpn?oc=5",
   "source_id": "xangdau-vn",
@@ -74,7 +694,13 @@
    "Trung Quốc"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thu-tuong-le-minh-hung-du-phien-toan-the-hoi-nghi-cap-cao-mekong-lan-thuong-100261228111010753.htm",
+    "title_orig": "Thủ tướng Lê Minh Hưng dự Phiên toàn thể Hội nghị cấp cao Mekong - Lan Thương"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -106,6 +732,32 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "dfa199462f1bed53",
+  "url": "https://vtv.vn/han-quoc-va-my-tiep-tuc-giam-so-cuoc-tap-tran-quy-mo-lon-100261228092121821.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-28T03:06:00+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Hàn Quốc và Mỹ tiếp tục giảm số cuộc tập trận quy mô lớn",
+  "title_vi": "Tập trận chung quy mô lớn Mỹ – Hàn vẫn thấp hơn đáng kể so với các năm 2023, 2024",
+  "summary_vi": "Theo Bộ Quốc phòng Hàn Quốc, tính đến giữa tháng 12 năm 2026, Hàn Quốc và Mỹ đã tiến hành khoảng 150 cuộc tập trận chung có đơn vị từ cấp tiểu đoàn trở lên. Con số này tăng nhẹ so với năm 2025 nhưng thấp hơn đáng kể so với năm 2023 và 2024. Việc điều chỉnh diễn ra khi Tổng thống Mỹ Donald Trump thúc đẩy tiếp xúc với Triều Tiên và Washington phải cân đối nguồn lực quân sự. Hai nước khẳng định vẫn duy trì huấn luyện để bảo đảm khả năng sẵn sàng phòng thủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Hàn Quốc",
+   "Mỹ",
+   "tập trận chung",
+   "Triều Tiên"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Mỹ – Hàn",
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/28/screenshot-2026-12-28-092016-32760584139345074169478-90468762213117335063698.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/28/screenshot-2026-12-28-092016-32760584139345074169478-90468762213117335063698.png",
   "publisher": null
  },
  {
@@ -296,7 +948,18 @@
    "chip AI"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU2FvZDFDTVhoeV9TNzJsZV9HTUlGQzhYLTZSM3l2TVpQeEdEcHVtNG1KRDQ2V1E5eHNBREd0T3BpYTJSWlp5eWU4NVlLbzh0SE10dEtJb2RDdk5vVW9xVXpUaU1MbzF4dElmZS1YNGF2eGExUWRVWFZ2MUg3TUVWV19RQVh2ZGJ2bVVfUmJZd1h6WmtHbzI0dkJwNHV1YkNqOTFmTTBOT3ZlVmthNHRNSHE4VGZkdFY5RnQ4RHJmOTJmX2luT3c?oc=5",
+    "title_orig": "Singapore charges Megaspeed with two offences under law to confiscate crime proceeds"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+    "title_orig": "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+   }
+  ],
   "focus": false,
   "story": "Bê bối Jensen Huang",
   "perspectives": null,
@@ -487,6 +1150,41 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null
+ },
+ {
+  "id": "0aa2a15fe0cb0c94",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-28T02:13:44+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+  "title_vi": "Ngân hàng Trung ương Nhật Bản bàn về tác động lạm phát của đồng yên yếu",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, bản tóm tắt cuộc họp tháng 12 cho thấy Ngân hàng Trung ương Nhật Bản đã thảo luận tác động của đồng yên yếu đến lạm phát. Theo báo Asahi, cuộc họp cảnh giác với rủi ro yên mất giá và có nhiều ý kiến đề nghị tiếp tục tăng lãi suất.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Ngân hàng Trung ương Nhật Bản",
+   "đồng yên",
+   "lạm phát",
+   "lãi suất"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASVDX12VCVDXULFA00KM.html?ref=rss",
+    "title_orig": "円安のリスクを警戒、利上げの継続求める声相次ぐ 日銀12月会合"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://imgopt.asahi.com/ogp/AS20261228001965_comm.jpg",
+  "image_by": {
+   "source_id": "asahi",
+   "url": "http://www.asahi.com/articles/ASVDX12VCVDXULFA00KM.html?ref=rss"
+  },
+  "image_small": "https://imgopt.asahi.com/ogp/AS20261228001965_comm.jpg",
   "publisher": null
  },
  {
@@ -878,6 +1576,32 @@
   "publisher": null
  },
  {
+  "id": "6c3be58f3026f7ee",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+  "source_id": "reuters",
+  "published_at": "2026-12-28T01:56:28+00:00",
+  "fetched_at": "2026-12-28T04:27:27.922134+00:00",
+  "title_orig": "Euro set for worst year since 2015; yen on intervention watch",
+  "title_vi": "Đồng euro hướng tới năm tệ nhất kể từ 2015, đồng yên được theo dõi khả năng can thiệp",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của Reuters, đồng euro đang hướng tới năm tệ nhất kể từ năm 2015. Trong khi đó, thị trường theo dõi khả năng can thiệp đối với đồng yên Nhật.",
+  "category": "tai-chinh",
+  "keywords": [
+   "đồng euro",
+   "đồng yên",
+   "tỷ giá",
+   "can thiệp tiền tệ"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null
+ },
+ {
   "id": "d58be88d1ba0e69c",
   "url": "https://thanhnien.vn/gia-xang-dau-hom-nay-28122026-giam-nhe-sang-dau-tuan-185261228082839018.htm",
   "source_id": "thanhnien",
@@ -1007,7 +1731,13 @@
    "Kevin Warsh"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+    "title_orig": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia"
+   }
+  ],
   "focus": false,
   "story": "Bất đồng Trump – Fed",
   "perspectives": null,
@@ -1347,6 +2077,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
     "title_orig": "Japan executes killer behind care centre mass murder of 19"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+    "title_orig": "Japan executes two death-row inmates, local media report"
    }
   ],
   "focus": false,
@@ -1828,6 +2563,16 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
     "title_orig": "Large fire near Beirut after Lebanese sources report strikes, no Israeli confirmation"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+    "title_orig": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/emergencies/2241793",
+    "title_orig": "Chemical materials catch fire at Beirut warehouse, triggering explosions — lawmaker"
    }
   ],
   "focus": false,
@@ -1892,6 +2637,11 @@
     "source_id": "dw",
     "url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
     "title_orig": "Sheikh Hasina on her way to Bangladesh border — reports"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+    "title_orig": "Ousted former Bangladesh PM Hasina nears border for risky return"
    }
   ],
   "focus": false,
@@ -2912,6 +3662,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/ro-tin-my-gui-thu-cho-iran-de-nghi-dam-phan-hoa-binh-khan-cap-20261228055128880.htm",
     "title_orig": "Rộ tin Mỹ gửi thư cho Iran đề nghị đàm phán hòa bình khẩn cấp"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/iran-thong-bao-my-de-nghi-dam-phan-truc-tiep-post1157072.vnp",
+    "title_orig": "Iran thông báo Mỹ đề nghị đàm phán trực tiếp"
    }
   ],
   "focus": true,
@@ -3536,6 +4291,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
     "title_orig": "US lawmakers warn against military action in Cuba as fears of attack grow"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/cuba-len-tieng-truoc-su-de-doa-quan-su-tu-my-100261228090641955.htm",
+    "title_orig": "Cuba lên tiếng trước sự đe dọa quân sự từ Mỹ"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2241801",
+    "title_orig": "Attempts to portray Cuba as threat to US represent 'dirty politics' — foreign minister"
    }
   ],
   "focus": false,
@@ -3901,6 +4666,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
     "title_orig": "Houthis claim responsibility for attack on Saudi power station"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/houthi-tan-cong-cac-muc-tieu-tai-saudi-arabia-100261228092522952.htm",
+    "title_orig": "Houthi tấn công các mục tiêu tại Saudi Arabia"
    }
   ],
   "focus": true,
