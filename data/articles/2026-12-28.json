@@ -132,6 +132,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
     "title_orig": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland",
+    "title_orig": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-a-reconnu-une-defaillance-technique-affirme-la-presidence-finlandaise_6826073_3210.html",
+    "title_orig": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise"
    }
   ],
   "focus": false,
@@ -1719,6 +1729,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
     "title_orig": "Travel disruptions deepen in the Caribbean and beyond after the US attacks Cuba"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+    "title_orig": "Major airlines halt flights to Cuba after US air strikes"
    }
   ],
   "focus": false,
@@ -2552,7 +2567,13 @@
    "Quốc hội Mỹ"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+    "title_orig": "US Congress reacts to Trump’s military attack on Cuba"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -3527,6 +3548,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
     "title_orig": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+    "title_orig": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”"
+   },
+   {
+    "source_id": "trtworld",
+    "url": "https://www.trtworld.com/article/56b1f96a93fe",
+    "title_orig": "Trump threatens Cuba with 'overwhelming' attack if Havana retaliates"
    }
   ],
   "focus": false,
@@ -5019,6 +5050,16 @@
     "source_id": "tass",
     "url": "https://tass.com/economy/2242377",
     "title_orig": "US market opens in the red after strike on Cuba"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+    "title_orig": "US markets dip amid geopolitical tensions and Cuba military strike"
+   },
+   {
+    "source_id": "cointelegraph",
+    "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "title_orig": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks"
    }
   ],
   "focus": false,
