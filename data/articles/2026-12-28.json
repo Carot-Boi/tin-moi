@@ -1775,6 +1775,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
     "title_orig": "Major airlines halt flights to Cuba after US air strikes"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+    "title_orig": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial"
    }
   ],
   "focus": false,
@@ -2634,6 +2639,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
     "title_orig": "‘Lacks credibility’: Democratic lawmakers vow to stop Trump’s war on Cuba"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2242505",
+    "title_orig": "Democratic Congress members to hold emergency meeting on Cuba — WSJ"
    }
   ],
   "focus": false,
