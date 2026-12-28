@@ -328,7 +328,7 @@
 
 # ───────────── Báo cho đọc nội dung và hiện ảnh ─────────────
 # Thêm ngày 2026-12-28 để bớt tin chỉ có tiêu đề: tin thế giới, xăng dầu, giá vàng có thêm báo đọc được bài.
-# Loại: Sky News, Japan Times, CBS (chặn 403), Người Lao Động (RSS cũ), Lao Động, Petrotimes (RSS trống).
+# Loại: Sky News, Japan Times, CBS (chặn 403), The Independent (chặn máy chủ GitHub, 429), Người Lao Động (RSS cũ), Lao Động, Petrotimes (RSS trống).
 - id: vnexpress-tg
   name: VnExpress
   country: VN
@@ -411,24 +411,6 @@
   weight: 1.0
 
 # Các báo hay đăng lại tin của Reuters, AFP và cho đọc bài: bù cho tin Reuters, AP chỉ lấy được tiêu đề.
-- id: independent
-  name: The Independent
-  country: GB
-  lang: en
-  type: rss
-  url: https://www.independent.co.uk/news/world/rss
-  fulltext: true
-  weight: 0.9
-
-- id: independent-asia
-  name: The Independent
-  country: GB
-  lang: en
-  type: rss
-  url: https://www.independent.co.uk/asia/rss
-  fulltext: true
-  weight: 0.9
-
 - id: gma
   name: GMA News
   country: PH
