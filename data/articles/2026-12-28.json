@@ -109,6 +109,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
     "title_orig": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/tong-thu-ky-lien-hop-quoc-phan-doi-vu-tan-cong-cua-my-nham-vao-cuba-post1157223.vnp",
+    "title_orig": "Tổng Thư ký Liên Hợp quốc phản đối vụ tấn công của Mỹ nhằm vào Cuba"
    }
   ],
   "focus": false,
@@ -1103,7 +1108,13 @@
    "Bộ Công an"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/trien-khai-cao-diem-cung-cap-thong-tin-xac-thuc-van-bang-chung-chi-tren-vneid-tu-15-1-2027-100261228222833137.htm",
+    "title_orig": "Triển khai cao điểm cung cấp thông tin, xác thực văn bằng, chứng chỉ trên VNeID từ 15/1/2027"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -5192,6 +5203,11 @@
     "source_id": "cointelegraph",
     "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "title_orig": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks"
+   },
+   {
+    "source_id": "gma",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1013982/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba/story/",
+    "title_orig": "World stocks under pressure, dollar gains after US strike on Cuba"
    }
   ],
   "focus": false,
@@ -8979,28 +8995,37 @@
  },
  {
   "id": "543333779526124b",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYW9GeTZaM1ZOQ25xdHpwQ0VzWDVFbWhpTUZrYlBhUGR5UzNnLVE4bUYzVV9sTVEtd2RMU25iTHpPazdIb0VQY0Vocmt3dVluYUREd2U1T1pJSjR4QnA4OWVVazdUZThNa2xObV93algwYUhMS1ZUT01YdFllSW9waGJhb3NKbVJEcWlqWnZEdW5sZDNsc0xvN1pQNXhrVEVYNUJqcWpWNERtVFBrWHVoZWtRd25KSkJGTnc?oc=5",
-  "source_id": "xangdau-vn",
+  "url": "https://thanhnien.vn/het-giam-thue-gtgt-gia-hang-hoa-tet-ap-luc-tang-185261229000316518.htm",
+  "source_id": "thanhnien",
   "published_at": "2026-12-28T04:00:00+00:00",
   "fetched_at": "2026-12-28T04:27:27.922134+00:00",
-  "title_orig": "Thuế VAT với xăng dầu tăng trở lại mức 10% từ đầu năm 2027",
-  "title_vi": "Thuế VAT với xăng dầu trở lại mức 10% từ đầu năm 2027",
-  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, thuế giá trị gia tăng đối với xăng dầu sẽ tăng trở lại mức 10% từ đầu năm 2027.",
+  "title_orig": "Hết giảm thuế GTGT, giá hàng hóa tết áp lực tăng",
+  "title_vi": "Hết giảm thuế giá trị gia tăng, giá hàng Tết chịu áp lực tăng",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, chính sách giảm 2% thuế giá trị gia tăng sắp kết thúc, và từ 0 giờ ngày 1 tháng 1 năm 2027, thuế suất trở lại mức 10%. Thay đổi này tác động đến nhiều mặt hàng và dịch vụ như thực phẩm chế biến, điện sinh hoạt, xăng dầu, đồ điện gia dụng, ăn uống và du lịch, đúng mùa mua sắm cuối năm.\n\nBộ Tài chính ước tính giá xăng có thể tăng tới 1.900 đồng mỗi lít, còn dầu diesel tăng hơn 2.400 đồng mỗi lít. Một chủ hãng xe khách tuyến TP.HCM – Quảng Trị cho biết nếu vậy, mỗi xe giường nằm tốn thêm khoảng 1,5 đến 2 triệu đồng nhiên liệu cho một chuyến khứ hồi, trong khi vé Tết đã bán trước. Một công ty vận tải khác cũng cho rằng chi phí vận chuyển chắc chắn tăng khi xăng dầu lên giá.\n\nVề phía người tiêu dùng, nhiều người cân nhắc kỹ hơn khi mua sắm, đặt tiệc cuối năm hay tính chi phí về quê. Lãnh đạo Công ty Mebi Farm cho biết với trứng và thuốc thú y, do chi phí đầu vào cao và lãi mỏng, việc thuế tăng gần như chắc chắn có thể tác động đến giá bán.",
   "category": "kinh-te",
   "keywords": [
-   "thuế VAT",
-   "xăng dầu",
-   "năm 2027"
+   "thuế giá trị gia tăng",
+   "giá xăng dầu",
+   "hàng Tết",
+   "Bộ Tài chính"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYW9GeTZaM1ZOQ25xdHpwQ0VzWDVFbWhpTUZrYlBhUGR5UzNnLVE4bUYzVV9sTVEtd2RMU25iTHpPazdIb0VQY0Vocmt3dVluYUREd2U1T1pJSjR4QnA4OWVVazdUZThNa2xObV93algwYUhMS1ZUT01YdFllSW9waGJhb3NKbVJEcWlqWnZEdW5sZDNsc0xvN1pQNXhrVEVYNUJqcWpWNERtVFBrWHVoZWtRd25KSkJGTnc?oc=5",
+    "title_orig": "Thuế VAT với xăng dầu tăng trở lại mức 10% từ đầu năm 2027",
+    "publisher": "Tin tức 24h"
+   }
+  ],
   "focus": true,
-  "story": "Giá xăng dầu trong nước",
+  "story": null,
   "perspectives": null,
-  "image": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/tnw-photo-1798477234934-1798477236498544522436-17984772563151500466720-152-0-1402-2000-crop-1798477263521637042546.jpeg",
   "image_by": null,
-  "image_small": null,
-  "publisher": "Tin tức 24h"
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/tnw-photo-1798477234934-1798477236498544522436-17984772563151500466720-152-0-1402-2000-crop-1798477263521637042546.jpeg",
+  "publisher": null,
+  "brief": false
  },
  {
   "id": "0091440764fc8d9a",
@@ -12804,6 +12829,11 @@
     "source_id": "gma",
     "url": "https://www.gmanetwork.com/news/topstories/world/1013877/tanker-struck-by-unknown-projectile-off-oman-s-khasab-ukmto-says/story/",
     "title_orig": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2242527",
+    "title_orig": "Tanker comes under rocket fire off coast of Oman — UKMTO"
    }
   ],
   "focus": true,
