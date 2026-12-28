@@ -142,6 +142,16 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-a-reconnu-une-defaillance-technique-affirme-la-presidence-finlandaise_6826073_3210.html",
     "title_orig": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/politics/2242457",
+    "title_orig": "Downing Kh-101 over Finland by Russian military would have had worse consequences — Putin"
+   },
+   {
+    "source_id": "trtworld",
+    "url": "https://www.trtworld.com/article/d891a9638cff",
+    "title_orig": "Putin blames technical fault for Russian missile incursion into Finland: Stubb"
    }
   ],
   "focus": false,
@@ -2205,7 +2215,13 @@
    "gian lận bầu cử"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVHMzJCS09FUUNYTEN3WFppZkRYWGdZeDJIeWY2NlYwZUxQMkJ2Y0k1RXo0NFFmQThFeDZFUklPZjZieXI0cDh5eXJHSEhjYkxuUEctNjBNRU96bXlNbFMwLXlWYXBNNTJYRnpmRENQYTRhWG5vWmdnWkVRUXJ3dEhwZ21WN2VMX2tTMlpxQ3RKblBhOVFjNmFJaTAxLTBGUkE0Z0EtOGtkUQ?oc=5",
+    "title_orig": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Thái Lan",
   "perspectives": null,
@@ -4079,6 +4095,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
     "title_orig": "Iran says no talks with US unless sanctions lifted, naval blockade ended"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0#ref=rss",
+    "title_orig": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant"
    }
   ],
   "focus": true,
@@ -8543,6 +8564,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
     "title_orig": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html",
+    "title_orig": "Après l’offensive lancée au Soudan par des paramilitaires depuis l’Ethiopie, le risque de l’escalade régionale"
    }
   ],
   "focus": false,
