@@ -168,6 +168,11 @@
     "source_id": "cna",
     "url": "https://www.channelnewsasia.com/world/russias-putin-admits-finland-missile-incursion-blames-technical-fault-6740201",
     "title_orig": "Russia's Putin admits Finland missile incursion, blames technical fault"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Putin 'apologizes' to Finland for Russian missile incursion"
    }
   ],
   "focus": false,
@@ -256,6 +261,11 @@
     "source_id": "nikkei",
     "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
     "title_orig": "US goods trade deficit hits record on AI-led imports surge"
+   },
+   {
+    "source_id": "oilprice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+    "title_orig": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump"
    }
   ],
   "focus": false,
@@ -2614,6 +2624,16 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
     "title_orig": "US Congress reacts to Trump’s military attack on Cuba"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+    "title_orig": "Cuba strikes spur Democrats to seek limits on Trump's war powers"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/article/3379602/lacks-credibility-democratic-lawmakers-vow-stop-trumps-war-cuba",
+    "title_orig": "‘Lacks credibility’: Democratic lawmakers vow to stop Trump’s war on Cuba"
    }
   ],
   "focus": false,
@@ -3600,6 +3620,11 @@
     "source_id": "trtworld",
     "url": "https://www.trtworld.com/article/56b1f96a93fe",
     "title_orig": "Trump threatens Cuba with 'overwhelming' attack if Havana retaliates"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+    "title_orig": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes"
    }
   ],
   "focus": false,
@@ -4532,6 +4557,11 @@
     "source_id": "tbs",
     "url": "https://www.tbsnews.net/world/eisenkot-vows-firm-response-violent-protests-israel-tensions-spread-across-middle-east-1645161",
     "title_orig": "Eisenkot vows firm response to violent protests in Israel; tensions spread across Middle East"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests",
+    "title_orig": "Israel’s Netanyahu calls for more anti-government protests"
    }
   ],
   "focus": false,

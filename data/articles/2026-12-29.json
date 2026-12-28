@@ -1,5 +1,154 @@
 [
  {
+  "id": "223cf27e3bfe65f5",
+  "url": "https://www.scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T20:26:45+00:00",
+  "fetched_at": "2026-12-28T20:27:29.676538+00:00",
+  "title_orig": "Spain’s King Felipe begins talks on forming government after defeat of Pedro Sanchez",
+  "title_vi": "Nhà vua Tây Ban Nha bắt đầu tham vấn lập chính phủ mới",
+  "summary_vi": "Ngày 28 tháng 12, Nhà vua Tây Ban Nha Felipe VI bắt đầu tham vấn về việc lập chính phủ mới, một tháng sau khi đảng Xã hội của Thủ tướng Pedro Sanchez thất bại trong bầu cử quốc hội. Tại Cung điện Zarzuela ở Madrid, ông tiếp lãnh đạo các đảng nhỏ trước. Theo Hoàng gia, Nhà vua dự kiến trao đổi với tổng cộng tám chính trị gia trong thời hạn đến ngày 29 tháng 12.",
+  "category": "the-gioi",
+  "keywords": [
+   "Tây Ban Nha",
+   "Vua Felipe VI",
+   "Pedro Sanchez",
+   "lập chính phủ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/espana/2026-12-28/las-fuerzas-de-izquierdas-y-el-pnv-trasladan-al-rey-su-temor-a-un-gobierno-con-vox.html",
+    "title_orig": "Las fuerzas de izquierdas y el PNV trasladan al Rey su temor a un Gobierno con Vox"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0239441273d62b4c",
+  "url": "https://tass.com/world/2242495",
+  "source_id": "tass",
+  "published_at": "2026-12-28T20:23:36+00:00",
+  "fetched_at": "2026-12-28T20:27:29.676538+00:00",
+  "title_orig": "After Trump’s return to White House, US delivered strikes on 8 countries — NYT",
+  "title_vi": "NYT: Mỹ đã không kích 8 nước kể từ khi ông Trump trở lại Nhà Trắng",
+  "summary_vi": "Ngày 28 tháng 12, hãng tin TASS dẫn báo The New York Times cho biết từ khi Tổng thống Donald Trump nhậm chức vào tháng 1 năm 2025, Mỹ đã tấn công mục tiêu tại tám nước, gồm Somalia, Iraq, Yemen, Iran, Syria, Nigeria, Venezuela và Cuba. Cùng ngày, ông Trump thông báo quân đội Mỹ đã theo lệnh ông đánh Cuba, phá hủy một cơ sở quân sự và một xưởng đóng tàu ở cảng Havana, nơi ông cho là sản xuất và lắp ráp máy bay không người lái tấn công. Đại diện thường trực Cuba tại Liên Hợp Quốc gọi đây là hành động xâm lược, còn Bộ Ngoại giao Nga lên án mạnh mẽ việc dùng vũ lực mà họ cho là có tính toán trước, vô cớ và trái luật pháp quốc tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Donald Trump",
+   "Cuba",
+   "không kích",
+   "The New York Times"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "4e45903fbbd8e75b",
+  "url": "https://tass.com/world/2242485",
+  "source_id": "tass",
+  "published_at": "2026-12-28T20:01:13+00:00",
+  "fetched_at": "2026-12-28T20:27:29.676538+00:00",
+  "title_orig": "Cuba ready for constructive dialogue with US even amid strikes — president",
+  "title_vi": "Chủ tịch Cuba: Sẵn sàng đối thoại với Mỹ dù bị tấn công",
+  "summary_vi": "Ngày 28 tháng 12 (giờ địa phương), hãng tin TASS của Nga đưa tin Chủ tịch Cuba Miguel Diaz-Canel tuyên bố nước này vẫn để ngỏ đối thoại mang tính xây dựng với Mỹ, kể cả trong đợt leo thang mới nhất. Ông nhấn mạnh đối thoại phải bình đẳng và tôn trọng chủ quyền của Cuba. Theo ông, đàm phán là để người dân hai nước không phải đối mặt với tương lai chết chóc vì tham vọng của một số ít cá nhân và sự ưu ái chính trị dành cho một nhóm thiểu số ở bang Florida vốn thù ghét Cuba.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Miguel Diaz-Canel",
+   "đối thoại"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
+    "title_orig": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel"
+   }
+  ],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "8acb86a0a1dc50ab",
+  "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-28T20:00:00+00:00",
+  "fetched_at": "2026-12-28T20:27:29.676538+00:00",
+  "title_orig": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+  "title_vi": "Vùng Patagonia kỳ vọng hưởng lợi từ siêu dự án khí hóa lỏng 51 tỷ USD của Argentina",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, người dân Patagonia, vùng cực nam Nam Mỹ, hy vọng siêu dự án xuất khẩu khí thiên nhiên hóa lỏng (LNG) của Argentina sẽ giúp công nghiệp và hạ tầng địa phương phát triển. Cuối tháng 11 năm 2026, ba công ty YPF của Argentina, Eni của Italy và XRG của Abu Dhabi đã chốt quyết định đầu tư 51 tỷ USD cho dự án. Khí từ mỏ đá phiến Vaca Muerta sẽ được hóa lỏng trên các cơ sở nổi để xuất khẩu, với công suất ban đầu 12 triệu tấn mỗi năm và lô khí đầu tiên dự kiến vào năm 2030.\n\nHiệp hội doanh nghiệp thị trấn Sierra Grande ước tính giai đoạn xây dựng tạo ra 20.000 việc làm mỗi năm, cao điểm 40.000, còn giai đoạn vận hành khoảng 8.000. Hiệp hội cũng cảnh báo dự án cần thuê doanh nghiệp nhỏ và vừa tại chỗ làm nhà thầu phụ để được cộng đồng chấp thuận. Theo dự báo hiện tại, từ đầu thập niên 2030, LNG có thể mang về cho nhà nước Argentina 10 tỷ USD doanh thu mỗi năm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Argentina",
+   "Patagonia",
+   "khí hóa lỏng LNG",
+   "Vaca Muerta",
+   "YPF"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "26575ccf6ac0f9c0",
+  "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+  "source_id": "npr",
+  "published_at": "2026-12-28T19:34:09+00:00",
+  "fetched_at": "2026-12-28T20:27:29.676538+00:00",
+  "title_orig": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+  "title_vi": "Ông Trump viện dẫn Học thuyết Monroe để biện minh cho việc tấn công Cuba",
+  "summary_vi": "Sáng 28 tháng 12 (giờ Mỹ), tại Mar-a-Lago, Tổng thống Mỹ Donald Trump nói Cuba là mối đe dọa trực tiếp đối với nước Mỹ theo nguyên tắc của Học thuyết Monroe \"được đổi mới và củng cố\", qua đó biện minh cho lệnh tấn công nước này. Học thuyết ra đời năm 1823, khi Tổng thống James Monroe cảnh báo các cường quốc châu Âu không can thiệp vào châu Mỹ. Năm 1904, Tổng thống Theodore Roosevelt mở rộng nó thành cơ sở để Mỹ can thiệp vào Mỹ Latin, và Tổng thống Woodrow Wilson sau đó còn đẩy mạnh việc dùng sức mạnh quân sự.\n\nMột số chuyên gia được đài NPR dẫn lời cho rằng ông Trump đảo ngược cách làm của Roosevelt, vốn ưu tiên ngoại giao và chỉ dùng vũ lực như biện pháp cuối cùng. Nghị sĩ cả hai đảng cũng chỉ trích ông chưa đưa ra lập luận công khai đủ mạnh cho việc tấn công Cuba.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Cuba",
+   "Học thuyết Monroe",
+   "Mỹ Latin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "fd964ac0cf2e8081",
   "url": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
   "source_id": "spiegel",
@@ -379,6 +528,16 @@
    {
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2hrd1dRSmM3bFBpaXJYLU9QR1BjTUZtUXhVOUs4bjRhNDh5eTBPVkhocU1oTGpSTUpnZzV6X1liSVVUZ3ZhREhYMGdqZzZtYW5YbTJ1Q1N3emFJeVUxQnhEamthUkxyLVFEVHpKUFJoLU1Qd2RFYWFYVmlMZldnWWFrbEdScXplUlI3OGFLNWtVc2w1dEg4clA0Z2pYdXFQU0pHM1lrdmp5WURJRldrQW1fYk1vQ2s?oc=5",
+    "title_orig": "Cuba calls for emergency meeting of UN Security Council after US strikes"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-news-moskau-und-peking-fordern-sondersitzung-des-uno-sicherheitsrats-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+    "title_orig": "Kuba-News: Moskau und Peking fordern Sondersitzung des Uno-Sicherheitsrats"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-6740096",
     "title_orig": "Cuba calls for emergency meeting of UN Security Council after US strikes"
    }
   ],
