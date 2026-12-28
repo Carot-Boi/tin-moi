@@ -1,5 +1,885 @@
 [
  {
+  "id": "12f90734f39d01fd",
+  "url": "https://congthuong.vn/thuc-day-phat-trien-nguon-dien-luoi-dien-va-luu-tru-nang-luong-487059.html",
+  "source_id": "congthuong",
+  "published_at": "2026-12-28T11:24:57+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Thúc đẩy phát triển nguồn điện, lưới điện và lưu trữ năng lượng",
+  "title_vi": "Chính phủ yêu cầu đẩy nhanh dự án điện, phát triển hệ thống lưu trữ năng lượng",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Văn phòng Chính phủ thông báo kết luận của Phó Thủ tướng Thường trực Phạm Gia Túc về các dự án nguồn điện và lưới điện trọng điểm. Phó Thủ tướng đề nghị các bộ ngành, địa phương tháo gỡ vướng mắc, không để dự án chậm kéo dài, nhằm bảo đảm đủ điện giai đoạn 2027–2030. Bộ Công Thương phải chịu trách nhiệm trước Thủ tướng nếu chậm triển khai làm ảnh hưởng an ninh năng lượng.\n\nBộ cần đề xuất hoặc ban hành chính sách phát triển nhanh hệ thống pin lưu trữ năng lượng, báo cáo Thủ tướng trước ngày 15 tháng 1 năm 2027. Chính sách hỗ trợ hộ gia đình lắp điện mặt trời tự sản xuất, tự tiêu thụ phải xong chậm nhất trong tháng 1 năm 2027. Ngoài ra, cần nghiên cứu làm ngay đường dây để tăng mua điện từ Lào và Trung Quốc cho miền Bắc trong năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Phạm Gia Túc",
+   "Bộ Công Thương",
+   "an ninh năng lượng",
+   "lưu trữ năng lượng",
+   "điện mặt trời"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-i2.congthuong.vn/resize/rVC6Y1xkWsTvA0J5u1e7iQ2/upload/2026/12/28/tuc-17201054.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "3109cc89dc293230",
+  "url": "https://thanhnien.vn/bang-gia-xuat-hien-tren-dinh-puxailaileng-185261228173151643.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T11:13:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Băng giá xuất hiện trên đỉnh Puxailaileng",
+  "title_vi": "Băng giá xuất hiện trên đỉnh Puxailaileng ở Nghệ An",
+  "summary_vi": "Rạng sáng 28 tháng 12 năm 2026, nhiệt độ xuống khoảng 0 độ C khiến băng giá phủ trắng các khu vực núi cao ở xã Na Ngoi, tỉnh Nghệ An, nhất là đỉnh Puxailaileng. Đến trưa cùng ngày, trời nắng và băng tan. Trước đợt rét, chính quyền xã đã nhắc người dân nhốt gia súc và che chắn chuồng trại để tránh thiệt hại. Puxailaileng cao 2.720 mét, là đỉnh cao nhất dãy Trường Sơn, nằm ở khu vực biên giới Việt – Lào.",
+  "category": "thoi-su",
+  "keywords": [
+   "Puxailaileng",
+   "Nghệ An",
+   "băng giá",
+   "không khí lạnh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/anh-bang-gia-1-1798453477512150675606-0-0-675-1080-crop-17984538521241123615162.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/anh-bang-gia-1-1798453477512150675606-0-0-675-1080-crop-17984538521241123615162.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "7fb91ccced504348",
+  "url": "https://znews.vn/gia-vang-the-gioi-lao-doc-post1706596.html",
+  "source_id": "znews-kd",
+  "published_at": "2026-12-28T11:12:30+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Giá vàng thế giới lao dốc",
+  "title_vi": "Giá vàng thế giới lao dốc, xuống dưới 3.600 USD/ounce",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, giá vàng giao ngay trên Kitco đang giảm 37,7 USD, còn 3.598 USD/ounce. Mức này thấp hơn 35% so với đỉnh lịch sử 5.594,82 USD/ounce lập hồi tháng 1. Kim loại quý đang hướng tới năm giảm mạnh nhất kể từ 2013, còn hợp đồng vàng giao tháng 2 năm 2027 cũng lùi về 3.612 USD/ounce.\n\nMột nguyên nhân là chỉ số đo sức mạnh đồng USD tăng 0,3%, khiến vàng đắt hơn với người mua dùng tiền khác. Giới giao dịch cũng đánh giá có tới 83% khả năng Cục Dự trữ Liên bang Mỹ (Fed) tăng lãi suất trong tháng 1, điều làm giảm sức hút của tài sản không sinh lãi như vàng. Chuyên gia phân tích Nikos Tzabouras cho rằng khi kỳ vọng tăng lãi suất chưa suy yếu, đà tăng của vàng nhiều khả năng bị hạn chế quanh mức 4.000 USD/ounce.\n\nThị trường đang chờ biên bản họp chính sách của Fed, dự kiến công bố ngày 30 tháng 12 theo giờ Mỹ. Ông Tzabouras lưu ý thanh khoản thấp trong tuần nghỉ lễ có thể làm giá biến động mạnh hơn và gia tăng sức ép lên vàng. Trên thị trường kim loại khác, bạc giao ngay giảm 1,8%, xuống 41,7 USD/ounce.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "Fed",
+   "đồng USD",
+   "lãi suất",
+   "giá bạc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "b154bde2e0d8d149",
+  "url": "https://thanhnien.vn/lich-chi-tra-gop-2-thang-luong-huu-truoc-tet-2027-tai-34-tinh-thanh-185261228173824261.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T11:12:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Lịch chi trả gộp 2 tháng lương hưu trước tết 2027 tại 34 tỉnh, thành",
+  "title_vi": "Lịch chi trả gộp 2 tháng lương hưu trước Tết 2027 tại 34 tỉnh, thành",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Bảo hiểm xã hội Việt Nam hướng dẫn chi trả gộp lương hưu, trợ cấp của tháng 1 và tháng 2 năm 2027 để người hưởng đón Tết Đinh Mùi. Với người nhận qua tài khoản, 21 tỉnh, thành, trong đó có TP.HCM, Cần Thơ, Huế, Nghệ An và Quảng Ninh, sẽ chi trả ngày 4 tháng 1. 13 địa phương còn lại, gồm Hà Nội, Hải Phòng, Đà Nẵng, Đồng Nai và Thanh Hóa, chi trả ngày 5 tháng 1. Lịch được điều chỉnh do ngày đầu năm rơi vào kỳ nghỉ, tiếp đó là cuối tuần.\n\nVới người nhận tiền mặt, bưu điện được đề nghị bảo đảm chi trả đủ và đúng hạn. Người già yếu, neo đơn, ốm đau không thể đến điểm chi trả sẽ được trả tại nhà.",
+  "category": "thoi-su",
+  "keywords": [
+   "lương hưu",
+   "Bảo hiểm xã hội Việt Nam",
+   "Tết Nguyên đán 2027",
+   "trợ cấp"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "tienphong-kt",
+    "url": "https://tienphong.vn/chi-tra-gop-2-thang-luong-huu-ngay-dau-nam-2027-post1907150.tpo",
+    "title_orig": "Chi trả gộp 2 tháng lương hưu ngay đầu năm 2027"
+   },
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/trien-khai-chi-tra-2-thang-luong-huu-tro-cap-truoc-tet-nguyen-dan-487070.html",
+    "title_orig": "Triển khai chi trả 2 tháng lương hưu, trợ cấp trước Tết Nguyên đán"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/luong-huu-moi-1792743132871915579413-106-92-660-978-crop-17984539093412098133478.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/luong-huu-moi-1792743132871915579413-106-92-660-978-crop-17984539093412098133478.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "9e7a3df8aa20b6fb",
+  "url": "https://tass.com/economy/2242173",
+  "source_id": "tass",
+  "published_at": "2026-12-28T11:10:40+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+  "title_vi": "Trung Quốc: Hợp tác năng lượng với Nga đang phát triển hiệu quả",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, người phát ngôn Bộ Ngoại giao Trung Quốc Mao Ninh cho biết Trung Quốc và Nga đang duy trì hợp tác hiệu quả trong mọi lĩnh vực, gồm cả năng lượng. Bà nói Bắc Kinh sẵn sàng tiếp tục thúc đẩy những kết quả mới trong hợp tác thực chất vì lợi ích của người dân hai nước. Theo bà, việc này dựa trên nguyên tắc tôn trọng lẫn nhau và cùng có lợi.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nga",
+   "năng lượng",
+   "Mao Ninh"
+  ],
+  "importance": 3,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "ec8493207b141fda",
+  "url": "https://tass.com/politics/2242169",
+  "source_id": "tass",
+  "published_at": "2026-12-28T11:06:21+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM",
+  "title_vi": "Ông Putin bàn triển vọng khôi phục quan hệ Nga – EU với Thủ tướng Slovakia",
+  "summary_vi": "Ngày 28 tháng 12, Tổng thống Nga Vladimir Putin tiếp Thủ tướng Slovakia Robert Fico tại Moscow. Ông Putin cho rằng chuyến thăm là quyết định cá nhân của ông Fico nhằm thúc đẩy quan hệ song phương, và có thể tạo tiền đề tốt để khôi phục quan hệ rộng hơn với các nước châu Âu. Theo ông, việc nối lại quan hệ Nga – Liên minh châu Âu chủ yếu phụ thuộc vào phía châu Âu, vì Moscow không phải bên cắt giảm quan hệ.\n\nNhà lãnh đạo Nga cũng cho biết sẵn sàng trình bày lập trường và đánh giá của Moscow về tình hình Ukraine. Về kinh tế, ông nói hai nước đã khôi phục hoạt động của ủy ban liên chính phủ, nhưng thương mại song phương trong năm qua giảm đáng kể.",
+  "category": "the-gioi",
+  "keywords": [
+   "Vladimir Putin",
+   "Robert Fico",
+   "Nga",
+   "Slovakia",
+   "Liên minh châu Âu"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/russland-slowakischer-ministerpraesident-robert-fico-erneut-zu-besuch-bei-wladimir-putin-a-3b5487ee-09ec-44a0-95d0-da92d5c61154#ref=rss",
+    "title_orig": "Russland: Slowakischer Ministerpräsident Robert Fico erneut zu Besuch bei Wladimir Putin"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
+    "title_orig": "Slovak PM Fico, Putin discuss Ukraine and energy supplies at informal Kremlin talks"
+   }
+  ],
+  "focus": true,
+  "story": null,
+  "perspectives": "Hãng TASS của Nga nhấn mạnh thông điệp của ông Putin rằng việc khôi phục quan hệ Nga – EU phụ thuộc vào châu Âu. Tiêu đề của Der Spiegel (Đức) chú ý việc ông Fico một lần nữa đến gặp ông Putin. Reuters (Anh) gọi đây là cuộc trao đổi không chính thức tại Điện Kremlin, tập trung vào Ukraine và nguồn cung năng lượng.",
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261228/1497565.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "c005f94916044100",
+  "url": "https://www.vietnamplus.vn/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-post1157171.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T11:04:30+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng giám đốc SACOMBANK",
+  "title_vi": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng giám đốc Sacombank",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Ngân hàng Nhà nước chấp thuận việc bổ nhiệm bà Nguyễn Thị Kiều Anh làm Tổng giám đốc Sacombank, tức Ngân hàng Sài Gòn Tài Lộc. Bà sinh năm 1983, là thạc sĩ quản trị kinh doanh, có hơn 20 năm kinh nghiệm tài chính - ngân hàng và từng công tác tại VPBank, LPBank. Trước đó, bà giữ quyền Tổng giám đốc Sacombank từ ngày 2 tháng 11.\n\nViệc kiện toàn lãnh đạo diễn ra khi ngân hàng đang đẩy nhanh đề án tái cơ cấu. Theo báo cáo quý 3 năm 2026, tổng tài sản Sacombank đạt hơn 1 triệu tỷ đồng, tăng 15,3% so với đầu năm. Trong 9 tháng, chi phí hoạt động giảm 19,3%, còn lợi nhuận thuần trước dự phòng đạt 18.741 tỷ đồng, tăng 42,6%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Sacombank",
+   "Nguyễn Thị Kiều Anh",
+   "Tổng giám đốc",
+   "Ngân hàng Nhà nước"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/ba-nguyen-thi-kieu-anh-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-20261228170505847.htm",
+    "title_orig": "Bà Nguyễn Thị Kiều Anh được bổ nhiệm làm Tổng giám đốc Sacombank"
+   },
+   {
+    "source_id": "tienphong-kt",
+    "url": "https://tienphong.vn/nguyen-thi-kieu-anh-chinh-thuc-duoc-bo-nhiem-lam-tong-giam-doc-sacombank-post1907124.tpo",
+    "title_orig": "Nguyễn Thị Kiều Anh chính thức được bổ nhiệm làm Tổng giám đốc SACOMBANK"
+   },
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/ocb-bo-nhiem-va-tai-bo-nhiem-pho-tong-giam-doc-487052.html",
+    "title_orig": "OCB bổ nhiệm và tái bổ nhiệm Phó Tổng Giám đốc"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHoYAb9L7cfEuQ-nVyXqQ-YjG_8FEClmVFsBP2Ep7OWyx3qHYLdSJ9E5B-RFdTOw6_X0xX9pu1S4nndnrAYvnPpc/sacombank-ba-nguyen-thi-kieu-anh.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/ZVGEpksth7og6ErJ-RWw1SrxrABHI63tnuYW6goDxF3kTVNNHAz7y1F26G-jvAMokhsOua-MpxKwoTGZ76gFQg/sacombank-ba-nguyen-thi-kieu-anh.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "37e121a701742a54",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-xay-dung-tu-chu-chien-luoc-bang-ban-linh-giu-vung-muc-tieu-va-nang-luc-thich-ung-post1157170.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T11:01:41+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Xây dựng tự chủ chiến lược bằng bản lĩnh giữ vững mục tiêu và năng lực thích ứng",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm chỉ đạo xây dựng Chiến lược tự chủ quốc gia",
+  "summary_vi": "Chiều 28 tháng 12, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm làm việc với Ban Chính sách, chiến lược Trung ương và các cơ quan liên quan về Đề án \"Chiến lược tự chủ quốc gia\". Ông yêu cầu đề án phải xứng tầm một nghị quyết của Trung ương Đảng cho giai đoạn đến năm 2035, tầm nhìn 2045, và lấy lợi ích quốc gia - dân tộc làm trên hết.\n\nTheo ông, cần phân tầng yêu cầu tự chủ, quản trị các phụ thuộc trọng yếu và chọn ưu tiên, từ chính trị, thể chế, kinh tế, công nghệ đến quốc phòng, đối ngoại. Ban soạn thảo phải trình một danh mục ngắn các ưu tiên cho giai đoạn 2027 đến 2030, kèm chỉ tiêu kiểm chứng được và cơ quan chịu trách nhiệm. Ông cũng yêu cầu chuẩn bị sớm phương án dự phòng, đa dạng hóa và cân đối vốn, ngoại tệ, nhân lực, hạ tầng.\n\nMục tiêu đến năm 2030 là giảm rõ những điểm phụ thuộc nguy hiểm và bảo vệ tốt hơn các chức năng thiết yếu. Đến năm 2035, người Việt Nam phải làm chủ thêm các công đoạn, công nghệ, sản phẩm và đưa được vào chuỗi giá trị quốc tế.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "tự chủ chiến lược",
+   "Chiến lược tự chủ quốc gia",
+   "Ban Chính sách, chiến lược Trung ương"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-zrbaQ5nZspuqvMUHYufycGS6jV2Q1pNTbojD8kzo1QnjG5knfuzfdnJ2SOxTq1mbfSxF1Qkhw-0bgad9ffk24515DWFcPlsYGvc2-nxgxgSt5M2fgUBuOJ-RAp65uBLq7zVpjY2ctdsAL824Xfy5bmy95dOnt5kmNRHWYRG90VAw/ttxvn_tong-bi-thu-chu-tich-nuoc-chu-tri-buoi-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250777-resize.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1edz5V2642FS973fT9tUm00JgmalvNblOIPfyG6nDgQCOHq2xfrNdkuyYCoCDAyeMK9ecernelANgl1dAuInCG4MCehF8mBqHlNOGLVNTajHtT8jaEivIyaeLmrPpsAax4CNanPkJsXe9gaI31YjPWIwy3aqRrO_pyzB4QRB_lWMq/ttxvn_tong-bi-thu-chu-tich-nuoc-chu-tri-buoi-lam-viec-ve-xay-dung-de-an-chien-luoc-tu-chu-quoc-gia-9250777-resize.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "cdec45085078042f",
+  "url": "https://tass.com/world/2242165",
+  "source_id": "tass",
+  "published_at": "2026-12-28T11:00:38+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "US to deliver new strikes against Cuba if Havana opts to respond — Trump",
+  "title_vi": "Ông Trump: Mỹ sẽ tiếp tục tấn công nếu Cuba đáp trả",
+  "summary_vi": "Theo tin ngày 28 tháng 12 của TASS, Tổng thống Mỹ Donald Trump nói với báo Wall Street Journal rằng Washington chỉ tiến hành các đòn tấn công mới nếu Cuba đáp trả bằng quân sự. Ông cho rằng Cuba không nên đáp trả và tuyên bố Mỹ đã chuẩn bị rất kỹ, có hỏa lực rất mạnh. Trước đó, khoảng 2 giờ 30 sáng 28 tháng 12 giờ địa phương, khoảng sáu vụ nổ làm rung chuyển thủ đô La Habana khi Mỹ tấn công, khói dày bốc lên từ khu Casablanca, nơi có xưởng đóng tàu của Hải quân Cuba. Ông Trump cho biết Mỹ chưa có kế hoạch tấn công thêm ngay lúc này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Donald Trump",
+   "Cuba",
+   "La Habana",
+   "tấn công quân sự"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "e8ee9a0bfdb57833",
+  "url": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T11:00:09+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Taiwan expands arsenal of less-lethal weapons to counter Beijing’s maritime militia",
+  "title_vi": "Đài Loan tăng vũ khí ít sát thương để đối phó dân quân biển Trung Quốc",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, lực lượng tuần duyên Đài Loan đang bổ sung vũ khí ít sát thương để đối phó tàu dân quân biển của Trung Quốc đại lục. Đài Bắc ngày càng lo ngại Bắc Kinh dùng tàu dân sự và tàu công vụ để thách thức các yêu sách biển của hòn đảo mà không gây ra đối đầu quân sự trực diện.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đài Loan",
+   "Trung Quốc",
+   "tuần duyên",
+   "dân quân biển"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "e8dc66317f57d486",
+  "url": "https://www.vietnamplus.vn/yeu-cau-mo-tram-thu-phi-neu-tac-duong-dip-cao-diem-tet-post1157168.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T10:54:32+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Yêu cầu mở trạm thu phí nếu tắc đường dịp cao điểm Tết",
+  "title_vi": "Yêu cầu mở barie trạm thu phí nếu ùn tắc dịp cao điểm Tết 2027",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Cục Đường bộ Việt Nam yêu cầu phải mở barie để giải tỏa phương tiện nếu xảy ra tắc đường trước trạm thu phí. Yêu cầu áp dụng cho dịp Tết Dương lịch, Tết Nguyên đán Đinh Mùi và lễ hội Xuân 2027, gửi tới các khu quản lý đường bộ và doanh nghiệp liên quan đến thu phí.\n\nCác đơn vị phải lập phương án phân luồng khi lưu lượng xe tăng đột biến, bổ sung biển báo và tăng lực lượng điều tiết, nhất là tại cửa ngõ Hà Nội và Thành phố Hồ Chí Minh. Họ cũng cần chuẩn bị phương án khắc phục nhanh khi có sự cố, tai nạn. Cục đề nghị Sở Xây dựng các địa phương đôn đốc đơn vị vận tải, bến xe lập kế hoạch phục vụ Tết và chuẩn bị phương tiện dự phòng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cục Đường bộ Việt Nam",
+   "trạm thu phí",
+   "ùn tắc giao thông",
+   "Tết 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtoC3DV80AlBJtVwGCGTKZ3JzB_qofooRoPzMexzjw1le_Urmkn7hE2_4eatFXc4_hXhdaJrStWHMixd16s56SG_URovp32OiIHE-SNFi7Vz67nF47Garoom7r5w8tf2OE-e-wyJciZfSdj4YWSGeZI/ttxvn_ai-tu-y-dat-bien-ne-tram-thu-phi-tren-duong-dan-sinh-tai-dong-nai-8754.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "d05a0a2d8e637a23",
+  "url": "https://thanhnien.vn/trieu-cuong-gay-ngap-nhieu-nha-dan-o-ca-mau-thiet-hai-hang-ti-dong-185261228172856662.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-28T10:49:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Triều cường gây ngập nhiều nhà dân ở Cà Mau, thiệt hại hàng tỉ đồng",
+  "title_vi": "Triều cường gây ngập nhiều nhà dân ở Cà Mau, thiệt hại hàng tỉ đồng",
+  "summary_vi": "Chiều 28 tháng 12, cơ quan phòng chống thiên tai tỉnh Cà Mau cho biết triều cường trong 2 ngày qua đã làm ngập nhiều nhà dân, đường giao thông và ảnh hưởng bờ bao vuông tôm. Xã Cái Đôi Vàm thiệt hại hơn 1,6 tỉ đồng với 39 căn nhà bị ảnh hưởng, còn xã Đất Mới có hơn 13 km đường ngập nặng, thiệt hại khoảng 735 triệu đồng. Tại xã Năm Căn, vỡ bờ bao làm thiệt hại khoảng 400 triệu đồng cho việc nuôi tôm.\n\nỞ xã Thanh Tùng, sạt lở dưới mặt đường gần cầu Trường Đạo khiến ô tô tạm thời không được lưu thông, dự kiến khắc phục trong 1 đến 2 ngày. Dự báo ngày 29 và 30 tháng 12, nước vùng ven biển xuống dần, nhưng nước trong nội đồng vẫn ở mức cao.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cà Mau",
+   "triều cường",
+   "ngập lụt",
+   "sạt lở"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/28/edit-trieu-cuong-ctv-1798453550293510004444-46-0-639-949-crop-17984535670941328060653.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/28/edit-trieu-cuong-ctv-1798453550293510004444-46-0-639-949-crop-17984535670941328060653.jpeg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "4d1b7600d79272f2",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T10:47:43+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "China’s military condemns ‘naked imperial ambitions’ after US strikes on Cuba",
+  "title_vi": "Quân đội Trung Quốc lên án Mỹ tấn công Cuba",
+  "summary_vi": "Ngày 28 tháng 12, quân đội Trung Quốc lên án đợt tấn công mới nhất của Mỹ vào Cuba, cho rằng nó một lần nữa phơi bày \"tham vọng đế quốc trần trụi\" của Washington. Phản ứng được đăng chưa đầy một giờ sau khi Tổng thống Mỹ Donald Trump thông báo đã tiến hành không kích nhằm loại bỏ chương trình tên lửa và máy bay không người lái tấn công của Cuba.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "không kích"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0c6ab851eba80764",
+  "url": "https://tass.com/economy/2242137",
+  "source_id": "tass",
+  "published_at": "2026-12-28T10:41:22+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Transneft pumps oil to refineries, for exports on schedule",
+  "title_vi": "Transneft: Dầu vẫn được bơm đúng kế hoạch đến nhà máy lọc dầu và xuất khẩu",
+  "summary_vi": "Theo tin ngày 28 tháng 12 của hãng thông tấn Nga TASS, ông Nikolay Tokarev, Tổng giám đốc tập đoàn đường ống dầu Transneft, cho biết dầu đang được vận chuyển đúng lịch và đủ khối lượng yêu cầu đến các nhà máy lọc dầu Nga cũng như để xuất khẩu. Ông nói nguồn cung sản phẩm dầu cho công nghiệp, nông nghiệp và vận tải được bảo đảm ổn định. Theo ông, nhờ phối hợp với Bộ Năng lượng Nga, các cơ quan và doanh nghiệp dầu khí, tình hình nảy sinh trên thị trường nhiên liệu vài tháng trước do Ukraine tấn công các nhà máy lọc dầu đã được khắc phục trong thời gian ngắn nhất.",
+  "category": "kinh-te",
+  "keywords": [
+   "Transneft",
+   "Nga",
+   "dầu mỏ",
+   "nhà máy lọc dầu",
+   "Ukraine"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "4e8886a01ea2f09b",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T10:33:50+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Thai court suspends 25 senators in vote rigging case",
+  "title_vi": "Tòa án Thái Lan đình chỉ 25 thượng nghị sĩ trong vụ gian lận bầu cử",
+  "summary_vi": "Ngày 28 tháng 12, Tòa án Tối cao Thái Lan thụ lý đơn của Ủy ban Bầu cử đối với 77 người bị cáo buộc thao túng quá trình chọn Thượng viện năm 2024, qua đó đình chỉ nhiệm vụ 25 thượng nghị sĩ đương nhiệm. Vụ việc bắt nguồn từ khiếu nại của các ứng viên khác về những bất thường, trong đó có cáo buộc mua phiếu và gian lận phiếu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "Tòa án Tối cao",
+   "thượng nghị sĩ",
+   "gian lận bầu cử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Thái Lan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "50a2eb837b529434",
+  "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-28T10:25:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Iran Steps Up Attacks on Ships in the Middle East",
+  "title_vi": "Iran tăng cường tấn công tàu thuyền ở Trung Đông",
+  "summary_vi": "Tính đến sáng sớm 28 tháng 12, đã có bảy tàu bị tấn công ở Vịnh Ba Tư, eo biển Hormuz và Vịnh Oman kể từ ngày 24 tháng 12, khi Iran tiếp tục nhắm vào các chuyến chở dầu. Vụ mới nhất được cơ quan Điều hành Thương mại Hàng hải Anh báo cáo là một tàu dầu trúng vật thể không xác định khi đi vào eo Hormuz, toàn bộ thủy thủ an toàn. Thị trường đang cảnh giác trước nguy cơ gián đoạn lớn nguồn cung.\n\nRiêng vụ tấn công cách Sohar của Oman 22 hải lý về phía bắc đã gây nhiều thương vong. Theo các nguồn chính thức, từ đầu tháng 12 có 16 tàu bị đánh trúng trên eo Hormuz. Công ty tình báo hàng hải Orbital Risk Intelligence ghi nhận 44 vụ Iran tấn công tàu buôn trên cả ba vùng biển trong cùng thời gian.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "tàu chở dầu",
+   "Vịnh Oman"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "dbb0706858de1619",
+  "url": "https://congthuong.vn/chien-su-trung-dong-ngay-28-12-iran-tuyen-bo-kiem-soat-hoan-toan-vinh-batu-487046.html",
+  "source_id": "congthuong",
+  "published_at": "2026-12-28T10:20:15+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Chiến sự Trung Đông ngày 28/12: Iran tuyên bố kiểm soát hoàn toàn Vịnh BaTư",
+  "title_vi": "Iran tuyên bố kiểm soát toàn diện Vịnh Ba Tư và eo biển Hormuz",
+  "summary_vi": "Ngày 28 tháng 12, phát ngôn viên quân sự cấp cao Iran Abolfazl Shekarchi tuyên bố nước này đang kiểm soát toàn diện Vịnh Ba Tư, biển Oman và eo biển Hormuz. Quân đội Iran cũng cho biết ba tàu dầu đã bốc cháy vì va phải thủy lôi ở phía đông eo Hormuz đêm 27 tháng 12, sau khi đi vào vùng cấm. Thông tin này chưa được xác minh độc lập.\n\nCùng ngày 28, người phát ngôn Bộ Ngoại giao Esmaeil Baghaei cảnh báo mọi cuộc tấn công mới của Mỹ hoặc Israel sẽ bị đáp trả mạnh mẽ hơn. Ông nói các hành động gây hấn chưa chấm dứt mà chuyển sang hình thức khác, như trừng phạt và phong tỏa. Ông cũng hoan nghênh vai trò của Trung Quốc trong việc thúc đẩy lòng tin tại Trung Đông.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Vịnh Ba Tư",
+   "eo biển Hormuz",
+   "thủy lôi",
+   "Trung Quốc"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": "https://cdn-i2.congthuong.vn/resize/dnIhFQdTPcp6bSMT6e5VkA2/upload/2026/12/28/map-uki-10190850-11342700-09145341-19360633-16052676-16495326-16153351-18593043-19483735-11162583-15194340-16402292.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-i2.congthuong.vn/resize/gn/upload/2026/12/28/map-uki-10190850-11342700-09145341-19360633-16052676-16495326-16153351-18593043-19483735-11162583-15194340-16402292.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0afdb3cef4ddc991",
+  "url": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
+  "source_id": "france24",
+  "published_at": "2026-12-28T10:17:17+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
+  "title_vi": "Từ cách mạng của Fidel Castro đến đòn không kích của Mỹ: Năm mốc lịch sử Cuba",
+  "summary_vi": "Sau khi Tổng thống Mỹ Donald Trump thông báo tấn công thủ đô La Habana ngày 28 tháng 12, kênh France 24 điểm lại năm mốc lớn của Cuba kể từ cách mạng năm 1959 của Fidel Castro. Mốc đầu là tháng 4 năm 1961, khi khoảng 1.400 người Cuba lưu vong do CIA huấn luyện đổ bộ Vịnh Con Lợn và bị đánh bại trong chưa đầy ba ngày. Tiếp đó là khủng hoảng tên lửa tháng 10 năm 1962 kéo dài 13 ngày, kết thúc khi Liên Xô đồng ý rút tên lửa, còn Mỹ cam kết không xâm lược Cuba.\n\nSau khi khối Xô viết sụp đổ, Cuba bước vào \"Thời kỳ đặc biệt\" với thiếu thốn trầm trọng và cắt điện tới 16 giờ mỗi ngày. Quan hệ với Mỹ tan băng dưới thời Barack Obama và Raul Castro, nhưng ông Trump sau đó siết cấm vận trong nhiệm kỳ đầu. Mốc cuối là việc gia đình Castro chuyển giao quyền lực, với ông Miguel Diaz-Canel trở thành Chủ tịch nước rồi Bí thư thứ nhất Đảng Cộng sản.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Fidel Castro",
+   "Vịnh Con Lợn",
+   "khủng hoảng tên lửa"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+    "title_orig": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions"
+   }
+  ],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "42cde099bd86fe22",
+  "url": "https://dantri.com.vn/kinh-doanh/chu-tich-acv-noi-gi-ve-de-xuat-xoa-2000-ty-dong-no-cua-bamboo-airways-20261228161652871.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T10:16:16+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Chủ tịch ACV nói gì về đề xuất xóa 2.000 tỷ đồng nợ của Bamboo Airways?",
+  "title_vi": "ACV nói không có thẩm quyền xem xét xóa 2.000 tỷ đồng nợ cho Bamboo Airways",
+  "summary_vi": "Sáng 28 tháng 12 năm 2026, tại đại hội cổ đông bất thường, lãnh đạo Tổng công ty Cảng hàng không Việt Nam (ACV) trả lời về đề xuất được miễn tối đa 2.000 tỷ đồng công nợ của Bamboo Airways. Quyền Tổng giám đốc Nguyễn Đức Hùng khẳng định ACV không có căn cứ lẫn thẩm quyền để xem xét việc này.\n\nTheo ông Hùng, Bamboo Airways đang là hãng bay có nợ quá hạn lớn nhất tại ACV. Doanh nghiệp đã khởi kiện hãng ra Tòa án nhân dân Khu vực 1 - Gia Lai, được tòa thụ lý và sẽ tiếp tục theo đuổi vụ kiện để thu hồi nợ. Chủ tịch ACV Nguyễn Cao Cường cho biết chưa nhận được đề nghị chính thức nào từ hãng. Ông mong Bamboo Airways sớm làm việc trực tiếp trên tinh thần thiện chí, đồng thời bày tỏ sẵn sàng ủng hộ hãng phục hồi kinh doanh.",
+  "category": "kinh-te",
+  "keywords": [
+   "ACV",
+   "Bamboo Airways",
+   "công nợ",
+   "hàng không"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/sep-acv-len-tieng-ve-de-xuat-xoa-no-2000-ty-cua-bamboo-airways-post1706588.html",
+    "title_orig": "Sếp ACV lên tiếng về đề xuất xóa nợ 2.000 tỷ của Bamboo Airways"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://photo.znews.vn/w1250/Uploaded/mrndcqjwq/2026_12_28/241226anhbambooairwaystsn_17955058757161554164944_256_0_1596_2560_crop_1795506406668736326487_3.jpg",
+  "image_by": {
+   "source_id": "znews-kd",
+   "url": "https://znews.vn/sep-acv-len-tieng-ve-de-xuat-xoa-no-2000-ty-cua-bamboo-airways-post1706588.html"
+  },
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "5beb89656dde1ea8",
+  "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-28T10:14:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Are Kurdish gains unraveling across the Middle East?",
+  "title_vi": "Người Kurd đối mặt một năm nhiều thất bại tại Trung Đông",
+  "summary_vi": "Theo bài phân tích của đài DW (Đức) đăng ngày 28 tháng 12 năm 2026, đây là năm khó khăn với người Kurd ở Syria, Iraq và Thổ Nhĩ Kỳ. Tại Syria, thỏa thuận ngày 18 tháng 1 buộc Lực lượng Dân chủ Syria do người Kurd chi phối giao lãnh thổ cho chính quyền trung ương và sáp nhập vào quân đội, chấm dứt chế độ tự quản. Ở Thổ Nhĩ Kỳ, tiến trình giải giáp Đảng Công nhân người Kurd (PKK) vẫn chưa hoàn tất.\n\nTại Iraq, hai đảng Kurd lớn tiếp tục kình địch và hai năm sau bầu cử vùng vẫn chưa lập được chính quyền. Ngày 24 tháng 11, chính phủ Iraq còn ra lệnh đưa các cửa khẩu biên giới và một số mỏ dầu của vùng tự trị về trung ương kiểm soát mà không báo trước. Thủ hiến vùng Masrour Barzani phản đối quyết định này, vốn được dự báo làm gay gắt thêm tranh chấp với Baghdad.",
+  "category": "the-gioi",
+  "keywords": [
+   "người Kurd",
+   "Syria",
+   "Iraq",
+   "Thổ Nhĩ Kỳ",
+   "quyền tự trị"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "f953f29a44e91484",
+  "url": "https://dantri.com.vn/thoi-su/de-nghi-bo-y-te-tong-kiem-ke-so-luong-vaccine-tiem-chung-mo-rong-het-han-20261228163539116.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T10:04:46+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Đề nghị Bộ Y tế tổng kiểm kê số lượng vaccine tiêm chủng mở rộng hết hạn",
+  "title_vi": "Thanh tra Chính phủ đề nghị tổng kiểm kê vaccine tiêm chủng mở rộng hết hạn",
+  "summary_vi": "Chiều 28 tháng 12 năm 2026, Thanh tra Chính phủ công bố kết luận thanh tra tại Viện Vệ sinh dịch tễ Trung ương, Viện Pasteur TP.HCM và Viện Pasteur Nha Trang. Cơ quan này đề nghị Bộ Y tế tổng kiểm kê vaccine tiêm chủng mở rộng đã hết hạn ở các viện và địa phương, đồng thời hướng dẫn thủ tục tiêu hủy trước ngày 30 tháng 1 năm 2027. Bộ Y tế cũng phải cùng Bộ Tài chính rà soát việc đặt hàng mua vaccine, trọng tâm giai đoạn 2023–2025, làm rõ đơn giá, số tiền chênh lệch và trách nhiệm.\n\nNếu phát hiện vi phạm, phải thu hồi tiền thiệt hại nếu có, còn trường hợp có dấu hiệu tội phạm thì chuyển cơ quan thẩm quyền. Kết quả thực hiện phải báo cáo Thủ tướng và Thanh tra Chính phủ trước ngày 31 tháng 3 năm 2027. Theo cơ quan thanh tra, nguyên nhân vi phạm có phần do thủ tục đặt hàng phức tạp, kéo dài và quy định pháp luật chưa cụ thể.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Thanh tra Chính phủ",
+   "Bộ Y tế",
+   "vaccine hết hạn",
+   "tiêm chủng mở rộng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "9331f2578f914f7f",
+  "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-kherson-privee-d-electricite-des-pannes-dans-six-autres-regions-d-ukraine_6825724_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-28T10:03:16+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : Kherson privée d’électricité, des pannes dans six autres régions d’Ukraine",
+  "title_vi": "Kherson mất điện, sáu vùng khác của Ukraine cũng bị gián đoạn",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 của báo Le Monde, thành phố Kherson bị mất điện và sáu vùng khác của Ukraine cũng gặp sự cố điện. Thứ trưởng thứ nhất Bộ Năng lượng Artem Nekrassov cho biết các cơ sở phát điện và phân phối điện đã bị nhắm mục tiêu khoảng một trăm lần trong tuần trước ngày đưa tin. Phần lớn trong 24 tỉnh và thủ đô Kiev phải cắt điện để sửa chữa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Kherson",
+   "mất điện",
+   "hạ tầng năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "7bd4f6828734cd3f",
+  "url": "https://dantri.com.vn/o-to-xe-may/piaggio-viet-nam-lap-rap-dong-xe-sprint-va-primavera-ban-chay-dien-20261228130621405.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T10:01:51+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Piaggio Việt Nam lắp ráp dòng xe Sprint và Primavera bản chạy điện",
+  "title_vi": "Piaggio Việt Nam sẽ lắp ráp Vespa Sprint và Primavera chạy điện",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12, Công ty Piaggio Việt Nam đã nộp hồ sơ đăng ký dán nhãn năng lượng cho hai xe máy điện Vespa Sprint và Primavera với Cục Đăng kiểm Việt Nam. Tài liệu công bố ngày 24 tháng 12 cho thấy hai mẫu xe do Piaggio Việt Nam sản xuất, tiêu thụ lần lượt 47,42 và 49,14 oát giờ mỗi km.\n\nTại triển lãm EICMA 2026, hãng đã giới thiệu bản Primavera và Sprint S chạy điện, đạt tốc độ tối đa 45 km/h, đi được 85 km ở chế độ tiết kiệm và dùng pin tháo rời 2,3 kilowatt giờ. Dòng xe này được dự đoán ra mắt tại Việt Nam trong năm 2027. Thị trường xe máy điện đang cạnh tranh hơn khi các hãng lâu năm như Honda, Yamaha cũng đẩy mạnh điện hóa.",
+  "category": "kinh-te",
+  "keywords": [
+   "Piaggio",
+   "Vespa",
+   "xe máy điện",
+   "Cục Đăng kiểm Việt Nam"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "cdce88aaa76ac1f3",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/80-Oil-Could-Be-the-New-Normal-in-2027.html",
+  "source_id": "oilprice",
+  "published_at": "2026-12-28T10:00:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "$80 Oil Could Be the New Normal in 2027",
+  "title_vi": "Dầu 80 USD có thể là mức bình thường mới trong năm 2027",
+  "summary_vi": "Ngày 28 tháng 12, bà Vandana Hari, nhà sáng lập công ty Vanda Insights, nhận định giá dầu Brent năm 2027 có thể ở mức 80 đến 90 USD một thùng nếu thế bế tắc trong chiến tranh Iran kéo dài gần hết năm. Nếu dòng dầu được duy trì gần mức trước chiến tranh, giá có thể ổn định ở 75 đến 85 USD. Bà không kỳ vọng tự do hàng hải trở lại ở eo biển Hormuz, và dự báo phần lớn nhu cầu dầu bị mất trong năm 2026 sẽ phục hồi.\n\nTheo Reuters, giá Brent đang hướng tới mức tăng khoảng 40% trong năm 2026, mạnh nhất kể từ năm 2021. Ngân hàng DBS của Singapore đánh giá xác suất 50% xung đột tiếp tục đóng băng, với giá 85 đến 95 USD. Ở kịch bản xấu nhất, xác suất 5%, giá có thể vọt lên 120 đến 140 USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu Brent",
+   "Iran",
+   "eo biển Hormuz",
+   "DBS",
+   "dự báo 2027"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "ca841fab5da41cd6",
+  "url": "https://tuoitre.vn/tiep-tuc-hoan-phien-phuc-tham-xet-xu-vo-chong-cuu-lanh-dao-vien-phap-y-tam-than-trung-uong-100261228164819651.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T09:59:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Tiếp tục hoãn phiên phúc thẩm xét xử vợ chồng cựu lãnh đạo Viện Pháp y tâm thần Trung ương",
+  "title_vi": "Lại hoãn phiên phúc thẩm vụ án Viện Pháp y tâm thần Trung ương",
+  "summary_vi": "Chiều 28 tháng 12 năm 2026, phiên phúc thẩm vụ án tại Viện Pháp y tâm thần Trung ương phải hoãn do chủ tọa không bảo đảm sức khỏe, chưa có lịch mở lại. Đây là lần hoãn thứ hai, sau lần ngày 16 tháng 12. Phiên tòa xem xét đơn xin giảm nhẹ hình phạt của 31 bị cáo, trong đó có bốn cựu lãnh đạo viện.\n\nCựu Viện trưởng Trần Văn Trường bị tòa sơ thẩm phạt 20 năm tù, còn vợ ông, bà Đặng Thị Hòa, cựu nhân viên viện, bị phạt 8 năm tù. Theo cáo buộc, ông Trường phải chịu trách nhiệm về hơn 8 tỉ đồng nhận hối lộ, trong đó hưởng riêng hơn 6,8 tỉ đồng. Một phần số tiền liên quan việc đưa ra kết luận giám định sai, giúp nhiều bị can, bị cáo, bị án được chữa bệnh bắt buộc.",
+  "category": "thoi-su",
+  "keywords": [
+   "Viện Pháp y tâm thần Trung ương",
+   "Trần Văn Trường",
+   "phúc thẩm",
+   "nhận hối lộ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Vụ án Viện Pháp y tâm thần",
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/cac-bi-cao-1798452311223512495319-483-156-863-882-crop-17984524014111734439406.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/cac-bi-cao-1798452311223512495319-483-156-863-882-crop-17984524014111734439406.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "8a666b61ec6ff871",
+  "url": "https://tuoitre.vn/google-tang-cuong-bao-ve-gemini-truoc-nguy-co-ai-pha-vo-ma-hoa-100261228111255485.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T09:57:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Google tăng cường bảo vệ Gemini trước nguy cơ AI phá vỡ mã hóa",
+  "title_vi": "Google tăng cường ngăn Gemini bị lợi dụng để phá mã hóa",
+  "summary_vi": "Theo Hãng tin Reuters ngày 27 tháng 12, Google bắt đầu bổ sung biện pháp bảo vệ cho hai mô hình trí tuệ nhân tạo Gemini Carbon và Neon, nhằm ngăn chúng bị lợi dụng để phá các hệ thống mã hóa. Hệ thống sẽ chặn yêu cầu hướng dẫn khai thác điểm yếu của thuật toán phổ biến, kể cả khi được diễn đạt thành bài toán trừu tượng. Google cũng sẽ cấm hành vi này trong chính sách sử dụng, nhưng chưa nêu hình thức xử lý, và khẳng định hoạt động an ninh mạng hợp pháp không bị cản trở.\n\nTrước đó trong tháng 12, OpenAI và Anthropic cho biết đã phát hiện điểm yếu mã hóa khi thử nghiệm các mô hình chưa phát hành. Cơ quan An ninh quốc gia Mỹ và hai cơ quan khác đánh giá chưa có mối đe dọa tức thời trên diện rộng, song khuyến nghị các tổ chức đẩy nhanh nâng cấp bảo mật.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Google",
+   "Gemini",
+   "trí tuệ nhân tạo",
+   "mã hóa",
+   "an ninh mạng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "020740f69f3fea1d",
+  "url": "https://dantri.com.vn/the-gioi/iran-noi-chi-dam-phan-truc-tiep-khi-my-dap-ung-cac-dieu-kien-20261228155841765.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-28T09:56:52+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Iran nói chỉ đàm phán trực tiếp khi Mỹ đáp ứng các điều kiện",
+  "title_vi": "Iran nói chỉ đàm phán trực tiếp khi Mỹ đáp ứng các điều kiện",
+  "summary_vi": "Ngày 28 tháng 12, người phát ngôn Bộ Ngoại giao Iran Esmaeil Baghaei cho biết Tehran bác bỏ đàm phán trực tiếp với Mỹ nếu Washington chưa đáp ứng các điều kiện đã nêu. Ông xác nhận Iran nhận được đề nghị đàm phán từ phía Mỹ cách đây ba tuần, dưới dạng thông điệp chứ không phải thư. Iran từng đưa ra bảy điều kiện, gồm chấm dứt xung đột trên mọi mặt trận, ngừng phong tỏa hải quân và giải phóng tài sản bị đóng băng.\n\nTrang Axios đưa tin Phó Tổng thống JD Vance và Bộ trưởng Tài chính Scott Bessent đã gửi thư ngày 5 tháng 12, đề xuất hai bên gặp trực tiếp trong vài ngày để tránh leo thang. Tuy nhiên, thư loại trừ việc nới lỏng ngay trừng phạt hoặc phong tỏa. Chính quyền Tổng thống Donald Trump đến nay vẫn bác các điều kiện của Iran và tuyên bố không vội đàm phán.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "Mỹ",
+   "Esmaeil Baghaei",
+   "đàm phán trực tiếp",
+   "JD Vance"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+    "title_orig": "Iran says no talks with US unless sanctions lifted, naval blockade ended"
+   }
+  ],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "b9a14364646a2c4d",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-cuong-post1157160.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-28T09:56:40+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
+  "title_vi": "Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường",
+  "summary_vi": "Chiều 28 tháng 12 năm 2026, Thủ tướng Lê Minh Hưng hội đàm với Thủ tướng Trung Quốc Lý Cường. Cuộc hội đàm diễn ra nhân dịp ông dự Hội nghị cấp cao Hợp tác Mekong – Lan Thương lần thứ 5 tại thành phố Quế Lâm, Quảng Tây.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Lý Cường",
+   "Trung Quốc",
+   "Mekong – Lan Thương"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmru3VhC-tulG55GieFUyHe896-Wc_-bIrGe8Y9eqpamOnr_a0GnjgsbABpWpoD3Y_EUh9Uy9FE9PM-eoTBmT9E1_sO3-of_NG9sBWDAD2gFH9tDN0OoKOAB67euHjdeJybc/ttxvn_2812-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-khac-cuong-1.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2FifKRIOSDKE7TfL3qip-oWn7NYin6xU9osuvbM2S5S706FleWIxfiKwEur3b_9xYV6-kLswDiURnPsN8QYMb62Lu-BBcF45xMKSpPTO7NPxa6INoc8VEA4DXgeHxkZgOg/ttxvn_2812-thu-tuong-le-minh-hung-hoi-dam-voi-thu-tuong-trung-quoc-ly-khac-cuong-1.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "fd25c9dc36400abf",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379565/whos-whos-out-malaysias-anwar-keeps-zahids-comeback-doubt",
+  "source_id": "scmp",
+  "published_at": "2026-12-28T09:55:18+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Who’s in, who’s out? Malaysia’s Anwar keeps Zahid’s comeback in doubt",
+  "title_vi": "Thủ tướng Malaysia Anwar sắp công bố cải tổ nội các",
+  "summary_vi": "Ngày 28 tháng 12 năm 2026, Quốc vương Malaysia Sultan Ibrahim đồng ý duy trì chính phủ của Thủ tướng Anwar Ibrahim, sau một tuần chính trường xáo trộn. Ông Anwar dự kiến công bố cải tổ nội các ngày 29 tháng 12 và cảnh báo về các cách diễn giải trái ngược đối với sắc lệnh của Quốc vương. Sắc lệnh không đề cập hạn bầu cử tháng 6 năm 2027 mà Chủ tịch liên minh Barisan Nasional Ahmad Zahid Hamidi từng nhắc đến.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Anwar Ibrahim",
+   "Ahmad Zahid Hamidi",
+   "cải tổ nội các"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Malaysia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "1f177d654350bb4d",
+  "url": "https://tuoitre.vn/benh-vien-ung-buou-tphcm-canh-bao-bay-tam-ly-tu-hieu-ung-gia-duoc-o-benh-nhan-tu-y-dung-y-hoc-co-truyen-100261228163133797.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T09:55:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Bệnh viện Ung bướu TP.HCM cảnh báo 'bẫy tâm lý từ hiệu ứng giả dược' ở bệnh nhân tự ý dùng y học cổ truyền",
+  "title_vi": "Bác sĩ cảnh báo bệnh nhân ung thư tự ý dùng thuốc y học cổ truyền",
+  "summary_vi": "Sáng 28 tháng 12 năm 2026, Bệnh viện Ung bướu TP.HCM tổ chức trò chuyện về vai trò của y học cổ truyền trong hỗ trợ điều trị ung thư. Theo khảo sát tại bệnh viện, khoảng 70% người bệnh tự ý dùng y học cổ truyền mà không báo bác sĩ, vì sợ bị la mắng hoặc từ chối điều trị. Bác sĩ cảnh báo một số dược liệu như hà thủ ô có thể gây độc gan nặng, còn trà xanh cô đặc dùng nhiều có thể làm giảm hiệu quả hóa trị, xạ trị.\n\nBác sĩ Trần Hòa An kể một phụ nữ khoảng 62 tuổi bị nghi ung thư phổi đã sợ hãi, tự uống hoa đu đủ đực, nhưng chụp PET/CT sau đó cho thấy không phải ung thư. Theo ông, những trường hợp chưa được chẩn đoán chính xác như vậy dễ tạo ra lời đồn khỏi bệnh nhờ thảo dược. Người dân nên kiểm tra người được cho là khỏi bệnh có thực sự mắc ung thư, đã điều trị gì và có bằng chứng y khoa hay không.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Bệnh viện Ung bướu TP.HCM",
+   "ung thư",
+   "y học cổ truyền",
+   "hiệu ứng giả dược"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/anh-man-hinh-2026-12-23-luc-102028-17979960436942018317434-1798448910089827827835-4-0-386-730-crop-1798448934718569560968.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "fbd49fd2d8801544",
   "url": "https://tass.com/economy/2242063",
   "source_id": "tass",
@@ -142,6 +1022,31 @@
     "source_id": "elpais",
     "url": "https://elpais.com/internacional/2026-12-28/el-gobierno-de-cuba-condena-el-ataque-de-estados-unidos-patria-o-muerte.html",
     "title_orig": "El Gobierno de Cuba condena el ataque de Estados Unidos: “¡Patria o muerte!\""
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/cuba-yeu-cau-ton-trong-chu-quyen-quoc-gia-khang-dinh-khong-khuat-phuc-post1157164.vnp",
+    "title_orig": "Cuba yêu cầu tôn trọng chủ quyền quốc gia, khẳng định không khuất phục"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/dai-su-cuba-tai-viet-nam-len-an-cuoc-tan-cong-cua-my-20261228174803381.htm",
+    "title_orig": "Đại sứ Cuba tại Việt Nam lên án cuộc tấn công của Mỹ"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVEhOLTRLNTUydk9FY0JLLWVGLUNSSzZjX3hWYmtVbnZNYWJoeXEwaGlldWVIU2Y1bmczN0czTk1ZT2RYTnFQbHJDb0N6RVJ5dlFXQmhtQ3ZiZWN3aGplU2ROR3hzeU5Vd0k0aHZrV1NzbGUxTDVnQzBLb0RRQ2JtNEJNUExnSXY2QWVvaWdxX3FSV2lVQTlGWmp1TFFfX3VlQXhuSjBPdUk1VVltSl96Mzd0WUc1OHc?oc=5",
+    "title_orig": "Cuban envoy to Spain condemns US strike, says Cuba will defend itself"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+    "title_orig": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba"
+   },
+   {
+    "source_id": "vnexpress-tg",
+    "url": "https://vnexpress.net/cuba-len-an-cuoc-tap-kich-cua-my-5161122.html",
+    "title_orig": "Cuba lên án cuộc tập kích của Mỹ"
    }
   ],
   "focus": false,
@@ -348,6 +1253,44 @@
   "brief": false
  },
  {
+  "id": "0b9e87ed1c182a2f",
+  "url": "https://tuoitre.vn/bau-duc-sap-chi-gan-700-ti-dong-mua-them-co-phieu-hoang-anh-gia-lai-100261228161400141.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-28T09:29:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Bầu Đức sắp chi gần 700 tỉ đồng mua thêm cổ phiếu Hoàng Anh Gia Lai",
+  "title_vi": "Bầu Đức đăng ký mua thêm 50 triệu cổ phiếu Hoàng Anh Gia Lai",
+  "summary_vi": "Theo thông báo ngày 28 tháng 12 năm 2026, ông Đoàn Nguyên Đức, Chủ tịch Hội đồng quản trị Công ty Hoàng Anh Gia Lai, đăng ký mua thêm 50 triệu cổ phiếu HAG bằng phương thức khớp lệnh, từ ngày 31 tháng 12 đến ngày 29 tháng 1 năm 2027. Với giá đóng cửa 13.600 đồng một cổ phiếu trong phiên 28 tháng 12, số tiền ông dự chi khoảng 680 tỉ đồng. Nếu mua đủ, ông sẽ nắm gần 376 triệu cổ phiếu, nâng tỉ lệ sở hữu cá nhân từ 25,72% lên 29,66%. Tính cả người liên quan, tỉ lệ sở hữu dự kiến tăng từ 30,88% lên 34,83%, nếu các khoản sở hữu liên quan không thay đổi.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Đoàn Nguyên Đức",
+   "Hoàng Anh Gia Lai",
+   "cổ phiếu HAG",
+   "chứng khoán"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/bau-duc-chi-gan-700-ti-dong-mua-vao-50-trieu-co-phieu-hoang-anh-gia-lai-185261228165251261.htm",
+    "title_orig": "Bầu Đức chi gần 700 tỉ đồng mua vào 50 triệu cổ phiếu Hoàng Anh Gia Lai"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/kinh-doanh/bau-duc-muon-mua-them-50-trieu-co-phieu-hag-20261228165149122.htm",
+    "title_orig": "Bầu Đức muốn mua thêm 50 triệu cổ phiếu HAG"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/28/base64-1785922854243848205907-1788193118148616249080-179844887925994956510-20-228-218-607-crop-1798450458907696925299.jpeg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/28/base64-1785922854243848205907-1788193118148616249080-179844887925994956510-20-228-218-607-crop-1798450458907696925299.jpeg",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "449ec1688e431c61",
   "url": "https://tass.com/economy/2242029",
   "source_id": "tass",
@@ -391,7 +1334,18 @@
    "Yury Ushakov"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+    "title_orig": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’"
+   },
+   {
+    "source_id": "reuters-energy",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
+    "title_orig": "Kremlin calls US strike on Cuba an 'unprovoked act of aggression' that may hurt US-Russia ties"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -501,7 +1455,13 @@
    "thí điểm"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tienphong-kt",
+    "url": "https://tienphong.vn/scex-san-giao-dich-tai-san-ma-hoa-hop-phap-dau-tien-chinh-thuc-duoc-cap-phep-tai-viet-nam-post1907126.tpo",
+    "title_orig": "SCEX - Sàn giao dịch tài sản mã hóa hợp pháp đầu tiên chính thức được cấp phép tại Việt Nam"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -704,6 +1664,34 @@
   "story": "Xung đột Bờ Tây",
   "perspectives": null,
   "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "12a890325d45d887",
+  "url": "https://vnexpress.net/tran-dia-s-400-bao-ve-moskva-lo-dien-tren-anh-ve-tinh-5160950.html",
+  "source_id": "vnexpress-tg",
+  "published_at": "2026-12-28T08:57:02+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Trận địa S-400 bảo vệ Moskva lộ diện trên ảnh vệ tinh",
+  "title_vi": "Ảnh vệ tinh cho thấy trận địa tên lửa phòng không S-400 bảo vệ Moskva",
+  "summary_vi": "Ngày 27 tháng 12 năm 2026, trang quân sự Ukraine Militarnyi công bố phân tích ảnh vệ tinh của công cụ tìm kiếm Yandex, cho thấy Nga triển khai radar và ít nhất 10 bệ phóng tên lửa S-350, S-400 tại Moskva. Đây dường như là trận địa S-400 thứ sáu xuất hiện trong thành phố từ khi xung đột Ukraine bùng phát. Bộ Quốc phòng Nga chưa bình luận.\n\nGiới phân tích cho rằng Nga đang tăng cường bảo vệ thủ đô trước các đợt tấn công bằng máy bay không người lái tầm xa của Ukraine. Các nhà nghiên cứu dùng nguồn tin mở xác định Nga đã lập 152 vị trí phòng không trong và quanh Moskva kể từ đầu chiến sự, gồm cả những nơi đã bỏ hoang hoặc chưa xác định chắc chắn. Hiện có ít nhất 20 trận địa S-400 quanh thành phố.",
+  "category": "the-gioi",
+  "keywords": [
+   "S-400",
+   "Moskva",
+   "Nga",
+   "Ukraine",
+   "phòng không"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/28/nh1-1798441173-1527-1798441764.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=BNRVaqa4vOy_WwDFKQYUkw",
   "image_by": null,
   "image_small": null,
   "publisher": null,
@@ -994,6 +1982,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/vn-index-giam-hon-16-diem-trong-ngay-dau-hose-tiep-nhan-co-phieu-tu-hnx-post1157156.vnp",
     "title_orig": "VN-Index giảm hơn 16 điểm trong ngày đầu HOSE tiếp nhận cổ phiếu từ HNX"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/70-co-phieu-giam-san-trong-ngay-dau-hose-phan-bang-vn-index-giam-hon-16-diem-100261228153326291.htm",
+    "title_orig": "70 cổ phiếu giảm sàn trong ngày đầu HoSE phân bảng, VN-Index giảm hơn 16 điểm"
    }
   ],
   "focus": false,
@@ -1599,6 +2592,34 @@
   "image_by": null,
   "image_small": null,
   "publisher": null
+ },
+ {
+  "id": "05604df32f6af3fd",
+  "url": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf",
+  "source_id": "dw",
+  "published_at": "2026-12-28T07:41:00+00:00",
+  "fetched_at": "2026-12-28T11:27:40.326383+00:00",
+  "title_orig": "Germany news: Arms exports hit record high in 2026",
+  "title_vi": "Đức phê duyệt xuất khẩu vũ khí kỷ lục 20,7 tỷ euro trong năm 2026",
+  "summary_vi": "Theo tin đăng ngày 28 tháng 12 năm 2026, Đức đã phê duyệt lượng vũ khí xuất khẩu cao chưa từng có trong năm nay, đạt 20,7 tỷ euro. Số liệu sơ bộ của chính phủ, do hãng tin dpa thu thập, cho thấy con số này cao hơn 55% so với kỷ lục cũ 13,4 tỷ euro lập năm 2024.\n\nUkraine vẫn là khách hàng lớn nhất với giá trị được cấp phép 6,23 tỷ euro, tiếp theo là Mỹ, Hà Lan, Cộng hòa Séc và Litva. Israel lần đầu sau nhiều năm trở lại nhóm 10 nước dẫn đầu, đứng thứ sáu với 976 triệu euro. Ngoại trưởng Johann Wadephul bảo vệ việc xuất khẩu và cho rằng mức tăng là do khủng hoảng, xung đột trên thế giới ngày càng nhiều. Trong khi đó, đảng Cánh Tả cáo buộc chính phủ gây bất ổn Trung Đông và đòi chấm dứt mọi hoạt động xuất khẩu vũ khí.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "xuất khẩu vũ khí",
+   "Ukraine",
+   "Israel",
+   "Johann Wadephul"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
  },
  {
   "id": "b111282f4f34e3bd",
@@ -4001,6 +5022,16 @@
     "source_id": "tbs",
     "url": "https://www.tbsnews.net/worldbiz/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-1645051",
     "title_orig": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/nga-bac-bo-de-xuat-ve-lenh-ngung-ban-vinh-vien-voi-ukraine-100261228152242403.htm",
+    "title_orig": "Nga bác bỏ đề xuất về lệnh ngừng bắn vĩnh viễn với Ukraine"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nga-bac-bo-de-xuat-ngung-ban-lau-dai-voi-ukraine-post1157161.vnp",
+    "title_orig": "Nga bác bỏ đề xuất ngừng bắn lâu dài với Ukraine"
    }
   ],
   "focus": false,
@@ -5307,7 +6338,13 @@
    "Tân Hoa Xã"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+    "title_orig": "China’s top legislature begins reviewing first comprehensive AI law"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -5390,6 +6427,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/thanh-pho-ho-chi-minh-thong-xe-17km-vanh-dai-3-tren-cao-post1157101.vnp",
     "title_orig": "Thành phố Hồ Chí Minh thông xe 17km Vành đai 3 trên cao"
+   },
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/tp-ho-chi-minh-thong-xe-17km-vanh-dai-3-tren-cao-doan-tan-van-long-truong-487055.html",
+    "title_orig": "TP. Hồ Chí Minh: Thông xe 17km Vành đai 3 trên cao đoạn Tân Vạn - Long Trường"
    }
   ],
   "focus": false,
@@ -8836,6 +9878,11 @@
     "source_id": "vnexpress-tg",
     "url": "https://vnexpress.net/khong-quan-my-tich-dan-10-nam-dot-40-ngay-trong-xung-dot-voi-iran-5160931.html",
     "title_orig": "Không quân Mỹ 'tích đạn 10 năm, đốt 40 ngày' trong xung đột với Iran"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/khong-quan-my-dot-dan-duoc-trong-cuoc-chien-chong-iran-185261228170748533.htm",
+    "title_orig": "Không quân Mỹ 'đốt' đạn dược trong cuộc chiến chống Iran"
    }
   ],
   "focus": false,
@@ -8946,6 +9993,16 @@
     "source_id": "tbs",
     "url": "https://www.tbsnews.net/worldbiz/usa/us-democrats-some-republicans-warn-against-trump-attack-cuba-1644981",
     "title_orig": "US Democrats, some Republicans warn against Trump attack on Cuba"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+    "title_orig": "South Africa condemns US military strikes against Cuba, foreign ministry says"
+   },
+   {
+    "source_id": "vnexpress-tg",
+    "url": "https://vnexpress.net/loat-nuoc-chi-trich-my-tan-cong-cuba-5161137.html",
+    "title_orig": "Loạt nước chỉ trích Mỹ tấn công Cuba"
    }
   ],
   "focus": false,
