@@ -638,6 +638,11 @@
     "source_id": "znews-kd",
     "url": "https://znews.vn/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-post1706888.html",
     "title_orig": "Bà Mai Kiều Liên rời ghế CEO Vinamilk"
+   },
+   {
+    "source_id": "tienphong-kt",
+    "url": "https://tienphong.vn/ba-mai-kieu-lien-nop-don-tu-nhiem-tong-giam-doc-vinamilk-post1907510.tpo",
+    "title_orig": "Bà Mai Kiều Liên nộp đơn từ nhiệm Tổng Giám đốc Vinamilk"
    }
   ],
   "focus": false,
@@ -985,7 +990,13 @@
    "ngừng bắn"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+    "title_orig": "Russian attack on Ukraine kills three people"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -3536,6 +3547,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
     "title_orig": "Protests erupt across US against attack on Cuba"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/hang-nghin-nguoi-tuan-hanh-phan-doi-my-tan-cong-cuba-10026122919531155.htm",
+    "title_orig": "Hàng nghìn người tuần hành phản đối Mỹ tấn công Cuba"
    }
   ],
   "focus": false,
@@ -3565,7 +3581,13 @@
    "NATO"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Finland's president tells BBC how Putin apologised for downed Russian missile"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -11697,6 +11719,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/politik/kuba-vs-usa-wenn-selbst-russland-und-china-das-voelkerrecht-verteidigen-kommentar-a-872d51f7-5ee1-444b-b640-a03f0030605b#ref=rss",
     "title_orig": "Kuba vs. USA: Wenn selbst Russland und China das Völkerrecht verteidigen – Kommentar"
+   },
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2243073",
+    "title_orig": "China urges US to lift Cuba embargo, sanctions — UN envoy"
    }
   ],
   "focus": false,
