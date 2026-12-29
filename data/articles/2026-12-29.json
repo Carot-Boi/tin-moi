@@ -3602,6 +3602,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
     "title_orig": "Finland's president tells BBC how Putin apologised for downed Russian missile"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss",
+    "title_orig": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb"
    }
   ],
   "focus": false,
@@ -5030,6 +5035,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
     "title_orig": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-6740871",
+    "title_orig": "Trump faces mounting questions over Cuba strikes as US weighs next steps"
    }
   ],
   "focus": true,
