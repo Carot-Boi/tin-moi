@@ -1052,6 +1052,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/thong-xe-17km-duong-vanh-dai-3-tp-ho-chi-minh-giam-ap-luc-giao-thong-100261228200536604.htm",
     "title_orig": "Thông xe 17km đường Vành đai 3 TP Hồ Chí Minh, giảm áp lực giao thông"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/thoi-su/vanh-dai-3-tphcm-da-thong-81km-bi-gian-doan-boi-1-nut-giao-20261229090555764.htm",
+    "title_orig": "Vành đai 3 TPHCM đã thông 81km, bị gián đoạn bởi 1 nút giao"
    }
   ],
   "focus": false,
@@ -1917,7 +1922,13 @@
    "tỷ giá"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+    "title_orig": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
