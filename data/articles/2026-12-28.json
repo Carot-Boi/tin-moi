@@ -5051,6 +5051,11 @@
     "source_id": "theblock",
     "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
     "title_orig": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/viet-nam-cap-giay-phep-dau-tien-cho-san-giao-dich-tai-san-ma-hoa-100261229054526983.htm",
+    "title_orig": "Việt Nam cấp giấy phép đầu tiên cho sàn giao dịch tài sản mã hóa"
    }
   ],
   "focus": false,
@@ -6716,7 +6721,13 @@
    "trí tuệ nhân tạo"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/dong-usd-huong-den-nam-tang-manh-nhat-ke-tu-2022-100261229053859035.htm",
+    "title_orig": "Đồng USD hướng đến năm tăng mạnh nhất kể từ 2022"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
