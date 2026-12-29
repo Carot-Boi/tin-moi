@@ -114,6 +114,11 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/tong-thu-ky-lien-hop-quoc-phan-doi-vu-tan-cong-cua-my-nham-vao-cuba-post1157223.vnp",
     "title_orig": "Tổng Thư ký Liên Hợp quốc phản đối vụ tấn công của Mỹ nhằm vào Cuba"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/lien-hop-quoc-len-an-cuoc-tan-cong-quan-su-cua-my-vao-cuba-100261229094557068.htm",
+    "title_orig": "Liên hợp quốc lên án cuộc tấn công quân sự của Mỹ vào Cuba"
    }
   ],
   "focus": false,
@@ -1421,7 +1426,13 @@
    "không kích"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
+    "title_orig": "China says it supports Cuba in ‘defending its national sovereignty and dignity’"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -1811,6 +1822,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
     "title_orig": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/nhieu-hang-hang-khong-dieu-chinh-lo-trinh-bay-qua-cuba-post1157265.vnp",
+    "title_orig": "Nhiều hãng hàng không điều chỉnh lộ trình bay qua Cuba"
    }
   ],
   "focus": false,
@@ -3016,6 +3032,16 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
     "title_orig": "Death toll in Gaza Strip reaches 75,000, health ministry says"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+    "title_orig": "Gaza war death toll hits 75,000, health ministry says"
+   },
+   {
+    "source_id": "tbs",
+    "url": "https://www.tbsnews.net/worldbiz/middle-east/gaza-war-death-toll-reaches-75000-health-ministry-1645796",
+    "title_orig": "Gaza war death toll reaches 75,000: health ministry"
    }
   ],
   "focus": false,
