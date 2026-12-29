@@ -189,6 +189,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
     "title_orig": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+    "title_orig": "Google says hacker stole code from 2 Gemini AI models in data breach"
    }
   ],
   "focus": false,
@@ -5045,6 +5050,16 @@
     "source_id": "cna",
     "url": "https://www.channelnewsasia.com/world/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-6740871",
     "title_orig": "Trump faces mounting questions over Cuba strikes as US weighs next steps"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+    "title_orig": "Why has Trump attacked Cuba now?"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "By attacking Cuba, what is Trump trying to achieve?"
    }
   ],
   "focus": true,
