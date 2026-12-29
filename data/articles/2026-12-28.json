@@ -8668,7 +8668,13 @@
    "sức mua tương đương"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/vuot-thai-lan-ve-gdp-theo-suc-mua-phep-thu-nang-luc-noi-sinh-cua-viet-nam-100261229142335581.htm",
+    "title_orig": "Vượt Thái Lan về GDP theo sức mua: Phép thử năng lực nội sinh của Việt Nam"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
