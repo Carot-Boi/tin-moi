@@ -179,7 +179,18 @@
    "mã nguồn AI"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+    "title_orig": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
+    "title_orig": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -2449,6 +2460,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/thu-tuong-le-minh-hung-phat-huy-vai-tro-kinh-te-truong-cua-quoc-gia-100261229191511714.htm",
     "title_orig": "Thủ tướng Lê Minh Hưng: Phát huy vai trò ''kinh tế trưởng'' của quốc gia"
+   },
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/thu-tuong-chi-dao-nganh-tai-chinh-phan-bo-nguon-luc-cho-4-muc-tieu-uu-tien-cua-chinh-phu-trong-nam-2027.htm",
+    "title_orig": "Thủ tướng chỉ đạo ngành tài chính phân bổ nguồn lực cho 4 mục tiêu ưu tiên của Chính phủ trong năm 2027"
    }
   ],
   "focus": false,
@@ -4566,6 +4582,11 @@
     "source_id": "vtv",
     "url": "https://vtv.vn/tong-bi-thu-chu-tich-nuoc-to-lam-nang-cao-nang-suat-chat-luong-la-nhiem-vu-trong-tam-xuyen-suot-10026122918230133.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Nâng cao năng suất, chất lượng là nhiệm vụ trọng tâm, xuyên suốt"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-kip-thoi-loai-bo-nhung-quy-dinh-can-tro-nang-suat-canh-tranh-doi-moi-sang-tao-100261229195147776.htm",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Kịp thời loại bỏ những quy định cản trở năng suất, cạnh tranh, đổi mới sáng tạo"
    }
   ],
   "focus": false,
@@ -5004,6 +5025,11 @@
     "source_id": "vnexpress-tg",
     "url": "https://vnexpress.net/lo-hong-trong-lap-luan-cua-my-khi-tan-cong-cuba-5161271.html",
     "title_orig": "Lỗ hổng trong lập luận của Mỹ khi tấn công Cuba"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+    "title_orig": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?"
    }
   ],
   "focus": true,
@@ -6088,6 +6114,11 @@
     "source_id": "thanhnien",
     "url": "https://thanhnien.vn/kiem-toan-nha-nuoc-chuyen-co-quan-dieu-tra-22-vu-viec-185261229161552206.htm",
     "title_orig": "Kiểm toán Nhà nước chuyển cơ quan điều tra 22 vụ việc"
+   },
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/nam-2026-kien-nghi-xu-ly-tai-chinh-qua-kiem-toan-tang-hon-3-lan.htm",
+    "title_orig": "Năm 2026: Kiến nghị xử lý tài chính qua kiểm toán tăng hơn 3 lần"
    }
   ],
   "focus": false,
@@ -9083,6 +9114,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
     "title_orig": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/29/cuba-une-centaine-de-juristes-americains-juge-le-bombardement-de-l-ile-manifestement-illegal-et-demande-au-congres-d-empecher-d-autres-actes-d-agression_6826287_3210.html",
+    "title_orig": "Cuba : une centaine de juristes américains jugent le bombardement de l’île « manifestement illégal » et demande au Congrès d’empêcher d’autres actes d’agression"
    }
   ],
   "focus": false,
@@ -11724,6 +11760,11 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2243073",
     "title_orig": "China urges US to lift Cuba embargo, sanctions — UN envoy"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/hoi-dong-bao-an-hop-khan-ve-tinh-hinh-cuba-nga-trung-chi-trich-gay-gat-my-giai-thich-100261229234612991.htm",
+    "title_orig": "Hội đồng Bảo an họp khẩn về tình hình Cuba: Nga, Trung chỉ trích gay gắt; Mỹ giải thích"
    }
   ],
   "focus": false,
