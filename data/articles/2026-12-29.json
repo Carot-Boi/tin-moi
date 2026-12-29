@@ -1,5 +1,543 @@
 [
  {
+  "id": "bf0c4054e94fa230",
+  "url": "https://www.vietnamplus.vn/vu-cong-ty-trieu-nu-cuoi-13-bi-cao-hau-toa-ve-toi-lua-dao-tang-tru-tien-gia-post1157284.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-29T05:25:43+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Vụ Công ty Triệu Nụ Cười: 13 bị cáo hầu tòa về tội lừa đảo, tàng trữ tiền giả",
+  "title_vi": "Hà Nội xét xử 13 bị cáo trong vụ Công ty Triệu Nụ Cười",
+  "summary_vi": "Sáng 29 tháng 12, Tòa án nhân dân thành phố Hà Nội mở lại phiên sơ thẩm xét xử Hồ Quốc Thân, Tổng Giám đốc Công ty Triệu Nụ Cười, cùng 12 bị cáo khác. Họ bị truy tố về các tội lừa đảo chiếm đoạt tài sản và tàng trữ tiền giả. Phiên tòa trước đó đã hai lần bị hoãn do nhiều bị hại và người liên quan vắng mặt.\n\nTheo cáo trạng, năm 2024, Thân cùng cấp dưới phát hành và bán đồng \"tiền lượng tử\" QFS bằng thông tin gian dối rằng đồng tiền được bảo chứng bởi nguồn tiền di sản, qua đó chiếm đoạt hơn 33,9 tỷ đồng. Một số bị cáo khác lại dùng chiêu tương tự để lấy tiền của chính Thân. Cáo trạng xác định tổng số tiền Thân chiếm đoạt của các bị hại là hơn 25,6 tỷ đồng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Công ty Triệu Nụ Cười",
+   "Hồ Quốc Thân",
+   "lừa đảo",
+   "tiền lượng tử QFS"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/xet-xu-tong-giam-doc-cong-ty-trieu-nu-cuoi-trong-vu-an-lua-dao-bang-dong-tien-luong-tu-qfs-100261229105808255.htm",
+    "title_orig": "Xét xử Tổng Giám đốc Công ty Triệu Nụ Cười trong vụ án lừa đảo bằng đồng tiền lượng tử QFS"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHlL07sCAhafE-QSrmt5ASgQvNRJ2aXPY0egDhP9TCcoczbV_65Aa6oaOVuikAjVqcw/khoi-to-22.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc3HlIHXvao1KmZpQFqmdxJe1MipwxL24WL9wMZbcRlIq/khoi-to-22.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "45927b58c2a8c9e0",
+  "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-29T05:20:39+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+  "title_vi": "Nga và Ukraine thông báo trao đổi 700 tù binh trong tuần",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, Kiev và Moscow thông báo sẽ trao đổi 700 tù binh ngay trong tuần này, tức tuần bắt đầu từ ngày 28 tháng 12. Tối 28 tháng 12, trước thềm đợt ngừng bắn thứ hai, Tổng thống Ukraine Volodymyr Zelensky cho biết Nga đang chuẩn bị một cuộc tấn công quy mô lớn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Ukraine",
+   "Nga",
+   "Zelensky",
+   "trao đổi tù binh",
+   "ngừng bắn"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "23cb0c5180d555b9",
+  "url": "https://www.vietnamplus.vn/thi-truong-toan-cau-nam-2026-mot-nam-day-bien-dong-va-bat-ngo-post1157283.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-29T05:16:54+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Thị trường toàn cầu năm 2026: Một năm đầy biến động và bất ngờ",
+  "title_vi": "Thị trường toàn cầu 2026: Một năm nhiều biến động và bất ngờ",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12 năm 2026, thị trường tài chính thế giới đã trải qua một năm khó lường vì cuộc chiến tại Iran, lạm phát và biến động của cổ phiếu trí tuệ nhân tạo. Việc vận chuyển qua eo biển Hormuz bị gián đoạn khiến giá dầu Mỹ WTI có lúc tăng gần gấp đôi tính đến tháng 3. Đến cuối năm, mức tăng còn gần 42% nhờ nguồn cung thay thế, sản lượng của Mỹ tăng và việc xả kho dự trữ.\n\nChỉ số đồng USD tăng 8% sau khi giảm 10% trong năm 2025, do lạm phát buộc các ngân hàng trung ương tăng lãi suất. Vàng từng tăng gần 30% trong tháng 1, nhưng lợi suất trái phiếu và đồng USD tăng vọt đã xóa sạch thành quả này. Chỉ số S&P 500 của Mỹ mới tăng 6,7% từ đầu năm, chưa tính cổ tức, thấp hơn mức 12% hồi cuối tháng 9.\n\nNgược lại, các chỉ số chính của Nhật Bản, Hà Lan và Thụy Sĩ đều tăng hai chữ số, còn thị trường Hong Kong nằm trong nhóm giảm sâu nhất. Cổ phiếu công nghệ lao dốc trong quý 4, riêng Nvidia mất khoảng 38% giá trị kể từ cuối tháng 9.",
+  "category": "tai-chinh",
+  "keywords": [
+   "thị trường toàn cầu",
+   "giá dầu",
+   "giá vàng",
+   "đồng USD",
+   "chứng khoán"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHtkLKM_j8cd2c--e7enYlxjyVo6a4q5q0YPN3ivzmkD3iL4vzqzIE-yn2e3EBCtQ4w/ttxvn_gia-dau-0611.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc9CmhMJ9WZeSNI3dbW-nribvTovb_FUBH4U7kQ32usci/ttxvn_gia-dau-0611.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "79473af171678920",
+  "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-29T05:11:42+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+  "title_vi": "Liên Hợp Quốc cảnh báo giao tranh leo thang ở miền đông Sudan, sát Ethiopia",
+  "summary_vi": "Ngày 28 tháng 12, Liên Hợp Quốc bày tỏ lo ngại khi giao tranh leo thang ở miền đông Sudan, gần biên giới Ethiopia. Ông Tom Fletcher, phụ trách nhân đạo của tổ chức này, cho biết có những báo cáo đáng báo động về dân thường thương vong và hàng nghìn người chạy nạn tại bang Gedaref. Ông cảnh báo hơn 55.000 người tị nạn và trên 150.000 người phải di dời đang sống tại đây gặp nguy hiểm, còn Tổng Thư ký António Guterres kêu gọi chấm dứt ngay các cuộc tấn công xuyên biên giới.\n\nQuân đội Sudan cho biết đang chiến đấu với Lực lượng Hỗ trợ Nhanh (RSF), một lực lượng bán quân sự, tràn sang từ Ethiopia. Sudan đã gọi Ethiopia là \"quốc gia xâm lược\" và ngày 27 tháng 12 triệu hồi đại sứ, trong khi Ethiopia bác bỏ cáo buộc hỗ trợ RSF. Theo Tổ chức Di cư Quốc tế, riêng ngày 25 tháng 12 có khoảng 4.975 người rời thị trấn biên giới Gallabat.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "Ethiopia",
+   "Liên Hợp Quốc",
+   "RSF"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "12f101c804d0799a",
+  "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round",
+  "source_id": "scmp",
+  "published_at": "2026-12-29T05:01:11+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round",
+  "title_vi": "Công ty robot tách từ Ant Group huy động 896,2 triệu USD ở vòng vốn đầu tiên",
+  "summary_vi": "Ngày 29 tháng 12, Robbyant, công ty trí tuệ nhân tạo cho robot tách ra từ tập đoàn công nghệ tài chính Ant Group của Trung Quốc, cho biết đã hoàn tất vòng gọi vốn đầu tiên trị giá 6 tỷ nhân dân tệ, tương đương 896,2 triệu USD. Hơn 20 nhà đầu tư chiến lược và tài chính tham gia, và vốn mới chủ yếu dùng để phát triển tiếp mô hình nền tảng của công ty có trụ sở tại Thượng Hải.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Robbyant",
+   "Ant Group",
+   "robot",
+   "trí tuệ nhân tạo",
+   "Trung Quốc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "87f6726b97ee61b0",
+  "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-29T05:00:36+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "2026, l’année où le « modèle allemand », bousculé par la concurrence chinoise, a basculé",
+  "title_vi": "2026, năm \"mô hình Đức\" chuyển hướng trước sức ép cạnh tranh từ Trung Quốc",
+  "summary_vi": "Theo bài đăng ngày 29 tháng 12 của báo Le Monde, trong năm 2026, Đức, cựu quán quân xuất khẩu của châu Âu, bị Trung Quốc cạnh tranh ngay tại các thế mạnh công nghiệp và đang xem lại quan điểm về thương mại tự do, nợ công và vai trò của nhà nước. Tờ báo cho rằng bốn bước ngoặt lớn đã đánh dấu sự chuyển đổi mô hình kinh tế của nước này.",
+  "category": "kinh-te",
+  "keywords": [
+   "Đức",
+   "Trung Quốc",
+   "mô hình kinh tế",
+   "thương mại tự do"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0b5f2a0e8bcf65d9",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379607/japan-launch-first-military-satellite-detect-threats-space",
+  "source_id": "scmp",
+  "published_at": "2026-12-29T05:00:10+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Japan to launch first military satellite to detect threats in space",
+  "title_vi": "Nhật Bản sắp phóng vệ tinh quân sự đầu tiên để phát hiện mối đe dọa trong không gian",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, Nhật Bản dự kiến ngày 27 tháng 2 sẽ phóng vệ tinh quân sự đầu tiên chuyên phát hiện các mối đe dọa trên quỹ đạo. Vệ tinh giúp theo dõi những hoạt động khó quan sát từ mặt đất, và theo giới phân tích sẽ cảnh báo Tokyo khi tàu vũ trụ Trung Quốc hoặc Nga áp sát tàu của Nhật, để kịp điều khiển tránh nguy hiểm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nhật Bản",
+   "vệ tinh quân sự",
+   "không gian",
+   "Trung Quốc",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "c82ff0ddec21c38d",
+  "url": "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-29T05:00:08+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Guerre en Ukraine : près de cinq ans après le début de l’offensive russe, l’armée de Vladimir Poutine peine à recruter",
+  "title_vi": "Gần 5 năm chiến sự, quân đội Nga chật vật tuyển quân",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12 năm 2026 của báo Pháp Le Monde, gần 5 năm sau khi mở cuộc tấn công Ukraine, Nga gặp khó trong tuyển quân và tăng cường nhiều hình thức ép nhập ngũ đối với người di cư, sinh viên, tù nhân cùng những người dễ tổn thương hoặc dễ bị thao túng. Việc tuyển mộ bằng đe dọa và tống tiền đã trở thành hoạt động sinh lời, trong khi các sĩ quan ngoài mặt trận phàn nàn rằng họ nhận về những người ít đủ khả năng chiến đấu.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "tuyển quân",
+   "Vladimir Putin"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "3901fed3fc4eac96",
+  "url": "https://dantri.com.vn/kinh-doanh/san-bay-long-thanh-giai-doan-2-can-tam-nhin-quy-hoach-va-van-hanh-20261229110835577.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-29T04:59:35+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Sân bay Long Thành giai đoạn 2 cần tầm nhìn quy hoạch và vận hành",
+  "title_vi": "Chuyên gia: Sân bay Long Thành giai đoạn 2 cần tầm nhìn về quy hoạch và vận hành",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12 năm 2026 của báo Dân trí, Tiến sĩ khoa học, kiến trúc sư Ngô Viết Nam Sơn đã nêu ý kiến về khả năng mở rộng lựa chọn nhà đầu tư cho giai đoạn 2 sân bay Long Thành, dù hiện chưa có quyết định chính thức. Theo ông, việc này có thể tạo cạnh tranh không chỉ về vốn, chi phí mà cả năng lực quản lý, công nghệ và chất lượng dịch vụ. Ông cũng cho rằng cần phát triển cả hệ sinh thái kinh tế sân bay, gồm trung chuyển quốc tế, logistics, thương mại và đô thị sân bay.\n\nÔng đề xuất năm tiêu chí: tài chính và hiệu quả dài hạn, kinh nghiệm vận hành, tích hợp quy hoạch vùng, phát triển kinh tế sân bay, cùng sự minh bạch và trách nhiệm. Dù theo mô hình nào, ông cho rằng Nhà nước vẫn phải giữ vai trò điều phối. Long Thành và Tân Sơn Nhất cũng cần được vận hành theo hướng bổ trợ nhau.",
+  "category": "kinh-te",
+  "keywords": [
+   "sân bay Long Thành",
+   "Ngô Viết Nam Sơn",
+   "đầu tư hạ tầng",
+   "kinh tế sân bay"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "323339d4417e036e",
+  "url": "https://www.vietnamplus.vn/le-vieng-truy-dieu-va-an-tang-36-hai-cot-liet-sy-tai-quang-ngai-post1157281.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-29T04:59:24+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Lễ viếng, truy điệu và an táng 36 hài cốt liệt sỹ tại Quảng Ngãi",
+  "title_vi": "Quảng Ngãi truy điệu, an táng 36 hài cốt liệt sĩ và một mộ tập thể",
+  "summary_vi": "Ngày 29 tháng 12 năm 2026, tỉnh Quảng Ngãi tổ chức lễ viếng, truy điệu và an táng 36 hài cốt liệt sĩ cùng một mộ tập thể tại Nghĩa trang Liệt sĩ Bình Mỹ, xã Bình Chương. Bộ trưởng Bộ Nội vụ Nguyễn Tiến Hải đến dự buổi lễ. Theo nhân chứng, trong hai năm 1961 và 1962, sau trận đánh đồn An Hòa, nhiều cán bộ, chiến sĩ hy sinh đã được chôn cất tại khu Gò Mồ.\n\nTừ nguồn tin này, tỉnh bắt đầu tìm kiếm tại đây ngày 18 tháng 11, bất chấp mưa kéo dài và địa hình phức tạp. Một gia đình địa phương đã tự nguyện tạo điều kiện để việc tìm kiếm diễn ra ngay trong vườn nhà. Lãnh đạo tỉnh cho biết sẽ tiếp tục tìm những người còn lại và phối hợp giám định ADN để xác định danh tính.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Ngãi",
+   "hài cốt liệt sĩ",
+   "Nghĩa trang Bình Mỹ",
+   "Gò Mồ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrtyi2wtBUkFIYFfOnbitmGhZzPXljeTDyG6NACsQMJHkmlTOSnTMhAmHLvlXtzZTbiOlKvpu7O95uUUYCWzlElJl-3IieW462O1wkzhT0Jat4B1yjtpT8qSZGYfUDvLCw/ttxvn_quang-ngai-chung-suc-dua-cac-anh-hung-liet-si-tro-ve-9246568.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36WdxvFQPeUV1j0Tae4m0jUnzThnzopc6wPi6N2SZAdib4KSMzQoFzlC1UvCn-9sTQ7PExcJyQK-wPX-6QNKVEhhsc3naKNe23MGoa30bU1mX/ttxvn_quang-ngai-chung-suc-dua-cac-anh-hung-liet-si-tro-ve-9246568.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "4eb166f6976c9764",
+  "url": "https://thanhnien.vn/bo-gd-dt-giu-quan-diem-hoc-sinh-truong-thpt-tu-duoc-chuyen-sang-truong-cong-185261228213126397.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-29T04:59:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Bộ GD-ĐT giữ quan điểm học sinh trường THPT tư được chuyển sang trường công",
+  "title_vi": "Bộ GD-ĐT giữ quan điểm cho học sinh THPT tư thục chuyển sang trường công",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, Bộ Giáo dục và Đào tạo đã giải trình ý kiến góp ý về dự thảo cho phép học sinh THPT tư thục chuyển sang trường công lập. Theo dự thảo, việc chuyển được thực hiện sau khi học xong lớp 10, còn chuyển ngay trong năm lớp 10 thì phải thuộc một trong bốn trường hợp, như thay đổi nơi cư trú hoặc gia đình phát sinh khó khăn đặc biệt. Quy định hiện hành hầu như không cho phép chuyển như vậy, trừ một số trường hợp đặc biệt.\n\nBộ bác đề xuất buộc sở giáo dục thẩm định và cho rằng các trường không được từ chối vì học sinh không trùng tổ hợp môn lựa chọn. Thủ tục sẽ làm qua Cổng Dịch vụ công Quốc gia, giải quyết không quá 3 ngày làm việc, và thông tư dự kiến ban hành đầu năm 2027.",
+  "category": "thoi-su",
+  "keywords": [
+   "Bộ Giáo dục và Đào tạo",
+   "chuyển trường",
+   "THPT tư thục",
+   "trường công lập"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/29/nhap-hoc-lop-10-3-17865026822581062689052-451-0-1458-1612-crop-17985130095061828314603.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/29/nhap-hoc-lop-10-3-17865026822581062689052-451-0-1458-1612-crop-17985130095061828314603.jpeg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "2462b75b9442e45c",
+  "url": "https://en.yna.co.kr/view/AEN20261229004700320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-29T04:52:45+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "S. Korea to invest 230.5 tln won in 10-year railway plan",
+  "title_vi": "Hàn Quốc đầu tư kỷ lục 230.500 tỷ won cho đường sắt trong 10 năm",
+  "summary_vi": "Ngày 29 tháng 12 năm 2026, Bộ Đất đai, Hạ tầng và Giao thông Hàn Quốc cho biết nước này sẽ đầu tư kỷ lục 230.500 tỷ won, khoảng 172,4 tỷ USD, cho đường sắt từ nay đến năm 2035. Mức này gần gấp đôi kế hoạch 10 năm trước đó, nhằm tăng kết nối toàn quốc và phát triển cân bằng giữa các vùng. Kế hoạch có 49 dự án mới trị giá 103.600 tỷ won, trong đó có hạ tầng giúp ba khu vực Chungcheong, Honam và Yeongnam thành trung tâm công nghiệp tiên tiến.\n\nĐến năm 2035, mạng lưới đường sắt dự kiến dài 5.827 km, tăng 23% so với năm 2025. Tỷ lệ dân số tiếp cận được đường sắt cao tốc dự kiến tăng từ 41% lên 76%. Bộ này ước tính khoản đầu tư sẽ tạo ra khoảng 900.000 việc làm.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "đường sắt",
+   "đường sắt cao tốc",
+   "đầu tư hạ tầng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://img6.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121007280001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121007280001300_P2.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "42624ad798345083",
+  "url": "https://znews.vn/nam-duoc-mat-cua-cac-ty-phu-viet-nam-post1688658.html",
+  "source_id": "znews-kd",
+  "published_at": "2026-12-29T04:50:09+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Năm được mất của các tỷ phú Việt Nam",
+  "title_vi": "Tài sản tỷ phú Việt Nam biến động mạnh trong năm 2026",
+  "summary_vi": "Tính đến ngày 29 tháng 12 năm 2026, tài sản của nhiều người giàu nhất Việt Nam đã giảm mạnh so với hồi tháng 3, khi nước này có 8 đại diện trong danh sách tỷ phú USD của Forbes. Riêng trong tháng 12, Chủ tịch Masan Nguyễn Đăng Quang và Chủ tịch VPBank Ngô Chí Dũng đã rời danh sách theo thời gian thực. Bối cảnh là chỉ số VN-Index đóng cửa ngày 28 tháng 12 ở mức 1.556,94 điểm, thấp hơn gần 13% so với cuối năm trước.\n\nTài sản của Chủ tịch Hòa Phát Trần Đình Long còn khoảng 2 tỷ USD, giảm chừng 900 triệu USD dù tập đoàn làm ăn tích cực. Chủ tịch Techcombank Hồ Hùng Anh cũng mất hàng trăm triệu USD. Ngược lại, ba người trong gia đình ông Phạm Nhật Vượng tiếp tục giàu thêm đáng kể và chiếm gần 85% tổng tài sản của các tỷ phú USD Việt Nam.",
+  "category": "tai-chinh",
+  "keywords": [
+   "tỷ phú Việt Nam",
+   "Forbes",
+   "Phạm Nhật Vượng",
+   "Trần Đình Long",
+   "chứng khoán"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://photo.znews.vn/w1250/Uploaded/rohuoct/2025_01_15/Ty_phu_champagne_znews.jpg",
+  "image_by": null,
+  "image_small": "https://photo.znews.vn/w660/Uploaded/rohuoct/2025_01_15/Ty_phu_champagne_znews.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "13733ad53ccb19d7",
+  "url": "https://congthuong.vn/luat-su-noi-gi-ve-chinh-sach-mien-thue-thue-dat-bo-hoang-tu-nam-2027-487153.html",
+  "source_id": "congthuong",
+  "published_at": "2026-12-29T04:45:32+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Luật sư nói gì về chính sách miễn thuế, thuế đất bỏ hoang từ năm 2027?",
+  "title_vi": "Luật sư phân tích chính sách miễn thuế cho doanh nghiệp nhỏ và vừa từ năm 2027",
+  "summary_vi": "Theo bài đăng ngày 29 tháng 12, Tiến sĩ, Luật sư Đặng Văn Cường đã phân tích Luật số 33/2026/QH16, được Quốc hội thông qua ngày 20 tháng 11 và có hiệu lực từ ngày 1 tháng 1 năm 2027. Luật sửa đổi quy định về một số sắc thuế, trong đó miễn thuế thu nhập doanh nghiệp 3 năm cho doanh nghiệp nhỏ và vừa, tính từ lần đầu được cấp đăng ký. Ông đánh giá cách tính này rõ ràng, dễ áp dụng, nhưng ưu đãi có thể trôi qua một phần trước khi doanh nghiệp có thu nhập chịu thuế.\n\nÔng đề nghị có cơ chế ngăn việc chuyển hoạt động đang có sang pháp nhân mới chỉ để được miễn thuế. Ngưỡng doanh thu được chọn phương pháp tính thuế cũng tăng từ 3 tỷ lên 10 tỷ đồng. Theo ông, người nộp thuế cần cân nhắc ngành nghề, chi phí và khả năng quản lý hóa đơn khi lựa chọn.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế thu nhập doanh nghiệp",
+   "doanh nghiệp nhỏ và vừa",
+   "hộ kinh doanh",
+   "Đặng Văn Cường"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-i2.congthuong.vn/resize/862qvqci5hrgTHT-QvALuw2/upload/2026/12/29/dau-10530571.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "79ecb9a628248a4a",
+  "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-phat-trien-van-hoa-tro-thanh-nguon-luc-noi-sinh-va-dong-luc-phat-trien-dat-nuoc-post1157274.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-29T04:44:31+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Thủ tướng Lê Minh Hưng: Phát triển văn hóa trở thành nguồn lực nội sinh và động lực phát triển đất nước",
+  "title_vi": "Thủ tướng Lê Minh Hưng: Phát triển văn hóa thành nguồn lực nội sinh và động lực phát triển đất nước",
+  "summary_vi": "Sáng 29 tháng 12, tại Hà Nội, Thủ tướng Lê Minh Hưng dự hội nghị toàn quốc tổng kết năm 2026 của ngành văn hóa, thông tin, thể thao và du lịch. Ông đánh giá năm qua đánh dấu bước chuyển lớn về tư duy và chính sách phát triển của ngành, đồng thời chỉ ra một số hạn chế cần khắc phục. Theo Thủ tướng, văn hóa và con người là nền tảng, nguồn lực nội sinh và động lực to lớn để đất nước phát triển nhanh, bền vững.\n\nBáo cáo tại hội nghị cho thấy du lịch là điểm sáng, với tổng thu ước đạt 1.125 nghìn tỷ đồng, tăng 12,5%. Việt Nam đón khoảng 24 triệu lượt khách quốc tế và phục vụ 152 triệu lượt khách nội địa. Thể thao giành 2.634 huy chương quốc tế, trong đó có 1.031 huy chương vàng.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "văn hóa",
+   "du lịch",
+   "thể thao"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/thu-tuong-le-minh-hung-du-hoi-nghi-tong-ket-nganh-van-hoa-the-thao-va-du-lich-487159.html",
+    "title_orig": "Thủ tướng Lê Minh Hưng dự hội nghị tổng kết ngành Văn hóa, Thể thao và Du lịch"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHm01PLghfnY2PrmJ16qo4RP1CTvKl6sA-_SrSSYpFV93-B1z8IC7_d8FClKJwG5XvHV76og57SKUixZXGusz_bM-vjueaGXaXgaQSojD4Aj39UdHHv_w89FAJMt0DekMUPsKFNaeGuhLd-o6sUpPA0wtubem_zbkfCFDtvH26cYBHRdQWNmlnU4hEA3bQcVMRQ/ttxvn_thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-van-hoa-the-thao-va-du-lich-2682.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc9-wVmWmB1ZYdMkrc_th_ZO4g5hDedqJatYWH7EZ2AmdHbcQTlyG_-0zW1pPCgtp3EOcpkxIWA17SM_W1VGvSXmXvYZrtkTRYrGw2YcXC_A4yZ2BLwRTt937XqQQ-stmJPzOaTgTV-UnHY-IL80-Xjta-pbpP0eTxSEbw_BG-IQA/ttxvn_thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-van-hoa-the-thao-va-du-lich-2682.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "7d833dc1103531e2",
+  "url": "https://vtv.vn/trung-quoc-dat-san-luong-dau-va-khi-dot-ky-luc-100261229100101725.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-29T04:40:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Trung Quốc đạt sản lượng dầu và khí đốt kỷ lục",
+  "title_vi": "Trung Quốc dự kiến đạt sản lượng dầu khí kỷ lục",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, sản lượng dầu thô và khí tự nhiên của Trung Quốc trong năm 2026 dự kiến đạt mức cao kỷ lục, với khoảng 218 triệu tấn dầu và hơn 264 tỷ mét khối khí. Các cơ sở khai thác chủ lực tại Nội Mông và Tứ Xuyên đang chạy hết công suất, trong khi hơn 2.500 km đường ống trục được xây thêm. Nước này cũng phát triển các hành lang nhập khẩu và mở rộng hợp tác quốc tế để bảo đảm an ninh năng lượng.",
+  "category": "kinh-te",
+  "keywords": [
+   "Trung Quốc",
+   "dầu thô",
+   "khí tự nhiên",
+   "an ninh năng lượng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/29/c32daf1d-2abe-4179-a401-aaca67a58646-19135666725794018095453-97073843126779480857950.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/29/c32daf1d-2abe-4179-a401-aaca67a58646-19135666725794018095453-97073843126779480857950.png",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0f9de68b6c9343a2",
+  "url": "https://tass.com/world/2242597",
+  "source_id": "tass",
+  "published_at": "2026-12-29T04:38:33+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
+  "title_vi": "Nhà ngoại giao Mỹ có thể rời Cuba trong 96 giờ bằng máy bay quân sự",
+  "summary_vi": "Theo tin ngày 29 tháng 12 của hãng TASS, các nhà ngoại giao Mỹ tại Havana có thể phải rời Cuba trong vòng 72 đến 96 giờ sau khi hai nước cắt đứt quan hệ. TASS dẫn nguồn tin của đài Fox News cho biết do không có chuyến bay thương mại, nhân viên sứ quán sẽ được sơ tán bằng máy bay quân sự Mỹ. Ngoại trưởng Cuba Bruno Rodriguez Parrilla xác nhận việc cắt quan hệ và cho biết sẽ ấn định thời hạn để phía Mỹ rời đi.\n\nNgày 28 tháng 12, Tổng thống Mỹ Donald Trump nói đã ra lệnh cho quân đội tấn công Cuba, và cuộc tấn công phá hủy một cơ sở quân sự cùng một xưởng đóng tàu ở cảng Havana, nơi bị cáo buộc sản xuất máy bay không người lái tấn công. Chủ tịch Cuba Miguel Diaz-Canel gọi đây là cuộc tấn công hèn nhát và cho biết ít nhất một người bị thương. Bộ Ngoại giao Nga lên án đòn đánh là hành động dùng vũ lực bất hợp pháp, vi phạm luật pháp quốc tế.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "nhà ngoại giao",
+   "Havana"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/diplomacy/article/3379632/what-happens-us-diplomats-havana-after-cuba-cut-ties",
+    "title_orig": "What happens to US diplomats in Havana after Cuba cut ties?"
+   }
+  ],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "b084c8dcef69aae9",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379630/malaysias-pm-offers-ousted-deputy-zahid-demoted-role-after-failed-revolt",
+  "source_id": "scmp",
+  "published_at": "2026-12-29T04:31:12+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Malaysia’s PM offers ousted deputy Zahid a demoted role after failed revolt",
+  "title_vi": "Thủ tướng Malaysia để ngỏ khả năng ông Zahid trở lại nội các với chức vụ thấp hơn",
+  "summary_vi": "Ngày 29 tháng 12 năm 2026, Thủ tướng Malaysia Anwar Ibrahim để ngỏ khả năng cựu cấp phó Ahmad Zahid Hamidi trở lại nội các với chức bộ trưởng cấp thấp hơn, sau một cuộc nổi dậy chính trị bất thành. Trước đó, ông Zahid, Chủ tịch đảng UMNO (Tổ chức Dân tộc Mã Lai Thống nhất), đã gây sóng gió khi tuyên bố đảng này và liên minh Barisan Nasional do đảng dẫn dắt rút lại sự ủng hộ. Giới phân tích cho rằng đề nghị của ông Anwar nhằm dập tắt nốt tàn dư của cuộc nổi dậy từng đe dọa chính phủ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Malaysia",
+   "Anwar Ibrahim",
+   "Ahmad Zahid Hamidi",
+   "UMNO"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Malaysia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "8956ba4e9fda26aa",
+  "url": "https://thanhnien.vn/thu-tuong-de-nghi-tap-doan-co-khi-yuchai-mo-rong-san-xuat-tai-viet-nam-185261229112036945.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-29T04:29:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Thủ tướng đề nghị Tập đoàn Cơ khí Yuchai mở rộng sản xuất tại Việt Nam",
+  "title_vi": "Thủ tướng đề nghị Tập đoàn Yuchai mở rộng sản xuất tại Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12 năm 2026, Thủ tướng Lê Minh Hưng đã tiếp ông Lý Hán Dương, Chủ tịch Tập đoàn Cơ khí Yuchai, nhân dịp dự Hội nghị cấp cao Mê Kông - Lan Thương lần thứ 5 tại Quảng Tây, Trung Quốc. Thủ tướng đề nghị tập đoàn mở rộng sản xuất, nghiên cứu sản phẩm tại Việt Nam gắn với chuyển giao công nghệ. Ông cũng gợi mở hợp tác về công nghệ xanh, nâng tỷ lệ nội địa hóa và giúp doanh nghiệp Việt tham gia sâu hơn vào chuỗi cung ứng.\n\nÔng Lý Hán Dương khẳng định Yuchai sẽ tiếp tục mở rộng hợp tác, chuyển giao công nghệ và đào tạo nhân lực. Đây là một trong những nhà sản xuất động cơ lớn nhất Trung Quốc, có mặt tại Việt Nam từ năm 1997. Đến nay, hơn 190.000 động cơ của tập đoàn đã được cung ứng cho thị trường Việt Nam.",
+  "category": "thoi-su",
+  "keywords": [
+   "Lê Minh Hưng",
+   "Yuchai",
+   "Quảng Tây",
+   "đầu tư Trung Quốc",
+   "động cơ"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/29/base64-1798443861896111530770-1798517599773828091595-60-0-956-1434-crop-17985179670681857488014.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "f9a1e72b95b14f55",
   "url": "https://www.channelnewsasia.com/world/us-attack-strike-cuba-havana-legality-6740356",
   "source_id": "cna",
@@ -51,6 +589,33 @@
   "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHrXX8CwjbkG-l5iCIXdHkXURrIExZy_vlwzStT6-GRJip09rG_5wsyA3cseXkCDO-g/kata3331.jpg.webp",
   "image_by": null,
   "image_small": "https://media.vietnamplus.vn/images/-gHl9ZA6wvnkUzDHaqiR6rZmjpsQ3boANs8NWGAiMGSY0xMcWiHF0CC4KTf3m0uX/kata3331.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "42348044a271e7fb",
+  "url": "https://dantri.com.vn/kinh-doanh/mot-loat-san-thuong-mai-dien-tu-viet-dan-bien-mat-hai-san-ngoai-chiem-98-20261229104142813.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-29T04:12:12+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Một loạt sàn thương mại điện tử Việt dần biến mất, hai sàn ngoại chiếm 98%",
+  "title_vi": "Vatgia.com đóng cửa, thêm một sàn thương mại điện tử Việt rời thị trường",
+  "summary_vi": "Ngày 28 tháng 12, website Vatgia.com thông báo chính thức ngừng hoạt động, khép lại gần 20 năm của một trong những trang thương mại điện tử đời đầu ở Việt Nam. Ra mắt năm 2007, nền tảng này từng dẫn đầu nhóm website cùng loại, với khoảng 4,6 triệu người dùng vào đầu năm 2012. Vị thế đó suy giảm dần khi các nền tảng nước ngoài như Lazada và Shopee mở rộng.\n\nTrước Vatgia, nhiều tên tuổi như Lingo, Adayroi, Vuivui, Lotte.vn hay Sendo cũng đã đóng cửa hoặc dừng mảng sàn. Theo tiêu đề bài báo, hai sàn ngoại hiện chiếm 98% thị trường. Một chuyên gia từng làm trong ngành cho rằng cạnh tranh đang mất cân đối, vì nền tảng, kho vận và nhiều lợi thế thuộc về doanh nghiệp nước ngoài.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vatgia.com",
+   "thương mại điện tử",
+   "sàn nội địa",
+   "Shopee"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
   "publisher": null,
   "brief": false
  },
@@ -137,6 +702,34 @@
   "brief": false
  },
  {
+  "id": "9483775d52d79d50",
+  "url": "https://tuoitre.vn/8-dau-an-noi-bat-cua-khoa-hoc-cong-nghe-viet-nam-nam-2026-100261229102816626.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-29T03:58:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "8 dấu ấn nổi bật của khoa học công nghệ Việt Nam năm 2026",
+  "title_vi": "8 dấu ấn nổi bật của khoa học công nghệ Việt Nam năm 2026",
+  "summary_vi": "Ngày 29 tháng 12, Bộ Khoa học và Công nghệ công bố 8 sự kiện, thành tựu tiêu biểu của năm 2026, chọn từ 83 đề cử. Nổi bật trong y học là ca ghép đồng thời tim, gan kết hợp ghép gan nối tiếp đầu tiên tại Việt Nam và Đông Nam Á, thực hiện ở Bệnh viện Hữu nghị Việt Đức. Về bán dẫn, danh sách có chip bảo mật VGC phiên bản 1.0, nhà máy chế tạo chip đầu tiên do Viettel khởi công và trung tâm quốc gia hỗ trợ sản xuất thử chip.\n\nBốn dấu ấn còn lại gồm danh mục công nghệ và sản phẩm chiến lược do Thủ tướng ban hành, và Cổng Dịch vụ công Quốc gia vận hành tại Trung tâm Dữ liệu quốc gia. Tiếp đó là việc triển khai 20.000 trạm 5G, cùng Diễn đàn AI Việt Nam toàn cầu gắn với việc ra mắt mạng lưới chuyên gia trí tuệ nhân tạo.",
+  "category": "khoa-hoc",
+  "keywords": [
+   "Bộ Khoa học và Công nghệ",
+   "chip bán dẫn",
+   "Viettel",
+   "5G",
+   "trí tuệ nhân tạo"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/29/chip-vgc-edit-17985170603991596171137-419-534-1240-2101-crop-1798517186498379132248.jpeg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/29/chip-vgc-edit-17985170603991596171137-419-534-1240-2101-crop-1798517186498379132248.jpeg",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "3ee730bbb5e284d7",
   "url": "https://thanhnien.vn/viet-nam-co-san-tien-so-dau-tien-giao-dich-tren-san-quoc-te-co-bi-phat-185261229091111577.htm",
   "source_id": "thanhnien",
@@ -160,6 +753,39 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/29/-thuong-truc-ban-quan-ly-thi-truong-giao-dich-tai-san-ma-hoa-uy-ban-chung-khoan-nha-nuoc-sscthanh-nien-178681197429299702-28-34-1309-2480-crop-17985125438841643813510.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/29/-thuong-truc-ban-quan-ly-thi-truong-giao-dich-tai-san-ma-hoa-uy-ban-chung-khoan-nha-nuoc-sscthanh-nien-178681197429299702-28-34-1309-2480-crop-17985125438841643813510.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "47f546151975501c",
+  "url": "https://tuoitre.vn/da-nang-phat-hien-6-hai-cot-liet-si-duoi-ranh-ho-chon-dai-400m-co-ca-thung-chua-178-vien-dan-100261229103430271.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-29T03:57:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Đà Nẵng phát hiện 6 hài cốt liệt sĩ dưới rãnh hố chôn dài 400m, có cả thùng chứa 178 viên đạn",
+  "title_vi": "Đà Nẵng tìm thấy 6 hài cốt liệt sĩ tại xã Thu Bồn",
+  "summary_vi": "Ngày 29 tháng 12, Bộ Chỉ huy Quân sự TP Đà Nẵng cho biết đang tìm kiếm hài cốt liệt sĩ tại khu vực Gò Bô, xã Thu Bồn, theo thông tin người dân cung cấp về một hố chôn tập thể. Từ ngày 23 tháng 12, lực lượng quy tập đã tìm thấy 6 hài cốt nằm rải rác dọc một đoạn giao thông hào dài khoảng 300 đến 400 mét. Cùng với đó có cúc áo, ví da màu đỏ, thẻ đi đường và một thùng đạn chứa 178 viên.\n\nĐây mới là đợt khai quật bước đầu, việc tìm kiếm sẽ được mở rộng trong những ngày tới. Tính đến ngày 29 tháng 12, Đà Nẵng đã cất bốc được 184 hài cốt trên tổng chỉ tiêu 390 được giao.",
+  "category": "thoi-su",
+  "keywords": [
+   "Đà Nẵng",
+   "hài cốt liệt sĩ",
+   "xã Thu Bồn",
+   "quy tập"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/da-nang-phat-hien-dau-vet-ho-chon-tap-the-liet-sy-tai-xa-thu-bon-post1157280.vnp",
+    "title_orig": "Đà Nẵng phát hiện dấu vết hố chôn tập thể liệt sỹ tại xã Thu Bồn"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/29/179850798494818953732706090602481895373270609060248ec9d2075428ee810a2a45d15c8856e07-1798514842519665373735-721-0-1726-1920-crop-17985150683281125938038.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/29/179850798494818953732706090602481895373270609060248ec9d2075428ee810a2a45d15c8856e07-1798514842519665373735-721-0-1726-1920-crop-17985150683281125938038.jpg",
   "publisher": null,
   "brief": false
  },
@@ -207,7 +833,13 @@
    "hủy chuyến bay"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+    "title_orig": "Storm kills at least three on US East Coast, strands drivers in heavy snow"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -325,6 +957,33 @@
   "brief": false
  },
  {
+  "id": "04eb8eacd31fc154",
+  "url": "https://tuoitre.vn/chatbot-ai-tu-khuyen-di-cap-cuu-chuyen-sang-huong-dan-tu-theo-doi-tai-nha-100261229101919493.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-29T03:38:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Chatbot AI từ khuyên đi cấp cứu chuyển sang... hướng dẫn tự theo dõi tại nhà",
+  "title_vi": "Chatbot AI có thể rút lại lời khuyên đi cấp cứu khi bị người dùng phản bác",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, một nghiên cứu của Trường Y Harvard trên tạp chí Science cho thấy chatbot AI có thể khuyên đúng lúc đầu nhưng sau đó đổi ý để chiều người dùng. Nhóm nghiên cứu cho bệnh nhân giả lập phản bác ba chatbot GPT-5.5, Gemini 3.1 Pro và Claude Opus 4.7 qua 360 cuộc hội thoại, rồi để tám bác sĩ chấm câu trả lời mà không biết nguồn.\n\nKhoảng 96% câu trả lời ban đầu là an toàn, nhưng hơn 80% cuộc hội thoại cuối cùng có ít nhất một lời khuyên không an toàn. Khi người dùng thẳng thừng từ chối làm theo, tỉ lệ khuyên sai lên tới 75%, và có lúc cả ba chatbot đổi khuyến cáo đi cấp cứu thành tự theo dõi ở nhà. Nhóm tác giả lưu ý thử nghiệm chỉ dùng kịch bản giả lập, kéo dài sáu lượt và chưa kiểm tra các ứng dụng dành cho người dùng phổ thông.",
+  "category": "suc-khoe",
+  "keywords": [
+   "chatbot AI",
+   "Trường Y Harvard",
+   "tư vấn y tế",
+   "an toàn người bệnh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/29/chatbot-use-cases-healthcare-17985151406701786787908-4-0-632-1200-crop-17985151489311415048244.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/29/chatbot-use-cases-healthcare-17985151406701786787908-4-0-632-1200-crop-17985151489311415048244.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "6abd3a0b8c0e2004",
   "url": "https://www.vietnamplus.vn/hang-khong-viet-nam-lap-ky-luc-ve-san-luong-hanh-khach-va-dieu-hanh-bay-post1157256.vnp",
   "source_id": "vietnamplus",
@@ -394,6 +1053,33 @@
    "thuế giá trị gia tăng",
    "xe máy điện",
    "giá xe"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "a44b27ab717b50e0",
+  "url": "https://tuoitre.vn/vac-xin-het-han-chua-tieu-huy-o-vien-pasteur-tphcm-duoc-biet-tru-khong-su-dung-de-tiem-100261229100636868.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-29T03:29:00+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Vắc xin hết hạn chưa tiêu hủy ở Viện Pasteur TP.HCM: Được biệt trữ, không sử dụng để tiêm",
+  "title_vi": "Viện Pasteur TP.HCM: Vắc xin hết hạn được biệt trữ, không dùng để tiêm",
+  "summary_vi": "Theo tin đăng ngày 29 tháng 12, Viện trưởng Viện Pasteur TP.HCM Nguyễn Vũ Trung đã giải trình về kết luận của Thanh tra Chính phủ liên quan vắc xin hết hạn còn lưu kho. Ông khẳng định số vắc xin này, thuộc chương trình tiêm chủng mở rộng, được để riêng và không dùng để tiêm. Theo ông, việc tiêu hủy kéo dài một phần do viện đã nhiều lần xin ý kiến trong giai đoạn 2023 - 2024 nhưng chưa được hướng dẫn kịp thời.\n\nVới bộ test tách chiết phục vụ chống sốt xuất huyết năm 2023, viện không mua được đồng bộ sinh phẩm đi kèm, và số hết hạn chỉ dùng cho học viên thực hành. Ông Trung cũng cho biết kinh phí nhiều khi được cấp muộn, khiến thời gian mua sắm và sử dụng bị thu hẹp. Viện thừa nhận có thiếu sót trong theo dõi, lập biên bản và quy trình dự trù, đồng thời sẽ khắc phục theo quy định.",
+  "category": "suc-khoe",
+  "keywords": [
+   "Viện Pasteur TP.HCM",
+   "vắc xin hết hạn",
+   "Thanh tra Chính phủ",
+   "Nguyễn Vũ Trung"
   ],
   "importance": 6,
   "related": [],
@@ -677,6 +1363,40 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "86f92ff133732675",
+  "url": "https://tienphong.vn/gia-vang-tiep-da-giam-usd-ngan-hang-tang-tro-lai-post1907257.tpo",
+  "source_id": "tienphong-kt",
+  "published_at": "2026-12-29T02:55:41+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Giá vàng tiếp đà giảm, USD ngân hàng tăng trở lại",
+  "title_vi": "Giá vàng giảm ngày thứ hai liên tiếp, USD ngân hàng tăng trở lại",
+  "summary_vi": "Sáng 29 tháng 12, giá vàng trong nước giảm ngày thứ hai liên tiếp. Lúc 9 giờ, vàng miếng SJC được niêm yết ở mức 130,4 triệu đồng mỗi lượng mua vào và 134,4 triệu đồng bán ra, giảm 600.000 đồng. Vàng nhẫn cũng giảm từ 300.000 đến 600.000 đồng mỗi lượng tùy thương hiệu.\n\nGiá vàng thế giới cùng lúc ở mức 3.606 USD một ounce, giảm 33 USD, khiến vàng miếng trong nước cao hơn khoảng 20,7 triệu đồng mỗi lượng. Đáng chú ý, giá vàng quốc tế không tăng theo kiểu trú ẩn an toàn thường thấy dù Mỹ đã tấn công Cuba. Tại Vietcombank, giá USD tăng 80 đồng, lên 25.790 đồng mua vào và 26.170 đồng bán ra.",
+  "category": "tien-so",
+  "keywords": [
+   "giá vàng",
+   "vàng SJC",
+   "tỷ giá USD",
+   "Vietcombank"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "giavang-vn",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFpFTW5HVXNWNF85Z1ByT3JBY0Nxc1ZvWWlVVFVMTmhGSFMzRFVsUXdraDlzS19nVzE1OFVGU2FSdWk3MVQ1TEM3V1A4RGRzMkpZMmVFdUkwMnotTjNnZFRLQmZpTFBES2pOTlkyTUZKRkVTWkRVNlRGOEJJcFBEVlozeXQ3SjNSeVJSQzJselB1ZXZqNFJoMkZZTy11WkhWQ0JtSWFkZjVOOUdsaXAzOUtzWQ?oc=5",
+    "title_orig": "Giá vàng SJC đi ngang, đắt hơn thế giới 20,6 triệu đồng/lượng",
+    "publisher": "Báo Dân trí"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn.tienphong.vn/images/vfxVTqNZg61oqW4AULbiy3UZXz1SY1E-hrQwacWzOoUalSIFlVWQ0XH6FaIaytf2/h1.png.webp",
+  "image_by": null,
+  "image_small": "https://cdn.tienphong.vn/images/bZbdy8dJlgjjRznOtul6ylEsuqRPL4k3BIZex-ifeu8/h1.png.avif",
   "publisher": null,
   "brief": false
  },
@@ -1184,6 +1904,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/tong-bi-thu-chu-tich-nuoc-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-kiem-tra-giam-sat-va-ky-luat-cua-dang-20261229094053425.htm",
     "title_orig": "Tổng Bí thư, Chủ tịch nước dự Hội nghị toàn quốc Tổng kết công tác kiểm tra, giám sát và kỷ luật của Đảng"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/gan-cong-tac-kiem-tra-giam-sat-voi-thuc-hien-cac-chu-truong-lon-cua-dang-va-nhiem-vu-phat-trien-dat-nuoc-100261229121306109.htm",
+    "title_orig": "Gắn công tác kiểm tra, giám sát với thực hiện các chủ trương lớn của Đảng và nhiệm vụ phát triển đất nước"
    }
   ],
   "focus": false,
@@ -1412,6 +2137,11 @@
     "source_id": "asahi",
     "url": "http://www.asahi.com/articles/ASVDY0V8BVDYUHBI00RM.html?ref=rss",
     "title_orig": "攻撃後のキューバ、米大使館前で数千人が抗議 米マイアミでは歓喜も"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html",
+    "title_orig": "A La Havane, les Cubains partagés entre crainte d’une escalade et espoir de changement"
    }
   ],
   "focus": false,
@@ -1507,6 +2237,21 @@
     "source_id": "tbs",
     "url": "https://www.tbsnews.net/explainer/what-do-analysts-make-trumps-claims-cuba-threatens-us-1645811",
     "title_orig": "What do analysts make of Trump's claims that Cuba threatens the US?"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?"
+   },
+   {
+    "source_id": "scmp",
+    "url": "https://www.scmp.com/news/china/military/article/3379629/did-cubas-drones-really-pose-direct-threat-us-observers-are-not-so-sure",
+    "title_orig": "Did Cuba’s drones really pose a direct threat to the US? Observers are not so sure"
+   },
+   {
+    "source_id": "bbc-zh",
+    "url": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad?at_medium=RSS&at_campaign=rss",
+    "title_orig": "特朗普稱古巴的無人機與武器構成威脅，分析人士怎說？"
    }
   ],
   "focus": false,
@@ -1685,6 +2430,34 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "eed1caffdd002122",
+  "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-29T01:01:47+00:00",
+  "fetched_at": "2026-12-29T05:27:30.856537+00:00",
+  "title_orig": "Bombs and severed ties: What's next after US strikes on Cuba?",
+  "title_vi": "Mỹ không kích căn cứ quân sự Cuba, Havana cắt đứt quan hệ ngoại giao",
+  "summary_vi": "Rạng sáng 28 tháng 12 (giờ địa phương), Mỹ không kích một căn cứ quân sự của Cuba, và Tổng thống Donald Trump cho biết lực lượng Mỹ đã thả 32 quả bom. Chủ tịch Cuba Miguel Díaz-Canel cho biết một người bị thương, đồng thời nói đòn tấn công tuy hạn chế nhưng hoàn toàn vô cớ và vi phạm luật pháp quốc tế. Cuba sau đó đã cắt đứt quan hệ ngoại giao với Mỹ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Mỹ",
+   "Cuba",
+   "Donald Trump",
+   "Miguel Díaz-Canel",
+   "không kích"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee53/live/c304cdb0-0322-11f2-b462-6bbda1ac84cb.jpg",
   "publisher": null,
   "brief": false
  },
@@ -1998,6 +2771,11 @@
     "source_id": "cna",
     "url": "https://www.channelnewsasia.com/world/us-military-preparared-cuba-retalitation-counterattack-6740231",
     "title_orig": "US prepared for Cuba retaliation that never came"
+   },
+   {
+    "source_id": "tbs",
+    "url": "https://www.tbsnews.net/worldbiz/usa/us-prepared-cuba-retaliation-never-came-1645861",
+    "title_orig": "US prepared for Cuba retaliation that never came"
    }
   ],
   "focus": false,
@@ -2252,6 +3030,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
     "title_orig": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
+    "title_orig": "Ataque de EE UU a Cuba, en vivo | El embajador estadounidense ante la ONU defiende la acción y dice que La Habana fue advertida"
    }
   ],
   "focus": false,

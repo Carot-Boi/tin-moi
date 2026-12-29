@@ -1207,7 +1207,13 @@
    "Havana"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/dai-su-cuba-tai-viet-nam-chinh-phu-se-lam-moi-dieu-co-the-de-ngan-chan-leo-thang-quan-su-post1157277.vnp",
+    "title_orig": "Đại sứ Cuba tại Việt Nam: Chính phủ sẽ làm mọi điều có thể để ngăn chặn leo thang quân sự"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -1431,6 +1437,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/china/diplomacy/article/3379618/china-says-it-supports-cuba-defending-its-national-sovereignty-and-dignity",
     "title_orig": "China says it supports Cuba in ‘defending its national sovereignty and dignity’"
+   },
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
+    "title_orig": "China says it opposes US action against Cuba"
    }
   ],
   "focus": false,
