@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-30T15:27:33.186818+00:00",
+ "updated_at": "2026-12-30T16:27:35.115077+00:00",
  "run": {
-  "fetched": 650,
-  "new": 125,
-  "ranked": 125,
-  "selected": 25,
-  "summarized": 25,
+  "fetched": 665,
+  "new": 83,
+  "ranked": 83,
+  "selected": 23,
+  "summarized": 23,
   "provider": "claude_cli",
-  "source_errors": 1,
-  "merged_into_existing": 10,
+  "source_errors": 0,
+  "merged_into_existing": 11,
   "rewritten": 0,
-  "images": 12,
+  "images": 14,
   "podcasts": [],
-  "duration_s": 138.5
+  "duration_s": 115.0
  },
  "source_status": {
   "vnexpress": {
@@ -64,8 +64,8 @@
    "error": null
   },
   "france24": {
-   "count": 0,
-   "error": "HTTP 403"
+   "count": 15,
+   "error": null
   },
   "dw": {
    "count": 15,
