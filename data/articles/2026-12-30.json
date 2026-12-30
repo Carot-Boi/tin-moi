@@ -154,7 +154,13 @@
    "đàm phán"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+    "title_orig": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
+   }
+  ],
   "focus": false,
   "story": "Chiến sự Nga – Ukraine",
   "perspectives": null,
@@ -637,6 +643,11 @@
     "source_id": "vnexpress-tg",
     "url": "https://vnexpress.net/chu-tich-cuba-chung-toi-khong-bao-gio-dau-hang-5162018.html",
     "title_orig": "Chủ tịch Cuba: Chúng tôi không bao giờ đầu hàng"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576",
+    "title_orig": "Cuba vows never to 'kneel' before US in wake of airstrike"
    }
   ],
   "focus": false,
@@ -1176,7 +1187,13 @@
    "Mỹ"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0YyUW10bEM3eEw2azFhY0lPc2xZUm9WaExmeEhiREhCS2FNVV80SjlIdzdnTmdxMGJNZUt0cGhwRHZ3V1l1ZXZBdnl1X2dtVHkyUG5KMHVibUUxRU05cWxHRmxYRHVFWTR5ZXhPeVVsMGZkbkxfNE91RlJqNkR0R1JJelk2UQ?oc=5",
+    "title_orig": "US defends strikes at UN, says Cuba are ‘Houthis of the Caribbean’"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -2737,7 +2754,13 @@
    "tiêu dùng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/hang-thoi-trang-dich-vu-goi-xe-ve-may-bay-thong-bao-thue-vat-tro-lai-10-tu-1-1-2027-100261230222718541.htm",
+    "title_orig": "Hãng thời trang, dịch vụ gọi xe, vé máy bay… thông báo thuế VAT trở lại 10% từ 1-1-2027"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -7044,6 +7067,11 @@
     "source_id": "npr",
     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
     "title_orig": "Trump promises a 'free Cuba' at meeting of Latin American allies"
+   },
+   {
+    "source_id": "spiegel",
+    "url": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261#ref=rss",
+    "title_orig": "Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus"
    }
   ],
   "focus": false,
