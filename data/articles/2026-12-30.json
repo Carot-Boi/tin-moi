@@ -1054,6 +1054,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
     "title_orig": "French PM Lecornu blames AI for 'wave' of cyberattacks after parliament site hit"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
+    "title_orig": "French PM blames AI for 'wave' of hacks after parliament site hit"
    }
   ],
   "focus": false,
@@ -3274,6 +3279,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF?oc=5",
     "title_orig": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Ukrainians hope for respite ahead of new year ceasefire"
    }
   ],
   "focus": false,
@@ -7436,7 +7446,13 @@
    "năng lượng"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/world/2243699",
+    "title_orig": "France to suffer most in EU from ban on Russian LNG supplies — presidential candidate"
+   }
+  ],
   "focus": true,
   "story": null,
   "perspectives": null,
