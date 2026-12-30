@@ -159,6 +159,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
     "title_orig": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/us-working-new-round-russia-ukraine-peace-talks-in-january-kremlin-says-6743546",
+    "title_orig": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says"
    }
   ],
   "focus": false,
@@ -2819,7 +2824,13 @@
    "không kích"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDYyZE5UWEdrWll2TnJqZS1UQ0Rfd3QtS3ZpZnRiNlBXMlY0VHptb3JtSHFnVFRxOWdZNG1jVFItSElEVjRwd1BLNVFkRVhobHM5UVdsaWJHSHhfbjJqVW1faXVhOTFobWY2Um5QQ2FxOURSc1hvNWo1NHEwZFVFZnNlV0Y?oc=5",
+    "title_orig": "Cubans react to ongoing tension between US and Cuba"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -13162,6 +13173,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
     "title_orig": "Israeli intelligence links Iran to alleged Cuban drone threat to US"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+    "title_orig": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba"
    }
   ],
   "focus": false,
