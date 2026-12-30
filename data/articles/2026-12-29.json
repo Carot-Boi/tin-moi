@@ -214,6 +214,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
     "title_orig": "Google says hackers stole code from Gemini AI models"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+    "title_orig": "Hacker copied code for two Gemini AI models, Google says"
    }
   ],
   "focus": false,
