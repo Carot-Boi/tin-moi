@@ -67,11 +67,11 @@
  "outro": "Bản tin sáng ngày 30 tháng 12 năm 2026 xin được khép lại tại đây. Cảm ơn quý vị đã lắng nghe, hẹn gặp lại quý vị trong bản tin tiếp theo.",
  "audio": {
   "file": "audio/2026-12-30-sang.mp3",
-  "bytes": 3284208,
-  "duration_s": 547,
+  "bytes": 3285792,
+  "duration_s": 548,
   "voice": "Hải Đăng",
   "provider": "vieneu",
-  "created_at": "2026-12-29T22:27:36.235691+00:00",
+  "created_at": "2026-12-30T00:27:29.305097+00:00",
   "chapters": [
    {
     "title": "Mở đầu",
@@ -81,65 +81,65 @@
    {
     "title": "Putin điện đàm với Chủ tịch Cuba, khẳng định đoàn kết",
     "article_id": "05ec779f3a094888",
-    "start": 20.7
+    "start": 21.3
    },
    {
     "title": "Mỹ phá hủy xuồng không người lái Iran ở Hormuz",
     "article_id": "b34b3432084cbe83",
-    "start": 73.4
+    "start": 75.7
    },
    {
     "title": "Nga và Ukraine sắp trao đổi thêm 1.400 tù binh",
     "article_id": "381b5dbdbae18e29",
-    "start": 120.2
+    "start": 121.7
    },
    {
     "title": "Tin tặc đánh cắp mã nguồn hai mô hình Gemini",
     "article_id": "7c56310ff4a240ca",
-    "start": 165.3
+    "start": 166.6
    },
    {
     "title": "Thủ tướng: Bộ Tài chính là kinh tế trưởng quốc gia",
     "article_id": "01d438c8b01b0b19",
-    "start": 198.9
+    "start": 200.5
    },
    {
     "title": "Bà Mai Kiều Liên xin từ nhiệm tại Vinamilk",
     "article_id": "b1e05c7ae5bb143f",
-    "start": 247.0
+    "start": 248.4
    },
    {
     "title": "VN-Index hồi phục gần 15 điểm",
     "article_id": "f495ca86e0b67adc",
-    "start": 293.4
+    "start": 293.7
    },
    {
     "title": "Tết Dương lịch: Bắc Bộ và Bắc Trung Bộ rét",
     "article_id": "45d336808242f462",
-    "start": 344.2
+    "start": 344.8
    },
    {
     "title": "Căng thẳng Hormuz giữ dầu Brent trên 90 đô la",
     "article_id": "d58599c4923e84c9",
-    "start": 387.7,
+    "start": 387.2,
     "focus": true
    },
    {
     "title": "Gỡ vướng giấy phép cho doanh nghiệp đầu mối xăng dầu",
     "article_id": "61bbbe9e4edad9a2",
-    "start": 444.5,
+    "start": 444.2,
     "focus": true
    },
    {
     "title": "Nước nhập khẩu năng lượng trả thêm 680 tỷ đô",
     "article_id": "f01bdf513bf0499f",
-    "start": 490.2,
+    "start": 489.4,
     "focus": true
    },
    {
     "title": "Kết",
     "article_id": null,
-    "start": 539.3
+    "start": 539.8
    }
   ]
  }
