@@ -169,6 +169,21 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
     "title_orig": "New Ukraine peace talks possible in January, Kremlin says"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/lanh-dao-nga-my-dien-dam-ve-van-de-ukraine-post1157609.vnp",
+    "title_orig": "Lãnh đạo Nga, Mỹ điện đàm về vấn đề Ukraine"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/tong-thong-putin-dien-dam-voi-tong-thong-trump-ban-ve-cuba-va-ukraine-20261231002031676.htm",
+    "title_orig": "Tổng thống Putin điện đàm với Tổng thống Trump, bàn về Cuba và Ukraine"
+   },
+   {
+    "source_id": "vietnamnet-tg",
+    "url": "https://vietnamnet.vn/tong-thong-putin-dien-dam-voi-ong-trump-ban-ve-ukraine-va-cuba-2590141.html",
+    "title_orig": "Tổng thống Putin điện đàm với ông Trump, bàn về Ukraine và Cuba"
    }
   ],
   "focus": false,
@@ -663,6 +678,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss",
     "title_orig": "Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/chu-tich-cuba-gui-thong-diep-cung-ran-toi-my-tuyen-bo-khong-nhuong-bo-20261231002503909.htm",
+    "title_orig": "Chủ tịch Cuba gửi thông điệp cứng rắn tới Mỹ, tuyên bố không nhượng bộ"
    }
   ],
   "focus": false,
@@ -1589,6 +1609,12 @@
     "source_id": "vietnamplus",
     "url": "https://www.vietnamplus.vn/ha-noi-dieu-chinh-giao-thong-de-thi-diem-vung-phat-thai-thap-trong-vanh-dai-1-post1157597.vnp",
     "title_orig": "Hà Nội điều chỉnh giao thông để thí điểm Vùng phát thải thấp trong Vành đai 1​"
+   },
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ3FWaXlNMGJoRG11cDg4cWVfa0pMRlNrVy1wbG45M1RYMnB4ZlFCNjIycWQ4Q0x2aE1uVHVxUWlTcU1BSUhKWVEwNGxiZWtDQXlrUkt4RXJFbWc5NGZ0VVpqOExDRl9FMFJ0bkcxM00tSk9zR1JLU01rWWZUcWpmSGlyUnI0NVloZmM5MURPMFJoTnpkMTg2XzBha0xrajBjR0FDQnBReTVoMGFMWmMzMA?oc=5",
+    "title_orig": "Hà Nội siết phương tiện chạy xăng dầu trong Vành đai 1 từ đầu năm 2027",
+    "publisher": "Pháp Luật Plus"
    }
   ],
   "focus": true,
@@ -10626,6 +10652,11 @@
     "source_id": "tienphong-kt",
     "url": "https://tienphong.vn/bitcoin-duoc-giao-dich-tren-san-tai-san-ma-hoa-tai-viet-nam-tu-512027-post1907569.tpo",
     "title_orig": "Bitcoin được giao dịch trên sàn tài sản mã hóa tại Việt Nam từ 5/1/2027"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/san-tien-so-noi-co-hut-duoc-nha-dau-tu-185261230204651054.htm",
+    "title_orig": "Sàn tiền số nội có hút được nhà đầu tư?"
    }
   ],
   "focus": false,
@@ -12714,6 +12745,11 @@
     "source_id": "tass",
     "url": "https://tass.com/society/2243407",
     "title_orig": "One million Cubans rally after US attack, 250,000 in Havana"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+    "title_orig": "How are Cubans reacting to the US attack on Havana?"
    }
   ],
   "focus": false,
