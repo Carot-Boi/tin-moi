@@ -1,5 +1,722 @@
 [
  {
+  "id": "5e76fca64290c1c8",
+  "url": "https://tass.com/world/2243409",
+  "source_id": "tass",
+  "published_at": "2026-12-30T12:25:44+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Four tankers hit mines in Strait of Hormuz overnight — Iranian army",
+  "title_vi": "Quân đội Iran: Bốn tàu dầu trúng thủy lôi ở eo biển Hormuz",
+  "summary_vi": "Đêm rạng sáng 30 tháng 12, bốn tàu chở dầu trúng thủy lôi và bốc cháy ở phía đông eo biển Hormuz, theo cơ quan báo chí của hải quân thuộc quân đội Iran. Tuyên bố cho biết trong đó có ba tàu vi phạm quy tắc hàng hải đã định, trúng thủy lôi, cháy và mất khả năng tự di chuyển, nâng tổng số tàu bị cháy lên bốn. Phía Iran kêu gọi các chủ tàu tuân thủ quy định đi lại và khẳng định việc kiểm soát eo biển nay đã là thực tế. Tên các tàu và tình trạng thủy thủ đoàn chưa được công bố.",
+  "category": "the-gioi",
+  "keywords": [
+   "Iran",
+   "eo biển Hormuz",
+   "tàu chở dầu",
+   "thủy lôi"
+  ],
+  "importance": 9,
+  "related": [],
+  "focus": true,
+  "story": "Xung đột Mỹ – Iran",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "746714168d91508f",
+  "url": "https://znews.vn/thue-vat-tro-lai-10-nguoi-dan-va-doanh-nghiep-chiu-tac-dong-gi-post1707061.html",
+  "source_id": "znews-kd",
+  "published_at": "2026-12-30T12:23:37+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Thuế VAT trở lại 10%, người dân và doanh nghiệp chịu tác động gì?",
+  "title_vi": "Thuế VAT trở lại 10% từ năm 2027, người dân và doanh nghiệp chịu tác động gì?",
+  "summary_vi": "Từ ngày 1 tháng 1 năm 2027, các hàng hóa, dịch vụ đang được giảm thuế giá trị gia tăng sẽ trở lại mức 10% thay vì 8%, do chính sách giảm thuế kết thúc vào ngày 31 tháng 12 năm 2026. Những nhóm không thuộc diện được giảm, như bia, rượu, nước ngọt trong nhà hàng theo lời một chủ quán, không thay đổi.\n\nNhiều siêu thị, đại lý du lịch, vé máy bay và nhà bán lẻ đã thông báo điều chỉnh, trong đó có nơi áp thuế theo ngày giao hàng. Các doanh nghiệp cũng đang rà soát hợp đồng, báo giá và chi phí. Ví dụ, bữa ăn giá trước thuế 500.000 đồng sẽ tăng từ 540.000 lên 550.000 đồng, nếu nhà hàng không có ưu đãi bù lại.\n\nĐợt giảm thuế kéo dài 18 tháng, từ tháng 7 năm 2025, dự kiến làm giảm thu ngân sách 121.740 tỷ đồng và được Bộ Tài chính đánh giá là đã hỗ trợ sản xuất, tiêu dùng. Chuyên gia thuế Trần Văn Quân cho rằng về lâu dài, tạo việc làm và tăng thu nhập mới là cách kích cầu từ gốc. Cục Thuế yêu cầu doanh nghiệp rà soát đúng thuế suất từng mặt hàng, tránh áp đồng loạt 10%.",
+  "category": "kinh-te",
+  "keywords": [
+   "thuế VAT",
+   "doanh nghiệp",
+   "Bộ Tài chính",
+   "tiêu dùng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://photo.znews.vn/w1250/Uploaded/vpcvodbp/2025_10_26/1798618092887_1568411877568283442_2747098421537237993_d6b42b5c3accd6356ef4a3a335ef4488.jpg",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "fe0325b615e20e5d",
+  "url": "https://congthuong.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-tan-dung-co-hoi-apec-2027-phuc-vu-phat-trien-dat-nuoc-487395.html",
+  "source_id": "congthuong",
+  "published_at": "2026-12-30T12:09:30+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Phó Thủ tướng Thường trực Phạm Gia Túc: Tận dụng cơ hội APEC 2027 phục vụ phát triển đất nước",
+  "title_vi": "Phó Thủ tướng Thường trực Phạm Gia Túc: Tận dụng cơ hội APEC 2027 để phát triển đất nước",
+  "summary_vi": "Sáng 30 tháng 12 năm 2026, tại Trụ sở Chính phủ, Phó Thủ tướng Thường trực Phạm Gia Túc chủ trì phiên họp thứ năm của Ủy ban Quốc gia APEC 2027. Ông cho biết việc chuẩn bị đã bước sang giai đoạn triển khai toàn diện, trong đó Tuần lễ Cấp cao tại Phú Quốc vào tháng 11 năm 2027 là nhiệm vụ trọng tâm. Ông yêu cầu các bộ, ngành, địa phương đề cao trách nhiệm người đứng đầu, không chủ quan về thời gian và dành đủ thời gian để diễn tập.\n\nNăm APEC 2027 dự kiến có khoảng 200 hoạt động, gồm 11 hội nghị bộ trưởng và sự kiện tương đương. Việt Nam dự kiến thúc đẩy hai văn kiện cấp lãnh đạo về nâng cao năng suất nền kinh tế và phát triển kinh tế bạc, tức kinh tế phục vụ người cao tuổi. Tại Phú Quốc, 3 trong 21 dự án phục vụ APEC đã hoàn thành, còn hai dự án xử lý nước thải và chất thải rắn đang gặp vướng mắc.",
+  "category": "thoi-su",
+  "keywords": [
+   "APEC 2027",
+   "Phạm Gia Túc",
+   "Phú Quốc",
+   "Bộ Ngoại giao"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-i2.congthuong.vn/resize/DCqeLHJW7KxgeDjwed7-TA2/upload/2026/12/30/ptt1-18090610.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "213e1039e2946fd5",
+  "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+  "source_id": "france24",
+  "published_at": "2026-12-30T12:08:41+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
+  "title_vi": "Người dân Cuba cảnh giác trước nguy cơ Mỹ tấn công khi năm mới cận kề",
+  "summary_vi": "Ngày 28 tháng 12, Mỹ đã ném bom một cơ sở quân sự tại một khu dân cư ở thủ đô Havana của Cuba, theo đài France 24 của Pháp. Người dân trong khu vực đang chật vật trở lại cuộc sống và chuẩn bị đón giao thừa giữa lúc chưa rõ điều gì sẽ xảy ra tiếp theo. Trước khả năng bị tấn công thêm, cô giáo địa phương Onelia Margarita Acosta cho biết bà luôn cảnh giác trước mọi tình huống.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "Havana",
+   "không kích"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "a5a5dfde48a8fbf7",
+  "url": "https://www.vietnamplus.vn/thuong-mai-viet-nam-indonesia-vuot-18-ty-usd-som-hai-nam-so-voi-muc-tieu-post1157565.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-30T12:07:01+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Thương mại Việt Nam-Indonesia vượt 18 tỷ USD, sớm hai năm so với mục tiêu",
+  "title_vi": "Thương mại Việt Nam - Indonesia vượt 18 tỷ USD, sớm hai năm so với mục tiêu",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12, kim ngạch thương mại Việt Nam - Indonesia trong 11 tháng năm 2026 đạt 18,26 tỷ USD. Con số này vượt mục tiêu 18 tỷ USD do lãnh đạo cấp cao hai nước đề ra, sớm hai năm so với lộ trình, và có thể tiến gần 20 tỷ USD trong năm nay.\n\nViệt Nam xuất sang Indonesia 5,75 tỷ USD, tăng 9,33%, và nhập về 12,51 tỷ USD, tăng 20,72%. Hàng công nghiệp như dệt may và điện tử tăng mạnh, trong khi Indonesia ngày càng là nguồn cung quan trọng về than và sắt thép. Một số mặt hàng truyền thống như gạo, điện thoại vẫn chịu sức ép từ chính sách tự chủ sản xuất và bảo hộ của Indonesia.\n\nĐầu tư cũng khởi sắc: trong 7 tháng, vốn đăng ký của Indonesia vào Việt Nam đạt hơn 1,747 tỷ USD, so với 11,8 triệu USD cùng kỳ năm 2025. Chiều ngược lại, Việt Nam đầu tư 339,5 triệu USD sang Indonesia trong 11 tháng. Tham tán thương mại Phạm Thế Cường cho rằng việc nâng cấp quan hệ lên Đối tác Chiến lược Toàn diện từ tháng 3 năm 2025 đã tạo thêm động lực hợp tác.",
+  "category": "kinh-te",
+  "keywords": [
+   "Việt Nam",
+   "Indonesia",
+   "thương mại song phương",
+   "đầu tư",
+   "ASEAN"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHsYOy5U7XZ_fuStc5db_I-wHgW06poViam8cO8g83mWjrB6Ow0FdluEhOGYmO5lBVkY_Up-LNRTmXdVblltTzxPJPQXk5vC_f7eN1jqvypmrKUiVEdhg04HkRuEuT5ZmbfEZlcu_qk7U1zOn33xVuio/ttxvn_thuong-mai-viet-nam-indonesia-vuot-18-ty-usd-som-hai-nam-so-voi-muc-tieu-9254479.jpg.webp",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "ee3b17e07dc98a94",
+  "url": "https://www.vietnamplus.vn/bangladesh-trien-khai-luc-luong-an-ninh-toan-quoc-nham-ngan-chan-bao-luc-post1157564.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-30T12:04:56+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Bangladesh triển khai lực lượng an ninh toàn quốc nhằm ngăn chặn bạo lực",
+  "title_vi": "Bangladesh triển khai lực lượng an ninh toàn quốc để ngăn bạo lực",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12, chính phủ của Thủ tướng Bangladesh Tarique Rahman đã ra lệnh triển khai quân đội, cảnh sát, biên phòng và tình báo trên cả nước. Lực lượng này có nhiệm vụ lập lại trật tự, thu hồi vũ khí, chất nổ trái phép và bắt giữ những người liên quan đến bạo lực. Bộ trưởng Nội vụ Salahuddin Ahmed gọi đây là chiến dịch tiêu diệt khủng bố, ám chỉ các thành viên đảng Awami League đang bị cấm hoạt động.\n\nBiểu tình bạo loạn xuất phát từ kế hoạch hồi hương của cựu Thủ tướng Sheikh Hasina đã làm 17 người chết và hơn 100 người bị thương, có nguồn tin nói số người chết là 30 hoặc cao hơn. Ngày 28 tháng 12, bà Hasina tìm cách về nước qua cửa khẩu với Ấn Độ nhưng cho biết bị từ chối nhập cảnh. Bà sống lưu vong tại Ấn Độ từ tháng 8 năm 2024 và đã bị tòa án Bangladesh kết án tử hình vắng mặt vào tháng 11 năm 2025.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bangladesh",
+   "Tarique Rahman",
+   "Sheikh Hasina",
+   "Awami League",
+   "bạo loạn"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Bangladesh",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "176d6c36c53cebbf",
+  "url": "https://www.vietnamplus.vn/thai-lan-cho-phep-hon-2-trieu-lao-dong-viet-nam-lao-myanmar-lam-viec-den-2029-post1157566.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-30T12:04:27+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Thái Lan cho phép hơn 2 triệu lao động Việt Nam, Lào, Myanmar làm việc đến 2029",
+  "title_vi": "Thái Lan cho phép hơn 2 triệu lao động Việt Nam, Lào, Myanmar làm việc đến năm 2029",
+  "summary_vi": "Ngày 29 tháng 12, Bộ trưởng Lao động Thái Lan Julapun Amornvivat cho biết Nội các đã cho phép hơn 2,37 triệu lao động từ Lào, Myanmar và Việt Nam tiếp tục ở lại làm việc đến ngày 13 tháng 2 năm 2029. Biện pháp áp dụng cho hai nhóm đang có giấy phép tạm thời, sẽ hết hạn lần lượt vào ngày 13 tháng 2 và 31 tháng 3 năm 2027. Mục tiêu là tránh thiếu hụt nhân lực và giữ ổn định kinh tế.\n\nViệc gia hạn không tự động, chỉ người đáp ứng đủ điều kiện mới được chấp thuận. Lao động có hộ chiếu hoặc giấy tờ đi lại đã hết hạn phải làm mới và xin thị thực trước ngày 30 tháng 6 năm 2027. Bộ Lao động Thái Lan khuyến cáo người sử dụng lao động và người lao động chuẩn bị hồ sơ sớm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thái Lan",
+   "lao động Việt Nam",
+   "giấy phép lao động",
+   "Myanmar",
+   "Lào"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "f8f1b9bea42200c4",
+  "url": "https://thanhnien.vn/ngoai-truong-nga-noi-ve-trien-vong-hoa-binh-ukraine-yeu-cau-voi-nato-185261230175538074.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-30T12:00:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Ngoại trưởng Nga nói về triển vọng hòa bình Ukraine, yêu cầu với NATO",
+  "title_vi": "Ngoại trưởng Nga: Hòa bình Ukraine từng rất gần, giữ nguyên yêu cầu với NATO",
+  "summary_vi": "Ngày 29 tháng 12, Ngoại trưởng Nga Sergei Lavrov cho rằng hòa bình tại Ukraine đã đến rất gần vào tháng 8 năm 2025, khi lãnh đạo Mỹ và Nga thống nhất các giải pháp thỏa hiệp do Mỹ đề xuất. Trả lời hãng tin Interfax, ông cáo buộc các nước châu Âu cùng lãnh đạo Liên minh châu Âu và NATO đã phá hoại sáng kiến này. Ông nói các yêu cầu Nga đưa ra năm 2021, gồm việc NATO trở về đường biên giới năm 1997 và ngừng mở rộng, vẫn còn nguyên giá trị và có thể được siết chặt hơn.\n\nNgoại trưởng Ukraine Andrii Sybiha chỉ trích các phát biểu này, cho rằng chính Nga nên trở về đường biên giới năm 1997 của mình. Trước đó, ngày 28 tháng 12, ông Lavrov nói với hãng tin TASS rằng Moscow không chấp nhận ngừng bắn vĩnh viễn khi chưa có thỏa thuận toàn diện, nhưng vẫn sẵn sàng đối thoại.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sergei Lavrov",
+   "Nga",
+   "Ukraine",
+   "NATO",
+   "đàm phán hòa bình"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "e4a167ac70ba5781",
+  "url": "https://www.vietnamplus.vn/kinh-te-viet-nam-2027-chuyen-dong-luc-tang-truong-tu-xuat-khau-sang-dau-tu-post1157563.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-30T11:56:30+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Kinh tế Việt Nam 2027: Chuyển động lực tăng trưởng từ xuất khẩu sang đầu tư",
+  "title_vi": "Kinh tế Việt Nam 2027: Động lực tăng trưởng chuyển từ xuất khẩu sang đầu tư",
+  "summary_vi": "Ngày 30 tháng 12, quỹ đầu tư VinaCapital công bố báo cáo dự báo kinh tế Việt Nam có thể tăng khoảng 9 đến 10% trong năm 2027. Theo quỹ này, đầu tư, nhất là vào hạ tầng, sẽ giữ vai trò lớn hơn khi xuất khẩu tăng chậm lại, trong đó kinh tế Mỹ giảm tốc là rủi ro đáng lo hơn thuế quan Mỹ. Lạm phát được dự báo trong tầm kiểm soát, tỷ giá tương đối ổn định và lãi suất huy động có thể giảm từ giữa năm.\n\nVề dài hạn, công nghiệp hóa, lợi thế dân số và khả năng huy động vốn nước ngoài được xem là ba động lực chính. Việt Nam đặt mục tiêu huy động khoảng 1.500 tỷ USD vốn đầu tư giai đoạn 2026 đến 2030. Các chuyên gia lưu ý hiệu quả sử dụng vốn sẽ quyết định tăng trưởng có bền vững hay không.",
+  "category": "kinh-te",
+  "keywords": [
+   "VinaCapital",
+   "tăng trưởng kinh tế",
+   "đầu tư hạ tầng",
+   "xuất khẩu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "a0d39b644b136e9f",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
+  "source_id": "scmp",
+  "published_at": "2026-12-30T11:52:14+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
+  "title_vi": "Trung Quốc và Nhật Bản bế tắc về bổ nhiệm tổng lãnh sự tại Osaka, Trùng Khánh",
+  "summary_vi": "Ngày 30 tháng 12 năm 2026, Bắc Kinh cho biết đang đàm phán để Tokyo chấp thuận tổng lãnh sự mới của Trung Quốc tại Osaka, giữa lúc quan hệ hai nước vẫn căng thẳng. Nhật Bản chưa phê chuẩn, động thái được nhiều người xem là đáp trả việc Trung Quốc trì hoãn chấp thuận tổng lãnh sự mới của Nhật tại Trùng Khánh.",
+  "category": "the-gioi",
+  "keywords": [
+   "Trung Quốc",
+   "Nhật Bản",
+   "tổng lãnh sự",
+   "Osaka",
+   "Trùng Khánh"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Quan hệ Nhật – Trung",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "8e06a34308981858",
+  "url": "https://thanhnien.vn/hang-viet-kho-chinh-phuc-nguoi-viet-neu-gia-tren-troi-185261230153908981.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-30T11:49:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Hàng Việt khó chinh phục người Việt nếu giá 'trên trời'",
+  "title_vi": "Hàng Việt khó chinh phục người Việt nếu giá quá cao",
+  "summary_vi": "Ngày 30 tháng 12 năm 2026, tại Hà Nội, Bộ Công Thương phát động chương trình \"Hàng Việt vì người Việt\" giai đoạn 2026 – 2030. Ông Trần Hữu Linh, Cục trưởng Cục Quản lý và Phát triển thị trường trong nước, cho rằng chương trình thể hiện sự thay đổi trong tư duy và cách tiếp cận. Nếu trước đây người tiêu dùng được vận động ưu tiên mua hàng Việt, thì nay hàng Việt được đặt làm chủ thể.\n\nĐiều này đòi hỏi doanh nghiệp làm ra sản phẩm xứng đáng với người tiêu dùng, đáp ứng cả chất lượng, giá cả và trải nghiệm mua sắm. Theo ông Linh, hàng tốt nhưng giá quá cao, không cạnh tranh được với hàng ngoại, kể cả hàng giá rẻ từ các nước láng giềng, thì chưa thực sự dành cho người Việt.",
+  "category": "kinh-te",
+  "keywords": [
+   "hàng Việt",
+   "Bộ Công Thương",
+   "Trần Hữu Linh",
+   "người tiêu dùng"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/hang-viet-chat-luong-tot-ma-gia-qua-cao-cung-kho-canh-tranh-100261230143229665.htm",
+    "title_orig": "Hàng Việt chất lượng tốt mà giá quá cao cũng khó cạnh tranh"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/30/tnw-ho-kinh-doanh-1749031963000323535322-187-0-1787-2560-crop-17986310855662032690800-1798631099826110037238.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/30/tnw-ho-kinh-doanh-1749031963000323535322-187-0-1787-2560-crop-17986310855662032690800-1798631099826110037238.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "b32c292a7c46204c",
+  "url": "https://thanhnien.vn/he-thong-trao-doi-thong-tin-tu-dong-ve-thue-du-kien-van-hanh-vao-ngay-132027-185261230184313995.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-30T11:47:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Hệ thống trao đổi thông tin tự động về thuế dự kiến vận hành vào ngày 1.3.2027",
+  "title_vi": "Hệ thống trao đổi thông tin tự động về thuế dự kiến vận hành từ ngày 1/3/2027",
+  "summary_vi": "Ngày 29 tháng 12 năm 2026, Cục Thuế ra thông báo cho biết dự kiến vận hành chính thức Hệ thống trao đổi thông tin tự động về thuế từ ngày 1 tháng 3 năm 2027. Hệ thống phục vụ người nộp thuế kê khai, nộp thông báo và Báo cáo lợi nhuận liên quốc gia theo Nghị định 255 năm 2026 về quản lý thuế với doanh nghiệp có giao dịch liên kết. Trong tháng 2 năm 2027, Cục Thuế dự kiến hoàn tất điều kiện kết nối với hệ thống truyền tải thông tin chung của Tổ chức Hợp tác và Phát triển Kinh tế (OECD).\n\nKhi hệ thống chưa chạy chính thức, các đối tượng thuộc điểm b khoản 2 Điều 19 của nghị định chưa phải nộp báo cáo này. Sau khi hệ thống vận hành, người nộp thuế thực hiện nộp thông báo và báo cáo trên đó trong vòng 15 ngày.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Cục Thuế",
+   "lợi nhuận liên quốc gia",
+   "giao dịch liên kết",
+   "OECD"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/30/edit-thue-1212-2-17982397270951051465802-81-0-1681-2560-crop-1798630920854548164352.jpeg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/30/edit-thue-1212-2-17982397270951051465802-81-0-1681-2560-crop-1798630920854548164352.jpeg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "bbea8848a54bf5f3",
+  "url": "https://dantri.com.vn/kinh-doanh/goldman-sachs-du-bao-bat-ngo-ve-lai-suat-nam-2027-cua-fed-20261230181644099.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-30T11:42:09+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Goldman Sachs dự báo bất ngờ về lãi suất năm 2027 của Fed",
+  "title_vi": "Goldman Sachs dự báo Fed chỉ tăng lãi suất thêm một lần, hạ vào cuối năm 2027",
+  "summary_vi": "Trong báo cáo ngày 27 tháng 12 năm 2026, Goldman Sachs dự báo Cục Dự trữ Liên bang Mỹ (Fed) chỉ tăng lãi suất thêm 0,25 điểm phần trăm vào tháng 1 năm 2027, lên 4,25–4,5%, rồi bắt đầu hạ vào tháng 11. Kịch bản này mềm mỏng hơn kỳ vọng của giới giao dịch trái phiếu, vốn đang định giá 2,5 lần tăng. Ngân hàng cho rằng lạm phát lõi theo chi tiêu tiêu dùng cá nhân sẽ về 2,4% cuối năm 2027, khi áp lực thuế quan, năng lượng và phần cứng trí tuệ nhân tạo dịu bớt.\n\nGoldman Sachs đặt mục tiêu giá vàng 4.650 USD/ounce vào cuối năm 2027, được hỗ trợ nếu Fed tăng lãi suất ít hơn dự kiến. Tuy vậy, ngân hàng này từng dự báo Fed giảm lãi suất trong năm 2026, nhưng thực tế Fed đã tăng hai lần. Lộ trình sau tháng 1 còn phụ thuộc vào lạm phát và lập trường cứng rắn của Chủ tịch Fed Kevin Warsh.",
+  "category": "tai-chinh",
+  "keywords": [
+   "Goldman Sachs",
+   "Fed",
+   "lãi suất",
+   "Kevin Warsh",
+   "giá vàng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Lãi suất Fed",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "bfd3ac8d54ef7a5e",
+  "url": "https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2026-12-30T11:40:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Weltbevölkerung: Auf der Erde leben jetzt geschätzt 8,34 Milliarden Menschen",
+  "title_vi": "Dân số thế giới ước đạt 8,34 tỷ người",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12 năm 2026, dân số thế giới tiếp tục tăng trong năm nay, ước đạt 8,34 tỷ người. Tuy nhiên, tốc độ tăng đang chậm lại và có sự khác biệt rất lớn giữa các khu vực.",
+  "category": "the-gioi",
+  "keywords": [
+   "dân số thế giới",
+   "tăng trưởng dân số"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "9843867b10a15aad",
+  "url": "https://www.france24.com/en/el-nino-batters-latin-america",
+  "source_id": "france24",
+  "published_at": "2026-12-30T11:39:13+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "El Nino batters Latin America",
+  "title_vi": "El Nino gây thời tiết cực đoan khắp Nam Mỹ",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12, hiện tượng El Nino đang làm thời tiết cực đoan ở Nam Mỹ thêm dữ dội. Tại miền nam Paraguay, bão và lũ đẩy sông Paraguay lên mức kỷ lục, buộc chính quyền yêu cầu một số cư dân sơ tán. Còn tại Peru, một trận lở bùn hồi đầu tháng 12 đã làm hơn 70 người thiệt mạng, hàng chục người vẫn mất tích.",
+  "category": "the-gioi",
+  "keywords": [
+   "El Nino",
+   "Nam Mỹ",
+   "Paraguay",
+   "Peru",
+   "lũ lụt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": "https://s.france24.com/media/display/ccc5a05e-0444-11f2-84eb-59ec80bf33d0/w:1280/p:16x9/EN-20261230-121114-121243-CS.jpg",
+  "image_by": null,
+  "image_small": "https://s.france24.com/media/display/ccc5a05e-0444-11f2-84eb-59ec80bf33d0/w:480/p:16x9/EN-20261230-121114-121243-CS.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "278e8c5e19c67408",
+  "url": "https://dantri.com.vn/du-lich/gia-tot-nhieu-khach-san-moi-viet-nam-lan-dau-vuot-thai-lan-tour-khach-nga-20261230172752507.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-30T11:38:06+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Giá tốt, nhiều khách sạn mới, Việt Nam lần đầu vượt Thái Lan tour khách Nga",
+  "title_vi": "Lượng khách Nga đặt tour đến Việt Nam lần đầu vượt Thái Lan",
+  "summary_vi": "Ngày 30 tháng 12 năm 2026, báo Bangkok Post của Thái Lan dẫn cảnh báo từ giới lữ hành Nga rằng Việt Nam có thể sớm vượt Thái Lan, trở thành điểm đến hàng đầu châu Á của khách Nga. Theo dữ liệu của một công ty lữ hành lớn, lượng đặt tour đi Việt Nam trong năm qua tăng 83% và lần đầu vượt Thái Lan. Dù vậy, về lượng khách thực tế trong 11 tháng, Thái Lan vẫn dẫn đầu với khoảng 1,64 triệu lượt, so với 1,37 triệu lượt của Việt Nam.\n\nHiệp hội các Nhà điều hành Tour Nga cho biết chi phí dịch vụ tại Việt Nam, chưa gồm vé máy bay, đã giảm 8,6%, trong khi tại Thái Lan tăng 14,2%. Việt Nam còn có lợi thế nhờ nhiều khách sạn, khu nghỉ dưỡng mới và thêm chuyến bay thuê bao, còn Thái Lan được khuyến nghị cải thiện hạ tầng và môi trường.",
+  "category": "kinh-te",
+  "keywords": [
+   "du lịch Việt Nam",
+   "khách Nga",
+   "Thái Lan",
+   "Phú Quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "c33fc3c563ff9a28",
+  "url": "https://tuoitre.vn/chu-tich-hoi-nha-bao-viet-nam-le-quoc-minh-sang-tao-trong-cach-lam-mot-thong-diep-nhieu-cach-ke-mot-chuan-muc-100261230175836425.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-30T11:37:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Chủ tịch Hội Nhà báo Việt Nam Lê Quốc Minh: 'Sáng tạo trong cách làm, một thông điệp, nhiều cách kể, một chuẩn mực'",
+  "title_vi": "Hội nghị báo chí toàn quốc bàn cách đổi mới, giữ chuẩn mực trên đa nền tảng",
+  "summary_vi": "Chiều 30 tháng 12, tại Hội nghị báo chí, xuất bản toàn quốc năm 2026, ông Lê Quốc Minh, Chủ tịch Hội Nhà báo Việt Nam, chia sẻ cách Báo Nhân Dân lan tỏa thông điệp của Tổng Bí thư, Chủ tịch nước Tô Lâm. Ông cho rằng đăng đúng, đăng đủ mới chỉ là bước đầu, còn phải kể bằng nhiều hình thức để thông điệp đến được và thấm vào người đọc, mà vẫn chính xác. Tổng giám đốc Đài Truyền hình Việt Nam Nguyễn Thanh Lâm đề nghị để nền tảng số định hướng việc sản xuất, phân phối nội dung ngay từ khâu ý tưởng.\n\nThứ trưởng Bộ Văn hóa, Thể thao và Du lịch Nguyễn Huy Dũng nhấn mạnh các cơ quan nhà nước cần xem lại cách cung cấp thông tin cho báo chí, và quan tâm kinh phí để phóng viên đi thực tế, kiểm chứng. Trong 151 cơ quan báo chí được đánh giá về chuyển đổi số, 35 đơn vị đạt xuất sắc, còn 45 đơn vị, khoảng 30%, xếp loại yếu.",
+  "category": "thoi-su",
+  "keywords": [
+   "báo chí",
+   "Lê Quốc Minh",
+   "chuyển đổi số",
+   "Nguyễn Huy Dũng",
+   "Tô Lâm"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/luot-xem-den-roi-di-niem-tin-cua-nhan-dan-moi-la-thuoc-do-cao-nhat-185261230181643804.htm",
+    "title_orig": "Lượt xem đến rồi đi, niềm tin của nhân dân mới là thước đo cao nhất"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/hoat-dong-bao-chi-cang-chinh-thong-cang-phai-sang-tao-de-xung-voi-tam-voc-post1157553.vnp",
+    "title_orig": "Hoạt động báo chí: Càng chính thống, càng phải sáng tạo để xứng với tầm vóc"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/30/le-quoc-minh-edit-17986321297761925457776-84-0-1085-1912-crop-1798632214517331076821.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/30/le-quoc-minh-edit-17986321297761925457776-84-0-1085-1912-crop-1798632214517331076821.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "d875253ed03fef69",
+  "url": "https://tass.com/economy/2243381",
+  "source_id": "tass",
+  "published_at": "2026-12-30T11:33:31+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Europe withdraws nearly 45% of gas injected into storage in summer in two months",
+  "title_vi": "Châu Âu đã rút gần 45% lượng khí đốt bơm vào kho dự trữ trong mùa hè",
+  "summary_vi": "Tính đến ngày 30 tháng 12, sau hai tháng kể từ khi dự trữ đạt đỉnh, châu Âu đã dùng gần 45% lượng khí đốt bơm vào kho trong mùa hè, theo tính toán của hãng tin Nga TASS từ dữ liệu của tổ chức Hạ tầng Khí đốt châu Âu. Từ khi mùa sưởi ấm bắt đầu ngày 28 tháng 10, hơn 26 tỷ mét khối khí đã được rút ra. Tốc độ rút khí giảm mạnh vào giữa tháng 12 nhờ thời tiết ấm hơn, nhưng lượng rút ròng vẫn cao hơn 16% so với trung bình 5 năm.\n\nNgày 28 tháng 12, các kho chỉ đầy 54,68%, thấp hơn trung bình 5 năm 17,46 điểm phần trăm và thấp hơn mức 63,7% của một năm trước. Đây là năm thứ hai liên tiếp Liên minh châu Âu không đạt yêu cầu dự trữ trước mùa sưởi, khi kho chỉ đầy khoảng 75% vào đầu tháng 11. Theo TASS, Ủy ban châu Âu đã vội cho rằng quy định dự trữ bắt buộc nay đã lỗi thời.",
+  "category": "kinh-te",
+  "keywords": [
+   "châu Âu",
+   "khí đốt",
+   "kho dự trữ",
+   "Ủy ban châu Âu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "d6c9c8ed747336a3",
+  "url": "https://vneconomy.vn/gia-dau-nga-chiet-khau-manh-co-loai-xuong-duoi-50-usdthung.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-30T11:32:29+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Giá dầu Nga chiết khấu mạnh, có loại xuống dưới 50 USD/thùng",
+  "title_vi": "Giá dầu Nga chiết khấu mạnh, có loại xuống dưới 50 USD/thùng",
+  "summary_vi": "Ngày 24 tháng 12, dầu Urals của Nga được giao dịch ở mức 48,27 USD một thùng tại Biển Đen và 50,22 USD tại biển Baltic, theo dữ liệu của hãng Argus Media. Tính bình quân, dầu xuất từ các cảng phía tây nước Nga rẻ hơn dầu chuẩn quốc tế Brent trên 42 USD một thùng.\n\nTheo hãng tin Bloomberg, mức chiết khấu kỷ lục này xuất hiện khi nguồn cung lớn từ Trung Đông trở lại, do lượng dầu qua eo biển Hormuz đã phục hồi gần mức trước chiến tranh Mỹ - Iran. Ấn Độ, một trong những khách mua lớn nhất, cũng đã giảm đáng kể lượng dầu nhập từ Nga. Khi giao đến Ấn Độ, dầu Urals rẻ hơn Brent khoảng 12,85 USD một thùng, chênh lệch lớn nhất kể từ tháng 4 năm 2023.\n\nGiá thấp làm giảm tiền thuế mà Chính phủ Nga thu được, thu hẹp nguồn tài chính cho cuộc chiến tại Ukraine. Hãng tin Reuters ước tính thu ngân sách Nga từ dầu khí năm 2026 đạt 7,94 nghìn tỷ rúp, khoảng 96 tỷ USD, giảm 6% so với năm 2025 và thấp nhất kể từ năm 2020. Do thuế được tính trễ theo giá, đợt giảm gần đây sẽ tác động đến nguồn thu trong năm 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "dầu Nga",
+   "dầu Urals",
+   "giá dầu",
+   "ngân sách Nga",
+   "Ấn Độ"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": true,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "d44a76d271d9ee13",
+  "url": "https://vneconomy.vn/chau-a-co-the-se-la-bien-so-quyet-dinh-gia-dau-tho-trong-nam-2027.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-30T11:31:59+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Châu Á có thể sẽ là biến số quyết định giá dầu thô trong năm 2027",
+  "title_vi": "Châu Á có thể là biến số quyết định giá dầu thô năm 2027",
+  "summary_vi": "Chiều 30 tháng 12, dầu Brent giao dịch trên 88 USD một thùng, vẫn cao hơn 20% so với trước khi chiến tranh Mỹ - Iran nổ ra cuối tháng 2. Cho năm 2027, giới phân tích đưa ra các kịch bản rất khác nhau, trong đó nhu cầu của châu Á được xem là một biến số quan trọng.\n\nCơ quan Thông tin Năng lượng Mỹ dự báo giá Brent trung bình 85 USD một thùng, còn ngân hàng Goldman Sachs cho rằng giá có thể vượt 130 USD nếu căng thẳng địa chính trị leo thang trở lại. Ông Toshinori Ito, người đứng đầu công ty Ito Research and Advisory, không loại trừ mức 180 USD, nhất là khi kinh tế châu Á phục hồi nhanh hoặc eo biển Hormuz vẫn bị hạn chế. Ngược lại, ông Tomomichi Akuta của công ty Mitsubishi UFJ Research and Consulting nhận định giá có thể xuống dưới 70 USD nếu các bên thực sự đạt thỏa thuận chấm dứt xung đột.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá dầu",
+   "châu Á",
+   "dự báo 2027",
+   "dầu Brent"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "248bb00196c24046",
+  "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-30T11:30:30+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Resident investigated after eight killed in German building collapse",
+  "title_vi": "Đức điều tra một cư dân sau vụ sập nhà làm 8 người chết",
+  "summary_vi": "Rạng sáng 28 tháng 12 (giờ địa phương), một tòa nhà ở thành phố Leverkusen, miền tây nước Đức, bị sập, khiến 8 người thiệt mạng, trong đó có một bé gái 7 tuổi. Cảnh sát đang điều tra khả năng một cư dân 56 tuổi đã gây ra vụ nổ làm sập nhà. Người này là một trong bốn người được cứu sống và đang nằm viện với thương tích nặng.\n\nNguyên nhân chính xác và động cơ có thể có vẫn chưa rõ. Cảnh sát đang xem đoạn video được cho là ghi lại ánh lửa bên trong tòa nhà ngay trước khi sập, đồng thời khám xe và kiểm tra thiết bị điện tử của nghi phạm. Thi thể người mất tích cuối cùng được tìm thấy sáng 30 tháng 12, còn công việc tại hiện trường vẫn tiếp tục.",
+  "category": "the-gioi",
+  "keywords": [
+   "Đức",
+   "Leverkusen",
+   "sập nhà",
+   "vụ nổ"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/vu-sap-nha-tai-duc-dieu-tra-theo-huong-tan-cong-co-chu-dich-post1157558.vnp",
+    "title_orig": "Vụ sập nhà tại Đức: Điều tra theo hướng tấn công có chủ đích"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHshjP5gNDLb0sqrgI5oFCYsVhPbBx4QAUh9S93mh_g811kHJTyhi0yLr9tWP0cV4KQ/ttxvn_sap-nha-duc.jpg.webp",
+  "image_by": {
+   "source_id": "vietnamplus",
+   "url": "https://www.vietnamplus.vn/vu-sap-nha-tai-duc-dieu-tra-theo-huong-tan-cong-co-chu-dich-post1157558.vnp"
+  },
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "acc323851e6273ad",
+  "url": "https://www.scmp.com/week-asia/economics/article/3379839/will-trumps-offshoring-review-stall-indias-us100-billion-hub-boom",
+  "source_id": "scmp",
+  "published_at": "2026-12-30T11:30:12+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Will Trump’s offshoring review stall India’s US$100 billion hub boom?",
+  "title_vi": "Mỹ rà soát việc chuyển việc làm ra nước ngoài, các trung tâm dịch vụ ở Ấn Độ đối mặt bất định",
+  "summary_vi": "Ngày 24 tháng 12 năm 2026, Tổng thống Mỹ Donald Trump ra bản ghi nhớ yêu cầu đánh giá việc các công ty Mỹ chuyển việc làm văn phòng ra nước ngoài. Động thái này gây bất định và có thể làm chậm tuyển dụng tại các trung tâm dịch vụ doanh nghiệp ở Ấn Độ, một lĩnh vực trị giá gần 100 tỷ USD. Tuy nhiên, giới phân tích cho rằng các công ty Mỹ khó đóng cửa những trung tâm này vì ngày càng dùng chúng cho nghiên cứu và công nghệ tiên tiến.",
+  "category": "kinh-te",
+  "keywords": [
+   "Donald Trump",
+   "Ấn Độ",
+   "thuê ngoài",
+   "việc làm"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "2329752333b94d6d",
+  "url": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
+  "source_id": "lemonde",
+  "published_at": "2026-12-30T11:30:03+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Une partie du Brésil accablée par une étouffante vague de chaleur",
+  "title_vi": "Một phần Brazil chịu đợt nắng nóng ngột ngạt",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12 năm 2026, một phần Brazil đang hứng chịu nắng nóng, với nhiệt độ cao hơn mức bình thường theo mùa từ 5 đến 7 độ C, dự kiến kéo dài đến ngày 7 tháng 1 năm 2027. Hiện tượng này do khối khí quyển bị chặn lại, và càng trầm trọng hơn vì biến đổi khí hậu cùng El Nino đặc biệt mạnh trong năm nay.",
+  "category": "the-gioi",
+  "keywords": [
+   "Brazil",
+   "nắng nóng",
+   "El Nino",
+   "biến đổi khí hậu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "d588a545bfd6fc13",
+  "url": "https://tuoitre.vn/hang-bay-ben-singapore-cam-pin-sac-du-phong-tren-100wh-tu-dau-nam-2027-10026123016572381.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-30T11:25:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Hãng bay bên Singapore cấm pin sạc dự phòng trên 100Wh từ đầu năm 2027",
+  "title_vi": "Singapore Airlines và Scoot cấm pin sạc dự phòng trên 100Wh từ năm 2027",
+  "summary_vi": "Từ ngày 1 tháng 1 năm 2027, hãng Singapore Airlines và hãng giá rẻ Scoot sẽ cấm hành khách mang lên máy bay pin sạc dự phòng trên 100Wh, tức 100 oát giờ. Trước đây, loại từ trên 100 đến 160Wh vẫn được mang nếu hãng chấp thuận. Quy định mới nhằm tuân thủ hướng dẫn cập nhật của Hiệp hội Vận tải hàng không quốc tế.\n\nHành khách phải để pin trong hành lý xách tay, không cất ở ngăn phía trên, và không được sạc pin hay dùng pin để sạc thiết bị trong suốt chuyến bay. Nhiều hãng châu Á cũng siết quy định, trong đó hai hãng Nhật là Japan Airlines và All Nippon Airways sẽ hạ giới hạn xuống 100Wh từ cùng ngày.",
+  "category": "the-gioi",
+  "keywords": [
+   "Singapore Airlines",
+   "Scoot",
+   "pin sạc dự phòng",
+   "hàng không"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "29c6c32cfec67a7f",
+  "url": "https://dantri.com.vn/dt360/triet-pha-co-so-tieu-thu-khoang-54-tan-thit-bo-gia-tai-tphcm-20261230180309966.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-30T11:23:47+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Triệt phá cơ sở tiêu thụ khoảng 54 tấn thịt bò giả tại TPHCM",
+  "title_vi": "Triệt phá cơ sở ở TPHCM biến thịt heo thành thịt bò giả, tiêu thụ khoảng 54 tấn",
+  "summary_vi": "Ngày 30 tháng 12, Công an TPHCM cho biết đã khởi tố, bắt tạm giam Nguyễn Văn Quyền và em vợ là Đặng Văn Đạt về tội sản xuất, buôn bán hàng giả là thực phẩm. Cơ sở của Quyền ở phường Dĩ An bị kiểm tra ngày 16 tháng 12, khi lực lượng chức năng thu giữ 229,5 kg thịt thành phẩm cùng một loại bột màu trắng. Kết quả giám định cho thấy các mẫu thịt chỉ có ADN heo, không có ADN bò.\n\nTheo điều tra ban đầu, từ tháng 1 năm 2025, Quyền mua thịt heo, dùng chất Sodium Metabisulphite và nguyên liệu khác để xử lý mùi, tạo màu giống thịt bò rồi bán cho sạp thịt, quán ăn. Khoảng 54 tấn đã được tiêu thụ, thu lợi bất chính gần 2 tỷ đồng. Công an đang điều tra mở rộng về nguồn hóa chất, nguyên liệu và các đầu mối tiêu thụ.",
+  "category": "thoi-su",
+  "keywords": [
+   "thịt bò giả",
+   "Công an TPHCM",
+   "an toàn thực phẩm",
+   "Dĩ An"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/dung-hoa-chat-bien-thit-heo-thanh-thit-bo-thu-loi-bat-chinh-gan-2-ty-dong-100261230175123788.htm",
+    "title_orig": "Dùng hóa chất biến thịt heo thành thịt bò, thu lợi bất chính gần 2 tỷ đồng"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/30/package-media-86417869098229745831895-71649985388790294379539.png",
+  "image_by": {
+   "source_id": "vtv",
+   "url": "https://vtv.vn/dung-hoa-chat-bien-thit-heo-thanh-thit-bo-thu-loi-bat-chinh-gan-2-ty-dong-100261230175123788.htm"
+  },
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/30/package-media-86417869098229745831895-71649985388790294379539.png",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "5f560ff9757120a2",
   "url": "https://www.lemonde.fr/international/article/2026/12/30/l-armenie-choisit-un-groupe-francais-pour-concevoir-la-trump-route-un-couloir-commercial-prevu-pour-contourner-la-russie-et-l-iran_6826580_3210.html",
   "source_id": "lemonde",
@@ -83,6 +800,60 @@
   "brief": false
  },
  {
+  "id": "48cf38a2e3872033",
+  "url": "https://dantri.com.vn/dt360/ai-se-thay-ba-mai-kieu-lien-tai-vinamilk-20261230164508744.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-30T11:20:07+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Ai sẽ thay bà Mai Kiều Liên tại Vinamilk?",
+  "title_vi": "Ai sẽ thay bà Mai Kiều Liên tại Vinamilk?",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12, bà Mai Kiều Liên xin từ nhiệm chức Tổng Giám đốc và thành viên Hội đồng quản trị Vinamilk. Một cái tên đáng chú ý được nhắc đến cho vị trí tiếp nối là bà Nguyễn Mai Chi.",
+  "category": "kinh-te",
+  "keywords": [
+   "Vinamilk",
+   "Mai Kiều Liên",
+   "Nguyễn Mai Chi",
+   "nhân sự"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "b8957cda889d0c1f",
+  "url": "https://tuoitre.vn/quoc-hoi-my-sap-bo-phieu-ngan-tong-thong-trump-cho-tan-cong-cuba-lan-nua-100261230150410824.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-30T11:20:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Quốc hội Mỹ sắp bỏ phiếu ngăn Tổng thống Trump cho tấn công Cuba lần nữa",
+  "title_vi": "Hạ viện Mỹ sắp bỏ phiếu nhằm ngăn hoạt động quân sự tại Cuba",
+  "summary_vi": "Theo tin đăng ngày 30 tháng 12, các nghị sĩ Dân chủ tại Hạ viện Mỹ dự kiến bỏ phiếu ngày 5 tháng 1 năm 2027 về một nghị quyết nhằm ngăn các hoạt động quân sự của Mỹ tại Cuba. Cuộc bỏ phiếu diễn ra chỉ hai ngày sau khi Quốc hội khóa mới bắt đầu làm việc.\n\nKhi nắm Hạ viện, Đảng Dân chủ có thể đưa ra nghị quyết chung, loại văn bản có thể thành luật và ràng buộc Tổng thống Donald Trump rõ hơn. Tuy nhiên, ông Trump có quyền phủ quyết, và Hạ nghị sĩ Gregory Meeks, Chủ tịch sắp tới của Ủy ban Đối ngoại Hạ viện, thừa nhận khả năng này rất cao. Muốn vượt phủ quyết cần đa số hai phần ba ở cả hai viện, tức phải có sự ủng hộ đáng kể từ phía Đảng Cộng hòa.\n\nTheo báo Financial Times, Quốc hội Mỹ có rất ít công cụ để nhanh chóng ngăn tổng thống hành động quân sự ở nước ngoài, kể cả ngân sách cũng chưa thể phát huy tác dụng ngay. Giáo sư luật Matthew Waxman của Đại học Columbia cho rằng nghị quyết và khả năng cắt ngân sách vẫn có thể là công cụ đàm phán hữu hiệu. Ông cũng nhận định nếu ông Trump phớt lờ một lệnh cấm đã vượt được phủ quyết, nước Mỹ có thể đối đầu pháp lý chưa từng có tiền lệ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "Donald Trump",
+   "Cuba",
+   "Đảng Dân chủ"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "596ae84cb43b4ba7",
   "url": "https://thanhnien.vn/6-nam-lam-tong-giam-doc-nhan-hoi-lo-62-ti-gay-that-thoat-gan-500-ti-18526123013492754.htm",
   "source_id": "thanhnien",
@@ -133,6 +904,33 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "dd84c0c9722d2711",
+  "url": "https://tuoitre.vn/tai-xe-xe-cong-nghe-uu-tien-chuyen-doi-xe-dien-100261230135324263.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-30T11:13:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Tài xế xe công nghệ ưu tiên chuyển đổi xe điện",
+  "title_vi": "Grab: Tài xế xe công nghệ chuyển sang xe điện ngày càng nhiều",
+  "summary_vi": "Ngày 30 tháng 12, tại sự kiện GrabForGood 2026, đại diện Grab Việt Nam cho biết số tài xế đối tác chạy xe điện trên nền tảng năm 2026 tăng 177% so với năm trước. Số chuyến hoàn thành bằng xe điện cũng tăng 168%. Trong khi đó, số chuyến đón hoặc trả khách tại các ga metro ở Hà Nội và Thành phố Hồ Chí Minh tăng 31%.\n\nTài xế Nguyễn Văn Hà chia sẻ rằng sau ba tháng dùng xe điện, khoản giảm mạnh nhất là chi phí nhiên liệu. Để hỗ trợ tài xế, Grab Việt Nam cùng Trung tâm Phát triển thương mại điện tử thuộc Bộ Công Thương đã xây dựng nền tảng đào tạo và kết nối nhân lực GrabAcademy.",
+  "category": "kinh-te",
+  "keywords": [
+   "Grab Việt Nam",
+   "xe điện",
+   "tài xế công nghệ",
+   "metro"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/30/66b2ce3e5361db3f8270-read-only-1754752788406205706058-195-0-1432-2362-crop-1798625037014945003495.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/30/66b2ce3e5361db3f8270-read-only-1754752788406205706058-195-0-1432-2362-crop-1798625037014945003495.jpg",
   "publisher": null,
   "brief": false
  },
@@ -362,6 +1160,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/thoi-su/uy-ban-kiem-tra-trung-uong-ky-luat-can-bo-vi-pham-rat-nghiem-trong-20261230171506584.htm",
     "title_orig": "Ủy ban Kiểm tra Trung ương kỷ luật cán bộ vi phạm rất nghiêm trọng"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/uy-ban-kiem-tra-trung-uong-ky-luat-hai-nguyen-lanh-dao-tai-dong-nai-va-tong-cong-ty-luong-thuc-mien-nam-100261230183118197.htm",
+    "title_orig": "Ủy ban Kiểm tra Trung ương kỷ luật hai nguyên lãnh đạo tại Đồng Nai và Tổng Công ty Lương thực miền Nam"
    }
   ],
   "focus": false,
@@ -620,6 +1423,34 @@
   "brief": false
  },
  {
+  "id": "b631dd0fbfb8a9c4",
+  "url": "https://tuoitre.vn/lan-dau-tien-5-ong-trum-ai-ra-dieu-tran-truoc-quoc-hoi-my-100261230154345949.htm",
+  "source_id": "tuoitre-tg",
+  "published_at": "2026-12-30T10:07:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Lần đầu tiên 5 'ông trùm' AI ra điều trần trước Quốc hội Mỹ",
+  "title_vi": "Lãnh đạo 5 tập đoàn AI lớn sẽ cùng điều trần trước Quốc hội Mỹ",
+  "summary_vi": "Ngày 29 tháng 12, ông Frank Pallone, người sắp làm Chủ tịch Ủy ban Năng lượng và Thương mại Hạ viện Mỹ, công bố 5 giám đốc điều hành sẽ dự phiên điều trần về trí tuệ nhân tạo ngày 9 tháng 2 năm 2027. Đó là các ông Elon Musk của SpaceX, Mark Zuckerberg của Meta, Sam Altman của OpenAI, Sundar Pichai của Google và Dario Amodei của Anthropic. Theo báo New York Times, đây là lần đầu lãnh đạo các công ty AI hàng đầu cùng xuất hiện tại một phiên điều trần trước Quốc hội Mỹ.\n\nHọ sẽ trả lời câu hỏi về hoạt động doanh nghiệp và rủi ro của công nghệ AI. Ông Pallone tuyên bố sẵn sàng đưa ra những quy định chặt chẽ, có tính ràng buộc. Phiên điều trần được xem là phép thử lớn đầu tiên với Quốc hội mới do Đảng Dân chủ kiểm soát, giữa lúc lo ngại về AI và các trung tâm dữ liệu ngày càng tăng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "Quốc hội Mỹ",
+   "Elon Musk",
+   "Sam Altman",
+   "Frank Pallone"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/30/tech-titans-17986185657711484893069-10-0-513-960-crop-1798618577568941568403.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "472630d72edb5d19",
   "url": "https://dantri.com.vn/kinh-doanh/cu-tri-tphcm-de-nghi-chuyen-bao-hiem-xe-may-sang-tu-nguyen-bo-tai-chinh-noi-gi-20261230162905067.htm",
   "source_id": "dantri",
@@ -728,6 +1559,39 @@
   "brief": false
  },
  {
+  "id": "1ee4bd62eb8e6e92",
+  "url": "https://tuoitre.vn/giam-doc-ai-cua-meta-phai-xin-loi-vi-goi-con-nguoi-la-nhung-ke-dan-don-100261230162016911.htm",
+  "source_id": "tuoitre-tg",
+  "published_at": "2026-12-30T10:00:00+00:00",
+  "fetched_at": "2026-12-30T12:27:56.561206+00:00",
+  "title_orig": "Giám đốc AI của Meta phải xin lỗi vì gọi con người là ‘những kẻ đần độn’",
+  "title_vi": "Giám đốc AI của Meta xin lỗi vì gọi con người là \"những kẻ đần độn\"",
+  "summary_vi": "Ngày 29 tháng 12 năm 2026, ông Alexandr Wang, Giám đốc trí tuệ nhân tạo (AI) của Meta, đã xin lỗi vì những lời hạ thấp trí thông minh con người. Trước đó cùng ngày, báo New York Times tiết lộ đoạn ghi âm tại một sự kiện kín hồi mùa hè, trong đó ông gọi con người là ngu ngốc khi so sánh với AI. Ông còn nói công nghệ của Meta và các hãng lớn sẽ khiến giới doanh nhân trở nên lỗi thời trong vài năm tới.\n\nTrên mạng xã hội X, ông Wang thừa nhận lời lẽ của mình là ngốc nghếch và sai trái. Ông cũng cho rằng mình được yêu cầu đưa ra các kịch bản khiêu khích để thảo luận, và New York Times đã tách lời ông khỏi ngữ cảnh. Ông khẳng định coi trọng rủi ro của AI, tin rằng có thể giảm thiểu chúng và vẫn lạc quan về công nghệ này.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Meta",
+   "Alexandr Wang",
+   "trí tuệ nhân tạo",
+   "New York Times"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5",
+    "title_orig": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context'"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "7f6c25d3d2327a32",
   "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tuyet-doi-khong-de-loi-ich-cuc-bo-loi-ich-nhom-chi-phoi-kien-nghi-chinh-sach-post1157536.vnp",
   "source_id": "vietnamplus",
@@ -744,7 +1608,13 @@
    "tăng trưởng GDP"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/tong-bi-thu-chu-tich-nuoc-to-lam-tuyet-doi-khong-de-loi-ich-cuc-bo-loi-ich-nhom-chi-phoi-kien-nghi-chinh-sach-487396.html",
+    "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Tuyệt đối không để lợi ích cục bộ, lợi ích nhóm chi phối kiến nghị chính sách"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1593,6 +2463,11 @@
     "source_id": "elpais",
     "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
     "title_orig": "Turquía comunica a Estados Unidos que los misiles rusos S-400 ya han salido de su territorio"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGN3RGdldU1CZnV6NG92eWdUZ29kNkpIa2lBeEhIbXlvVk1Ra05VZ2xtejdWR3pDV1ZtZDA4QkZseUliUG92MGJQUG5CbURxenZPZTc3RWNDNloyc3p3SHNRSjlKRFI1bWZpb2d5S2t6Q05lX05TbFlpTHJwcTkwcG44T0xEdDhZRy1oUXZGNVhzWWVXMWNzU1Zrcjk1NGxybTNaelJ4WGs?oc=5",
+    "title_orig": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets"
    }
   ],
   "focus": false,
@@ -2335,7 +3210,13 @@
    "biểu tình"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/quan-chuc-an-ninh-israel-lo-ngai-bieu-tinh-bung-phat-thanh-bao-loan-185261230174958277.htm",
+    "title_orig": "Quan chức an ninh Israel lo ngại biểu tình bùng phát thành bạo loạn"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Israel",
   "perspectives": null,
@@ -2570,6 +3451,11 @@
     "source_id": "congthuong",
     "url": "https://congthuong.vn/mo-kenh-cap-von-tu-tai-san-tri-tue-tiep-suc-doanh-nghiep-doi-moi-sang-tao-487336.html",
     "title_orig": "Mở kênh cấp vốn từ tài sản trí tuệ, tiếp sức doanh nghiệp đổi mới sáng tạo"
+   },
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/trien-khai-co-che-ho-tro-doanh-nghiep-vay-von-dua-tren-tai-san-tri-tue-va-lai-suat.htm",
+    "title_orig": "Triển khai cơ chế hỗ trợ doanh nghiệp vay vốn dựa trên tài sản trí tuệ và lãi suất"
    }
   ],
   "focus": false,
@@ -2632,6 +3518,16 @@
     "source_id": "vietnamnet-kd",
     "url": "https://vietnamnet.vn/bo-cong-an-bo-tai-chinh-va-nhnn-phoi-hop-quan-ly-tai-san-ma-hoa-2589951.html",
     "title_orig": "Bộ Công an, Bộ Tài chính và NHNN phối hợp quản lý tài sản mã hóa"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ky-ket-quy-che-phoi-hop-giua-ba-bo-ve-quan-ly-thi-truong-tai-san-ma-hoa-post1157560.vnp",
+    "title_orig": "Ký kết Quy chế phối hợp giữa ba Bộ về quản lý thị trường tài sản mã hóa"
+   },
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/3-bo-nganh-cung-giam-sat-thi-truong-tai-san-ma-hoa-post1707066.html",
+    "title_orig": "3 bộ ngành cùng giám sát thị trường tài sản mã hóa"
    }
   ],
   "focus": false,
@@ -3303,6 +4199,11 @@
     "source_id": "france24",
     "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
     "title_orig": "Donald Trump defends Cuba strikes at Summit"
+   },
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "title_orig": "Trump promises a 'free Cuba' at meeting of Latin American allies"
    }
   ],
   "focus": false,
@@ -3497,7 +4398,13 @@
    "đầu tư công"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/tp-ho-chi-minh-tang-truong-grdp-nam-2026-uoc-dat-1012.htm",
+    "title_orig": "TP. Hồ Chí Minh: Tăng trưởng GRDP năm 2026 ước đạt 10,12%"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -5216,7 +6123,18 @@
    "Marco Rubio"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "npr",
+    "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+    "title_orig": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+    "title_orig": "Trump’s Cuba strike: Growing doubts over weapons claims"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -6314,6 +7232,21 @@
     "source_id": "cna",
     "url": "https://www.channelnewsasia.com/world/ukraine-invasion-russia-kyiv-new-year-truce-6742761",
     "title_orig": "Russia fires missiles on Kyiv, hours before New Year truce"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+    "title_orig": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire"
+   },
+   {
+    "source_id": "bbc",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "title_orig": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire"
+   },
+   {
+    "source_id": "france24",
+    "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+    "title_orig": "Russian barrage hits Ukraine hours before New Year truce"
    }
   ],
   "focus": false,
@@ -7780,7 +8713,13 @@
    "quân sự"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M?oc=5",
+    "title_orig": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan"
+   }
+  ],
   "focus": false,
   "story": "Quan hệ Mỹ – Trung",
   "perspectives": null,
@@ -8850,7 +9789,13 @@
    "Bruno Rodriguez"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tass",
+    "url": "https://tass.com/society/2243407",
+    "title_orig": "One million Cubans rally after US attack, 250,000 in Havana"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
