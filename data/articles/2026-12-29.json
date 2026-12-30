@@ -204,6 +204,11 @@
     "source_id": "bbc",
     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
     "title_orig": "Google says cutting-edge AI code stolen in Christmas hack"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/tin-tac-danh-cap-ma-nguon-cua-hai-mo-hinh-ai-gemini-10026123006594263.htm",
+    "title_orig": "Tin tặc đánh cắp mã nguồn của hai mô hình AI Gemini"
    }
   ],
   "focus": false,
@@ -9064,6 +9069,11 @@
     "source_id": "scmp",
     "url": "https://www.scmp.com/news/china/diplomacy/article/3379632/what-happens-us-diplomats-havana-after-cuba-cut-ties",
     "title_orig": "What happens to US diplomats in Havana after Cuba cut ties?"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGYyajJRMmZHNWZZZ0kwMDhPYU5XY1NrMkRRTDFsWHNfZUpOeVRzLTFRRGdXc25WZ0dsNlI2eGhBOWFuMldUalJVVDBaY3diaUpiVDdyZzlqR2UwN2tidmRMMjhNRGR2ZWhMYXR0dl9OQnoxN3F5a1lrQVNKbVE2c2lFb09uV2NxOTREVTU4eHZ4b2huWDBWQklhUWF5OTI0cUE?oc=5",
+    "title_orig": "Cuban government orders US diplomats to leave embassy in Havana"
    }
   ],
   "focus": false,
@@ -13801,6 +13811,16 @@
     "source_id": "trtworld",
     "url": "https://www.trtworld.com/article/e8551578115d",
     "title_orig": "Trump says US patience with Cuba has limits as Rubio delivers terms"
+   },
+   {
+    "source_id": "tienphong-kt",
+    "url": "https://tienphong.vn/gioi-dau-tu-toan-cau-than-trong-truoc-tinh-hinh-my-cuba-post1907597.tpo",
+    "title_orig": "Giới đầu tư toàn cầu thận trọng trước tình hình Mỹ - Cuba"
+   },
+   {
+    "source_id": "cna",
+    "url": "https://www.channelnewsasia.com/world/united-states-cuba-trump-good-talks-strikes-6742406",
+    "title_orig": "Trump hails 'extremely good' Cuba talks as world warns against more strikes"
    }
   ],
   "focus": false,
@@ -14470,6 +14490,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/nga-khong-kich-kiev-no-lon-truoc-gio-ngung-ban-20261230071640429.htm",
     "title_orig": "Nga không kích Kiev, nổ lớn trước giờ ngừng bắn"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Russia attacks Kyiv ahead of New Year ceasefire"
    }
   ],
   "focus": false,
