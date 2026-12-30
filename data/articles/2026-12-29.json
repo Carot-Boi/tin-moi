@@ -13755,7 +13755,18 @@
    "đàm phán"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html",
+    "title_orig": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane"
+   },
+   {
+    "source_id": "trtworld",
+    "url": "https://www.trtworld.com/article/e8551578115d",
+    "title_orig": "Trump says US patience with Cuba has limits as Rubio delivers terms"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -14418,6 +14429,11 @@
     "source_id": "lemonde",
     "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html",
     "title_orig": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine"
+   },
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/the-gioi/nga-khong-kich-kiev-no-lon-truoc-gio-ngung-ban-20261230071640429.htm",
+    "title_orig": "Nga không kích Kiev, nổ lớn trước giờ ngừng bắn"
    }
   ],
   "focus": false,

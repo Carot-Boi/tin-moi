@@ -269,7 +269,7 @@
   "buy": 25740.0,
   "transfer": 25770.0,
   "sell": 26150.0,
-  "as_of": "12/30/2026 7:19:53 AM"
+  "as_of": "12/30/2026 8:22:19 AM"
  },
  "next_cycle": "2026-12-31",
  "sources": {
@@ -277,7 +277,7 @@
   "fx": "Vietcombank",
   "retail": "thông báo của Bộ Công Thương, hoặc bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-30T00:27:29.305097+00:00",
+ "updated_at": "2026-12-30T01:27:32.550552+00:00",
  "retail": {
   "effective": "2026-12-24T15:00:00+07:00",
   "items": [
@@ -822,7 +822,7 @@
  ],
  "gold": {
   "pnj": {
-   "as_of": "29/12/2026 09:05:37",
+   "as_of": "30/12/2026 08:00:29",
    "items": [
     {
      "name": "Vàng miếng SJC tại PNJ",
@@ -831,8 +831,8 @@
     },
     {
      "name": "Vàng nhẫn PNJ 999.9",
-     "buy": 125000000,
-     "sell": 129500000
+     "buy": 124000000,
+     "sell": 128500000
     }
    ]
   }
