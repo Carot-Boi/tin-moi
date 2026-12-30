@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-30T13:27:33.500007+00:00",
+ "updated_at": "2026-12-30T14:11:07.426320+00:00",
  "run": {
-  "fetched": 635,
-  "new": 128,
-  "ranked": 128,
-  "selected": 26,
-  "summarized": 25,
+  "fetched": 665,
+  "new": 89,
+  "ranked": 89,
+  "selected": 21,
+  "summarized": 21,
   "provider": "claude_cli",
-  "source_errors": 2,
-  "merged_into_existing": 5,
+  "source_errors": 0,
+  "merged_into_existing": 1,
   "rewritten": 0,
-  "images": 13,
+  "images": 11,
   "podcasts": [],
-  "duration_s": 173.3
+  "duration_s": 140.5
  },
  "source_status": {
   "vnexpress": {
@@ -84,8 +84,8 @@
    "error": null
   },
   "nikkei": {
-   "count": 0,
-   "error": "ReadTimeout"
+   "count": 15,
+   "error": null
   },
   "tass": {
    "count": 15,
@@ -172,8 +172,8 @@
    "error": null
   },
   "vneconomy": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "congthuong": {
    "count": 15,
