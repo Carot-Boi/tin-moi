@@ -4944,7 +4944,13 @@
    "Vệ binh Cách mạng Iran"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "title_orig": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
