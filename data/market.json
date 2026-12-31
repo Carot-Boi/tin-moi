@@ -269,15 +269,15 @@
   "buy": 25770.0,
   "transfer": 25800.0,
   "sell": 26180.0,
-  "as_of": "12/31/2026 2:23:33 PM"
+  "as_of": "12/31/2026 3:07:49 PM"
  },
- "next_cycle": "2026-12-31",
+ "next_cycle": "2027-01-07",
  "sources": {
   "crude": "FRED/EIA (giá giao ngay, chậm 1–3 ngày)",
   "fx": "Vietcombank",
   "retail": "thông báo của Bộ Công Thương, hoặc bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-31T07:27:30.481278+00:00",
+ "updated_at": "2026-12-31T08:11:29.702587+00:00",
  "retail": {
   "effective": "2026-12-24T15:00:00+07:00",
   "items": [
