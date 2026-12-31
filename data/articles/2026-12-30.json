@@ -1640,6 +1640,11 @@
     "source_id": "znews-kd",
     "url": "https://znews.vn/sep-grab-noi-gi-ve-viec-ha-noi-cam-xe-om-cong-nghe-chay-xang-tu-2027-post1707159.html",
     "title_orig": "Sếp Grab nói gì về việc Hà Nội cấm xe ôm công nghệ chạy xăng từ 2027?"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/ha-noi-cam-xe-may-cong-nghe-chay-xang-vao-vung-phat-thai-thap-tu-1-1-2027-100261231093038214.htm",
+    "title_orig": "Hà Nội: Cấm xe máy công nghệ chạy xăng vào Vùng phát thải thấp từ 1/1/2027"
    }
   ],
   "focus": true,
@@ -5618,7 +5623,13 @@
    "Hội đồng Bảo an"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tbs",
+    "url": "https://www.tbsnews.net/world/china-joins-global-condemnation-us-attack-trump-vows-free-cuba-1647801",
+    "title_orig": "China joins global condemnation of US attack as Trump vows a 'free Cuba'"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Mỹ – Cuba",
   "perspectives": null,
@@ -10710,6 +10721,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/kinh-doanh/san-giao-dich-tai-san-ma-hoa-sacom-se-bat-dau-giao-dich-tu-ngay-512027-20261231084424935.htm",
     "title_orig": "Sàn giao dịch tài sản mã hóa SACOM sẽ bắt đầu giao dịch từ ngày 5/1/2027"
+   },
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/san-tai-san-ma-hoa-scex-cua-bau-thuy-mo-cua-tu-ngay-5-1-mua-bao-hiem-rui-ro-tai-san-so-487466.html",
+    "title_orig": "Sàn tài sản mã hóa SCEX của 'bầu Thụy' mở cửa từ ngày 5/1, mua bảo hiểm rủi ro tài sản số"
    }
   ],
   "focus": false,
