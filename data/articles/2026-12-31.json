@@ -2101,6 +2101,11 @@
     "source_id": "znews-kd",
     "url": "https://znews.vn/gia-xang-tang-tiep-gan-2000-donglit-tu-112027-post1707249.html",
     "title_orig": "Giá xăng tăng tiếp gần 2.000 đồng/lít từ 1/1/2027"
+   },
+   {
+    "source_id": "thanhnien",
+    "url": "https://thanhnien.vn/gia-xang-dau-moi-nhat-ap-dung-tu-0-gio-ngay-112027-185261231225940243.htm",
+    "title_orig": "Giá xăng dầu mới nhất, áp dụng từ 0 giờ ngày 1.1.2027"
    }
   ],
   "focus": true,
@@ -2747,7 +2752,13 @@
    "miền Trung"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/ngay-dau-nam-moi-2027-bac-bo-don-khong-khi-lanh-ret-dam-gia-tang-tu-dem-21-post1157796.vnp",
+    "title_orig": "Ngày đầu Năm mới 2027: Bắc Bộ đón không khí lạnh, rét đậm gia tăng từ đêm 2/1"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -2784,6 +2795,12 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
     "title_orig": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation"
+   },
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVi1JVWdSNUd5WHZQeXBZeVBXdU5WVGViUzNZZTducm5zOTFfT2RYemZBNU1QSWlfVUxUNzQtQXJMNVVwZGtPVUdvSERDVEhIdS1UeG5lcTZybEVWMzVmVkFnLTlLd0tMYmJrRDRONmtJajNwaFptZk1zazBobzFOQ09Na1Bpam1ud21PbXpyU1gzTVZxenB0UEMwV0s0UW1h?oc=5",
+    "title_orig": "Giá xăng dầu hôm nay (1-1-2027): Giá dầu thế giới tăng vọt",
+    "publisher": "Báo Quân đội nhân dân"
    }
   ],
   "focus": true,
@@ -3928,6 +3945,11 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/my-lan-thu-3-rut-khoi-unesco-de-lai-757-trieu-usd-chua-thanh-toan-20261231185328053.htm",
     "title_orig": "Mỹ lần thứ 3 rút khỏi UNESCO, để lại 757 triệu USD chưa thanh toán"
+   },
+   {
+    "source_id": "tienphong-kt",
+    "url": "https://tienphong.vn/my-chinh-thuc-rut-khoi-unesco-de-lai-khoan-no-hon-757-trieu-usd-post1908109.tpo",
+    "title_orig": "Mỹ chính thức rút khỏi UNESCO, để lại khoản nợ hơn 757 triệu USD"
    }
   ],
   "focus": false,
@@ -6613,7 +6635,13 @@
    "an toàn bay"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/khach-di-may-bay-can-chu-y-dieu-nay-tu-112027-post1707265.html",
+    "title_orig": "Khách đi máy bay cần chú ý điều này từ 1/1/2027"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
