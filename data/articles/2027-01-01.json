@@ -1,5 +1,66 @@
 [
  {
+  "id": "ff771e88d0e576fc",
+  "url": "https://thanhnien.vn/ha-noi-phao-hoa-ruc-ro-don-nam-moi-2027-185270101013214329.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-31T18:37:00+00:00",
+  "fetched_at": "2026-12-31T18:38:51.952491+00:00",
+  "title_orig": "Hà Nội: Pháo hoa rực rỡ đón năm mới 2027",
+  "title_vi": "Hà Nội bắn pháo hoa tại 5 điểm đón năm mới 2027",
+  "summary_vi": "Đúng 0 giờ ngày 1 tháng 1 năm 2027, Hà Nội bắn pháo hoa đón năm mới trong 15 phút tại 5 điểm. Bốn điểm kết hợp pháo tầm cao và tầm thấp là hồ Hoàn Kiếm, hồ Tây, Trường đua F1 Mỹ Đình và hồ Văn Quán, còn khu đô thị Mailand Hanoi City chỉ bắn tầm thấp.\n\nToàn thành phố sử dụng 3.548 quả pháo tầm cao và 420 giàn pháo tầm thấp. Trận địa ở hồ Hoàn Kiếm có số pháo tầm cao lớn nhất với 1.148 quả, kèm pháo tầm thấp, phun hoa trên mặt hồ và pháo hoa hỏa thuật. Đông đảo người dân và du khách đứng quanh hồ ghi lại khoảnh khắc giao thừa, rồi trao nhau lời chúc đầu năm.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "pháo hoa",
+   "năm mới 2027",
+   "hồ Hoàn Kiếm"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/dt360/phao-hoa-ruc-sang-danh-dau-thoi-khac-dau-tien-cua-nam-2027-20270101010109331.htm",
+    "title_orig": "Pháo hoa rực sáng, đánh dấu thời khắc đầu tiên của năm 2027"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/phao-hoa-tet-duong-2027-01012027-5-1798740508643860606549-31-0-1631-2560-crop-17987418589031397968312.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/phao-hoa-tet-duong-2027-01012027-5-1798740508643860606549-31-0-1631-2560-crop-17987418589031397968312.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "41d836294ae92fbc",
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+  "source_id": "techcrunch",
+  "published_at": "2026-12-31T18:30:00+00:00",
+  "fetched_at": "2026-12-31T18:38:51.952491+00:00",
+  "title_orig": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "title_vi": "Nhiều dự án và công ty khởi nghiệp AI đóng cửa hoặc không đạt kỳ vọng",
+  "summary_vi": "Theo bài đăng ngày 1 tháng 1 năm 2027 (giờ Việt Nam), trang công nghệ TechCrunch đã điểm lại những dự án trí tuệ nhân tạo (AI) phải dừng, đổi hướng hoặc gây thất vọng. Nền tảng chatbot Character.ai nộp đơn phá sản vào tháng 10 năm 2026, còn các công ty khởi nghiệp như Mem, Rocket, Anything và Sitch thông báo đóng cửa hoặc ngừng sản phẩm. Google cũng đã khai tử ứng dụng thử nghiệm Opal ngày 17 tháng 11 năm 2026.\n\nOpenAI từng phải rút lại thiết kế \"siêu ứng dụng\" ChatGPT vì người dùng chê rối, đồng thời đóng một số ứng dụng riêng lẻ như trình duyệt Atlas. Báo cáo năm 2025 của S&P Global cho biết 42% công ty bỏ phần lớn sáng kiến AI trước khi đưa vào sử dụng thực tế. Nguyên nhân gồm thiếu vốn, khó khăn kỹ thuật, cạnh tranh, khó mở rộng hoặc ít người dùng.",
+  "category": "cong-nghe",
+  "keywords": [
+   "trí tuệ nhân tạo",
+   "công ty khởi nghiệp",
+   "OpenAI",
+   "Google",
+   "TechCrunch"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "882e0b8f940d423c",
   "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
   "source_id": "lemonde",
@@ -112,6 +173,33 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/tnw-1798737317555193769303301180527819376930330118052788d0850626f31fb4478aed14f8b127451-17987390393731486868993-9-0-1349-2560-crop-17987396818681261560978.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/tnw-1798737317555193769303301180527819376930330118052788d0850626f31fb4478aed14f8b127451-17987390393731486868993-9-0-1349-2560-crop-17987396818681261560978.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "d852424ac085c8b3",
+  "url": "https://tass.com/emergencies/2243499",
+  "source_id": "tass",
+  "published_at": "2026-12-31T18:02:01+00:00",
+  "fetched_at": "2026-12-31T18:38:51.952491+00:00",
+  "title_orig": "FACTBOX: Major natural disasters of 2026",
+  "title_vi": "Nhìn lại những thảm họa thiên nhiên lớn của năm 2026",
+  "summary_vi": "Theo tin đăng ngày 1 tháng 1 năm 2027 (giờ Việt Nam), hãng thông tấn TASS của Nga đã tổng hợp các thảm họa thiên nhiên nghiêm trọng nhất năm 2026. Nặng nề nhất về nhân mạng trong số này là hai trận động đất mạnh 7,2 và 7,5 độ ở Venezuela ngày 24 tháng 6, khiến ít nhất 6.509 người chết và 226.696 người bị thương. Liên Hợp Quốc ước tính thiệt hại trực tiếp là 37 tỷ USD.\n\nTại Indonesia, cháy rừng trong 11 tháng ảnh hưởng hơn 3,5 triệu hecta, khói mù lan sang Malaysia và Singapore. Châu Âu trải qua nhiều đợt nắng nóng, riêng Đức ghi nhận khoảng 16.000 ca tử vong vượt mức. Danh sách còn có bão tuyết ở Bắc Mỹ làm 181 người chết, lở đất ở Ethiopia và bão Maysak đổ vào Trung Quốc, Việt Nam, Lào.",
+  "category": "the-gioi",
+  "keywords": [
+   "thảm họa thiên nhiên 2026",
+   "động đất Venezuela",
+   "cháy rừng Indonesia",
+   "nắng nóng châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-media.tass.ru/width/1200_4ce85301/tass/m2/en/uploads/i/20261230/1497785.jpg",
+  "image_by": null,
+  "image_small": null,
   "publisher": null,
   "brief": false
  },
