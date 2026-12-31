@@ -4469,7 +4469,13 @@
    "Vicente Sotto III"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "nikkei",
+    "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics",
+    "title_orig": "Sara Duterte ouster revives Philippines' 'revenge politics'"
+   }
+  ],
   "focus": false,
   "story": "Chính trường Philippines",
   "perspectives": null,
