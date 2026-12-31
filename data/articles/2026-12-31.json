@@ -1,29 +1,809 @@
 [
  {
-  "id": "73a3af16214baced",
-  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGEwUjVUaGp5ZXdZWFN3RDMxS19TUG5paTVQQ2FNY25yNTZlbDdQWXgtVG41YW10Q1BKZ1dVcjlzbE5jaHE4SW1pZTQ1YV90MlZLVFI3M1dMalF3VUNldVFxYWhnelYwYkRINXNiUTV2bnMyTHJ2LThQVlR0bUlITGhn?oc=5",
-  "source_id": "xangdau-vn",
-  "published_at": "2026-12-31T08:24:56+00:00",
-  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
-  "title_orig": "Điều chỉnh giá xăng dầu từ 15 giờ hôm nay 31/12",
-  "title_vi": "Điều chỉnh giá xăng dầu từ 15 giờ ngày 31/12",
-  "summary_vi": "Ngày 31 tháng 12 năm 2026, giá xăng dầu được điều chỉnh, áp dụng từ 15 giờ cùng ngày.",
-  "category": "kinh-te",
+  "id": "53c082010c3ec922",
+  "url": "https://www.trtworld.com/article/1af53ae7a948",
+  "source_id": "trtworld",
+  "published_at": "2026-12-31T09:24:01+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Iran says seven more oil tankers catch fire after hitting mines in Strait of Hormuz",
+  "title_vi": "Iran nói thêm 7 tàu chở dầu bốc cháy do trúng thủy lôi ở eo biển Hormuz",
+  "summary_vi": "Đêm 30 rạng sáng 31 tháng 12 (giờ địa phương), 7 tàu chở dầu bốc cháy sau khi trúng thủy lôi ở phía đông eo biển Hormuz, theo truyền thông nhà nước Iran. Quân đội Iran cho biết các tàu đã đi vào vùng hạn chế mà không phối hợp với lực lượng nước này, nhưng không công bố quốc tịch tàu hay thương vong. Như vậy, theo quân đội Iran, đã có 13 tàu chở dầu bốc cháy trong hai đêm.\n\nTuy Iran nhiều lần nói các tàu trúng thủy lôi, giới chuyên gia cho rằng nước này đang tấn công tàu bằng máy bay không người lái và tên lửa. Iran đã hạn chế giao thông qua eo biển, nơi thường vận chuyển khoảng một phần năm lượng dầu tiêu thụ toàn cầu, kể từ khi chiến tranh nổ ra ngày 28 tháng 2. Cùng ngày 31 tháng 12, Ngoại trưởng Abbas Araghchi cảnh báo Iran đã sẵn sàng cho chiến tranh hơn bao giờ hết và có những năng lực sẽ khiến đối phương bất ngờ.",
+  "category": "the-gioi",
   "keywords": [
-   "giá xăng dầu",
-   "kỳ điều hành",
-   "Việt Nam"
+   "Iran",
+   "eo biển Hormuz",
+   "tàu chở dầu",
+   "Abbas Araghchi"
   ],
-  "importance": 8,
+  "importance": 9,
   "related": [],
   "focus": true,
-  "story": "Giá xăng dầu trong nước",
+  "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
   "image": null,
   "image_by": null,
   "image_small": null,
-  "publisher": "bnews.vn",
-  "brief": true
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "8b27757a8bab94ac",
+  "url": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc-zh",
+  "published_at": "2026-12-31T09:23:47+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "俄烏戰爭形勢在2026年有多出乎預料，未來又將如何發展？",
+  "title_vi": "Chiến sự Nga – Ukraine năm 2026 bất ngờ ra sao và sẽ đi về đâu?",
+  "summary_vi": "Đêm 30 tháng 12 năm 2026, một lệnh ngừng bắn mới giữa Nga và Ukraine bắt đầu, dự kiến kéo dài đến tối 1 tháng 1 năm 2027. Nhìn lại năm qua, đài BBC dẫn ý kiến chuyên gia cho rằng Ukraine đạt kết quả chiến trường tốt nhất nhưng hậu phương lại khó khăn nhất. Theo dự án Russia Matters của Đại học Harvard, từ tháng 1 đến đầu tháng 12, Nga chiếm 2.444 km2, chưa bằng một nửa năm 2025, còn Ukraine giành lại 1.921 km2.\n\nMáy bay không người lái ngày càng chi phối chiến trường, trong khi hai bên tăng cường đánh vào hạ tầng kinh tế và giao thông, gây thiệt hại nặng cho dân thường. Nga vẫn kiểm soát khoảng một phần năm lãnh thổ Ukraine. Giới chuyên gia cho rằng năm 2027, khả năng trụ vững của Kiev phụ thuộc vào quân số, vũ khí, tài chính, hạ tầng và sự hỗ trợ của phương Tây.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "ngừng bắn",
+   "máy bay không người lái",
+   "Donbas"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0205279ea8a7d117",
+  "url": "https://vtv.vn/gia-nhom-the-gioi-giam-manh-100261231053855133.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-31T09:14:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Giá nhôm thế giới giảm mạnh",
+  "title_vi": "Giá nhôm thế giới giảm mạnh",
+  "summary_vi": "Trong phiên ngày 30 tháng 12 năm 2026, giá nhôm tại London xuống mức thấp nhất 18 tháng, còn tại Thượng Hải chạm đáy 43 tháng. Trên Sàn giao dịch Kim loại London, hợp đồng giao sau 3 tháng giảm 1,25%, còn 2.518 USD mỗi tấn vào buổi chiều. Tại Thượng Hải, hợp đồng được giao dịch nhiều nhất đóng cửa giảm 2,16%, còn 17.645 nhân dân tệ mỗi tấn.\n\nGiá giảm khi tình trạng khan hiếm nguồn cung kéo dài nhiều tuần dần hạ nhiệt, sau các biện pháp can thiệp liên tiếp của sàn London. Ngày càng có nhiều dự báo thị trường nhôm sẽ dư cung trong năm tới.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá nhôm",
+   "London",
+   "Thượng Hải",
+   "dư cung"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/30/nhom-04315937333015269604772-65365952938124966743849.jpg",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/30/nhom-04315937333015269604772-65365952938124966743849.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "e720d1226f4e90ab",
+  "url": "https://congthuong.vn/quang-ngai-dau-tu-hon-2-300-ty-dong-phat-trien-ha-tang-nhien-lieu-487490.html",
+  "source_id": "congthuong",
+  "published_at": "2026-12-31T09:13:12+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Quảng Ngãi: Đầu tư hơn 2.300 tỷ đồng phát triển hạ tầng nhiên liệu",
+  "title_vi": "Quảng Ngãi cần hơn 2.300 tỷ đồng phát triển hạ tầng nhiên liệu",
+  "summary_vi": "Ngày 31 tháng 12 năm 2026, UBND tỉnh Quảng Ngãi ban hành quyết định phê duyệt phương án phát triển hệ thống dự trữ, cung ứng xăng dầu và khí đốt quy mô dưới 5.000 mét khối, thời kỳ 2026–2030, tầm nhìn 2050. Vốn đầu tư dự kiến khoảng 2.364,8 tỷ đồng, chủ yếu huy động ngoài ngân sách.\n\nDù có Nhà máy lọc dầu Dung Quất, tỉnh vẫn chưa có kho xăng dầu thương mại tuyến sau loại này, và 16 trong 86 xã miền núi chưa có cửa hàng xăng dầu. Phương án gồm mở rộng, xây mới kho xăng dầu, đầu tư kho và trạm chiết nạp khí hóa lỏng, cùng đường ống cấp khí tại Khu kinh tế Dung Quất. Tỉnh cũng phấn đấu mở thêm khoảng 12 đến 16 cửa hàng và điểm bán lẻ nhỏ, ưu tiên những nơi còn thiếu.",
+  "category": "kinh-te",
+  "keywords": [
+   "Quảng Ngãi",
+   "xăng dầu",
+   "khí đốt",
+   "Dung Quất",
+   "an ninh năng lượng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn-i2.congthuong.vn/resize/1IJCJ0lMm0I-21V_p5kI0g2/upload/2026/12/31/thiet-ke-chua-co-ten---2026-12-31t150339-827-15270721.png",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "07c35b44f1c17b15",
+  "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-31T09:06:05+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Dozens feared dead after avalanche buries Kashmir village",
+  "title_vi": "Lở tuyết vùi lấp làng ở Kashmir, lo ngại khoảng 60 người chết",
+  "summary_vi": "Ngày 31 tháng 12, một trận lở tuyết lớn vùi lấp nhiều ngôi nhà ở làng GG Sheikh, thung lũng Gurez, thuộc vùng Kashmir do Ấn Độ quản lý. Thủ hiến Omar Abdullah cho biết số người chết chưa được xác định chính xác, nhưng thông tin ban đầu cho thấy có thể khoảng 60 người. Truyền thông địa phương đưa tin đã tìm thấy hàng chục thi thể và còn nhiều người mất tích.\n\nLàng này đã bị tuyết dày cô lập khoảng một tuần trước thảm họa. Đường bị chặn và liên lạc kém đang cản trở cứu hộ, khiến chính quyền phải nhờ quân đội Ấn Độ hỗ trợ. Trước trận lở tuyết này, thời tiết khắc nghiệt đã làm ít nhất 23 người chết tại Jammu, Kashmir và vùng Ladakh lân cận.",
+  "category": "the-gioi",
+  "keywords": [
+   "Kashmir",
+   "lở tuyết",
+   "Ấn Độ",
+   "Gurez"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+    "title_orig": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "828de00073e3d8f7",
+  "url": "https://www.vietnamplus.vn/tho-nhi-ky-xe-khach-lao-xuong-vuc-gan-50-nguoi-thuong-vong-post1157722.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-31T09:02:25+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Thổ Nhĩ Kỳ: Xe khách lao xuống vực, gần 50 người thương vong",
+  "title_vi": "Thổ Nhĩ Kỳ: Xe khách lao xuống vực, 23 người thiệt mạng",
+  "summary_vi": "Rạng sáng 31 tháng 12 (giờ địa phương), một xe khách du lịch trượt trên đường đóng băng ở tỉnh Erzurum, đông bắc Thổ Nhĩ Kỳ, rồi lao xuống vực sâu khoảng 50 mét. Vụ tai nạn khiến 23 người thiệt mạng và 25 người bị thương, trong đó một người nguy kịch.\n\nXe chở 45 hành khách cùng 3 nhân viên, thuộc đoàn 7 xe đi từ Diyarbakir đến Tbilisi, thủ đô Gruzia, để đón năm mới. Theo Thống đốc tỉnh Aydin Barus, tai nạn xảy ra lúc khoảng 2 giờ 24 phút sáng, cách thị trấn Erzurum chừng 50 km. Khoảng 250 nhân viên cảnh sát, y tế và cứu hộ thảm họa đã được điều đến hiện trường phủ tuyết dày.",
+  "category": "the-gioi",
+  "keywords": [
+   "Thổ Nhĩ Kỳ",
+   "Erzurum",
+   "tai nạn xe khách",
+   "Gruzia"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Turkey bus crash kills more than 20 on New Year's tour to Georgia"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+    "title_orig": "Dozens killed after tour bus plunges down slope in Turkiye"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/internacional/2026-12-31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-noreste-de-turquia.html",
+    "title_orig": "Al menos 23 muertos en un accidente de autobús en el noreste de Turquía"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0VxTnd1cHlqLTRJdWpmLVBqVVJJWUF0cXJxeXhJMlFORWVNaE5Kc0hHaXI3SDBXRlpaa3huNS0zSHh6TW9yTzJFR0FlUnVJMVQ0dzZLWGJGTDZWQy1lamlnUXU1XzlNSzM2bjFzeEZoTHV2RlNKTHVMUGVzbE9IOGtHNXZVUHlYenNYSg?oc=5",
+    "title_orig": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": "Các báo đưa tin khá tương đồng về một vụ tai nạn xe khách chết người ở miền đông Thổ Nhĩ Kỳ. DW (Đức) nhấn mạnh đây là chuyến du lịch năm mới sang Gruzia và nêu hơn 20 người chết, còn Al Jazeera (Qatar) dùng cách nói chung là hàng chục người thiệt mạng. El País (Tây Ban Nha) ghi ít nhất 23 người chết; AP (Mỹ) dẫn truyền thông nhà nước cho biết 23 người chết và 26 người bị thương, trong khi VietnamPlus nêu 25 người bị thương.",
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHuxkcHwBwhsqrNuxsRdfRNjBHFDabeHEgvWEGHTvtU0r7hEmeE4Lf_NY01K8qcMODMxC9Gfm_xs8ibvonIkFfVfOc8ZIqCK_tfJUlVJ1bdFqS8MWPJ04P773nu7gxo7drxOPvXJZNPirwUPkXIYL9-0/vna-potal-xe-khach-lao-xuong-vuc-tai-tho-nhi-ky-48-nguoi-thuong-vong-9256646-resize.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36TWdH1JUE3duhewDOEkJxsUaT_Ya1NSZLAFUhOt46OiegaEApjwuP6QmapxbUjIcK4_3BjWkQdnH9baE08Ac73FXedAfMsV9U9tAxELc-0eEVxjW_kR7KjHxSdggAHlGLg/vna-potal-xe-khach-lao-xuong-vuc-tai-tho-nhi-ky-48-nguoi-thuong-vong-9256646-resize.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "adee2ddc3fbcaaba",
+  "url": "https://www.vietnamplus.vn/sua-doi-che-do-chinh-sach-doi-voi-ha-sy-quan-binh-sy-va-than-nhan-post1157717.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-31T09:01:22+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Sửa đổi chế độ, chính sách đối với hạ sỹ quan, binh sỹ và thân nhân",
+  "title_vi": "Tăng nhiều chế độ cho hạ sĩ quan, binh sĩ và thân nhân từ năm 2027",
+  "summary_vi": "Ngày 30 tháng 12 năm 2026, Chính phủ ban hành Nghị định 464, nâng chế độ cho hạ sĩ quan, binh sĩ tại ngũ, xuất ngũ và thân nhân, hiệu lực từ ngày 1 tháng 1 năm 2027. Điểm mới là khi quân nhân tại ngũ hy sinh hoặc từ trần, đại diện thân nhân nhận trợ cấp một lần bằng 24 lần mức lương cơ sở.\n\nTrợ cấp đột xuất khi nhà ở hoặc tài sản thiệt hại nặng tăng từ 3 triệu lên 10 triệu đồng mỗi lần; khi thân nhân ốm đau dài ngày tăng từ 500.000 đồng lên 2 triệu đồng. Gia đình thuộc hộ nghèo, hoặc cận nghèo có người mắc bệnh hiểm nghèo hay cần điều trị dài ngày, được trợ cấp 5 triệu đồng mỗi năm. Khi xuất ngũ, mỗi năm phục vụ được hưởng 3 lần lương cơ sở thay vì 2 lần, còn trợ cấp tạo việc làm tăng từ 6 lên 7 lần.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nghị định 464",
+   "hạ sĩ quan, binh sĩ",
+   "trợ cấp xuất ngũ",
+   "chính sách hậu phương quân đội"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/noi-vu/tang-loat-tro-cap-doi-voi-ha-si-quan-binh-si-tu-112027-20261231153418411.htm",
+    "title_orig": "Tăng loạt trợ cấp đối với hạ sĩ quan, binh sĩ từ 1/1/2027"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHthxSLjSd2WLWAOyaN9DG18ZROCvYdD_COnRVRuxr5d9HRdQWNmlnU4hEA3bQcVMRQ/ttxvn_nhap-ngu.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb89oriszy7BR9RMmbgp4UNuOsykDQFV1BHdqif35Mlr-/ttxvn_nhap-ngu.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "eac635bc0cd29783",
+  "url": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
+  "source_id": "scmp",
+  "published_at": "2026-12-31T09:00:29+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
+  "title_vi": "Myanmar khó thuyết phục phiến quân dự hòa đàm dù có Trung Quốc hậu thuẫn",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12 năm 2026, chuyến thăm Trung Quốc trong tuần này của Tổng thống Myanmar Min Aung Hlaing có thể củng cố vị thế chính quyền của ông trước vòng hòa đàm vào tháng 2. Tuy nhiên, giới phân tích cho rằng ảnh hưởng lớn của Bắc Kinh đối với các nhóm vũ trang sắc tộc có thể cũng không đủ để đưa các lực lượng nổi dậy mạnh vào bàn đàm phán. Ba nhóm vũ trang lớn, trong đó có Quân đội Độc lập Kachin, đã không tham gia các cuộc đàm phán hòa bình sơ bộ.",
+  "category": "the-gioi",
+  "keywords": [
+   "Myanmar",
+   "Min Aung Hlaing",
+   "Trung Quốc",
+   "hòa đàm",
+   "Quân đội Độc lập Kachin"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "c77b6a74b047a5b4",
+  "url": "https://en.yna.co.kr/view/AEN20261231004700320",
+  "source_id": "yonhap",
+  "published_at": "2026-12-31T09:00:04+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Seoul to lift gasoline price cap from January",
+  "title_vi": "Hàn Quốc bỏ trần giá xăng từ đầu năm 2027",
+  "summary_vi": "Ngày 31 tháng 12, Bộ Thương mại, Công nghiệp và Tài nguyên Hàn Quốc cho biết sẽ bỏ trần giá xăng từ ngày 1 tháng 1 năm 2027, do giá dầu quốc tế đã ổn định. Trần giá dầu diesel và dầu hỏa vẫn được giữ vì giá cung ứng trong nước còn cao. Theo bộ này, giá bán lẻ xăng thực tế vẫn có thể thấp hơn mức trần cũ.\n\nChính phủ Hàn Quốc áp trần giá nhiên liệu từ giữa tháng 3, khi chiến tranh giữa Mỹ và Iran làm gián đoạn nguồn cung. Giá dầu Brent ngày 30 tháng 12 xuống còn 87 USD mỗi thùng, so với mức trung bình 108 USD trong tháng 10. Đợt điều chỉnh tiếp theo dự kiến vào ngày 15 tháng 1, tùy tình hình thị trường.",
+  "category": "kinh-te",
+  "keywords": [
+   "Hàn Quốc",
+   "trần giá xăng",
+   "giá dầu",
+   "nhiên liệu"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": true,
+  "story": null,
+  "perspectives": null,
+  "image": "https://img4.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107390001300_P4.jpg",
+  "image_by": null,
+  "image_small": "https://img.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107390001300_P2.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "03ee81076d82bb24",
+  "url": "https://thanhnien.vn/chua-lien-ket-tai-khoan-voi-vneid-truoc-ngay-3112-co-bi-phat-khoa-tai-khoan-185261231151312081.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-31T08:57:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Chưa liên kết tài khoản với VNeID trước ngày 31.12 có bị phạt, khóa tài khoản?",
+  "title_vi": "Chậm liên kết tài khoản với VNeID có bị phạt hay khóa tài khoản?",
+  "summary_vi": "Ngày 31 tháng 12 năm 2026 là hạn để nhiều loại tài khoản giao dịch điện tử lập trước ngày 28 tháng 9 phải liên kết, xác thực với tài khoản định danh điện tử VNeID. Yêu cầu này theo Nghị định 320, áp dụng cho 10 lĩnh vực như chứng khoán, viễn thông, mạng xã hội, y tế và thương mại điện tử. Riêng tài khoản ngân hàng được gia hạn đến trước ngày 30 tháng 6 năm 2027.\n\nNghị định này không đặt mức phạt riêng cho người chậm liên kết và cũng không quy định tự động khóa toàn bộ tài khoản. Tuy nhiên, một số vi phạm về xác thực danh tính vẫn bị xử phạt theo quy định từng lĩnh vực. Chẳng hạn, theo Nghị định 330, cá nhân vi phạm quy định xác thực đối với tài khoản số bắt buộc có thể bị phạt từ 20 đến 30 triệu đồng. Từ ngày 1 tháng 2 năm 2027, người bán hàng, livestream hoặc tiếp thị liên kết không cung cấp đúng thông tin xác thực có thể bị phạt từ 5 đến 10 triệu đồng.\n\nDù vậy, người dùng có thể phải xác thực xong mới được dùng tiếp một số tính năng hay giao dịch. Vì thế, người dân nên chủ động rà soát tài khoản và liên kết theo hướng dẫn chính thức của từng nền tảng.",
+  "category": "thoi-su",
+  "keywords": [
+   "VNeID",
+   "định danh điện tử",
+   "xác thực tài khoản",
+   "xử phạt"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/tnw-vneid-3-17986874259721999664169-17987063954461644229490-54-0-1654-2560-crop-17987064133021815012561.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/tnw-vneid-3-17986874259721999664169-17987063954461644229490-54-0-1654-2560-crop-17987064133021815012561.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "3ec0724d9e57184d",
+  "url": "https://www.vietnamplus.vn/nguoi-dan-hoi-ha-roi-thu-do-ve-que-bat-dau-ky-nghi-tet-duong-lich-2027-post1157721.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-31T08:56:15+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Người dân hối hả rời Thủ đô về quê bắt đầu kỳ nghỉ Tết Dương lịch 2027",
+  "title_vi": "Người dân hối hả rời Hà Nội về quê nghỉ Tết Dương lịch 2027",
+  "summary_vi": "Chiều 31 tháng 12 năm 2026, ngày làm việc cuối trước kỳ nghỉ Tết Dương lịch 2027, người và xe đổ dồn về các bến xe để rời Hà Nội. Tuyến Vành đai 3 và cửa ngõ phía Nam Thủ đô cũng đông đúc.",
+  "category": "thoi-su",
+  "keywords": [
+   "Hà Nội",
+   "Tết Dương lịch 2027",
+   "giao thông",
+   "Vành đai 3"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHuKOmJmC1g8E66GA0-1gj6z6ZC5MQCwBfHOhb5ZcylHXkPOXTKz151fGwHOYI09iWh0XUFjZpZ1OIRAN20HFTEU/vnp_giao-thong-ve-tet-duong-7.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/ai5KMJl3nDpNFxY3j7QdXlQ_Q6UQZ2O3Q8HGPNNXMrerahVNU_obHCLBnGK_ibQEIcM5x_ff4xBaDGwy3C3cfA/vnp_giao-thong-ve-tet-duong-7.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "4d5c8fce6383922c",
+  "url": "https://thanhnien.vn/ba-sara-duterte-tuyen-bo-van-la-pho-tong-thong-philippines-18526123115423768.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-31T08:56:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Bà Sara Duterte tuyên bố vẫn là Phó tổng thống Philippines",
+  "title_vi": "Bà Sara Duterte tuyên bố vẫn là Phó tổng thống Philippines",
+  "summary_vi": "Ngày 29 tháng 12, tại The Hague (Hà Lan), bà Sara Duterte nói với người ủng hộ rằng bà thực sự vẫn là Phó tổng thống Philippines, dù đã bị phế truất và người kế nhiệm Vicente Sotto III đã tuyên thệ. Bà cho biết không muốn gây thêm bất ổn và các luật sư đang xem xét vấn đề pháp lý của phiên luận tội. Bà đến The Hague để thăm cha, cựu Tổng thống Rodrigo Duterte, đang bị Tòa án Hình sự Quốc tế giam giữ.\n\nÔng Sotto và cựu thẩm phán Tòa án Tối cao Antonio Carpio đều cho rằng phán quyết không thể bị đảo ngược. Ngày 17 tháng 12, Thượng viện đã kết tội bà liên quan đến khoảng 817 triệu peso (12,7 triệu USD) tài sản bất chính, khiến bà mất chức và không được giữ chức vụ công, cản trở kế hoạch tranh cử tổng thống năm 2028.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sara Duterte",
+   "Philippines",
+   "luận tội",
+   "Vicente Sotto III"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Philippines",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "3cf7e0d3e26c0382",
+  "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
+  "source_id": "france24",
+  "published_at": "2026-12-31T08:55:37+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
+  "title_vi": "Lực lượng gìn giữ hòa bình Liên Hợp Quốc bắt đầu rút khỏi nam Liban",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12, lực lượng gìn giữ hòa bình Liên Hợp Quốc tại Liban, gọi tắt là UNIFIL, đang bắt đầu rút khỏi miền nam nước này sau 48 năm, với hơn 7.500 quân rời đi trong năm tới, gồm hơn 700 lính Pháp. Nhiều người lo ngại xuất hiện khoảng trống an ninh khi Hezbollah và Israel vẫn xung đột, còn thỏa thuận ngừng bắn mong manh ký hồi tháng 6 sẽ không còn quan sát viên quốc tế giám sát. Israel hiện chiếm đóng 6% lãnh thổ Liban, trong khi Liên minh châu Âu công bố phái bộ hỗ trợ quân đội Liban nhưng không thay thế UNIFIL.",
+  "category": "the-gioi",
+  "keywords": [
+   "UNIFIL",
+   "Liban",
+   "Israel",
+   "Hezbollah"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "UNIFIL rút khỏi Liban",
+  "perspectives": null,
+  "image": "https://s.france24.com/media/display/d21c2b42-0442-11f2-9b66-c96e65c7c051/w:1280/p:16x9/capture-7fbf1a3a.jpg",
+  "image_by": null,
+  "image_small": "https://s.france24.com/media/display/d21c2b42-0442-11f2-9b66-c96e65c7c051/w:480/p:16x9/capture-7fbf1a3a.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "18ed6d426d9f4c17",
+  "url": "https://thanhnien.vn/905000-ti-dong-dau-tu-cong-2026-noi-vuot-ke-hoach-noi-chua-tieu-het-mot-nua-185261231131033152.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-31T08:55:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "905.000 tỉ đồng đầu tư công 2026: Nơi vượt kế hoạch, nơi chưa tiêu hết một nửa",
+  "title_vi": "Giải ngân đầu tư công 2026 đạt 93,9%, chênh lệch lớn giữa các đơn vị",
+  "summary_vi": "Tính đến ngày 24 tháng 12 năm 2026, cả nước giải ngân 905.078 tỉ đồng vốn đầu tư công, đạt 93,9% kế hoạch Thủ tướng giao, theo Bộ Tài chính. Bộ này ước đến hết năm tỷ lệ đạt 96,2%, thấp hơn mức 98% của năm 2025.\n\nCó 9 địa phương vượt kế hoạch, dẫn đầu là Hà Tĩnh với 129,2%, tiếp theo là Bắc Ninh 123% và Hà Nội 121,2%. Hà Nội giải ngân nhiều nhất về số tiền, hơn 152.000 tỉ đồng. Tuy nhiên, tỷ lệ vượt 100% được tính trên kế hoạch Thủ tướng giao, trong khi nhiều nơi tự bổ sung vốn. Nếu tính cả phần bổ sung này, cả 9 địa phương đều dưới 100% và tỷ lệ cả nước chỉ còn 81,2%.\n\nỞ khối trung ương, 5 đơn vị chưa dùng hết một nửa vốn được giao. Đáng chú ý, vốn giải phóng mặt bằng đường sắt Lào Cai - Hà Nội - Hải Phòng mới đạt 27,4%. Bộ Xây dựng còn nhiều vốn chưa giải ngân nhất khối này, khoảng 13.490 tỉ đồng.",
+  "category": "kinh-te",
+  "keywords": [
+   "đầu tư công",
+   "Bộ Tài chính",
+   "Hà Nội",
+   "đường sắt Lào Cai - Hà Nội - Hải Phòng"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/cover-tinh-dau-tu-cong-1920x1200-20261231t060651-5889-1798697371974806138005-195-0-1200-1920-crop-1798697403207917095436.png",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/cover-tinh-dau-tu-cong-1920x1200-20261231t060651-5889-1798697371974806138005-195-0-1200-1920-crop-1798697403207917095436.png",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "986ff8066fe8b26e",
+  "url": "https://thanhnien.vn/co-phieu-vingroup-ngan-hang-tang-gia-vn-index-chot-nam-2026-trong-sac-xanh-185261231153358811.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-31T08:54:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Cổ phiếu Vingroup, ngân hàng tăng giá, VN-Index chốt năm 2026 trong sắc xanh",
+  "title_vi": "VN-Index tăng phiên cuối năm nhưng mất gần 11,5% trong năm 2026",
+  "summary_vi": "Ngày 31 tháng 12, phiên giao dịch cuối cùng của năm 2026, VN-Index tăng 5,49 điểm, tương đương 0,35%, lên 1.579,95 điểm. Lực đỡ đến từ các cổ phiếu vốn hóa lớn như Vingroup, Vietcombank, Techcombank và đặc biệt là Vietjet, tăng gần sát trần. Giá trị giao dịch phiên này đạt hơn 12.582 tỉ đồng.\n\nTính cả năm, chỉ số giảm hơn 204,5 điểm, gần 11,5%. So với đỉnh lịch sử 1.927,94 điểm lập ngày 18 tháng 5, VN-Index đã mất gần 348 điểm, tương đương 19%.\n\nVề năm 2027, công ty chứng khoán VNDIRECT cho rằng có nhiều cơ hội nhưng không chia đều, nhà đầu tư cần thận trọng với lãi suất, nguồn vốn và thanh khoản. Công ty quản lý quỹ VinaCapital dự báo VN-Index tăng khoảng 10 đến 13%. Đơn vị này cũng kỳ vọng việc FTSE đưa Việt Nam vào các chỉ số thị trường mới nổi sẽ thu hút khoảng 2 tỉ USD vốn thụ động.",
+  "category": "tai-chinh",
+  "keywords": [
+   "VN-Index",
+   "chứng khoán",
+   "Vingroup",
+   "VinaCapital"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "vneconomy",
+    "url": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm",
+    "title_orig": "“Xanh” liền 3 phiên cuối năm, VN-Index vẫn giảm 11,46% cả năm 2026"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/tnw-chung-khoan-dao-ngoc-thach-17308920998102131886314-17987058031751253612346-76-0-1676-2560-crop-1798705809866237637195.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/tnw-chung-khoan-dao-ngoc-thach-17308920998102131886314-17987058031751253612346-76-0-1676-2560-crop-1798705809866237637195.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "58ceda43f9ff15c5",
+  "url": "https://www.vietnamplus.vn/nam-bo-se-don-nam-moi-2027-trong-nang-nong-hanh-kho-post1157716.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-31T08:49:01+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Nam Bộ sẽ đón năm mới 2027 trong nắng nóng, hanh khô",
+  "title_vi": "Nam Bộ đón năm mới 2027 trong nắng nóng, hanh khô",
+  "summary_vi": "Trưa 31 tháng 12 năm 2026, Đài Khí tượng Thủy văn Nam Bộ cho biết những ngày đầu năm 2027, TP.HCM và Nam Bộ ít mưa, nhiều nắng do chịu tác động của El Nino đang hoạt động mạnh. Nhiệt độ cao nhất phổ biến từ 32 đến 35 độ C, riêng TP.HCM và miền Đông có ngày lên tới 36 độ C. Các đợt không khí lạnh tăng cường chỉ làm giảm nhiệt nhẹ, trong khi độ ẩm buổi trưa nhiều nơi xuống dưới 50%, làm tăng nguy cơ cháy nổ, chập điện.\n\nTrên biển, gió mùa Đông Bắc hoạt động mạnh từ ngày 2 đến 11 tháng 1, khiến vùng biển từ Lâm Đồng đến Cà Mau động mạnh, riêng ngày 7 và 8 có thể động rất mạnh. Người dân được khuyến cáo hạn chế ra ngoài lúc nắng gắt, còn tàu nhỏ nên hạn chế hoạt động khi gió lớn.",
+  "category": "thoi-su",
+  "keywords": [
+   "Nam Bộ",
+   "TP.HCM",
+   "nắng nóng",
+   "El Nino",
+   "gió mùa Đông Bắc"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": "Hiện tượng El Nino",
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHkQT3whvp2eHiMkL8uL6lKpAISE5Oaq7719-spS7dXdKXBGOUb9vNSAweujavxg_4adPaxv-cLMgN3LHl5Agzvo/ttxvn-nang-nong-nam-bo-2303.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/XYcVGR54G-FLXrshPLIAl7PR3c1EjEQqquzTvKYxX5fvEQllVDmUt8VDFIExQPZ9s6EXyMdZVNtUeIPgeJigyw/ttxvn-nang-nong-nam-bo-2303.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "079b5706a35ff96e",
+  "url": "https://dantri.com.vn/thoi-su/can-tho-quy-hoach-2-khu-thuong-mai-tu-do-mo-rong-khong-gian-huong-bien-20261231150659192.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-31T08:42:20+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Cần Thơ quy hoạch 2 khu thương mại tự do, mở rộng không gian hướng biển",
+  "title_vi": "Cần Thơ quy hoạch hai khu thương mại tự do, mở rộng hướng biển",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12, Chính phủ vừa phê duyệt quy hoạch chung Cần Thơ đến năm 2050, tầm nhìn 2075. Thành phố định hướng nghiên cứu hai khu thương mại tự do: một khu khoảng 200 héc-ta gắn với sân bay quốc tế Cần Thơ, khu còn lại rộng 500 đến 2.000 héc-ta tại Trần Đề.\n\nThành phố phát triển theo hai cực, gồm trung tâm hiện hữu mở rộng và khu vực Trần Đề hướng biển. Quy hoạch còn có khoảng 40 khu công nghiệp, bốn tuyến đường sắt đô thị, bến cảng ngoài khơi và trung tâm hành chính mới tại Cái Răng. Dân số được dự báo đạt khoảng 6,1 triệu người vào năm 2050.",
+  "category": "thoi-su",
+  "keywords": [
+   "Cần Thơ",
+   "quy hoạch",
+   "khu thương mại tự do",
+   "Trần Đề"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "c6437b9e2df513b4",
+  "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+  "source_id": "bbc",
+  "published_at": "2026-12-31T08:35:33+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+  "title_vi": "Người Cuba kiệt quệ, mong thay đổi nhưng hoài nghi đòn không kích của Mỹ",
+  "summary_vi": "Theo bài viết của BBC đăng ngày 31 tháng 12, nhiều người Cuba đang kiệt quệ và lo lắng sau khi Mỹ không kích đảo quốc này, trong đó có một xưởng đóng tàu hải quân ở Havana. Họ mong cuộc sống sớm khá hơn, nhưng nhiều người không tin hành động quân sự sẽ giúp ích và sợ leo thang gây đổ máu. Năm 2026, Cuba còn chịu lệnh cấm vận dầu của Mỹ sau khi đồng minh là lãnh đạo Venezuela Nicolás Maduro bị lực lượng Mỹ lật đổ.\n\nChủ tịch Miguel Díaz-Canel kêu gọi người dân kiên cường và tuyên bố Cuba sẽ không quỳ gối, song ngày càng nhiều người không còn chia sẻ nhiệt huyết cách mạng của ông. Tổng thống Mỹ Donald Trump nói Ngoại trưởng Marco Rubio đã có các cuộc trao đổi rất tốt với lãnh đạo Cuba, nhưng phía Cuba bác bỏ thông tin này.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "không kích",
+   "Miguel Díaz-Canel",
+   "Donald Trump"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+  "image_by": null,
+  "image_small": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "0038c522b6bce216",
+  "url": "https://tass.com/economy/2243855",
+  "source_id": "tass",
+  "published_at": "2026-12-31T08:34:57+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Cuba lifted most restrictions on civil aviation flights",
+  "title_vi": "Cuba dỡ phần lớn hạn chế đối với hàng không dân dụng",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12 năm 2026 của hãng thông tấn Nga TASS, phần lớn hạn chế bay đối với máy bay chở khách trong không phận Cuba, được áp đặt sau đòn tấn công của Mỹ, đã tạm thời được dỡ bỏ. Một nguồn tin từ cơ quan không lưu cho biết trước đó các hạn chế bao trùm khoảng 10 khu vực, ở độ cao tới 27 km. Hiện hạn chế chỉ còn ở hai khu vực, với độ cao tới 13,7 km.",
+  "category": "the-gioi",
+  "keywords": [
+   "Cuba",
+   "Mỹ",
+   "hàng không dân dụng",
+   "không phận"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Căng thẳng Mỹ – Cuba",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "dc832fc954c102c0",
+  "url": "/ngan-hang-lon-nhat-nga-phat-hanh-stablecoin-tren-ethereum/",
+  "source_id": "coin68",
+  "published_at": "2026-12-31T08:30:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Ngân hàng lớn nhất Nga phát hành stablecoin trên Ethereum",
+  "title_vi": "Ngân hàng lớn nhất Nga phát hành stablecoin trên Ethereum",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12, Sberbank, ngân hàng lớn nhất Nga, lấn sang mảng stablecoin, tức tiền số ổn định, với đồng RUBS triển khai trên mạng Ethereum. Động thái diễn ra chưa đầy một tuần sau khi ngân hàng mở giao dịch tiền điện tử trên ứng dụng của mình.",
+  "category": "tien-so",
+  "keywords": [
+   "Sberbank",
+   "stablecoin",
+   "RUBS",
+   "Ethereum",
+   "Nga"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "aa140938dce5c7d1",
+  "url": "https://dantri.com.vn/kinh-doanh/kinh-te-tang-truong-tich-cuc-vi-sao-cac-kenh-dau-tu-van-giam-sau-20261231133914332.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-31T08:28:44+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Kinh tế tăng trưởng tích cực, vì sao các kênh đầu tư vẫn giảm sâu?",
+  "title_vi": "Vì sao kinh tế tăng trưởng tốt nhưng nhiều kênh đầu tư giảm sâu?",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12, kinh tế Việt Nam năm 2026 tăng trưởng tích cực nhưng hàng loạt kênh đầu tư lại đi xuống. VN-Index giảm gần 13% so với đầu năm, vàng giảm gần 16%, chỉ số tiền số CoinDesk 20 mất gần 49%, còn giá nhà đất Hà Nội và TP.HCM giảm từ 6 đến 18%.\n\nChuyên gia Quỹ Phú Hưng cho rằng nguyên nhân là kinh tế phân hóa hình chữ K, tức nhóm ngành đi lên trong khi nhóm khác đi ngang hoặc đi xuống, cùng quá trình định giá lại tài sản. Công nghiệp và xây dựng bứt phá, còn dệt may, da giày, đồ gỗ chịu tác động của thuế quan. Quỹ này khuyên nhà đầu tư chứng khoán chọn lọc kỹ doanh nghiệp, tránh mua dàn trải cổ phiếu chỉ vì đã giảm sâu.",
+  "category": "tai-chinh",
+  "keywords": [
+   "chứng khoán",
+   "bất động sản",
+   "vàng",
+   "kinh tế chữ K",
+   "Quỹ Phú Hưng"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "74b887c3a6e7cce3",
+  "url": "https://vneconomy.vn/my-chiem-9-trong-so-10-cong-ty-von-hoa-lon-nhat-the-gioi-hien-nay.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-31T08:27:51+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Mỹ chiếm 9 trong số 10 công ty vốn hóa lớn nhất thế giới hiện nay",
+  "title_vi": "Mỹ chiếm 9 trong 10 công ty vốn hóa lớn nhất thế giới",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12 năm 2026, báo cáo mới của hãng kiểm toán và tư vấn EY cho thấy Mỹ sở hữu 9 trong 10 công ty đại chúng giá trị nhất thế giới, nhờ cơn sốt trí tuệ nhân tạo. Apple dẫn đầu với 5,02 nghìn tỷ USD, tiếp theo là Alphabet và Microsoft, còn Nvidia tụt xuống thứ tư. Anthropic và SpaceX, cùng niêm yết trong năm 2026, đã lọt vào nhóm 10, trong khi đại diện duy nhất ngoài Mỹ là tập đoàn dầu khí Saudi Aramco.\n\nTính đến ngày 24 tháng 12, Mỹ có 64 doanh nghiệp trong top 100, chiếm 78% tổng vốn hóa của nhóm này. Ngược lại, châu Âu chỉ còn 16 doanh nghiệp, so với 46 vào năm 2007, và tổng giá trị của họ thấp hơn riêng Apple.",
+  "category": "tai-chinh",
+  "keywords": [
+   "EY",
+   "vốn hóa",
+   "Apple",
+   "trí tuệ nhân tạo",
+   "châu Âu"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "30cd891d4af12491",
+  "url": "https://vneconomy.vn/san-bay-phu-quoc-lap-ky-luc-khai-thac-don-hon-8-trieu-luot-khach-nam-2026.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-31T08:26:23+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Sân bay Phú Quốc lập kỷ lục khai thác, đón hơn 8 triệu lượt khách năm 2026",
+  "title_vi": "Sân bay Phú Quốc dự kiến đón hơn 8 triệu lượt khách năm 2026",
+  "summary_vi": "Ngày 31 tháng 12 năm 2026, Cảng hàng không quốc tế Phú Quốc dự kiến khai thác 190 lượt chuyến bay, mức cao nhất trong một ngày kể từ khi hoạt động. Kỷ lục trước đó là 188 lượt chuyến vào ngày 22 tháng 2.\n\nTheo Sun Group, đơn vị tiếp quản sân bay được một năm, lượng khách cả năm dự kiến đạt hơn 8,09 triệu lượt, tăng hơn 37% so với năm 2025. Khách quốc tế đạt 3,59 triệu lượt, và sân bay hiện khai thác 58 đường bay, kết nối khoảng 30 quốc gia và vùng lãnh thổ. Trong năm, tập đoàn đã cải tạo nhà ga, đưa đường băng số 2 vào khai thác và tiếp tục mở rộng sân bay để phục vụ hội nghị APEC 2027.",
+  "category": "kinh-te",
+  "keywords": [
+   "Sân bay Phú Quốc",
+   "Sun Group",
+   "hàng không",
+   "APEC 2027"
+  ],
+  "importance": 5,
+  "related": [
+   {
+    "source_id": "dantri",
+    "url": "https://dantri.com.vn/du-lich/cuoc-chuyen-minh-cua-san-bay-phu-quoc-sau-1-nam-sun-group-tiep-quan-20261231154744789.htm",
+    "title_orig": "Cuộc chuyển mình của Sân bay Phú Quốc sau 1 năm Sun Group tiếp quản"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/1d89448e82824eb3b24f456c161a6bcd-148092.jpg?w=1200&h=630&mode=crop",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "7b00ffeb675eca69",
+  "url": "https://www.channelnewsasia.com/world/new-us-congress-donald-trump-collision-course-democrats-6744511",
+  "source_id": "cna",
+  "published_at": "2026-12-31T08:26:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "New US Congress sets Trump on collision course with Democrats",
+  "title_vi": "Quốc hội mới của Mỹ: Ông Trump đối mặt đa số Dân chủ ở cả hai viện",
+  "summary_vi": "Ngày 3 tháng 1 năm 2027 (giờ Mỹ), đảng Dân chủ sẽ nắm quyền kiểm soát Quốc hội Mỹ, tạo ra sức kiềm chế lâu dài đầu tiên đối với Tổng thống Donald Trump kể từ khi ông trở lại Nhà Trắng. Sau thắng lợi bầu cử giữa kỳ, đảng này chiếm đa số 260 trên 175 ghế ở Hạ viện và 56 trên 44 ghế ở Thượng viện. Ông Hakeem Jeffries dự kiến trở thành Chủ tịch Hạ viện da đen đầu tiên.\n\nCuộc đối đầu đầu tiên có thể xoay quanh các đợt Mỹ không kích Cuba ngày 28 tháng 12, mà phe Dân chủ chỉ trích là không được phép. Ông Jeffries hứa tổ chức bỏ phiếu để hạn chế hành động quân sự tiếp theo. Phe Dân chủ cũng sẽ nắm các ủy ban có quyền điều tra, với những mục tiêu như lợi ích kinh doanh của gia đình ông Trump, hồ sơ Epstein, Iran và Cuba.\n\nĐảng này còn hứa giảm chi phí sinh hoạt, đảo ngược việc cắt giảm y tế và thách thức thuế quan. Tuy nhiên, phần lớn dự luật cần 60 phiếu ở Thượng viện và ông Trump có quyền phủ quyết. Đòn bẩy thực sự đầu tiên có thể đến vào ngày 19 tháng 3, khi ngân sách tạm thời cho phần lớn chính phủ hết hạn.",
+  "category": "the-gioi",
+  "keywords": [
+   "Quốc hội Mỹ",
+   "đảng Dân chủ",
+   "Donald Trump",
+   "Hakeem Jeffries"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chính trường Mỹ",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "73a3af16214baced",
+  "url": "https://vtv.vn/gia-xang-e10-vuot-20000-dong-lit-tu-1-1-2027-100261231155611088.htm",
+  "source_id": "vtv",
+  "published_at": "2026-12-31T08:24:56+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Giá xăng E10 vượt 20.000 đồng/lít từ 1/1/2027",
+  "title_vi": "Giá xăng E10 vượt 20.000 đồng/lít từ ngày 1/1/2027",
+  "summary_vi": "Ngày 31 tháng 12 năm 2026, giá xăng dầu trong nước được điều chỉnh hai lần, lúc 15 giờ và lúc 0 giờ ngày 1 tháng 1 năm 2027, đưa giá xăng E10 lên trên 20.000 đồng mỗi lít. Ở kỳ điều hành định kỳ lúc 15 giờ của liên Bộ Tài chính và Công Thương, xăng E5 RON 92 tăng 241 đồng, xăng E10 RON 95-III tăng 273 đồng mỗi lít. Dầu diesel giảm 845 đồng mỗi lít, dầu mazut tăng 59 đồng mỗi kg, và Quỹ Bình ổn giá không được trích lập hay chi sử dụng.\n\nTừ 0 giờ ngày 1 tháng 1, thuế giá trị gia tăng với dầu diesel, dầu hỏa, dầu mazut và nhiên liệu bay trở lại mức 10%, theo quy định hiện hành. Khi đó, xăng E5 RON 92 tăng thêm 1.814 đồng, xăng E10 tăng 1.891 đồng và dầu diesel tăng 2.152 đồng mỗi lít. Dầu mazut tăng thêm 1.760 đồng mỗi kg.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "xăng E10",
+   "thuế giá trị gia tăng",
+   "Bộ Công Thương"
+  ],
+  "importance": 8,
+  "related": [
+   {
+    "source_id": "xangdau-vn",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGEwUjVUaGp5ZXdZWFN3RDMxS19TUG5paTVQQ2FNY25yNTZlbDdQWXgtVG41YW10Q1BKZ1dVcjlzbE5jaHE4SW1pZTQ1YV90MlZLVFI3M1dMalF3VUNldVFxYWhnelYwYkRINXNiUTV2bnMyTHJ2LThQVlR0bUlITGhn?oc=5",
+    "title_orig": "Điều chỉnh giá xăng dầu từ 15 giờ hôm nay 31/12",
+    "publisher": "bnews.vn"
+   },
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/gia-xang-tang-dau-giam-ngay-cuoi-nam-post1707242.html",
+    "title_orig": "Giá xăng tăng, dầu giảm ngày cuối năm"
+   },
+   {
+    "source_id": "congthuong",
+    "url": "https://congthuong.vn/gia-xang-dau-dieu-chinh-tai-hai-thoi-diem-chuyen-giao-nam-2026-va-2027-487487.html",
+    "title_orig": "Giá xăng dầu điều chỉnh tại hai thời điểm chuyển giao năm 2026 và 2027"
+   }
+  ],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": "https://cdn-images.vtv.vn/fb_thumb_bn/66349b6076cb4dee98746cf1/2026/12/31/khach-hang-bot-e-de-voi-xang-e10-04318287249900905888980-36212355749573934950667.png",
+  "image_by": null,
+  "image_small": "https://cdn-images.vtv.vn/zoom/480_300/66349b6076cb4dee98746cf1/2026/12/31/khach-hang-bot-e-de-voi-xang-e10-04318287249900905888980-36212355749573934950667.png",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "b232365b0dbc3b0b",
+  "url": "https://vneconomy.vn/bitcoin-la-tai-san-chinh-giam-gia-manh-nhat-the-gioi-nam-nay.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-31T08:22:51+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Bitcoin là tài sản chính giảm giá mạnh nhất thế giới năm nay",
+  "title_vi": "Bitcoin giảm 45%, kém nhất trong các tài sản lớn toàn cầu năm 2026",
+  "summary_vi": "Tính đến ngày 31 tháng 12 năm 2026, giá bitcoin đã giảm 45% từ đầu năm, kém nhất trong các tài sản lớn trên thế giới. Đây là năm giảm mạnh nhất kể từ 2022, dù đầu giờ chiều cùng ngày giá hơn 51.100 USD, tăng gần 5% sau 24 giờ.\n\nMột nguyên nhân là lo ngại trí tuệ nhân tạo và máy tính lượng tử có thể phá vỡ hệ thống mã hóa, khiến nhà đầu tư bán tháo trong tháng 12. Giới nghiên cứu đang đề xuất nâng cấp bảo mật, nhưng khó đồng thuận, nhất là cách xử lý số bitcoin chưa từng dịch chuyển của người sáng lập ẩn danh Satoshi Nakamoto. Ông Geoff Kendrick của ngân hàng Standard Chartered cảnh báo bất đồng có thể khiến bitcoin tách thành hai phiên bản.",
+  "category": "tien-so",
+  "keywords": [
+   "bitcoin",
+   "tiền điện tử",
+   "trí tuệ nhân tạo",
+   "máy tính lượng tử",
+   "Standard Chartered"
+  ],
+  "importance": 7,
+  "related": [
+   {
+    "source_id": "znews-kd",
+    "url": "https://znews.vn/ky-luc-buon-cua-bitcoin-post1707200.html",
+    "title_orig": "Kỷ lục buồn của Bitcoin"
+   }
+  ],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/40367717cbfb4304b9a7a679c5bb96a9-148070.png?w=1200&h=630&mode=crop",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "ebd1017f13ebd384",
+  "url": "https://vneconomy.vn/foxconn-dau-tu-them-370-trieu-usd-vao-don-vi-ev-tai-viet-nam.htm",
+  "source_id": "vneconomy",
+  "published_at": "2026-12-31T08:21:19+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Foxconn đầu tư thêm 370 triệu USD vào đơn vị EV tại Việt Nam",
+  "title_vi": "Foxconn rót thêm 370 triệu USD vào công ty linh kiện xe điện tại Việt Nam",
+  "summary_vi": "Ngày 29 tháng 12, tập đoàn công nghệ Foxconn công bố với Sở Giao dịch Chứng khoán Đài Loan khoản đầu tư thêm 370 triệu USD vào Công ty Foxconn EV Energy & Component tại Việt Nam. Vốn được rót qua công ty con Foxconn Singapore, nâng tổng vốn đầu tư lũy kế vào đơn vị này lên 633,7 triệu USD.\n\nCông ty do Foxconn sở hữu 100% vốn, thành lập tháng 7 năm 2023 tại Khu công nghiệp Sông Khoai, Quảng Ninh, chuyên sản xuất linh kiện điện tử và thiết bị sạc xe điện. Trước đó, hồi tháng 8, tập đoàn đã bổ sung 114 triệu USD cho đơn vị này. Tính đến tháng 4 năm 2026, Foxconn có 27 dự án tại 7 tỉnh, thành Việt Nam, tổng vốn đầu tư 5,7 tỷ USD.",
+  "category": "kinh-te",
+  "keywords": [
+   "Foxconn",
+   "xe điện",
+   "đầu tư nước ngoài",
+   "Quảng Ninh"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
  },
  {
   "id": "055f7fcad009e197",
@@ -139,6 +919,34 @@
   "image": null,
   "image_by": null,
   "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "835ef3fd2aa2351b",
+  "url": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-31T08:15:00+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Sinh viên làm ứng dụng AI giúp ngư dân ghi nhật ký bằng giọng nói, nhận tài trợ 150 triệu đồng",
+  "title_vi": "Sinh viên làm ứng dụng AI giúp ngư dân ghi nhật ký bằng giọng nói",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12 năm 2026, một nhóm sáu sinh viên đã phát triển AquaLog, ứng dụng dùng trí tuệ nhân tạo chuyển lời nói tiếng Việt của ngư dân thành nhật ký khai thác thủy sản. Sản phẩm hướng tới hoạt động được cả khi thiếu Internet trên biển và dùng công nghệ blockchain để hỗ trợ truy xuất nguồn gốc, đáp ứng yêu cầu của thị trường xuất khẩu.\n\nDự án được tài trợ 150 triệu đồng từ chương trình do Chương trình Phát triển Liên hợp quốc và Trung tâm Đổi mới sáng tạo quốc gia đồng chủ trì. AquaLog cũng vừa giành giải nhất bảng sinh viên, trị giá 110 triệu đồng, tại một cuộc thi khởi nghiệp về nông nghiệp công nghệ cao. Nhóm đang thí điểm tại một số cảng biển miền Nam và dự tính có thể hòa vốn sau 1 đến 2 năm nếu phát triển thuận lợi.",
+  "category": "cong-nghe",
+  "keywords": [
+   "AquaLog",
+   "trí tuệ nhân tạo",
+   "ngư dân",
+   "sinh viên",
+   "khởi nghiệp"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/img20260117160139-17987006216811137564441-234-0-902-1276-crop-17987013343691040405919.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/31/img20260117160139-17987006216811137564441-234-0-902-1276-crop-17987013343691040405919.jpg",
   "publisher": null,
   "brief": false
  },
@@ -527,6 +1335,33 @@
   "brief": false
  },
  {
+  "id": "8dfe23436d91feb4",
+  "url": "https://vnexpress.net/nga-cao-buoc-ukraine-tap-kich-truoc-ngung-ban-khien-19-nguoi-chet-5162312.html",
+  "source_id": "vnexpress-tg",
+  "published_at": "2026-12-31T07:56:58+00:00",
+  "fetched_at": "2026-12-31T09:27:30.283564+00:00",
+  "title_orig": "Nga cáo buộc Ukraine tập kích trước ngừng bắn, khiến 19 người chết",
+  "title_vi": "Nga cáo buộc Ukraine tập kích trước ngừng bắn, khiến 19 người chết",
+  "summary_vi": "Trước khi lệnh ngừng bắn năm mới có hiệu lực ngày 31 tháng 12, giới chức Nga cáo buộc Ukraine tập kích thị trấn Lgov, tỉnh Kursk, làm ít nhất 19 người chết và hàng chục người bị thương. Theo Tỉnh trưởng Alexander Khinshtein, mục tiêu trúng đòn gồm một cửa hàng tạp hóa đông khách, một đồn cảnh sát và nhiều nhà dân. Trong số người chết có một bé gái 4 tuổi và mẹ; khoảng 35.000 hộ dùng điện bị ảnh hưởng.\n\nÔng Khinshtein cáo buộc Ukraine cố tình tấn công, còn giới chức Ukraine chưa bình luận. Lệnh ngừng bắn 48 giờ giữa Nga và Ukraine bắt đầu từ 0 giờ 01 ngày 31 tháng 12, tức 4 giờ 01 giờ Hà Nội, và Nga cảnh báo sẽ đáp trả nếu bị vi phạm.",
+  "category": "the-gioi",
+  "keywords": [
+   "Nga",
+   "Ukraine",
+   "Kursk",
+   "ngừng bắn"
+  ],
+  "importance": 7,
+  "related": [],
+  "focus": false,
+  "story": "Chiến sự Nga – Ukraine",
+  "perspectives": null,
+  "image": "https://i2-vnexpress.vnecdn.net/2026/12/31/5563187178137269368b-179870292-1716-5439-1798702927.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6enQRzjqt76JI4ga-HWi0Q",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "e30490ab8ea0a6e8",
   "url": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
   "source_id": "oilprice",
@@ -631,7 +1466,13 @@
    "Houthi"
   ],
   "importance": 8,
-  "related": [],
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+    "title_orig": "Oil prices spike after reports Trump considering new strikes on Iran"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
@@ -843,7 +1684,13 @@
    "Bộ Y tế"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/trien-khai-cac-giai-phap-bao-dam-an-toan-thuc-pham-va-quan-ly-cac-chat-doc-hai-post1157725.vnp",
+    "title_orig": "Triển khai các giải pháp bảo đảm an toàn thực phẩm và quản lý các chất độc hại"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -1014,6 +1861,11 @@
     "source_id": "vietnamnet-kd",
     "url": "https://vietnamnet.vn/xang-dau-chiu-vat-10-tu-1-1-2027-uu-dai-thue-nhap-khau-duoc-keo-dai-2590341.html",
     "title_orig": "Xăng dầu chịu VAT 10% từ 1/1/2027, ưu đãi thuế nhập khẩu được kéo dài"
+   },
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/giu-3-sac-thue-xang-dau-o-muc-0-den-het-quy-1-2027-vat-tro-lai-10-100261231150754882.htm",
+    "title_orig": "Giữ 3 sắc thuế xăng dầu ở mức 0 đến hết quý 1-2027, VAT trở lại 10%"
    }
   ],
   "focus": true,
@@ -2338,6 +3190,11 @@
     "source_id": "reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
     "title_orig": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges"
+   },
+   {
+    "source_id": "theblock",
+    "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+    "title_orig": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report"
    }
   ],
   "focus": false,
@@ -2692,7 +3549,13 @@
    "lao động nhập cư"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/thai-lan-gia-han-giay-phep-cho-lao-dong-nhap-cu-100261231135557398.htm",
+    "title_orig": "Thái Lan gia hạn giấy phép cho lao động nhập cư"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
@@ -3183,6 +4046,11 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa0luX25CRThXSWs2bW83U29NWEYxZGdjcHM4RnNnakFwMV9JQnJNYXRRS0FMLVRBRTE2bmlld0NYMjh6V2tPdXh4RndxNW1pYXdMbmUwYUdlS1lfZEdRQUJlREs1X1czMXAzTndDbzY5S0s5el96YkNvYndxZ1JjRnVJN0E5V1RmZUw5RlYtc3ZmOVJjOFhLaDZVVFhQdFVzYXZtT2tWTDJCd3ItZzdBY1BwM3N5dw?oc=5",
     "title_orig": "Giá vàng 'bốc hơi' 17%, dầu tăng hơn 40% trước giờ khép lại năm 2026",
     "publisher": "Tin tức 24h"
+   },
+   {
+    "source_id": "vietnamplus",
+    "url": "https://www.vietnamplus.vn/gia-vang-the-gioi-huong-toi-nam-giam-manh-nhat-ke-tu-2013-post1157712.vnp",
+    "title_orig": "Giá vàng thế giới hướng tới năm giảm mạnh nhất kể từ 2013"
    }
   ],
   "focus": true,
@@ -6032,7 +6900,13 @@
    "Bộ Công an"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "coin68",
+    "url": "/bo-cong-an-bo-tai-chinh-va-ngan-hang-nha-nuoc-phoi-hop-giam-sat-thi-truong-crypto-viet-nam/",
+    "title_orig": "Bộ Công an, Bộ Tài chính và Ngân hàng Nhà nước phối hợp giám sát thị trường crypto Việt Nam"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
