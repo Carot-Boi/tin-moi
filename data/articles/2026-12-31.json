@@ -17,7 +17,13 @@
    "Alexander Stubb"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2026/12/31/pourquoi-vladimir-poutine-menage-la-finlande-apres-le-tir-de-missile-dans-son-espace-aerien_6827013_3210.html",
+    "title_orig": "Pourquoi Vladimir Poutine ménage la Finlande après le tir de missile dans son espace aérien"
+   }
+  ],
   "focus": false,
   "story": "Căng thẳng Nga – NATO",
   "perspectives": null,
@@ -3092,6 +3098,11 @@
     "source_id": "reuters-energy",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
     "title_orig": "Copper miners rise as Trump announces tariffs on refined copper imports"
+   },
+   {
+    "source_id": "ap",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
+    "title_orig": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech"
    }
   ],
   "focus": false,
@@ -3266,6 +3277,11 @@
     "source_id": "vnexpress-tg",
     "url": "https://vnexpress.net/iran-canh-bao-dan-da-len-nong-san-sang-dap-tra-my-5162487.html",
     "title_orig": "Iran cảnh báo 'đạn đã lên nòng', sẵn sàng đáp trả Mỹ"
+   },
+   {
+    "source_id": "gma",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1014260/iran-signals-readiness-for-war-while-trump-mulls-over-resuming-military-strikes/story/",
+    "title_orig": "Iran signals readiness for war while Trump mulls over resuming military strikes"
    }
   ],
   "focus": true,
@@ -6707,6 +6723,11 @@
     "source_id": "ap",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
     "title_orig": "UN peacekeeping mandate in Lebanon ends, and other Mideast news"
+   },
+   {
+    "source_id": "trtworld",
+    "url": "https://www.trtworld.com/article/760cbbfc7c0e",
+    "title_orig": "UN flags Israeli violations as UNIFIL prepares to withdraw from Lebanon"
    }
   ],
   "focus": false,
