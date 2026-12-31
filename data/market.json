@@ -269,7 +269,7 @@
   "buy": 25790.0,
   "transfer": 25820.0,
   "sell": 26200.0,
-  "as_of": "12/31/2026 8:24:07 PM"
+  "as_of": "12/31/2026 9:24:34 PM"
  },
  "next_cycle": "2027-01-07",
  "sources": {
@@ -277,62 +277,64 @@
   "fx": "Vietcombank",
   "retail": "thông báo của Bộ Công Thương, hoặc bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2026-12-31T13:27:30.720763+00:00",
+ "updated_at": "2026-12-31T14:27:56.826128+00:00",
  "retail": {
-  "effective": "2026-12-31T15:00:00+07:00",
+  "effective": "2027-01-01T00:00:00+07:00",
   "items": [
    {
     "name": "Xăng E5 RON 92",
-    "price": 18144,
-    "change": 241
+    "price": 19958,
+    "change": 1814
    },
    {
     "name": "Xăng E10 RON 95-III",
-    "price": 18904,
-    "change": 273
+    "price": 20795,
+    "change": 1891
    },
    {
     "name": "Dầu diesel 0,05S",
-    "price": 21512,
-    "change": -845
+    "price": 23664,
+    "change": 2152
    },
    {
     "name": "Dầu mazut 180CST 3,5S",
-    "price": 17603,
-    "change": 59
+    "price": 19363,
+    "change": 1760
    }
   ],
-  "source": "Bộ Công Thương",
-  "official": true,
-  "world": [
-   {
-    "name": "Xăng RON 92",
-    "unit": "USD/thùng",
-    "price": 98.365,
-    "change": 2.043
-   },
-   {
-    "name": "Xăng RON 95",
-    "unit": "USD/thùng",
-    "price": 102.345,
-    "change": 2.373
-   },
-   {
-    "name": "Dầu diesel 0,05S",
-    "unit": "USD/thùng",
-    "price": 118.348,
-    "change": -4.58
-   },
-   {
-    "name": "Dầu mazut 180CST",
-    "unit": "USD/tấn",
-    "price": 529.35,
-    "change": 4.828
-   }
-  ],
-  "url": "https://moit.gov.vn/tin-tuc/cong-thuong-cong-luan/thong-tin-ve-viec-dieu-hanh-gia-xang-dau-ngay-31-12-2026.html"
+  "article_id": "dc9807aea06c8e25",
+  "source": "VietNamNet",
+  "url": "https://vietnamnet.vn/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2-152-dong-lit-2590489.html"
  },
  "retail_history": [
+  {
+   "effective": "2027-01-01T00:00:00+07:00",
+   "items": [
+    {
+     "name": "Xăng E5 RON 92",
+     "price": 19958,
+     "change": 1814
+    },
+    {
+     "name": "Xăng E10 RON 95-III",
+     "price": 20795,
+     "change": 1891
+    },
+    {
+     "name": "Dầu diesel 0,05S",
+     "price": 23664,
+     "change": 2152
+    },
+    {
+     "name": "Dầu mazut 180CST 3,5S",
+     "price": 19363,
+     "change": 1760
+    }
+   ],
+   "article_id": "dc9807aea06c8e25",
+   "source": "VietNamNet",
+   "url": "https://vietnamnet.vn/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2-152-dong-lit-2590489.html"
+  },
   {
    "effective": "2026-12-31T15:00:00+07:00",
    "items": [
