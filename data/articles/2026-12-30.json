@@ -1104,6 +1104,11 @@
     "source_id": "cna",
     "url": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
     "title_orig": "French PM blames AI for 'wave' of hacks after parliament site hit"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "France under 'unprecedented' wave of AI-powered cyberattacks — PM"
    }
   ],
   "focus": false,
@@ -3747,7 +3752,13 @@
    "Tổng công ty Thép Việt Nam"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/cuu-tong-giam-doc-vtm-bui-thanh-binh-phai-boi-thuong-va-nop-lai-khoang-210-ti-dong-100261231074901289.htm",
+    "title_orig": "Cựu tổng giám đốc VTM Bùi Thanh Bình phải bồi thường và nộp lại khoảng 210 tỉ đồng"
+   }
+  ],
   "focus": false,
   "story": "Vụ án Công ty Việt Trung",
   "perspectives": null,
