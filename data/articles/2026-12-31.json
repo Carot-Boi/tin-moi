@@ -1,5 +1,202 @@
 [
  {
+  "id": "73a3af16214baced",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGEwUjVUaGp5ZXdZWFN3RDMxS19TUG5paTVQQ2FNY25yNTZlbDdQWXgtVG41YW10Q1BKZ1dVcjlzbE5jaHE4SW1pZTQ1YV90MlZLVFI3M1dMalF3VUNldVFxYWhnelYwYkRINXNiUTV2bnMyTHJ2LThQVlR0bUlITGhn?oc=5",
+  "source_id": "xangdau-vn",
+  "published_at": "2026-12-31T08:24:56+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Điều chỉnh giá xăng dầu từ 15 giờ hôm nay 31/12",
+  "title_vi": "Điều chỉnh giá xăng dầu từ 15 giờ ngày 31/12",
+  "summary_vi": "Ngày 31 tháng 12 năm 2026, giá xăng dầu được điều chỉnh, áp dụng từ 15 giờ cùng ngày.",
+  "category": "kinh-te",
+  "keywords": [
+   "giá xăng dầu",
+   "kỳ điều hành",
+   "Việt Nam"
+  ],
+  "importance": 8,
+  "related": [],
+  "focus": true,
+  "story": "Giá xăng dầu trong nước",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": "bnews.vn",
+  "brief": true
+ },
+ {
+  "id": "055f7fcad009e197",
+  "url": "https://dantri.com.vn/phap-luat/pha-duong-day-danh-bac-truc-tuyen-giao-dich-1000-ty-dong-moi-thang-20261231141333094.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-31T08:18:01+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Phá đường dây đánh bạc trực tuyến giao dịch 1.000 tỷ đồng mỗi tháng",
+  "title_vi": "Quảng Trị phá đường dây đánh bạc trực tuyến giao dịch khoảng 1.000 tỷ đồng mỗi tháng",
+  "summary_vi": "Ngày 31 tháng 12, Công an tỉnh Quảng Trị cho biết đã phối hợp triệt phá một đường dây tổ chức đánh bạc và đánh bạc trực tuyến, bắt giữ 9 người. Đường dây hoạt động trên nền tảng XX8 thuộc nhà cái ABC VIP, với số tiền giao dịch ước tính 1.000 tỷ đồng mỗi tháng. Các hình thức gồm cá độ thể thao, casino trực tuyến, đánh bài, bắn cá và xổ số.\n\nNhóm này phát trực tiếp trên mạng xã hội, tạo cảnh thắng cược để dụ người xem đăng ký, rồi lập nhóm kín hướng dẫn nạp, rút tiền. Khi đường dây bị phá, nền tảng có hàng trăm nghìn tài khoản đang hoạt động. Cơ quan điều tra đã khởi tố 9 bị can về tội tổ chức đánh bạc và đánh bạc.",
+  "category": "thoi-su",
+  "keywords": [
+   "Quảng Trị",
+   "đánh bạc trực tuyến",
+   "XX8",
+   "khởi tố"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "83cb6843b5c78dc0",
+  "url": "https://www.trtworld.com/article/64b944cc6e38",
+  "source_id": "trtworld",
+  "published_at": "2026-12-31T08:16:07+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Al Jazeera cameraman among three killed in RSF drone attack on Sudan hotel",
+  "title_vi": "Quay phim Al Jazeera cùng hai người thiệt mạng trong vụ máy bay không người lái tấn công khách sạn ở Sudan",
+  "summary_vi": "Ngày 31 tháng 12, Mạng lưới Bác sĩ Sudan cho biết một vụ tấn công bằng máy bay không người lái vào khách sạn Al Rabwa ở thành phố Gedaref, miền đông Sudan, khiến 3 người chết và 18 người bị thương, trong đó có một trẻ em. Tổ chức này quy trách nhiệm cho Lực lượng Hỗ trợ Nhanh (RSF), một lực lượng bán quân sự. Trong số người chết có quay phim Al Tayeb Hasan của đài Al Jazeera, Qatar. Đài cho biết các phòng khác của nhân viên mình tại khách sạn cũng bị hư hại.\n\nMạng lưới Bác sĩ lên án đây là hành vi tấn công cơ sở dân sự, vi phạm luật nhân đạo quốc tế, và kêu gọi điều tra quốc tế độc lập. Vụ việc xảy ra khi giao tranh giữa quân đội Sudan và RSF leo thang tại bang Gedaref, gần biên giới Ethiopia.",
+  "category": "the-gioi",
+  "keywords": [
+   "Sudan",
+   "RSF",
+   "Al Jazeera",
+   "máy bay không người lái",
+   "Gedaref"
+  ],
+  "importance": 6,
+  "related": [
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+    "title_orig": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike"
+   }
+  ],
+  "focus": false,
+  "story": "Nội chiến Sudan",
+  "perspectives": null,
+  "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798704409.jpg?resize=1920%2C1080&quality=80",
+  "image_by": {
+   "source_id": "aljazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss"
+  },
+  "image_small": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798704409.jpg?resize=1920%2C1080&quality=80",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "1a6f6c102b397c63",
+  "url": "https://dantri.com.vn/thoi-su/toi-nay-nguoi-dan-ha-noi-tphcm-vui-choi-don-giao-thua-o-dau-20261231150646211.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-31T08:15:54+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Tối nay người dân Hà Nội, TPHCM vui chơi đón giao thừa ở đâu?",
+  "title_vi": "Hà Nội, TP.HCM tổ chức nhiều hoạt động và bắn pháo hoa đón năm mới 2027",
+  "summary_vi": "Tối 31 tháng 12 năm 2026, Hà Nội, TP.HCM và nhiều địa phương tổ chức các hoạt động đón năm mới 2027. Hà Nội có 5 chương trình nghệ thuật, trong đó có hai đêm đếm ngược tại hồ Hoàn Kiếm và Trường đua F1 ở Mỹ Đình. Đúng 0 giờ ngày 1 tháng 1, thành phố bắn pháo hoa tại 5 khu vực.\n\nTP.HCM bắn pháo hoa cùng thời điểm tại 8 điểm, gồm 4 điểm tầm cao kết hợp tầm thấp và 4 điểm tầm thấp. Các điểm tầm cao nằm ở đầu hầm sông Sài Gòn, trung tâm Bình Dương, Vũng Tàu và Địa đạo Củ Chi. Riêng ngày 1 tháng 1, Hà Nội miễn vé tham quan tại 17 điểm, như Hoàng thành Thăng Long, Văn Miếu và Nhà tù Hỏa Lò.",
+  "category": "thoi-su",
+  "keywords": [
+   "năm mới 2027",
+   "pháo hoa",
+   "Hà Nội",
+   "TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "614ec5d38ec4ad5a",
+  "url": "https://dantri.com.vn/dt360/nguoi-dan-linh-kinh-hanh-ly-ra-ben-xe-ha-noi-ve-que-nghi-tet-duong-lich-20261231150434171.htm",
+  "source_id": "dantri",
+  "published_at": "2026-12-31T08:15:49+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Người dân lỉnh kỉnh hành lý ra bến xe Hà Nội về quê nghỉ Tết Dương lịch",
+  "title_vi": "Người dân ra bến xe Hà Nội về quê nghỉ Tết Dương lịch",
+  "summary_vi": "Đầu giờ chiều 31 tháng 12, khách tại các bến xe lớn ở Hà Nội tăng nhẹ. Nhiều người mang theo vali, túi đồ để đón xe về quê trước kỳ nghỉ Tết Dương lịch 2027 kéo dài 3 ngày.",
+  "category": "thoi-su",
+  "keywords": [
+   "bến xe",
+   "Hà Nội",
+   "Tết Dương lịch"
+  ],
+  "importance": 4,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "3d11ed5dd26345c6",
+  "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-tuyen-giao-nam-2026-trien-khai-nhiem-vu-nam-2027-post1157700.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-31T08:13:38+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị toàn quốc Tổng kết công tác Tuyên giáo năm 2026, triển khai nhiệm vụ năm 2027",
+  "title_vi": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự hội nghị tổng kết công tác Tuyên giáo năm 2026",
+  "summary_vi": "Chiều 31 tháng 12 năm 2026, tại Hà Nội, Tổng Bí thư, Chủ tịch nước Tô Lâm dự Hội nghị toàn quốc tổng kết công tác Tuyên giáo năm 2026. Hội nghị cũng triển khai nhiệm vụ của năm 2027. Sự kiện được tổ chức theo hình thức trực tiếp kết hợp trực tuyến với các địa phương.",
+  "category": "thoi-su",
+  "keywords": [
+   "Tô Lâm",
+   "Tuyên giáo",
+   "Hà Nội",
+   "hội nghị toàn quốc"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHhY6qJ-KwQAonUhVJkcmmrt97CStWSB51dXCXzdu2k-zxfGSdP389nYQiMYmoHTUxxsFbziu18ajvECzvmXPxrWU60LG5dT19WP1FVOuBP0AwUlLY2G2MBCfHvQAzhztBETi-0iv5bu3o__VCO9Iao2WV9u7brvZllOy7j856XMtPr47nmhl2l4GkEqIw-AI96bNo2qJWPTnS-LlEa9Kwg8/ttxvn_3112-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-tuyen-giao-nam-2026-trien-khai-nhiem-vu-nam-2027-4.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2Hr1cEVol3bfdXyGt9itE1tV-cjRf-TSVPgKCwc7_BBQbcxBIKwUA9cdkKPO3YmQklaIPKrv4SE2Hxxg2mA92CFZ6eDMZZgLsI1THBMCfKEXxgHDoB50rdWeeWGwjGNLf-bHLHDDJwIykBZrk6vuZQtDnKZMSFgNe0jP1tVRr0l5K8W5IenJ4s68NJuc4B6cf0-e-wyJciZfSdj4YWSGeZI/ttxvn_3112-tong-bi-thu-chu-tich-nuoc-to-lam-du-hoi-nghi-toan-quoc-tong-ket-cong-tac-tuyen-giao-nam-2026-trien-khai-nhiem-vu-nam-2027-4.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "3acd79afa919e086",
+  "url": "https://www.vietnamplus.vn/tuyen-sinh-dai-hoc-2027-tp-ho-chi-minh-tang-co-hoi-xet-tuyen-tu-ket-qua-thi-danh-gia-nang-luc-post1157699.vnp",
+  "source_id": "vietnamplus",
+  "published_at": "2026-12-31T08:13:34+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Tuyển sinh đại học 2027: TP Hồ Chí Minh tăng cơ hội xét tuyển từ kết quả thi đánh giá năng lực",
+  "title_vi": "Tuyển sinh đại học 2027: Nhiều trường ở TP.HCM mở rộng dùng điểm thi đánh giá năng lực",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12 năm 2026, một số đại học tại TP.HCM tiếp tục coi trọng kết quả thi đánh giá năng lực trong tuyển sinh năm 2027. Đại học Kinh tế TP.HCM lần đầu dùng điểm kỳ thi của Đại học Quốc gia TP.HCM làm phương thức xét tuyển độc lập. Trường cũng quy đổi chứng chỉ IELTS từ 5.5 trở lên sang điểm tiếng Anh.\n\nĐại học Luật TP.HCM bổ sung điểm thi đánh giá năng lực của hai đại học quốc gia, bên cạnh kỳ thi V-SAT đã dùng năm trước. Đại học Công nghiệp TP.HCM dự kiến nâng trọng số điểm đánh giá năng lực từ 70% lên 80%. Năm 2026, kỳ thi của Đại học Quốc gia TP.HCM có gần 194.000 thí sinh, và 120 trường đại học, cao đẳng đã sử dụng kết quả.",
+  "category": "thoi-su",
+  "keywords": [
+   "tuyển sinh đại học 2027",
+   "đánh giá năng lực",
+   "TP.HCM",
+   "Đại học Quốc gia TP.HCM"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://media.vietnamplus.vn/images/wU9keeg-MVtM86KQbMalHmluqriV8DztrAwPC_WwWtINwZc0n1_j7TFq6GakxggD8SaboL5i35gdlFCa9RNv5e4GWpfOcO4zHXFXC6GfwgCBUMTUFT_e3_EDTu-oY_UxE4-9clk0-KvBQ-Rchgv37Q/ttxvn-thi-sinh-du-thi-danh-gia-nang-luc-dhqg-tp-ho-chi-minh-resize.jpg.webp",
+  "image_by": null,
+  "image_small": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY187rRgom0tjFVKQ5k6XKDkwpq4TDO7lD5CWpKtViaaHLt2tgwxP4jfecbSSCCkub0zxunC8yNAbDXAL5pntk1naCK7qwpC0FWDd6JTLlTNtB/ttxvn-thi-sinh-du-thi-danh-gia-nang-luc-dhqg-tp-ho-chi-minh-resize.jpg.avif",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "531d7a295205cca2",
   "url": "https://congthuong.vn/chien-su-trung-dong-ngay-31-12-my-mat-hon-70-uav-tu-khi-xung-dot-voi-iran-487458.html",
   "source_id": "congthuong",
@@ -186,6 +383,33 @@
   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/82-1770547400609502670501-202-0-1802-2560-crop-1798701166550825519698.jpg",
   "image_by": null,
   "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/82-1770547400609502670501-202-0-1802-2560-crop-1798701166550825519698.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "6799f8570009fa03",
+  "url": "https://thanhnien.vn/pvcombank-chinh-thuc-tang-von-dieu-le-len-12000-ti-dong-185261231150556808.htm",
+  "source_id": "thanhnien",
+  "published_at": "2026-12-31T08:01:00+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "PVcomBank chính thức tăng vốn điều lệ lên 12.000 tỉ đồng",
+  "title_vi": "PVcomBank tăng vốn điều lệ lên 12.000 tỷ đồng",
+  "summary_vi": "Ngày 30 tháng 12 năm 2026, Ngân hàng Nhà nước chấp thuận nâng vốn điều lệ của Ngân hàng Đại Chúng Việt Nam, tức PVcomBank, từ 9.000 tỷ lên 12.000 tỷ đồng. Trước đó, ngân hàng đã chào bán riêng lẻ 300 triệu cổ phiếu với giá 13.628 đồng mỗi cổ phiếu, thu ròng hơn 4.083 tỷ đồng. Theo đại diện ngân hàng, nguồn vốn mới giúp cải thiện an toàn vốn, mở rộng tín dụng và đầu tư công nghệ.\n\nLợi nhuận trước thuế hợp nhất 9 tháng năm 2026 đạt gần 1.878 tỷ đồng, tăng 35% so với cùng kỳ. Tổng tài sản tính đến cuối tháng 9 đạt 280.464 tỷ đồng. Đến năm 2030, ngân hàng định hướng phối hợp với Petrovietnam để giảm tỷ lệ sở hữu của tập đoàn này về mức 15%.",
+  "category": "tai-chinh",
+  "keywords": [
+   "PVcomBank",
+   "vốn điều lệ",
+   "Ngân hàng Nhà nước",
+   "Petrovietnam"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/31/anh-minh-hoa-01-17987041668061042127914-64-0-1069-1920-crop-179870435254035183161.jpg",
+  "image_by": null,
+  "image_small": "https://images2.thanhnien.vn/zoom/320_200/528068263637045248/2026/12/31/anh-minh-hoa-01-17987041668061042127914-64-0-1069-1920-crop-179870435254035183161.jpg",
   "publisher": null,
   "brief": false
  },
@@ -657,6 +881,33 @@
   "brief": false
  },
  {
+  "id": "f63728de830332aa",
+  "url": "https://tuoitre.vn/thi-truong-bao-hiem-nhan-tho-viet-nam-bancassurance-dinh-hinh-lai-cuoc-choi-100261231141245808.htm",
+  "source_id": "tuoitre",
+  "published_at": "2026-12-31T07:30:00+00:00",
+  "fetched_at": "2026-12-31T08:27:28.291642+00:00",
+  "title_orig": "Thị trường bảo hiểm nhân thọ Việt Nam: Bancassurance định hình lại 'cuộc chơi'",
+  "title_vi": "Bảo hiểm qua ngân hàng định hình lại thị trường bảo hiểm nhân thọ Việt Nam",
+  "summary_vi": "Theo tin đăng ngày 31 tháng 12 năm 2026, kênh bảo hiểm qua ngân hàng đang trở thành động lực tăng trưởng quan trọng của bảo hiểm nhân thọ Việt Nam. Trong 11 tháng năm 2026, doanh thu phí khai thác mới quy năm toàn thị trường đạt khoảng 18.766 tỷ đồng, giảm 3,7%. Riêng kênh ngân hàng tăng 8,9%, đạt 8.484 tỷ đồng, chiếm 45,2% tổng số.\n\nTechcom Life, gắn với ngân hàng Techcombank, đạt gần 2.125 tỷ đồng, dẫn đầu kênh ngân hàng và đứng thứ hai toàn thị trường. Năm 2027, thị trường dự kiến đón thêm VPLife thuộc hệ sinh thái VPBank và Sacom Life gắn với Sacombank. Cạnh tranh được dự báo mở rộng sang đổi mới sản phẩm, công nghệ số, chất lượng tư vấn và chăm sóc khách hàng.",
+  "category": "tai-chinh",
+  "keywords": [
+   "bảo hiểm nhân thọ",
+   "bancassurance",
+   "Techcom Life",
+   "ngân hàng"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/31/tcl1-17987006036351967617766-34-0-704-1280-crop-17987006182441801041068.jpg",
+  "image_by": null,
+  "image_small": "https://cdn2.tuoitre.vn/zoom/320_200/471584752817336320/2026/12/31/tcl1-17987006036351967617766-34-0-704-1280-crop-17987006182441801041068.jpg",
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "d10075cb9dc08985",
   "url": "https://tass.com/economy/2243839",
   "source_id": "tass",
@@ -753,6 +1004,16 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOHFYYjhYMC1rblIwYWdTMG8yQ0w1Mzk3RTNNNkNpYnZ0b29vNU9BTkx3V1VJV1ktTUVMNG14bHZnSXNuQmdMNlhHYmNQY0hEOFM5Zko0WWNyR2JCTTVlWVFFQ3RJNzlqcFZlLXROaVlwTmNxMUJwUXFBNERtY1VlMVJzazQ0aEZ3ZVFDZWV3?oc=5",
     "title_orig": "Kéo dài ưu đãi thuế xăng dầu đến hết tháng 3/2027",
     "publisher": "Báo Tiền Phong"
+   },
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-100261231152239161.htm",
+    "title_orig": "Xăng dầu chịu thuế VAT 10% từ ngày 1/1/2027"
+   },
+   {
+    "source_id": "vietnamnet-kd",
+    "url": "https://vietnamnet.vn/xang-dau-chiu-vat-10-tu-1-1-2027-uu-dai-thue-nhap-khau-duoc-keo-dai-2590341.html",
+    "title_orig": "Xăng dầu chịu VAT 10% từ 1/1/2027, ưu đãi thuế nhập khẩu được kéo dài"
    }
   ],
   "focus": true,
@@ -2224,6 +2485,16 @@
     "source_id": "vietnamnet-tg",
     "url": "https://vietnamnet.vn/ong-trump-ky-ban-hanh-luat-cam-ban-o-to-trung-quoc-tai-my-2590322.html",
     "title_orig": "Ông Trump ký ban hành luật cấm bán ô tô Trung Quốc tại Mỹ"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "US: Trump signs bill banning Chinese cars until 2042"
+   },
+   {
+    "source_id": "trtworld",
+    "url": "https://www.trtworld.com/article/5948dcaccbd1",
+    "title_orig": "Trump signs 15-year ban on China-linked connected vehicle technology"
    }
   ],
   "focus": false,
