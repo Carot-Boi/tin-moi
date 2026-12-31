@@ -683,6 +683,16 @@
     "source_id": "dantri",
     "url": "https://dantri.com.vn/the-gioi/chu-tich-cuba-gui-thong-diep-cung-ran-toi-my-tuyen-bo-khong-nhuong-bo-20261231002503909.htm",
     "title_orig": "Chủ tịch Cuba gửi thông điệp cứng rắn tới Mỹ, tuyên bố không nhượng bộ"
+   },
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOXzJwTm43ek82cXM4ZUVGRzZydW1sZEZHRUpVdHdGdjVMX2FWcm9qZm8yRFVjR2NfSkNKSFA0V1N2ZnR2cE1JVFpVQ3ZTZ3VkQ2NrRHlMTzZaRDJNSHhrQTUxdko3VFpaZlB4M3RDUHh1Ni1DQjh3YmJxV3hVWVd0eFhvb3dlN1pNNjBhNm10TGZfTW9qSFJaUkU0dmYxbGdkdVE?oc=5",
+    "title_orig": "Cuban president says US attack left ‘psychological scars’ on citizens"
+   },
+   {
+    "source_id": "gma",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1014189/cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike/story/",
+    "title_orig": "Cuba vows never to 'kneel' before US in wake of airstrike"
    }
   ],
   "focus": false,
@@ -4317,7 +4327,13 @@
    "Frank Pallone"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "vtv",
+    "url": "https://vtv.vn/5-tap-doan-cong-nghe-hang-dau-se-dieu-tran-ve-ai-100261231060214293.htm",
+    "title_orig": "5 tập đoàn công nghệ hàng đầu sẽ điều trần về AI"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
