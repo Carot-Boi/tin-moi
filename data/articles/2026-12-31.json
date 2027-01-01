@@ -506,7 +506,13 @@
    "Kết luận 152"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "tuoitre",
+    "url": "https://tuoitre.vn/ban-bi-thu-tap-trung-hoan-thien-bo-tri-sap-xep-can-bo-theo-vi-tri-viec-lam-100270101075953691.htm",
+    "title_orig": "Ban Bí thư: Tập trung hoàn thiện bố trí, sắp xếp cán bộ theo vị trí việc làm"
+   }
+  ],
   "focus": false,
   "story": null,
   "perspectives": null,
