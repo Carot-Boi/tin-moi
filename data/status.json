@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-31T23:27:29.422470+00:00",
+ "updated_at": "2027-01-01T00:22:38.422917+00:00",
  "run": {
-  "fetched": 635,
-  "new": 112,
-  "ranked": 112,
-  "selected": 25,
-  "summarized": 25,
+  "fetched": 665,
+  "new": 78,
+  "ranked": 78,
+  "selected": 14,
+  "summarized": 14,
   "provider": "claude_cli",
-  "source_errors": 2,
+  "source_errors": 0,
   "merged_into_existing": 10,
   "rewritten": 0,
-  "images": 15,
+  "images": 8,
   "podcasts": [],
-  "duration_s": 178.2
+  "duration_s": 88.6
  },
  "source_status": {
   "vnexpress": {
@@ -88,8 +88,8 @@
    "error": null
   },
   "tass": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "techcrunch": {
    "count": 15,
@@ -172,8 +172,8 @@
    "error": null
   },
   "vneconomy": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "congthuong": {
    "count": 15,
