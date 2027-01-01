@@ -3241,6 +3241,11 @@
     "source_id": "trtworld",
     "url": "https://www.trtworld.com/article/7ac849a0f91b",
     "title_orig": "Multiple deadly avalanches wreak havoc in India-administered Kashmir"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+    "title_orig": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans"
    }
   ],
   "focus": false,
@@ -6800,6 +6805,11 @@
     "source_id": "aljazeera",
     "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
     "title_orig": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2027/01/01/donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-un-message-envoye-a-la-formation-de-zohran-mamdani-et-alexandria-ocasio-cortez_6827326_3210.html",
+    "title_orig": "Donald Trump exhume une loi anticommuniste de la guerre froide, un message envoyé à la formation de Zohran Mamdani et Alexandria Ocasio-Cortez"
    }
   ],
   "focus": false,
@@ -9888,7 +9898,13 @@
    "Cuba"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "cnn",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSTFkV0U3Z28xSFpPN1dhQ3lYNUhkSV9kaUFaVXktdk5nclozenRnTU05c05WeDdxRURxRExoT1pTTzJWU0plWVNtYzNZT3VEc09YbGt2Z0htTnJnVUtic2RWRU01WngtemM3VXdwLUh2SWhhN3k2YXRiUVJlaDhLV1R6dVZTSTZQS0JGMFlR?oc=5",
+    "title_orig": "Trump says Iran is \"misbehaving\" as he weighs new strikes"
+   }
+  ],
   "focus": true,
   "story": "Xung đột Mỹ – Iran",
   "perspectives": null,
