@@ -1,26 +1,23 @@
 {
- "updated_at": "2027-01-01T22:27:26.392181+00:00",
+ "updated_at": "2027-01-01T22:40:56.637557+00:00",
  "run": {
-  "fetched": 650,
-  "new": 45,
-  "ranked": 45,
-  "selected": 11,
-  "summarized": 11,
+  "fetched": 665,
+  "new": 21,
+  "ranked": 21,
+  "selected": 6,
+  "summarized": 6,
   "provider": "claude_cli",
-  "source_errors": 1,
+  "source_errors": 0,
   "merged_into_existing": 1,
   "rewritten": 0,
-  "images": 7,
-  "digest": "2027-01-02-sang",
-  "podcasts": [
-   "2027-01-02-sang"
-  ],
-  "duration_s": 549.6
+  "images": 4,
+  "podcasts": [],
+  "duration_s": 46.9
  },
  "source_status": {
   "vnexpress": {
-   "count": 0,
-   "error": "HTTP 503"
+   "count": 15,
+   "error": null
   },
   "tuoitre": {
    "count": 15,
