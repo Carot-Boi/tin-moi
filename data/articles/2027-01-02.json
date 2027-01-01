@@ -1,5 +1,116 @@
 [
  {
+  "id": "f02b18b0f813f425",
+  "url": "https://www.trtworld.com/article/a21d2415fd12",
+  "source_id": "trtworld",
+  "published_at": "2027-01-01T21:18:00+00:00",
+  "fetched_at": "2027-01-01T21:27:23.029139+00:00",
+  "title_orig": "Colombia's military kills at least 29 members of armed group",
+  "title_vi": "Quân đội Colombia không kích, tiêu diệt ít nhất 29 thành viên nhóm vũ trang",
+  "summary_vi": "Theo tin đăng ngày 2 tháng 1 năm 2027, Tổng thống Colombia Abelardo De La Espriella cho biết quân đội đã ném bom ở tỉnh La Guajira, miền bắc nước này. Đánh giá sơ bộ cho thấy ít nhất 29 thành viên nhóm vũ trang Conquistadores de la Sierra Nevada thiệt mạng. Đây là số người chết cao nhất của một nhóm vũ trang trong 16 cuộc không kích mà ông ra lệnh kể từ khi nhậm chức vào tháng 8 năm 2026.\n\nÔng De La Espriella gọi đây là tổ chức \"khủng bố ma túy\" và khẳng định sẽ không khuất phục trước hành vi tống tiền của tội phạm. Ông cũng lên án một vụ tấn công khủng bố ở Pamplona. Tổng thống cho biết đã lệnh tăng cường an ninh tại hai tỉnh Magdalena và La Guajira, nhất là trên các trục đường lớn và tuyến du lịch.",
+  "category": "the-gioi",
+  "keywords": [
+   "Colombia",
+   "Abelardo De La Espriella",
+   "không kích",
+   "nhóm vũ trang",
+   "La Guajira"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": "Trấn áp nhóm vũ trang Colombia",
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "51d23a277cd237a0",
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "source_id": "theverge",
+  "published_at": "2027-01-01T21:08:31+00:00",
+  "fetched_at": "2027-01-01T21:27:23.029139+00:00",
+  "title_orig": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "title_vi": "Hãng máy ghi âm AI Plaud bị tin tặc truy cập dữ liệu khách hàng",
+  "summary_vi": "Ngày 15 tháng 12 năm 2026, Plaud, hãng máy ghi âm và ghi chú dùng trí tuệ nhân tạo, phát hiện một sự cố an ninh mạng mà nay hãng mới công bố. Kẻ truy cập trái phép đã tiếp cận một số bản ghi âm, bản chép lời và bản tóm tắt do AI tạo của một nhóm khách hàng. Plaud cho biết có hơn 3 triệu người dùng toàn cầu, nhưng không nói bao nhiêu người bị ảnh hưởng.\n\nHãng sẽ liên hệ trực tiếp với khách hàng liên quan và tặng thêm 90 ngày dịch vụ miễn phí. Plaud nói đã chặn truy cập trái phép, báo cơ quan thực thi pháp luật và thuê chuyên gia độc lập. Theo The Verge, vẫn chưa rõ số tệp bị ảnh hưởng, thời gian tin tặc xâm nhập và dữ liệu có thể đã bị dùng ra sao.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Plaud",
+   "máy ghi âm AI",
+   "rò rỉ dữ liệu",
+   "tin tặc",
+   "quyền riêng tư"
+  ],
+  "importance": 5,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "62d5e950a2ad2bd8",
+  "url": "https://tass.com/world/2244137",
+  "source_id": "tass",
+  "published_at": "2027-01-01T20:37:10+00:00",
+  "fetched_at": "2027-01-01T21:27:23.029139+00:00",
+  "title_orig": "Hackers used AI to gain access to Lithuania’s e-government services, banks",
+  "title_vi": "Tin tặc dùng AI đột nhập cổng dịch vụ công điện tử của Litva",
+  "summary_vi": "Ngày 31 tháng 12 năm 2026, tin tặc dùng công cụ trí tuệ nhân tạo đột nhập một nền tảng của Litva, nơi cung cấp quyền truy cập dịch vụ chính phủ điện tử và trang web ngân hàng thương mại. Cơ quan Giải pháp Số Nhà nước Litva cho biết theo kết quả điều tra, chỉ trong nửa giờ, kẻ tấn công đã lấy được 2,9 triệu bản ghi dữ liệu về pháp nhân cùng các bộ dữ liệu cá nhân. Thông tin bị lấy có mã số định danh cá nhân, số điện thoại và địa chỉ email của người dân Litva.",
+  "category": "cong-nghe",
+  "keywords": [
+   "Litva",
+   "tin tặc",
+   "trí tuệ nhân tạo",
+   "rò rỉ dữ liệu",
+   "chính phủ điện tử"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
+  "id": "2ef88660a2fdf6a1",
+  "url": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4#ref=rss",
+  "source_id": "spiegel",
+  "published_at": "2027-01-01T20:28:00+00:00",
+  "fetched_at": "2027-01-01T21:27:23.029139+00:00",
+  "title_orig": "Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm",
+  "title_vi": "Bão Eric gây mất điện diện rộng tại Pháp",
+  "summary_vi": "Theo tin đăng ngày 2 tháng 1 năm 2027 (giờ Việt Nam), bão Eric gây hỗn loạn tại Pháp, khiến hơn nửa triệu hộ gia đình có lúc bị mất điện. Tàu hỏa không thể chạy, và một công trình biểu tượng quan trọng vẫn phải đóng cửa.",
+  "category": "the-gioi",
+  "keywords": [
+   "Bão Eric",
+   "Pháp",
+   "mất điện",
+   "giao thông đường sắt"
+  ],
+  "importance": 6,
+  "related": [],
+  "focus": false,
+  "story": null,
+  "perspectives": null,
+  "image": null,
+  "image_by": null,
+  "image_small": null,
+  "publisher": null,
+  "brief": false
+ },
+ {
   "id": "9e8c25ac710feac8",
   "url": "https://www.spiegel.de/politik/deutschland/politik-das-wird-2027-fuer-deutschland-wichtig-a-9b2511df-d77b-4410-b76d-47db6bb02aac#ref=rss",
   "source_id": "spiegel",
@@ -164,6 +275,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/iran-usa-spannungen-grossbritannien-zieht-botschaftspersonal-aus-iran-ab-a-8f84283d-0880-48d5-b62b-7b51396e1f0f#ref=rss",
     "title_orig": "Iran-USA-Spannungen: Großbritannien zieht Botschaftspersonal aus Iran ab"
+   },
+   {
+    "source_id": "lemonde",
+    "url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+    "title_orig": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran"
    }
   ],
   "focus": true,
@@ -254,6 +370,11 @@
     "source_id": "spiegel",
     "url": "https://www.spiegel.de/ausland/libanon-unifil-blauhelme-beginnen-geordneten-rueckzug-aus-dem-sueden-a-3b7f8bfb-a3fe-4838-8d5b-2597437cd2c1#ref=rss",
     "title_orig": "Libanon: Unifil-Blauhelme beginnen geordneten Rückzug aus dem Süden"
+   },
+   {
+    "source_id": "aljazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+    "title_orig": "UN peacekeepers begin withdrawal from Lebanon after mandate ends"
    }
   ],
   "focus": false,
@@ -584,6 +705,21 @@
     "source_id": "tass",
     "url": "https://tass.com/world/2244125",
     "title_orig": "US dropped 16 bombs on Havana port facility, destroying two buildings — director"
+   },
+   {
+    "source_id": "dw",
+    "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+    "title_orig": "Cuba marks revolution anniversary amid questions over US strikes"
+   },
+   {
+    "source_id": "elpais",
+    "url": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html",
+    "title_orig": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”"
+   },
+   {
+    "source_id": "gma",
+    "url": "https://www.gmanetwork.com/news/topstories/world/1014342/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/story/",
+    "title_orig": "Cuba says drones built at bombed military site were strictly for defense"
    }
   ],
   "focus": false,
