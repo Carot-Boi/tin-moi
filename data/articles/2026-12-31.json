@@ -2612,7 +2612,13 @@
    "quan hệ Mỹ – Trung"
   ],
   "importance": 7,
-  "related": [],
+  "related": [
+   {
+    "source_id": "asahi",
+    "url": "http://www.asahi.com/articles/ASW1111DFW11UHBI009M.html?ref=rss",
+    "title_orig": "台湾と中国「混同してはならない」 頼総統、トランプ大統領を念頭に"
+   }
+  ],
   "focus": false,
   "story": "Quan hệ Mỹ – Trung",
   "perspectives": null,
