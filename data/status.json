@@ -1,16 +1,16 @@
 {
- "updated_at": "2027-01-02T08:27:53.971257+00:00",
+ "updated_at": "2027-01-02T09:27:27.450482+00:00",
  "run": {
-  "fetched": 665,
-  "new": 353,
+  "fetched": 635,
+  "new": 354,
   "ranked": 0,
   "selected": 0,
   "summarized": 0,
   "provider": "claude_cli",
-  "source_errors": 0,
+  "source_errors": 2,
   "merged_into_existing": 0,
   "podcasts": [],
-  "duration_s": 9.8
+  "duration_s": 54.0
  },
  "source_status": {
   "vnexpress": {
@@ -62,8 +62,8 @@
    "error": null
   },
   "france24": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "HTTP 403"
   },
   "dw": {
    "count": 15,
@@ -170,8 +170,8 @@
    "error": null
   },
   "vneconomy": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "ConnectTimeout"
   },
   "congthuong": {
    "count": 15,
