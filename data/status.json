@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T03:23:05.010680+00:00",
+ "updated_at": "2027-01-02T04:27:25.330599+00:00",
  "run": {
   "fetched": 665,
-  "new": 156,
+  "new": 233,
   "ranked": 0,
   "selected": 0,
   "summarized": 0,
@@ -10,7 +10,7 @@
   "source_errors": 0,
   "merged_into_existing": 0,
   "podcasts": [],
-  "duration_s": 18.7
+  "duration_s": 34.3
  },
  "source_status": {
   "vnexpress": {
