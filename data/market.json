@@ -269,7 +269,7 @@
   "buy": 25790.0,
   "transfer": 25820.0,
   "sell": 26200.0,
-  "as_of": "1/2/2027 1:20:36 PM"
+  "as_of": "1/2/2027 2:16:36 PM"
  },
  "next_cycle": "2027-01-07",
  "sources": {
@@ -277,7 +277,7 @@
   "fx": "Vietcombank",
   "retail": "thông báo của Bộ Công Thương, hoặc bài báo về kỳ điều chỉnh giá"
  },
- "updated_at": "2027-01-02T06:27:25.226216+00:00",
+ "updated_at": "2027-01-02T07:27:26.679339+00:00",
  "retail": {
   "effective": "2027-01-01T00:00:00+07:00",
   "items": [

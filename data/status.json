@@ -1,16 +1,16 @@
 {
- "updated_at": "2027-01-02T06:27:25.226216+00:00",
+ "updated_at": "2027-01-02T07:27:26.679339+00:00",
  "run": {
-  "fetched": 650,
-  "new": 298,
+  "fetched": 665,
+  "new": 331,
   "ranked": 0,
   "selected": 0,
   "summarized": 0,
   "provider": "claude_cli",
-  "source_errors": 1,
+  "source_errors": 0,
   "merged_into_existing": 0,
   "podcasts": [],
-  "duration_s": 53.6
+  "duration_s": 34.4
  },
  "source_status": {
   "vnexpress": {
@@ -170,8 +170,8 @@
    "error": null
   },
   "vneconomy": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "congthuong": {
    "count": 15,
