@@ -1,8 +1,8 @@
 {
- "updated_at": "2027-01-02T10:27:23.780225+00:00",
+ "updated_at": "2027-01-02T11:21:58.065059+00:00",
  "run": {
   "fetched": 650,
-  "new": 373,
+  "new": 406,
   "ranked": 0,
   "selected": 0,
   "summarized": 0,
@@ -11,12 +11,12 @@
   "merged_into_existing": 0,
   "digest": null,
   "podcasts": [],
-  "duration_s": 55.7
+  "duration_s": 47.5
  },
  "source_status": {
   "vnexpress": {
-   "count": 15,
-   "error": null
+   "count": 0,
+   "error": "ReadTimeout"
   },
   "tuoitre": {
    "count": 15,
@@ -171,8 +171,8 @@
    "error": null
   },
   "vneconomy": {
-   "count": 0,
-   "error": "ConnectTimeout"
+   "count": 15,
+   "error": null
   },
   "congthuong": {
    "count": 15,
